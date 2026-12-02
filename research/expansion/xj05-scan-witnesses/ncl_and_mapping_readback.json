@@ -1,0 +1,150 @@
+{
+  "commit": "76f72a49dbc1e72290a86d078e7f484da05e6e1f",
+  "assets": [
+    {
+      "page": 6,
+      "path": "parallel/ncl-06248-0003/6.png",
+      "bytes": 2255866,
+      "sha256": "309c1bdf9c03a1c5dde09abaabf02466265099fffaf140f6833853b25c04e2da",
+      "match": true
+    },
+    {
+      "page": 10,
+      "path": "parallel/ncl-06248-0003/10.png",
+      "bytes": 2216899,
+      "sha256": "fc2cc57b50a74450806c18ab2627bc94836c240f2ab58a0e1ce8bbdaf8bc2967",
+      "match": true
+    },
+    {
+      "page": 11,
+      "path": "parallel/ncl-06248-0003/11.png",
+      "bytes": 2392834,
+      "sha256": "aa9732353e1be7b189a421e3ad623fb07586ba0644bd207b4081fce3984161bf",
+      "match": true
+    },
+    {
+      "page": 12,
+      "path": "parallel/ncl-06248-0003/12.png",
+      "bytes": 2362574,
+      "sha256": "938910e2fa7539e39904eea69821a3cb74b0b6bd03c157483e0aa48b48ce96d8",
+      "match": true
+    },
+    {
+      "page": 20,
+      "path": "parallel/ncl-06248-0003/20.png",
+      "bytes": 2120352,
+      "sha256": "0ac62d27ddeefdc123ad6dff42190fd74948df06fd34e3739a572ab63b83a0e8",
+      "match": true
+    },
+    {
+      "page": 54,
+      "path": "parallel/ncl-06248-0003/54.png",
+      "bytes": 2372005,
+      "sha256": "622ce7564591fc7463d774256aafcca1e5fae5a1826b6a29679d278d343739e8",
+      "match": true
+    },
+    {
+      "page": 55,
+      "path": "parallel/ncl-06248-0003/55.png",
+      "bytes": 2380292,
+      "sha256": "1d1845c8e8c877556f87f2bc86b58482b8c259c484b8d727d04cd84f0ce7f7cb",
+      "match": true
+    },
+    {
+      "page": 56,
+      "path": "parallel/ncl-06248-0003/56.png",
+      "bytes": 2239347,
+      "sha256": "928720abe929d44bbba186b1db6e0bbcfb853f1abde5e4ba260c64df35720089",
+      "match": true
+    },
+    {
+      "page": 57,
+      "path": "parallel/ncl-06248-0003/57.png",
+      "bytes": 2127274,
+      "sha256": "69ce5a3ff5fd6663ce658421af255885410f08d7f85bbe1af7457620ac791323",
+      "match": true
+    },
+    {
+      "page": 58,
+      "path": "parallel/ncl-06248-0003/58.png",
+      "bytes": 1955674,
+      "sha256": "0d5c2cc617cc69cb84e2648aa64381b346f78fad9afe22668fd28e4037e799b2",
+      "match": true
+    },
+    {
+      "page": 317,
+      "path": "parallel/ncl-06248-0003/317.png",
+      "bytes": 917822,
+      "sha256": "faff61485a577e52a8afa2e40de184731269c8c8ced5cdaf32900d97434fe8be",
+      "match": true
+    }
+  ],
+  "text_files": [
+    {
+      "path": "README.md",
+      "match": true
+    },
+    {
+      "path": "HANDOFF.md",
+      "match": true
+    },
+    {
+      "path": "checkpoint.json",
+      "match": true
+    },
+    {
+      "path": "cadal_mapping_audit.json",
+      "match": true
+    },
+    {
+      "path": "file_integrity_report.json",
+      "match": true
+    },
+    {
+      "path": "page_manifest.jsonl",
+      "match": true
+    },
+    {
+      "path": "kanripo_page_mapping.jsonl",
+      "match": true
+    },
+    {
+      "path": "source_register.json",
+      "match": true
+    },
+    {
+      "path": "rights_register.json",
+      "match": true
+    },
+    {
+      "path": "edition_witnesses.json",
+      "match": true
+    },
+    {
+      "path": "validate_scan_witnesses.py",
+      "match": true
+    },
+    {
+      "path": "parallel/ncl-06248-0003/source.json",
+      "match": true
+    },
+    {
+      "path": "parallel/ncl-06248-0003/evidence_pages.jsonl",
+      "match": true
+    },
+    {
+      "path": "parallel/ncl-06248-0003/parallel_readings.jsonl",
+      "match": true
+    }
+  ],
+  "out_of_scope": [],
+  "changed_files": 25,
+  "ahead_by": 1,
+  "local_validation": {
+    "cadal_originals": 4,
+    "cadal_physical_pages": 628,
+    "cadal_verified_marker_mappings": 617,
+    "ncl_pdf_pages": 317,
+    "ncl_priority_pngs": 11
+  }
+}
