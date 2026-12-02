@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-02",
+  "execution": "actual JS checks over fetched text and generated records",
+  "raw_line_count": 914,
+  "source_units": 133,
+  "case_candidates": 44,
+  "concentrated_cases": 31,
+  "figure_cases": 13,
+  "formula_or_procedure_units": 62,
+  "unique_case_ids": 44,
+  "coverage_exact": true,
+  "spans_exact": true,
+  "all_cases_unreviewed": true,
+  "parallel_candidates": 4,
+  "wikisource_line_initial_count": 41,
+  "wikisource_occurrences": [
+    {
+      "line": 16,
+      "count": 1
+    },
+    {
+      "line": 17,
+      "count": 1
+    },
+    {
+      "line": 18,
+      "count": 2
+    },
+    {
+      "line": 19,
+      "count": 1
+    },
+    {
+      "line": 20,
+      "count": 1
+    },
+    {
+      "line": 21,
+      "count": 1
+    },
+    {
+      "line": 22,
+      "count": 1
+    },
+    {
+      "line": 23,
+      "count": 1
+    },
+    {
+      "line": 24,
+      "count": 1
+    },
+    {
+      "line": 25,
+      "count": 1
+    },
+    {
+      "line": 26,
+      "count": 1
+    },
+    {
+      "line": 27,
+      "count": 1
+    },
+    {
+      "line": 28,
+      "count": 1
+    },
+    {
+      "line": 29,
+      "count": 1
+    },
+    {
+      "line": 30,
+      "count": 1
+    },
+    {
+      "line": 31,
+      "count": 1
+    },
+    {
+      "line": 32,
+      "count": 1
+    },
+    {
+      "line": 33,
+      "count": 1
+    },
+    {
+      "line": 34,
+      "count": 1
+    },
+    {
+      "line": 35,
+      "count": 1
+    },
+    {
+      "line": 36,
+      "count": 1
+    },
+    {
+      "line": 37,
+      "count": 1
+    },
+    {
+      "line": 38,
+      "count": 1
+    },
+    {
+      "line": 39,
+      "count": 1
+    },
+    {
+      "line": 40,
+      "count": 1
+    },
+    {
+      "line": 41,
+      "count": 2
+    },
+    {
+      "line": 42,
+      "count": 2
+    },
+    {
+      "line": 43,
+      "count": 1
+    },
+    {
+      "line": 69,
+      "count": 1
+    },
+    {
+      "line": 71,
+      "count": 1
+    },
+    {
+      "line": 73,
+      "count": 1
+    },
+    {
+      "line": 75,
+      "count": 1
+    },
+    {
+      "line": 77,
+      "count": 1
+    },
+    {
+      "line": 79,
+      "count": 1
+    },
+    {
+      "line": 81,
+      "count": 1
+    },
+    {
+      "line": 83,
+      "count": 1
+    },
+    {
+      "line": 85,
+      "count": 1
+    },
+    {
+      "line": 87,
+      "count": 1
+    },
+    {
+      "line": 89,
+      "count": 1
+    },
+    {
+      "line": 91,
+      "count": 1
+    },
+    {
+      "line": 93,
+      "count": 1
+    }
+  ],
+  "global_checks": "not executed: local git network DNS unavailable; no checkout; CI pending",
+  "limitations": "No image bytes or physical page confirmation; full electronic segmentation preliminary; source identity checksum uses Git blob SHA-1, raw SHA-256 not computed"
+}
