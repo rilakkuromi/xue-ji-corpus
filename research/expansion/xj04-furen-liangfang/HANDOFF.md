@@ -1,3 +1,3 @@
 # XJ04 交接
 
-基线 0b6208d000c0ef2823456a970f60b14782183dfa；分支 research/xj04-furen-liangfang；仅本目录。先读 checkpoint.json 和 BATCH01_REPORT.md。首卷电子底稿和45条薛氏编校层候选、1条他医候选已保存。全部待核，影像与专家0。远端提交号以 branch head 为准。下一批见 checkpoint。若无真实24卷书影，不停止23卷研究。禁止将候选相似关系合并、禁止更新核心八书及全局schema。
+当前批次02。固定上游 0b6208d000c0ef2823456a970f60b14782183dfa，分支 research/xj04-furen-liangfang，前次远端 7cf9985ecdc7d90b7b371c5b989b9c034c67d120 CI success。读取 checkpoint.json、BATCH01_REPORT.md、batch02/BATCH02_REPORT.md 及 batch02/source_addendum.md。累计3/23卷完成电子逐行初分，原文未逐字影校。薛氏编校层候选112，其他/归属/引用隔离11。不得合并或计入核心语料，所有 needs_review。运行原专项 validate_batch01.py 与 batch02/validate_batch02.py；本次JS内核检查通过但Python未运行，远端CI另查。下一批WYG29–30并核图、原著与2019研究。首批文件不改，checkpoint保留首批 source_sha256 供原校验。

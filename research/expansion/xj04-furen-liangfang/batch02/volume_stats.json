@@ -1,0 +1,43 @@
+[
+  {
+    "volume": 27,
+    "original_volume_candidate": 3,
+    "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+    "source_blob_sha": "760f22801113a73a7c957f9e527f5f3bdd6b7994",
+    "source_sha256": "ff15a51afc510a1dacc1c7c417d5ed6c823c30729ea08563f1f0fdf1f7849879",
+    "lines": 1249,
+    "leaf_sides": 138,
+    "chapters": 15,
+    "records": 46,
+    "editorial_candidates": 41,
+    "isolated": 5,
+    "attribution_counts": {
+      "editorial_first_person_case_candidate": 15,
+      "editorial_added_case_candidate_treating_person_uncertain": 26,
+      "quoted_formula_case_uncertain": 3,
+      "quoted_or_editorial_attribution_uncertain": 1,
+      "collective_death_report_not_individual_case": 1
+    }
+  },
+  {
+    "volume": 28,
+    "original_volume_candidate": 4,
+    "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+    "source_blob_sha": "94920afcb7314fe0586d4b1510738bb64f226266",
+    "source_sha256": "2e1ab6037e1479e5e6849d4e14f87960c6845bdb3607f6bdc6c1939ac120daa5",
+    "lines": 727,
+    "leaf_sides": 80,
+    "chapters": 9,
+    "records": 31,
+    "editorial_candidates": 26,
+    "isolated": 5,
+    "attribution_counts": {
+      "editorial_added_case_candidate_treating_person_uncertain": 18,
+      "quoted_other_physician_case": 1,
+      "formula_note_case_uncertain": 2,
+      "editorial_first_person_case_candidate": 8,
+      "cross_reference_only": 1,
+      "quoted_formula_case_uncertain": 1
+    }
+  }
+]

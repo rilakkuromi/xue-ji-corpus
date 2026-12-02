@@ -1,0 +1,467 @@
+[
+  {
+    "candidate_id": "XJ04-WYG27-L0073",
+    "core_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "compared_cases": 1532,
+    "compared_nkcz": 185,
+    "top_all": [
+      {
+        "case_id": "XJ-WKSY-C-V3-P156-1",
+        "jaccard": 0.042,
+        "containment": 0.141,
+        "shared_trigrams": 14
+      },
+      {
+        "case_id": "XJ-WKSY-C-V3-P041-1",
+        "jaccard": 0.042,
+        "containment": 0.171,
+        "shared_trigrams": 13
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P027-1",
+        "jaccard": 0.041,
+        "containment": 0.155,
+        "shared_trigrams": 13
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P140-1",
+        "jaccard": 0.04,
+        "containment": 0.138,
+        "shared_trigrams": 13
+      },
+      {
+        "case_id": "XJ-WKSY-C-V3-P046-1",
+        "jaccard": 0.038,
+        "containment": 0.143,
+        "shared_trigrams": 12
+      }
+    ],
+    "top_nkcz": [
+      {
+        "case_id": "XJ-NKCZ-C-V1-P027-1",
+        "jaccard": 0.041,
+        "containment": 0.155,
+        "shared_trigrams": 13
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P140-1",
+        "jaccard": 0.04,
+        "containment": 0.138,
+        "shared_trigrams": 13
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P062-1",
+        "jaccard": 0.032,
+        "containment": 0.128,
+        "shared_trigrams": 10
+      }
+    ],
+    "compared_extension_records": 122,
+    "top_extension": [
+      {
+        "case_id": "XJ04-WYG27-L1026",
+        "jaccard": 0.046,
+        "containment": 0.26,
+        "shared_trigrams": 13
+      },
+      {
+        "case_id": "XJ04-WYG27-L0639",
+        "jaccard": 0.037,
+        "containment": 0.085,
+        "shared_trigrams": 15
+      },
+      {
+        "case_id": "XJ04-WYG26-L0083",
+        "jaccard": 0.036,
+        "containment": 0.124,
+        "shared_trigrams": 12
+      },
+      {
+        "case_id": "XJ04-WYG27-L0130",
+        "jaccard": 0.031,
+        "containment": 0.18,
+        "shared_trigrams": 9
+      },
+      {
+        "case_id": "XJ04-WYG27-L0976",
+        "jaccard": 0.03,
+        "containment": 0.085,
+        "shared_trigrams": 11
+      }
+    ],
+    "status": "candidate_only_no_event_merge",
+    "strong_screening_threshold": 0.3
+  },
+  {
+    "candidate_id": "XJ04-WYG27-L0089",
+    "core_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "compared_cases": 1532,
+    "compared_nkcz": 185,
+    "top_all": [
+      {
+        "case_id": "XJ-WKSY-C-V3-P149-1",
+        "jaccard": 0.077,
+        "containment": 0.255,
+        "shared_trigrams": 27
+      },
+      {
+        "case_id": "XJ-NKZY-C-V2-P066-1",
+        "jaccard": 0.025,
+        "containment": 0.148,
+        "shared_trigrams": 8
+      },
+      {
+        "case_id": "XJ-WKSY-C-V2-P166-1",
+        "jaccard": 0.024,
+        "containment": 0.062,
+        "shared_trigrams": 10
+      },
+      {
+        "case_id": "XJ-WKSY-C-V3-P005-1",
+        "jaccard": 0.024,
+        "containment": 0.111,
+        "shared_trigrams": 8
+      },
+      {
+        "case_id": "XJ-LYJY-C-V1-P090",
+        "jaccard": 0.023,
+        "containment": 0.095,
+        "shared_trigrams": 8
+      }
+    ],
+    "top_nkcz": [
+      {
+        "case_id": "XJ-NKCZ-C-V2-P092-1",
+        "jaccard": 0.022,
+        "containment": 0.135,
+        "shared_trigrams": 7
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P047-1",
+        "jaccard": 0.021,
+        "containment": 0.097,
+        "shared_trigrams": 7
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P156-1",
+        "jaccard": 0.02,
+        "containment": 0.079,
+        "shared_trigrams": 7
+      }
+    ],
+    "compared_extension_records": 122,
+    "top_extension": [
+      {
+        "case_id": "XJ04-WYG26-L0248",
+        "jaccard": 0.021,
+        "containment": 0.097,
+        "shared_trigrams": 7
+      },
+      {
+        "case_id": "XJ04-WYG26-L0651",
+        "jaccard": 0.019,
+        "containment": 0.125,
+        "shared_trigrams": 6
+      },
+      {
+        "case_id": "XJ04-WYG27-L0650",
+        "jaccard": 0.018,
+        "containment": 0.06,
+        "shared_trigrams": 7
+      },
+      {
+        "case_id": "XJ04-WYG26-L0668",
+        "jaccard": 0.018,
+        "containment": 0.081,
+        "shared_trigrams": 6
+      },
+      {
+        "case_id": "XJ04-WYG26-L0236",
+        "jaccard": 0.017,
+        "containment": 0.065,
+        "shared_trigrams": 6
+      }
+    ],
+    "status": "candidate_only_no_event_merge",
+    "strong_screening_threshold": 0.3
+  },
+  {
+    "candidate_id": "XJ04-WYG27-L0639",
+    "core_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "compared_cases": 1532,
+    "compared_nkcz": 185,
+    "top_all": [
+      {
+        "case_id": "XJ-NKCZ-C-V1-P056-1",
+        "jaccard": 0.222,
+        "containment": 0.505,
+        "shared_trigrams": 50
+      },
+      {
+        "case_id": "XJ-WKSY-C-V2-P015-1",
+        "jaccard": 0.116,
+        "containment": 0.391,
+        "shared_trigrams": 25
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P146-1",
+        "jaccard": 0.063,
+        "containment": 0.167,
+        "shared_trigrams": 16
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P027-1",
+        "jaccard": 0.053,
+        "containment": 0.155,
+        "shared_trigrams": 13
+      },
+      {
+        "case_id": "XJ-NKZY-C-V1-P011-1",
+        "jaccard": 0.052,
+        "containment": 0.244,
+        "shared_trigrams": 11
+      }
+    ],
+    "top_nkcz": [
+      {
+        "case_id": "XJ-NKCZ-C-V1-P056-1",
+        "jaccard": 0.222,
+        "containment": 0.505,
+        "shared_trigrams": 50
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P146-1",
+        "jaccard": 0.063,
+        "containment": 0.167,
+        "shared_trigrams": 16
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P027-1",
+        "jaccard": 0.053,
+        "containment": 0.155,
+        "shared_trigrams": 13
+      }
+    ],
+    "compared_extension_records": 122,
+    "top_extension": [
+      {
+        "case_id": "XJ04-WYG26-L0645",
+        "jaccard": 0.218,
+        "containment": 0.522,
+        "shared_trigrams": 48
+      },
+      {
+        "case_id": "XJ04-WYG27-L0650",
+        "jaccard": 0.077,
+        "containment": 0.179,
+        "shared_trigrams": 21
+      },
+      {
+        "case_id": "XJ04-WYG28-L0627",
+        "jaccard": 0.05,
+        "containment": 0.196,
+        "shared_trigrams": 11
+      },
+      {
+        "case_id": "XJ04-WYG28-L0631",
+        "jaccard": 0.045,
+        "containment": 0.117,
+        "shared_trigrams": 12
+      },
+      {
+        "case_id": "XJ04-WYG27-L0161",
+        "jaccard": 0.044,
+        "containment": 0.085,
+        "shared_trigrams": 15
+      }
+    ],
+    "status": "candidate_only_no_event_merge",
+    "strong_screening_threshold": 0.3
+  },
+  {
+    "candidate_id": "XJ04-WYG28-L0346",
+    "core_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "compared_cases": 1532,
+    "compared_nkcz": 185,
+    "top_all": [
+      {
+        "case_id": "XJ-NKCZ-C-V1-P051-1",
+        "jaccard": 0.704,
+        "containment": 0.862,
+        "shared_trigrams": 50
+      },
+      {
+        "case_id": "XJ-NKZY-C-V2-P070-1",
+        "jaccard": 0.136,
+        "containment": 0.286,
+        "shared_trigrams": 12
+      },
+      {
+        "case_id": "XJ-NKZY-C-V2-P076-1",
+        "jaccard": 0.135,
+        "containment": 0.255,
+        "shared_trigrams": 13
+      },
+      {
+        "case_id": "XJ-WKSY-C-V3-P126-1",
+        "jaccard": 0.125,
+        "containment": 0.24,
+        "shared_trigrams": 12
+      },
+      {
+        "case_id": "XJ-NKZY-C-V2-P067-1",
+        "jaccard": 0.105,
+        "containment": 0.243,
+        "shared_trigrams": 9
+      }
+    ],
+    "top_nkcz": [
+      {
+        "case_id": "XJ-NKCZ-C-V1-P051-1",
+        "jaccard": 0.704,
+        "containment": 0.862,
+        "shared_trigrams": 50
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P103-1",
+        "jaccard": 0.1,
+        "containment": 0.192,
+        "shared_trigrams": 10
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P140-1",
+        "jaccard": 0.078,
+        "containment": 0.19,
+        "shared_trigrams": 11
+      }
+    ],
+    "compared_extension_records": 122,
+    "top_extension": [
+      {
+        "case_id": "XJ04-WYG26-L0267",
+        "jaccard": 0.704,
+        "containment": 0.862,
+        "shared_trigrams": 50
+      },
+      {
+        "case_id": "XJ04-WYG26-L0651",
+        "jaccard": 0.093,
+        "containment": 0.188,
+        "shared_trigrams": 9
+      },
+      {
+        "case_id": "XJ04-WYG28-L0026",
+        "jaccard": 0.078,
+        "containment": 0.155,
+        "shared_trigrams": 9
+      },
+      {
+        "case_id": "XJ04-WYG27-L0634",
+        "jaccard": 0.071,
+        "containment": 0.138,
+        "shared_trigrams": 8
+      },
+      {
+        "case_id": "XJ04-WYG26-L0262",
+        "jaccard": 0.07,
+        "containment": 0.155,
+        "shared_trigrams": 9
+      }
+    ],
+    "status": "candidate_only_no_event_merge",
+    "strong_screening_threshold": 0.3
+  },
+  {
+    "candidate_id": "XJ04-WYG28-L0431",
+    "core_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "compared_cases": 1532,
+    "compared_nkcz": 185,
+    "top_all": [
+      {
+        "case_id": "XJ-NKCZ-C-V1-P088-1",
+        "jaccard": 0.275,
+        "containment": 0.463,
+        "shared_trigrams": 25
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P141-1",
+        "jaccard": 0.1,
+        "containment": 0.235,
+        "shared_trigrams": 8
+      },
+      {
+        "case_id": "XJ-KCLY-C-H3-P023-1",
+        "jaccard": 0.075,
+        "containment": 0.188,
+        "shared_trigrams": 6
+      },
+      {
+        "case_id": "XJ-WKSY-C-V3-P155-1",
+        "jaccard": 0.071,
+        "containment": 0.167,
+        "shared_trigrams": 9
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P140-1",
+        "jaccard": 0.065,
+        "containment": 0.167,
+        "shared_trigrams": 9
+      }
+    ],
+    "top_nkcz": [
+      {
+        "case_id": "XJ-NKCZ-C-V1-P088-1",
+        "jaccard": 0.275,
+        "containment": 0.463,
+        "shared_trigrams": 25
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P141-1",
+        "jaccard": 0.1,
+        "containment": 0.235,
+        "shared_trigrams": 8
+      },
+      {
+        "case_id": "XJ-NKCZ-C-V1-P140-1",
+        "jaccard": 0.065,
+        "containment": 0.167,
+        "shared_trigrams": 9
+      }
+    ],
+    "compared_extension_records": 122,
+    "top_extension": [
+      {
+        "case_id": "XJ04-WYG27-L0757",
+        "jaccard": 0.208,
+        "containment": 0.455,
+        "shared_trigrams": 15
+      },
+      {
+        "case_id": "XJ04-WYG27-L1026",
+        "jaccard": 0.095,
+        "containment": 0.18,
+        "shared_trigrams": 9
+      },
+      {
+        "case_id": "XJ04-WYG28-L0558",
+        "jaccard": 0.078,
+        "containment": 0.163,
+        "shared_trigrams": 7
+      },
+      {
+        "case_id": "XJ04-WYG27-L0105",
+        "jaccard": 0.074,
+        "containment": 0.148,
+        "shared_trigrams": 8
+      },
+      {
+        "case_id": "XJ04-WYG27-L0130",
+        "jaccard": 0.072,
+        "containment": 0.14,
+        "shared_trigrams": 7
+      }
+    ],
+    "status": "candidate_only_no_event_merge",
+    "strong_screening_threshold": 0.3
+  }
+]
