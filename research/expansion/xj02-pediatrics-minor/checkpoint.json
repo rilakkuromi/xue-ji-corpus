@@ -1,5 +1,5 @@
 {
-  "batch": "xj02-01",
+  "batch": "xj02-02",
   "date": "2026-12-02",
   "branch": "research/xj02-pediatrics-minor",
   "base_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
@@ -15,7 +15,10 @@
     "scan_full": 0,
     "expert": 0,
     "simplified_final": 0,
-    "vernacular_final": 0
+    "vernacular_final": 0,
+    "additional_witness_register": 4,
+    "figure_textual_labels": 13,
+    "priority_required_electronic_leaves": 9
   },
   "remaining": [
     "image mapping and full-case reviews 44",
@@ -43,7 +46,16 @@
     "target_windows.json",
     "validation.json",
     "HANDOFF.md",
-    "checkpoint.json"
+    "checkpoint.json",
+    "batch02/witnesses.jsonl",
+    "batch02/priority_scan_queue.jsonl",
+    "batch02/figure_candidates.jsonl",
+    "batch02/figure_leaf_search.jsonl",
+    "batch02/electronic_variants.jsonl",
+    "batch02/validation.json",
+    "batch02/HANDOFF.md",
+    "batch02/fetch_kyoto.py"
   ],
-  "next": "CADAL06040559 target image mapping, then full-case reviews"
+  "next": "Obtain Kyoto IIIF ZIP using network-enabled runtime or original uploaded scan, validate SHA-256, identify canvas by text, read all 11 case spans and figure leaves. Do not count acquisition as verification.",
+  "previous_commit": "39d1c4340ceb827d5ebc58f4c65aca5401acd320"
 }

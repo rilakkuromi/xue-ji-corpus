@@ -1,0 +1,60 @@
+{
+  "batch": "xj02-02",
+  "date": "2026-12-02",
+  "parent": "39d1c4340ceb827d5ebc58f4c65aca5401acd320",
+  "upstream_main": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "execution": "remote source catalogue research + actual JS checks",
+  "blockers": [
+    {
+      "attempt": "container getent/curl",
+      "result": "DNS resolution failed for github.com and upload.wikimedia.org"
+    },
+    {
+      "attempt": "local renderer check",
+      "result": "ddjvu unavailable; pdftoppm available"
+    },
+    {
+      "attempt": "web open original CADAL DjVu",
+      "result": "not accessible"
+    },
+    {
+      "attempt": "web open guessed NCL Commons PDF",
+      "result": "not accessible; not treated as a valid source"
+    },
+    {
+      "attempt": "Kyoto manifest via web",
+      "result": "endpoint recognized as JSON, canvas contents not returned"
+    },
+    {
+      "attempt": "container download Kyoto manifest",
+      "result": "download failed"
+    },
+    {
+      "attempt": "Waseda Commons original PDF",
+      "result": "web access failed"
+    }
+  ],
+  "verified_sources": 4,
+  "priority_cases": 11,
+  "priority_required_electronic_leaves": [
+    "10a",
+    "10b",
+    "11a",
+    "11b",
+    "12a",
+    "20b",
+    "21a",
+    "21b",
+    "22a"
+  ],
+  "figure_labels": 13,
+  "figure_page_search_candidates": 7,
+  "all_case_refs_valid": true,
+  "all_pending": true,
+  "actual_image_bytes": 0,
+  "full_case_image_reviews": 0,
+  "actual_figure_reviews": 0,
+  "expert_reviews": 0,
+  "variant_notes": 4,
+  "global_checks": "not executed locally; existing CI must be inspected separately"
+}
