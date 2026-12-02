@@ -1,0 +1,5 @@
+# 归属和版本异常
+
+WYG29 编号篇题1、2、3、5，缺第四；53行另有新附二十四种蒸病论，不冒充第四。24b–26a需核书影。原著卷五第四篇见 https://zh.wikisource.org/zh-hant/婦人大全良方_(四庫全書本)/卷05 （风虚劳冷），HY1357目录 https://www.shidianguji.com/zh/book/HY1357/chapter/1koi7ti8uh1k6 搜索摘要另见血风劳气第四，未稳定定位正文；暂不能判为薛氏删节或转录漏录。曹赤电圈校本卷5及6页码线索 https://upload.wikimedia.org/wikipedia/commons/9/9c/NTL-9900015268_%E6%A0%A1%E8%A8%BB%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9_v.2.pdf#page=41 与#page=76，仅索引，不称图读。WYG30编号1–16连续。HY1357网页卷八与原书内题关系待核。
+
+2019论文 https://journal.kci.go.kr/jkmc/archive/articlePdf?artiId=ART002466542 PDF物理7/9页（印刷55/57）实际图读，作者署名柳姬我（纠正先前误字）。表1第1案明确早孀，佐证37岁孀妇，非古籍影像。该论文原著第1案即WYG27 L1142–1143，此前漏登记，追补为隔离记录；原著卷三 https://zh.wikisource.org/zh-hant/婦人大全良方/卷三 自称僕，校注本省略。第2案WYG28 L132–134许叔微治验已隔离。原著卷一 https://zh.wikisource.org/zh-hant/婦人大全良方_(四庫全書本)/卷01 的杨元鼎女方后故事有陈日华署名，非薛己亲诊。WYG30 L190–192师尼案与L732–734许学士自述单列，前者另有卫生宝鉴卷十八 https://www.shidianguji.com/zh/book/CADAL01023946/chapter/1l3ezoqke4xew 证据。未获取论文7案完整名册，不能给其余编号。WYG29 L496–509沈大方署名证言，赵氏患者，“先生”诊疗者待身份核定。WYG30 L465明指女科撮要，另存引用。非Kanripo材料仅链接与研究索引。

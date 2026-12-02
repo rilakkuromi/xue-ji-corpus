@@ -1,3 +1,3 @@
 # XJ04 交接
 
-当前批次02。固定上游 0b6208d000c0ef2823456a970f60b14782183dfa，分支 research/xj04-furen-liangfang，前次远端 7cf9985ecdc7d90b7b371c5b989b9c034c67d120 CI success。读取 checkpoint.json、BATCH01_REPORT.md、batch02/BATCH02_REPORT.md 及 batch02/source_addendum.md。累计3/23卷完成电子逐行初分，原文未逐字影校。薛氏编校层候选112，其他/归属/引用隔离11。不得合并或计入核心语料，所有 needs_review。运行原专项 validate_batch01.py 与 batch02/validate_batch02.py；本次JS内核检查通过但Python未运行，远端CI另查。下一批WYG29–30并核图、原著与2019研究。首批文件不改，checkpoint保留首批 source_sha256 供原校验。
+批次03，父提交d53451497ebfc9c85fd2b340cc8bab540e795b4d。累计5/23卷电子原文初分，166条编校层候选、16隔离记录。读checkpoint、batch03/BATCH03_REPORT.md、attribution_and_version_review.md，局部匹配全量重算见parallel_candidates_all_batches.jsonl。WYG29第四篇缺号，WYG27追补陈自明例一。运行三批validate脚本，CI另查。均needs_review，零整案影校及专家确认。下一批31–32。

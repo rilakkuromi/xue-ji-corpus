@@ -1,0 +1,51 @@
+{
+  "batch": "03",
+  "base_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "branch_parent": "d53451497ebfc9c85fd2b340cc8bab540e795b4d",
+  "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+  "volumes": [
+    {
+      "volume": 29,
+      "original_volume_candidate": 5,
+      "source_blob_sha": "23440bb348183b289df5d362ea52d3c521754a7c",
+      "source_sha256": "920e42d0691ae1e82992cc26835a60ed395e222e503ab87b7e2487a3c0a04cbe",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "lines": 529,
+      "leaf_sides": 58,
+      "numbered_chapters": 4,
+      "unnumbered_added_subsections": 1,
+      "missing_number": 4,
+      "records": 22,
+      "editorial_candidates": 20,
+      "isolated": 2
+    },
+    {
+      "volume": 30,
+      "original_volume_candidate": 6,
+      "source_blob_sha": "8e2e957bbc32d73e19d8ec98618703b07843e37f",
+      "source_sha256": "f1438041c568d48162e075f900eaea31da3108b78c5fb88f91296073578e91c5",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "lines": 871,
+      "leaf_sides": 96,
+      "numbered_chapters": 16,
+      "unnumbered_added_subsections": 0,
+      "missing_number": null,
+      "records": 36,
+      "editorial_candidates": 34,
+      "isolated": 2
+    }
+  ],
+  "records": 59,
+  "records_in_new_volumes": 58,
+  "retrospective_records": 1,
+  "editorial_candidates": 54,
+  "isolated_records": 5,
+  "all_records": 182,
+  "core_pair_evaluations": 278824,
+  "extension_directed_pairs": 32942,
+  "local_only_review_rows": 3,
+  "local_method": "40 normalized Han characters, stride20, anchored final window; preliminary window containment against every target whole set, exact window Jaccard for top12 preliminary plus top12 whole containment; threshold local>=0.5 and shared>=12, whole top<0.3; normalized offsets not source offsets; candidates only",
+  "validation": "JS SHA256 known vector, complete character coverage, candidate exact spans and IDs, roster checks passed; Python not executed",
+  "full_scan_reviews": 0,
+  "expert_reviews": 0
+}
