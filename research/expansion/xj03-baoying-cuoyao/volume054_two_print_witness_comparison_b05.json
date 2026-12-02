@@ -1,0 +1,521 @@
+{
+  "date": "2026-12-03",
+  "method": "Visually compare every candidate span with actual Taiwan 06016 PDF p28–31,36 and China 05335-1 PDF p32–35,40. Base-aligned normalized comparison text, not a diplomatic independent transcription. Graphic variants may remain unresolved. No complete character-level certainty or expert signoff claimed. Physical pages 1-based. No assertion of original leaf numbers.",
+  "base_commit": "d5e7745f77f8fa92570e5036f86e2d76be408eb5",
+  "source_sha256": {
+    "TW06016-1": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+    "TW06248-0002": "e0cb06c5611088e404db635861dd30faeca79f3c24ce8274733e185d53703b54",
+    "CN05335-1": "591c3f0e8af6cf6c21a4bc81a7ad77877654f450aeb8cbebf6cf776349eb09aa",
+    "CN05335-11": "ed041cfc8e86af25b7b94641392ff3ec50e57b7de06e02961326dfb3b5c5feed",
+    "CADAL06040582": "2cf3f03ac514314a99ffc06584f97553ffd644a1ce6289117047223cecfa6c07",
+    "CADAL06040584": "0a65376df2bd9b6d3a152bb4c6adee25ee24b362b32483f16b7f017ee1fd08a9",
+    "CADAL06040586": "e3e72fcee7724190051c2fcaae8f7b4d3bb49d4df220d2523041b97de1b3d768"
+  },
+  "normalization_rules": [
+    [
+      "㵼",
+      "瀉"
+    ],
+    [
+      "胷",
+      "胸"
+    ],
+    [
+      "虚",
+      "虛"
+    ],
+    [
+      "黄",
+      "黃"
+    ],
+    [
+      "廹",
+      "迫"
+    ],
+    [
+      "鈎",
+      "鉤"
+    ],
+    [
+      "榖",
+      "穀"
+    ],
+    [
+      "嵗",
+      "歲"
+    ],
+    [
+      "术",
+      "术"
+    ],
+    [
+      "黙",
+      "默"
+    ],
+    [
+      "𠻳",
+      "嗽"
+    ],
+    [
+      "渇",
+      "渴"
+    ],
+    [
+      "闗",
+      "關"
+    ],
+    [
+      "藴",
+      "蘊"
+    ],
+    [
+      "薑",
+      "薑"
+    ],
+    [
+      "脉",
+      "脈"
+    ]
+  ],
+  "rows": [
+    {
+      "candidate_id": "XJ03-WYG054-C001",
+      "base_original": "一小兒發熱吐㵼腹脹不乳其紋如流珠此脾胃氣傷先用香砂助胃膏後用六君子湯全愈",
+      "tw06016": {
+        "physical_pages": [
+          28,
+          28
+        ],
+        "comparison_text": "一小兒發熱吐瀉腹脹不乳其紋如流珠此脾胃氣傷先用香砂助胃膏後用六君子湯全愈",
+        "legibility": "readable"
+      },
+      "cn05335": {
+        "physical_pages": [
+          32,
+          32
+        ],
+        "comparison_text": "一小兒發熱吐瀉腹脹不乳其紋如流珠此脾胃氣傷先用香砂助胃膏後用六君子湯全愈",
+        "legibility": "readable_for_first_pass"
+      },
+      "findings": [
+        {
+          "type": "parallel_transcription_difference",
+          "base": "全愈",
+          "tw": "全愈",
+          "cn": "全愈",
+          "waseda_derived": "痊愈",
+          "caution": "Waseda image not reviewed."
+        }
+      ],
+      "status": "first_pass_two_print_witness_comparison_pending_independent_diplomatic_review",
+      "retrieval_status": "needs_review",
+      "attribution_status": "unconfirmed",
+      "expert_status": "not_started"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C002",
+      "base_original": "一小兒寒熱作嘔飲食不入按其腹乃哭脉紋如長珠此飲食停滯也用大安丸吐瀉宿滯遂安但唇目抽動大便稀黄此病邪去而虚熱所廹也用六君子湯加鈎藤而愈",
+      "tw06016": {
+        "physical_pages": [
+          28,
+          28
+        ],
+        "comparison_text": "一小兒寒熱作嘔飲食不入按其腹乃哭脈紋如長珠此飲食停滯也用大安丸吐瀉宿滯遂安但唇目抽動大便稀黃此病邪去而虛熱所迫也用六君子湯加鉤藤鉤而愈",
+        "legibility": "readable"
+      },
+      "cn05335": {
+        "physical_pages": [
+          32,
+          32
+        ],
+        "comparison_text": "一小兒寒熱作嘔飲食不入按其腹乃哭脈紋如長珠此飲食停滯也用大安丸吐瀉宿滯遂安但唇目抽動大便稀黃此病邪去而虛熱所迫也用六君子湯加鉤藤鉤而愈",
+        "legibility": "readable_for_first_pass"
+      },
+      "findings": [
+        {
+          "type": "pharmacological_name_variant",
+          "base": "鈎藤",
+          "tw": "鉤藤鉤",
+          "cn": "鉤藤鉤",
+          "evidence": "TW p28 right last column and left first column; CN p32 same columns",
+          "caution": "鉤/釣/鈎 graphic form unresolved; normalized 鉤 for search only"
+        }
+      ],
+      "status": "first_pass_two_print_witness_comparison_pending_independent_diplomatic_review",
+      "retrieval_status": "needs_review",
+      "attribution_status": "unconfirmed",
+      "expert_status": "not_started"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C003",
+      "base_original": "一小兒胷腹膨脹發熱頓悶脉紋如環珠以手按腹即哭此屬脾胃虚而飲食停滯也先用保和丸一服前症如失更加煩渴按其腹而不哭此宿食去而脾胃復傷也用五味異功散加柴胡治之頓瘳",
+      "tw06016": {
+        "physical_pages": [
+          28,
+          28
+        ],
+        "comparison_text": "一小兒胸腹膨脹發熱頓悶脈紋如環珠以手按腹即哭此屬脾胃虛而飲食停滯也先用保和丸一服前症如失更加煩渴按其腹而不哭此宿食去而脾胃復傷也用五味異功散加柴胡治之頓瘳",
+        "legibility": "readable"
+      },
+      "cn05335": {
+        "physical_pages": [
+          32,
+          32
+        ],
+        "comparison_text": "一小兒胸腹膨脹發熱頓悶脈紋如環珠以手按腹即哭此屬脾胃虛而飲食停滯也先用保和丸一服前症如失更加煩渴按其腹而不哭此宿食去而脾胃復傷也用五味異功散加柴胡治之頓瘳",
+        "legibility": "readable_for_first_pass"
+      },
+      "findings": [],
+      "status": "first_pass_two_print_witness_comparison_pending_independent_diplomatic_review",
+      "retrieval_status": "needs_review",
+      "attribution_status": "unconfirmed",
+      "expert_status": "not_started"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C004",
+      "base_original": "一小兒不時乾嘔乳食不進肚腹膨脹脉形如來蛇此脾胃虚而成疳也用四味肥兒丸治疳佐以四君加蕪荑健中而痊後傷飲食吐瀉完榖形氣甚困四肢微搐視其紋如去蛇余曰且勿用藥次日吐止但搐而瀉青黄此脾土虚而肝木勝也用六君子加鈎藤鈎而瘥",
+      "tw06016": {
+        "physical_pages": [
+          28,
+          29
+        ],
+        "comparison_text": "一小兒不時乾嘔乳食不進肚腹膨脹脈形如來蛇此脾胃虛而成疳也用四味肥兒丸治疳佐以四君加蕪荑健中而痊後傷飲食吐瀉完穀形氣甚困四肢微搐視其紋如去蛇余曰且勿用藥次日吐止但搐而瀉青黃此脾土虛而肝木勝也用六君子加鉤藤鉤而瘥",
+        "legibility": "readable"
+      },
+      "cn05335": {
+        "physical_pages": [
+          32,
+          33
+        ],
+        "comparison_text": "一小兒不時乾嘔乳食不進肚腹膨脹脈形如來蛇此脾胃虛而成疳也用四味肥兒丸治疳佐以四君加蕪荑健中而痊後傷飲食吐瀉完穀形氣甚困四肢微搐視其紋如去蛇余曰且勿用藥次日吐止但搐而瀉青黃此脾土虛而肝木勝也用六君子加鉤藤鉤而瘥",
+        "legibility": "readable_for_first_pass"
+      },
+      "findings": [
+        {
+          "type": "narrator_marker",
+          "note": "First-person 余 visible in both print witnesses; individual treating-physician identity not confirmed."
+        }
+      ],
+      "status": "first_pass_two_print_witness_comparison_pending_independent_diplomatic_review",
+      "retrieval_status": "needs_review",
+      "attribution_status": "unconfirmed",
+      "expert_status": "not_started"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C005",
+      "base_original": "一小兒未及周嵗氣短喘急乳食少進時或吐乳視其形如去蛇乃脾傷而食積先用六君子加山查枳實漸愈後乳食復傷吐瀉作渴先與胃苓膏繼與白术散而愈",
+      "tw06016": {
+        "physical_pages": [
+          29,
+          29
+        ],
+        "comparison_text": "一小兒未及周歲氣短喘急乳食少進時或吐乳視其形如去蛇乃脾傷而食積先用六君子加山查枳實漸愈後乳食復傷吐瀉作渴先與胃苓膏繼與白术散而愈",
+        "legibility": "readable"
+      },
+      "cn05335": {
+        "physical_pages": [
+          33,
+          33
+        ],
+        "comparison_text": "一小兒未及周歲氣短喘急乳食少進時或吐乳視其形如去蛇乃脾傷而食積先用六君子加山查枳實漸愈後乳食復傷吐瀉作渴先與胃苓膏繼與白术散而愈",
+        "legibility": "readable_for_first_pass"
+      },
+      "findings": [
+        {
+          "type": "parallel_transcription_difference",
+          "base": "山查",
+          "tw": "山查",
+          "cn": "山查",
+          "waseda_derived": "山楂",
+          "caution": "Waseda image not reviewed."
+        }
+      ],
+      "status": "first_pass_two_print_witness_comparison_pending_independent_diplomatic_review",
+      "retrieval_status": "needs_review",
+      "attribution_status": "unconfirmed",
+      "expert_status": "not_started"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C006",
+      "base_original": "一小兒睡卧驚悸發熱痰盛脉形如弓之向外此因驚木旺傷脾而食不消也先以天麻防風丸祛風定驚後用五味異功散壯脾止搐全瘥",
+      "tw06016": {
+        "physical_pages": [
+          29,
+          29
+        ],
+        "comparison_text": "一小兒睡卧驚悸發熱痰盛脈形如弓之向外此因驚木旺傷脾而食不消也先以天麻防風丸祛風定驚後用五味異功散壯脾止搐全瘥",
+        "legibility": "readable"
+      },
+      "cn05335": {
+        "physical_pages": [
+          33,
+          33
+        ],
+        "comparison_text": "一小兒睡卧驚悸發熱痰盛脈形如弓之向外此因驚木旺傷脾而食不消也先以天麻防風丸祛風定驚後用五味異功散壯脾止搐全瘥",
+        "legibility": "readable_for_first_pass"
+      },
+      "findings": [],
+      "status": "first_pass_two_print_witness_comparison_pending_independent_diplomatic_review",
+      "retrieval_status": "needs_review",
+      "attribution_status": "unconfirmed",
+      "expert_status": "not_started"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C007",
+      "base_original": "一小兒沉黙昏倦肢冷驚悸其紋如弓之向裏此屬胃氣虚而外感寒邪也先用惺惺散以解外邪調胃氣諸症頓愈但手足逆冷又用六君子湯調補元氣而安",
+      "tw06016": {
+        "physical_pages": [
+          29,
+          30
+        ],
+        "comparison_text": "一小兒沉默昏倦肢冷驚悸其紋如弓之向裏此屬胃氣虛而外感寒邪也先用惺惺散以解外邪調胃氣諸症頓愈但手足逆冷又用六君子湯調補元氣而安",
+        "legibility": "readable"
+      },
+      "cn05335": {
+        "physical_pages": [
+          33,
+          34
+        ],
+        "comparison_text": "一小兒沉默昏倦肢冷驚悸其紋如弓之向裏此屬胃氣虛而外感寒邪也先用惺惺散以解外邪調胃氣諸症頓愈但手足逆冷又用六君子湯調補元氣而安",
+        "legibility": "readable_for_first_pass"
+      },
+      "findings": [],
+      "status": "first_pass_two_print_witness_comparison_pending_independent_diplomatic_review",
+      "retrieval_status": "needs_review",
+      "attribution_status": "unconfirmed",
+      "expert_status": "not_started"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C008",
+      "base_original": "一小兒患咳𠻳服牛黄清心丸加喘促腹脹余視其右臉色赤紋指如鎗屬脾氣復傷用六君子湯頓安",
+      "tw06016": {
+        "physical_pages": [
+          30,
+          30
+        ],
+        "comparison_text": "一小兒患咳嗽服牛黃清心丸加喘促腹脹余視其右臉色赤紋指如鎗屬脾氣復傷用六君子湯頓安",
+        "legibility": "readable"
+      },
+      "cn05335": {
+        "physical_pages": [
+          34,
+          34
+        ],
+        "comparison_text": "一小兒患咳嗽服牛黃清心丸加喘促腹脹余視其右臉色赤紋指如鎗屬脾氣復傷用六君子湯頓安",
+        "legibility": "readable_for_first_pass"
+      },
+      "findings": [
+        {
+          "type": "narrator_marker",
+          "note": "First-person 余 visible in both print witnesses; individual treating-physician identity not confirmed."
+        }
+      ],
+      "status": "first_pass_two_print_witness_comparison_pending_independent_diplomatic_review",
+      "retrieval_status": "needs_review",
+      "attribution_status": "unconfirmed",
+      "expert_status": "not_started"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C009",
+      "base_original": "一小兒沉困發熱驚搐不乳視其脉紋如亂魚骨此風熱急驚之症也先用抱龍丸少許祛風化痰後用六君子湯加柴胡壯脾平肝而愈",
+      "tw06016": {
+        "physical_pages": [
+          30,
+          30
+        ],
+        "comparison_text": "一小兒沉困發熱驚搐不乳視其脈紋如亂魚骨此風熱急驚之症也先用抱龍丸少許祛風化痰後用六君子湯加柴胡壯脾平肝而愈",
+        "legibility": "readable"
+      },
+      "cn05335": {
+        "physical_pages": [
+          34,
+          34
+        ],
+        "comparison_text": "一小兒沉困發熱驚搐不乳視其脈紋如亂魚骨此風熱急驚之症也先用抱龍丸少許祛風化痰後用六君子湯加柴胡壯脾平肝而愈",
+        "legibility": "readable_for_first_pass"
+      },
+      "findings": [],
+      "status": "first_pass_two_print_witness_comparison_pending_independent_diplomatic_review",
+      "retrieval_status": "needs_review",
+      "attribution_status": "unconfirmed",
+      "expert_status": "not_started"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C010",
+      "base_original": "一小兒咳𠻳發熱右臉赤色作渇煩悶倦怠少食肚腹作脹脉紋如針此風邪傷肺而飲食傷脾也先用六君子湯加桔梗杏仁柴胡一劑諸症少愈後去杏仁柴胡再劑而安",
+      "tw06016": {
+        "physical_pages": [
+          30,
+          30
+        ],
+        "comparison_text": "一小兒咳嗽發熱右臉赤色作渴煩悶倦怠少食肚腹作脹脈紋如針此風邪傷肺而飲食傷脾也先用六君子湯加桔梗杏仁柴胡一劑諸症少愈後去杏仁柴胡再劑而安",
+        "legibility": "readable"
+      },
+      "cn05335": {
+        "physical_pages": [
+          34,
+          34
+        ],
+        "comparison_text": "一小兒咳嗽發熱右臉赤色作渴煩悶倦怠少食肚腹作脹脈紋如針此風邪傷肺而飲食傷脾也先用六君子湯加桔梗杏仁柴胡一劑諸症少愈後去杏仁柴胡再劑而安",
+        "legibility": "readable_for_first_pass"
+      },
+      "findings": [],
+      "status": "first_pass_two_print_witness_comparison_pending_independent_diplomatic_review",
+      "retrieval_status": "needs_review",
+      "attribution_status": "unconfirmed",
+      "expert_status": "not_started"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C011",
+      "base_original": "一小兒發熱夜啼乳食不進昏迷抽搐痰盛口噤脉紋如水字此脾肺氣虚風木所乗痰食積於胷腹也先用大安丸後用六君子加鈎藤鈎而愈",
+      "tw06016": {
+        "physical_pages": [
+          30,
+          31
+        ],
+        "comparison_text": "一小兒發熱夜啼乳食不進昏迷抽搐痰盛口〔噤?〕脈紋如水字此脾肺氣虛風木所乗痰食積於胸腹也先用大安丸後用六君子加鉤藤鉤而愈",
+        "legibility": "one_uncertain_character"
+      },
+      "cn05335": {
+        "physical_pages": [
+          34,
+          35
+        ],
+        "comparison_text": "一小兒發熱夜啼乳食不進昏迷抽搐痰盛口噤脈紋如水字此脾肺氣虛風木所乗痰食積於胸腹也先用大安丸後用六君子加鉤藤鉤而愈",
+        "legibility": "readable_for_first_pass"
+      },
+      "findings": [
+        {
+          "type": "legibility",
+          "base": "口噤",
+          "tw": "口〔噤?〕",
+          "cn": "口噤",
+          "evidence": "TW p30 left second column faded; CN p34 left second column clear"
+        }
+      ],
+      "status": "first_pass_two_print_witness_comparison_pending_independent_diplomatic_review",
+      "retrieval_status": "needs_review",
+      "attribution_status": "unconfirmed",
+      "expert_status": "not_started"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C012",
+      "base_original": "一小兒發熱右臉赤咳𠻳痰盛其脉紋透闗射指余以為風邪藴結於肺而痰作也用二陳加桑皮杏仁桔梗治之自用發散降火之劑風痰不退發熱益甚余曰此脾肺氣虚治失其宜遂用五味異功散加炒桔梗漸愈又用六君子湯而痊",
+      "tw06016": {
+        "physical_pages": [
+          31,
+          31
+        ],
+        "comparison_text": "一小兒發熱右臉赤咳嗽痰盛其脈紋透關射指余以為風邪蘊結於肺而痰作也用二陳加桑皮杏仁桔梗治之自用發散降火之劑風痰不退發熱益甚余曰此脾肺氣虛治失其宜遂用五味異功散加桔梗漸愈又用六君子湯而痊",
+        "legibility": "readable"
+      },
+      "cn05335": {
+        "physical_pages": [
+          35,
+          35
+        ],
+        "comparison_text": "一小兒發熱右臉赤咳嗽痰盛其脈紋透關射指余以為風邪蘊結於肺而痰作也用二陳加桑皮杏仁桔梗治之自用發散降火之劑風痰不退發熱益甚余曰此脾肺氣虛治失其宜遂用五味異功散加炒桔梗漸愈又用六君子湯而痊",
+        "legibility": "readable_for_first_pass"
+      },
+      "findings": [
+        {
+          "type": "processing_variant",
+          "base": "加炒桔梗",
+          "tw": "加桔梗",
+          "cn": "加炒桔梗",
+          "evidence": "TW p31 right columns 6–7: 散加/桔梗; CN p35 right columns 6–7: 散加炒/桔梗",
+          "caution": "No inference on treatment efficacy; preserve separate edition text."
+        },
+        {
+          "type": "narrator_marker",
+          "note": "First-person 余 visible in both print witnesses; individual treating-physician identity not confirmed."
+        }
+      ],
+      "status": "first_pass_two_print_witness_comparison_pending_independent_diplomatic_review",
+      "retrieval_status": "needs_review",
+      "attribution_status": "unconfirmed",
+      "expert_status": "not_started"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C013",
+      "base_original": "一小兒停食發熱服芩連三稜厚朴等劑飲食日少胷腹膨脹其紋透至指甲用補中益氣湯加木香鈎藤鈎温補脾氣平制肝木數劑漸效又用六君子湯加炮薑治之而安",
+      "tw06016": {
+        "physical_pages": [
+          31,
+          31
+        ],
+        "comparison_text": null,
+        "legibility": "partial_damage",
+        "visible_segments": [
+          "一小兒停食發熱服芩連三稜厚朴等劑",
+          "飲食日少胸腹膨脹",
+          "透至指甲",
+          "鉤藤鉤溫補脾氣平制",
+          "六君子湯加炮薑治"
+        ],
+        "note": "Separated fragments only; no continuous reconstruction."
+      },
+      "cn05335": {
+        "physical_pages": [
+          35,
+          35
+        ],
+        "comparison_text": "一小兒停食發熱服芩連三稜厚朴等劑飲食日少胸腹膨脹其紋透至指甲用補中益氣湯加木香鉤藤鉤温補脾氣平制肝木數劑漸效又用六君子湯加炮薑治之而安",
+        "legibility": "readable_for_first_pass"
+      },
+      "findings": [
+        {
+          "type": "damaged_witness",
+          "base": "案文完整",
+          "tw": "右半葉起句完整；左半葉大面积缺损",
+          "cn": "案文完整，之而安止，後接其間泛用",
+          "evidence": "TW p31 left half; CN p35 right last column through left fourth column",
+          "caution": "Do not fill a damaged witness from another without explicit attribution."
+        }
+      ],
+      "status": "first_pass_two_print_witness_comparison_pending_independent_diplomatic_review",
+      "retrieval_status": "needs_review",
+      "attribution_status": "unconfirmed",
+      "expert_status": "not_started"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C014",
+      "base_original": "余嘗見一小兒至一變發熱有痰投抱龍丸一粒卒至不救",
+      "tw06016": {
+        "physical_pages": [
+          36,
+          36
+        ],
+        "comparison_text": "余嘗見一小兒至一變發熱有痰投抱龍丸一粒卒至不救",
+        "legibility": "readable"
+      },
+      "cn05335": {
+        "physical_pages": [
+          40,
+          40
+        ],
+        "comparison_text": "余嘗見一小兒至一變發熱有痰投抱龍丸一粒卒至不救",
+        "legibility": "readable_for_first_pass"
+      },
+      "findings": [
+        {
+          "type": "embedded_observation",
+          "note": "余嘗見…卒至不救, before 觀此; actual dispenser unknown in both."
+        }
+      ],
+      "status": "first_pass_two_print_witness_comparison_pending_independent_diplomatic_review",
+      "retrieval_status": "needs_review",
+      "attribution_status": "unconfirmed",
+      "expert_status": "not_started"
+    }
+  ],
+  "counts": {
+    "candidates": 14,
+    "tw_locations": 14,
+    "cn_locations": 14,
+    "tw_damage": 1,
+    "tw_uncertain_character": 1,
+    "cn_readable_first_pass": 14,
+    "expert_approved": 0
+  }
+}

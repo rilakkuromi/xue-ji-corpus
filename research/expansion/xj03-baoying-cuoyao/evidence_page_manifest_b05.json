@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-03",
+  "archive_name": "XJ03_evidence_pages_20261203.zip",
+  "archive_bytes": 3491629,
+  "archive_sha256": "91d869262e6e1365be1e27dfdb8f38b41c00cec855f9e24b910f7948bfa36c34",
+  "archive_status": "created and verified in chat runtime; not yet uploaded to GitHub",
+  "source_sha256": {
+    "TW06016-1": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+    "TW06248-0002": "e0cb06c5611088e404db635861dd30faeca79f3c24ce8274733e185d53703b54",
+    "CN05335-1": "591c3f0e8af6cf6c21a4bc81a7ad77877654f450aeb8cbebf6cf776349eb09aa",
+    "CN05335-11": "ed041cfc8e86af25b7b94641392ff3ec50e57b7de06e02961326dfb3b5c5feed",
+    "CADAL06040582": "2cf3f03ac514314a99ffc06584f97553ffd644a1ce6289117047223cecfa6c07",
+    "CADAL06040584": "0a65376df2bd9b6d3a152bb4c6adee25ee24b362b32483f16b7f017ee1fd08a9",
+    "CADAL06040586": "e3e72fcee7724190051c2fcaae8f7b4d3bb49d4df220d2523041b97de1b3d768"
+  },
+  "rows": [
+    {
+      "witness": "TW06016-1",
+      "physical_page": 3,
+      "filename": "TW06016-1-0003.jpg",
+      "sha256": "816b02caafcb8c3a2833a92615b6c2b81747c34552f81b9d443db8924e8c5dc6"
+    },
+    {
+      "witness": "TW06016-1",
+      "physical_page": 8,
+      "filename": "TW06016-1-0008.jpg",
+      "sha256": "a0d14413905da24a126612dc6d558641f154aec7df22e7e4729c25a682f0e912"
+    },
+    {
+      "witness": "TW06016-1",
+      "physical_page": 28,
+      "filename": "TW06016-1-0028.jpg",
+      "sha256": "222a351d91d175878002b3eafc5e6c2d33f2ef08313077617dbdee1d13be74bf"
+    },
+    {
+      "witness": "TW06016-1",
+      "physical_page": 29,
+      "filename": "TW06016-1-0029.jpg",
+      "sha256": "42da7fbd3c5aaa6a0ca76087f204f5ef180972e9917c11017dddd3471a55abcf"
+    },
+    {
+      "witness": "TW06016-1",
+      "physical_page": 30,
+      "filename": "TW06016-1-0030.jpg",
+      "sha256": "a1fb6e4fc18c815f97e543450977549e74ccbc3e2c20e92c350da436124e708a"
+    },
+    {
+      "witness": "TW06016-1",
+      "physical_page": 31,
+      "filename": "TW06016-1-0031.jpg",
+      "sha256": "6bdfcde17556c2e3812048f32a2abbfd444f1ba346afeac564af51adf6282248"
+    },
+    {
+      "witness": "TW06016-1",
+      "physical_page": 36,
+      "filename": "TW06016-1-0036.jpg",
+      "sha256": "6fbde9833d7ed7b18868278f500115d82260d132c7e35797ee5066237609ab2f"
+    },
+    {
+      "witness": "CN05335-1",
+      "physical_page": 12,
+      "filename": "CN05335-1-12.jpg",
+      "sha256": "9de6cb5f4259c9f978356a296d827690dc6387fad6a022fd8bc1352f9c074f0a"
+    },
+    {
+      "witness": "CN05335-1",
+      "physical_page": 32,
+      "filename": "CN05335-1-32.jpg",
+      "sha256": "8de0a431d92986cee870f6c5b8d35e9dc803b80c4b7c438b2b3a7ea3725d5ae2"
+    },
+    {
+      "witness": "CN05335-1",
+      "physical_page": 33,
+      "filename": "CN05335-1-33.jpg",
+      "sha256": "375aac67695eb3c4c37f8af7ea75faa4e923257a52c1711c0b2a046e82ab27a3"
+    },
+    {
+      "witness": "CN05335-1",
+      "physical_page": 34,
+      "filename": "CN05335-1-34.jpg",
+      "sha256": "c7ff4c7564a9e9d7f3c74d6648d7a79fa6199abc495dad9b0b05783c678b00b5"
+    },
+    {
+      "witness": "CN05335-1",
+      "physical_page": 35,
+      "filename": "CN05335-1-35.jpg",
+      "sha256": "f5c0e3218868749cab9098762b88415521064db069b1a7bd750f360e7bd2d18a"
+    },
+    {
+      "witness": "CN05335-1",
+      "physical_page": 40,
+      "filename": "CN05335-1-40.jpg",
+      "sha256": "7a243408ad033b0fd95abff24b36b3333af447840679303d14825a72e0bb9a1b"
+    },
+    {
+      "witness": "CN05335-11",
+      "physical_page": 3,
+      "filename": "CN05335-11-03.jpg",
+      "sha256": "5092fbafc71dfcda2c4c21b888559c627c835a37af9533c5bc2ff5cb6e6f4a7b"
+    }
+  ],
+  "note": "Unaltered local JPEG renders; watermarks retained. Renderer versions may produce different image hashes; preserve these exact local files where possible. Original PDF hashes are independent."
+}

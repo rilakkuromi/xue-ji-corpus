@@ -71,7 +71,7 @@
     "commons_files_located": 34,
     "priority_downloads_requested": 7,
     "download_verified": 7,
-    "physical_pages_reviewed": 10,
+    "physical_pages_reviewed": 14,
     "parallel_cases_located": 13,
     "download_run": 46920371031,
     "run_status": "7/7 verified, two persisted in GitHub Release, five artifact only",
@@ -91,7 +91,7 @@
     "retry_receipt": "scan_acquisition_receipt_retry_b02.json",
     "local_originals_reverified": 7,
     "pdf_originals_opened": 4,
-    "visual_evidence_pages": 10,
+    "visual_evidence_pages": 14,
     "case_spans_located": 14,
     "case_spans_located_in_tw06016": 14,
     "case_spans_complete_in_tw06016": 13,
@@ -100,6 +100,12 @@
     "full_diplomatic_collation": 0,
     "visual_evidence": "scan_visual_evidence_b04.json",
     "latest_preserve_workflow_commit": "d0c9a5e2927e0121949bad47ddd544680755dcb9",
-    "latest_preserve_workflow_observed": "no run returned by head SHA or branch listing; no new download counted"
+    "latest_preserve_workflow_observed": "d0c9a5e no returned run; five original files still locally verified and retry artifact only",
+    "tw_candidate_locations": 14,
+    "cn_candidate_locations": 14,
+    "first_pass_two_print_witness_comparison": 14,
+    "comparison_file": "volume054_two_print_witness_comparison_b05.json",
+    "page_archive_manifest": "evidence_page_manifest_b05.json",
+    "page_archive_status": "verified local ZIP, GitHub binary publication pending"
   }
 }
