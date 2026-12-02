@@ -1,0 +1,37 @@
+{
+  "batch": "01",
+  "date": "2026-12-02",
+  "branch": "research/xj06-ophthalmology-diagnostics",
+  "base_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "kanripo_commit": "051f31b57f1d75235813ede19ab715293d124598",
+  "stats": {
+    "volumes_electronic_indexed": 3,
+    "volumes_target": 3,
+    "blocks": 533,
+    "by_volume": {
+      "7": 36,
+      "8": 171,
+      "9": 326
+    },
+    "kanripo_folio_markers": 216,
+    "notes": 34,
+    "case_like_candidates": 11,
+    "xue_ji_personal_cases_confirmed": 0,
+    "whole_case_scan_verified": 0,
+    "expert_reviewed": 0
+  },
+  "completed": [
+    "electronic boundary",
+    "line and folio indexing",
+    "explicit marker notes",
+    "prior case-like exclusions"
+  ],
+  "pending": [
+    "independent scan retrieval and page alignment",
+    "full manual attribution including implicit annotations",
+    "cross-book repeats",
+    "SHJL vol49"
+  ],
+  "validation": "in_memory_spans_and_ids_pass; repository CI not yet verified",
+  "commit_note": "checkpoint is stored in resulting commit; self SHA cannot be embedded"
+}
