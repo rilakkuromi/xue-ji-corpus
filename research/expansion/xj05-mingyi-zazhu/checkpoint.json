@@ -21,7 +21,7 @@
   "scan_verified": 0,
   "expert_verified": 0,
   "validation": "JS exact span and coverage checks passed both pre-commit and remote read-back, original source blob identical; full existing Python suite not executed; core unchanged",
-  "next": "卷21完整电子文本逐段候选提取；卷20优先查5a–7b、51b–54b及全部病例；跨书匹配核心案号；补简体及译解。",
+  "next": "卷21整卷候选名册；优先核NCL 06248 明醫雜著分册和早稻田一卷本；卷20五条独立审计问题见 v01_independent_audit.json。",
   "cross_book_screen": {
     "core_cases": 1532,
     "candidates": 52,
@@ -30,5 +30,15 @@
     "manual_targeted": 4,
     "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
     "status": "machine_screen_complete; selected leads model text compared; no confirmed merges"
+  },
+  "latest_batch": "2026-12-02-v01-independent-audit",
+  "reviewed_commit": "714861620bba8928fa3d1698023c2b3091250812",
+  "independent_audit": {
+    "file": "v01_independent_audit.json",
+    "errors": 0,
+    "findings": 5,
+    "witness_leads": 5,
+    "scan_verified": 0,
+    "expert_verified": 0
   }
 }

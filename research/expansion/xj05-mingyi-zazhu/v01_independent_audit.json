@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-02",
+  "reviewed_head": "714861620bba8928fa3d1698023c2b3091250812",
+  "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "validation": {
+    "source_blob": "9f28d5690cd69452a7d41abe90f213d6fe0fe42f",
+    "source_pinned_ref": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+    "remote_source_text_exact_match": true,
+    "source_lines": 944,
+    "codepoints": 19077,
+    "candidate_spans_checked": 52,
+    "layer_segments_checked": 419,
+    "coverage_end": 19077,
+    "errors": 0,
+    "method": "Independent remote read-back Unicode codepoint span checks against raw physical lines, case spans and quotes, continuous layer coverage. Not scan or expert review.",
+    "core_validation": "Not executed: container git ls-remote DNS failed. Upstream comparison confirmed all 14 previous changed files confined to XJ-05."
+  },
+  "findings": [
+    {
+      "id": "MYZ-001",
+      "case_id": "XJ05-MYZ-V01-C002",
+      "wyg_lines": [
+        83,
+        86
+      ],
+      "wyg_leaf": "5a",
+      "parallel_url": "https://jicheng.tw/tcm/book/%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97/index.html",
+      "parallel_locator": "医论，网页47–87行",
+      "finding": "中医笈成同样在升降微处中断，随后出现成组方剂及吾妻叙事。不能仅凭电子见证归因于Kanripo；转录谱系待核。内科摘要平行案更完整，不是本书直接补写依据。",
+      "action": "保留截断与未知结局，核早刊、承应本及四库书影。",
+      "status": "needs_scan"
+    },
+    {
+      "id": "MYZ-002",
+      "case_id": "XJ05-MYZ-V01-C045",
+      "wyg_lines": [
+        917,
+        970
+      ],
+      "wyg_leaf": "51b–54b",
+      "parallel_url": "https://jicheng.tw/tcm/book/%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97/index.html",
+      "parallel_locator": "化痰丸论，网页338–356行",
+      "finding": "中医笈成化痰丸论首段后有完整方论及处方，继以男子、武职、陆中舍、蔡一叙事；四库电子稿在吐咯处突入他方及瘟黄论，在普济老幼句内接男子案。段落异序或脱漏候选；非确证底本错误。",
+      "action": "分别保留两种文本，核书影，不补字。",
+      "status": "needs_scan"
+    },
+    {
+      "id": "MYZ-004",
+      "case_id": "XJ05-MYZ-V01-C045",
+      "wyg_lines": [
+        942,
+        953
+      ],
+      "wyg_leaf": "52b–53b",
+      "parallel_url": "https://jicheng.tw/tcm/book/%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97/index.html",
+      "parallel_locator": "化痰丸论，网页347行",
+      "finding": "四库起首子素不善調攝，中医笈成作一男子素不善調攝；子素不得认作确定人名。",
+      "action": "保留原字，登记候选异读，待图读。",
+      "status": "needs_scan"
+    },
+    {
+      "id": "MYZ-006",
+      "case_id": "XJ05-MYZ-V01-C039",
+      "wyg_lines": [
+        825,
+        830
+      ],
+      "wyg_leaf": "46a–46b",
+      "finding": "转归后制黄连括注为制作说明，不是患者病程；建议增设临床叙事与方药夹注的嵌套子跨度，不改外层冻结案号。",
+      "status": "pending_subspan_review"
+    },
+    {
+      "id": "MYZ-007",
+      "case_id": "XJ05-MYZ-V01-C003",
+      "wyg_lines": [
+        126,
+        136
+      ],
+      "wyg_leaf": "7b–8a",
+      "finding": "吾妻叙事当前为王纶正文候选。第一人称不等于薛己；需一卷本原著系统对读，维持wang_lun_probable并排除薛己默认检索。",
+      "status": "needs_original_system_comparison"
+    }
+  ],
+  "witness_leads": [
+    {
+      "id": "MYZ-W-NCL1654",
+      "title": "薛氏方書（含明醫雜著六卷）",
+      "institution": "國家圖書館（臺灣）",
+      "shelfmark": "304.9 06248",
+      "edition": "日本承應三年1654",
+      "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=1ac5515bcbeb46f0b9d502e7ec36b7f4fDkwODA4MA2.SRWeSyeUAy_LPq5VYNizUSLbUwJW81P24gRgc2CneqA_",
+      "status": "catalog_confirmed; exact volume scan URL and rights pending"
+    },
+    {
+      "id": "MYZ-W-WUL",
+      "title": "明医雑著 巻之1（新刊明医雑著）",
+      "institution": "早稻田大学図書館",
+      "shelfmark": "ヤ09 01063",
+      "edition": "王綸一卷本系統候选；刊年待核",
+      "url": "https://www.wul.waseda.ac.jp/kotenseki/html/ya09/ya09_01063/index.html",
+      "scan_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/WUL-ya09_01063_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97.pdf",
+      "status": "catalog search result and PDF extraction available; screenshot failed; no visual collation or redistribution"
+    },
+    {
+      "id": "MYZ-W-JNA",
+      "title": "薛氏医按",
+      "institution": "日本国立公文書館",
+      "shelfmark": "301-0148",
+      "edition": "清 東渓堂",
+      "url": "https://www.digital.archives.go.jp/file/1076281",
+      "viewer": "https://www.digital.archives.go.jp/img/1076281",
+      "status": "indexed catalog and viewer lead; viewer inaccessible; component and rights pending; not Tokyo University copy"
+    },
+    {
+      "id": "MYZ-W-ZJ1502",
+      "title": "明醫雜著一卷續一卷",
+      "institution": "浙江圖書館",
+      "catalog_no": "第五批国家珍贵古籍名录 11739",
+      "edition": "明弘治十五年1502刻本",
+      "url": "https://www.nlc.cn/migrated/pcab.nlc.cn/gjml/gjzggj/201608/P020160804376443888035.pdf#page=51",
+      "status": "catalog search lead; PDF page not visually verified; scan unlocated"
+    },
+    {
+      "id": "MYZ-W-JICHENG",
+      "title": "明醫雜著",
+      "institution": "中醫笈成",
+      "url": "https://jicheng.tw/tcm/book/%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97/index.html",
+      "edition": "网站列明嘉靖二十八年刊本（美国国会图书馆藏）及承应三年刊本（国家图书馆藏）",
+      "status": "parallel electronic text read at targeted loci only; source lineage unresolved; not independent scan witness"
+    }
+  ],
+  "rights": "Only research notes, links and minimal diagnostic snippets; no new scans or full third-party electronic text redistributed."
+}
