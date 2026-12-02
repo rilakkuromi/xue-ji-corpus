@@ -58,6 +58,7 @@
     "scan_verified": 0,
     "expert_verified": 0,
     "next_source_line": 140,
-    "validation": "JS exact span and layer coverage passed; Python specialist pending"
+    "validation": "Independent JS remote read-back against pinned Kanripo lines, exact source spans and layer coverage: errors 0; specialist Python pending",
+    "remote_checked_commit": "c98bc0d1e570cd55a7f122262b98dcc949be2a05"
   }
 }
