@@ -1,2 +1,2 @@
-# Batch02 handoff
-First use note_prior_parallels.jsonl to audit all 34 reclassifications, then compare unmarked material in W9 against 玉機微義 volumes 9/29 and other earlier texts. Obtain independent LOC Wanli/NCL and early 玉機微義 prints, record actual scan pages and hashes. Resolve 海藏/婁全善 conflict and trace 丹溪纂要. Run validate.py and repository validators. Next read 金鏡錄 volume49. Prior reports retained as historical evidence, not current attribution.
+# Batch03 handoff
+Use appendix_alignment.jsonl and alignment_summary.json to triage unresolved W9 lines, prioritize longer lines and context; do not infer authorship from no match. Verify early print scans NLC CBM1393 vol11 and NCL06003. Read volume29 at physical page25 link, check actual title and folio. Then locate other prior works, classify candidate physician attribution and cross-book matches. SHJL volume49 still pending. Batch02 notes/cases IDs unchanged.

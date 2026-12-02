@@ -1,5 +1,5 @@
 {
-  "batch": "02",
+  "batch": "03",
   "date": "2026-12-02",
   "branch": "research/xj06-ophthalmology-diagnostics",
   "base_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
@@ -27,15 +27,15 @@
     "prior case-like exclusions"
   ],
   "pending": [
-    "independent scan retrieval and page alignment",
-    "early editions of 玉機微義 for direction of compilation",
-    "implicit commentary and whole appendix non-marker comparison",
+    "early print scan actual page reads (NLC CBM1393 vol29 starts at PDF link page25; NCL06003)",
+    "remaining low/unmatched rows against other works",
+    "context adjudication and edition differences",
     "core-eight repeat check",
     "SHJL vol49"
   ],
-  "validation": "batch02 connector in-memory normalization, edit distance and ID checks passed; batch01 CI passed; batch02 CI pending",
+  "validation": "batch03 all W9 IDs covered; connector algorithm executed; Python validators not run; CI pending",
   "commit_note": "checkpoint is stored in resulting commit; self SHA cannot be embedded",
-  "previous_commit": "6341cb4d30c94117ff9e27f705155cf6000f1c19",
+  "previous_commit": "94a9c094fde64bf0d30b134dee785d22544895b3",
   "batch02": {
     "notes_reviewed": 34,
     "notes_with_prior_text_parallel": 34,
@@ -50,5 +50,22 @@
     "whole_case_scan_verified": 0,
     "expert_reviewed": 0,
     "min_normalized_similarity": 0.9231
+  },
+  "batch03": {
+    "indexed_rows": 326,
+    "counts": {
+      "short_phrase_context_required": 41,
+      "high_similarity_candidate": 120,
+      "not_located_in_tested_volumes": 141,
+      "weak_similarity_candidate": 14,
+      "moderate_similarity_candidate": 10
+    },
+    "normalized_characters": 12224,
+    "high_similarity_row_characters": 5933,
+    "high_similarity_row_character_share": 0.48535667539267013,
+    "notes_previous_batch": 34,
+    "case_candidates_previous_batch": 11,
+    "scan_verified": 0,
+    "expert_reviewed": 0
   }
 }
