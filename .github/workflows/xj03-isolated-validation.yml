@@ -1,4 +1,4 @@
-name: XJ03 isolated validation
+name: XJ03 research scan acquisition
 on:
   push:
     branches:
@@ -6,19 +6,23 @@ on:
 permissions:
   contents: read
 jobs:
-  validate-xj03:
+  acquire:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: b5847f1fe08ec149a7e7fd4feb80a8f7849897f3
+          ref: 295589e8eb9acca2823289e676a28c06b32d1267
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Verify pinned deliverable and execute Python checks
-        run: |
-          git rev-parse HEAD
-          test "$(git rev-parse HEAD)" = "b5847f1fe08ec149a7e7fd4feb80a8f7849897f3"
-          python3 research/expansion/xj03-baoying-cuoyao/validate_xj03.py
-          python3 research/expansion/xj03-baoying-cuoyao/verify_source_snapshots.py
+      - name: Fetch and verify public-domain research originals
+        run: python3 research/expansion/xj03-baoying-cuoyao/fetch_research_scans.py
+      - name: Archive verified research files
+        uses: actions/upload-artifact@v4
+        with:
+          name: xj03-research-scans-batch02
+          path: xj03-scan-download/
+          retention-days: 14
+          compression-level: 0
