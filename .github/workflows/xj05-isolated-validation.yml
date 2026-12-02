@@ -1,0 +1,33 @@
+name: XJ05 isolated validation
+on:
+  push:
+    branches:
+      - research/xj05-mingyi-zazhu-validation
+permissions:
+  contents: read
+jobs:
+  validate-xj05:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify exact research parent
+        run: |
+          git rev-parse HEAD
+          git rev-parse HEAD^
+          test "$(git rev-parse HEAD^)" = "6f5520a5c8e7fc3054c898f46c91e4db22f6eac4"
+      - name: Execute original volume 20 Python validator
+        run: python3 research/expansion/xj05-mingyi-zazhu/validate_xj05.py
+      - name: Execute volume 21 section 1 Python validator
+        run: python3 research/expansion/xj05-mingyi-zazhu/validate_v02_s01.py
+      - name: Fetch and hash CADAL volume 20 (transient; no artifact upload)
+        continue-on-error: true
+        run: |
+          curl --fail --location --retry 2 --max-time 90 --user-agent 'XJ05 historical research validation' 'https://upload.wikimedia.org/wikipedia/commons/3/32/CADAL06040566_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%8C%E5%8D%81.djvu' -o /tmp/xj05-v20.djvu
+          wc -c /tmp/xj05-v20.djvu
+          sha1sum /tmp/xj05-v20.djvu
+          sha256sum /tmp/xj05-v20.djvu
+          test "$(sha1sum /tmp/xj05-v20.djvu | cut -d ' ' -f 1)" = "43a26d4ec1f6753b208cb889069ccad5401abca4"
