@@ -1,4 +1,4 @@
-name: XJ03 research scan preservation and retry
+name: XJ03 preserve retry originals and extend scan coverage
 on:
   push:
     branches:
@@ -8,73 +8,87 @@ permissions:
 jobs:
   preserve:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     permissions:
       contents: write
       actions: read
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: df5cf846be8f539ce6e6cd02fd2540c960779c8f
+          ref: 10360266797d782ce0ac9e1fbbab7498b7700b17
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
-          name: xj03-research-scans-batch02
-          run-id: 46920371031
+          name: xj03-research-scans-retry-b02
+          run-id: 46922044363
           github-token: ${{ github.token }}
           path: xj03-preserve
-      - name: Recheck exact binary bytes and prepare provenance
+      - name: Recheck five exact originals
         run: |
           python3 - <<'PY'
-          import json,hashlib,pathlib
+          import hashlib,json,pathlib
           p=pathlib.Path('xj03-preserve')
-          receipt=json.loads(pathlib.Path('research/expansion/xj03-baoying-cuoyao/scan_acquisition_receipt_batch02.json').read_text())['receipts']
-          good=[r for r in receipt if r['status']=='downloaded_hash_verified']
-          assert len(good)==2
-          for r in good:
-              f=p/r['filename']
-              assert f.stat().st_size==r['bytes']
-              with f.open('rb') as s:
-                  assert hashlib.file_digest(s,'sha256').hexdigest()==r['sha256']
-              assert r['license']=='Public domain'
-          (p/'SHA256SUMS').write_text(''.join(r['sha256']+'  '+r['filename']+'\n' for r in good))
-          (p/'PROVENANCE.json').write_text(json.dumps(good,ensure_ascii=False,indent=2))
-          print('PRESERVE_VERIFIED',len(good),sum(r['bytes'] for r in good))
+          r=json.loads(pathlib.Path('research/expansion/xj03-baoying-cuoyao/scan_acquisition_receipt_retry_b02.json').read_text())['receipts']
+          assert len(r)==5
+          for x in r:
+              f=p/x['filename']
+              assert x['license']=='Public domain' and x['status']=='downloaded_hash_verified'
+              assert f.stat().st_size==x['bytes']
+              with f.open('rb') as s: assert hashlib.file_digest(s,'sha256').hexdigest()==x['sha256']
+          (p/'SHA256SUMS').write_text(''.join(x['sha256']+'  '+x['filename']+'\n' for x in r))
+          (p/'PROVENANCE.json').write_text(json.dumps(r,ensure_ascii=False,indent=2))
+          print('PRESERVE_VERIFIED',len(r),sum(x['bytes'] for x in r))
           PY
-      - name: Preserve two PD-scan originals in a scoped prerelease
+      - name: Preserve in separate prerelease
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          tag=xj03-research-scans-20261202-b02
-          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            echo "Release already exists; stop rather than overwrite"
-            exit 1
-          fi
-          gh release create "$tag" xj03-preserve/TW06016-1.pdf xj03-preserve/CN05335-1.pdf xj03-preserve/SHA256SUMS xj03-preserve/PROVENANCE.json --repo "$GITHUB_REPOSITORY" --target df5cf846be8f539ce6e6cd02fd2540c960779c8f --prerelease --latest=false --title "XJ03 research scans — batch 02 (PD-scan sources)" --notes "Research archival of two unmodified public-domain-marked Commons scans, with institutional source credits and SHA-256. Taiwan NCL 06016 and China NLC 05335. Commons item-specific rights; official portal restrictions are separate. No clinical validation. This is an archival prerelease, not the corpus release."
-          gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json url,assets,tagName
-  retry:
-    needs: preserve
-    if: ${{ always() }}
+          tag=xj03-research-scans-20261203-b03
+          gh release create "$tag" xj03-preserve/*.pdf xj03-preserve/*.djvu xj03-preserve/SHA256SUMS xj03-preserve/PROVENANCE.json --repo "$GITHUB_REPOSITORY" --target 10360266797d782ce0ac9e1fbbab7498b7700b17 --prerelease --latest=false --title "XJ03 research scans — batch 03 (PD-scan sources)" --notes "Five unmodified Commons PD-scan originals, item-level source metadata and SHA-256; not a clinical corpus release."
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json url,assets
+      - name: Render page previews for research reading
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq djvulibre-bin poppler-utils
+          mkdir -p xj03-preview
+          for f in xj03-preserve/*.djvu; do
+            n=$(basename "$f" .djvu)
+            djvused "$f" -e n
+            for page in 1 2 3 4 5 6 7 8 9 10 30 31 32 33 34 35 36 37 38 39 40; do
+              ddjvu -format=jpeg -page="$page" -size=1800x1800 "$f" "xj03-preview/${n}-p${page}.jpg"
+            done
+          done
+          for f in xj03-preserve/*.pdf; do
+            n=$(basename "$f" .pdf)
+            pdfinfo "$f"
+            pdftoppm -f 1 -l 10 -scale-to 1800 -jpeg "$f" "xj03-preview/$n"
+          done
+          sha256sum xj03-preview/*.jpg > xj03-preview/SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xj03-scan-page-previews-b03
+          path: xj03-preview/
+          retention-days: 14
+  extend:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 24
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: df5cf846be8f539ce6e6cd02fd2540c960779c8f
+          ref: 10360266797d782ce0ac9e1fbbab7498b7700b17
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Sequential acquisition respecting server rate limit
+      - name: Acquire remaining CADAL files and Taiwan NCL second part
         run: |
-          python3 -m py_compile research/expansion/xj03-baoying-cuoyao/fetch_research_scans_retry.py
-          python3 -u research/expansion/xj03-baoying-cuoyao/fetch_research_scans_retry.py
-      - name: Archive actual verified retry results
+          python3 -m py_compile research/expansion/xj03-baoying-cuoyao/fetch_research_scans_batch03.py
+          python3 -u research/expansion/xj03-baoying-cuoyao/fetch_research_scans_batch03.py
+      - uses: actions/upload-artifact@v4
         if: ${{ always() }}
-        uses: actions/upload-artifact@v4
         with:
-          name: xj03-research-scans-retry-b02
+          name: xj03-research-scans-b03
           path: xj03-scan-download/
           retention-days: 14
           compression-level: 0
