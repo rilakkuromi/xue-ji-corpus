@@ -77,8 +77,16 @@
     "scan_verified": 0,
     "expert_verified": 0,
     "next_source_line": 290,
-    "validation": "JS exact spans, physical lines, continuous layer coverage passed; pending Python and remote check"
+    "validation": "Independent remote read-back: 133 rows, 9 candidates and 44 layer spans, 2655 codepoints; errors 0. Python pending."
   },
   "cumulative_candidates": 66,
-  "v02_sections_completed": 2
+  "v02_sections_completed": 2,
+  "v02_cross_book_screen": {
+    "file": "v02_cross_book_screen_s01_s02.json",
+    "candidates": 14,
+    "core": 1532,
+    "pairs": 21448,
+    "priority": 9,
+    "status": "machine_screen_only"
+  }
 }
