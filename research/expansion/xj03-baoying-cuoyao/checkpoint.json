@@ -4,7 +4,7 @@
   "upstream_sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "source_sha": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
   "branch": "research/xj03-baoying-cuoyao",
-  "previous_commit": "e4fde1806e15009959124e7eed20133fa30aee82",
+  "previous_commit": "b5847f1fe08ec149a7e7fd4feb80a8f7849897f3",
   "source_files_read": 20,
   "source_files_expected": 20,
   "lexical_anchor_count": 1480,
@@ -45,5 +45,25 @@
     "job": 143590322345,
     "conclusion": "success"
   },
-  "source_archive_integrity": "20/20 Git blob SHA matches; independent Python checksum run pending"
+  "source_archive_integrity": "PASS: 20/20 raw source blobs match upstream Git object IDs; all SHA-256 values saved",
+  "source_archive_ci": {
+    "validated_commit": "b5847f1fe08ec149a7e7fd4feb80a8f7849897f3",
+    "workflow_commit": "396245c521caaf36a0310fad68630a730f6bf51a",
+    "run": 46918526904,
+    "job": 143593159210,
+    "conclusion": "success",
+    "files": 20,
+    "bytes": 852826,
+    "hash_manifest": "source-snapshots/SHA256SUMS",
+    "checked_by": "Python hashlib SHA-1 Git blob and SHA-256 on checked-out bytes"
+  },
+  "latest_core_ci_observed": [
+    {
+      "id": 46918500274,
+      "name": "validate-corpus",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46918500274"
+    }
+  ]
 }

@@ -6,7 +6,7 @@
     "roles": "卷端薛已／己訂；四庫提要其父鎧保嬰撮要二十卷",
     "volumes": "54–73",
     "url": "https://github.com/kanripo/KR3e0070/tree/209c8bf77fe33f1e533689e83a73861403d5eb9e",
-    "status": "20 files read and byte-identical Git blob snapshots staged",
+    "status": "20 files archived; original byte identity verified with Python and Git blob SHA",
     "rights": "CC BY-SA 4.0; organization-level grant directly checked 2026-12-02; separate source-image rights excluded",
     "accessed": "2026-12-02",
     "image_sha256": null,
@@ -19,7 +19,19 @@
       "scope": "KR3e0070 WYG electronic transcription only; not library scan images",
       "commercial_review": "An older secondary report describes NC-SA; current organization-level grant is relied on for this archival copy. Direct project website unavailable. Confirm any third-party provenance or conflicting restrictions before commercial launch; not a legal guarantee."
     },
-    "archived_path": "source-snapshots/wyg/"
+    "archived_path": "source-snapshots/wyg/",
+    "sha256_manifest": "source-snapshots/SHA256SUMS",
+    "archive_validation": {
+      "validated_commit": "b5847f1fe08ec149a7e7fd4feb80a8f7849897f3",
+      "workflow_commit": "396245c521caaf36a0310fad68630a730f6bf51a",
+      "run": 46918526904,
+      "job": 143593159210,
+      "conclusion": "success",
+      "files": 20,
+      "bytes": 852826,
+      "hash_manifest": "source-snapshots/SHA256SUMS",
+      "checked_by": "Python hashlib SHA-1 Git blob and SHA-256 on checked-out bytes"
+    }
   },
   {
     "id": "NCL-06016",
