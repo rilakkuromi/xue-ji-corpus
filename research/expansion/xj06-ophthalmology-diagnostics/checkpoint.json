@@ -1,5 +1,5 @@
 {
-  "batch": "05-intake",
+  "batch": "06",
   "date": "2026-12-02",
   "branch": "research/xj06-ophthalmology-diagnostics",
   "base_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
@@ -27,15 +27,16 @@
     "prior case-like exclusions"
   ],
   "pending": [
-    "complete 34 note scan pairs starting from YM PDF26 and YJQW PDF68",
-    "36 SHJL diagram mapping and two case collation with 1559 and JiaJing scans",
-    "rights review before image archival",
-    "remaining source groups and repeat search",
-    "independent validator and CI"
+    "positive Xue-edition case witness (NCL-06248-0016 or Tokyo/Kyoto); do not treat negative witness as positive verification",
+    "remaining 33 note pairs; volume9 wash heart formula early scan via 1439 YM",
+    "NLC204834 remaining 31 diagram positions and both witnesses full text/glyph collation",
+    "YJQW 11 case candidates and other source groups",
+    "rights verification and raw image archiving",
+    "full validator CI"
   ],
-  "validation": "in-memory coverage and references verified; repository CI pending; no local Python run",
+  "validation": "connector structural checks; no local Python full validator run; batch06 CI not yet confirmed",
   "commit_note": "checkpoint is stored in resulting commit; self SHA cannot be embedded",
-  "previous_commit": "7d65d180b4431f3115dfa2b1d4883b118deb7f2a",
+  "previous_commit": "65f29595378ae32212848675b7eba8e1febd7742",
   "batch02": {
     "notes_reviewed": 34,
     "notes_with_prior_text_parallel": 34,
@@ -98,5 +99,16 @@
     "full_note_collations": 0,
     "whole_case_scan_verified": 0,
     "raw_pdf_uploaded": false
+  },
+  "batch06": {
+    "diagram_positions_ncl05998": 36,
+    "diagram_positions_nlc204834": 5,
+    "full_diagram_text_collations": 0,
+    "case_candidates_comparative_negative_witness": 2,
+    "case_positive_scan_verified": 0,
+    "short_note_pair_full_read_normalized": 1,
+    "remaining_note_pairs": 33,
+    "expert_reviewed": 0,
+    "images_uploaded": 0
   }
 }

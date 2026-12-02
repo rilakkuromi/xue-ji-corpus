@@ -16,5 +16,5 @@ for x in notes+cases:
     assert x['source_ref'] in lookup
     assert 0<=x['start']<x['end']<=lookup[x['source_ref']]['end']
     assert len(x['quote'])==x['end']-x['start']
-    assert x['scan_status']=='not_started' and x['expert_status']=='not_reviewed'
+    assert x['scan_status'] in ('not_started','full_short_note_pair_read_normalized') and x['expert_status']=='not_reviewed'
 print('XJ06 structural checks passed; no image/expert validation implied')
