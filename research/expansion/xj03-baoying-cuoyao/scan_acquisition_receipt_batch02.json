@@ -1,0 +1,82 @@
+{
+  "run": 46920371031,
+  "job": 143599818976,
+  "artifact_id": 15627901812,
+  "artifact_expiration": "2026-12-16T15:59:44Z",
+  "receipts": [
+    {
+      "id": "TW06016-1",
+      "title": "NCL-06016 1 保嬰撮要.pdf",
+      "status": "downloaded_hash_verified",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/NCL-06016_1_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "commons_sha1": "7fe572586c11a11d3e8bd07794eb231c4593939a",
+      "expected_bytes": 255548920,
+      "bytes": 255548920,
+      "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+      "filename": "TW06016-1.pdf"
+    },
+    {
+      "id": "TW06248-0002",
+      "title": "NCL-06248-0002 保嬰撮要.pdf",
+      "status": "failed",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/NCL-06248-0002_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "commons_sha1": "daa4deb82558886280d43d58afd0e312bae832a8",
+      "expected_bytes": 214341427,
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "id": "CN05335-1",
+      "title": "NLC011-411999011346-289 保嬰撮要 第1冊.pdf",
+      "status": "downloaded_hash_verified",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/NLC011-411999011346-289_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_%E7%AC%AC1%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "commons_sha1": "3f4f3d946fad27eb0ff6ff4b6cde8f3273c76466",
+      "expected_bytes": 18084511,
+      "bytes": 18084511,
+      "sha256": "591c3f0e8af6cf6c21a4bc81a7ad77877654f450aeb8cbebf6cf776349eb09aa",
+      "filename": "CN05335-1.pdf"
+    },
+    {
+      "id": "CN05335-11",
+      "title": "NLC011-411999011346-299 保嬰撮要 第11冊.pdf",
+      "status": "failed",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/NLC011-411999011346-299_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_%E7%AC%AC11%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "commons_sha1": "ef8a35a63e80b6720eea86c7af0503262b79b310",
+      "expected_bytes": 19768617,
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "id": "CADAL06040582",
+      "title": "CADAL06040582 薛氏醫案·卷五十四~卷五十五.djvu",
+      "status": "failed",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/CADAL06040582_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94%E5%8D%81%E5%9B%9B~%E5%8D%B7%E4%BA%94%E5%8D%81%E4%BA%94.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "commons_sha1": "12d70bed7efa2c735ca79fc5ef73107edbcf55bb",
+      "expected_bytes": 5293785,
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "id": "CADAL06040584",
+      "title": "CADAL06040584 薛氏醫案·卷五十八~卷五十九.djvu",
+      "status": "failed",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/CADAL06040584_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94%E5%8D%81%E5%85%AB~%E5%8D%B7%E4%BA%94%E5%8D%81%E4%B9%9D.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "commons_sha1": "a8d42e5df74d0461b8b105d88a268cc99a3a7576",
+      "expected_bytes": 6776836,
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "id": "CADAL06040586",
+      "title": "CADAL06040586 薛氏醫案·卷六十二~卷六十三.djvu",
+      "status": "failed",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/CADAL06040586_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E5%85%AD%E5%8D%81%E4%BA%8C~%E5%8D%B7%E5%85%AD%E5%8D%81%E4%B8%89.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "Public domain",
+      "commons_sha1": "47340b10f23797a7f5e9d0423cd842869d033357",
+      "expected_bytes": 6320065,
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    }
+  ]
+}
