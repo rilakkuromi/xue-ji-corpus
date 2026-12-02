@@ -6,10 +6,20 @@
     "roles": "卷端薛已／己訂；四庫提要其父鎧保嬰撮要二十卷",
     "volumes": "54–73",
     "url": "https://github.com/kanripo/KR3e0070/tree/209c8bf77fe33f1e533689e83a73861403d5eb9e",
-    "status": "20 files read; image completeness unverified",
-    "rights": "Upstream NOTICE labels CC BY-SA version unspecified; source repository license field null; full redistribution deferred; attribution Kanseki Repository https://www.kanripo.org/",
+    "status": "20 files read and byte-identical Git blob snapshots staged",
+    "rights": "CC BY-SA 4.0; organization-level grant directly checked 2026-12-02; separate source-image rights excluded",
     "accessed": "2026-12-02",
-    "image_sha256": null
+    "image_sha256": null,
+    "rights_evidence": {
+      "license": "CC-BY-SA-4.0",
+      "basis": "Current Kanripo GitHub organization profile (2026-12-02); individual repository license field null; Readme.org and file headers do not contain a separate license.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://github.com/kanripo",
+      "attribution": "Kanseki Repository (漢籍リポジトリ / Kanripo) and contributors",
+      "scope": "KR3e0070 WYG electronic transcription only; not library scan images",
+      "commercial_review": "An older secondary report describes NC-SA; current organization-level grant is relied on for this archival copy. Direct project website unavailable. Confirm any third-party provenance or conflicting restrictions before commercial launch; not a legal guarantee."
+    },
+    "archived_path": "source-snapshots/wyg/"
   },
   {
     "id": "NCL-06016",
@@ -22,9 +32,10 @@
     "secondary_url": "https://catalog.digitalarchives.tw/Organization/List.jsp?CID=6532&CShowPage=1&ShowPage=535",
     "status": "published physical description and catalogue lead; actual images not checked",
     "roles": "1–10 薛鎧編集／薛己治驗；11–20 續集薛己編集 (reported title)",
-    "rights": "link only; reproduction terms not checked",
+    "rights": "Taiwan NCL site CC BY-NC-ND 3.0 Taiwan; retain links only for mixed-license project unless separately cleared",
     "accessed": "2026-12-02",
-    "image_sha256": null
+    "image_sha256": null,
+    "rights_url": "https://rbook.ncl.edu.tw/NCLSearch/home/info"
   },
   {
     "id": "NCL-06017",
@@ -35,9 +46,10 @@
     "volumes": "20卷20冊; 附儒醫選要等",
     "url": "https://square.umin.ac.jp/mayanagi/paper01/TwKokka.html",
     "status": "bibliographic witness; reported retitled edition, textual equivalence not verified",
-    "rights": "link only",
+    "rights": "Taiwan NCL site CC BY-NC-ND 3.0 Taiwan; retain links only for mixed-license project unless separately cleared",
     "accessed": "2026-12-02",
-    "image_sha256": null
+    "image_sha256": null,
+    "rights_url": "https://rbook.ncl.edu.tw/NCLSearch/home/info"
   },
   {
     "id": "NCL-06018",
@@ -48,9 +60,10 @@
     "volumes": "20卷20冊",
     "url": "https://square.umin.ac.jp/mayanagi/paper01/TwKokka.html",
     "status": "bibliographic witness; images not checked",
-    "rights": "link only",
+    "rights": "Taiwan NCL site CC BY-NC-ND 3.0 Taiwan; retain links only for mixed-license project unless separately cleared",
     "accessed": "2026-12-02",
-    "image_sha256": null
+    "image_sha256": null,
+    "rights_url": "https://rbook.ncl.edu.tw/NCLSearch/home/info"
   },
   {
     "id": "NCL-J1654",
@@ -60,9 +73,10 @@
     "volumes": "集成78卷；保嬰撮要20卷",
     "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=1ac5515bcbeb46f0b9d502e7ec36b7f4fDkwODA4MA2.SRWeSyeUAy_LPq5VYNizUSLbUwJW81P24gRgc2CneqA_&page=&sourceWhereString=&whereString=IChEYXRlX0NyZWF0ZWQgbGlrZSAnJTE2NTQlJyBvciBEb2N1bWVudF9ZZWFyIGxpa2UgJyUxNjU0JScgKSA1.ps4HKtXS3Yw8ttpJknhUMDss8o_dbFGzeNj7ViZEz_c_",
     "status": "institution catalogue directly checked; exact constituent shelfmark and images pending",
-    "rights": "link only",
+    "rights": "Taiwan NCL site CC BY-NC-ND 3.0 Taiwan; retain links only for mixed-license project unless separately cleared",
     "accessed": "2026-12-02",
-    "image_sha256": null
+    "image_sha256": null,
+    "rights_url": "https://rbook.ncl.edu.tw/NCLSearch/home/info"
   },
   {
     "id": "UTOKYO-V11-h8",
@@ -88,9 +102,10 @@
     "url": "https://www.wul.waseda.ac.jp/kotenseki/html/ya09/ya09_00584_0009/index.html",
     "roles": "薛鎧集・薛己驗；11–20薛己",
     "status": "indexed catalogue result only; direct page blocked, images not checked",
-    "rights": "link only",
+    "rights": "Personal research copy and scholarly links permitted; public image use normally requires prior application; no unauthorized modification",
     "accessed": "2026-12-02",
-    "image_sha256": null
+    "image_sha256": null,
+    "rights_url": "https://www.waseda.jp/library/user/using-images/"
   },
   {
     "id": "CADAL-06040582",
@@ -109,12 +124,14 @@
     "id": "NLC-411999011346",
     "title": "保嬰撮要",
     "institution": "中國國家圖書館（北京）",
-    "shelfmark": "NLC892-411999011346-100197 (Commons digital identifiers)",
+    "shelfmark": "05335 (Commons item 16 metadata); 411999011346 digital record ID",
     "volumes": "20冊（第16冊文件已定位）",
     "url": "https://commons.wikimedia.org/wiki/File:NLC892-411999011346-100197_保嬰撮要_第16冊.pdf",
     "status": "catalogue/file lead; edition, physical coverage, rights pending",
-    "rights": "link only",
+    "rights": "Commons item 16 labeled PD-scan; NLC website separately restricts commercial use without prior written permission. Do not generalize to entire set. Link only until file-level and intended-use review.",
     "accessed": "2026-12-02",
-    "image_sha256": null
+    "image_sha256": null,
+    "rights_url": "https://commons.wikimedia.org/wiki/File:NLC892-411999011346-100197_保嬰撮要_第16冊.pdf",
+    "institution_terms_url": "https://www.nlc.cn/web/dsb_footer/bqsm/index.shtml"
   }
 ]
