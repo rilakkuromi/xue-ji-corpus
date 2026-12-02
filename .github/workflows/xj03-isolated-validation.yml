@@ -1,4 +1,4 @@
-name: XJ03 preserve retry originals and extend scan coverage
+name: XJ03 durable archive, corrected page rendering and NLC acquisition
 on:
   push:
     branches:
@@ -8,6 +8,54 @@ permissions:
 jobs:
   preserve:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 6a214e329f1db79befe87fbaa9651b1fc02c2d86
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: xj03-research-scans-b03
+          run-id: 46926839213
+          github-token: ${{ github.token }}
+          path: xj03-preserve
+      - name: Verify nine originals and prepare archive
+        run: |
+          python3 - <<'PY'
+          import json,hashlib,pathlib
+          p=pathlib.Path('xj03-preserve')
+          rows=json.loads(pathlib.Path('research/expansion/xj03-baoying-cuoyao/scan_acquisition_receipt_b03.json').read_text())['receipts']
+          assert len(rows)==9
+          for x in rows:
+              f=p/x['filename']
+              assert x['status']=='downloaded_hash_verified' and x['license']=='Public domain'
+              assert f.stat().st_size==x['bytes']
+              with f.open('rb') as s: assert hashlib.file_digest(s,'sha256').hexdigest()==x['sha256']
+          (p/'SHA256SUMS').write_text(''.join(x['sha256']+'  '+x['filename']+'\n' for x in rows))
+          (p/'PROVENANCE.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+          print('PRESERVE_VERIFIED',len(rows),sum(x['bytes'] for x in rows))
+          PY
+      - name: Archive originals without overwriting existing release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=xj03-research-scans-20261203-b04
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Existing release: verify rather than overwrite"
+            mkdir -p existing
+            gh release download "$tag" --repo "$GITHUB_REPOSITORY" --dir existing
+            (cd existing && sha256sum -c ../xj03-preserve/SHA256SUMS)
+          else
+            gh release create "$tag" xj03-preserve/*.djvu xj03-preserve/*.pdf xj03-preserve/SHA256SUMS xj03-preserve/PROVENANCE.json --repo "$GITHUB_REPOSITORY" --target 6a214e329f1db79befe87fbaa9651b1fc02c2d86 --prerelease --latest=false --title "XJ03 scan originals — batch 04" --notes "Nine unmodified public-domain-marked scan files. Source provenance and SHA-256 included. Not clinical validation."
+          fi
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json url,assets
+  render:
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
       contents: write
@@ -15,80 +63,121 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 10360266797d782ce0ac9e1fbbab7498b7700b17
+          ref: 6a214e329f1db79befe87fbaa9651b1fc02c2d86
           persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: xj03-research-scans-batch02
+          run-id: 46920371031
+          github-token: ${{ github.token }}
+          path: xj03-a
       - uses: actions/download-artifact@v4
         with:
           name: xj03-research-scans-retry-b02
           run-id: 46922044363
           github-token: ${{ github.token }}
-          path: xj03-preserve
-      - name: Recheck five exact originals
+          path: xj03-b
+      - uses: actions/download-artifact@v4
+        with:
+          name: xj03-research-scans-b03
+          run-id: 46926839213
+          github-token: ${{ github.token }}
+          path: xj03-c
+      - name: Install decoders and render verified DjVu via PPM
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq djvulibre-bin python3-pil poppler-utils
+          mkdir -p xj03-src
+          cp xj03-b/*.djvu xj03-c/*.djvu xj03-src/
+          /usr/bin/python3 research/expansion/xj03-baoying-cuoyao/render_verified_cadal_b05.py xj03-src xj03-cadal-pages
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xj03-cadal-decoded-pages-b05
+          path: xj03-cadal-pages/
+          retention-days: 14
+      - name: Reproduce PDF evidence pages from verified originals
         run: |
           python3 - <<'PY'
-          import hashlib,json,pathlib
-          p=pathlib.Path('xj03-preserve')
-          r=json.loads(pathlib.Path('research/expansion/xj03-baoying-cuoyao/scan_acquisition_receipt_retry_b02.json').read_text())['receipts']
-          assert len(r)==5
-          for x in r:
-              f=p/x['filename']
-              assert x['license']=='Public domain' and x['status']=='downloaded_hash_verified'
-              assert f.stat().st_size==x['bytes']
-              with f.open('rb') as s: assert hashlib.file_digest(s,'sha256').hexdigest()==x['sha256']
-          (p/'SHA256SUMS').write_text(''.join(x['sha256']+'  '+x['filename']+'\n' for x in r))
-          (p/'PROVENANCE.json').write_text(json.dumps(r,ensure_ascii=False,indent=2))
-          print('PRESERVE_VERIFIED',len(r),sum(x['bytes'] for x in r))
+          import hashlib,json,pathlib,subprocess,zipfile
+          p=pathlib.Path('research/expansion/xj03-baoying-cuoyao/evidence_page_manifest_b05.json')
+          m=json.loads(p.read_text()); out=pathlib.Path('xj03-pdf-pages'); out.mkdir()
+          locations={'TW06016-1':pathlib.Path('xj03-a/TW06016-1.pdf'),'CN05335-1':pathlib.Path('xj03-a/CN05335-1.pdf'),'CN05335-11':pathlib.Path('xj03-b/CN05335-11.pdf')}
+          for w,f in locations.items():
+              with f.open('rb') as s: assert hashlib.file_digest(s,'sha256').hexdigest()==m['source_sha256'][w]
+          rows=[]
+          for r in m['rows']:
+              w=r['witness']; n=r['physical_page']; f=locations[w]
+              dest=out/r['filename']; prefix=out/'render'
+              subprocess.run(['pdftoppm','-f',str(n),'-l',str(n),'-scale-to','1500','-singlefile','-jpeg',str(f),str(prefix)],check=True)
+              prefix.with_suffix('.jpg').rename(dest)
+              digest=hashlib.sha256(dest.read_bytes()).hexdigest()
+              rows.append(dict(witness=w,physical_page=n,filename=dest.name,source_sha256=m['source_sha256'][w],render_sha256=digest,local_render_sha256=r['sha256'],same_bytes_as_local=digest==r['sha256'],status='reproducible render of inspected source page; no new visual review'))
+          (out/'manifest.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+          with zipfile.ZipFile('XJ03-PDF-evidence-pages-b05.zip','w',compression=zipfile.ZIP_DEFLATED) as z:
+              for f in out.iterdir():z.write(f,f.name)
+          print('PDF_EVIDENCE_PAGES',len(rows),'identical local renders',sum(x['same_bytes_as_local'] for x in rows))
           PY
-      - name: Preserve in separate prerelease
+      - name: Publish independently reproducible PDF evidence
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          set -euo pipefail
-          tag=xj03-research-scans-20261203-b03
-          gh release create "$tag" xj03-preserve/*.pdf xj03-preserve/*.djvu xj03-preserve/SHA256SUMS xj03-preserve/PROVENANCE.json --repo "$GITHUB_REPOSITORY" --target 10360266797d782ce0ac9e1fbbab7498b7700b17 --prerelease --latest=false --title "XJ03 research scans — batch 03 (PD-scan sources)" --notes "Five unmodified Commons PD-scan originals, item-level source metadata and SHA-256; not a clinical corpus release."
+          tag=xj03-pdf-evidence-pages-20261203-b05
+          gh release create "$tag" XJ03-PDF-evidence-pages-b05.zip xj03-pdf-pages/manifest.json --repo "$GITHUB_REPOSITORY" --target 6a214e329f1db79befe87fbaa9651b1fc02c2d86 --prerelease --latest=false --title "XJ03 fourteen PDF evidence pages" --notes "Reproduced from verified public-domain-marked originals; compare local and remote render hashes in manifest. Original institutional marks retained."
           gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json url,assets
-      - name: Render page previews for research reading
+      - name: Obtain pinned Debian decoder packages for offline local decoding
+        continue-on-error: true
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq djvulibre-bin poppler-utils
-          mkdir -p xj03-preview
-          for f in xj03-preserve/*.djvu; do
-            n=$(basename "$f" .djvu)
-            djvused "$f" -e n
-            for page in 1 2 3 4 5 6 7 8 9 10 30 31 32 33 34 35 36 37 38 39 40; do
-              ddjvu -format=jpeg -page="$page" -size=1800x1800 "$f" "xj03-preview/${n}-p${page}.jpg"
-            done
-          done
-          for f in xj03-preserve/*.pdf; do
-            n=$(basename "$f" .pdf)
-            pdfinfo "$f"
-            pdftoppm -f 1 -l 10 -scale-to 1800 -jpeg "$f" "xj03-preview/$n"
-          done
-          sha256sum xj03-preview/*.jpg > xj03-preview/SHA256SUMS
+          set -euo pipefail
+          mkdir -p xj03-debian-decoder
+          cd xj03-debian-decoder
+          curl --fail --location --retry 2 --output djvulibre-bin.deb https://deb.debian.org/debian/pool/main/d/djvulibre/djvulibre-bin_3.5.28-2.2_amd64.deb
+          curl --fail --location --retry 2 --output libdjvulibre21.deb https://deb.debian.org/debian/pool/main/d/djvulibre/libdjvulibre21_3.5.28-2.2_amd64.deb
+          printf '%s\n' 'a1f23b5d8e382c8567c78e47f4090586054d6bdb5d2dd3363350081b4c49ea1f  djvulibre-bin.deb' '576f95b4129c6e06d27c83389a9d0025d65cfff79c82f01936eb44d160b7049d  libdjvulibre21.deb' > SHA256SUMS
+          sha256sum -c SHA256SUMS
       - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
         with:
-          name: xj03-scan-page-previews-b03
-          path: xj03-preview/
+          name: xj03-debian-decoder-pinned
+          path: xj03-debian-decoder/
           retention-days: 14
-  extend:
+          if-no-files-found: ignore
+  acquire-cn:
     runs-on: ubuntu-latest
-    timeout-minutes: 24
+    timeout-minutes: 28
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 10360266797d782ce0ac9e1fbbab7498b7700b17
+          ref: 6a214e329f1db79befe87fbaa9651b1fc02c2d86
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Acquire remaining CADAL files and Taiwan NCL second part
+      - name: Sequentially acquire remaining China NLC originals with backoff
         run: |
-          python3 -m py_compile research/expansion/xj03-baoying-cuoyao/fetch_research_scans_batch03.py
-          python3 -u research/expansion/xj03-baoying-cuoyao/fetch_research_scans_batch03.py
+          python3 -m py_compile research/expansion/xj03-baoying-cuoyao/fetch_research_scans_cn_remaining.py
+          python3 -u research/expansion/xj03-baoying-cuoyao/fetch_research_scans_cn_remaining.py
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
         with:
-          name: xj03-research-scans-b03
+          name: xj03-cn-remaining-b05
           path: xj03-scan-download/
           retention-days: 14
           compression-level: 0
+  specialist-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 6a214e329f1db79befe87fbaa9651b1fc02c2d86
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Execute actual specialist and publication checks
+        run: |
+          git rev-parse HEAD
+          python3 research/expansion/xj03-baoying-cuoyao/validate_xj03.py
+          python3 research/expansion/xj03-baoying-cuoyao/verify_source_snapshots.py
+          python3 research/expansion/xj03-baoying-cuoyao/validate_b05.py
+          python3 research/check_publication.py
