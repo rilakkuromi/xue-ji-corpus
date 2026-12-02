@@ -1,6 +1,6 @@
 {
-  "batch": "004",
-  "previous_commit": "6804719990b62c3f368c3f517abef79da8f941e7",
+  "batch": "005",
+  "previous_commit": "7dc65c67e079a2cd7c8ec30e4c8730e0d2ca2d1d",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/xj01-bibliography",
   "completed": [
@@ -16,7 +16,9 @@
     "institutional rights policy documented for Taiwan NCL, China NLC, Waseda",
     "1538 NLC05232 five-volume independent witness located all four Commons files; catalogue metadata and SHA1 pins recorded",
     "source asset registry and explicitly configured local research cache client committed; runner validation requested",
-    "58 primary volume review slots and 5 alternate edition slots registered"
+    "58 primary volume review slots and 5 alternate edition slots registered",
+    "private Library three objects copied and all three raw bytes readback verified; 2 complete primary PDFs persisted",
+    "26 primary volume start/end pairs visually reviewed: BYCY20 20 and MYZZ 6; BYJL title and colophon partial"
   ],
   "counts": {
     "works": 25,
@@ -25,7 +27,7 @@
     "historical_snapshots": 29,
     "scan_manifest_rows": 193,
     "source_pdfs_confirmed": 4,
-    "complete_priority_witnesses": 0,
+    "complete_priority_witnesses": 2,
     "new_cases": 0,
     "new_expert_reviews": 0,
     "source_pdfs_targeted": 4,
@@ -34,16 +36,19 @@
     "asset_registry_files": 8,
     "asset_byte_verified": 4,
     "primary_volume_review_slots": 58,
-    "primary_volume_pairs_visually_reviewed": 0,
+    "primary_volume_pairs_visually_reviewed": 26,
     "alternate_volume_review_slots": 5,
-    "shared_persistent_cache_verified": false
+    "shared_persistent_cache_verified": false,
+    "private_library_objects": 3,
+    "private_library_full_priority_pdfs": 2,
+    "private_library_readback_verified": true
   },
   "pending": [
-    "read asset verification workflow actual output; pin SHA256 for 1538 witness after successful downloads",
-    "deploy shared persistent research cache on an authorized mounted location; actual persistence/shared cross-agent access unverified",
-    "locate accessible seven-volume WKXF images and permissions",
-    "visually review primary 58 volume starts and ends (0 verified) and 5 alternate volumes",
-    "no public image publication/commercial use until applicable conditions established"
+    "obtain/persist NCL-06248-0001 and NCL-06248-0015 original PDFs; BYJL body end pending",
+    "obtain DXT seven-juan WKXF actual images and NLC 1538 five-juan four PDF bytes; prior workflow not observed to run",
+    "remaining 32 primary and 5 alternate volume boundary pairs",
+    "verify Work access to same-account Library or authorized mount separately",
+    "institution rights remain research-only; no commercial/public permission"
   ],
   "run": {
     "id": 46919622451,
@@ -57,6 +62,8 @@
     "No visual full-book verification; catalogue ranges do not establish image completeness.",
     "Prior 002 numbered files retained; this checkpoint supersedes them.",
     "Four PDF downloads were temporary runner files, removed at exit. Source integrity confirmed, permanent retention and volume completeness not confirmed.",
-    "Local cache client does not by itself provision cross-agent shared storage. No permanent PDF upload; CI files temporary. User declined Work handoff; no authorized durable shared byte store is currently established."
+    "Local cache client does not by itself provision cross-agent shared storage. No permanent PDF upload; CI files temporary. User declined Work handoff; no authorized durable shared byte store is currently established.",
+    "Batch005 supersedes no durable storage statement: private account Library exists and readback verified; universal mounted cache still unverified.",
+    "Visual boundary checks are model review, not expert/full collation. No new workflow run observed for batch004 head."
   ]
 }
