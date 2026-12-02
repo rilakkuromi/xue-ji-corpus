@@ -1,5 +1,5 @@
 {
-  "batch": "04",
+  "batch": "05-intake",
   "date": "2026-12-02",
   "branch": "research/xj06-ophthalmology-diagnostics",
   "base_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
@@ -27,14 +27,15 @@
     "prior case-like exclusions"
   ],
   "pending": [
-    "YJQW early images and remaining unresolved groups",
-    "SHJL early/independent edition image acquisition, 36 diagrams individually identify and align",
-    "SHJL two cases narrator and variants; source classification and cross-book duplicate search",
-    "full validators and specialist review"
+    "complete 34 note scan pairs starting from YM PDF26 and YJQW PDF68",
+    "36 SHJL diagram mapping and two case collation with 1559 and JiaJing scans",
+    "rights review before image archival",
+    "remaining source groups and repeat search",
+    "independent validator and CI"
   ],
   "validation": "in-memory coverage and references verified; repository CI pending; no local Python run",
   "commit_note": "checkpoint is stored in resulting commit; self SHA cannot be embedded",
-  "previous_commit": "70bb26bcfb9dcd1d73ca8debeb3a354b69fdea2b",
+  "previous_commit": "7d65d180b4431f3115dfa2b1d4883b118deb7f2a",
   "batch02": {
     "notes_reviewed": 34,
     "notes_with_prior_text_parallel": 34,
@@ -85,5 +86,17 @@
     "shjl_xue_personal_confirmed": 0,
     "shjl_scan_verified": 0,
     "expert_reviewed": 0
+  },
+  "batch05_intake": {
+    "pdf_count": 6,
+    "pages_total": 1499,
+    "priority_received": 4,
+    "priority_requested": 5,
+    "missing": "NLC892-411999031722-149798",
+    "visual_title_confirmations": 2,
+    "note_parallel_scan_located": 1,
+    "full_note_collations": 0,
+    "whole_case_scan_verified": 0,
+    "raw_pdf_uploaded": false
   }
 }
