@@ -21,7 +21,7 @@
   "scan_verified": 0,
   "expert_verified": 0,
   "validation": "JS exact span and coverage checks passed both pre-commit and remote read-back, original source blob identical; full existing Python suite not executed; core unchanged",
-  "next": "卷21第140行痢疾起，继续逐篇提取；CADAL06040566 优先取得图像，核卷20第5a及51b–54b；确认CI与专项Python。",
+  "next": "卷21第290行瘧疾起；卷20 CADAL06040566下载及图读；查询固定研究提交CI，勿将未完成CI标通过。",
   "cross_book_screen": {
     "core_cases": 1532,
     "candidates": 52,
@@ -31,7 +31,7 @@
     "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
     "status": "machine_screen_complete; selected leads model text compared; no confirmed merges"
   },
-  "latest_batch": "2026-12-02-v02-s01",
+  "latest_batch": "2026-12-02-v02-s02",
   "reviewed_commit": "714861620bba8928fa3d1698023c2b3091250812",
   "independent_audit": {
     "file": "v01_independent_audit.json",
@@ -41,7 +41,7 @@
     "scan_verified": 0,
     "expert_verified": 0
   },
-  "previous_head": "abbd560e168637ccc6da903120d20257dd25db86",
+  "previous_head": "6f5520a5c8e7fc3054c898f46c91e4db22f6eac4",
   "v02": {
     "section": "泄㵼",
     "section_index": 1,
@@ -60,5 +60,25 @@
     "next_source_line": 140,
     "validation": "Independent JS remote read-back against pinned Kanripo lines, exact source spans and layer coverage: errors 0; specialist Python pending",
     "remote_checked_commit": "c98bc0d1e570cd55a7f122262b98dcc949be2a05"
-  }
+  },
+  "v02_s02": {
+    "section": "痢疾",
+    "section_index": 2,
+    "sections_total": 6,
+    "source_blob": "b5378065b80f18e821252d661074895f74f34fdc",
+    "source_lines_covered": [
+      140,
+      289
+    ],
+    "physical_text_rows": 133,
+    "codepoints": 2655,
+    "layer_segments": 44,
+    "candidates": 9,
+    "scan_verified": 0,
+    "expert_verified": 0,
+    "next_source_line": 290,
+    "validation": "JS exact spans, physical lines, continuous layer coverage passed; pending Python and remote check"
+  },
+  "cumulative_candidates": 66,
+  "v02_sections_completed": 2
 }
