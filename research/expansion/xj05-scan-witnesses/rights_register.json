@@ -33,6 +33,15 @@
       "archive": "Commons 公开原件及优先页 PNG"
     }
   ],
-  "other_witnesses": "未上传其他馆藏影像。各项再分发条件留待按来源核实。",
+  "other_witnesses": [
+    {
+      "source_id": "NCL-06248-0003",
+      "rights": "Commons 此文件页标记 PD-scan/PD-old 及 Public Domain Mark。馆方数字授权说明另列，范围限本次查验的 Commons 文件及原水印证据页。",
+      "commons_file_page": "https://commons.wikimedia.org/wiki/File:NCL-06248-0003_明醫雜著.pdf",
+      "institution_terms_url": "https://rbook.ncl.edu.tw/NCLSearch/Search/Index/9",
+      "credit": "國家圖書館（臺灣），304.9 06248 / NCL-06248-0003；Wikimedia Commons 公开原件",
+      "public_archive": "GitHub 优先证据页 PNG 保留原扫描水印；完整 PDF 以公开原始 URL 加同一 SHA-256 交接。"
+    }
+  ],
   "kanripo": "保留固定版本、页标、物理行坐标和短锚点；来源 Kanseki Repository，沿用主研究登记的 CC BY-SA 4.0。"
 }

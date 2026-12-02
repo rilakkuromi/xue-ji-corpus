@@ -58,5 +58,13 @@
   "kanripo_ref": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
   "upstream_ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "research_ref": "d958c48ee94094fbca6b529cfe49523fb160ef00",
-  "validation_ref": "9a3583c17ffd8bafeb6699c57a4f364efa72a3e9"
+  "validation_ref": "9a3583c17ffd8bafeb6699c57a4f364efa72a3e9",
+  "parallel_witnesses": [
+    {
+      "source_id": "NCL-06248-0003",
+      "source_record": "parallel/ncl-06248-0003/source.json",
+      "commons_file_page": "https://commons.wikimedia.org/wiki/File:NCL-06248-0003_明醫雜著.pdf",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/NCL-06248-0003_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97.pdf"
+    }
+  ]
 }

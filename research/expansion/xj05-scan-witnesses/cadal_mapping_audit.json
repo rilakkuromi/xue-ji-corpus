@@ -1,0 +1,79 @@
+{
+  "prior_commit": "f99dda664e5c4a27f4ff38a13f9f54204fa8e6e4",
+  "date": "2026-12-03",
+  "kanripo_marker_total": 617,
+  "new_visually_verified": {
+    "20": 98,
+    "21": 81,
+    "22": 100,
+    "23": 76,
+    "24": 88,
+    "25": 118
+  },
+  "verified_by_volume": {
+    "20": 118,
+    "21": 104,
+    "22": 102,
+    "23": 78,
+    "24": 90,
+    "25": 125
+  },
+  "unmapped_physical_pages": [
+    {
+      "source_id": "06040566",
+      "djvu_page_1": 1,
+      "reason": "蓝封面"
+    },
+    {
+      "source_id": "06040566",
+      "djvu_page_1": 2,
+      "reason": "卷二十校錄題署"
+    },
+    {
+      "source_id": "06040567",
+      "djvu_page_1": 1,
+      "reason": "蓝封面"
+    },
+    {
+      "source_id": "06040567",
+      "djvu_page_1": 2,
+      "reason": "卷二十一校錄題署"
+    },
+    {
+      "source_id": "06040567",
+      "djvu_page_1": 107,
+      "reason": "卷二十二校錄題署"
+    },
+    {
+      "source_id": "06040568",
+      "djvu_page_1": 1,
+      "reason": "蓝封面"
+    },
+    {
+      "source_id": "06040568",
+      "djvu_page_1": 2,
+      "reason": "卷二十三校錄題署"
+    },
+    {
+      "source_id": "06040568",
+      "djvu_page_1": 81,
+      "reason": "卷二十四校錄題署"
+    },
+    {
+      "source_id": "06040569",
+      "djvu_page_1": 1,
+      "reason": "蓝封面"
+    },
+    {
+      "source_id": "06040569",
+      "djvu_page_1": 2,
+      "reason": "卷二十五校錄題署"
+    },
+    {
+      "source_id": "06040569",
+      "djvu_page_1": 50,
+      "reason": "卷二十五24b，栏内无正文，Kanripo 缺独立页标"
+    }
+  ],
+  "scope": "版心、卷端、页首正文或方名锚点的页位核对。对 25b 同时复核页首空栏后的正文。整页字符校订和完整医案核勘另计。"
+}

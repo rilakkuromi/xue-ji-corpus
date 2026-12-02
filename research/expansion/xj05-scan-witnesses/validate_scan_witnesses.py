@@ -23,7 +23,37 @@ def png_size(data):
     return list(struct.unpack(">II", data[16:24]))
 
 
-def validate(root, local_renders):
+def validate_parallel(root, parallel_original):
+    witness = root / "parallel" / "ncl-06248-0003"
+    if not (witness / "source.json").is_file():
+        return 0
+    source = json.loads((witness / "source.json").read_text())
+    assets = load_jsonl(witness / "evidence_pages.jsonl")
+    pages = {item["pdf_page_1"] for item in assets}
+    assert len(pages) == len(assets)
+    assert {source["edition_pages"]["opening_at_pdf_page_1"],
+            source["edition_pages"]["colophon_at_pdf_page_1"]} <= pages
+    for asset in assets:
+        page = asset["pdf_page_1"]
+        path = witness / f"{page}.png"
+        assert 1 <= page <= source["pdf_pages"]
+        assert (root / asset["path"]) == path
+        data = path.read_bytes()
+        assert len(data) == asset["bytes"] and sha(data) == asset["sha256"], path
+        assert png_size(data) == asset["size_px"] and asset["source_sha256"] == source["sha256"], path
+    readings = load_jsonl(witness / "parallel_readings.jsonl")
+    assert {r["issue_id"] for r in readings} == {"MYZ-001", "MYZ-002", "MYZ-003", "MYZ-004"}
+    for row in readings:
+        assert row["ncl"]["source_id"] == source["source_id"]
+        assert set(row["ncl"]["pdf_page_1"]) <= pages
+    if parallel_original:
+        original = parallel_original.read_bytes()
+        assert original.startswith(b"%PDF-") and len(original) == source["bytes"]
+        assert sha(original, "sha1") == source["sha1"] and sha(original) == source["sha256"]
+    return len(assets)
+
+
+def validate(root, local_renders, parallel_original=None):
     registry = json.loads((root / "source_register.json").read_text())
     sources = {r["id"]: r for r in registry["records"]}
     downloads = load_jsonl(root / "download_manifest.jsonl")
@@ -87,7 +117,8 @@ def validate(root, local_renders):
     print(json.dumps({"originals": len(originals), "physical_pages": len(pages),
                       "mapping_rows": len(mapping),
                       "visually_verified": sum(r["status"] == "visually_verified" for r in mapping),
-                      "priority_leaves": len(priority), "priority_pngs": len(members)}))
+                      "priority_leaves": len(priority), "priority_pngs": len(members),
+                      "parallel_priority_pngs": validate_parallel(root, parallel_original)}))
 
 
 if __name__ == "__main__":
@@ -96,5 +127,6 @@ if __name__ == "__main__":
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument("--root", type=Path, default=Path(__file__).resolve().parent)
     args.add_argument("--local-renders", type=Path)
+    args.add_argument("--parallel-original", type=Path)
     options = args.parse_args()
-    validate(options.root, options.local_renders)
+    validate(options.root, options.local_renders, options.parallel_original)

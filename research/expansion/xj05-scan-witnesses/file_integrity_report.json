@@ -71,5 +71,19 @@
       "note": "卷二十五卷末題署及印，非物理空白"
     }
   ],
-  "scope": "文件完整、628页解码。低墨率及精确重复仅为筛查，叶序、近重复及历史缺叶仍需逐页人工复查。"
+  "scope": "四件原件完整、628页解码。617个电子页标逐一核对应页位，11个无独立页标的影像页可逐项解释。精确重复与低墨率已有筛查，同版内部历史缺文仍须平行见证判断。",
+  "cadal_verified_kanripo_markers": 617,
+  "cadal_unmapped_physical_pages_explained": 11,
+  "parallel_source_file": {
+    "source_id": "NCL-06248-0003",
+    "bytes": 78291538,
+    "sha1": "4703ef81467ff8bcbf3deac66fa58f926320c8bc",
+    "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+    "pdf_pages": 317,
+    "rendering": {
+      "all_pdfkit_preview_pages": 317,
+      "evidence_png_width_px": 2375,
+      "full_pdf_decoded_with_ghostscript_pdfstoponerror": true
+    }
+  }
 }
