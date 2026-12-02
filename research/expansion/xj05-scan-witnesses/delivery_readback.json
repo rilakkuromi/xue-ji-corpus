@@ -1,0 +1,95 @@
+{
+  "commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+  "branch_diff": {
+    "ahead": 2,
+    "behind": 0,
+    "files": 19,
+    "all_in_scope": true
+  },
+  "priority": {
+    "response_ok": true,
+    "bytes_equal": true,
+    "blob": "970714aca6c5d0db7d5a2e516062800935d0a646",
+    "base64_length": 6570572,
+    "bytes": 4927927,
+    "sha256": "6c14077a9f2169063173e905a88fef0ff188719df72c1f0d0722c4e96339d346"
+  },
+  "text_files": [
+    [
+      "README.md",
+      true,
+      false
+    ],
+    [
+      "HANDOFF.md",
+      true,
+      false
+    ],
+    [
+      "checkpoint.json",
+      true,
+      false
+    ],
+    [
+      "download_manifest.jsonl",
+      true,
+      false
+    ],
+    [
+      "file_integrity_report.json",
+      true,
+      false
+    ],
+    [
+      "page_manifest.jsonl",
+      true,
+      false
+    ],
+    [
+      "kanripo_page_mapping.jsonl",
+      true,
+      false
+    ],
+    [
+      "priority_scan_evidence.jsonl",
+      true,
+      false
+    ],
+    [
+      "rights_register.json",
+      true,
+      false
+    ],
+    [
+      "edition_witnesses.json",
+      true,
+      false
+    ],
+    [
+      "render_scan_witnesses.py",
+      true,
+      false
+    ],
+    [
+      "validate_scan_witnesses.py",
+      true,
+      false
+    ],
+    [
+      "originals_readback.json",
+      true,
+      false
+    ]
+  ],
+  "original_source_receipt": "originals_readback.json",
+  "local_python_validation": {
+    "originals": 4,
+    "physical_pages": 628,
+    "mapping_rows": 617,
+    "visually_verified": 56,
+    "priority_leaves": 40,
+    "priority_pngs": 44
+  },
+  "isolated_validation_run": 46919575126,
+  "pinned_baseline_validation_run": 46919575236
+}
