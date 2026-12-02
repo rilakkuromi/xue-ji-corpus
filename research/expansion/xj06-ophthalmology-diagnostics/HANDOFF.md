@@ -1,2 +1,2 @@
-# 下一批
-以本分支 checkpoint.json 為起點，先取得 NCL-06248-0007 115頁PDF或逐頁圖，核卷端/序/附錄起訖與卷九全部候選；補記實際頁碼、影像SHA256及權利。再與獨立明刊對校，確認按語是否薛己新增，追查引案原出及八書重出。完成後處理 KR3e0070_049.txt、NCL-06248-0016、東溪堂金鏡録圖方。不得將候選當親診。
+# Batch02 handoff
+First use note_prior_parallels.jsonl to audit all 34 reclassifications, then compare unmarked material in W9 against 玉機微義 volumes 9/29 and other earlier texts. Obtain independent LOC Wanli/NCL and early 玉機微義 prints, record actual scan pages and hashes. Resolve 海藏/婁全善 conflict and trace 丹溪纂要. Run validate.py and repository validators. Next read 金鏡錄 volume49. Prior reports retained as historical evidence, not current attribution.

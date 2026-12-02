@@ -1,5 +1,5 @@
 {
-  "batch": "01",
+  "batch": "02",
   "date": "2026-12-02",
   "branch": "research/xj06-ophthalmology-diagnostics",
   "base_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
@@ -28,10 +28,27 @@
   ],
   "pending": [
     "independent scan retrieval and page alignment",
-    "full manual attribution including implicit annotations",
-    "cross-book repeats",
+    "early editions of 玉機微義 for direction of compilation",
+    "implicit commentary and whole appendix non-marker comparison",
+    "core-eight repeat check",
     "SHJL vol49"
   ],
-  "validation": "in_memory_spans_and_ids_pass; repository CI not yet verified",
-  "commit_note": "checkpoint is stored in resulting commit; self SHA cannot be embedded"
+  "validation": "batch02 connector in-memory normalization, edit distance and ID checks passed; batch01 CI passed; batch02 CI pending",
+  "commit_note": "checkpoint is stored in resulting commit; self SHA cannot be embedded",
+  "previous_commit": "6341cb4d30c94117ff9e27f705155cf6000f1c19",
+  "batch02": {
+    "notes_reviewed": 34,
+    "notes_with_prior_text_parallel": 34,
+    "notes_in_volume_29": 33,
+    "notes_in_volume_9": 1,
+    "notes_admitted_as_xue_ji_original": 0,
+    "case_candidates_reassessed": 11,
+    "case_external_parallel": 10,
+    "case_internal_only": 1,
+    "case_attribution_conflict": 1,
+    "case_confirmed_as_xue_ji": 0,
+    "whole_case_scan_verified": 0,
+    "expert_reviewed": 0,
+    "min_normalized_similarity": 0.9231
+  }
 }
