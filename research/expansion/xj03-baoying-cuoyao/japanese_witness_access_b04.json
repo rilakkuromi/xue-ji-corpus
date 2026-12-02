@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-03",
+  "waseda": {
+    "catalogue": "https://www.wul.waseda.ac.jp/kotenseki/html/ya09/ya09_00584_0009/index.html",
+    "candidate_pdf_url": "https://archive.wul.waseda.ac.jp/kosho/ya09/ya09_00584/ya09_00584_0009/ya09_00584_0009.pdf",
+    "status": "candidate URL derived from observed same-collection file path pattern; direct web open inaccessible; no binary",
+    "analogous_verified_link": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0030_女科撮要.pdf",
+    "rights": "research access; public reproduction separately check"
+  },
+  "tokyo": {
+    "catalogue": "https://ci.nii.ac.jp/ncid/BB21916758",
+    "holding": "V11:h8",
+    "status": "10 physical holdings; public digitization not verified",
+    "portal": "https://da.dl.itc.u-tokyo.ac.jp/portal/collection/medlib",
+    "contact_policy": "https://www.lib.m.u-tokyo.ac.jp/guide/non-utokyo"
+  },
+  "national_archives_japan": {
+    "reference": "302-0001",
+    "title": "薛氏医按",
+    "catalogue": "https://www.digital.archives.go.jp/file/en/1076589",
+    "edition": "明刊本; 二十四種本; 33冊; 薛己選、呉琯編、朱廷枢校訂 per catalogue",
+    "groups": [
+      {
+        "book_order": "0009",
+        "subject_no": "0011",
+        "volumes": "1–3"
+      },
+      {
+        "book_order": "0010",
+        "subject_no": "0012",
+        "volumes": "4–6"
+      },
+      {
+        "book_order": "0011",
+        "subject_no": "0013",
+        "volumes": "7–9"
+      },
+      {
+        "book_order": "0012",
+        "subject_no": "0014",
+        "volumes": "10–13"
+      },
+      {
+        "book_order": "0013",
+        "subject_no": "0015",
+        "volumes": "14–16"
+      },
+      {
+        "book_order": "0014",
+        "subject_no": "0016",
+        "volumes": "17–20"
+      }
+    ],
+    "japan_search_item11": "https://jpsearch.go.jp/item/najda-d1o1IPYNhZm4HlVoS8AlsERDUBXqTk6aFNqp_0018",
+    "item11_link": "https://www.digital.archives.go.jp/item/585076",
+    "access_help": "https://www.digital.archives.go.jp/howto/helpKbun_04",
+    "reuse": "https://www.digital.archives.go.jp/secondary-use",
+    "status": "catalogue CC0, public access indicated on several groups; actual IIIF manifest and image-specific reuse unverified; direct item inaccessible",
+    "related_works_for_xj02": [
+      "銭氏小児直訣",
+      "陳氏小児痘疹方論",
+      "保嬰金鏡"
+    ]
+  }
+}

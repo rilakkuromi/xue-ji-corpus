@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-03",
+  "method": "Local download of artifacts 15627901812 and 15630443507, unzip, hashlib SHA256 comparison of all seven originals against prior receipt. PDF rendering via pdftoppm 25.06.0 -f PAGE -l PAGE -scale-to 1500 -jpeg; physical PDF pages 1-based. Render hash is of JPEG derivative, not original PDF, and not an archival substitute.",
+  "source_archive": [
+    {
+      "id": "TW06016-1",
+      "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+      "bytes": 255548920,
+      "local_reverified": true,
+      "archive": {
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261202-b02",
+        "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e"
+      },
+      "pdf_pages": 1000
+    },
+    {
+      "id": "TW06248-0002",
+      "sha256": "e0cb06c5611088e404db635861dd30faeca79f3c24ce8274733e185d53703b54",
+      "bytes": 214341427,
+      "local_reverified": true,
+      "archive": {
+        "type": "workflow_artifact",
+        "id": 15630443507,
+        "run": 46922044363,
+        "expires": "2026-12-16T16:23:39Z"
+      },
+      "pdf_pages": 932
+    },
+    {
+      "id": "CN05335-1",
+      "sha256": "591c3f0e8af6cf6c21a4bc81a7ad77877654f450aeb8cbebf6cf776349eb09aa",
+      "bytes": 18084511,
+      "local_reverified": true,
+      "archive": {
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261202-b02",
+        "sha256": "591c3f0e8af6cf6c21a4bc81a7ad77877654f450aeb8cbebf6cf776349eb09aa"
+      },
+      "pdf_pages": 64
+    },
+    {
+      "id": "CN05335-11",
+      "sha256": "ed041cfc8e86af25b7b94641392ff3ec50e57b7de06e02961326dfb3b5c5feed",
+      "bytes": 19768617,
+      "local_reverified": true,
+      "archive": {
+        "type": "workflow_artifact",
+        "id": 15630443507,
+        "run": 46922044363,
+        "expires": "2026-12-16T16:23:39Z"
+      },
+      "pdf_pages": 70
+    },
+    {
+      "id": "CADAL06040582",
+      "sha256": "2cf3f03ac514314a99ffc06584f97553ffd644a1ce6289117047223cecfa6c07",
+      "bytes": 5293785,
+      "local_reverified": true,
+      "archive": {
+        "type": "workflow_artifact",
+        "id": 15630443507,
+        "run": 46922044363,
+        "expires": "2026-12-16T16:23:39Z"
+      },
+      "pdf_pages": null
+    },
+    {
+      "id": "CADAL06040584",
+      "sha256": "0a65376df2bd9b6d3a152bb4c6adee25ee24b362b32483f16b7f017ee1fd08a9",
+      "bytes": 6776836,
+      "local_reverified": true,
+      "archive": {
+        "type": "workflow_artifact",
+        "id": 15630443507,
+        "run": 46922044363,
+        "expires": "2026-12-16T16:23:39Z"
+      },
+      "pdf_pages": null
+    },
+    {
+      "id": "CADAL06040586",
+      "sha256": "e3e72fcee7724190051c2fcaae8f7b4d3bb49d4df220d2523041b97de1b3d768",
+      "bytes": 6320065,
+      "local_reverified": true,
+      "archive": {
+        "type": "workflow_artifact",
+        "id": 15630443507,
+        "run": 46922044363,
+        "expires": "2026-12-16T16:23:39Z"
+      },
+      "pdf_pages": null
+    }
+  ],
+  "pages": [
+    {
+      "id": "TW06016-1",
+      "physical_pdf_page": 3,
+      "render_sha256": "816b02caafcb8c3a2833a92615b6c2b81747c34552f81b9d443db8924e8c5dc6",
+      "note": "right: sequence ending; 嘉靖三十四年歲次乙卯九月朔旦; 先人諱鎧字良武; signature of son 薛己 partly degraded; left: contents",
+      "review": "actual_image_visually_inspected"
+    },
+    {
+      "id": "TW06016-1",
+      "physical_pdf_page": 8,
+      "render_sha256": "a0d14413905da24a126612dc6d558641f154aec7df22e7e4729c25a682f0e912",
+      "note": "卷一 title leaf: 贈太醫院院使薛鎧編集; 前太醫院院使男薛己治驗",
+      "review": "actual_image_visually_inspected"
+    },
+    {
+      "id": "TW06016-1",
+      "physical_pdf_page": 28,
+      "render_sha256": "222a351d91d175878002b3eafc5e6c2d33f2ef08313077617dbdee1d13be74bf",
+      "note": "治驗; C001-C004 (C004 continues p29)",
+      "review": "actual_image_visually_inspected"
+    },
+    {
+      "id": "TW06016-1",
+      "physical_pdf_page": 29,
+      "render_sha256": "42da7fbd3c5aaa6a0ca76087f204f5ef180972e9917c11017dddd3471a55abcf",
+      "note": "C004 continuation; C005-C007; C007 continues p30",
+      "review": "actual_image_visually_inspected"
+    },
+    {
+      "id": "TW06016-1",
+      "physical_pdf_page": 30,
+      "render_sha256": "a1fb6e4fc18c815f97e543450977549e74ccbc3e2c20e92c350da436124e708a",
+      "note": "C007 continuation; C008-C011; C011 continues p31",
+      "review": "actual_image_visually_inspected"
+    },
+    {
+      "id": "TW06016-1",
+      "physical_pdf_page": 31,
+      "render_sha256": "6bdfcde17556c2e3812048f32a2abbfd444f1ba346afeac564af51adf6282248",
+      "note": "C011 continuation; C012; C013 start and damaged left half; do not reconstruct illegible words silently",
+      "review": "actual_image_visually_inspected"
+    },
+    {
+      "id": "TW06016-1",
+      "physical_pdf_page": 36,
+      "render_sha256": "6fbde9833d7ed7b18868278f500115d82260d132c7e35797ee5066237609ab2f",
+      "note": "C014 visible on right: 余嘗見一小兒至一變發熱有痰投抱龍丸一粒卒至不救; boundary before 觀此",
+      "review": "actual_image_visually_inspected"
+    },
+    {
+      "id": "CN05335-1",
+      "physical_pdf_page": 12,
+      "render_sha256": "9de6cb5f4259c9f978356a296d827690dc6387fad6a022fd8bc1352f9c074f0a",
+      "note": "left: 卷之一; 贈太醫院院使薛鎧編集; 前太醫院院使男薛己治驗; corroborates Taiwan title; top of title damaged",
+      "review": "actual_image_visually_inspected"
+    },
+    {
+      "id": "CN05335-1",
+      "physical_pdf_page": 35,
+      "render_sha256": "f5c0e3218868749cab9098762b88415521064db069b1a7bd750f360e7bd2d18a",
+      "note": "C013 fully legible across right last column and left first five columns; ends 之而安 before 其間; independently resolves missing text in TW06016 p31",
+      "review": "actual_image_visually_inspected"
+    },
+    {
+      "id": "CN05335-11",
+      "physical_pdf_page": 3,
+      "render_sha256": "5092fbafc71dfcda2c4c21b888559c627c835a37af9533c5bc2ff5cb6e6f4a7b",
+      "note": "卷之十一 續集; 明太醫院院使薛己編集; 腫瘍一; title partially damaged, volume and continuation explicit",
+      "review": "actual_image_visually_inspected"
+    }
+  ],
+  "cases": [
+    {
+      "candidate_id": "XJ03-WYG054-C001",
+      "witness": "TW06016-1",
+      "physical_page_start": 28,
+      "physical_page_end": 28,
+      "leaf_number": "not asserted",
+      "status": "whole_candidate_span_visually_located",
+      "note": "not exhaustive character collation; no expert approval"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C002",
+      "witness": "TW06016-1",
+      "physical_page_start": 28,
+      "physical_page_end": 28,
+      "leaf_number": "not asserted",
+      "status": "whole_candidate_span_visually_located",
+      "note": "not exhaustive character collation; no expert approval"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C003",
+      "witness": "TW06016-1",
+      "physical_page_start": 28,
+      "physical_page_end": 28,
+      "leaf_number": "not asserted",
+      "status": "whole_candidate_span_visually_located",
+      "note": "not exhaustive character collation; no expert approval"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C004",
+      "witness": "TW06016-1",
+      "physical_page_start": 28,
+      "physical_page_end": 29,
+      "leaf_number": "not asserted",
+      "status": "whole_candidate_span_visually_located",
+      "note": "not exhaustive character collation; no expert approval"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C005",
+      "witness": "TW06016-1",
+      "physical_page_start": 29,
+      "physical_page_end": 29,
+      "leaf_number": "not asserted",
+      "status": "whole_candidate_span_visually_located",
+      "note": "not exhaustive character collation; no expert approval"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C006",
+      "witness": "TW06016-1",
+      "physical_page_start": 29,
+      "physical_page_end": 29,
+      "leaf_number": "not asserted",
+      "status": "whole_candidate_span_visually_located",
+      "note": "not exhaustive character collation; no expert approval"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C007",
+      "witness": "TW06016-1",
+      "physical_page_start": 29,
+      "physical_page_end": 30,
+      "leaf_number": "not asserted",
+      "status": "whole_candidate_span_visually_located",
+      "note": "not exhaustive character collation; no expert approval"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C008",
+      "witness": "TW06016-1",
+      "physical_page_start": 30,
+      "physical_page_end": 30,
+      "leaf_number": "not asserted",
+      "status": "whole_candidate_span_visually_located",
+      "note": "not exhaustive character collation; no expert approval"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C009",
+      "witness": "TW06016-1",
+      "physical_page_start": 30,
+      "physical_page_end": 30,
+      "leaf_number": "not asserted",
+      "status": "whole_candidate_span_visually_located",
+      "note": "not exhaustive character collation; no expert approval"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C010",
+      "witness": "TW06016-1",
+      "physical_page_start": 30,
+      "physical_page_end": 30,
+      "leaf_number": "not asserted",
+      "status": "whole_candidate_span_visually_located",
+      "note": "not exhaustive character collation; no expert approval"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C011",
+      "witness": "TW06016-1",
+      "physical_page_start": 30,
+      "physical_page_end": 31,
+      "leaf_number": "not asserted",
+      "status": "whole_candidate_span_visually_located",
+      "note": "not exhaustive character collation; no expert approval"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C012",
+      "witness": "TW06016-1",
+      "physical_page_start": 31,
+      "physical_page_end": 31,
+      "leaf_number": "not asserted",
+      "status": "whole_candidate_span_visually_located",
+      "note": "not exhaustive character collation; no expert approval"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C013",
+      "witness": "TW06016-1",
+      "physical_page_start": 31,
+      "physical_page_end": 31,
+      "leaf_number": "not asserted",
+      "status": "located_partial_due_to_damage",
+      "note": "Taiwan left half damaged; use CN05335-1 physical p35, visibly complete",
+      "additional_witness": {
+        "id": "CN05335-1",
+        "physical_page": 35,
+        "status": "whole_candidate_span_visually_read",
+        "end": "之而安",
+        "following": "其間泛用"
+      }
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C014",
+      "witness": "TW06016-1",
+      "physical_page_start": 36,
+      "physical_page_end": 36,
+      "leaf_number": "not asserted",
+      "status": "whole_candidate_span_visually_located",
+      "note": "embedded observation; actual treating physician not established"
+    }
+  ],
+  "variants": [
+    {
+      "case": "C001",
+      "wyg": "全愈",
+      "TW06016": "全愈",
+      "page": 28,
+      "note": "Earlier Waseda-derived transcription reports 痊愈; not confirmed on Waseda image."
+    },
+    {
+      "case": "C002",
+      "wyg": "鈎藤",
+      "TW06016": "釣藤釣 (glyphs read as written)",
+      "page": 28,
+      "note": "Last character on left first column; double occurrence visible. Exact graphic normalization pending."
+    },
+    {
+      "case": "C005",
+      "wyg": "山查",
+      "TW06016": "山查",
+      "page": 29,
+      "note": "Earlier parallel transcript uses 山楂; not automatically substitute."
+    },
+    {
+      "case": "C013",
+      "wyg": "用補中益氣湯加木香鈎藤鈎温補脾氣平制肝木數劑漸效又用六君子湯加炮薑治之而安",
+      "CN05335": "用補中益氣湯加木香釣藤釣温補脾氣平制肝木數劑漸效又用六君子湯加炮薑治之而安",
+      "page": 35,
+      "note": "Visible source glyph of 釣/鈎 needs diplomatic character review. Separate following commentary 其間泛用..."
+    }
+  ],
+  "limitations": [
+    "No exhaustive character-by-character collation claimed.",
+    "DjVu binary verified but local decoder unavailable; no CADAL image review.",
+    "Waseda and Tokyo University images not acquired.",
+    "Two releases persisted? Only release b02 observed; 5 retry originals still artifact/local verified.",
+    "No formal author or expert status change."
+  ]
+}
