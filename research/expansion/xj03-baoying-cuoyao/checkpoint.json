@@ -68,25 +68,26 @@
   ],
   "scan_batch02": {
     "registry": "scan_sources_batch02.json",
-    "commons_files_located": 34,
+    "commons_files_located": 44,
     "priority_downloads_requested": 7,
     "download_verified": 16,
     "physical_pages_reviewed": 14,
     "parallel_cases_located": 13,
     "download_run": 46920371031,
-    "run_status": "7/7 verified, two persisted in GitHub Release, five artifact only",
+    "run_status": "16/16 obtained so far independently hash verified and all 16 durable in three Releases; remaining NLC task ongoing",
     "workflow_commit": "02e1cdfe52263a5d7cbec465e20c581245c0aeca",
     "archive_note": "Artifact only if download succeeds and item-level PD confirmed. No restricted scans publicly uploaded. Artifact retention 14 days, not permanent GitHub archival.",
-    "next": "Inspect run receipt; fetch actual permitted files to durable research storage; map physical pages; read official Taiwan/NLC sites and Waseda; obtain Tokyo images via library if not digitized.",
+    "next": "Verify corrected render output, read actual CADAL images, record CN remaining receipt, then acquire Waseda mirrors sequentially to avoid concurrent source throttling.",
     "verified_bytes": 610243409,
     "artifact_id": 15627901812,
     "artifact_expires": "2026-12-16T15:59:44Z",
     "receipt": "scan_acquisition_receipt_batch02.json",
     "permanent_archive": {
-      "count": 7,
+      "count": 16,
       "tags": [
         "xj03-research-scans-20261202-b02",
-        "xj03-research-scans-20261203-b03"
+        "xj03-research-scans-20261203-b03",
+        "xj03-research-scans-20261203-b04"
       ]
     },
     "retry_run": 46922044363,
@@ -102,8 +103,8 @@
     "case_spans_complete_across_witnesses": 14,
     "full_diplomatic_collation": 0,
     "visual_evidence": "scan_visual_evidence_b04.json",
-    "latest_preserve_workflow_commit": "d0c9a5e2927e0121949bad47ddd544680755dcb9",
-    "latest_preserve_workflow_observed": "run 46926839213: original preservation success; render failed because ddjvu rejects jpeg format; extend 9/9 success",
+    "latest_preserve_workflow_commit": "69e9364fb90254c8b9340c69ca1b247719f1bf7a",
+    "latest_preserve_workflow_observed": "46931371702 preserve job passed; rendering and remaining NLC job in progress",
     "tw_candidate_locations": 14,
     "cn_candidate_locations": 14,
     "first_pass_two_print_witness_comparison": 14,
@@ -117,7 +118,10 @@
     "tw06016_physical_pdf_pages": 1138,
     "cn_files_verified": 2,
     "latest_receipt": "scan_acquisition_receipt_b03.json",
-    "artifact_id_b03": 15630709222
+    "artifact_id_b03": 15630709222,
+    "original_three_groups_files": 34,
+    "waseda_files_located": 10,
+    "waseda_files_verified": 0
   },
   "publication_ci_remediation": {
     "run": 46921963410,
@@ -126,6 +130,22 @@
     "passed_prior_unit_tests": 164,
     "cause": "public Taiwan NCL URL triggered private local-directory regex; no private path present",
     "repair": "keep public portal root and separate route segments; no global validator edits",
-    "status": "corrected source strings; full rerun not yet confirmed"
+    "status": "actual publication checker PASS on 6a214e3; full CI on latest commit not confirmed",
+    "qa_run": 46931371702,
+    "qa_job": 143640646189,
+    "checked_text_files": 990,
+    "findings": 0
+  },
+  "specialist_b05_qa": {
+    "run": 46931371702,
+    "job": 143640646189,
+    "validated_commit": "6a214e329f1db79befe87fbaa9651b1fc02c2d86",
+    "conclusion": "success",
+    "checks": [
+      "validate_xj03.py",
+      "verify_source_snapshots.py",
+      "validate_b05.py",
+      "research/check_publication.py"
+    ]
   }
 }

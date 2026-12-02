@@ -55,11 +55,9 @@
         "filename": "TW06016-2.pdf"
       },
       "archive": {
-        "type": "workflow_artifact",
-        "run": 46926839213,
-        "id": 15630709222,
-        "expires": "see artifact metadata",
-        "local_reverified": true
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261203-b04",
+        "sha256": "b343ce42a254654de0f43ff2688ddf9bedc1ab85e2b12d08b78b473743af752d"
       },
       "local_reverified": true,
       "actual_pdf_pages": 138
@@ -403,11 +401,9 @@
         "filename": "CADAL06040583.djvu"
       },
       "archive": {
-        "type": "workflow_artifact",
-        "run": 46926839213,
-        "id": 15630709222,
-        "expires": "see artifact metadata",
-        "local_reverified": true
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261203-b04",
+        "sha256": "d21aec56edf824cdfc40b9bbbbfcf2c0a82ef5ffcc2e2f79299b0327a2097e89"
       },
       "local_reverified": true,
       "bundled_page_form_count": 205,
@@ -467,11 +463,9 @@
         "filename": "CADAL06040585.djvu"
       },
       "archive": {
-        "type": "workflow_artifact",
-        "run": 46926839213,
-        "id": 15630709222,
-        "expires": "see artifact metadata",
-        "local_reverified": true
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261203-b04",
+        "sha256": "bf0c3949bfe15acd6a202e7ba18f955d9d882c4bda4428f8bd14f212ac29a831"
       },
       "local_reverified": true,
       "bundled_page_form_count": 193,
@@ -531,11 +525,9 @@
         "filename": "CADAL06040587.djvu"
       },
       "archive": {
-        "type": "workflow_artifact",
-        "run": 46926839213,
-        "id": 15630709222,
-        "expires": "see artifact metadata",
-        "local_reverified": true
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261203-b04",
+        "sha256": "c2be789080b6ffcd91812b67b6193f752b6cd89a92f443c27a3e3e0a275f973a"
       },
       "local_reverified": true,
       "bundled_page_form_count": 205,
@@ -564,11 +556,9 @@
         "filename": "CADAL06040588.djvu"
       },
       "archive": {
-        "type": "workflow_artifact",
-        "run": 46926839213,
-        "id": 15630709222,
-        "expires": "see artifact metadata",
-        "local_reverified": true
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261203-b04",
+        "sha256": "d1a49e7edb77bf782de5f599bdd3c0091af65b1ae055b1f674b6883c1b3fbbe2"
       },
       "local_reverified": true,
       "bundled_page_form_count": 177,
@@ -597,11 +587,9 @@
         "filename": "CADAL06040589.djvu"
       },
       "archive": {
-        "type": "workflow_artifact",
-        "run": 46926839213,
-        "id": 15630709222,
-        "expires": "see artifact metadata",
-        "local_reverified": true
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261203-b04",
+        "sha256": "936c748695d02344bec0c89da34334fbb8693aaa8f58ba71a10aec5c35c85bd8"
       },
       "local_reverified": true,
       "bundled_page_form_count": 132,
@@ -630,11 +618,9 @@
         "filename": "CADAL06040590.djvu"
       },
       "archive": {
-        "type": "workflow_artifact",
-        "run": 46926839213,
-        "id": 15630709222,
-        "expires": "see artifact metadata",
-        "local_reverified": true
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261203-b04",
+        "sha256": "061c93fbdc5db73d9685e04d514c069fb66c9eb9ecbc86652e18e0f0c569375b"
       },
       "local_reverified": true,
       "bundled_page_form_count": 185,
@@ -663,11 +649,9 @@
         "filename": "CADAL06040591.djvu"
       },
       "archive": {
-        "type": "workflow_artifact",
-        "run": 46926839213,
-        "id": 15630709222,
-        "expires": "see artifact metadata",
-        "local_reverified": true
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261203-b04",
+        "sha256": "704b3b80301bad4ffce9d732a620813f063e5d8e335911407d81d9c1b2b71e51"
       },
       "local_reverified": true,
       "bundled_page_form_count": 189,
@@ -696,15 +680,123 @@
         "filename": "CADAL06040592.djvu"
       },
       "archive": {
-        "type": "workflow_artifact",
-        "run": 46926839213,
-        "id": 15630709222,
-        "expires": "see artifact metadata",
-        "local_reverified": true
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261203-b04",
+        "sha256": "2dcd239c068741cd25a4c5a934872d8efa903dbf2bc87afce4ec522c155f4ed6"
       },
       "local_reverified": true,
       "bundled_page_form_count": 153,
       "structure_check": "IFF DJVM container, page FORM DJVU count only; not decoded"
+    },
+    {
+      "id": "WUL-ya09-00584-0009-01",
+      "group": "Waseda",
+      "commons_title": "WUL-ya09 00584 0009 保嬰撮要 01.pdf",
+      "file_page": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_01.pdf",
+      "pages_catalogue": 53,
+      "priority": true,
+      "rights": "Commons PDM 1.0 and PD-old checked; explicit US-tag caveat; official institution permission policy separate",
+      "acquisition_status": "located_not_downloaded",
+      "notes": "East Creek Hall (東溪堂), official accession ヤ09 00584 0009; physical册 order, do not infer volumes without image"
+    },
+    {
+      "id": "WUL-ya09-00584-0009-02",
+      "group": "Waseda",
+      "commons_title": "WUL-ya09 00584 0009 保嬰撮要 02.pdf",
+      "file_page": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_02.pdf",
+      "pages_catalogue": 62,
+      "priority": false,
+      "rights": "file-level rights to be verified at acquisition",
+      "acquisition_status": "located_not_downloaded",
+      "notes": "East Creek Hall (東溪堂), official accession ヤ09 00584 0009; physical册 order, do not infer volumes without image"
+    },
+    {
+      "id": "WUL-ya09-00584-0009-03",
+      "group": "Waseda",
+      "commons_title": "WUL-ya09 00584 0009 保嬰撮要 03.pdf",
+      "file_page": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_03.pdf",
+      "pages_catalogue": 59,
+      "priority": false,
+      "rights": "file-level rights to be verified at acquisition",
+      "acquisition_status": "located_not_downloaded",
+      "notes": "East Creek Hall (東溪堂), official accession ヤ09 00584 0009; physical册 order, do not infer volumes without image"
+    },
+    {
+      "id": "WUL-ya09-00584-0009-04",
+      "group": "Waseda",
+      "commons_title": "WUL-ya09 00584 0009 保嬰撮要 04.pdf",
+      "file_page": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_04.pdf",
+      "pages_catalogue": 60,
+      "priority": false,
+      "rights": "file-level rights to be verified at acquisition",
+      "acquisition_status": "located_not_downloaded",
+      "notes": "East Creek Hall (東溪堂), official accession ヤ09 00584 0009; physical册 order, do not infer volumes without image"
+    },
+    {
+      "id": "WUL-ya09-00584-0009-05",
+      "group": "Waseda",
+      "commons_title": "WUL-ya09 00584 0009 保嬰撮要 05.pdf",
+      "file_page": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_05.pdf",
+      "pages_catalogue": 50,
+      "priority": false,
+      "rights": "file-level rights to be verified at acquisition",
+      "acquisition_status": "located_not_downloaded",
+      "notes": "East Creek Hall (東溪堂), official accession ヤ09 00584 0009; physical册 order, do not infer volumes without image"
+    },
+    {
+      "id": "WUL-ya09-00584-0009-06",
+      "group": "Waseda",
+      "commons_title": "WUL-ya09 00584 0009 保嬰撮要 06.pdf",
+      "file_page": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_06.pdf",
+      "pages_catalogue": 64,
+      "priority": true,
+      "rights": "Commons PDM 1.0 and PD-old checked; explicit US-tag caveat; official institution permission policy separate",
+      "acquisition_status": "located_not_downloaded",
+      "notes": "East Creek Hall (東溪堂), official accession ヤ09 00584 0009; physical册 order, do not infer volumes without image"
+    },
+    {
+      "id": "WUL-ya09-00584-0009-07",
+      "group": "Waseda",
+      "commons_title": "WUL-ya09 00584 0009 保嬰撮要 07.pdf",
+      "file_page": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_07.pdf",
+      "pages_catalogue": 58,
+      "priority": false,
+      "rights": "file-level rights to be verified at acquisition",
+      "acquisition_status": "located_not_downloaded",
+      "notes": "East Creek Hall (東溪堂), official accession ヤ09 00584 0009; physical册 order, do not infer volumes without image"
+    },
+    {
+      "id": "WUL-ya09-00584-0009-08",
+      "group": "Waseda",
+      "commons_title": "WUL-ya09 00584 0009 保嬰撮要 08.pdf",
+      "file_page": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_08.pdf",
+      "pages_catalogue": 41,
+      "priority": false,
+      "rights": "file-level rights to be verified at acquisition",
+      "acquisition_status": "located_not_downloaded",
+      "notes": "East Creek Hall (東溪堂), official accession ヤ09 00584 0009; physical册 order, do not infer volumes without image"
+    },
+    {
+      "id": "WUL-ya09-00584-0009-09",
+      "group": "Waseda",
+      "commons_title": "WUL-ya09 00584 0009 保嬰撮要 09.pdf",
+      "file_page": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_09.pdf",
+      "pages_catalogue": 59,
+      "priority": false,
+      "rights": "file-level rights to be verified at acquisition",
+      "acquisition_status": "located_not_downloaded",
+      "notes": "East Creek Hall (東溪堂), official accession ヤ09 00584 0009; physical册 order, do not infer volumes without image"
+    },
+    {
+      "id": "WUL-ya09-00584-0009-10",
+      "group": "Waseda",
+      "commons_title": "WUL-ya09 00584 0009 保嬰撮要 10.pdf",
+      "file_page": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_10.pdf",
+      "pages_catalogue": 77,
+      "priority": false,
+      "rights": "Commons PDM 1.0 and PD-old checked; explicit US-tag caveat; official institution permission policy separate",
+      "acquisition_status": "located_not_downloaded",
+      "notes": "East Creek Hall (東溪堂), official accession ヤ09 00584 0009; physical册 order, do not infer volumes without image"
     }
   ],
   "official_and_japan": [

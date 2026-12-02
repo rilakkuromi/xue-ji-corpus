@@ -3,9 +3,26 @@
   "waseda": {
     "catalogue": "https://www.wul.waseda.ac.jp/kotenseki/html/ya09/ya09_00584_0009/index.html",
     "candidate_pdf_url": "https://archive.wul.waseda.ac.jp/kosho/ya09/ya09_00584/ya09_00584_0009/ya09_00584_0009.pdf",
-    "status": "candidate URL derived from observed same-collection file path pattern; direct web open inaccessible; no binary",
+    "status": "ten actual Commons mirror PDF records located; 0/10 locally acquired; official accession confirmed; direct PDF download blocked locally",
     "analogous_verified_link": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0030_女科撮要.pdf",
-    "rights": "research access; public reproduction separately check"
+    "rights": "Commons items 01/06/10 PDM and PD-old, with US tag warning. Waseda direct-site terms separate. Item-specific API validation for remaining files; research retrieval and public republication kept separate.",
+    "commons_category": "https://commons.wikimedia.org/wiki/Category:保嬰撮要",
+    "verified_first": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_保嬰撮要_01.pdf",
+    "verified_sixth": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_保嬰撮要_06.pdf",
+    "verified_tenth": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_保嬰撮要_10.pdf",
+    "catalogue_pages": 583,
+    "items": [
+      "WUL-ya09-00584-0009-01",
+      "WUL-ya09-00584-0009-02",
+      "WUL-ya09-00584-0009-03",
+      "WUL-ya09-00584-0009-04",
+      "WUL-ya09-00584-0009-05",
+      "WUL-ya09-00584-0009-06",
+      "WUL-ya09-00584-0009-07",
+      "WUL-ya09-00584-0009-08",
+      "WUL-ya09-00584-0009-09",
+      "WUL-ya09-00584-0009-10"
+    ]
   },
   "tokyo": {
     "catalogue": "https://ci.nii.ac.jp/ncid/BB21916758",
@@ -61,5 +78,13 @@
       "陳氏小児痘疹方論",
       "保嬰金鏡"
     ]
+  },
+  "additional_mukogawa": {
+    "status": "catalogue image lead only",
+    "institution": "Mukogawa Women's University",
+    "id": "100391739",
+    "shelfmark": "490.9 SE 1–20",
+    "digital_call": "DIGMKWU10512",
+    "url": "https://kokusho.nijl.ac.jp/page/list-mkwu.html"
   }
 }
