@@ -107,5 +107,14 @@
     "comparison_file": "volume054_two_print_witness_comparison_b05.json",
     "page_archive_manifest": "evidence_page_manifest_b05.json",
     "page_archive_status": "verified local ZIP, GitHub binary publication pending"
+  },
+  "publication_ci_remediation": {
+    "run": 46921963410,
+    "job": 143605777556,
+    "failed_step": "Publication metadata boundary",
+    "passed_prior_unit_tests": 164,
+    "cause": "public Taiwan NCL URL triggered private local-directory regex; no private path present",
+    "repair": "keep public portal root and separate route segments; no global validator edits",
+    "status": "corrected source strings; full rerun not yet confirmed"
   }
 }
