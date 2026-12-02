@@ -1,0 +1,23 @@
+name: XJ03 isolated validation
+on:
+  push:
+    branches:
+      - research/xj03-baoying-cuoyao-validation
+permissions:
+  contents: read
+jobs:
+  validate-xj03:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 3021c90262517625b1f608ad0f41f624c0751f6d
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify pinned deliverable and execute specialist Python
+        run: |
+          git rev-parse HEAD
+          test "$(git rev-parse HEAD)" = "3021c90262517625b1f608ad0f41f624c0751f6d"
+          python3 research/expansion/xj03-baoying-cuoyao/validate_xj03.py
