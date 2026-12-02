@@ -21,7 +21,7 @@
   "scan_verified": 0,
   "expert_verified": 0,
   "validation": "JS exact span and coverage checks passed both pre-commit and remote read-back, original source blob identical; full existing Python suite not executed; core unchanged",
-  "next": "卷21整卷候选名册；优先核NCL 06248 明醫雜著分册和早稻田一卷本；卷20五条独立审计问题见 v01_independent_audit.json。",
+  "next": "卷21第140行痢疾起，继续逐篇提取；CADAL06040566 优先取得图像，核卷20第5a及51b–54b；确认CI与专项Python。",
   "cross_book_screen": {
     "core_cases": 1532,
     "candidates": 52,
@@ -31,7 +31,7 @@
     "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
     "status": "machine_screen_complete; selected leads model text compared; no confirmed merges"
   },
-  "latest_batch": "2026-12-02-v01-independent-audit",
+  "latest_batch": "2026-12-02-v02-s01",
   "reviewed_commit": "714861620bba8928fa3d1698023c2b3091250812",
   "independent_audit": {
     "file": "v01_independent_audit.json",
@@ -40,5 +40,24 @@
     "witness_leads": 5,
     "scan_verified": 0,
     "expert_verified": 0
+  },
+  "previous_head": "abbd560e168637ccc6da903120d20257dd25db86",
+  "v02": {
+    "section": "泄㵼",
+    "section_index": 1,
+    "sections_total": 6,
+    "source_blob": "b5378065b80f18e821252d661074895f74f34fdc",
+    "source_lines_covered": [
+      8,
+      139
+    ],
+    "physical_text_rows": 118,
+    "codepoints": 2340,
+    "layer_segments": 24,
+    "candidates": 5,
+    "scan_verified": 0,
+    "expert_verified": 0,
+    "next_source_line": 140,
+    "validation": "JS exact span and layer coverage passed; Python specialist pending"
   }
 }

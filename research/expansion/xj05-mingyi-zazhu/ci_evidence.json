@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-02",
+  "baseline": {
+    "sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "run": 46865525303,
+    "result": "success"
+  },
+  "v01": {
+    "sha": "714861620bba8928fa3d1698023c2b3091250812",
+    "run": 46888305583,
+    "job": 143485223400,
+    "result": "success",
+    "steps": [
+      "work/validate_complete_corpus.py",
+      "work/audit_corpus.py",
+      "work/check_retrieval_inheritance.py",
+      "research/reproduce_sample.py",
+      "research/build_close_read_160.py",
+      "research/check_sample_snapshots.py",
+      "research/test_close_read_160.py",
+      "research/check_publication.py",
+      "research/test_simplified_reading.py"
+    ],
+    "note": "Existing workflow does not run XJ05 specialist Python."
+  },
+  "audit": {
+    "sha": "abbd560e168637ccc6da903120d20257dd25db86",
+    "run": 46917545885,
+    "result": "in_progress_at_query"
+  },
+  "local": "git ls-remote DNS failure; GitHub Actions executes actual Python in remote checkout."
+}

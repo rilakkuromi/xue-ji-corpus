@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-02",
+  "source": "Wikimedia Commons Category:薛氏醫案",
+  "catalog_url": "https://commons.wikimedia.org/wiki/Category:薛氏醫案",
+  "witnesses": [
+    {
+      "id": "00640566",
+      "title": "薛氏醫案·卷二十",
+      "file_page": "https://commons.wikimedia.org/wiki/File:CADAL00640566_薛氏醫案·卷二十.djvu",
+      "pages": 120,
+      "status": "catalog_located_not_downloaded_or_visually_collated"
+    },
+    {
+      "id": "00640567",
+      "title": "薛氏醫案·卷二十一~卷二十二",
+      "file_page": "https://commons.wikimedia.org/wiki/File:CADAL00640567_薛氏醫案·卷二十一~卷二十二.djvu",
+      "pages": 209,
+      "status": "catalog_located_not_downloaded_or_visually_collated"
+    },
+    {
+      "id": "00640568",
+      "title": "薛氏醫案·卷二十三~卷二十四",
+      "file_page": "https://commons.wikimedia.org/wiki/File:CADAL00640568_薛氏醫案·卷二十三~卷二十四.djvu",
+      "pages": 171,
+      "status": "catalog_located_not_downloaded_or_visually_collated"
+    },
+    {
+      "id": "00640569",
+      "title": "薛氏醫案·卷二十五",
+      "file_page": "https://commons.wikimedia.org/wiki/File:CADAL00640569_薛氏醫案·卷二十五.djvu",
+      "pages": 128,
+      "status": "catalog_located_not_downloaded_or_visually_collated"
+    }
+  ],
+  "v20_file": {
+    "id": "06040566",
+    "sha1_catalog": "43a26d4ec1f6753b208cb889069ccad5401abca4",
+    "bytes_catalog": 3646985,
+    "rights": "Commons PD Old and Public Domain Mark 1.0; original item source CADAL, verify exact edition and rights of scan before redistribution",
+    "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "physical_page_mapping": null
+  },
+  "other_witness": {
+    "title": "明醫難著 上",
+    "url": "https://commons.wikimedia.org/wiki/File:SSID-12640982_薛氏醫案二十四種_明醫難著_上.pdf",
+    "direct_pdf": "https://upload.wikimedia.org/wikipedia/commons/5/50/SSID-12640982_薛氏醫案二十四種_明醫難著_上.pdf",
+    "pages": 75,
+    "rights": "Commons PD-scan; edition identity unverified",
+    "status": "catalog available; PDF access failed, no screenshot or collation"
+  },
+  "additional_catalog": {
+    "title": "新刊明医杂著",
+    "url": "https://www.dpm.org.cn/ancient/yuanmingqing/151867.html",
+    "edition": "万历三十一年（1603）刘氏乔山堂刻本，二卷；故宫著录王纶撰、薛己注。二卷不能直接等同六卷。",
+    "status": "catalog_and_sample_image_links_only"
+  },
+  "limitations": "Local DNS unavailable; page image bytes and exact WYG edition relation not confirmed; do not mark any case scan-verified."
+}
