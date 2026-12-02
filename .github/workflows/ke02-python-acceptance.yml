@@ -1,0 +1,33 @@
+name: KE02 Python acceptance
+on:
+  push:
+    branches: ['research/ke02-python-acceptance']
+permissions:
+  contents: read
+jobs:
+  ke02:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install validator dependency
+        run: python -m pip install 'jsonschema==4.26.0'
+      - name: Verify fixed source
+        run: |
+          test "$(git hash-object outputs/薛己核心医案_结构化样本.md)" = e8459e27e93711c44357fafcf7d106f97ecaca26
+      - name: KE02 v0.1
+        run: python knowledge_engineering/ke02_formula_knowledge/validate.py
+      - name: KE02 v0.2
+        run: python knowledge_engineering/ke02_formula_knowledge/round2/validate_round2.py
+      - name: KE02 v0.3
+        run: python knowledge_engineering/ke02_formula_knowledge/unified/loader.py --research-only --validate
+      - name: Reject non-research invocation
+        run: |
+          if python knowledge_engineering/ke02_formula_knowledge/unified/loader.py; then
+            echo 'ERROR: missing research-only gate'; exit 1
+          fi
