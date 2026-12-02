@@ -24,7 +24,7 @@
   "nkcz_compared": 185,
   "strong_screening_count": 34,
   "validation": "JS SHA256 known vector, complete character coverage, candidate exact spans and IDs, roster checks passed; Python not executed",
-  "next": "QA-01 continue: check independent Python workflow result and fix any errors; obtain scan bytes and map folios; review 182 cases; do not expand WYG31–32 until gate resolved.",
+  "next": "QA-01 continue: obtain actual CADAL scan bytes and physical mapping; review 182 cases; reproduce ranking calculations; no new volumes until gate resolved.",
   "remote_commit": "resolve branch head",
   "candidates_other_note": "includes unresolved quotations, internal references and collective report; not all individual cases",
   "batch02": {
@@ -145,11 +145,13 @@
   },
   "qa01": {
     "audited_commit": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
-    "gate": "BLOCKED: independent Python result, real images and attribution review",
+    "gate": "BLOCKED: real case images, attribution review, algorithm reproduction",
     "records": 182,
     "exact_span_pass": 182,
     "source_files_located": 4,
     "scan_case_reviewed": 0,
-    "python_qa_commit": "d7e5df2254c3502a712974079aa1c65439c62119"
+    "python_qa_commit": "d7e5df2254c3502a712974079aa1c65439c62119",
+    "python_qa_result": "success",
+    "python_qa_run": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46927033998/job/143624631415"
   }
 }

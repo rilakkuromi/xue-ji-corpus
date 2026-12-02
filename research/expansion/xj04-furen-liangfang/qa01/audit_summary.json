@@ -68,8 +68,32 @@
   "rights": "No scan bytes uploaded",
   "python_qa_branch": "research/xj04-furen-liangfang-validation",
   "python_qa_commit": "d7e5df2254c3502a712974079aa1c65439c62119",
-  "python_qa_result": "not yet observed",
+  "python_qa_result": "success_actual_logs_verified",
   "existing_ci": "success at audited commit",
   "local_network": "git ls-remote failed DNS; PDF screenshot and case image thumbnail access failed",
-  "gate": "BLOCKED: independent Python result, real images and attribution review"
+  "gate": "BLOCKED: real case images, attribution review, algorithm reproduction",
+  "python_qa_proof": {
+    "validation_commit": "d7e5df2254c3502a712974079aa1c65439c62119",
+    "data_commit": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+    "job_id": 143624631415,
+    "run_id": 46927033998,
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46927033998/job/143624631415",
+    "python": "3.11.18",
+    "scripts": [
+      {
+        "path": "validate_batch01.py",
+        "status": "success"
+      },
+      {
+        "path": "batch02/validate_batch02.py",
+        "status": "success"
+      },
+      {
+        "path": "batch03/validate_batch03.py",
+        "status": "success"
+      }
+    ],
+    "proof": "Actual job logs retrieved. All three PASS lines verified. Standalone validation workflow only on dedicated branch.",
+    "limits": "Scripts verify integrity, not historical accuracy nor ranking algorithm reproduction."
+  }
 }

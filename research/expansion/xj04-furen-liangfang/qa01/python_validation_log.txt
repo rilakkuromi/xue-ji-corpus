@@ -1,0 +1,11 @@
+2026-12-02T16:36:19.4023284Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +d7e5df2254c3502a712974079aa1c65439c62119:refs/remotes/origin/research/xj04-furen-liangfang-validation
+2026-12-02T16:36:33.9139681Z  * [new ref]         d7e5df2254c3502a712974079aa1c65439c62119 -> origin/research/xj04-furen-liangfang-validation
+2026-12-02T16:36:34.9425081Z d7e5df2254c3502a712974079aa1c65439c62119
+2026-12-02T16:36:35.0890452Z python3 validate_batch01.py
+2026-12-02T16:36:35.0890891Z python3 batch02/validate_batch02.py
+2026-12-02T16:36:35.0891396Z python3 batch03/validate_batch03.py
+2026-12-02T16:36:35.1024036Z d7e5df2254c3502a712974079aa1c65439c62119
+2026-12-02T16:36:35.1121223Z Python 3.11.18
+2026-12-02T16:36:35.1578125Z PASS: source digest, line coverage, case spans, IDs, isolation, comparison roster and volume inventory
+2026-12-02T16:36:35.1877892Z PASS: batch02 source hashes, full coverage, candidate spans, unique IDs, statuses and roster
+2026-12-02T16:36:35.2209525Z PASS batch03
