@@ -1,0 +1,19 @@
+{
+  "CADAL": {
+    "status": "six_volume_openings_and_selected_ends_checked",
+    "evidence": "卷20–25卷首均有欽定四庫全書、薛氏醫案、明醫雜著、明薛己訂；卷24与卷25卷末可见藏印。主要目标页与固定 Kanripo WYG 对应。具体阁本底件、实体馆藏号、影印出版信息及源文件是否完全同源待核。",
+    "printed_head_collection_volumes": [20,21,22,23,24,25],
+    "original_author": "王綸（王節齋），据龙谷解题、台北国图馆藏说明及故宫著录",
+    "annotator": "薛己（书影卷端作訂，外部六卷书目作注）"
+  },
+  "bibliography": [
+    {"institution":"國家圖書館（臺灣）","shelfmark":"304.9 06248","source":"https://commons.wikimedia.org/wiki/File:NCL-06248_薛氏方書.pdf","evidence":"承應三年刊《薛氏方書》，馆藏说明著录王節齋撰、薛己注《明醫雜著》六卷。待核子目与逐叶书影。"},
+    {"institution":"龍谷大学大宮図書館","shelfmark":"690.9-31-4","source":"https://square.umin.ac.jp/mayanagi/paper03/ryukoku/zattyo.html","evidence":"真柳誠解题著录六卷四册，写字台本，明嘉靖三十年宋陽山刊。此次未取得影像。"},
+    {"institution":"東京大学東洋文化研究所図書室","source":"https://ci.nii.ac.jp/ncid/BB16937850?l=ja","evidence":"东溪堂梓行《薛氏醫按》，[13]–[17] 为王節齋集、薛己註《明醫雜著》六卷。此次未取得影像。"},
+    {"institution":"日本国立公文書館","shelfmark":"301-0148","source":"https://www.digital.archives.go.jp/img/1076281","evidence":"著录清东溪堂刊48册。图像查看器标示館内限定閲覧，待核实际收书、阅览条件及与东京大学本关系。"},
+    {"institution":"早稲田大学","shelfmark":"ヤ09 01063","source":"https://www.wul.waseda.ac.jp/kotenseki/html/ya09/ya09_01063/index.html","evidence":"目录题为《明医雑著》卷之一，王綸著。可作一卷本系统的候选见证；待读序、刊记、卷末和全文以核传承关系。"},
+    {"institution":"浙江图书馆","shelfmark":"国家珍贵古籍名录线索 11739（以原目录卷次为准）","evidence":"古籍名录检索命中明弘治十五年（1502）刻《明医杂著》一卷续一卷，王纶撰。尚无馆方书影核验。"},
+    {"institution":"故宫博物院","source":"https://www.dpm.org.cn/ancient/yuanmingqing/151867.html","evidence":"馆方目录及样图著录《新刊明医杂著》二卷，王纶撰，薛已注，万历三十一年（1603）刘氏乔山堂刻。尚未取得全书。"}
+  ],
+  "other_binaries_archived": 0
+}

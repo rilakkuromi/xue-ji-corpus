@@ -1,0 +1,75 @@
+{
+  "original_count": 4,
+  "physical_pages": 628,
+  "rendered_pages": 628,
+  "decode_errors": 0,
+  "sha1_and_bytes_match": 4,
+  "exact_png_duplicate_groups": [
+    [
+      [
+        "06040566",
+        1
+      ],
+      [
+        "06040567",
+        1
+      ],
+      [
+        "06040568",
+        1
+      ],
+      [
+        "06040569",
+        1
+      ]
+    ]
+  ],
+  "low_dark_fraction_threshold": 0.025,
+  "low_dark_fraction_review_candidates": [
+    [
+      "06040567",
+      209
+    ],
+    [
+      "06040569",
+      49
+    ],
+    [
+      "06040569",
+      51
+    ]
+  ],
+  "confirmed_no_body_pages": [
+    {
+      "source_id": "06040569",
+      "djvu_page_1": 49,
+      "note": "卷二十五24a，栏内无正文，电子有空页标"
+    },
+    {
+      "source_id": "06040569",
+      "djvu_page_1": 50,
+      "note": "卷二十五24b，栏内无正文，电子无对应页标"
+    },
+    {
+      "source_id": "06040569",
+      "djvu_page_1": 51,
+      "note": "卷二十五25a，栏内无正文，电子有空页标"
+    },
+    {
+      "source_id": "06040567",
+      "djvu_page_1": 209,
+      "note": "卷二十二卷末題署，非物理空白"
+    },
+    {
+      "source_id": "06040568",
+      "djvu_page_1": 171,
+      "note": "卷二十四卷末題署及印，非物理空白"
+    },
+    {
+      "source_id": "06040569",
+      "djvu_page_1": 128,
+      "note": "卷二十五卷末題署及印，非物理空白"
+    }
+  ],
+  "scope": "文件完整、628页解码。低墨率及精确重复仅为筛查，叶序、近重复及历史缺叶仍需逐页人工复查。"
+}
