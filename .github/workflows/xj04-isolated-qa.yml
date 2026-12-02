@@ -24,3 +24,5 @@ jobs:
           python3 validate_batch01.py
           python3 batch02/validate_batch02.py
           python3 batch03/validate_batch03.py
+      - name: Download and verify CADAL file bytes without redistribution
+        run: python3 research/expansion/xj04-furen-liangfang/qa01/check_scan_bytes.py
