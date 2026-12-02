@@ -29,3 +29,7 @@
 
 ## XJ05-SCAN 接收与图读批次01
 固定交接 f99dda664e5c4a27f4ff38a13f9f54204fa8e6e4；证据包 6beda59cf3342a7eab2c2924c29c5d9e417ac00f；名册 d958c48ee94094fbca6b529cfe49523fb160ef00。通过 GitHub base64 ZIP 解码、成员 CRC32 校验并直接查看原图；本批 9 整案、3 局部、54 待核（66案）；另核16a两处闕。详 scan_collation_batch01.jsonl、scan_issue_findings_batch01.json、scan_review_status.jsonl。完整图读仅指本见证跨度，不意味着归属确认、临床效验或专家审核。冻结原文/案号不变。卷21痢疾下一批。
+
+
+## 图读批次02
+卷21痢疾9案C006–014整案起止、跨叶、邻接按语已从固定优先PNG直接核验。8张完整页面（9b、10a、10b、11a、11b、13b、15b、16a）实际解压并CRC32校验。10a服痛、10b去後似痢非痢、13b李宜散及當源、15b先太安人及陳子復均见原图，保留冻结文本和疑难标注。卷21前两篇14/14整案；全名册18整案、3局部、45待核。证据scan_collation_batch02.jsonl；全量状态scan_review_status.jsonl。专家复核0；尚未独立重算PNG SHA256，未运行全库Python，禁止等同正式验收。
