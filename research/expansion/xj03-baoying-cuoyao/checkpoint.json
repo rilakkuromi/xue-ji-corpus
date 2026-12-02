@@ -1,0 +1,31 @@
+{
+  "batch": "01",
+  "date": "2026-12-02",
+  "upstream_sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "source_sha": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+  "branch": "research/xj03-baoying-cuoyao",
+  "previous_commit": "6921db8dcf018dd280a4c3881e6fca73690db366",
+  "source_files_read": 20,
+  "source_files_expected": 20,
+  "lexical_anchor_count": 1480,
+  "candidate_count_reviewed": 14,
+  "individual_attribution_confirmed": 0,
+  "attribution_pending": 14,
+  "scan_reviewed": 0,
+  "expert_reviewed": 0,
+  "simplified": 0,
+  "vernacular": 0,
+  "complete_volume_case_review": 0,
+  "bycy_ids_aligned": 0,
+  "bycy_ids_expected": 119,
+  "exact_full_passage_match": 0,
+  "rights_status": "full_text_redistribution_held",
+  "next": [
+    "complete volume 54 manual line coverage",
+    "retrieve independent scans",
+    "resolve missing leaf markers and numbering",
+    "read priority passages 58 and 63 with complete case boundaries",
+    "align BYCY case IDs"
+  ],
+  "commit_note": "This checkpoint records parent commit; actual checkpoint commit is branch head when created."
+}
