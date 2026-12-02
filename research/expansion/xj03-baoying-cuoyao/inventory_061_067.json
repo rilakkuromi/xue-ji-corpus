@@ -1,0 +1,5986 @@
+{
+ "source_commit": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+ "method": "Raw line positions, leading 3 ideographic spaces = heading candidate (false positives possible); trimmed line regex = case anchor, not a complete occurrence count. No modern interpretation. Raw text retained at immutable source URLs.",
+ "volumes": [
+  {
+   "skqs_volume": 61,
+   "sequence": 8,
+   "title": "　　保嬰撮要八¶",
+   "responsibility": "　　　　　　　　　　　　　明　薛已　訂¶",
+   "file": "KR3e0070_061.txt",
+   "source_url": "https://github.com/kanripo/KR3e0070/blob/209c8bf77fe33f1e533689e83a73861403d5eb9e/KR3e0070_061.txt",
+   "git_blob_sha": "f399c430cad30e42ce843a4aa1a7260d45bf40ce",
+   "acquired": "2026-12-02",
+   "rights": "CC BY-SA version unspecified per upstream NOTICE; index only pending direct rights check",
+   "line_count": 835,
+   "page_markers": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-1a>¶",
+     "line": 7
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-1b>¶",
+     "line": 16
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-2a>¶",
+     "line": 25
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-2b>¶",
+     "line": 34
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-3a>¶",
+     "line": 43
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-3b>¶",
+     "line": 52
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-4a>¶",
+     "line": 61
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-4b>¶",
+     "line": 70
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-5a>¶",
+     "line": 79
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-5b>¶",
+     "line": 88
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-6a>¶",
+     "line": 97
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-6b>¶",
+     "line": 106
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-7a>¶",
+     "line": 115
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-7b>¶",
+     "line": 124
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-8a>¶",
+     "line": 133
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-8b>¶",
+     "line": 142
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-9a>¶",
+     "line": 151
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-9b>¶",
+     "line": 160
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-10a>¶",
+     "line": 169
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-10b>¶",
+     "line": 178
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-11a>¶",
+     "line": 187
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-11b>¶",
+     "line": 196
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-12a>¶",
+     "line": 205
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-12b>¶",
+     "line": 214
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-13a>¶",
+     "line": 223
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-13b>¶",
+     "line": 232
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-14a>¶",
+     "line": 241
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-14b>¶",
+     "line": 250
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-15a>¶",
+     "line": 259
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-15b>¶",
+     "line": 268
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-16a>¶",
+     "line": 277
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-16b>¶",
+     "line": 286
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-17a>¶",
+     "line": 295
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-17b>¶",
+     "line": 304
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-18a>¶",
+     "line": 313
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-18b>¶",
+     "line": 322
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-19a>¶",
+     "line": 331
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-19b>¶",
+     "line": 340
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-20a>¶",
+     "line": 349
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-20b>¶",
+     "line": 358
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-21a>¶",
+     "line": 367
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-21b>¶",
+     "line": 376
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-22a>¶",
+     "line": 385
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-22b>¶",
+     "line": 394
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-23a>¶",
+     "line": 403
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-23b>¶",
+     "line": 412
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-24a>¶",
+     "line": 421
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-24b>¶",
+     "line": 430
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-25a>¶",
+     "line": 439
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-25b>¶",
+     "line": 448
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-26a>¶",
+     "line": 457
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-26b>¶",
+     "line": 466
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-27a>¶",
+     "line": 475
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-27b>¶",
+     "line": 484
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-28a>¶",
+     "line": 493
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-28b>¶",
+     "line": 502
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-29a>¶",
+     "line": 511
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-29b>¶",
+     "line": 520
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-30a>¶",
+     "line": 529
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-30b>¶",
+     "line": 538
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-31a>¶",
+     "line": 547
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-31b>¶",
+     "line": 556
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-32a>¶",
+     "line": 565
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-32b>¶",
+     "line": 574
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-33a>¶",
+     "line": 583
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-33b>¶",
+     "line": 592
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-34a>¶",
+     "line": 601
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-34b>¶",
+     "line": 610
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-35a>¶",
+     "line": 619
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-35b>¶",
+     "line": 628
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-36a>¶",
+     "line": 637
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-36b>¶",
+     "line": 646
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-37a>¶",
+     "line": 655
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-37b>¶",
+     "line": 664
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-38a>¶",
+     "line": 673
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-38b>¶",
+     "line": 682
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-39a>¶",
+     "line": 691
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-39b>¶",
+     "line": 700
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-40a>¶",
+     "line": 709
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-40b>¶",
+     "line": 718
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-41a>¶",
+     "line": 727
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-41b>¶",
+     "line": 736
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-42a>¶",
+     "line": 745
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-42b>¶",
+     "line": 754
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-43a>¶",
+     "line": 763
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-43b>¶",
+     "line": 772
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-44a>¶",
+     "line": 781
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-44b>¶",
+     "line": 790
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-45a>¶",
+     "line": 799
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-45b>¶",
+     "line": 808
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-46a>¶",
+     "line": 817
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-46b>¶",
+     "line": 826
+    }
+   ],
+   "heading_candidates": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-1a>¶",
+     "line": 12,
+     "text": "脱肛"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-1b>¶",
+     "line": 21,
+     "text": "治驗"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-4b>¶",
+     "line": 71,
+     "text": "肛門作痒"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-5a>¶",
+     "line": 82,
+     "text": "治驗"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-7b>¶",
+     "line": 126,
+     "text": "便血尿血"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-8b>¶",
+     "line": 143,
+     "text": "治驗"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-14a>¶",
+     "line": 248,
+     "text": "大便不通"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-15a>¶",
+     "line": 263,
+     "text": "治驗"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-16a>¶",
+     "line": 283,
+     "text": "小便不通"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-17b>¶",
+     "line": 307,
+     "text": "治驗"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-18b>¶",
+     "line": 330,
+     "text": "木通　甘草(炙各/一兩)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-19b>¶",
+     "line": 346,
+     "text": "諸淋"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-21a>¶",
+     "line": 368,
+     "text": "治驗"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-22a>¶",
+     "line": 390,
+     "text": "海金沙　山梔子(各等/分)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-23b>¶",
+     "line": 415,
+     "text": "遺尿"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-24a>¶",
+     "line": 425,
+     "text": "治驗"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-25b>¶",
+     "line": 454,
+     "text": "白濁"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-26b>¶",
+     "line": 468,
+     "text": "治驗"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-28a>¶",
+     "line": 501,
+     "text": "滑石　甘草(各一錢/五分)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-28b>¶",
+     "line": 506,
+     "text": "橘皮(各半/兩)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-30a>¶",
+     "line": 530,
+     "text": "疳症"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-32a>¶",
+     "line": 569,
+     "text": "治騐"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-35b>¶",
+     "line": 636,
+     "text": "白雷丸(破開赤/者不用)青皮(各半/兩)麝香(二錢/另研)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-39b>¶",
+     "line": 701,
+     "text": "川黄連　蝦蟆灰(各等/分)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-39b>¶",
+     "line": 708,
+     "text": "橘紅　史君子(焙各/二錢)蝦蟆(炙焦/三錢)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-44b>¶",
+     "line": 798,
+     "text": "二便色白"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-45b>¶",
+     "line": 812,
+     "text": "治驗"
+    }
+   ],
+   "case_start_candidates": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-1b>¶",
+     "line": 22,
+     "anchor": "一小兒痢後脱肛飲食少思面色青黄余謂脾土虧¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-2a>¶",
+     "line": 31,
+     "anchor": "一小兒脱肛半載侵晨便泄兩目白多用升補脾氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-2b>¶",
+     "line": 35,
+     "anchor": "一小兒痢乆脱肛目睛多白面色漸黄余用補中益¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-2b>¶",
+     "line": 37,
+     "anchor": "一小兒小便先頻數澁滯次下痢脱肛乆而不愈余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-2b>¶",
+     "line": 40,
+     "anchor": "一小兒脱肛用寒涼之藥肢體倦怠飲食少思肛門¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-3a>¶",
+     "line": 44,
+     "anchor": "一小兒肛門腫痛出血水年餘未愈忽吐血便血皆¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-3a>¶",
+     "line": 47,
+     "anchor": "一小兒脱肛雜用除濕袪風收濇等藥面黄體倦少¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-3b>¶",
+     "line": 53,
+     "anchor": "一小兒因咳𠻳服化痰等藥或作或徹服滚痰丸更¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-3b>¶",
+     "line": 57,
+     "anchor": "一小兒患痢脱肛色赤或痛用補中益氣湯送香連¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-5a>¶",
+     "line": 83,
+     "anchor": "一小兒嗜膏粱甘味患疥瘡余謂當禁其厚味急用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-5a>¶",
+     "line": 87,
+     "anchor": "一小兒肛門作痒耳前後結小核如貫珠隱於肌肉¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-5b>¶",
+     "line": 92,
+     "anchor": "一小兒十二嵗肛門作痒或脱出或大便血遍身生¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-6a>¶",
+     "line": 98,
+     "anchor": "一小兒十五嵗兩目白翳遍身似疥非疥肛門作痒¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-6a>¶",
+     "line": 104,
+     "anchor": "一小兒肛門作痒悞以為痔服槐角丸等藥肢體消¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-6b>¶",
+     "line": 109,
+     "anchor": "一小兒七嵗飲食過多即作瀉面色青黄服峻利尅¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-7a>¶",
+     "line": 118,
+     "anchor": "一小兒肛門作痒屬大腸經風熱用槐角丸而愈¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-7a>¶",
+     "line": 119,
+     "anchor": "一小兒肛門連陰囊痒出水淋漓屬肝經濕熱也用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-7a>¶",
+     "line": 121,
+     "anchor": "一小兒嗜甘肥肛門作痒發熱作渴雜用清熱之氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-8b>¶",
+     "line": 144,
+     "anchor": "一小兒七嵗食菱芡過多腹脹發熱大便不通小便¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-8b>¶",
+     "line": 147,
+     "anchor": "一小兒因乳母飲酒小便出血用八正散去大黄加¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-8b>¶",
+     "line": 149,
+     "anchor": "一小兒小便見血或咳血衂血此脾肺虚熱食後用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-9a>¶",
+     "line": 153,
+     "anchor": "一小兒稟父氣不足不時便血用六味地黄丸補中¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-9a>¶",
+     "line": 156,
+     "anchor": "一小兒便血兩足發熱齒齦潰臭朝用六味地黄丸¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-9a>¶",
+     "line": 159,
+     "anchor": "一小兒稟父腎虚便血作渴足熱形瘦用六味丸㝷¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-9b>¶",
+     "line": 163,
+     "anchor": "一小兒便血面青脇痛小便頻數此肝木侮脾土而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-9b>¶",
+     "line": 166,
+     "anchor": "一小兒便血發熱作渇飲冷用黄連解毒湯一劑熱¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-10a>¶",
+     "line": 171,
+     "anchor": "一小兒便血作渴少食先用七味白术散渴止食進¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-10a>¶",
+     "line": 175,
+     "anchor": "一小兒食生冷果品腹脹作痛發熱作渇大便不利¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-10a>¶",
+     "line": 177,
+     "anchor": "一小兒尿血兩足發熱用六味地黄丸而愈後患痢¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-10b>¶",
+     "line": 181,
+     "anchor": "一小兒尿血面青脇痛小便頻數用五味異功散加¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-10b>¶",
+     "line": 183,
+     "anchor": "一小兒乆患便血屬脾胃虚熱也諸藥不應用人參¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-10b>¶",
+     "line": 186,
+     "anchor": "一小兒便血面黄腹脹用四味肥兒丸及補中益氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-11a>¶",
+     "line": 190,
+     "anchor": "一小兒八嵗腹脹臍凸大便下血如痢小便色赤似¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-11b>¶",
+     "line": 197,
+     "anchor": "一小兒年十一嵗因勞發熱尿血小便不利先用清¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-11b>¶",
+     "line": 199,
+     "anchor": "一小兒便血服寒藥過多腹脹小便不利其血益甚¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-15a>¶",
+     "line": 264,
+     "anchor": "一小兒食膏粱之味大便不通飲冷發熱用清涼飲¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-15a>¶",
+     "line": 267,
+     "anchor": "一小兒食粽停滯大便不通痛不可忍手足發搐用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-15b>¶",
+     "line": 271,
+     "anchor": "一小兒大便不通審乳母飲食厚味所致用清胃散¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-15b>¶",
+     "line": 275,
+     "anchor": "一小兒因乳母暴怒大便不通兒亦患之兼用加味¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-17b>¶",
+     "line": 308,
+     "anchor": "一小兒十四嵗肢體倦怠發熱晡熱口乾作渴吐痰¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-17b>¶",
+     "line": 311,
+     "anchor": "一小兒五嵗小便不利用五苓散分利澹泄之藥益¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-18a>¶",
+     "line": 316,
+     "anchor": "一小兒八嵗先小便澁滯服五苓散益甚加木通車¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-18a>¶",
+     "line": 320,
+     "anchor": "一小兒八嵗先因小便黄赤服五苓導赤等散後患¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-21a>¶",
+     "line": 369,
+     "anchor": "一小兒小便不通服五苓之類不應頦間及左腮色¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-21a>¶",
+     "line": 373,
+     "anchor": "一小兒小便不利莖中澁痛時或尿血此稟父腎熱¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-21b>¶",
+     "line": 378,
+     "anchor": "一小兒小便不利衂血鼻色赤屬脾肺有熱也用濟¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-21b>¶",
+     "line": 381,
+     "anchor": "一小兒十五嵗所賦虚怯且近女色小便滴&KR0377;誤服¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-24a>¶",
+     "line": 426,
+     "anchor": "一小兒眼胞微腫咳𠻳惡心小便泔白余謂脾疳食¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-24b>¶",
+     "line": 431,
+     "anchor": "一小兒三嵗素遺尿余視其兩頦微赤此稟父腎與¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-24b>¶",
+     "line": 434,
+     "anchor": "一小兒四嵗飲食少思便泄腹痛素遺尿額頦青黒¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-26b>¶",
+     "line": 469,
+     "anchor": "一小兒發熱懶食小便良乆變白余用四味肥兒丸¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-26b>¶",
+     "line": 473,
+     "anchor": "一小兒面色痿黄眼胞微腫作渴腹脹飲食少思小¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-27a>¶",
+     "line": 477,
+     "anchor": "一女子小便或黄或白後前陰痒出水此乃肝經濕¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-27a>¶",
+     "line": 480,
+     "anchor": "一小兒兩耳後腦下名經一核小便白濁面色痿黄¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-27a>¶",
+     "line": 483,
+     "anchor": "一小兒白濁兩耳内耳外生瘡膿水淋漓用大蘆薈¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-27b>¶",
+     "line": 487,
+     "anchor": "一小兒白濁形氣甚虚發熱作渴余謂肝腎虚羸也¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-27b>¶",
+     "line": 491,
+     "anchor": "一小兒白濁發熱口乾體瘦骨立余謂腎經虚羸朝¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-32b>¶",
+     "line": 580,
+     "anchor": "一女子十二嵗目生白翳面黄浮腫口乾作瀉用四¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-32b>¶",
+     "line": 582,
+     "anchor": "一小兒頭搖目劄口渇下血此肝經血虚風熱也用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-33a>¶",
+     "line": 586,
+     "anchor": "一小兒十一嵗兩耳後腦下各結一核色不變不痛¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-33a>¶",
+     "line": 589,
+     "anchor": "一小兒鼻外生瘡不時揉擦延及兩耳又一小兒視¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-33a>¶",
+     "line": 591,
+     "anchor": "一小兒水入耳内耳外生瘡膿水淋漓經嵗不愈余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-33b>¶",
+     "line": 594,
+     "anchor": "一小兒遍身如疥或痒或痛肌體消瘦日夜發熱口¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-33b>¶",
+     "line": 596,
+     "anchor": "一小兒數嵗腦後並結二核肉色如故亦不覺痛用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-33b>¶",
+     "line": 599,
+     "anchor": "一小兒腹内結塊小便不調此肝經内疳也用龍膽¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-34a>¶",
+     "line": 602,
+     "anchor": "一小兒自生後兩目赤腫或作痒或生翳此胎稟肝¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-34a>¶",
+     "line": 604,
+     "anchor": "一小兒患瘰&KR1031;小便頻數兩目連劄作嘔少食泄瀉¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-34a>¶",
+     "line": 607,
+     "anchor": "一小兒食泥土困睡泄瀉遍身如疥此脾經内外疳¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-34a>¶",
+     "line": 609,
+     "anchor": "一小兒面黄頰赤發熱作渇睡中驚悸此心經内外¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-34b>¶",
+     "line": 612,
+     "anchor": "一小兒患前症兼掌心發熱遍身如疥用安神肥兒¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-34b>¶",
+     "line": 614,
+     "anchor": "一小兒咳𠻳寒熱咽喉不利鼻上有瘡久不結痂此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-34b>¶",
+     "line": 616,
+     "anchor": "一小兒下疳潰痛爪黒面黧遍身生疥此肝經内外¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-35a>¶",
+     "line": 623,
+     "anchor": "一小兒四肢消瘦肚腹漸大寒熱嗜臥作渇引飲此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-35a>¶",
+     "line": 626,
+     "anchor": "一小兒患疳虚症悉具熱如火炙病狀不能盡述朝¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-35b>¶",
+     "line": 631,
+     "anchor": "一小兒四肢消瘦肚腹脹大行步不能作渇發熱去¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-45b>¶",
+     "line": 813,
+     "anchor": "一小兒每食停滯大便色白而頻先用大安丸異功¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-45b>¶",
+     "line": 816,
+     "anchor": "一小兒患前症停食發熱先用大安丸而愈後患腹¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-46a>¶",
+     "line": 819,
+     "anchor": "一小兒患前症兼自痢用異功散加升麻柴胡而愈¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_061-46a>¶",
+     "line": 821,
+     "anchor": "一小兒患前症服驅逐之劑手足並冷作渴少食此¶"
+    }
+   ],
+   "scan_status": "not_started",
+   "expert_status": "not_started"
+  },
+  {
+   "skqs_volume": 62,
+   "sequence": 9,
+   "title": "　　保嬰撮要九¶",
+   "responsibility": "　　　　　　　　　　　　　眀　薛已　訂¶",
+   "file": "KR3e0070_062.txt",
+   "source_url": "https://github.com/kanripo/KR3e0070/blob/209c8bf77fe33f1e533689e83a73861403d5eb9e/KR3e0070_062.txt",
+   "git_blob_sha": "015fed61ceb79e7cf6320f3e07fb4ae093c08081",
+   "acquired": "2026-12-02",
+   "rights": "CC BY-SA version unspecified per upstream NOTICE; index only pending direct rights check",
+   "line_count": 835,
+   "page_markers": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-1a>¶",
+     "line": 7
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-1b>¶",
+     "line": 16
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-2a>¶",
+     "line": 25
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-2b>¶",
+     "line": 34
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-3a>¶",
+     "line": 43
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-3b>¶",
+     "line": 52
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-4a>¶",
+     "line": 61
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-4b>¶",
+     "line": 70
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-5a>¶",
+     "line": 79
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-5b>¶",
+     "line": 88
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-6a>¶",
+     "line": 97
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-6b>¶",
+     "line": 106
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-7a>¶",
+     "line": 115
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-7b>¶",
+     "line": 124
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-8a>¶",
+     "line": 133
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-8b>¶",
+     "line": 142
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-9a>¶",
+     "line": 151
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-9b>¶",
+     "line": 160
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-10a>¶",
+     "line": 169
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-10b>¶",
+     "line": 178
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-11a>¶",
+     "line": 187
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-11b>¶",
+     "line": 196
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-12a>¶",
+     "line": 205
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-12b>¶",
+     "line": 214
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-13a>¶",
+     "line": 223
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-13b>¶",
+     "line": 232
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-14a>¶",
+     "line": 241
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-14b>¶",
+     "line": 250
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-15a>¶",
+     "line": 259
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-15b>¶",
+     "line": 268
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-16a>¶",
+     "line": 277
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-16b>¶",
+     "line": 286
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-17a>¶",
+     "line": 295
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-17b>¶",
+     "line": 304
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-18a>¶",
+     "line": 313
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-18b>¶",
+     "line": 322
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-19a>¶",
+     "line": 331
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-19b>¶",
+     "line": 340
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-20a>¶",
+     "line": 349
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-20b>¶",
+     "line": 358
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-21a>¶",
+     "line": 367
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-21b>¶",
+     "line": 376
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-22a>¶",
+     "line": 385
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-22b>¶",
+     "line": 394
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-23a>¶",
+     "line": 403
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-23b>¶",
+     "line": 412
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-24a>¶",
+     "line": 421
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-24b>¶",
+     "line": 430
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-25a>¶",
+     "line": 439
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-25b>¶",
+     "line": 448
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-26a>¶",
+     "line": 457
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-26b>¶",
+     "line": 466
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-27a>¶",
+     "line": 475
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-27b>¶",
+     "line": 484
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-28a>¶",
+     "line": 493
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-28b>¶",
+     "line": 502
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-29a>¶",
+     "line": 511
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-29b>¶",
+     "line": 520
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-30a>¶",
+     "line": 529
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-30b>¶",
+     "line": 538
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-31a>¶",
+     "line": 547
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-31b>¶",
+     "line": 556
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-32a>¶",
+     "line": 565
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-32b>¶",
+     "line": 574
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-33a>¶",
+     "line": 583
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-33b>¶",
+     "line": 592
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-34a>¶",
+     "line": 601
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-34b>¶",
+     "line": 610
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-35a>¶",
+     "line": 619
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-35b>¶",
+     "line": 628
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-36a>¶",
+     "line": 637
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-36b>¶",
+     "line": 646
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-37a>¶",
+     "line": 655
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-37b>¶",
+     "line": 664
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-38a>¶",
+     "line": 673
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-38b>¶",
+     "line": 682
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-39a>¶",
+     "line": 691
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-39b>¶",
+     "line": 700
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-40a>¶",
+     "line": 709
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-40b>¶",
+     "line": 718
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-41a>¶",
+     "line": 727
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-41b>¶",
+     "line": 736
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-42a>¶",
+     "line": 745
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-42b>¶",
+     "line": 754
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-43a>¶",
+     "line": 763
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-43b>¶",
+     "line": 772
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-44a>¶",
+     "line": 781
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-44b>¶",
+     "line": 790
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-45a>¶",
+     "line": 799
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-45b>¶",
+     "line": 808
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-46a>¶",
+     "line": 817
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-46b>¶",
+     "line": 826
+    }
+   ],
+   "heading_candidates": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-1a>¶",
+     "line": 12,
+     "text": "吐血"
+    }
+   ],
+   "case_start_candidates": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-2b>¶",
+     "line": 35,
+     "anchor": "一小兒年十餘嵗鼻衂肝脉弦數肝藏血此肝火血¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-2b>¶",
+     "line": 39,
+     "anchor": "一小兒乆鼻衂右顋鼻凖㣲赤此脾胃傳熱於肺而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-2b>¶",
+     "line": 42,
+     "anchor": "一小兒壯熱吐血或兼衂血右顋鼻凖赤色乃肺胃¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-3a>¶",
+     "line": 46,
+     "anchor": "一小兒吐血不止鼻凖赤色審其乳母有鬱熱用加¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-3a>¶",
+     "line": 49,
+     "anchor": "一小兒因母屢恚怒發熱吐血或時衂用加味小柴¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-3b>¶",
+     "line": 55,
+     "anchor": "一小兒十嵗因傷厚味吐血用濟生犀角地黄湯解¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-3b>¶",
+     "line": 58,
+     "anchor": "一小兒吐血因乳母火鬰發熱兩脇作痛後吐血以¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-4a>¶",
+     "line": 63,
+     "anchor": "一女子年十四嵗因驚寒熱發搐服鎮驚之藥更吐¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-4a>¶",
+     "line": 68,
+     "anchor": "一女子十三嵗因怒吐血咬牙發搐用加味逍遥散¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-4b>¶",
+     "line": 73,
+     "anchor": "一小兒十四嵗發熱吐血屬足三隂虗余謂宜補中¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-7b>¶",
+     "line": 127,
+     "anchor": "一小兒十三嵗&KR0405;赤驚悸發熱形體羸痩不時&KR0405;白¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-8b>¶",
+     "line": 143,
+     "anchor": "一小兒八嵗&KR0405;常青色或時色赤日間目劄夜睡咬¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-9a>¶",
+     "line": 157,
+     "anchor": "一小兒脾氣虗弱飲食停滯發熱作渇服㵼黄散不¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-10a>¶",
+     "line": 171,
+     "anchor": "一小兒五嵗形氣虗羸睡中咬牙夜間遺尿日間頻¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-10a>¶",
+     "line": 177,
+     "anchor": "一小兒年十一嵗&KR0405;白或赤足軟不能乆行用地黄¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-10b>¶",
+     "line": 186,
+     "anchor": "一小兒體素虗弱患咳𠻳痰涎服痰藥而痰益甚余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-11b>¶",
+     "line": 197,
+     "anchor": "一小兒形痩不時咳𠻳自用参蘇飲一劑更加喘急¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-12a>¶",
+     "line": 207,
+     "anchor": "一小兒五嵗尚飲乳耳前後頸間至缺盆以手推尋¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-12a>¶",
+     "line": 212,
+     "anchor": "一小兒患虗羸耳出穢水左手尺闗洪數而無力余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-12b>¶",
+     "line": 217,
+     "anchor": "一小兒患症如前肢體消痩&KR0405;色痿黄大便酸臭此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-12b>¶",
+     "line": 219,
+     "anchor": "一小兒體痩腹大寒熱嗜卧作渇引飲以白术散為¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-12b>¶",
+     "line": 222,
+     "anchor": "一小兒患前症身熱如炙此肝疳之症也朝用異功¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-13a>¶",
+     "line": 226,
+     "anchor": "一小兒停食發熱服芩連三稜等劑飲食日少胸腹¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-13a>¶",
+     "line": 230,
+     "anchor": "一小兒虗羸昏倦咳𠻳驚悸自用参蘇散一劑更加¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-13b>¶",
+     "line": 235,
+     "anchor": "一小兒九嵗吞酸惡食肌體消痩腹中作痛余謂食¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-18a>¶",
+     "line": 321,
+     "anchor": "一小兒傷食吐㵼不已後便泄青色睡而露睛手足¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-18b>¶",
+     "line": 326,
+     "anchor": "一小兒盛暑嘔吐飱泄服黄連香薷飲益甚用白虎¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-18b>¶",
+     "line": 329,
+     "anchor": "一小兒因傷乳食雜用消導之藥遂變痢久而不愈¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-19a>¶",
+     "line": 332,
+     "anchor": "一小兒手足常冷腹中作痛飲食難化余謂胃氣虗¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-19a>¶",
+     "line": 335,
+     "anchor": "一小兒九嵗素惡風寒飲食少思至秋冬口鼻吸氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-22a>¶",
+     "line": 388,
+     "anchor": "一小兒傷食腹脹胸滿有痰余用異功散而痊後復¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-22a>¶",
+     "line": 392,
+     "anchor": "一小兒腹脹惡食寒熱惡心症類外感余曰氣口脉¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-22b>¶",
+     "line": 396,
+     "anchor": "一小兒傷風咳𠻳痰湧用六君桔梗桑皮杏仁而愈¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-22b>¶",
+     "line": 402,
+     "anchor": "一小兒胸腹脹痛寒熱頓悶以手按腹即哭此飲食¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-23a>¶",
+     "line": 407,
+     "anchor": "一小兒飲食停滯服消𨗳之劑飲食既消熱尚未退¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-23a>¶",
+     "line": 409,
+     "anchor": "一小兒先因飲食停滯服尅伐之劑更加腹痛按之¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-23b>¶",
+     "line": 414,
+     "anchor": "一小兒&KR0405;色青白飲食難化大便頻泄或用消積化¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-23b>¶",
+     "line": 420,
+     "anchor": "一小兒患前症腹痛服攻下之劑發熱不已大便不化¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-27a>¶",
+     "line": 480,
+     "anchor": "一小兒傷食腹脹服尅伐之劑小便澁滯改服五苓¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-27b>¶",
+     "line": 485,
+     "anchor": "一小兒患前症小便赤頻盗汗發熱朝間用補中益¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-27b>¶",
+     "line": 488,
+     "anchor": "一小兒患前症飲食少思大便不實先用補中益氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-27b>¶",
+     "line": 492,
+     "anchor": "一小兒小腹脹墜小便澁滯午前為甚以補中益氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-29b>¶",
+     "line": 524,
+     "anchor": "一小兒患蟲動心痛先服大蕪荑湯下瘀穢反作嘔¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-29b>¶",
+     "line": 527,
+     "anchor": "一小兒吐㵼将愈心痛吐水手足並冷忽自手按心¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-30a>¶",
+     "line": 530,
+     "anchor": "一小兒病後吐水心間作痛余謂胃氣虗寒用五味¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-32a>¶",
+     "line": 568,
+     "anchor": "一小兒隂囊赤腫余作胎毒治瘥後發熱痰盛等症¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-32a>¶",
+     "line": 573,
+     "anchor": "一小兒隂莖作痒小便頻數此屬肝火之症反服五¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-32b>¶",
+     "line": 577,
+     "anchor": "一小兒莖痿濕痒後隂嚢焮腫莖中作痛時出白津¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-32b>¶",
+     "line": 579,
+     "anchor": "一小兒睪丸作痛小便赤澁寒熱作嘔乃肝脾之疝¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-32b>¶",
+     "line": 581,
+     "anchor": "一小兒睪丸腫鞭小便黄澁用小柴胡湯加車前子¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-33a>¶",
+     "line": 584,
+     "anchor": "一小兒莖中作痒一小兒下疳潰爛作痛發熱一小¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-33a>¶",
+     "line": 588,
+     "anchor": "一小兒小便澁滯隂嚢腫痛寒熱此肝經濕熱也用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-33a>¶",
+     "line": 591,
+     "anchor": "一小兒隂嚢赤腫因乳母怒氣及飲酒而發余審之¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-33b>¶",
+     "line": 595,
+     "anchor": "一小兒隂嚢腫痛小便赤澁用加味小柴胡湯加漏¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-33b>¶",
+     "line": 597,
+     "anchor": "一小兒禀肝腎虗弱睪丸常腫用六味地黄丸料加¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-34a>¶",
+     "line": 602,
+     "anchor": "一小兒腹内一塊攻痛小便不調用龍膽㵼肝湯蘆¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-36a>¶",
+     "line": 638,
+     "anchor": "一小兒發熱作渇用㵼黄散大便重墜口角流涎仍¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-36b>¶",
+     "line": 647,
+     "anchor": "一小兒吐㵼後患渇症飲食少思肌肉消痩用七味¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-36b>¶",
+     "line": 650,
+     "anchor": "一小兒嗜膏粱甘味發熱作渇小便白濁用四味肥¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-36b>¶",
+     "line": 654,
+     "anchor": "一小兒&KR0405;目色白患渇症唾痰發熱服清熱化痰之¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-37a>¶",
+     "line": 659,
+     "anchor": "一小兒十五嵗用心太過兩足發熱日晡益甚服人¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-40a>¶",
+     "line": 715,
+     "anchor": "一小兒煩躁驚悸熱渇飲冷額間色赤此心經實熱¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-40a>¶",
+     "line": 717,
+     "anchor": "一小兒痢後發熱煩躁用四君當歸升麻柴胡頓安¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-40b>¶",
+     "line": 722,
+     "anchor": "一小兒潰瘍煩躁驚搐撮空用六味地黄丸料煎服¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-40b>¶",
+     "line": 725,
+     "anchor": "一小兒患癍疹服發汗之藥煩躁作渇先用當歸補¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-41a>¶",
+     "line": 729,
+     "anchor": "一小兒痢後煩躁作渇&KR0405;赤脉大按之如無此血脫¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-41a>¶",
+     "line": 733,
+     "anchor": "一小兒患瘰癧服下毒之藥發熱煩躁口渇作嘔此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-44b>¶",
+     "line": 791,
+     "anchor": "一小兒毎春夏口乾發熱怠惰嗜卧勞則頭痛服清¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-44b>¶",
+     "line": 796,
+     "anchor": "一小兒禀脾腎虗弱注夏發熱二便不調朝用補中¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-45a>¶",
+     "line": 800,
+     "anchor": "一小兒素有食積注夏發熱倦怠少食大便不實朝¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-45a>¶",
+     "line": 803,
+     "anchor": "一小兒禀賦腎虗患注夏之症因乳母太勞則發熱¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-45b>¶",
+     "line": 809,
+     "anchor": "一小兒注夏食生冷之物腹中作痛之甚則發搐厥¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_062-45b>¶",
+     "line": 811,
+     "anchor": "一女子年十四患注夏經行之後發熱晡熱煩躁作¶"
+    }
+   ],
+   "scan_status": "not_started",
+   "expert_status": "not_started"
+  },
+  {
+   "skqs_volume": 63,
+   "sequence": 10,
+   "title": "　　保嬰撮要十¶",
+   "responsibility": "　　　　　　　　　　　　　眀　薛已　訂¶",
+   "file": "KR3e0070_063.txt",
+   "source_url": "https://github.com/kanripo/KR3e0070/blob/209c8bf77fe33f1e533689e83a73861403d5eb9e/KR3e0070_063.txt",
+   "git_blob_sha": "d84fbc6df31ffc64a1a449ba5f1dbb681dd3db00",
+   "acquired": "2026-12-02",
+   "rights": "CC BY-SA version unspecified per upstream NOTICE; index only pending direct rights check",
+   "line_count": 727,
+   "page_markers": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-1a>¶",
+     "line": 7
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-1b>¶",
+     "line": 16
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-2a>¶",
+     "line": 25
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-2b>¶",
+     "line": 34
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-3a>¶",
+     "line": 43
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-3b>¶",
+     "line": 52
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-4a>¶",
+     "line": 61
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-4b>¶",
+     "line": 70
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-5a>¶",
+     "line": 79
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-5b>¶",
+     "line": 88
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-6a>¶",
+     "line": 97
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-6b>¶",
+     "line": 106
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-7a>¶",
+     "line": 115
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-7b>¶",
+     "line": 124
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-8a>¶",
+     "line": 133
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-8b>¶",
+     "line": 142
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-9a>¶",
+     "line": 151
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-9b>¶",
+     "line": 160
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-10a>¶",
+     "line": 169
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-10b>¶",
+     "line": 178
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-11a>¶",
+     "line": 187
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-11b>¶",
+     "line": 196
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-12a>¶",
+     "line": 205
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-12b>¶",
+     "line": 214
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-13a>¶",
+     "line": 223
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-13b>¶",
+     "line": 232
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-14a>¶",
+     "line": 241
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-14b>¶",
+     "line": 250
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-15a>¶",
+     "line": 259
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-15b>¶",
+     "line": 268
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-16a>¶",
+     "line": 277
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-16b>¶",
+     "line": 286
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-17a>¶",
+     "line": 295
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-17b>¶",
+     "line": 304
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-18a>¶",
+     "line": 313
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-18b>¶",
+     "line": 322
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-19a>¶",
+     "line": 331
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-19b>¶",
+     "line": 340
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-20a>¶",
+     "line": 349
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-20b>¶",
+     "line": 358
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-21a>¶",
+     "line": 367
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-21b>¶",
+     "line": 376
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-22a>¶",
+     "line": 385
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-22b>¶",
+     "line": 394
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-23a>¶",
+     "line": 403
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-23b>¶",
+     "line": 412
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-24a>¶",
+     "line": 421
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-24b>¶",
+     "line": 430
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-25a>¶",
+     "line": 439
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-25b>¶",
+     "line": 448
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-26a>¶",
+     "line": 457
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-26b>¶",
+     "line": 466
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-27a>¶",
+     "line": 475
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-27b>¶",
+     "line": 484
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-28a>¶",
+     "line": 493
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-28b>¶",
+     "line": 502
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-29a>¶",
+     "line": 511
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-29b>¶",
+     "line": 520
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-30a>¶",
+     "line": 529
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-30b>¶",
+     "line": 538
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-31a>¶",
+     "line": 547
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-31b>¶",
+     "line": 556
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-32a>¶",
+     "line": 565
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-32b>¶",
+     "line": 574
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-33a>¶",
+     "line": 583
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-33b>¶",
+     "line": 592
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-34a>¶",
+     "line": 601
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-34b>¶",
+     "line": 610
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-35a>¶",
+     "line": 619
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-35b>¶",
+     "line": 628
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-36a>¶",
+     "line": 637
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-36b>¶",
+     "line": 646
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-37a>¶",
+     "line": 655
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-37b>¶",
+     "line": 664
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-38a>¶",
+     "line": 673
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-38b>¶",
+     "line": 682
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-39a>¶",
+     "line": 691
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-39b>¶",
+     "line": 700
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-40a>¶",
+     "line": 709
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-40b>¶",
+     "line": 718
+    }
+   ],
+   "heading_candidates": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-1a>¶",
+     "line": 12,
+     "text": "自汗"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-28b>¶",
+     "line": 506,
+     "text": "白附子　麥門冬　細辛　鐵粉　辰砂(各五/錢)"
+    }
+   ],
+   "case_start_candidates": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-2b>¶",
+     "line": 42,
+     "anchor": "一小兒四嵗因驚自汗左闗無脉以此為憂余曰肝¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-3a>¶",
+     "line": 47,
+     "anchor": "一小兒五嵗因驚自汗發熱虗症悉具右寸脉短此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-3a>¶",
+     "line": 50,
+     "anchor": "一小兒自汗目直項強頓悶余謂肝經實熱先用柴¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-3b>¶",
+     "line": 56,
+     "anchor": "一小兒自汗&KR0405;青善怒小便頻數睡間驚悸或發搐¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-3b>¶",
+     "line": 59,
+     "anchor": "一小兒自汗盗汗頸間結核兩目連劄此兼肝脾疳¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-4a>¶",
+     "line": 64,
+     "anchor": "一女子十四嵗自汗寒熱月經先期余謂肝火血熱用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-4a>¶",
+     "line": 67,
+     "anchor": "一小兒自汗呌哭發熱作渇飲水抽搐仰睡乃心經¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-4b>¶",
+     "line": 72,
+     "anchor": "一小兒自汗惡風用補中益氣湯加炒浮麥而止因¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-8b>¶",
+     "line": 149,
+     "anchor": "一小兒十一嵗靣色青白或惡寒發熱鼻間黄白盗¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-9a>¶",
+     "line": 155,
+     "anchor": "一小兒五嵗腹中作痛大便不實患盗汗鼻間左腮¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-9a>¶",
+     "line": 159,
+     "anchor": "一小兒十二嵗患盗汗形氣痩弱靣色或赤或白右¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-9b>¶",
+     "line": 163,
+     "anchor": "一小兒乆患盗汗夜熱晝凉飲食少思大便酸臭此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-9b>¶",
+     "line": 166,
+     "anchor": "一女子十四嵗自汗寒熱肝脉弦洪此肝火所致用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-10a>¶",
+     "line": 171,
+     "anchor": "一小兒三嵗盗汗不食聞藥即嘔此胃氣傷也用浮¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-10a>¶",
+     "line": 174,
+     "anchor": "一小兒發熱呵欠頓悶咬牙至夜盗汗屬肝膽火症¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-10a>¶",
+     "line": 176,
+     "anchor": "一小兒盗汗甚多乆不愈寸口脉沉伏飲食少思稍¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-10b>¶",
+     "line": 181,
+     "anchor": "一小兒苦盗汗肢體消痩因功課勞役更加自汗余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-13a>¶",
+     "line": 231,
+     "anchor": "一小兒禀賦虗羸時常作痢年十三嵗泄㵼不食手¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-13b>¶",
+     "line": 239,
+     "anchor": "一小兒十五嵗喜噫靣黄腹脹飲食難化用六君益¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-14a>¶",
+     "line": 246,
+     "anchor": "一女子十九嵗患前症用六君子湯送四味茱茰丸¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-16a>¶",
+     "line": 282,
+     "anchor": "一小兒飲食素所不節又食蔽氣之物腸胃秘結小¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-16a>¶",
+     "line": 284,
+     "anchor": "一小兒年十五嵗勞心太過飲食頓减發熱下氣先¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-16b>¶",
+     "line": 287,
+     "anchor": "一女子素禀虗弱後又勞心女工發熱煩渇下氣余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-16b>¶",
+     "line": 290,
+     "anchor": "一小兒十四嵗因怒脇痛少食患此用補中益氣湯¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-17a>¶",
+     "line": 297,
+     "anchor": "一女子患前症余用六君子湯送四味茱茰丸而愈¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-17a>¶",
+     "line": 302,
+     "anchor": "一小兒脾土虗寒患此余以人参理中湯加兎絲子¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-17b>¶",
+     "line": 307,
+     "anchor": "一女子年十六患此先用参术之藥不應用六君子湯¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-19b>¶",
+     "line": 342,
+     "anchor": "一小兒患瘡潰後飲食少思倦怠不寐先用四君茯¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-19b>¶",
+     "line": 347,
+     "anchor": "一小兒十四嵗勤於功課徹夜不寐飲食無味早間¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-20a>¶",
+     "line": 352,
+     "anchor": "一小兒痢後不食少寐或兼盗汗先用異功散加升¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-20a>¶",
+     "line": 356,
+     "anchor": "一女子十七嵗䘮母過哀不寐發熱或寒熱此脾血¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-23b>¶",
+     "line": 419,
+     "anchor": "一女子素血虗驚悸出嫁後更怔忡晡熱月經過期¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-24a>¶",
+     "line": 424,
+     "anchor": "一小兒十五嵗徹夜用功記誦去後少寐仍不戒勞¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-24a>¶",
+     "line": 427,
+     "anchor": "一小兒十五嵗因用心太過少寐驚悸怔忡惡寒先¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-24b>¶",
+     "line": 431,
+     "anchor": "一小兒驚悸睡卧不安發熱飲冷用治要茯苓散而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-24b>¶",
+     "line": 434,
+     "anchor": "一小兒十三嵗善思多憂體倦發熱心懐畏懼必多¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-25a>¶",
+     "line": 443,
+     "anchor": "一女子十五嵗性沉静被盗所恐遂驚悸腹脇脹痛¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-30a>¶",
+     "line": 532,
+     "anchor": "一小兒吞酸用六君子湯而愈後傷食復作兼㵼先¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-30a>¶",
+     "line": 535,
+     "anchor": "一小兒吞酸噯腐發熱口渇先用保和丸二服以消¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-30b>¶",
+     "line": 541,
+     "anchor": "一小兒吞酸喘𠻳腹脹靣白兼青余謂脾肺之氣虗¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-30b>¶",
+     "line": 544,
+     "anchor": "一小兒十三嵗吞酸每食碗許稍多則㵼或腹脹靣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-31a>¶",
+     "line": 550,
+     "anchor": "一女子吞酸唾痰恪用清氣化痰之藥余謂属中氣虛¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-33a>¶",
+     "line": 584,
+     "anchor": "一小兒因母醉後飲乳困睡不醒遍身如丹瘤先君¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-33a>¶",
+     "line": 586,
+     "anchor": "一小兒病後嗜卧飲食少思靣色痿黄中隠青色用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-33a>¶",
+     "line": 591,
+     "anchor": "一小兒九嵗患痢後嗜卧唾痰服化痰藥生痰益甚¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-33b>¶",
+     "line": 597,
+     "anchor": "一女子十一嵗患痢後嗜卧唾痰飲食難化胸腹膨¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-35b>¶",
+     "line": 634,
+     "anchor": "一小兒停食夜驚腹痛服消食丸㵼數次尋衣撮空¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-36a>¶",
+     "line": 640,
+     "anchor": "一小兒受驚駭恪服鎮驚化痰等藥忽患前症眼上¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-36a>¶",
+     "line": 643,
+     "anchor": "一小兒靣痿黄患瘰&KR1031;忽發靣色青赤此脾氣虗木¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-36b>¶",
+     "line": 648,
+     "anchor": "一小兒流注出膿甚多患前症此元氣虗弱内熱而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-36b>¶",
+     "line": 651,
+     "anchor": "一小兒膝癰誤觸其膝出血甚多患前症惡寒靣白¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-37a>¶",
+     "line": 656,
+     "anchor": "一小兒傷風表汗後患前症惡風靣白手足冷用補¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-38b>¶",
+     "line": 686,
+     "anchor": "一小兒喜笑常作不安靣赤飲冷手足並熱先用黄¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-38b>¶",
+     "line": 689,
+     "anchor": "一小兒患前症靣青赤此肝心二經風熱所致也用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-39a>¶",
+     "line": 693,
+     "anchor": "一小兒患前症因乳母大怒患血崩寒熱先用加味¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-39a>¶",
+     "line": 696,
+     "anchor": "一小兒年十四嵗用心過度飲食失節患喜笑不休¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_063-39b>¶",
+     "line": 703,
+     "anchor": "一女子十六嵗靣色痿黄素沉静喜笑不休月經先¶"
+    }
+   ],
+   "scan_status": "not_started",
+   "expert_status": "not_started"
+  },
+  {
+   "skqs_volume": 64,
+   "sequence": 11,
+   "title": "　　保嬰撮要丸¶",
+   "responsibility": "　　　　　　　　　　　　　　明　薛已　訂¶",
+   "file": "KR3e0070_064.txt",
+   "source_url": "https://github.com/kanripo/KR3e0070/blob/209c8bf77fe33f1e533689e83a73861403d5eb9e/KR3e0070_064.txt",
+   "git_blob_sha": "57401f07b9a0f546fba866f9993dfba2532ad03b",
+   "acquired": "2026-12-02",
+   "rights": "CC BY-SA version unspecified per upstream NOTICE; index only pending direct rights check",
+   "line_count": 961,
+   "page_markers": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-1a>¶",
+     "line": 7
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-1b>¶",
+     "line": 16
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-2a>¶",
+     "line": 25
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-2b>¶",
+     "line": 34
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-3a>¶",
+     "line": 43
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-3b>¶",
+     "line": 52
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-4a>¶",
+     "line": 61
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-4b>¶",
+     "line": 70
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-5a>¶",
+     "line": 79
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-5b>¶",
+     "line": 88
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-6a>¶",
+     "line": 97
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-6b>¶",
+     "line": 106
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-7a>¶",
+     "line": 115
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-7b>¶",
+     "line": 124
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-8a>¶",
+     "line": 133
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-8b>¶",
+     "line": 142
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-9a>¶",
+     "line": 151
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-9b>¶",
+     "line": 160
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-10a>¶",
+     "line": 169
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-10b>¶",
+     "line": 178
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-11a>¶",
+     "line": 187
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-11b>¶",
+     "line": 196
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-12a>¶",
+     "line": 205
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-12b>¶",
+     "line": 214
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-13a>¶",
+     "line": 223
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-13b>¶",
+     "line": 232
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-14a>¶",
+     "line": 241
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-14b>¶",
+     "line": 250
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-15a>¶",
+     "line": 259
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-15b>¶",
+     "line": 268
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-16a>¶",
+     "line": 277
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-16b>¶",
+     "line": 286
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-17a>¶",
+     "line": 295
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-17b>¶",
+     "line": 304
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-18a>¶",
+     "line": 313
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-18b>¶",
+     "line": 322
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-19a>¶",
+     "line": 331
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-19b>¶",
+     "line": 340
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-20a>¶",
+     "line": 349
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-20b>¶",
+     "line": 358
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-21a>¶",
+     "line": 367
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-21b>¶",
+     "line": 376
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-22a>¶",
+     "line": 385
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-22b>¶",
+     "line": 394
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-23a>¶",
+     "line": 403
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-23b>¶",
+     "line": 412
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-24a>¶",
+     "line": 421
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-24b>¶",
+     "line": 430
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-25a>¶",
+     "line": 439
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-25b>¶",
+     "line": 448
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-26a>¶",
+     "line": 457
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-26b>¶",
+     "line": 466
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-27a>¶",
+     "line": 475
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-27b>¶",
+     "line": 484
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-28a>¶",
+     "line": 493
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-28b>¶",
+     "line": 502
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-29a>¶",
+     "line": 511
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-29b>¶",
+     "line": 520
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-30a>¶",
+     "line": 529
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-30b>¶",
+     "line": 538
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-31a>¶",
+     "line": 547
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-31b>¶",
+     "line": 556
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-32a>¶",
+     "line": 565
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-32b>¶",
+     "line": 574
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-33a>¶",
+     "line": 583
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-33b>¶",
+     "line": 592
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-34a>¶",
+     "line": 601
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-34b>¶",
+     "line": 610
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-35a>¶",
+     "line": 619
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-35b>¶",
+     "line": 628
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-36a>¶",
+     "line": 637
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-36b>¶",
+     "line": 646
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-37a>¶",
+     "line": 655
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-37b>¶",
+     "line": 664
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-38a>¶",
+     "line": 673
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-38b>¶",
+     "line": 682
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-39a>¶",
+     "line": 691
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-39b>¶",
+     "line": 700
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-40a>¶",
+     "line": 709
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-40b>¶",
+     "line": 718
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-41a>¶",
+     "line": 727
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-41b>¶",
+     "line": 736
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-42a>¶",
+     "line": 745
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-42b>¶",
+     "line": 754
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-43a>¶",
+     "line": 763
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-43b>¶",
+     "line": 772
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-44a>¶",
+     "line": 781
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-44b>¶",
+     "line": 790
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-45a>¶",
+     "line": 799
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-45b>¶",
+     "line": 808
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-46a>¶",
+     "line": 817
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-46b>¶",
+     "line": 826
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-47a>¶",
+     "line": 835
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-47b>¶",
+     "line": 844
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-48a>¶",
+     "line": 853
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-48b>¶",
+     "line": 862
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-49a>¶",
+     "line": 871
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-49b>¶",
+     "line": 880
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-50a>¶",
+     "line": 889
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-50b>¶",
+     "line": 898
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-51a>¶",
+     "line": 907
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-51b>¶",
+     "line": 916
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-52a>¶",
+     "line": 925
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-52b>¶",
+     "line": 934
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-53a>¶",
+     "line": 943
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-53b>¶",
+     "line": 952
+    }
+   ],
+   "heading_candidates": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-1a>¶",
+     "line": 12,
+     "text": "腫瘍"
+    }
+   ],
+   "case_start_candidates": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-5a>¶",
+     "line": 81,
+     "anchor": "一小兒四肢患之外勢雖輕内則大便秘結此患在臓¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-5a>¶",
+     "line": 83,
+     "anchor": "一小兒患之赤暈走徹遍身難以悉砭令人吮四肢胸¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-5b>¶",
+     "line": 90,
+     "anchor": "一小兒腿如霞片遊走不定先以麻油塗患處砭出惡¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-5b>¶",
+     "line": 92,
+     "anchor": "一小兒臂患之砭出毒血而愈惑於人言服䕶心散以¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-5b>¶",
+     "line": 96,
+     "anchor": "一小兒患此砭之而愈但作嘔不食流涎靣黄余謂此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-6a>¶",
+     "line": 100,
+     "anchor": "一小兒患此砭之而愈翌日發搐作嘔手足並冷此胃¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-6a>¶",
+     "line": 103,
+     "anchor": "一小兒患此砭之而愈但靣赤作嘔飲冷余謂胃經熱毒¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-6a>¶",
+     "line": 105,
+     "anchor": "一小兒腿上患之神思如故乳食如常余謂毒發於肌表令¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-6b>¶",
+     "line": 108,
+     "anchor": "一小兒遍身皆赤砭之投以解毒藥而愈¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-6b>¶",
+     "line": 109,
+     "anchor": "一小兒患此二便不利隂嚢肚腹俱脹急用砭法隨以¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-6b>¶",
+     "line": 112,
+     "anchor": "一小兒患此二便不利腹脹咳𠻳用活命飲加漏蘆木¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-9a>¶",
+     "line": 152,
+     "anchor": "一小兒靣色皎白手足常冷傷食患丹余謂此因脾胃¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-9a>¶",
+     "line": 156,
+     "anchor": "一小兒每停食發赤暈此脾虗食鬰用清中解鬰湯而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-9b>¶",
+     "line": 161,
+     "anchor": "一小兒停食便秘四肢赤色此飲食藴毒於内用枳實¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-9b>¶",
+     "line": 165,
+     "anchor": "一小兒患此服發表之劑手足抽搐服驚風之藥目瞤¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-9b>¶",
+     "line": 168,
+     "anchor": "一小兒停食服通利之劑患丹作嘔腹脹此脾氣復傷¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-10a>¶",
+     "line": 171,
+     "anchor": "一小兒因母食炙&KR1020;酒麺兩臂前膁各漫腫一塊有根¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-10a>¶",
+     "line": 175,
+     "anchor": "一小兒停食身發赤暈用清中解鬰湯而愈越月忽揺¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-10b>¶",
+     "line": 180,
+     "anchor": "一小兒停食大便不通四肢赤暈余用枳實厚朴山查¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-10b>¶",
+     "line": 183,
+     "anchor": "一小兒停食靣赤用清熱發散之藥遂腹脹痰喘倦怠¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-10b>¶",
+     "line": 186,
+     "anchor": "一小兒患此服發表之劑手足抽搐服抱龍丸目瞤氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-11a>¶",
+     "line": 190,
+     "anchor": "一小兒停食患前症服辛熱之藥腹脹如蠱脉洪而數¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-12a>¶",
+     "line": 206,
+     "anchor": "一小兒患於左耳邊漸延頭上作痒此禀肝膽經脉數¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-12a>¶",
+     "line": 213,
+     "anchor": "一小兒生下臂外膁腫一塊寸許月餘忽赤腫二寸許外¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-12b>¶",
+     "line": 219,
+     "anchor": "一小兒生下大腿腫寸許一塊靣目色白將朞敷藥而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-13a>¶",
+     "line": 224,
+     "anchor": "一小兒生下左脇間一塊漫腫無頭肉色不變敷鐵篐¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-13a>¶",
+     "line": 228,
+     "anchor": "一小兒生下小腹患腫一塊年餘不潰寒熱徃来此禀¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-13a>¶",
+     "line": 231,
+     "anchor": "一小兒生下胸脇間腫赤年餘不消余謂禀肝血熱但¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-13b>¶",
+     "line": 236,
+     "anchor": "一小兒生下遍身無皮色赤原母素食膏粱之物以寒¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-14a>¶",
+     "line": 243,
+     "anchor": "一小兒生下有疥審其母素鬰怒用消毒散以當歸膏¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-14a>¶",
+     "line": 246,
+     "anchor": "一小兒生下有痔瘡三嵗後作痛服化毒丹犀角丸以¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-14b>¶",
+     "line": 252,
+     "anchor": "一小兒隂嚢赤痒或時如無皮状兩目常閉服化毒丹¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-14b>¶",
+     "line": 256,
+     "anchor": "一小兒生下隂嚢赤腫余謂禀腎肝隂虗不信另用化¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-15a>¶",
+     "line": 262,
+     "anchor": "一小兒生下臀尖㣲腫寸許一塊敷鐵篐散服化毒丹¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-15b>¶",
+     "line": 271,
+     "anchor": "一小兒生下臀内膁赤腫二寸許一塊有膿内潰遂針¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-15b>¶",
+     "line": 275,
+     "anchor": "一小兒生旬餘頭患毒髙寸許有赤暈勢危急卧鎌砭¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-19b>¶",
+     "line": 343,
+     "anchor": "一小兒患之腫焮敷服敗毒之藥腫益甚更作嘔視其¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-19b>¶",
+     "line": 347,
+     "anchor": "一女子十嵗餘耳下連項赤腫寒熱頭痛恪敷鐵篐散¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-20a>¶",
+     "line": 351,
+     "anchor": "一小兒所患同前右闗脉數按之則弦作嘔懶食此肝¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-20a>¶",
+     "line": 353,
+     "anchor": "一小兒患之余謂禀肝脾氣滯不信用鐵篐散犀角丸¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-20a>¶",
+     "line": 356,
+     "anchor": "一小兒缺盆患之内外敷服敗毒之藥發熱腫痛按之¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-20b>¶",
+     "line": 360,
+     "anchor": "一小兒頭&KR0405;患之服清胃之藥腫痛益甚余謂毒氣熾¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-20b>¶",
+     "line": 364,
+     "anchor": "一小兒頭患癤甚多寒熱作痛時季夏乃形病俱實先¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-21a>¶",
+     "line": 369,
+     "anchor": "一小兒素食炙煿不時患之此膏粱積熱所致用清胃¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-21a>¶",
+     "line": 372,
+     "anchor": "一小兒不時患之兼頬側結核此肝疳之症先用龍膽¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-21a>¶",
+     "line": 375,
+     "anchor": "一小兒素有疳脾之症患癤甚多用仙方活命飲二劑¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-21b>¶",
+     "line": 380,
+     "anchor": "一小兒頭&KR0405;患之腫痛焮作屬胃經熱毒先用仙方活¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-21b>¶",
+     "line": 384,
+     "anchor": "一小兒十二嵗胸前患此腫焮作痛外敷鐵篐散内服¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-22a>¶",
+     "line": 388,
+     "anchor": "一小兒臂患毒漫腫㣲痛敷鐵篐散時欲嘔吐胸腹痞¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-26a>¶",
+     "line": 460,
+     "anchor": "一小兒落草頸間有&KR1031;五枚審其母素多怒時常寒熱¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-26a>¶",
+     "line": 464,
+     "anchor": "一小兒頸間耳下各結核三嵗久服消毒之劑患處益¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-26b>¶",
+     "line": 469,
+     "anchor": "一小兒自落草時頸間患有四枚至五嵗耳前後如貫¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-26b>¶",
+     "line": 473,
+     "anchor": "一小兒頸間結核或發寒熱左頬青額間赤此禀肝心¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-27a>¶",
+     "line": 479,
+     "anchor": "一小兒頸間前後各有一核色如故至週嵗母有怒氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-27a>¶",
+     "line": 483,
+     "anchor": "一小兒生下頸間瘰癧三枚将期敷藥延及耳前余謂¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-28b>¶",
+     "line": 505,
+     "anchor": "一小兒膿水淋漓其核未消發熱憎寒此肝經氣血虗¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-28b>¶",
+     "line": 509,
+     "anchor": "一小兒十五嵗患此發熱作渇日晡頬赤脉數無力属¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-29a>¶",
+     "line": 515,
+     "anchor": "一小兒十三嵗久不愈寒熱兼作飲食少思此肝火熾¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-29a>¶",
+     "line": 519,
+     "anchor": "一小兒十五嵗患此恪用攻痰前症益甚虗症悉至仍¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-29b>¶",
+     "line": 525,
+     "anchor": "一小兒項間及四肢結核久潰不斂形體骨立大便不¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-29b>¶",
+     "line": 528,
+     "anchor": "一小兒十四嵗患此膿水清稀肌體骨立晡熱盗汗口¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-30a>¶",
+     "line": 534,
+     "anchor": "一小兒患此服尅治之藥致寒熱腹膨此肝脾疳症先¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-30a>¶",
+     "line": 537,
+     "anchor": "一小兒患此服化痰散堅之藥&KR0405;色青白少陽三焦部¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-30b>¶",
+     "line": 542,
+     "anchor": "一小兒九嵗患此&KR0405;色常青腫硬不潰肉色不變乃伐¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-31a>¶",
+     "line": 551,
+     "anchor": "一小兒五嵗患此小便白色此肝脾疳症用九味蘆薈¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-31b>¶",
+     "line": 559,
+     "anchor": "一女子十四嵗耳下患此服化痰泄氣藥前症益甚諸¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-31b>¶",
+     "line": 564,
+     "anchor": "一小兒四嵗患此泛服軟堅伐肝之劑益甚余曰此禀¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-35a>¶",
+     "line": 621,
+     "anchor": "一小兒因驚項間結核目劄唇動揺頭抽搐此風木凌¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-35a>¶",
+     "line": 624,
+     "anchor": "一小兒甫週嵗項間結核兩臂反張索敗毒之藥余意¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-35a>¶",
+     "line": 627,
+     "anchor": "一小兒項側結核痰盛發搐服金石香燥之劑手足筋¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-35b>¶",
+     "line": 631,
+     "anchor": "一小兒毎受驚項間結核發熱减食睡間四肢㣲抽此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-35b>¶",
+     "line": 636,
+     "anchor": "一小兒耳前後結核遇驚即痰盛咬牙抽搐揺頭恪服¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-38b>¶",
+     "line": 683,
+     "anchor": "一小兒遍身患之服牛黄解毒丸皆愈惟頭結痂作痒¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-38b>¶",
+     "line": 685,
+     "anchor": "一小兒患於髪際之間作痒診其母有肝火用加味逍¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-39a>¶",
+     "line": 693,
+     "anchor": "一小兒兩眉患之延及遍身四肢為患膿水淋漓寒熱¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-39a>¶",
+     "line": 697,
+     "anchor": "一小兒因乳母不戒七情厚味患此久不愈母用清胃¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-39b>¶",
+     "line": 702,
+     "anchor": "一小兒遍身患之兩脇為甚子用四味肥兒丸立效散¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-41a>¶",
+     "line": 734,
+     "anchor": "一小兒脇間患此寒熱如瘧小便頻數此稟肝火所致先用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-41b>¶",
+     "line": 738,
+     "anchor": "一小兒腹間患此發熱便血面黄少食或作嘔或作瀉¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-41b>¶",
+     "line": 742,
+     "anchor": "一小兒腿内股患此色赤不愈發熱面色或赤或青此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-42a>¶",
+     "line": 746,
+     "anchor": "一小兒肘間患此作渇飲冷右寸闗脉數而無力此胃¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-42a>¶",
+     "line": 749,
+     "anchor": "一小兒嗜膏粱甘味先患背髀後沿遍身淋漓此飲食¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-43a>¶",
+     "line": 767,
+     "anchor": "一小兒患此小便頻數左頬青色或時目劄此肝脾之¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-43b>¶",
+     "line": 774,
+     "anchor": "一小兒患此&KR0405;黄作渇大便酸臭腹脹青筋此肝脾之¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-43b>¶",
+     "line": 776,
+     "anchor": "一小兒患此&KR0405;赤作渇心脉洪大此心經之症内用柴¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-43b>¶",
+     "line": 780,
+     "anchor": "一小兒患此大便酸臭肚腹膨脹手足時冷此脾經之¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-44a>¶",
+     "line": 784,
+     "anchor": "一小兒嗜甘肥之物患之或痒或痛咳𠻳飲冷此脾胃積¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-44a>¶",
+     "line": 788,
+     "anchor": "一小兒年十五遍身患此腿足為甚發熱飲冷兩尺脉¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-44b>¶",
+     "line": 793,
+     "anchor": "一小兒患此發熱飲冷痰涎上湧此禀腎虗用地黄丸¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-46b>¶",
+     "line": 828,
+     "anchor": "一小兒口瘡嘔血便血兩腮㣲腫唇白&KR0405;青此脾土虧¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-46b>¶",
+     "line": 830,
+     "anchor": "一小兒右顋鼻凖㣲赤此肺脾二經虗熱用四君升麻¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-46b>¶",
+     "line": 832,
+     "anchor": "一小兒口瘡久不愈診其母右闗脉弦緩乃木尅土之¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-46b>¶",
+     "line": 834,
+     "anchor": "一小兒齒齦蝕爛年餘不愈用大蕪荑湯治其疳邪五¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-47a>¶",
+     "line": 838,
+     "anchor": "一小兒患口瘡寒熱嗜卧作渇引飲此脾疳氣虗發熱¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-47a>¶",
+     "line": 841,
+     "anchor": "一小兒口瘡身熱如炙肚腹脹大此脾疳内作朝用五¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-47b>¶",
+     "line": 845,
+     "anchor": "一小兒齒齦腐爛頭&KR0405;生瘡體痩發熱此脾疳所致先¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-50b>¶",
+     "line": 903,
+     "anchor": "一小兒口舌生瘡手熱飲冷屬胃經實熱用栁花散加¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-50b>¶",
+     "line": 906,
+     "anchor": "一小兒口舌生瘡延及頭靣胸背膿水淋漓此胎毒也¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-51a>¶",
+     "line": 909,
+     "anchor": "一小兒發熱飲冷口患瘡額鼻黄赤吐舌流涎余用導¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-51a>¶",
+     "line": 913,
+     "anchor": "一小兒患前症久不愈恪服清凉之劑痰喘不已口開¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_064-51b>¶",
+     "line": 918,
+     "anchor": "一小兒口内生瘡用寒凉之劑更發熱飲湯不絶此中¶"
+    }
+   ],
+   "scan_status": "not_started",
+   "expert_status": "not_started"
+  },
+  {
+   "skqs_volume": 65,
+   "sequence": 12,
+   "title": "　　保嬰撮要十¶",
+   "responsibility": "　　　　　　　　　　　　　明　薛已　訂¶",
+   "file": "KR3e0070_065.txt",
+   "source_url": "https://github.com/kanripo/KR3e0070/blob/209c8bf77fe33f1e533689e83a73861403d5eb9e/KR3e0070_065.txt",
+   "git_blob_sha": "41d2689540a292b3740dab4f1b50e8f7b1e60775",
+   "acquired": "2026-12-02",
+   "rights": "CC BY-SA version unspecified per upstream NOTICE; index only pending direct rights check",
+   "line_count": 871,
+   "page_markers": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-1a>¶",
+     "line": 7
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-1b>¶",
+     "line": 16
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-2a>¶",
+     "line": 25
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-2b>¶",
+     "line": 34
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-3a>¶",
+     "line": 43
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-3b>¶",
+     "line": 52
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-4a>¶",
+     "line": 61
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-4b>¶",
+     "line": 70
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-5a>¶",
+     "line": 79
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-5b>¶",
+     "line": 88
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-6a>¶",
+     "line": 97
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-6b>¶",
+     "line": 106
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-7a>¶",
+     "line": 115
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-7b>¶",
+     "line": 124
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-8a>¶",
+     "line": 133
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-8b>¶",
+     "line": 142
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-9a>¶",
+     "line": 151
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-9b>¶",
+     "line": 160
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-10a>¶",
+     "line": 169
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-10b>¶",
+     "line": 178
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-11a>¶",
+     "line": 187
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-11b>¶",
+     "line": 196
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-12a>¶",
+     "line": 205
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-12b>¶",
+     "line": 214
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-13a>¶",
+     "line": 223
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-13b>¶",
+     "line": 232
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-14a>¶",
+     "line": 241
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-14b>¶",
+     "line": 250
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-15a>¶",
+     "line": 259
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-15b>¶",
+     "line": 268
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-16a>¶",
+     "line": 277
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-16b>¶",
+     "line": 286
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-17a>¶",
+     "line": 295
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-17b>¶",
+     "line": 304
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-18a>¶",
+     "line": 313
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-18b>¶",
+     "line": 322
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-19a>¶",
+     "line": 331
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-19b>¶",
+     "line": 340
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-20a>¶",
+     "line": 349
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-20b>¶",
+     "line": 358
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-21a>¶",
+     "line": 367
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-21b>¶",
+     "line": 376
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-22a>¶",
+     "line": 385
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-22b>¶",
+     "line": 394
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-23a>¶",
+     "line": 403
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-23b>¶",
+     "line": 412
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-24a>¶",
+     "line": 421
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-24b>¶",
+     "line": 430
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-25a>¶",
+     "line": 439
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-25b>¶",
+     "line": 448
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-26a>¶",
+     "line": 457
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-26b>¶",
+     "line": 466
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-27a>¶",
+     "line": 475
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-27b>¶",
+     "line": 484
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-28a>¶",
+     "line": 493
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-28b>¶",
+     "line": 502
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-29a>¶",
+     "line": 511
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-29b>¶",
+     "line": 520
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-30a>¶",
+     "line": 529
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-30b>¶",
+     "line": 538
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-31a>¶",
+     "line": 547
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-31b>¶",
+     "line": 556
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-32a>¶",
+     "line": 565
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-32b>¶",
+     "line": 574
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-33a>¶",
+     "line": 583
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-33b>¶",
+     "line": 592
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-34a>¶",
+     "line": 601
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-34b>¶",
+     "line": 610
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-35a>¶",
+     "line": 619
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-35b>¶",
+     "line": 628
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-36a>¶",
+     "line": 637
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-36b>¶",
+     "line": 646
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-37a>¶",
+     "line": 655
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-37b>¶",
+     "line": 664
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-38a>¶",
+     "line": 673
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-38b>¶",
+     "line": 682
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-39a>¶",
+     "line": 691
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-39b>¶",
+     "line": 700
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-40a>¶",
+     "line": 709
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-40b>¶",
+     "line": 718
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-41a>¶",
+     "line": 727
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-41b>¶",
+     "line": 736
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-42a>¶",
+     "line": 745
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-42b>¶",
+     "line": 754
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-43a>¶",
+     "line": 763
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-43b>¶",
+     "line": 772
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-44a>¶",
+     "line": 781
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-44b>¶",
+     "line": 790
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-45a>¶",
+     "line": 799
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-45b>¶",
+     "line": 808
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-46a>¶",
+     "line": 817
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-46b>¶",
+     "line": 826
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-47a>¶",
+     "line": 835
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-47b>¶",
+     "line": 844
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-48a>¶",
+     "line": 853
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-48b>¶",
+     "line": 862
+    }
+   ],
+   "heading_candidates": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-1a>¶",
+     "line": 12,
+     "text": "疔瘡"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-5a>¶",
+     "line": 80,
+     "text": "時毒(頭面/赤腫)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-7b>¶",
+     "line": 132,
+     "text": "流注"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-15a>¶",
+     "line": 265,
+     "text": "天蛇毒"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-19a>¶",
+     "line": 338,
+     "text": "天泡瘡"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-22a>¶",
+     "line": 390,
+     "text": "楊梅瘡"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-25a>¶",
+     "line": 442,
+     "text": "赤白逰風"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-28a>¶",
+     "line": 497,
+     "text": "發癍"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-31b>¶",
+     "line": 560,
+     "text": "黄水粘瘡"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-37a>¶",
+     "line": 657,
+     "text": "頭面瘡"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-43b>¶",
+     "line": 773,
+     "text": "柏子仁　酸棗仁(炒/)五味子(杵/)人參(各三/錢)甘草"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-45b>¶",
+     "line": 814,
+     "text": "眉煉(附癩/頭瘡)"
+    }
+   ],
+   "case_start_candidates": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-2b>¶",
+     "line": 38,
+     "anchor": "一小兒三歳手患紫疔二顆寒熱作痛用仙方活命飲¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-2b>¶",
+     "line": 40,
+     "anchor": "一小兒足患之嘔吐腹脹二日不食欲用䕶心散診氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-3a>¶",
+     "line": 46,
+     "anchor": "一小兒面上患之寒熱發搐此熱極而肝火動也用荆¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-3a>¶",
+     "line": 49,
+     "anchor": "一小兒患於胷外敷寒涼内服敗毒更欲嘔不食面色¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-3b>¶",
+     "line": 54,
+     "anchor": "一小兒患前症服敗毒之藥作嘔不食余謂胃氣復傷¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-4a>¶",
+     "line": 62,
+     "anchor": "一小兒手背患此敷服皆寒凉之劑腹脹痰喘㵼糞穢¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-4a>¶",
+     "line": 65,
+     "anchor": "一小兒臂患之色赤腫起恪用化毒丹鐵篐散腫處頓¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-5b>¶",
+     "line": 89,
+     "anchor": "一小兒患此三日二便調和用葛根牛蒡子湯漫腫悉¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-5b>¶",
+     "line": 92,
+     "anchor": "一小兒腫赤焮痛此欲作膿也用托裏消毒散二劑膿¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-5b>¶",
+     "line": 95,
+     "anchor": "一小兒腫焮作痛藥不能下咽先用通氣散連作𡁲却¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-6a>¶",
+     "line": 99,
+     "anchor": "一小兒患之咽喉作痛二便自調用葛根牛蒡子湯三¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-6a>¶",
+     "line": 102,
+     "anchor": "一小兒患之赤腫作渇外敷内服皆寒凉之藥余欲洗¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-9a>¶",
+     "line": 156,
+     "anchor": "一小兒九歳患此久不収斂或咳𠻳或寒熱皆服清氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-10a>¶",
+     "line": 174,
+     "anchor": "一小兒臂肘腫硬用流氣飲肉色不變飲食少思余曰¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-10a>¶",
+     "line": 177,
+     "anchor": "一小兒腿腕間患此已半載腫硬色白形氣俱虚余先¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-10b>¶",
+     "line": 184,
+     "anchor": "一小兒腿患之腫硬色白惡寒懶食此脾胃陽氣虚而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-11a>¶",
+     "line": 193,
+     "anchor": "一小兒十五歳早䘮天真日晡發熱遍身作痛或四肢¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-12a>¶",
+     "line": 206,
+     "anchor": "一小兒右腿腕壅腫形體怯弱余欲以補氣血為主佐¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-16a>¶",
+     "line": 281,
+     "anchor": "一小兒十四歳手大指患之色赤腫痛用奪命丹二粒¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-16b>¶",
+     "line": 287,
+     "anchor": "一小兒食指患之迸出血水瘡口凸腫上連手背久而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-16b>¶",
+     "line": 291,
+     "anchor": "一小兒患之作痛發熱内外皆用寒凉之藥手背出膿¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-16b>¶",
+     "line": 294,
+     "anchor": "一小兒十三歳素食膏粱足大指患之腫連脚面喜飲¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-17a>¶",
+     "line": 299,
+     "anchor": "一小兒足大指漫腫上連趺傷色赤腫甚右闗脉數而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-17a>¶",
+     "line": 303,
+     "anchor": "一小兒足次指患之色赤腫痛上連於腿外塗寒凉之¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-17b>¶",
+     "line": 309,
+     "anchor": "一小兒足大指患之内服外敷皆寒藥也腹痛惡心手¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-18a>¶",
+     "line": 314,
+     "anchor": "一小兒足大指患之變膿窠之狀良久乾硬痛甚小便¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-18a>¶",
+     "line": 316,
+     "anchor": "一小兒足中指患之耳中腫痛小便頻數此禀父肝腎¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-18a>¶",
+     "line": 318,
+     "anchor": "一小兒不時生瘡&KR0008;在手足之表年餘不愈審其乳母¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-18a>¶",
+     "line": 320,
+     "anchor": "一小兒足大指患之腫痛連脚用活命飲及隔蒜灸其¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-18b>¶",
+     "line": 324,
+     "anchor": "一女子十五歳足拇指痒痛敷敗毒之藥勢益甚而色¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-19b>¶",
+     "line": 346,
+     "anchor": "一小兒患此焮赤惡寒發熱大小便赤澁此邪在表裏¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-20a>¶",
+     "line": 350,
+     "anchor": "一小兒患之焮痛發熱大小便如常此邪在表也挑去¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-20a>¶",
+     "line": 353,
+     "anchor": "一小兒患此服敗毒之劑喘𠻳唇白此脾肺之氣復傷¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-20a>¶",
+     "line": 356,
+     "anchor": "一小兒患此服敗毒散傳寒凉藥嘔吐泄㵼猶索敗毒¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-20b>¶",
+     "line": 360,
+     "anchor": "一小兒患此服敗毒之藥腹痛泄㵼余意脾氣復傷宜¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-20b>¶",
+     "line": 364,
+     "anchor": "一小兒患此服敗毒散作渇飲湯余與七味白术散治¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-22b>¶",
+     "line": 400,
+     "anchor": "一小兒週歳傳染此瘡誤薰銀硃之藥昏憒不乳遍身¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-23a>¶",
+     "line": 405,
+     "anchor": "一小兒患此年餘不愈形體消痩日晡尤甚朝用八珍¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-23a>¶",
+     "line": 407,
+     "anchor": "一小兒原有肝疳後染前症膿水淋漓腹脹嘔吐小腹¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-23b>¶",
+     "line": 413,
+     "anchor": "一小兒因母曽患此症生下即有用換肌散母服五十¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-23b>¶",
+     "line": 415,
+     "anchor": "一小兒十四歳患此用薰法肢體面目悉皆浮腫數月¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-25b>¶",
+     "line": 452,
+     "anchor": "一小兒患此其色或赤或白或痛或痒詢之因母食膏¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-25b>¶",
+     "line": 455,
+     "anchor": "一小兒患此因母鬰怒所致母用加味小柴胡湯及加¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-26a>¶",
+     "line": 458,
+     "anchor": "一小兒患此嗜膏粱甜味齒齦浮腫漸至蝕爛先用清¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-26a>¶",
+     "line": 460,
+     "anchor": "一小兒患此色赤作痒脉浮數此肺胃二經風熱也用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-26a>¶",
+     "line": 463,
+     "anchor": "一小兒患此作痒搔破膿水淋漓寒熱往來此肝經血¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-26b>¶",
+     "line": 467,
+     "anchor": "一女子十五歳患此色赤作痒寒熱脇痛面青或赤此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-26b>¶",
+     "line": 471,
+     "anchor": "一女子患此寒熱作嘔先用加味小柴胡湯二劑而安¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-27a>¶",
+     "line": 477,
+     "anchor": "一小兒因母感寒腹痛飲燒酒兒遍身皆赤遊走不定¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-28b>¶",
+     "line": 504,
+     "anchor": "一小兒患癍發熱體倦少食此脾肺氣虚外邪相搏也¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-28b>¶",
+     "line": 506,
+     "anchor": "一小兒患癍作痛熱渇服發表之劑益甚形氣倦怠脉¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-28b>¶",
+     "line": 509,
+     "anchor": "一小兒患癍發熱用犀角消毒散一劑吐㵼頓作余曰¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-29a>¶",
+     "line": 512,
+     "anchor": "一小兒素面白患疹作痒鼻塞流涕咳𠻳不止用敗毒¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-29a>¶",
+     "line": 515,
+     "anchor": "一小兒患疹寒熱搔痒先用消風散治其兒次用加味¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-29a>¶",
+     "line": 517,
+     "anchor": "一小兒患癍作渇發熱咳𠻳此邪在表宜汗之先用葛¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-29b>¶",
+     "line": 521,
+     "anchor": "一小兒患疹先用抱龍丸解之彼之父母另用以他藥¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-30a>¶",
+     "line": 531,
+     "anchor": "一男兒因戲鞦韆絶䋲而墜遂患急驚發搐或用以表¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-32a>¶",
+     "line": 569,
+     "anchor": "一小兒患此膿水淋漓寒熱作痛服抱龍丸敗毒散更¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-32a>¶",
+     "line": 573,
+     "anchor": "一小兒患此發熱驚悸倦怠面黄懶食流涎服清凉之¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-32b>¶",
+     "line": 577,
+     "anchor": "一小兒患此或痒或痛膿水淋&KR0377;服表散之劑更惡寒¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-32b>¶",
+     "line": 581,
+     "anchor": "一小兒所患同前服荆防敗毒散加喘𠻳腹脹四肢發¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-33a>¶",
+     "line": 585,
+     "anchor": "一小兒患此服抱龍丸之類汗出喘𠻳此肺氣虚而為¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-33b>¶",
+     "line": 595,
+     "anchor": "一小兒患此作痒發熱膿水淋漓面青惡寒此肝火血¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-33b>¶",
+     "line": 597,
+     "anchor": "一女十四歳遍身疙瘩搔破膿水淋漓發熱煩躁日晡¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-38a>¶",
+     "line": 677,
+     "anchor": "一小兒鬢患一瘡腫赤作痛余謂属手足少陽經風熱¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-38a>¶",
+     "line": 680,
+     "anchor": "一小兒十三歳右頰患腫作痛飲冷脉沉重重按則數¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-38b>¶",
+     "line": 688,
+     "anchor": "一小兒右腮赤腫余謂胃經有熱先用㵼黄散二劑又¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-39a>¶",
+     "line": 692,
+     "anchor": "一小兒耳後結數核作痛左腮青赤此肝疳積熱所致¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-39a>¶",
+     "line": 695,
+     "anchor": "一小兒耳赤腫痛寒熱往來此肝經熱毒也用加味小¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-39a>¶",
+     "line": 697,
+     "anchor": "一小兒頦間赤色作渇目睛白多面常生瘡睡而露睛¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-39a>¶",
+     "line": 698,
+     "anchor": "先君謂禀父隂虚用地黄丸補中益氣湯而愈後出痘¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-39b>¶",
+     "line": 701,
+     "anchor": "一小兒四歳太陽連眉不時作痒或生小瘡此属膽經¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-39b>¶",
+     "line": 704,
+     "anchor": "一小兒面常生瘡左頰赤腫或睡中發搐審其母素有¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-39b>¶",
+     "line": 706,
+     "anchor": "一小兒面白時或變赤生小瘡兩足發熱先君以為禀¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-40a>¶",
+     "line": 710,
+     "anchor": "一小兒久患前症耳下結核余曰此肝脾疳毒也久而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-40a>¶",
+     "line": 713,
+     "anchor": "一小兒患前症耳後結核大便酸臭飲食減少余謂此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-40a>¶",
+     "line": 715,
+     "anchor": "一小兒患前症頭皮光急發熱作渇小便頻數余謂此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-40b>¶",
+     "line": 719,
+     "anchor": "一小兒患左腮腫赤竟以鉄篐散週圍塗之遂致腫甚¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-40b>¶",
+     "line": 723,
+     "anchor": "一小兒患前症咬牙頓悶此乃肝經虚熱之所致也外¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-40b>¶",
+     "line": 725,
+     "anchor": "一小兒患右腮腫痛初畧微細紅色後遂日漸紅赤腫¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-41a>¶",
+     "line": 729,
+     "anchor": "一女子年十一歳忽患右腮腫痛漸而日甚成瘡腫赤¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-41a>¶",
+     "line": 732,
+     "anchor": "一小兒年十二歳常患鼻間及鼻孔中生瘡常發常愈¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-41b>¶",
+     "line": 739,
+     "anchor": "一小兒患髪際生瘡被風入瘡口腫痛極甚眼為蔽合¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-41b>¶",
+     "line": 744,
+     "anchor": "一小兒先患眉煉延及遍身如癩久而不愈手足並熱¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-42a>¶",
+     "line": 748,
+     "anchor": "一小兒頭患瘡如癩或作痒結痂或膿水淋漓二年矣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-42a>¶",
+     "line": 753,
+     "anchor": "一小兒面生瘡作渇飲湯服敗毒之藥致吐㵼不食手¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-46a>¶",
+     "line": 821,
+     "anchor": "一小兒患前症用柴胡清肝散母子服之而愈後因母¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-46a>¶",
+     "line": 825,
+     "anchor": "一小兒嗜膏粱甘味患之漸及肢體兩眉為甚膿水淋¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-46b>¶",
+     "line": 830,
+     "anchor": "一小兒因乳母不戒七情厚味患此延及遍身久而不¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-46b>¶",
+     "line": 834,
+     "anchor": "一小兒眉間作痒破而成瘡延及遍身兩脇為甚用四¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-47a>¶",
+     "line": 837,
+     "anchor": "一小兒患此服化毒丹乳食不納手足俱冷此藥傷胃¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-47a>¶",
+     "line": 840,
+     "anchor": "一小兒患此先延兩脇後先遍身此肝火乘脾也診乳¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_065-47a>¶",
+     "line": 843,
+     "anchor": "一小兒患之乳母惱怒其瘡益甚眉稜抽動不經意延¶"
+    }
+   ],
+   "scan_status": "not_started",
+   "expert_status": "not_started"
+  },
+  {
+   "skqs_volume": 66,
+   "sequence": 13,
+   "title": "　　保嬰撮要十一¶",
+   "responsibility": "　　　　　　　　　　　　　明　薛己　訂¶",
+   "file": "KR3e0070_066.txt",
+   "source_url": "https://github.com/kanripo/KR3e0070/blob/209c8bf77fe33f1e533689e83a73861403d5eb9e/KR3e0070_066.txt",
+   "git_blob_sha": "4ff24d8e209bdf1a8d7c8981b28c96af38a64e9d",
+   "acquired": "2026-12-02",
+   "rights": "CC BY-SA version unspecified per upstream NOTICE; index only pending direct rights check",
+   "line_count": 745,
+   "page_markers": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-1a>¶",
+     "line": 7
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-1b>¶",
+     "line": 16
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-2a>¶",
+     "line": 25
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-2b>¶",
+     "line": 34
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-3a>¶",
+     "line": 43
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-3b>¶",
+     "line": 52
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-4a>¶",
+     "line": 61
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-4b>¶",
+     "line": 70
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-5a>¶",
+     "line": 79
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-5b>¶",
+     "line": 88
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-6a>¶",
+     "line": 97
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-6b>¶",
+     "line": 106
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-7a>¶",
+     "line": 115
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-7b>¶",
+     "line": 124
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-8a>¶",
+     "line": 133
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-8b>¶",
+     "line": 142
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-9a>¶",
+     "line": 151
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-9b>¶",
+     "line": 160
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-10a>¶",
+     "line": 169
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-10b>¶",
+     "line": 178
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-11a>¶",
+     "line": 187
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-11b>¶",
+     "line": 196
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-12a>¶",
+     "line": 205
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-12b>¶",
+     "line": 214
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-13a>¶",
+     "line": 223
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-13b>¶",
+     "line": 232
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-14a>¶",
+     "line": 241
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-14b>¶",
+     "line": 250
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-15a>¶",
+     "line": 259
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-15b>¶",
+     "line": 268
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-16a>¶",
+     "line": 277
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-16b>¶",
+     "line": 286
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-17a>¶",
+     "line": 295
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-17b>¶",
+     "line": 304
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-18a>¶",
+     "line": 313
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-18b>¶",
+     "line": 322
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-19a>¶",
+     "line": 331
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-19b>¶",
+     "line": 340
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-20a>¶",
+     "line": 349
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-20b>¶",
+     "line": 358
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-21a>¶",
+     "line": 367
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-21b>¶",
+     "line": 376
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-22a>¶",
+     "line": 385
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-22b>¶",
+     "line": 394
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-23a>¶",
+     "line": 403
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-23b>¶",
+     "line": 412
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-24a>¶",
+     "line": 421
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-24b>¶",
+     "line": 430
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-25a>¶",
+     "line": 439
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-25b>¶",
+     "line": 448
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-26a>¶",
+     "line": 457
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-26b>¶",
+     "line": 466
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-27a>¶",
+     "line": 475
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-27b>¶",
+     "line": 484
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-28a>¶",
+     "line": 493
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-28b>¶",
+     "line": 502
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-29a>¶",
+     "line": 511
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-29b>¶",
+     "line": 520
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-30a>¶",
+     "line": 529
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-30b>¶",
+     "line": 538
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-31a>¶",
+     "line": 547
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-31b>¶",
+     "line": 556
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-32a>¶",
+     "line": 565
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-32b>¶",
+     "line": 574
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-33a>¶",
+     "line": 583
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-33b>¶",
+     "line": 592
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-34a>¶",
+     "line": 601
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-34b>¶",
+     "line": 610
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-35a>¶",
+     "line": 619
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-35b>¶",
+     "line": 628
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-36a>¶",
+     "line": 637
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-36b>¶",
+     "line": 646
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-37a>¶",
+     "line": 655
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-37b>¶",
+     "line": 664
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-38a>¶",
+     "line": 673
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-38b>¶",
+     "line": 682
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-39a>¶",
+     "line": 691
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-39b>¶",
+     "line": 700
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-40a>¶",
+     "line": 709
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-40b>¶",
+     "line": 718
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-41a>¶",
+     "line": 727
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-41b>¶",
+     "line": 736
+    }
+   ],
+   "heading_candidates": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-1a>¶",
+     "line": 12,
+     "text": "喉痺(附五臓虚羸傳變喉間内潰或/鼻中垂出息肉或鼻外患瘡)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-7b>¶",
+     "line": 131,
+     "text": "腮癰(附耳症/)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-12b>¶",
+     "line": 221,
+     "text": "臂癰"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-18b>¶",
+     "line": 327,
+     "text": "腋癰(謂癰生于脇之前膚之/傍白者五下皆是也)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-22b>¶",
+     "line": 395,
+     "text": "脇癰"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-25b>¶",
+     "line": 451,
+     "text": "甘草(各五/分)桔梗(炒八/分)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-26b>¶",
+     "line": 474,
+     "text": "腹癰"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-31b>¶",
+     "line": 563,
+     "text": "臀癰"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-34b>¶",
+     "line": 614,
+     "text": "腿癰"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-38b>¶",
+     "line": 686,
+     "text": "鶴膝風"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-41a>¶",
+     "line": 732,
+     "text": "茯苓　白芍藥(炒/)桂心　川芎　防風　甘草"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-41a>¶",
+     "line": 733,
+     "text": "人參　熟地黄　當歸(各等/分)"
+    }
+   ],
+   "case_start_candidates": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-1a>¶",
+     "line": 13,
+     "anchor": "一小兒喉痺因膏粱積熱或禀賦有熱或乳母七情之¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-2a>¶",
+     "line": 29,
+     "anchor": "一小兒喉間腫痛驚悸飲水服驚風降火之藥益甚仍¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-2a>¶",
+     "line": 33,
+     "anchor": "一小兒喉間腫痛左腮色青赤此心肝二經之熱也用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-2b>¶",
+     "line": 38,
+     "anchor": "一小兒發熱飲冷大便黄色手足並熱不能吮乳視口¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-2b>¶",
+     "line": 42,
+     "anchor": "一小兒喉間腫痛口角流涎手足並熱用㵼黄清胃二¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-3a>¶",
+     "line": 46,
+     "anchor": "一小兒喉間腫痛發熱咳𠻳大便秘結此肺與大腸有¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-3a>¶",
+     "line": 50,
+     "anchor": "一小兒嗜膏粱之味喉間腫痛痰涎壅盛服巴豆丸前¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-3b>¶",
+     "line": 55,
+     "anchor": "一小兒喉腫作渇大便乾實右腮赤色此肺與大腸經¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-3b>¶",
+     "line": 59,
+     "anchor": "一小兒因母忿怒患前症兼咬牙呵欠余謂肝經虚熱¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-4a>¶",
+     "line": 63,
+     "anchor": "一小兒肌體痩弱嗜土炭煤灰後鼻間不利略服清熱¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-4b>¶",
+     "line": 71,
+     "anchor": "一女子六歳喉間腫痛鼻中息肉寒熱往來小便頻數¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-4b>¶",
+     "line": 74,
+     "anchor": "一女子七歳鼻生息肉搽攻毒之藥成瘡腫痛外以黄¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-4b>¶",
+     "line": 77,
+     "anchor": "一女子鼻中及下部常出息肉屢用毒藥蝕之各挺出¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-5a>¶",
+     "line": 81,
+     "anchor": "一小兒額間赤足心熱喉中常痛服清胃敗毒之藥余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-5a>¶",
+     "line": 84,
+     "anchor": "一女子十四歳患前症雜用清熱敗毒等藥前症益甚¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-8a>¶",
+     "line": 141,
+     "anchor": "一小兒腮腫肉色不變大便不實属胃經虚熱用五味¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-8b>¶",
+     "line": 146,
+     "anchor": "一小兒嗜炙&KR1020;腮腫發熱作渇飲冷用加味清胃散而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-8b>¶",
+     "line": 149,
+     "anchor": "一小兒腮患瘡作渇飲湯飲食少思服敗毒散益甚余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-9a>¶",
+     "line": 154,
+     "anchor": "一小兒十六歳腮患此三年不愈色黯下陷此胃經症¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-9a>¶",
+     "line": 157,
+     "anchor": "一小兒頰腫敷寒凉之藥色白腫硬久而不愈此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-9b>¶",
+     "line": 161,
+     "anchor": "一小兒酷嗜甘味藥餌惟甘者乃服後患腮腫余知其¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-9b>¶",
+     "line": 164,
+     "anchor": "一小兒腮腫痛外敷鐵篐散内服寒凉藥日久堅硬其¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-10a>¶",
+     "line": 170,
+     "anchor": "一小兒顋頦常焮腫服清熱敗毒之藥更口渇足熱面¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-10a>¶",
+     "line": 175,
+     "anchor": "一小兒顋頦腫痛後耳内出膿久而不愈視其母兩臉¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-10b>¶",
+     "line": 179,
+     "anchor": "一小兒顋間發熱手足並熱用清胃㵼黄二散而愈後¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-11a>¶",
+     "line": 190,
+     "anchor": "一小兒先頦間腫痛用敗毒之藥耳中流膿項間結核¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-11a>¶",
+     "line": 193,
+     "anchor": "一小兒顋頦腫痛服敗毒藥後耳出穢水余謂肝腎之¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-11b>¶",
+     "line": 198,
+     "anchor": "一小兒顋腫搽石灰末久而不散余用四君子加升麻¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-11b>¶",
+     "line": 202,
+     "anchor": "一小兒顋間腫痛用鐵篐散敗毒散之類出膿久不愈¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-13b>¶",
+     "line": 235,
+     "anchor": "一小兒臂上生癰腫連肘間此属手少隂三焦二經先¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-13b>¶",
+     "line": 238,
+     "anchor": "一小兒臂外側患毒此属肺經部分先用神效解毒散¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-14a>¶",
+     "line": 243,
+     "anchor": "一小兒臂腕漫腫敷寒凉藥又常以冷水潤之腫熱徹¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-14a>¶",
+     "line": 247,
+     "anchor": "一小兒臂患癰久不愈手足時冷用異功散加木香佐¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-14b>¶",
+     "line": 251,
+     "anchor": "一小兒臋癰久不愈潰出碎骨飲食少思不時寒熱膿¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-14b>¶",
+     "line": 254,
+     "anchor": "一小兒臂&KR0553;赤腫發熱作渇飲冷症属胃火先用加味¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-14b>¶",
+     "line": 257,
+     "anchor": "一女子臂瘡腫焮作痛用仙方活命飲痛止成膿用加¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-15a>¶",
+     "line": 260,
+     "anchor": "一小兒因母食膏粱臂瘡潰而作痛脉洪數有力用清¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-15a>¶",
+     "line": 263,
+     "anchor": "一小兒臂瘡服敗毒散嘔吐腹脹作痛手足並冷用六¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-15a>¶",
+     "line": 265,
+     "anchor": "一小兒臂癰腫硬色白寒熱倦怠此血氣虚弱而不能¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-15b>¶",
+     "line": 269,
+     "anchor": "一小兒患臂癰腫硬不消食少自汗此脾肺氣虚而不¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-15b>¶",
+     "line": 272,
+     "anchor": "一小兒臂患瘡敷寒凉之藥腫硬不消用補中益氣湯¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-15b>¶",
+     "line": 274,
+     "anchor": "一小兒臂患瘡腫硬作嘔面色痿黄飲食少思此脾氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-16a>¶",
+     "line": 278,
+     "anchor": "一小兒臂瘡作痛不止肌肉不生先用托裏消毒散而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-16a>¶",
+     "line": 280,
+     "anchor": "一小兒臂患瘡久而不斂肌肉消痩日晡體熱此脾氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-16a>¶",
+     "line": 283,
+     "anchor": "一小兒臂瘡腫痛焮赤右顋赤色傅服皆敗毒之藥余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-19a>¶",
+     "line": 334,
+     "anchor": "一小兒患前症腫痛用仙方活命飲而痛止用托裏消¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-19a>¶",
+     "line": 337,
+     "anchor": "一小兒患之因乳母恚怒所致子用仙方活命飲母用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-19b>¶",
+     "line": 341,
+     "anchor": "一小兒腋下常患一枚此禀肝膽怒火也用牛黄解毒¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-19b>¶",
+     "line": 344,
+     "anchor": "一小兒十四歳患之内外皆用寒凉敗毒之藥腫硬作¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-19b>¶",
+     "line": 348,
+     "anchor": "一小兒患之恪服敗毒之藥久不潰色不變腫硬如石¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-20a>¶",
+     "line": 353,
+     "anchor": "一小兒患之膿内潰久不出色不變亦不痛余謂氣血¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-20b>¶",
+     "line": 363,
+     "anchor": "一小兒患之色黯不斂三年不愈用十全大補湯及豆¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-23a>¶",
+     "line": 404,
+     "anchor": "一小兒四歳脇間漫腫一塊甚痛色如故服流氣敗毒¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-23a>¶",
+     "line": 408,
+     "anchor": "一小兒左脇生瘡寒熱作嘔右闗脉弦數此肝症傳於¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-23a>¶",
+     "line": 411,
+     "anchor": "一小兒左脇下生瘡漫腫色赤此肝膽經形傷氣也先¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-23b>¶",
+     "line": 415,
+     "anchor": "一小兒四歳患脇癰色赤腫痛肝脉弦而遲此肝膽經¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-23b>¶",
+     "line": 418,
+     "anchor": "一小兒肩患癰痛甚腫至背乃膀胱經部分血瘀滯也¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-24a>¶",
+     "line": 424,
+     "anchor": "一小兒患之久不愈左闗脉弦數右尺脉按之而弱此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-24a>¶",
+     "line": 427,
+     "anchor": "一小兒未朞脇間赤腫此禀肝火所致用加味逍遥散¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-24b>¶",
+     "line": 432,
+     "anchor": "一小兒脇癰服敗脾之藥膿清不斂呵欠咬牙飲食少¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-27b>¶",
+     "line": 486,
+     "anchor": "一小兒患此漫腫微痛肉色不變面色痿黄飲食少思¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-27b>¶",
+     "line": 489,
+     "anchor": "一小兒患此腫痛寒熱活命飲末二服腫痛頓止用托¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-27b>¶",
+     "line": 492,
+     "anchor": "一小兒患之内潰作渇飲食少思属元氣虚弱先用托¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-28a>¶",
+     "line": 497,
+     "anchor": "一小兒腹瘡大便秘結發熱飲冷此熱蓄於裏也用内¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-28a>¶",
+     "line": 500,
+     "anchor": "一小兒腹患瘡敷寒凉之藥其腫益甚腹中隂痛手足¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-28b>¶",
+     "line": 504,
+     "anchor": "一小兒患此膿成不潰面色黄白惡心少食發熱惡寒¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-28b>¶",
+     "line": 508,
+     "anchor": "一小兒腹中作痛肉色不變三月矣胗其脉滑數而有¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-29a>¶",
+     "line": 512,
+     "anchor": "一小兒小腹赤腫服流氣敗毒等藥肉色如故食少體¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-29a>¶",
+     "line": 515,
+     "anchor": "一小兒患此而潰腫不消恪服敗毒之藥飲食少思膿¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-32a>¶",
+     "line": 573,
+     "anchor": "一小兒患此腫硬不赤旬餘矣面色痿黄飲食少進此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-32b>¶",
+     "line": 577,
+     "anchor": "一小兒患此久不収斂四圍微黯瘡口黑色膿水清稀¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-32b>¶",
+     "line": 580,
+     "anchor": "一小兒臀瘡潰而不斂面色時赤此禀肝腎隂虚也朝¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-33a>¶",
+     "line": 584,
+     "anchor": "一小兒臀瘡久不収斂肢體倦怠晡熱作渇此禀足三¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-33a>¶",
+     "line": 587,
+     "anchor": "一小兒臀癰久不生肌面色痿黄仍欲敗毒以収斂余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-33a>¶",
+     "line": 590,
+     "anchor": "一小兒腫硬不消肉色不變此脾胃之氣虚怯不能運¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-33b>¶",
+     "line": 595,
+     "anchor": "一小兒十五歳久不愈發熱體痩面白噯氣恪服消食¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-35a>¶",
+     "line": 622,
+     "anchor": "一小兒内膁腫痛惡寒發熱此属肝膽經分乃用神效¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-35a>¶",
+     "line": 625,
+     "anchor": "一小兒腿内側前膁患毒潰後腫硬色黯膿清不斂面¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-35b>¶",
+     "line": 630,
+     "anchor": "一小兒腿内焮赤大腫發熱此血熱内鬰而欲為膿耳¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-35b>¶",
+     "line": 634,
+     "anchor": "一小兒腿内側患此膿内潰惡心倦怠面色痿黄右闗¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-36a>¶",
+     "line": 638,
+     "anchor": "一小兒腿外側腫痛肉色如故用托裏消毒散二劑而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-36a>¶",
+     "line": 641,
+     "anchor": "一小兒漫腫堅硬肉色不變此陽氣虚而不能成膿也¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-36a>¶",
+     "line": 645,
+     "anchor": "一小兒患此久不愈膿水清稀面色痿黄腹大青筋此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-36b>¶",
+     "line": 650,
+     "anchor": "一小兒腿外膁腫一塊服消毒之藥其腫益甚肢體羸¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-39a>¶",
+     "line": 695,
+     "anchor": "一小兒九歳患此作痛用葱熨法及大防風湯腫起色¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-39a>¶",
+     "line": 699,
+     "anchor": "一小兒患此大潰不斂體倦食少口乾發熱日晡尤甚¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-39b>¶",
+     "line": 704,
+     "anchor": "一小兒患此潰而不斂不時寒熱小便赤澁此血氣虚¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-39b>¶",
+     "line": 707,
+     "anchor": "一女子左腿作痛服流氣飲之類左膝腫硬頭運吐痰¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_066-40a>¶",
+     "line": 714,
+     "anchor": "一小兒兩膝漸腫傅服皆消毒之藥足脛赤腫此禀父¶"
+    }
+   ],
+   "scan_status": "not_started",
+   "expert_status": "not_started"
+  },
+  {
+   "skqs_volume": 67,
+   "sequence": 14,
+   "title": "　　保嬰撮要十二¶",
+   "responsibility": "　　　　　　　　　　　　　明　薛已　訂¶",
+   "file": "KR3e0070_067.txt",
+   "source_url": "https://github.com/kanripo/KR3e0070/blob/209c8bf77fe33f1e533689e83a73861403d5eb9e/KR3e0070_067.txt",
+   "git_blob_sha": "fb3c9bee9d889ec5cd7090d3b96048d60c9089ba",
+   "acquired": "2026-12-02",
+   "rights": "CC BY-SA version unspecified per upstream NOTICE; index only pending direct rights check",
+   "line_count": 835,
+   "page_markers": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-1a>¶",
+     "line": 7
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-1b>¶",
+     "line": 16
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-2a>¶",
+     "line": 25
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-2b>¶",
+     "line": 34
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-3a>¶",
+     "line": 43
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-3b>¶",
+     "line": 52
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-4a>¶",
+     "line": 61
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-4b>¶",
+     "line": 70
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-5a>¶",
+     "line": 79
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-5b>¶",
+     "line": 88
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-6a>¶",
+     "line": 97
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-6b>¶",
+     "line": 106
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-7a>¶",
+     "line": 115
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-7b>¶",
+     "line": 124
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-8a>¶",
+     "line": 133
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-8b>¶",
+     "line": 142
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-9a>¶",
+     "line": 151
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-9b>¶",
+     "line": 160
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-10a>¶",
+     "line": 169
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-10b>¶",
+     "line": 178
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-11a>¶",
+     "line": 187
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-11b>¶",
+     "line": 196
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-12a>¶",
+     "line": 205
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-12b>¶",
+     "line": 214
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-13a>¶",
+     "line": 223
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-13b>¶",
+     "line": 232
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-14a>¶",
+     "line": 241
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-14b>¶",
+     "line": 250
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-15a>¶",
+     "line": 259
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-15b>¶",
+     "line": 268
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-16a>¶",
+     "line": 277
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-16b>¶",
+     "line": 286
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-17a>¶",
+     "line": 295
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-17b>¶",
+     "line": 304
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-18a>¶",
+     "line": 313
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-18b>¶",
+     "line": 322
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-19a>¶",
+     "line": 331
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-19b>¶",
+     "line": 340
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-20a>¶",
+     "line": 349
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-20b>¶",
+     "line": 358
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-21a>¶",
+     "line": 367
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-21b>¶",
+     "line": 376
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-22a>¶",
+     "line": 385
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-22b>¶",
+     "line": 394
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-23a>¶",
+     "line": 403
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-23b>¶",
+     "line": 412
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-24a>¶",
+     "line": 421
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-24b>¶",
+     "line": 430
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-25a>¶",
+     "line": 439
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-25b>¶",
+     "line": 448
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-26a>¶",
+     "line": 457
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-26b>¶",
+     "line": 466
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-27a>¶",
+     "line": 475
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-27b>¶",
+     "line": 484
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-28a>¶",
+     "line": 493
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-28b>¶",
+     "line": 502
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-29a>¶",
+     "line": 511
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-29b>¶",
+     "line": 520
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-30a>¶",
+     "line": 529
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-30b>¶",
+     "line": 538
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-31a>¶",
+     "line": 547
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-31b>¶",
+     "line": 556
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-32a>¶",
+     "line": 565
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-32b>¶",
+     "line": 574
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-33a>¶",
+     "line": 583
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-33b>¶",
+     "line": 592
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-34a>¶",
+     "line": 601
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-34b>¶",
+     "line": 610
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-35a>¶",
+     "line": 619
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-35b>¶",
+     "line": 628
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-36a>¶",
+     "line": 637
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-36b>¶",
+     "line": 646
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-37a>¶",
+     "line": 655
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-37b>¶",
+     "line": 664
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-38a>¶",
+     "line": 673
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-38b>¶",
+     "line": 682
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-39a>¶",
+     "line": 691
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-39b>¶",
+     "line": 700
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-40a>¶",
+     "line": 709
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-40b>¶",
+     "line": 718
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-41a>¶",
+     "line": 727
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-41b>¶",
+     "line": 736
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-42a>¶",
+     "line": 745
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-42b>¶",
+     "line": 754
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-43a>¶",
+     "line": 763
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-43b>¶",
+     "line": 772
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-44a>¶",
+     "line": 781
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-44b>¶",
+     "line": 790
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-45a>¶",
+     "line": 799
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-45b>¶",
+     "line": 808
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-46a>¶",
+     "line": 817
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-46b>¶",
+     "line": 826
+    }
+   ],
+   "heading_candidates": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-1a>¶",
+     "line": 12,
+     "text": "肺癰肺痿"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-4b>¶",
+     "line": 74,
+     "text": "芍藥(炒/)甘草(各等/分)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-6a>¶",
+     "line": 101,
+     "text": "甘草(炙各/七分)熟地黄(自製一/錢五分)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-7a>¶",
+     "line": 116,
+     "text": "腸癰"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-9a>¶",
+     "line": 155,
+     "text": "痔瘡"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-14a>¶",
+     "line": 246,
+     "text": "下疳隂痿"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-19b>¶",
+     "line": 341,
+     "text": "便癰(附謂兩抝小腹/兩邉抝中患之)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-24b>¶",
+     "line": 431,
+     "text": "當歸尾　乳香　天花粉　貝母(各一/錢)金銀花"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-24b>¶",
+     "line": 432,
+     "text": "陳皮(各二/錢)皂角刺(二/錢)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-25b>¶",
+     "line": 453,
+     "text": "赤芍藥(炒各/七分)五味子(五粒/杵)甘草(各三/分)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-27a>¶",
+     "line": 476,
+     "text": "囊癰(謂隂嚢/患癰)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-31b>¶",
+     "line": 561,
+     "text": "足指凍瘡(附耳/凍瘡)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-33a>¶",
+     "line": 589,
+     "text": "湯火瘡"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-37a>¶",
+     "line": 659,
+     "text": "翻花瘡"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-38a>¶",
+     "line": 681,
+     "text": "藜蘆(不拘/多少)"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-39a>¶",
+     "line": 694,
+     "text": "多骨疽"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-41b>¶",
+     "line": 739,
+     "text": "漏瘡"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-43b>¶",
+     "line": 775,
+     "text": "五瘤"
+    }
+   ],
+   "case_start_candidates": [
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-2a>¶",
+     "line": 27,
+     "anchor": "一小兒感冐停食吐㵼用䟽利之劑咳𠻳膿血此中氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-2a>¶",
+     "line": 30,
+     "anchor": "一小兒停食服㵼藥而變肺癰余先用異功散以救脾¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-2a>¶",
+     "line": 32,
+     "anchor": "一小兒停食服尅伐之藥唾痰腥氣面赤氣喘此元氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-2b>¶",
+     "line": 39,
+     "anchor": "一小兒肺癰愈後咳𠻳面色白或痿黄手足冷小便頻¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-3a>¶",
+     "line": 46,
+     "anchor": "一小兒十五歳因勞傷元氣而咳𠻳誤用表散之劑復¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-3a>¶",
+     "line": 51,
+     "anchor": "一小兒咳𠻳服參蘇飲而益甚右寸闗之脉浮散余謂¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-3b>¶",
+     "line": 56,
+     "anchor": "一小兒感冐咳𠻳發散過度喘促不食痰中有血余用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-7b>¶",
+     "line": 127,
+     "anchor": "一小兒患腸癰先用太乙膏後服牡丹皮散下膿而愈¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-9b>¶",
+     "line": 162,
+     "anchor": "一小兒患痔赤腫作痛用黄連解毒湯而痛止又用托¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-9b>¶",
+     "line": 164,
+     "anchor": "一小兒因飲食停滯發熱患痔大便不利腫痛寒熱不¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-9b>¶",
+     "line": 168,
+     "anchor": "一小兒十二歳不戒厚味醇酒不時作痛或大便秘結¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-10a>¶",
+     "line": 172,
+     "anchor": "一小兒因乳母食炙&KR1572;之物肛門腫痛用清胃散母子¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-10a>¶",
+     "line": 176,
+     "anchor": "一小兒肛門腫痛大便不通服大黄之藥腫痛益甚虚¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-10b>¶",
+     "line": 181,
+     "anchor": "一小兒肛門腫痛發熱飲水口鼻氣熱此脾肺經實熱¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-10b>¶",
+     "line": 185,
+     "anchor": "一小兒誤吞信石遍身發赤嘔吐煩渇肛門腫痛便秘¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-11a>¶",
+     "line": 189,
+     "anchor": "一小兒痔瘡不時腫痛服加味槐角丸而愈至十四而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-15a>¶",
+     "line": 264,
+     "anchor": "一小兒下疳潰爛發熱作渇日晡尤甚此肝疳而脾氣¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-15a>¶",
+     "line": 266,
+     "anchor": "一小兒二歳莖痿濕痒時出白津余以為肝火不信或¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-15b>¶",
+     "line": 270,
+     "anchor": "一小兒睪丸作痛小便赤澁寒熱作嘔此肝火濕熱不¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-15b>¶",
+     "line": 272,
+     "anchor": "一小兒睪丸腫痛小便黄澁寒熱作渇此肝火所致用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-15b>¶",
+     "line": 274,
+     "anchor": "一小兒隂莖腫痛腹内一塊或作痛或上攻小便不調¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-16a>¶",
+     "line": 279,
+     "anchor": "一小兒隂莖作痒搔破出水小便赤澁此禀肝腎隂虚¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-16a>¶",
+     "line": 284,
+     "anchor": "一小兒十五歳患下疳久不愈形氣骨立不時寒熱小¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-16b>¶",
+     "line": 289,
+     "anchor": "一女子十五歳面青善怒體痩作渇天癸未至不時寒¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-16b>¶",
+     "line": 293,
+     "anchor": "一女子十四歳禀肝經濕熱肌體消痩寒熱如瘧下部¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-17a>¶",
+     "line": 299,
+     "anchor": "一小兒十五歳患下疳書課過勞即寒熱頭痛形氣殊¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-20a>¶",
+     "line": 357,
+     "anchor": "一小兒腫痛色赤寒熱似瘧小便不通此肝經濕熱用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-20b>¶",
+     "line": 361,
+     "anchor": "一小兒患此腫硬作痛小便澁滯先用龍膽㵼肝湯小¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-20b>¶",
+     "line": 366,
+     "anchor": "一小兒患此服大黄等藥㵼而腸鳴腹腫硬痛少食此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-21a>¶",
+     "line": 371,
+     "anchor": "一小兒瘡勢已成用消毒之藥其腫散漫自汗發熱惡¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-21a>¶",
+     "line": 374,
+     "anchor": "一小兒膿成不潰誤用大黄之類以下膿泄㵼不止腫¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-21b>¶",
+     "line": 379,
+     "anchor": "一小兒潰後咬牙呵欠尋衣捻物此肝經氣血虚也先¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-21b>¶",
+     "line": 382,
+     "anchor": "一小兒潰後驚悸發搐呵欠咬牙此心肝二經氣血俱¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-22a>¶",
+     "line": 386,
+     "anchor": "一小兒患此久不愈頭重胸滿飲食少思此禀脾胃虚¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-22a>¶",
+     "line": 390,
+     "anchor": "一小兒十五歳禀賦虚弱因勞役過度患此寒熱如瘧¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-22b>¶",
+     "line": 396,
+     "anchor": "一小兒潰後腫硬肌肉不生瘡口不斂余欲滋其化源¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-22b>¶",
+     "line": 400,
+     "anchor": "一小兒十四歳毎飲食勞倦則惡寒發熱兩抝患腫余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-23a>¶",
+     "line": 405,
+     "anchor": "一小兒兩抝患腫小便澄白肢體消痩𤼵熱眼劄此禀¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-23a>¶",
+     "line": 409,
+     "anchor": "一小兒兩抝腫痛小便不利或赤白濁此係肝火熾而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-23b>¶",
+     "line": 414,
+     "anchor": "一小兒每勞則兩抝腫痛小便白濁夜間發熱此禀肝¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-23b>¶",
+     "line": 417,
+     "anchor": "一小兒兩抝腫痛小便赤澁或兼澄白此肝脾疳症先¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-23b>¶",
+     "line": 420,
+     "anchor": "一女子兩抝腫痛小腹作痒小便赤澁發熱晡熱月經¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-24a>¶",
+     "line": 424,
+     "anchor": "一小兒十四歳毎飲食勞倦隨患寒熱兩抝腫痛服大¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-27b>¶",
+     "line": 486,
+     "anchor": "一小兒小便澁滯腫痛寒熱此肝經濕熱也用龍膽㵼¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-27b>¶",
+     "line": 489,
+     "anchor": "一小兒腫痛寒熱服尅伐之藥不能成膿用托裏清肝¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-27b>¶",
+     "line": 492,
+     "anchor": "一小兒患此大潰痛甚煩躁飲冷此餘毒尚在與活命¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-28a>¶",
+     "line": 496,
+     "anchor": "一小兒隂嚢赤腫作痛針而膿出頓安忽發熱作渇此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-28a>¶",
+     "line": 500,
+     "anchor": "一小兒隂嚢毎患赤腫必因其母恚怒及飲酒而發余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-28b>¶",
+     "line": 504,
+     "anchor": "一小兒隂腫小便赤澁此禀肝經有熱也用加味小柴¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-28b>¶",
+     "line": 506,
+     "anchor": "一小兒患此腫硬不消發熱作痛大便不實飲食無味¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-29a>¶",
+     "line": 513,
+     "anchor": "一小兒十六歳患此膿清晡熱遺精盜汗此禀元氣虚¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-29a>¶",
+     "line": 518,
+     "anchor": "一小兒患此潰而腫硬不消服敗毒散傅寒凉藥肌肉¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-29b>¶",
+     "line": 524,
+     "anchor": "一小兒嚢癰出血久不愈左頰色青赤此心肝二經風¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-29b>¶",
+     "line": 527,
+     "anchor": "一小兒患前症膿清發熱久而不斂左頰青兩頤赤余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-30a>¶",
+     "line": 531,
+     "anchor": "一小兒患前症久不愈面赤皎白左頰為甚余謂前症¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-32a>¶",
+     "line": 571,
+     "anchor": "一女子數歳值嚴寒北上因失所恃而足受冷侍婢用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-32b>¶",
+     "line": 576,
+     "anchor": "一小兒仲冬嚴寒兩耳受凍不知痛痒令人以熱手徐¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-32b>¶",
+     "line": 578,
+     "anchor": "一小兒七歳冬間足指凍痛用熱湯浸洗至春潰脱瘡¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-32b>¶",
+     "line": 582,
+     "anchor": "一小兒撲傷足趺少許速成凍瘡作痛不止用火烘之¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-33b>¶",
+     "line": 598,
+     "anchor": "一小兒火傷兩臂焮痛大便不利小便赤澁此火毒蓄¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-34a>¶",
+     "line": 603,
+     "anchor": "一小兒火傷足脛專用敗毒之劑膿水淋漓日晡腫脹¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-34a>¶",
+     "line": 605,
+     "anchor": "一女子沸湯傷胸兩月不斂脉洪大而虚發熱作渇此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-34a>¶",
+     "line": 608,
+     "anchor": "一女子被烟薫痰氣上壅不省人事用蘿蔔汁灌之而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-34b>¶",
+     "line": 612,
+     "anchor": "一小兒火傷臀間誤用生肌散隂嚢潰脱久而不愈此¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-34b>¶",
+     "line": 615,
+     "anchor": "一小兒火傷其足用冷水浸之腫痛益甚服敗毒藥死¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-34b>¶",
+     "line": 618,
+     "anchor": "一小兒火傷腿用寒凉之藥久不愈腿細筋攣食少晡¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-35a>¶",
+     "line": 622,
+     "anchor": "一小兒熱湯傷足久不愈膿水清稀口乾足熱患處腫¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-35a>¶",
+     "line": 625,
+     "anchor": "一小兒沸湯傷腿搽藥結痂難於屈伸痛不可忍用四¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-35a>¶",
+     "line": 627,
+     "anchor": "一小兒沸湯所傷胸腹皆潰久而不愈喜脉弱按之而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-35b>¶",
+     "line": 631,
+     "anchor": "一小兒湯傷脛潰而色赤如赭日晡熱甚右闗脉浮而¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-37b>¶",
+     "line": 668,
+     "anchor": "一女子臂癰潰後瘡口&KR0723;肉如菌用毒藥蝕之&KR0723;肉益¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-37b>¶",
+     "line": 672,
+     "anchor": "一小兒患前症用藥腐去瘡口不斂朝惡寒暮發熱余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-38a>¶",
+     "line": 676,
+     "anchor": "一女子十五歳患前症腐去而復生面色青而或赤余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-39b>¶",
+     "line": 702,
+     "anchor": "一小兒足内患之日流清膿惡寒發熱大便去而不了¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-39b>¶",
+     "line": 705,
+     "anchor": "一小兒臂患之時出清膿惡寒發熱此元氣虚也朝用¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-39b>¶",
+     "line": 708,
+     "anchor": "一小兒患之目睛白多飲食難化手足並冷此禀命門¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-40a>¶",
+     "line": 713,
+     "anchor": "一小兒十四歳閃足腕間服敗毒之劑腫硬色黑余謂¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-40b>¶",
+     "line": 720,
+     "anchor": "一小兒足跗腫硬肉色不變形氣倦怠外傅内服皆敗¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-41b>¶",
+     "line": 744,
+     "anchor": "一小兒患在臂間腫硬不消面色痿黄膿水清稀此元¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-42a>¶",
+     "line": 749,
+     "anchor": "一小兒腿内側患之寒熱發渇此肝脾二經氣血虚症¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-42a>¶",
+     "line": 752,
+     "anchor": "一小兒臂間漫腫按之至骨方痛肉色不變形體消痩¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-42b>¶",
+     "line": 757,
+     "anchor": "一小兒四歳尚解顱余用地黄丸而顱闔至十六頤間¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-42b>¶",
+     "line": 761,
+     "anchor": "一小兒患在臂外側瘡口開張腫硬色黯發熱惡寒手¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-43a>¶",
+     "line": 765,
+     "anchor": "一小兒十五歳足跟患之二年不愈日出清膿數滴余¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-44a>¶",
+     "line": 784,
+     "anchor": "一小兒因乳母鬱怒臂前膁腫硬皮色如常日出膿水¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-44a>¶",
+     "line": 788,
+     "anchor": "一小兒頭後患之久不斂目睛多白此禀腎虚之症母¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-44b>¶",
+     "line": 792,
+     "anchor": "一女子腿外膁一瘤寸許色赤破而血逆漂甚多發熱¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-44b>¶",
+     "line": 795,
+     "anchor": "一小兒落草大腿外股如指尖一塊肉色如常按之不¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-45a>¶",
+     "line": 801,
+     "anchor": "一小兒二歳項間自分娩有一核余謂但調治乳母其¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-45a>¶",
+     "line": 804,
+     "anchor": "一小兒九歳項間患之余謂禀腎肝血燥所致當滋水¶"
+    },
+    {
+     "leaf": "<pb:KR3e0070_WYG_067-45a>¶",
+     "line": 806,
+     "anchor": "一女子腿前腫一小瘤作痒搔破出蟲如蚊而飛去寒¶"
+    }
+   ],
+   "scan_status": "not_started",
+   "expert_status": "not_started"
+  }
+ ]
+}
