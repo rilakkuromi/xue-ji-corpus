@@ -24,7 +24,7 @@
   "nkcz_compared": 185,
   "strong_screening_count": 34,
   "validation": "JS SHA256 known vector, complete character coverage, candidate exact spans and IDs, roster checks passed; Python not executed",
-  "next": "QA-01 continue: obtain/verify source scan bytes, map actual physical pages, review 182 records; no new volumes",
+  "next": "Continue QA-01, resolve CADAL 429 via appropriate paced retry or official mirror; arrange durable access with rights review; map actual folio/physical pages; prioritize volume26,27 and then 28–30; review all 182 records; do not expand until audit gate resolved.",
   "remote_commit": "resolve branch head",
   "candidates_other_note": "includes unresolved quotations, internal references and collective report; not all individual cases",
   "batch02": {
@@ -145,7 +145,7 @@
   },
   "qa01": {
     "audited_commit": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
-    "gate": "BLOCKED: actual case-image review and final attribution",
+    "gate": "BLOCKED: remaining original file retrieval, persistent access and actual case-image review, final attribution",
     "records": 182,
     "exact_span_pass": 182,
     "source_files_located": 4,
@@ -158,6 +158,12 @@
       "proof_file": "qa01/ranking_replay_result.json",
       "records": 182,
       "matches": 182
+    },
+    "scan_byte_verification": {
+      "verified": 2,
+      "total": 4,
+      "retained": 0,
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46927792214/job/143627454801"
     }
   }
 }
