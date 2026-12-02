@@ -1,0 +1,26 @@
+name: XJ-04 isolated QA
+on:
+  push:
+    branches:
+      - research/xj04-furen-liangfang-validation
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Execute three existing specialty validators on frozen source
+        shell: bash
+        run: |
+          set -euo pipefail
+          git rev-parse HEAD
+          python3 --version
+          cd research/expansion/xj04-furen-liangfang
+          python3 validate_batch01.py
+          python3 batch02/validate_batch02.py
+          python3 batch03/validate_batch03.py
