@@ -20,6 +20,15 @@
   },
   "scan_verified": 0,
   "expert_verified": 0,
-  "validation": "JS exact span and coverage checks passed; Python validator provided but not executed in connector; core unchanged, full Python suite not executed",
-  "next": "卷21完整电子文本逐段候选提取；卷20优先查5a–7b、51b–54b及全部病例；跨书匹配核心案号；补简体及译解。"
+  "validation": "JS exact span and coverage checks passed both pre-commit and remote read-back, original source blob identical; full existing Python suite not executed; core unchanged",
+  "next": "卷21完整电子文本逐段候选提取；卷20优先查5a–7b、51b–54b及全部病例；跨书匹配核心案号；补简体及译解。",
+  "cross_book_screen": {
+    "core_cases": 1532,
+    "candidates": 52,
+    "pairs": 79664,
+    "strong_leads": 29,
+    "manual_targeted": 4,
+    "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+    "status": "machine_screen_complete; selected leads model text compared; no confirmed merges"
+  }
 }

@@ -1,0 +1,2805 @@
+{
+  "upstream": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "core_counts": 1532,
+  "compared_candidates": 52,
+  "pairs_compared": 79664,
+  "method": "Unicode Han-only normalization, listed orthographic variants folded; unique character trigram containment against all 1532 structured cases, top five retained. Coverage = common / candidate unique trigrams; Jaccard = common / union. Heuristic >=0.38 and >=12 trigrams for prioritization only. No threshold determines identity. Not evidence of absence.",
+  "strong_leads": 29,
+  "manual_targeted": [
+    {
+      "candidate_id": "XJ05-MYZ-V01-C002",
+      "core_case_id": "XJ-NKZY-C-V1-P033-1",
+      "relation": "candidate_repeat_or_extended_account",
+      "status": "model_text_compared_not_confirmed_same_patient",
+      "note": "同起首、便血盗汗及心脾脉；卷20在5a中断；不可将内科摘要完整结果填入本案",
+      "core_outcome_quote": "不兩月而諸症悉愈",
+      "core_source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md#xj-nkzy-c-v1-p033-1"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C019",
+      "core_case_id": "XJ-NKZY-C-V1-P068-1",
+      "relation": "candidate_repeat_or_extended_account",
+      "status": "model_text_compared_not_confirmed_same_patient",
+      "note": "本案明示详见内科摘要；卷20止于渐愈，内科摘要另记后续复作及死亡；分别保留，不将本卷结局标为死亡",
+      "core_outcome_quote": "乃服四物、黃柏、知母而歿",
+      "core_source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md#xj-nkzy-c-v1-p068-1"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C018",
+      "core_case_id": "XJ-NKZY-C-V1-P067-1",
+      "relation": "candidate_repeat_or_extended_account",
+      "status": "model_text_compared_not_confirmed_same_patient",
+      "note": "同名同症、剂量与先后次序高度相似，内科摘要记额外治疗过程",
+      "core_outcome_quote": "急用十全大補湯數劑方應",
+      "core_source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md#xj-nkzy-c-v1-p067-1"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C031",
+      "core_case_id": "XJ-NKZY-C-V1-P066-1",
+      "relation": "candidate_repeat_or_extended_account",
+      "status": "model_text_compared_not_confirmed_same_patient",
+      "note": "口干发热、小便频浊、大便秘结、盗汗梦遗与治疗顺序相合",
+      "core_outcome_quote": "月餘諸症悉愈",
+      "core_source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md#xj-nkzy-c-v1-p066-1"
+    }
+  ],
+  "all_rankings": [
+    {
+      "candidate_id": "XJ05-MYZ-V01-C001",
+      "person": "儒者",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P030-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "又用補中益氣痊痊",
+          "common": 36,
+          "coverage": 0.4675,
+          "jaccard": 0.2517
+        },
+        {
+          "id": "XJ-LYJY-C-V2-P030",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 14,
+          "coverage": 0.1818,
+          "jaccard": 0.0288
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P054-1",
+          "work": "XJ-WKSY",
+          "person": "州守姜節甫",
+          "outcome": "又用六味丸，滋補腎水以生肝血而痊",
+          "common": 10,
+          "coverage": 0.1299,
+          "jaccard": 0.0529
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P027-1",
+          "work": "XJ-WKSY",
+          "person": "一儒者",
+          "outcome": "又用六味丸、補中益氣湯，調補化源，半載而痊",
+          "common": 10,
+          "coverage": 0.1299,
+          "jaccard": 0.0309
+        },
+        {
+          "id": "XJ-KCLY-C-H3-P005-1",
+          "work": "XJ-KCLY",
+          "person": "楊考功",
+          "outcome": "又服加減八味丸，諸症頓愈。又用補中益氣湯而痊愈",
+          "common": 9,
+          "coverage": 0.1169,
+          "jaccard": 0.0796
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C002",
+      "person": "儒者",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P033-1",
+          "work": "XJ-NKZY",
+          "person": "一儒者",
+          "outcome": "不兩月而諸症悉愈",
+          "common": 57,
+          "coverage": 0.8028,
+          "jaccard": 0.3701
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P062-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "諸症頓愈",
+          "common": 7,
+          "coverage": 0.0986,
+          "jaccard": 0.0493
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P026-1",
+          "work": "XJ-NKZY",
+          "person": "光祿高署丞",
+          "outcome": "服補胃之劑，諸症悉退",
+          "common": 5,
+          "coverage": 0.0704,
+          "jaccard": 0.0267
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P007-1",
+          "work": "XJ-NKZY",
+          "person": "一儒者",
+          "outcome": "治之而愈",
+          "common": 4,
+          "coverage": 0.0563,
+          "jaccard": 0.0278
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P022-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "治之獲痊",
+          "common": 4,
+          "coverage": 0.0563,
+          "jaccard": 0.0247
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C003",
+      "person": "吾妻",
+      "top5": [
+        {
+          "id": "XJ-BYCY-C-V5-L0227",
+          "work": "XJ-BYCY",
+          "person": "",
+          "outcome": "",
+          "common": 3,
+          "coverage": 0.0155,
+          "jaccard": 0.0114
+        },
+        {
+          "id": "XJ-LZWKFH-C-V3-P085-1",
+          "work": "XJ-LZWKFH",
+          "person": "一男子",
+          "outcome": "彼謂附子有毒，乃服敗毒藥，日漸消瘦，復求治。余謂：今飲食不為肌膚，水穀不能運化精微，灌溉臟腑，周身百脈，神將何依然，故氣短而促，真氣損也。怠惰嗜臥，脾氣衰也。小便不禁，膀胱不藏也。時有躁熱，心下虛痞，胃氣不能上榮也。恍惚健忘，神明亂也。不治，後果然。",
+          "common": 3,
+          "coverage": 0.0155,
+          "jaccard": 0.0093
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P031-1",
+          "work": "XJ-NKCZ",
+          "person": "一產婦",
+          "outcome": "而下",
+          "common": 2,
+          "coverage": 0.0103,
+          "jaccard": 0.009
+        },
+        {
+          "id": "XJ-KCLY-C-H2-P005-1",
+          "work": "XJ-KCLY",
+          "person": "武庫劉君",
+          "outcome": "而痊",
+          "common": 2,
+          "coverage": 0.0103,
+          "jaccard": 0.009
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P046-1",
+          "work": "XJ-NKCZ",
+          "person": "一產婦",
+          "outcome": "更以太乙膏下膿而愈",
+          "common": 2,
+          "coverage": 0.0103,
+          "jaccard": 0.0085
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C004",
+      "person": "妇人",
+      "top5": [
+        {
+          "id": "XJ-NKCZ-C-V1-P038-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "血自歸經矣",
+          "common": 42,
+          "coverage": 0.5753,
+          "jaccard": 0.3717
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P156-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "調理兩月餘而康",
+          "common": 11,
+          "coverage": 0.1507,
+          "jaccard": 0.0728
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P027-1",
+          "work": "XJ-WKSY",
+          "person": "一儒者",
+          "outcome": "又用六味丸、補中益氣湯，調補化源，半載而痊",
+          "common": 8,
+          "coverage": 0.1096,
+          "jaccard": 0.0248
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P047-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "再用加味逍遙散而痊愈",
+          "common": 7,
+          "coverage": 0.0959,
+          "jaccard": 0.056
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P050-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "尋愈",
+          "common": 7,
+          "coverage": 0.0959,
+          "jaccard": 0.0493
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C005",
+      "person": "少宰李蒲汀",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P025-1",
+          "work": "XJ-NKZY",
+          "person": "大司徒李蒲汀",
+          "outcome": "二劑而愈",
+          "common": 9,
+          "coverage": 0.1111,
+          "jaccard": 0.0542
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P020-1",
+          "work": "XJ-WKSY",
+          "person": "府庠李達卿",
+          "outcome": "固辭不治，後果歿",
+          "common": 4,
+          "coverage": 0.0494,
+          "jaccard": 0.0116
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P034-1",
+          "work": "XJ-NKZY",
+          "person": "少宰李蒲汀",
+          "outcome": "頓愈",
+          "common": 3,
+          "coverage": 0.037,
+          "jaccard": 0.0254
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P035-1",
+          "work": "XJ-WKSY",
+          "person": "少宰李蒲汀",
+          "outcome": "而愈",
+          "common": 3,
+          "coverage": 0.037,
+          "jaccard": 0.0254
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P115-1",
+          "work": "XJ-NKZY",
+          "person": "鴻臚蘇龍溪",
+          "outcome": "數劑痊愈",
+          "common": 3,
+          "coverage": 0.037,
+          "jaccard": 0.0152
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C006",
+      "person": "阁老李序庵",
+      "top5": [
+        {
+          "id": "XJ-WKSY-C-V3-P042-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "更用蘆薈丸而痊愈",
+          "common": 11,
+          "coverage": 0.0846,
+          "jaccard": 0.0615
+        },
+        {
+          "id": "XJ-LYJY-C-V2-P029",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 11,
+          "coverage": 0.0846,
+          "jaccard": 0.0447
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P020-1",
+          "work": "XJ-WKSY",
+          "person": "府庠李達卿",
+          "outcome": "固辭不治，後果歿",
+          "common": 10,
+          "coverage": 0.0769,
+          "jaccard": 0.0258
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P154-1",
+          "work": "XJ-WKSY",
+          "person": "舉人於廷器",
+          "outcome": "又以十全大補之類，喜其慎疾而愈",
+          "common": 9,
+          "coverage": 0.0692,
+          "jaccard": 0.0433
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P120-1",
+          "work": "XJ-WKSY",
+          "person": "一膏粱之人",
+          "outcome": "夕用十全大補湯，三十餘劑而痊",
+          "common": 9,
+          "coverage": 0.0692,
+          "jaccard": 0.0367
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C007",
+      "person": "陈湖一男子",
+      "top5": [
+        {
+          "id": "XJ-WKSY-C-V3-P038-1",
+          "work": "XJ-WKSY",
+          "person": "一男子",
+          "outcome": "更以托裡當歸湯而瘡斂",
+          "common": 6,
+          "coverage": 0.0789,
+          "jaccard": 0.048
+        },
+        {
+          "id": "XJ-LZWKFH-C-V3-P002-1",
+          "work": "XJ-LZWKFH",
+          "person": "一男子",
+          "outcome": "四劑而消",
+          "common": 5,
+          "coverage": 0.0658,
+          "jaccard": 0.0515
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0560",
+          "work": "XJ-BYCY",
+          "person": "",
+          "outcome": "",
+          "common": 5,
+          "coverage": 0.0658,
+          "jaccard": 0.0515
+        },
+        {
+          "id": "XJ-LZWKFH-C-V7-P038-1",
+          "work": "XJ-LZWKFH",
+          "person": "一男子",
+          "outcome": "又制甘草四劑而消",
+          "common": 5,
+          "coverage": 0.0658,
+          "jaccard": 0.0505
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0558",
+          "work": "XJ-BYCY",
+          "person": "",
+          "outcome": "",
+          "common": 5,
+          "coverage": 0.0658,
+          "jaccard": 0.05
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C008",
+      "person": "副郎李孟卿",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P043-1",
+          "work": "XJ-NKZY",
+          "person": "儀部李北川",
+          "outcome": "一服而愈",
+          "common": 22,
+          "coverage": 0.55,
+          "jaccard": 0.2529
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P148-1",
+          "work": "XJ-WKSY",
+          "person": "一男子",
+          "outcome": "復以前湯加芍藥、麥門、熟地、天麻而愈",
+          "common": 7,
+          "coverage": 0.175,
+          "jaccard": 0.0625
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P007-1",
+          "work": "XJ-WKSY",
+          "person": "文選姚海山",
+          "outcome": "治之而愈",
+          "common": 6,
+          "coverage": 0.15,
+          "jaccard": 0.08
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P003-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "乃以補中益氣加山梔而痊",
+          "common": 6,
+          "coverage": 0.15,
+          "jaccard": 0.0682
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P147-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "更以生豬脂和藜蘆末，塗之而收入",
+          "common": 6,
+          "coverage": 0.15,
+          "jaccard": 0.0451
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C009",
+      "person": "妇人",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P048-1",
+          "work": "XJ-NKZY",
+          "person": "一婦人",
+          "outcome": "而愈",
+          "common": 5,
+          "coverage": 0.25,
+          "jaccard": 0.1136
+        },
+        {
+          "id": "XJ-LZWKFH-C-V3-P104-1",
+          "work": "XJ-LZWKFH",
+          "person": "一婦人",
+          "outcome": "治之而愈",
+          "common": 5,
+          "coverage": 0.25,
+          "jaccard": 0.0877
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P078-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "治之而愈",
+          "common": 5,
+          "coverage": 0.25,
+          "jaccard": 0.0847
+        },
+        {
+          "id": "XJ-LZWKFH-C-V7-P119-1",
+          "work": "XJ-LZWKFH",
+          "person": "一男子",
+          "outcome": "而愈。後因謀事血復下，諸藥不應，余意思慮傷脾所致，投歸脾湯四劑而痊",
+          "common": 5,
+          "coverage": 0.25,
+          "jaccard": 0.0725
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P140-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "用補中益氣湯治之而愈",
+          "common": 5,
+          "coverage": 0.25,
+          "jaccard": 0.0459
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C010",
+      "person": "儒者沈尼文",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P046-1",
+          "work": "XJ-NKZY",
+          "person": "儒者沈尼文",
+          "outcome": "又加黃耆、當歸，少佐升麻而愈",
+          "common": 30,
+          "coverage": 0.297,
+          "jaccard": 0.1667
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P026-1",
+          "work": "XJ-NKZY",
+          "person": "光祿高署丞",
+          "outcome": "服補胃之劑，諸症悉退",
+          "common": 5,
+          "coverage": 0.0495,
+          "jaccard": 0.023
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P079-1",
+          "work": "XJ-NKZY",
+          "person": "家母",
+          "outcome": "諸症釋然",
+          "common": 5,
+          "coverage": 0.0495,
+          "jaccard": 0.018
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0445",
+          "work": "XJ-BYCY",
+          "person": "",
+          "outcome": "",
+          "common": 4,
+          "coverage": 0.0396,
+          "jaccard": 0.0267
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0058",
+          "work": "XJ-BYCY",
+          "person": "",
+          "outcome": "",
+          "common": 4,
+          "coverage": 0.0396,
+          "jaccard": 0.0261
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C011",
+      "person": "徐道夫母",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P047-1",
+          "work": "XJ-NKZY",
+          "person": "府庠徐道夫母",
+          "outcome": "諸病悉愈",
+          "common": 84,
+          "coverage": 0.8485,
+          "jaccard": 0.7368
+        },
+        {
+          "id": "XJ-LZWKFH-C-V5-P183-1",
+          "work": "XJ-LZWKFH",
+          "person": "一男子",
+          "outcome": "以十宣散加白朮、茯苓、陳皮，數劑而膿成，針之；又以前散去防風、白芷，數劑而痊",
+          "common": 3,
+          "coverage": 0.0303,
+          "jaccard": 0.0199
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P040-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "兼服而調",
+          "common": 3,
+          "coverage": 0.0303,
+          "jaccard": 0.0133
+        },
+        {
+          "id": "XJ-LZWKFH-C-V2-P113-1",
+          "work": "XJ-LZWKFH",
+          "person": "一男子",
+          "outcome": "但瘡頭不消，投十宣去桂，加金銀花、藁本、白朮、茯苓、陳皮，以托裡排膿。彼欲全消，自制黃連消毒散二服，反腫硬不作膿，始悟。仍用十宣散加白朮、茯苓、陳皮、半夏，腫少退，乃去桂，又四劑而膿成，腫勢亦退。繼以八珍散加黃耆、五味、麥門冬，月餘膿潰而愈",
+          "common": 3,
+          "coverage": 0.0303,
+          "jaccard": 0.013
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P042-1",
+          "work": "XJ-NKZY",
+          "person": "唐儀部",
+          "outcome": "又用六君子湯二劑而安",
+          "common": 2,
+          "coverage": 0.0202,
+          "jaccard": 0.0132
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C012",
+      "person": "朱工部",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P070-1",
+          "work": "XJ-NKZY",
+          "person": "朱工部",
+          "outcome": "而痊",
+          "common": 19,
+          "coverage": 0.4318,
+          "jaccard": 0.2836
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P037-1",
+          "work": "XJ-NKCZ",
+          "person": "一產婦",
+          "outcome": "數劑而斂",
+          "common": 8,
+          "coverage": 0.1818,
+          "jaccard": 0.1143
+        },
+        {
+          "id": "XJ-KCLY-C-H3-P010-1",
+          "work": "XJ-KCLY",
+          "person": "朱工部",
+          "outcome": "更以十全大補湯而愈",
+          "common": 8,
+          "coverage": 0.1818,
+          "jaccard": 0.1096
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P080",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 8,
+          "coverage": 0.1818,
+          "jaccard": 0.1039
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P140-1",
+          "work": "XJ-WKSY",
+          "person": "一儒者",
+          "outcome": "用八珍湯，加五味、麥門，五十餘劑，而愈",
+          "common": 8,
+          "coverage": 0.1818,
+          "jaccard": 0.0889
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C013",
+      "person": "儒者",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P084-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "而愈",
+          "common": 23,
+          "coverage": 0.6053,
+          "jaccard": 0.451
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P071-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "而愈",
+          "common": 19,
+          "coverage": 0.5,
+          "jaccard": 0.3519
+        },
+        {
+          "id": "XJ-KCLY-C-H3-P019-1",
+          "work": "XJ-KCLY",
+          "person": "一男子",
+          "outcome": "而愈",
+          "common": 10,
+          "coverage": 0.2632,
+          "jaccard": 0.1587
+        },
+        {
+          "id": "XJ-KCLY-C-H6-P010-1",
+          "work": "XJ-KCLY",
+          "person": "一儒者",
+          "outcome": "而痊愈",
+          "common": 9,
+          "coverage": 0.2368,
+          "jaccard": 0.1216
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P084-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "而愈",
+          "common": 9,
+          "coverage": 0.2368,
+          "jaccard": 0.1154
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C014",
+      "person": "大尹徐克明",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P027-1",
+          "work": "XJ-NKZY",
+          "person": "大尹徐克明",
+          "outcome": "又用八珍湯調補而愈",
+          "common": 125,
+          "coverage": 0.8389,
+          "jaccard": 0.6983
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P125-1",
+          "work": "XJ-NKZY",
+          "person": "錦衣李大用",
+          "outcome": "已而果然",
+          "common": 11,
+          "coverage": 0.0738,
+          "jaccard": 0.0298
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P025-1",
+          "work": "XJ-NKZY",
+          "person": "進士王汝和",
+          "outcome": "治之而安",
+          "common": 10,
+          "coverage": 0.0671,
+          "jaccard": 0.0452
+        },
+        {
+          "id": "XJ-WKSY-C-V1-P072-1",
+          "work": "XJ-WKSY",
+          "person": "一男子",
+          "outcome": "卻去肉桂，又數劑而愈",
+          "common": 9,
+          "coverage": 0.0604,
+          "jaccard": 0.0404
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P029-1",
+          "work": "XJ-WKSY",
+          "person": "一儒者",
+          "outcome": "仍補而愈",
+          "common": 9,
+          "coverage": 0.0604,
+          "jaccard": 0.0285
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C015",
+      "person": "儒者",
+      "top5": [
+        {
+          "id": "XJ-WKSY-C-V3-P124-1",
+          "work": "XJ-WKSY",
+          "person": "長洲庠王天爵",
+          "outcome": "至乙巳仍患虛寒之症而歿",
+          "common": 5,
+          "coverage": 0.0806,
+          "jaccard": 0.0143
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P002-1",
+          "work": "XJ-NKZY",
+          "person": "都憲孟有涯",
+          "outcome": "三劑而愈",
+          "common": 4,
+          "coverage": 0.0645,
+          "jaccard": 0.0374
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P029-1",
+          "work": "XJ-NKZY",
+          "person": "一儒者",
+          "outcome": "而愈",
+          "common": 4,
+          "coverage": 0.0645,
+          "jaccard": 0.0342
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P008-1",
+          "work": "XJ-WKSY",
+          "person": "一儒者",
+          "outcome": "數服而愈",
+          "common": 3,
+          "coverage": 0.0484,
+          "jaccard": 0.0309
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P085-1",
+          "work": "XJ-NKZY",
+          "person": "一儒者",
+          "outcome": "胃強脾健而愈",
+          "common": 3,
+          "coverage": 0.0484,
+          "jaccard": 0.0291
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C016",
+      "person": "妇人",
+      "top5": [
+        {
+          "id": "XJ-NKCZ-C-V1-P006-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "不半載而痊",
+          "common": 32,
+          "coverage": 0.5614,
+          "jaccard": 0.3168
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P106",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 7,
+          "coverage": 0.1228,
+          "jaccard": 0.0473
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P046-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "兼服兩月餘而經行",
+          "common": 6,
+          "coverage": 0.1053,
+          "jaccard": 0.0375
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P154-1",
+          "work": "XJ-WKSY",
+          "person": "舉人於廷器",
+          "outcome": "又以十全大補之類，喜其慎疾而愈",
+          "common": 5,
+          "coverage": 0.0877,
+          "jaccard": 0.036
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P005-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "肝脾和而諸症退",
+          "common": 5,
+          "coverage": 0.0877,
+          "jaccard": 0.0333
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C017",
+      "person": "沈大尹",
+      "top5": [
+        {
+          "id": "XJ-WKSY-C-V2-P130-1",
+          "work": "XJ-WKSY",
+          "person": "一男子",
+          "outcome": "用補中益氣湯、加減八味丸而愈",
+          "common": 6,
+          "coverage": 0.0896,
+          "jaccard": 0.0484
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P020-1",
+          "work": "XJ-WKSY",
+          "person": "府庠李達卿",
+          "outcome": "固辭不治，後果歿",
+          "common": 5,
+          "coverage": 0.0746,
+          "jaccard": 0.0152
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P089",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 4,
+          "coverage": 0.0597,
+          "jaccard": 0.0292
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P088",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 3,
+          "coverage": 0.0448,
+          "jaccard": 0.0278
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P002-1",
+          "work": "XJ-NKZY",
+          "person": "都憲孟有涯",
+          "outcome": "三劑而愈",
+          "common": 3,
+          "coverage": 0.0448,
+          "jaccard": 0.0265
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C018",
+      "person": "州同韩用之",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P067-1",
+          "work": "XJ-NKZY",
+          "person": "州同韓用之",
+          "outcome": "急用十全大補湯數劑方應",
+          "common": 118,
+          "coverage": 0.7195,
+          "jaccard": 0.3933
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P063-1",
+          "work": "XJ-NKZY",
+          "person": "大尹沈用之",
+          "outcome": "不月而愈",
+          "common": 9,
+          "coverage": 0.0549,
+          "jaccard": 0.0373
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P075-1",
+          "work": "XJ-WKSY",
+          "person": "一男子",
+          "outcome": "月餘而安",
+          "common": 7,
+          "coverage": 0.0427,
+          "jaccard": 0.0266
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P064-1",
+          "work": "XJ-NKZY",
+          "person": "通安橋顧大有父",
+          "outcome": "後畏冷物而痊",
+          "common": 7,
+          "coverage": 0.0427,
+          "jaccard": 0.0226
+        },
+        {
+          "id": "XJ-LYJY-C-V2-P007",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 6,
+          "coverage": 0.0366,
+          "jaccard": 0.0227
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C019",
+      "person": "举人陈履贤",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P068-1",
+          "work": "XJ-NKZY",
+          "person": "舉人陳履賢",
+          "outcome": "乃服四物、黃柏、知母而歿",
+          "common": 55,
+          "coverage": 0.6395,
+          "jaccard": 0.234
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P125-1",
+          "work": "XJ-WKSY",
+          "person": "進士劉華甫",
+          "outcome": "用加減八味丸而痊",
+          "common": 9,
+          "coverage": 0.1047,
+          "jaccard": 0.0471
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P125-1",
+          "work": "XJ-NKZY",
+          "person": "錦衣李大用",
+          "outcome": "已而果然",
+          "common": 9,
+          "coverage": 0.1047,
+          "jaccard": 0.0292
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P136-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "尋愈",
+          "common": 6,
+          "coverage": 0.0698,
+          "jaccard": 0.0408
+        },
+        {
+          "id": "XJ-LZWKFH-C-V5-P117-1",
+          "work": "XJ-LZWKFH",
+          "person": "一男子",
+          "outcome": "飲食愈少，四肢微腫，兼腰腫一塊，不潰而歿",
+          "common": 6,
+          "coverage": 0.0698,
+          "jaccard": 0.0397
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C020",
+      "person": "府庠王以道",
+      "top5": [
+        {
+          "id": "XJ-WKSY-C-V1-P055-1",
+          "work": "XJ-WKSY",
+          "person": "吳庠史邦直之內",
+          "outcome": "又五十餘劑而新肉生",
+          "common": 10,
+          "coverage": 0.0592,
+          "jaccard": 0.0362
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P124-1",
+          "work": "XJ-WKSY",
+          "person": "長洲庠王天爵",
+          "outcome": "至乙巳仍患虛寒之症而歿",
+          "common": 9,
+          "coverage": 0.0533,
+          "jaccard": 0.0199
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P041-1",
+          "work": "XJ-NKCZ",
+          "person": "乾內錢氏",
+          "outcome": "始得痊愈",
+          "common": 7,
+          "coverage": 0.0414,
+          "jaccard": 0.0179
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P003-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "又用大補藥而愈",
+          "common": 6,
+          "coverage": 0.0355,
+          "jaccard": 0.0261
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P099-1",
+          "work": "XJ-WKSY",
+          "person": "進士邊云莊",
+          "outcome": "又用十全大補湯，五十餘劑而瘡斂",
+          "common": 6,
+          "coverage": 0.0355,
+          "jaccard": 0.0175
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C021",
+      "person": "男子",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P080-1",
+          "work": "XJ-NKZY",
+          "person": "星士張東谷",
+          "outcome": "吐血頓止，神思如故",
+          "common": 25,
+          "coverage": 0.625,
+          "jaccard": 0.1613
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P076-1",
+          "work": "XJ-NKZY",
+          "person": "一儒者",
+          "outcome": "眉發頓生如故",
+          "common": 10,
+          "coverage": 0.25,
+          "jaccard": 0.1235
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P012-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "年餘而痊",
+          "common": 9,
+          "coverage": 0.225,
+          "jaccard": 0.0826
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P126-1",
+          "work": "XJ-WKSY",
+          "person": "一男子",
+          "outcome": "更用蘆薈丸，以清肝火而斂",
+          "common": 8,
+          "coverage": 0.2,
+          "jaccard": 0.0976
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P007-1",
+          "work": "XJ-NKZY",
+          "person": "一儒者",
+          "outcome": "治之而愈",
+          "common": 8,
+          "coverage": 0.2,
+          "jaccard": 0.0734
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C022",
+      "person": "男子",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P079-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "而痊愈",
+          "common": 38,
+          "coverage": 0.3423,
+          "jaccard": 0.2533
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P020-1",
+          "work": "XJ-WKSY",
+          "person": "府庠李達卿",
+          "outcome": "固辭不治，後果歿",
+          "common": 12,
+          "coverage": 0.1081,
+          "jaccard": 0.0328
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P130-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "而痊",
+          "common": 11,
+          "coverage": 0.0991,
+          "jaccard": 0.0663
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P126-1",
+          "work": "XJ-WKSY",
+          "person": "一男子",
+          "outcome": "更用蘆薈丸，以清肝火而斂",
+          "common": 9,
+          "coverage": 0.0811,
+          "jaccard": 0.0592
+        },
+        {
+          "id": "XJ-KCLY-C-H5-P010-1",
+          "work": "XJ-KCLY",
+          "person": "廷評張汝翰",
+          "outcome": "而愈。後每入房，發熱頭痛，用補中益氣加麥門、五味及六味丸常服，後不復作",
+          "common": 9,
+          "coverage": 0.0811,
+          "jaccard": 0.0588
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C023",
+      "person": "星士",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P080-1",
+          "work": "XJ-NKZY",
+          "person": "星士張東谷",
+          "outcome": "吐血頓止，神思如故",
+          "common": 24,
+          "coverage": 0.5714,
+          "jaccard": 0.1519
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P079-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "而痊愈",
+          "common": 9,
+          "coverage": 0.2143,
+          "jaccard": 0.0818
+        },
+        {
+          "id": "XJ-ZTLY-C-V1-P037-1",
+          "work": "XJ-ZTLY",
+          "person": "有一患者",
+          "outcome": "服之而尋愈。後因勞，熱渴頭痛，倦怠少食，用補中益氣湯加麥門、五味而痊",
+          "common": 9,
+          "coverage": 0.2143,
+          "jaccard": 0.0526
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P083",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 8,
+          "coverage": 0.1905,
+          "jaccard": 0.1
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P078-1",
+          "work": "XJ-WKSY",
+          "person": "一男子",
+          "outcome": "再用前湯，並加減八味丸，兩月而安",
+          "common": 8,
+          "coverage": 0.1905,
+          "jaccard": 0.0702
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C024",
+      "person": "十四岁童子",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P078-1",
+          "work": "XJ-NKZY",
+          "person": "一童子",
+          "outcome": "而瘥",
+          "common": 101,
+          "coverage": 0.6474,
+          "jaccard": 0.4927
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0425",
+          "work": "XJ-BYCY",
+          "person": "",
+          "outcome": "",
+          "common": 8,
+          "coverage": 0.0513,
+          "jaccard": 0.0419
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0038",
+          "work": "XJ-BYCY",
+          "person": "",
+          "outcome": "",
+          "common": 7,
+          "coverage": 0.0449,
+          "jaccard": 0.032
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P166-1",
+          "work": "XJ-WKSY",
+          "person": "一男子",
+          "outcome": "遂不用藥，且不守禁而歿",
+          "common": 7,
+          "coverage": 0.0449,
+          "jaccard": 0.0226
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P026-1",
+          "work": "XJ-WKSY",
+          "person": "通府張敬之",
+          "outcome": "更加麥門、五味，調理乃痊",
+          "common": 7,
+          "coverage": 0.0449,
+          "jaccard": 0.0203
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C025",
+      "person": "妇人",
+      "top5": [
+        {
+          "id": "XJ-NKCZ-C-V1-P012-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "年餘而痊",
+          "common": 47,
+          "coverage": 0.6912,
+          "jaccard": 0.4747
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P084-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "而愈",
+          "common": 12,
+          "coverage": 0.1765,
+          "jaccard": 0.1143
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P073",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 11,
+          "coverage": 0.1618,
+          "jaccard": 0.0663
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P083-1",
+          "work": "XJ-WKSY",
+          "person": "欽天薛循齋",
+          "outcome": "用前丸，及補中益氣湯加麥門、五味而愈",
+          "common": 11,
+          "coverage": 0.1618,
+          "jaccard": 0.0636
+        },
+        {
+          "id": "XJ-KCLY-C-H6-P010-1",
+          "work": "XJ-KCLY",
+          "person": "一儒者",
+          "outcome": "而痊愈",
+          "common": 10,
+          "coverage": 0.1471,
+          "jaccard": 0.0971
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C026",
+      "person": "年将七十妇人",
+      "top5": [
+        {
+          "id": "XJ-NKCZ-C-V1-P032-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "一劑頓止",
+          "common": 98,
+          "coverage": 0.7206,
+          "jaccard": 0.5104
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P146-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "用補中益氣加山梔、茯苓、丹皮而愈",
+          "common": 9,
+          "coverage": 0.0662,
+          "jaccard": 0.0404
+        },
+        {
+          "id": "XJ-LYJY-C-V2-P037",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 8,
+          "coverage": 0.0588,
+          "jaccard": 0.0178
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P044-1",
+          "work": "XJ-NKZY",
+          "person": "太守朱陽山",
+          "outcome": "一劑即愈",
+          "common": 7,
+          "coverage": 0.0515,
+          "jaccard": 0.0357
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P046-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "又以加味逍遙散，調補肝火而痊",
+          "common": 7,
+          "coverage": 0.0515,
+          "jaccard": 0.0329
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C027",
+      "person": "二十余岁男子",
+      "top5": [
+        {
+          "id": "XJ-WKSY-C-V3-P026-1",
+          "work": "XJ-WKSY",
+          "person": "通府張敬之",
+          "outcome": "更加麥門、五味，調理乃痊",
+          "common": 7,
+          "coverage": 0.0805,
+          "jaccard": 0.0254
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P061-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "不信，服黃柏、知母之類而歿",
+          "common": 6,
+          "coverage": 0.069,
+          "jaccard": 0.0469
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P037-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "諸症漸愈",
+          "common": 5,
+          "coverage": 0.0575,
+          "jaccard": 0.037
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P089-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "如法果驗",
+          "common": 5,
+          "coverage": 0.0575,
+          "jaccard": 0.0235
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P100-1",
+          "work": "XJ-WKSY",
+          "person": "上舍周一元",
+          "outcome": "更用補中益氣湯，調理而痊",
+          "common": 5,
+          "coverage": 0.0575,
+          "jaccard": 0.0224
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C028",
+      "person": "儒者",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P086-1",
+          "work": "XJ-NKZY",
+          "person": "一儒者",
+          "outcome": "年許而安",
+          "common": 53,
+          "coverage": 0.6974,
+          "jaccard": 0.5354
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P103-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "又用前湯並八珍散，兩月而康",
+          "common": 10,
+          "coverage": 0.1316,
+          "jaccard": 0.0595
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P007-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "至仲春而愈",
+          "common": 9,
+          "coverage": 0.1184,
+          "jaccard": 0.0573
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P121-1",
+          "work": "XJ-WKSY",
+          "person": "一儒者",
+          "outcome": "而愈",
+          "common": 9,
+          "coverage": 0.1184,
+          "jaccard": 0.0439
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P082-1",
+          "work": "XJ-NKZY",
+          "person": "儒者章立之",
+          "outcome": "年許而痊",
+          "common": 8,
+          "coverage": 0.1053,
+          "jaccard": 0.062
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C029",
+      "person": "儒者",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P090-1",
+          "work": "XJ-NKZY",
+          "person": "一儒者",
+          "outcome": "大便自潤",
+          "common": 66,
+          "coverage": 0.825,
+          "jaccard": 0.5323
+        },
+        {
+          "id": "XJ-LYJY-C-V2-P037",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 13,
+          "coverage": 0.1625,
+          "jaccard": 0.0334
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P103-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "又用前湯並八珍散，兩月而康",
+          "common": 12,
+          "coverage": 0.15,
+          "jaccard": 0.0706
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P149-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "再與逍遙散倍用山梔而愈",
+          "common": 9,
+          "coverage": 0.1125,
+          "jaccard": 0.0533
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P062-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "諸症頓愈",
+          "common": 8,
+          "coverage": 0.1,
+          "jaccard": 0.0533
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C030",
+      "person": "男子",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P091-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "辭不治，後果然",
+          "common": 50,
+          "coverage": 0.7692,
+          "jaccard": 0.6944
+        },
+        {
+          "id": "XJ-LZWKFH-C-V3-P085-1",
+          "work": "XJ-LZWKFH",
+          "person": "一男子",
+          "outcome": "彼謂附子有毒，乃服敗毒藥，日漸消瘦，復求治。余謂：今飲食不為肌膚，水穀不能運化精微，灌溉臟腑，周身百脈，神將何依然，故氣短而促，真氣損也。怠惰嗜臥，脾氣衰也。小便不禁，膀胱不藏也。時有躁熱，心下虛痞，胃氣不能上榮也。恍惚健忘，神明亂也。不治，後果然。",
+          "common": 6,
+          "coverage": 0.0923,
+          "jaccard": 0.0313
+        },
+        {
+          "id": "XJ-LZWKFH-C-V4-P010-1",
+          "work": "XJ-LZWKFH",
+          "person": "一男子",
+          "outcome": "不治，後果然",
+          "common": 4,
+          "coverage": 0.0615,
+          "jaccard": 0.0444
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P020-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "後果歿",
+          "common": 4,
+          "coverage": 0.0615,
+          "jaccard": 0.0385
+        },
+        {
+          "id": "XJ-ZTLY-C-V1-P080-1",
+          "work": "XJ-ZTLY",
+          "person": "一男子",
+          "outcome": "後湧出穢膿數碗許，其膿不止。乃復請治，視其腿細而脈大，作渴發熱，辭不治，後果歿",
+          "common": 4,
+          "coverage": 0.0615,
+          "jaccard": 0.0303
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C031",
+      "person": "儒者",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P066-1",
+          "work": "XJ-NKZY",
+          "person": "一儒者",
+          "outcome": "月餘諸症悉愈",
+          "common": 54,
+          "coverage": 0.9,
+          "jaccard": 0.8182
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0168",
+          "work": "XJ-BYCY",
+          "person": "",
+          "outcome": "",
+          "common": 9,
+          "coverage": 0.15,
+          "jaccard": 0.0769
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P067-1",
+          "work": "XJ-NKZY",
+          "person": "州同韓用之",
+          "outcome": "急用十全大補湯數劑方應",
+          "common": 7,
+          "coverage": 0.1167,
+          "jaccard": 0.0228
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P041-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "諸症悉愈，仍復生育",
+          "common": 6,
+          "coverage": 0.1,
+          "jaccard": 0.0561
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P039-1",
+          "work": "XJ-NKZY",
+          "person": "一儒者",
+          "outcome": "而痊",
+          "common": 6,
+          "coverage": 0.1,
+          "jaccard": 0.0531
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C032",
+      "person": "廷评张汝翰",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P056-1",
+          "work": "XJ-NKZY",
+          "person": "廷評張汝翰",
+          "outcome": "三月而形體充",
+          "common": 26,
+          "coverage": 0.5652,
+          "jaccard": 0.2955
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P132-1",
+          "work": "XJ-NKZY",
+          "person": "表弟婦",
+          "outcome": "治之而愈",
+          "common": 6,
+          "coverage": 0.1304,
+          "jaccard": 0.0625
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P057-1",
+          "work": "XJ-NKZY",
+          "person": "一儒者",
+          "outcome": "不月平復",
+          "common": 6,
+          "coverage": 0.1304,
+          "jaccard": 0.0566
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P041-1",
+          "work": "XJ-NKCZ",
+          "person": "乾內錢氏",
+          "outcome": "始得痊愈",
+          "common": 6,
+          "coverage": 0.1304,
+          "jaccard": 0.0224
+        },
+        {
+          "id": "XJ-WKSY-C-V1-P043-1",
+          "work": "XJ-WKSY",
+          "person": "一男子",
+          "outcome": "飲食漸進，腫患亦消",
+          "common": 5,
+          "coverage": 0.1087,
+          "jaccard": 0.0505
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C033",
+      "person": "工部陈禅亭",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P061-1",
+          "work": "XJ-NKZY",
+          "person": "工部陳禪亭",
+          "outcome": "辭不治",
+          "common": 10,
+          "coverage": 0.2128,
+          "jaccard": 0.0709
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P032-1",
+          "work": "XJ-WKSY",
+          "person": "陸子溫",
+          "outcome": "彼不悟，仍服前藥，竟致不起",
+          "common": 4,
+          "coverage": 0.0851,
+          "jaccard": 0.0385
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P026-1",
+          "work": "XJ-WKSY",
+          "person": "通府張敬之",
+          "outcome": "更加麥門、五味，調理乃痊",
+          "common": 4,
+          "coverage": 0.0851,
+          "jaccard": 0.0167
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P087-1",
+          "work": "XJ-NKZY",
+          "person": "一羽士",
+          "outcome": "終踐余言而愈",
+          "common": 3,
+          "coverage": 0.0638,
+          "jaccard": 0.0278
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P044-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "六味丸以滋腎水而愈",
+          "common": 3,
+          "coverage": 0.0638,
+          "jaccard": 0.0268
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C034",
+      "person": "佥宪高如斋",
+      "top5": [
+        {
+          "id": "XJ-LZWKFH-C-V3-P110-1",
+          "work": "XJ-LZWKFH",
+          "person": "一老人",
+          "outcome": "後用六君子湯加蒼朮、黃柏、澤瀉，治之而痊",
+          "common": 4,
+          "coverage": 0.0755,
+          "jaccard": 0.0444
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P095-1",
+          "work": "XJ-NKZY",
+          "person": "一上舍",
+          "outcome": "二劑而愈",
+          "common": 4,
+          "coverage": 0.0755,
+          "jaccard": 0.0435
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P004-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "而痊",
+          "common": 4,
+          "coverage": 0.0755,
+          "jaccard": 0.0426
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P082-1",
+          "work": "XJ-NKZY",
+          "person": "進士劉華甫",
+          "outcome": "治之而愈",
+          "common": 4,
+          "coverage": 0.0755,
+          "jaccard": 0.0404
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P091-1",
+          "work": "XJ-NKCZ",
+          "person": "一產婦",
+          "outcome": "三月餘而痊",
+          "common": 4,
+          "coverage": 0.0755,
+          "jaccard": 0.0388
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C035",
+      "person": "太仆杨举元",
+      "top5": [
+        {
+          "id": "XJ-LYJY-C-V2-P030",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 10,
+          "coverage": 0.1351,
+          "jaccard": 0.0205
+        },
+        {
+          "id": "XJ-KCLY-C-H3-P017-1",
+          "work": "XJ-KCLY",
+          "person": "一男子",
+          "outcome": "而愈",
+          "common": 7,
+          "coverage": 0.0946,
+          "jaccard": 0.0778
+        },
+        {
+          "id": "XJ-LZWKFH-C-V7-P112-1",
+          "work": "XJ-LZWKFH",
+          "person": "一婦人",
+          "outcome": "兼進黃連丸，數劑而愈",
+          "common": 5,
+          "coverage": 0.0676,
+          "jaccard": 0.0394
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P074-1",
+          "work": "XJ-NKCZ",
+          "person": "一產婦",
+          "outcome": "用六君加木香一劑而安",
+          "common": 5,
+          "coverage": 0.0676,
+          "jaccard": 0.0321
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P095-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "用伸陽益胃湯而痊",
+          "common": 5,
+          "coverage": 0.0676,
+          "jaccard": 0.0291
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C036",
+      "person": "光禄杨立之",
+      "top5": [
+        {
+          "id": "XJ-NKCZ-C-V2-P095-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "用伸陽益胃湯而痊",
+          "common": 8,
+          "coverage": 0.1951,
+          "jaccard": 0.0588
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P017-1",
+          "work": "XJ-NKZY",
+          "person": "一婦人",
+          "outcome": "此肝經血少，用地黃丸而愈",
+          "common": 5,
+          "coverage": 0.122,
+          "jaccard": 0.0321
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P118-1",
+          "work": "XJ-NKZY",
+          "person": "侍御譚希曾",
+          "outcome": "而愈",
+          "common": 4,
+          "coverage": 0.0976,
+          "jaccard": 0.0615
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P029-1",
+          "work": "XJ-NKZY",
+          "person": "一儒者",
+          "outcome": "而愈",
+          "common": 4,
+          "coverage": 0.0976,
+          "jaccard": 0.0417
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P084",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 4,
+          "coverage": 0.0976,
+          "jaccard": 0.0235
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C037",
+      "person": "唐仪部",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P042-1",
+          "work": "XJ-NKZY",
+          "person": "唐儀部",
+          "outcome": "又用六君子湯二劑而安",
+          "common": 30,
+          "coverage": 0.5263,
+          "jaccard": 0.3659
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P016-1",
+          "work": "XJ-NKZY",
+          "person": "一婦人",
+          "outcome": "更以補中益氣加半夏調理而痊",
+          "common": 9,
+          "coverage": 0.1579,
+          "jaccard": 0.0796
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P160-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "更以補中益氣加半夏、茯苓而安",
+          "common": 9,
+          "coverage": 0.1579,
+          "jaccard": 0.0796
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P050-1",
+          "work": "XJ-WKSY",
+          "person": "上舍張克恭",
+          "outcome": "又用六君子湯，加芎、歸，肌肉頓生而愈",
+          "common": 8,
+          "coverage": 0.1404,
+          "jaccard": 0.0435
+        },
+        {
+          "id": "XJ-LYJY-C-V2-P039",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 8,
+          "coverage": 0.1404,
+          "jaccard": 0.0408
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C038",
+      "person": "李仪部",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P043-1",
+          "work": "XJ-NKZY",
+          "person": "儀部李北川",
+          "outcome": "一服而愈",
+          "common": 32,
+          "coverage": 0.5517,
+          "jaccard": 0.3368
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P012-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "用補中益氣湯加山梔而愈",
+          "common": 8,
+          "coverage": 0.1379,
+          "jaccard": 0.0741
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P052-1",
+          "work": "XJ-WKSY",
+          "person": "儒者周雨峰",
+          "outcome": "仍用補中益氣湯加茯苓、半夏而愈",
+          "common": 8,
+          "coverage": 0.1379,
+          "jaccard": 0.0593
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P076",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 8,
+          "coverage": 0.1379,
+          "jaccard": 0.0317
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P103",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 7,
+          "coverage": 0.1207,
+          "jaccard": 0.0667
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C039",
+      "person": "太守朱阳山",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P044-1",
+          "work": "XJ-NKZY",
+          "person": "太守朱陽山",
+          "outcome": "一劑即愈",
+          "common": 58,
+          "coverage": 0.6042,
+          "jaccard": 0.5524
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P046-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "又以加味逍遙散，調補肝火而痊",
+          "common": 8,
+          "coverage": 0.0833,
+          "jaccard": 0.0465
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P032-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "一劑頓止",
+          "common": 8,
+          "coverage": 0.0833,
+          "jaccard": 0.0331
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P011-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "又以補中益氣加五味而全愈",
+          "common": 7,
+          "coverage": 0.0729,
+          "jaccard": 0.0391
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P098",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 7,
+          "coverage": 0.0729,
+          "jaccard": 0.0271
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C040",
+      "person": "朱阳山之妻",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P045-1",
+          "work": "XJ-NKZY",
+          "person": "陽山之內",
+          "outcome": "又數劑而康",
+          "common": 85,
+          "coverage": 0.5519,
+          "jaccard": 0.3195
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P019-1",
+          "work": "XJ-WKSY",
+          "person": "一膏粱之客",
+          "outcome": "又用六味丸，調補全愈",
+          "common": 9,
+          "coverage": 0.0584,
+          "jaccard": 0.0321
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P015-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "諸症悉愈",
+          "common": 9,
+          "coverage": 0.0584,
+          "jaccard": 0.029
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P091-1",
+          "work": "XJ-NKCZ",
+          "person": "一產婦",
+          "outcome": "三月餘而痊",
+          "common": 8,
+          "coverage": 0.0519,
+          "jaccard": 0.04
+        },
+        {
+          "id": "XJ-ZTLY-C-V1-P037-1",
+          "work": "XJ-ZTLY",
+          "person": "有一患者",
+          "outcome": "服之而尋愈。後因勞，熱渴頭痛，倦怠少食，用補中益氣湯加麥門、五味而痊",
+          "common": 8,
+          "coverage": 0.0519,
+          "jaccard": 0.0282
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C041",
+      "person": "男子",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P052-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "尋愈",
+          "common": 58,
+          "coverage": 0.5577,
+          "jaccard": 0.3694
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P017-1",
+          "work": "XJ-NKZY",
+          "person": "一富商",
+          "outcome": "而愈",
+          "common": 9,
+          "coverage": 0.0865,
+          "jaccard": 0.05
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P019-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "服前藥即愈",
+          "common": 9,
+          "coverage": 0.0865,
+          "jaccard": 0.0359
+        },
+        {
+          "id": "XJ-KCLY-C-H1-P006-1",
+          "work": "XJ-KCLY",
+          "person": "一男子",
+          "outcome": "余用補中益氣加半夏、茯苓、桔梗，月餘唇腫漸消，元氣漸復。又以四物加柴胡、炒梔、丹皮、升麻、甘草數劑，乃去梔加參、術而痊",
+          "common": 8,
+          "coverage": 0.0769,
+          "jaccard": 0.0488
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P121-1",
+          "work": "XJ-NKZY",
+          "person": "司廳陳國華",
+          "outcome": "諸症漸愈",
+          "common": 8,
+          "coverage": 0.0769,
+          "jaccard": 0.0406
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C042",
+      "person": "秀才杨君爵",
+      "top5": [
+        {
+          "id": "XJ-NKCZ-C-V1-P136-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "尋愈",
+          "common": 11,
+          "coverage": 0.1122,
+          "jaccard": 0.0714
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P081-1",
+          "work": "XJ-NKZY",
+          "person": "通府黃廷用",
+          "outcome": "半載得瘥",
+          "common": 6,
+          "coverage": 0.0612,
+          "jaccard": 0.0319
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P086",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 6,
+          "coverage": 0.0612,
+          "jaccard": 0.0296
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P075-1",
+          "work": "XJ-NKZY",
+          "person": "一上舍",
+          "outcome": "當殞於晝。果然",
+          "common": 6,
+          "coverage": 0.0612,
+          "jaccard": 0.0253
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P057-1",
+          "work": "XJ-NKZY",
+          "person": "庶吉士黃伯鄰",
+          "outcome": "服前藥即愈",
+          "common": 6,
+          "coverage": 0.0612,
+          "jaccard": 0.0218
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C043",
+      "person": "职方陈莪斋",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P092-1",
+          "work": "XJ-NKZY",
+          "person": "職坊陳莪齋",
+          "outcome": "後果然",
+          "common": 56,
+          "coverage": 0.7089,
+          "jaccard": 0.5333
+        },
+        {
+          "id": "XJ-LZWKFH-C-V5-P111-1",
+          "work": "XJ-LZWKFH",
+          "person": "一男子",
+          "outcome": "飲食漸進，腫患亦消",
+          "common": 9,
+          "coverage": 0.1139,
+          "jaccard": 0.0672
+        },
+        {
+          "id": "XJ-WKSY-C-V1-P043-1",
+          "work": "XJ-WKSY",
+          "person": "一男子",
+          "outcome": "飲食漸進，腫患亦消",
+          "common": 7,
+          "coverage": 0.0886,
+          "jaccard": 0.0538
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P121-1",
+          "work": "XJ-NKZY",
+          "person": "司廳陳國華",
+          "outcome": "諸症漸愈",
+          "common": 6,
+          "coverage": 0.0759,
+          "jaccard": 0.0345
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P077-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "喜其善調理，獲愈",
+          "common": 6,
+          "coverage": 0.0759,
+          "jaccard": 0.0309
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C044",
+      "person": "老妇",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P088-1",
+          "work": "XJ-NKZY",
+          "person": "一婦人",
+          "outcome": "若間前藥，飲食不進，諸症復作",
+          "common": 57,
+          "coverage": 0.7308,
+          "jaccard": 0.5182
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P154-1",
+          "work": "XJ-WKSY",
+          "person": "舉人於廷器",
+          "outcome": "又以十全大補之類，喜其慎疾而愈",
+          "common": 9,
+          "coverage": 0.1154,
+          "jaccard": 0.0577
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P084-1",
+          "work": "XJ-NKCZ",
+          "person": "一產婦",
+          "outcome": "令用豬膽汁導而通之，其糞且不甚燥",
+          "common": 9,
+          "coverage": 0.1154,
+          "jaccard": 0.0545
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P120-1",
+          "work": "XJ-WKSY",
+          "person": "一膏粱之人",
+          "outcome": "夕用十全大補湯，三十餘劑而痊",
+          "common": 9,
+          "coverage": 0.1154,
+          "jaccard": 0.0466
+        },
+        {
+          "id": "XJ-ZTLY-C-V1-P051-1",
+          "work": "XJ-ZTLY",
+          "person": "有一患者",
+          "outcome": "用參、耆、芎、歸、白朮，並獨參湯人乳汁，元氣復而諸症愈，乃用十全大補湯調理而安",
+          "common": 8,
+          "coverage": 0.1026,
+          "jaccard": 0.0406
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C045",
+      "person": "身份不明（子素）",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P019-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "服前藥即愈",
+          "common": 136,
+          "coverage": 0.8193,
+          "jaccard": 0.7312
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P018-1",
+          "work": "XJ-NKZY",
+          "person": "一儒者",
+          "outcome": "半載而康",
+          "common": 12,
+          "coverage": 0.0723,
+          "jaccard": 0.0438
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P120-1",
+          "work": "XJ-WKSY",
+          "person": "一膏粱之人",
+          "outcome": "夕用十全大補湯，三十餘劑而痊",
+          "common": 10,
+          "coverage": 0.0602,
+          "jaccard": 0.0357
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P100-1",
+          "work": "XJ-WKSY",
+          "person": "上舍周一元",
+          "outcome": "更用補中益氣湯，調理而痊",
+          "common": 10,
+          "coverage": 0.0602,
+          "jaccard": 0.0337
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P014-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "加附子五分而安",
+          "common": 10,
+          "coverage": 0.0602,
+          "jaccard": 0.027
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C046",
+      "person": "武职",
+      "top5": [
+        {
+          "id": "XJ-NKCZ-C-V2-P093-1",
+          "work": "XJ-NKCZ",
+          "person": "一產婦",
+          "outcome": "用補中益氣湯兼補肺金而脾胃健",
+          "common": 6,
+          "coverage": 0.0845,
+          "jaccard": 0.0408
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P132-1",
+          "work": "XJ-NKZY",
+          "person": "表弟婦",
+          "outcome": "治之而愈",
+          "common": 4,
+          "coverage": 0.0563,
+          "jaccard": 0.0325
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P124-1",
+          "work": "XJ-WKSY",
+          "person": "長洲庠王天爵",
+          "outcome": "至乙巳仍患虛寒之症而歿",
+          "common": 4,
+          "coverage": 0.0563,
+          "jaccard": 0.0111
+        },
+        {
+          "id": "XJ-KCLY-C-H2-P006-1",
+          "work": "XJ-KCLY",
+          "person": "廷評曲汝為",
+          "outcome": "而愈",
+          "common": 3,
+          "coverage": 0.0423,
+          "jaccard": 0.0288
+        },
+        {
+          "id": "XJ-WKSY-C-V1-P043-1",
+          "work": "XJ-WKSY",
+          "person": "一男子",
+          "outcome": "飲食漸進，腫患亦消",
+          "common": 3,
+          "coverage": 0.0423,
+          "jaccard": 0.0238
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C047",
+      "person": "太仓陆中舍",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P007-1",
+          "work": "XJ-NKZY",
+          "person": "桐石",
+          "outcome": "治者不悟而歿",
+          "common": 2,
+          "coverage": 0.0833,
+          "jaccard": 0.0303
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P074-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "月經漸止",
+          "common": 2,
+          "coverage": 0.0833,
+          "jaccard": 0.0198
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P073-1",
+          "work": "XJ-WKSY",
+          "person": "一男子",
+          "outcome": "吐血如湧，竟至不起",
+          "common": 2,
+          "coverage": 0.0833,
+          "jaccard": 0.0175
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P009-1",
+          "work": "XJ-NKZY",
+          "person": "秀才劉允功",
+          "outcome": "其後或勞役或入房，其病即作，用前藥隨愈",
+          "common": 2,
+          "coverage": 0.0833,
+          "jaccard": 0.0157
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P016-1",
+          "work": "XJ-NKZY",
+          "person": "州同劉禹功",
+          "outcome": "辭不治，果歿",
+          "common": 2,
+          "coverage": 0.0833,
+          "jaccard": 0.0086
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C048",
+      "person": "机房蔡一",
+      "top5": [
+        {
+          "id": "XJ-WKSY-C-V1-P071-1",
+          "work": "XJ-WKSY",
+          "person": "一儒者",
+          "outcome": "仍用大補元氣而安",
+          "common": 12,
+          "coverage": 0.1905,
+          "jaccard": 0.0529
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P124-1",
+          "work": "XJ-WKSY",
+          "person": "長洲庠王天爵",
+          "outcome": "至乙巳仍患虛寒之症而歿",
+          "common": 11,
+          "coverage": 0.1746,
+          "jaccard": 0.032
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P116-1",
+          "work": "XJ-NKZY",
+          "person": "地官李北川",
+          "outcome": "四劑而痊",
+          "common": 9,
+          "coverage": 0.1429,
+          "jaccard": 0.0744
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P028-1",
+          "work": "XJ-WKSY",
+          "person": "上舍劉克新",
+          "outcome": "後用補中益氣湯、六味地黃丸，補脾肺滋腎水，而瘡口愈",
+          "common": 8,
+          "coverage": 0.127,
+          "jaccard": 0.0552
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P029-1",
+          "work": "XJ-WKSY",
+          "person": "一儒者",
+          "outcome": "仍補而愈",
+          "common": 8,
+          "coverage": 0.127,
+          "jaccard": 0.0346
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C049",
+      "person": "进士刘华甫",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P030-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "而愈",
+          "common": 5,
+          "coverage": 0.2083,
+          "jaccard": 0.1316
+        },
+        {
+          "id": "XJ-KCLY-C-H2-P007-1",
+          "work": "XJ-KCLY",
+          "person": "儒者費懷德",
+          "outcome": "用附子理中湯，以溫補脾胃；用八味丸，補命門火，乃愈",
+          "common": 4,
+          "coverage": 0.1667,
+          "jaccard": 0.05
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P070-1",
+          "work": "XJ-NKZY",
+          "person": "大司馬王浚川",
+          "outcome": "一劑頓愈",
+          "common": 3,
+          "coverage": 0.125,
+          "jaccard": 0.0462
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P082-1",
+          "work": "XJ-NKZY",
+          "person": "進士劉華甫",
+          "outcome": "治之而愈",
+          "common": 3,
+          "coverage": 0.125,
+          "jaccard": 0.0423
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P132-1",
+          "work": "XJ-NKZY",
+          "person": "表弟婦",
+          "outcome": "治之而愈",
+          "common": 3,
+          "coverage": 0.125,
+          "jaccard": 0.039
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C050",
+      "person": "上舍徐民则",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V2-P030-1",
+          "work": "XJ-NKZY",
+          "person": "一男子",
+          "outcome": "而愈",
+          "common": 8,
+          "coverage": 0.1538,
+          "jaccard": 0.127
+        },
+        {
+          "id": "XJ-KCLY-C-H2-P007-1",
+          "work": "XJ-KCLY",
+          "person": "儒者費懷德",
+          "outcome": "用附子理中湯，以溫補脾胃；用八味丸，補命門火，乃愈",
+          "common": 5,
+          "coverage": 0.0962,
+          "jaccard": 0.0467
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P015-1",
+          "work": "XJ-NKZY",
+          "person": "州守王用之",
+          "outcome": "不月而康",
+          "common": 4,
+          "coverage": 0.0769,
+          "jaccard": 0.0364
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P102-1",
+          "work": "XJ-WKSY",
+          "person": "一婦人",
+          "outcome": "乃佐以六味地黃丸，以補脾腎，不兩月而痊",
+          "common": 4,
+          "coverage": 0.0769,
+          "jaccard": 0.024
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P030-2",
+          "work": "XJ-NKZY",
+          "person": "同患此者",
+          "outcome": "而死",
+          "common": 3,
+          "coverage": 0.0577,
+          "jaccard": 0.0469
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C051",
+      "person": "儒者",
+      "top5": [
+        {
+          "id": "XJ-LYJY-C-V1-P086",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 9,
+          "coverage": 0.1059,
+          "jaccard": 0.0481
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P026-1",
+          "work": "XJ-WKSY",
+          "person": "通府張敬之",
+          "outcome": "更加麥門、五味，調理乃痊",
+          "common": 9,
+          "coverage": 0.1059,
+          "jaccard": 0.0331
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P086-1",
+          "work": "XJ-NKZY",
+          "person": "一儒者",
+          "outcome": "年許而安",
+          "common": 8,
+          "coverage": 0.0941,
+          "jaccard": 0.0523
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P012-1",
+          "work": "XJ-NKCZ",
+          "person": "一妊娠",
+          "outcome": "而愈",
+          "common": 7,
+          "coverage": 0.0824,
+          "jaccard": 0.056
+        },
+        {
+          "id": "XJ-LYJY-C-V2-P022",
+          "work": "XJ-LYJY",
+          "person": "",
+          "outcome": "",
+          "common": 7,
+          "coverage": 0.0824,
+          "jaccard": 0.0551
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C052",
+      "person": "妇人",
+      "top5": [
+        {
+          "id": "XJ-NKZY-C-V1-P121-1",
+          "work": "XJ-NKZY",
+          "person": "司廳陳國華",
+          "outcome": "諸症漸愈",
+          "common": 9,
+          "coverage": 0.0517,
+          "jaccard": 0.0338
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P132-1",
+          "work": "XJ-NKZY",
+          "person": "表弟婦",
+          "outcome": "治之而愈",
+          "common": 8,
+          "coverage": 0.046,
+          "jaccard": 0.036
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P093-1",
+          "work": "XJ-NKCZ",
+          "person": "一產婦",
+          "outcome": "用補中益氣湯兼補肺金而脾胃健",
+          "common": 8,
+          "coverage": 0.046,
+          "jaccard": 0.0323
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P125-1",
+          "work": "XJ-NKZY",
+          "person": "錦衣李大用",
+          "outcome": "已而果然",
+          "common": 8,
+          "coverage": 0.046,
+          "jaccard": 0.0202
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P028-1",
+          "work": "XJ-NKCZ",
+          "person": "一婦人",
+          "outcome": "遂用補中益氣加炒黑山梔、芍藥、丹皮而愈",
+          "common": 8,
+          "coverage": 0.046,
+          "jaccard": 0.0186
+        }
+      ],
+      "review_status": "machine_candidate_not_confirmed",
+      "threshold_note": "Top 5 retained regardless of score; only leads, not deduplication."
+    }
+  ]
+}
