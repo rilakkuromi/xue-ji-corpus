@@ -21,7 +21,7 @@
   "scan_verified": 0,
   "expert_verified": 0,
   "validation": "JS exact span and coverage checks passed both pre-commit and remote read-back, original source blob identical; full existing Python suite not executed; core unchanged",
-  "next": "卷21第290行瘧疾起；卷20 CADAL06040566下载及图读；查询固定研究提交CI，勿将未完成CI标通过。",
+  "next": "卷21痢疾C006–014实际图读；补卷20 C003的8a；再卷21瘧疾提取。优先早刊复核断接及主语。",
   "cross_book_screen": {
     "core_cases": 1532,
     "candidates": 52,
@@ -31,7 +31,7 @@
     "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
     "status": "machine_screen_complete; selected leads model text compared; no confirmed merges"
   },
-  "latest_batch": "2026-12-02-v02-s02",
+  "latest_batch": "scan-collation-01",
   "reviewed_commit": "714861620bba8928fa3d1698023c2b3091250812",
   "independent_audit": {
     "file": "v01_independent_audit.json",
@@ -88,5 +88,19 @@
     "pairs": 21448,
     "priority": 9,
     "status": "machine_screen_only"
+  },
+  "scan_review": {
+    "roster_commit": "d958c48ee94094fbca6b529cfe49523fb160ef00",
+    "scan_handoff_commit": "f99dda664e5c4a27f4ff38a13f9f54204fa8e6e4",
+    "scan_image_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+    "full": 9,
+    "partial": 3,
+    "pending": 54,
+    "total": 66,
+    "expert_verified": 0,
+    "overlay": "scan_review_status.jsonl",
+    "evidence": "scan_collation_batch01.jsonl",
+    "issues": "scan_issue_findings_batch01.json",
+    "note": "Frozen candidate status fields unchanged; overlay is current model visual review status. CRC checked, source SHA256 recorded from index. No human expert review."
   }
 }

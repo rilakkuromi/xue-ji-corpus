@@ -1,0 +1,420 @@
+[
+  {
+    "issue_id": "MYZ-001",
+    "candidate_ids": [
+      "XJ05-MYZ-V01-C002"
+    ],
+    "source_lines": [
+      83,
+      86
+    ],
+    "pages": [
+      {
+        "collection_volume": 20,
+        "leaf": "5a",
+        "source_id": "06040566",
+        "djvu_page_1": 11,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/5a.png",
+            "sha256": "adb9007fd04d90e4ff296404bdc43209cdce11bc82c8dd7f196fcc2414785d99",
+            "size_px": [
+              2324,
+              3082
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      },
+      {
+        "collection_volume": 20,
+        "leaf": "5b",
+        "source_id": "06040566",
+        "djvu_page_1": 12,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/5b.png",
+            "sha256": "392197b9c017f85541caea50513eee6ebc9bdd41a207c598cf54b32923b465ff",
+            "size_px": [
+              2318,
+              3082
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      },
+      {
+        "collection_volume": 20,
+        "leaf": "6a",
+        "source_id": "06040566",
+        "djvu_page_1": 13,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/6a.png",
+            "sha256": "cbc15b94ceb174796b24adb563fbff4b42b7a5ebf7e3be336c35eaf667c5c8a2",
+            "size_px": [
+              2328,
+              3104
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      },
+      {
+        "collection_volume": 20,
+        "leaf": "6b",
+        "source_id": "06040566",
+        "djvu_page_1": 14,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/6b.png",
+            "sha256": "f7952ea7d60e871e0df6e50ce35514f75c795bed235c899cc9b098dfe7ed5eca",
+            "size_px": [
+              2317,
+              3099
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      },
+      {
+        "collection_volume": 20,
+        "leaf": "7a",
+        "source_id": "06040566",
+        "djvu_page_1": 15,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/7a.png",
+            "sha256": "7bc4133377be205ffa52419f795110aa7adb78bf52fdaa7253aa3134cf6d7632",
+            "size_px": [
+              2320,
+              3102
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      },
+      {
+        "collection_volume": 20,
+        "leaf": "7b",
+        "source_id": "06040566",
+        "djvu_page_1": 16,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/7b.png",
+            "sha256": "495d52fd98e52a302d5f2b33464ebe68eb88f5c90fa8a54e3ef886b93f651bab",
+            "size_px": [
+              2316,
+              3106
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      }
+    ],
+    "finding": "5a原图同叶见火之降降微后另起牛黃抱龍丸，后续方文不续该案。",
+    "status": "discontinuity_confirmed_in_witness_missing_text_unresolved"
+  },
+  {
+    "issue_id": "MYZ-V01-16A",
+    "candidate_ids": [],
+    "source_lines": [
+      281,
+      282
+    ],
+    "pages": [
+      {
+        "collection_volume": 20,
+        "leaf": "16a",
+        "source_id": "06040566",
+        "djvu_page_1": 33,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "detail_crop",
+            "member": "v20/16a-detail.png",
+            "sha256": "f46f73912ec3dd02de7c3950cf76fc2c1116398103e9f221831bf134f36d5fa9",
+            "size_px": [
+              439,
+              1208
+            ],
+            "crop_xywh_top_left": [
+              953,
+              1084,
+              439,
+              1208
+            ],
+            "parent_sha256": "6a6ea811c9f8476d468a2b6150f31d31cd2da9564a78db798b42fdde78434c3e"
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      }
+    ],
+    "finding": "局部原图脾胃、胃中后各见小字闕；非电子录入漏字。",
+    "status": "two_lacuna_markers_confirmed_missing_characters_unresolved"
+  },
+  {
+    "issue_id": "MYZ-002",
+    "candidate_ids": [
+      "XJ05-MYZ-V01-C045"
+    ],
+    "source_lines": [
+      917,
+      977
+    ],
+    "pages": [
+      {
+        "collection_volume": 20,
+        "leaf": "51b",
+        "source_id": "06040566",
+        "djvu_page_1": 104,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/51b.png",
+            "sha256": "e5f6bc5314afcef30cb1e753bcc3e342d3dd395465bd6c56b0266df4d9dc2677",
+            "size_px": [
+              2316,
+              3102
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      },
+      {
+        "collection_volume": 20,
+        "leaf": "52a",
+        "source_id": "06040566",
+        "djvu_page_1": 105,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/52a.png",
+            "sha256": "6aa8d0f52b1e6636d4f52c21f511afd87ebac68c121afea8fbbe986fe12ceb41",
+            "size_px": [
+              2326,
+              3097
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      },
+      {
+        "collection_volume": 20,
+        "leaf": "52b",
+        "source_id": "06040566",
+        "djvu_page_1": 106,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/52b.png",
+            "sha256": "ed59225038161d3f400329229cd10c94fa65bd76b2d76346fb3c360c5650a426",
+            "size_px": [
+              2312,
+              3098
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      },
+      {
+        "collection_volume": 20,
+        "leaf": "53a",
+        "source_id": "06040566",
+        "djvu_page_1": 107,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/53a.png",
+            "sha256": "8e2cc2faf5e1f401bed6dc46ab50992933ed40fad31e6d4269abb14639dc2aee",
+            "size_px": [
+              2312,
+              3082
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      },
+      {
+        "collection_volume": 20,
+        "leaf": "53b",
+        "source_id": "06040566",
+        "djvu_page_1": 108,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/53b.png",
+            "sha256": "b0982849f9968ed82a442965213a0cb5f6d263caa0a807f7a1e55a8d63f3c6c8",
+            "size_px": [
+              2318,
+              3101
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      },
+      {
+        "collection_volume": 20,
+        "leaf": "54a",
+        "source_id": "06040566",
+        "djvu_page_1": 109,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/54a.png",
+            "sha256": "26b2e96df1d362dfed4d97ca30a753001ea754fb3bca5a6dac4163117e017705",
+            "size_px": [
+              2326,
+              3085
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      },
+      {
+        "collection_volume": 20,
+        "leaf": "54b",
+        "source_id": "06040566",
+        "djvu_page_1": 110,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/54b.png",
+            "sha256": "25cfd2b5536e790cb6ec9c38dea609fc15b45c4b1daa40ce72580d9750edfa02",
+            "size_px": [
+              2317,
+              3105
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      }
+    ],
+    "finding": "51b吐咯后同叶愚按；52a瘟黃方、52b瘟黃按语及疫事，与子素病例相接；54a回到若此等老痰，续54b。顺序确见于CADAL，成因不明。",
+    "status": "sequence_confirmed_cause_unresolved"
+  },
+  {
+    "issue_id": "MYZ-004",
+    "candidate_ids": [
+      "XJ05-MYZ-V01-C045"
+    ],
+    "source_lines": [
+      942,
+      953
+    ],
+    "pages": [
+      {
+        "collection_volume": 20,
+        "leaf": "52b",
+        "source_id": "06040566",
+        "djvu_page_1": 106,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/52b.png",
+            "sha256": "ed59225038161d3f400329229cd10c94fa65bd76b2d76346fb3c360c5650a426",
+            "size_px": [
+              2312,
+              3098
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      },
+      {
+        "collection_volume": 20,
+        "leaf": "53a",
+        "source_id": "06040566",
+        "djvu_page_1": 107,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/53a.png",
+            "sha256": "8e2cc2faf5e1f401bed6dc46ab50992933ed40fad31e6d4269abb14639dc2aee",
+            "size_px": [
+              2312,
+              3082
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      },
+      {
+        "collection_volume": 20,
+        "leaf": "53b",
+        "source_id": "06040566",
+        "djvu_page_1": 108,
+        "index_status": "visually_verified",
+        "images": [
+          {
+            "role": "full_page",
+            "member": "v20/53b.png",
+            "sha256": "b0982849f9968ed82a442965213a0cb5f6d263caa0a807f7a1e55a8d63f3c6c8",
+            "size_px": [
+              2318,
+              3101
+            ]
+          }
+        ],
+        "scan_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
+        "zip_path": "research/expansion/xj05-scan-witnesses/priority_png.zip",
+        "check": "actual PNG decoded from ZIP and model visually read; ZIP member CRC32 checked; SHA256 from scan handoff index, not independently recomputed"
+      }
+    ],
+    "finding": "52b确见並服子素不善調攝吐；无明确案起标志。保留子素，不认定人名；另本一男子素读法仍待早刊图证。",
+    "status": "glyph_confirmed_subject_boundary_unresolved"
+  }
+]
