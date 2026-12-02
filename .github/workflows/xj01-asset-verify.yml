@@ -1,0 +1,30 @@
+name: XJ-01 research asset verification
+on:
+  push:
+    branches: [research/xj01-bibliography]
+    paths:
+      - 'research/expansion/xj01-bibliography/assets/**'
+      - '.github/workflows/xj01-asset-verify.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify pinned source assets and cache reuse
+        run: |
+          command -v pdfinfo
+          cd research/expansion/xj01-bibliography/assets
+          python3 -m py_compile fetch_assets.py
+          python3 fetch_assets.py --list
+          python3 fetch_assets.py --cache "$RUNNER_TEMP/xj01-research-cache" NLC892-411999011191-87985 NLC892-411999011191-87471 NLC892-411999011191-87472 NLC892-411999011191-87508
+          python3 fetch_assets.py --cache "$RUNNER_TEMP/xj01-research-cache" --verify-only NLC892-411999011191-87985 NLC892-411999011191-87471 NLC892-411999011191-87472 NLC892-411999011191-87508
+          python3 fetch_assets.py --cache "$RUNNER_TEMP/xj01-research-cache" NLC892-411999011191-87985
+          python3 ../validate.py

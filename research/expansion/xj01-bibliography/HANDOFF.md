@@ -1,3 +1,3 @@
-# XJ-01 handoff batch 003
+# XJ-01 batch 004
 
-Read checkpoint.json and REPORT_003.md. Four source PDFs acquired and hashed in GitHub Actions; details in runner_audit_003.json, witnesses.jsonl and rights_register.csv. Runner files were temporary, not preserved. Re-download from fixed source_url and assert expected SHA-256 before examining title leaves, volume starts/ends and colophons. 外科心法 remains catalogue-only. Do not redistribute without institutional rights verification. No core modifications.
+Read assets/README.md and checkpoint.json. Eight registered source files, four byte-verified at previous run. New scoped verification of NLC05232 five-juan witness pending; confirm logs. No shared persistent byte cache yet. All 58 primary volume visual reviews pending, 5 alternate volume slots also pending. Keep source rights restrictions and distinguish editions. No core edits.

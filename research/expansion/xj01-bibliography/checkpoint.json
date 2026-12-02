@@ -1,6 +1,6 @@
 {
-  "batch": "003",
-  "previous_commit": "b3cbb236c7014141a7d3d31619804153c25c9751",
+  "batch": "004",
+  "previous_commit": "6804719990b62c3f368c3f517abef79da8f941e7",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/xj01-bibliography",
   "completed": [
@@ -12,7 +12,11 @@
     "18 NAJ catalogue item locators for all five priority titles",
     "isolated runner verified four original PDF downloads; source file size, SHA-1, SHA-256 and physical pages recorded",
     "all 29 snapshot SHA-256 calculated; all 20 registered Wikisource hashes matched",
-    "original manifest raw-byte SHA-256 calculated"
+    "original manifest raw-byte SHA-256 calculated",
+    "institutional rights policy documented for Taiwan NCL, China NLC, Waseda",
+    "1538 NLC05232 five-volume independent witness located all four Commons files; catalogue metadata and SHA1 pins recorded",
+    "source asset registry and explicitly configured local research cache client committed; runner validation requested",
+    "58 primary volume review slots and 5 alternate edition slots registered"
   ],
   "counts": {
     "works": 25,
@@ -26,13 +30,20 @@
     "new_expert_reviews": 0,
     "source_pdfs_targeted": 4,
     "source_pdf_pages": 2087,
-    "source_pdf_bytes": 477513478
+    "source_pdf_bytes": 477513478,
+    "asset_registry_files": 8,
+    "asset_byte_verified": 4,
+    "primary_volume_review_slots": 58,
+    "primary_volume_pairs_visually_reviewed": 0,
+    "alternate_volume_review_slots": 5,
+    "shared_persistent_cache_verified": false
   },
   "pending": [
-    "verify institutional terms; retain reproducible access; no PDF bytes permanently archived yet",
-    "check each volume beginning/end and title-leaf / colophon against original PDF pages",
-    "acquire independent 外科心法 original witness; verify five-priority-work completeness",
-    "investigate volume 24 text and remaining historical editions"
+    "read asset verification workflow actual output; pin SHA256 for 1538 witness after successful downloads",
+    "deploy shared persistent research cache on an authorized mounted location; actual persistence/shared cross-agent access unverified",
+    "locate accessible seven-volume WKXF images and permissions",
+    "visually review primary 58 volume starts and ends (0 verified) and 5 alternate volumes",
+    "no public image publication/commercial use until applicable conditions established"
   ],
   "run": {
     "id": 46919622451,
@@ -45,6 +56,7 @@
     "Local Git DNS failure remains; full suite passed on GitHub at batch001.",
     "No visual full-book verification; catalogue ranges do not establish image completeness.",
     "Prior 002 numbered files retained; this checkpoint supersedes them.",
-    "Four PDF downloads were temporary runner files, removed at exit. Source integrity confirmed, permanent retention and volume completeness not confirmed."
+    "Four PDF downloads were temporary runner files, removed at exit. Source integrity confirmed, permanent retention and volume completeness not confirmed.",
+    "Local cache client does not by itself provision cross-agent shared storage. No permanent PDF upload; CI files temporary. User declined Work handoff; no authorized durable shared byte store is currently established."
   ]
 }
