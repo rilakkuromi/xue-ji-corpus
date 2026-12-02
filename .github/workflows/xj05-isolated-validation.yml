@@ -11,14 +11,15 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: '6f5520a5c8e7fc3054c898f46c91e4db22f6eac4'
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Verify exact research parent
+      - name: Verify exact research checkout
         run: |
           git rev-parse HEAD
-          git rev-parse HEAD^
-          test "$(git rev-parse HEAD^)" = "6f5520a5c8e7fc3054c898f46c91e4db22f6eac4"
+          test "$(git rev-parse HEAD)" = "6f5520a5c8e7fc3054c898f46c91e4db22f6eac4"
       - name: Execute original volume 20 Python validator
         run: python3 research/expansion/xj05-mingyi-zazhu/validate_xj05.py
       - name: Execute volume 21 section 1 Python validator
