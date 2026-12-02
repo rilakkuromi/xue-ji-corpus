@@ -22,3 +22,6 @@ Archive check completed: run 46918526904 job 143593159210 actually checked out b
 
 ## Actual acquisition receipt
 Run 46920371031 downloaded and verified TW06016-1 and CN05335-1 (273633431 bytes), artifact 15627901812 expires 2026-12-16. Five files returned HTTP 429. Retry sequentially honoring Retry-After and stop if rate limit persists. Archive only item-level PD-scan files, no restricted institutional originals. No visual collation claimed.
+
+## Batch 03 verified outcome
+Run 46922044363 retry 5/5 successful (job 143608953668), first release verified with API asset digests for TW06016-1 and CN05335-1. Total seven exact originals 526134161 bytes. Five retry files remain in artifact 15630443507 (expires 2026-12-16); prioritize preservation and actual page rendering. Next acquisition selects remaining eight CADAL files and TW06016-2, sequential with backoff. No visual collation or clinical review claimed. Waseda and Tokyo public catalogue access still unresolved.

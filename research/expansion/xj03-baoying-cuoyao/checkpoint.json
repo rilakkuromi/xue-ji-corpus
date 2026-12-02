@@ -70,18 +70,24 @@
     "registry": "scan_sources_batch02.json",
     "commons_files_located": 34,
     "priority_downloads_requested": 7,
-    "download_verified": 2,
+    "download_verified": 7,
     "physical_pages_reviewed": 0,
     "parallel_cases_located": 13,
     "download_run": 46920371031,
-    "run_status": "completed: 2/7 file success, 5 HTTP 429",
+    "run_status": "7/7 verified, two persisted in GitHub Release, five artifact only",
     "workflow_commit": "02e1cdfe52263a5d7cbec465e20c581245c0aeca",
     "archive_note": "Artifact only if download succeeds and item-level PD confirmed. No restricted scans publicly uploaded. Artifact retention 14 days, not permanent GitHub archival.",
     "next": "Inspect run receipt; fetch actual permitted files to durable research storage; map physical pages; read official Taiwan/NLC sites and Waseda; obtain Tokyo images via library if not digitized.",
-    "verified_bytes": 273633431,
+    "verified_bytes": 526134161,
     "artifact_id": 15627901812,
     "artifact_expires": "2026-12-16T15:59:44Z",
     "receipt": "scan_acquisition_receipt_batch02.json",
-    "permanent_archive": "pending"
+    "permanent_archive": {
+      "count": 2,
+      "tag": "xj03-research-scans-20261202-b02"
+    },
+    "retry_run": 46922044363,
+    "retry_artifact_id": 15630443507,
+    "retry_receipt": "scan_acquisition_receipt_retry_b02.json"
   }
 }
