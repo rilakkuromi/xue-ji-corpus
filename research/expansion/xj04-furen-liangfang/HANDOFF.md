@@ -1,3 +1,3 @@
-# XJ04 交接
+# XJ04 QA-01 交接
 
-批次03，父提交d53451497ebfc9c85fd2b340cc8bab540e795b4d。累计5/23卷电子原文初分，166条编校层候选、16隔离记录。读checkpoint、batch03/BATCH03_REPORT.md、attribution_and_version_review.md，局部匹配全量重算见parallel_candidates_all_batches.jsonl。WYG29第四篇缺号，WYG27追补陈自明例一。运行三批validate脚本，CI另查。均needs_review，零整案影校及专家确认。下一批31–32。
+冻结数据提交 2ea2c772f9d496dc6a20309dbafbd973eba5f3db。本轮只做质量审计，详见 qa01/QA01_REPORT.md、audit_summary.json、candidate_evidence_audit.jsonl、source_register.json。独立验证分支 research/xj04-furen-liangfang-validation 的 d7e5df2254c3502a712974079aa1c65439c62119 待实际运行结果。暂停卷31–32。书影整案0/182，不能标记完成。原始候选及全局校验不改。

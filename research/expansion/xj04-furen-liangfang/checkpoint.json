@@ -24,7 +24,7 @@
   "nkcz_compared": 185,
   "strong_screening_count": 34,
   "validation": "JS SHA256 known vector, complete character coverage, candidate exact spans and IDs, roster checks passed; Python not executed",
-  "next": "WYG31–32; check CI; adjudicate local-only queue; chapter4 and original-case evidence; acquire scans; no core edits",
+  "next": "QA-01 continue: check independent Python workflow result and fix any errors; obtain scan bytes and map folios; review 182 cases; do not expand WYG31–32 until gate resolved.",
   "remote_commit": "resolve branch head",
   "candidates_other_note": "includes unresolved quotations, internal references and collective report; not all individual cases",
   "batch02": {
@@ -142,5 +142,14 @@
     "validation": "JS SHA256 known vector, complete character coverage, candidate exact spans and IDs, roster checks passed; Python not executed",
     "full_scan_reviews": 0,
     "expert_reviews": 0
+  },
+  "qa01": {
+    "audited_commit": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+    "gate": "BLOCKED: independent Python result, real images and attribution review",
+    "records": 182,
+    "exact_span_pass": 182,
+    "source_files_located": 4,
+    "scan_case_reviewed": 0,
+    "python_qa_commit": "d7e5df2254c3502a712974079aa1c65439c62119"
   }
 }
