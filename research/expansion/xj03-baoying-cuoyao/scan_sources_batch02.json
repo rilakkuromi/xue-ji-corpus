@@ -29,7 +29,8 @@
         "type": "github_release",
         "tag": "xj03-research-scans-20261202-b02",
         "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e"
-      }
+      },
+      "local_reverified": true
     },
     {
       "id": "TW06016-2",
@@ -40,7 +41,28 @@
       "priority": false,
       "rights": "PD-scan checked on Commons",
       "notes": "same witness part 2",
-      "acquisition_status": "located_not_downloaded"
+      "acquisition_status": "downloaded_hash_verified",
+      "actual_receipt": {
+        "id": "TW06016-2",
+        "title": "NCL-06016 2 保嬰撮要.pdf",
+        "status": "downloaded_hash_verified",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/NCL-06016_2_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "commons_sha1": "6273e9090f09b9a9e322d556bdda1741b5595aeb",
+        "expected_bytes": 34863786,
+        "bytes": 34863786,
+        "sha256": "b343ce42a254654de0f43ff2688ddf9bedc1ab85e2b12d08b78b473743af752d",
+        "filename": "TW06016-2.pdf"
+      },
+      "archive": {
+        "type": "workflow_artifact",
+        "run": 46926839213,
+        "id": 15630709222,
+        "expires": "see artifact metadata",
+        "local_reverified": true
+      },
+      "local_reverified": true,
+      "actual_pdf_pages": 138
     },
     {
       "id": "TW06248-0002",
@@ -65,11 +87,11 @@
         "filename": "TW06248-0002.pdf"
       },
       "archive": {
-        "type": "workflow_artifact",
-        "id": 15630443507,
-        "run": 46922044363,
-        "expires": "2026-12-16T16:23:39Z"
-      }
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261203-b03",
+        "sha256": "e0cb06c5611088e404db635861dd30faeca79f3c24ce8274733e185d53703b54"
+      },
+      "local_reverified": true
     },
     {
       "id": "CN05335-1",
@@ -97,7 +119,8 @@
         "type": "github_release",
         "tag": "xj03-research-scans-20261202-b02",
         "sha256": "591c3f0e8af6cf6c21a4bc81a7ad77877654f450aeb8cbebf6cf776349eb09aa"
-      }
+      },
+      "local_reverified": true
     },
     {
       "id": "CN05335-2",
@@ -221,11 +244,11 @@
         "filename": "CN05335-11.pdf"
       },
       "archive": {
-        "type": "workflow_artifact",
-        "id": 15630443507,
-        "run": 46922044363,
-        "expires": "2026-12-16T16:23:39Z"
-      }
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261203-b03",
+        "sha256": "ed041cfc8e86af25b7b94641392ff3ec50e57b7de06e02961326dfb3b5c5feed"
+      },
+      "local_reverified": true
     },
     {
       "id": "CN05335-12",
@@ -349,11 +372,13 @@
         "filename": "CADAL06040582.djvu"
       },
       "archive": {
-        "type": "workflow_artifact",
-        "id": 15630443507,
-        "run": 46922044363,
-        "expires": "2026-12-16T16:23:39Z"
-      }
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261203-b03",
+        "sha256": "2cf3f03ac514314a99ffc06584f97553ffd644a1ce6289117047223cecfa6c07"
+      },
+      "local_reverified": true,
+      "bundled_page_form_count": 154,
+      "structure_check": "IFF DJVM container, page FORM DJVU count only; not decoded"
     },
     {
       "id": "CADAL06040583",
@@ -364,7 +389,29 @@
       "priority": false,
       "rights": "file-level rights pending automated metadata check",
       "notes": "WYG witness; last file includes out-of-scope 74",
-      "acquisition_status": "located_not_downloaded"
+      "acquisition_status": "downloaded_hash_verified",
+      "actual_receipt": {
+        "id": "CADAL06040583",
+        "title": "CADAL06040583 薛氏醫案·卷五十六~卷五十七.djvu",
+        "status": "downloaded_hash_verified",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/CADAL06040583_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94%E5%8D%81%E5%85%AD~%E5%8D%B7%E4%BA%94%E5%8D%81%E4%B8%83.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "commons_sha1": "9ae4821f64cd8e91a9b5882fc6dd5422e79af339",
+        "expected_bytes": 7058929,
+        "bytes": 7058929,
+        "sha256": "d21aec56edf824cdfc40b9bbbbfcf2c0a82ef5ffcc2e2f79299b0327a2097e89",
+        "filename": "CADAL06040583.djvu"
+      },
+      "archive": {
+        "type": "workflow_artifact",
+        "run": 46926839213,
+        "id": 15630709222,
+        "expires": "see artifact metadata",
+        "local_reverified": true
+      },
+      "local_reverified": true,
+      "bundled_page_form_count": 205,
+      "structure_check": "IFF DJVM container, page FORM DJVU count only; not decoded"
     },
     {
       "id": "CADAL06040584",
@@ -389,11 +436,13 @@
         "filename": "CADAL06040584.djvu"
       },
       "archive": {
-        "type": "workflow_artifact",
-        "id": 15630443507,
-        "run": 46922044363,
-        "expires": "2026-12-16T16:23:39Z"
-      }
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261203-b03",
+        "sha256": "0a65376df2bd9b6d3a152bb4c6adee25ee24b362b32483f16b7f017ee1fd08a9"
+      },
+      "local_reverified": true,
+      "bundled_page_form_count": 205,
+      "structure_check": "IFF DJVM container, page FORM DJVU count only; not decoded"
     },
     {
       "id": "CADAL06040585",
@@ -404,7 +453,29 @@
       "priority": false,
       "rights": "file-level rights pending automated metadata check",
       "notes": "WYG witness; last file includes out-of-scope 74",
-      "acquisition_status": "located_not_downloaded"
+      "acquisition_status": "downloaded_hash_verified",
+      "actual_receipt": {
+        "id": "CADAL06040585",
+        "title": "CADAL06040585 薛氏醫案·卷六十~卷六十一.djvu",
+        "status": "downloaded_hash_verified",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/CADAL06040585_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E5%85%AD%E5%8D%81~%E5%8D%B7%E5%85%AD%E5%8D%81%E4%B8%80.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "commons_sha1": "2247ae2b712eaeb9c5c2d63419b121b37677e420",
+        "expected_bytes": 6149893,
+        "bytes": 6149893,
+        "sha256": "bf0c3949bfe15acd6a202e7ba18f955d9d882c4bda4428f8bd14f212ac29a831",
+        "filename": "CADAL06040585.djvu"
+      },
+      "archive": {
+        "type": "workflow_artifact",
+        "run": 46926839213,
+        "id": 15630709222,
+        "expires": "see artifact metadata",
+        "local_reverified": true
+      },
+      "local_reverified": true,
+      "bundled_page_form_count": 193,
+      "structure_check": "IFF DJVM container, page FORM DJVU count only; not decoded"
     },
     {
       "id": "CADAL06040586",
@@ -429,11 +500,13 @@
         "filename": "CADAL06040586.djvu"
       },
       "archive": {
-        "type": "workflow_artifact",
-        "id": 15630443507,
-        "run": 46922044363,
-        "expires": "2026-12-16T16:23:39Z"
-      }
+        "type": "github_release",
+        "tag": "xj03-research-scans-20261203-b03",
+        "sha256": "e3e72fcee7724190051c2fcaae8f7b4d3bb49d4df220d2523041b97de1b3d768"
+      },
+      "local_reverified": true,
+      "bundled_page_form_count": 175,
+      "structure_check": "IFF DJVM container, page FORM DJVU count only; not decoded"
     },
     {
       "id": "CADAL06040587",
@@ -444,7 +517,29 @@
       "priority": false,
       "rights": "file-level rights pending automated metadata check",
       "notes": "WYG witness; last file includes out-of-scope 74",
-      "acquisition_status": "located_not_downloaded"
+      "acquisition_status": "downloaded_hash_verified",
+      "actual_receipt": {
+        "id": "CADAL06040587",
+        "title": "CADAL06040587 薛氏醫案·卷六十四~卷六十五.djvu",
+        "status": "downloaded_hash_verified",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/CADAL06040587_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E5%85%AD%E5%8D%81%E5%9B%9B~%E5%8D%B7%E5%85%AD%E5%8D%81%E4%BA%94.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "commons_sha1": "bd032422513c38b6bf5d7736fb2d80be6ad63423",
+        "expected_bytes": 7448927,
+        "bytes": 7448927,
+        "sha256": "c2be789080b6ffcd91812b67b6193f752b6cd89a92f443c27a3e3e0a275f973a",
+        "filename": "CADAL06040587.djvu"
+      },
+      "archive": {
+        "type": "workflow_artifact",
+        "run": 46926839213,
+        "id": 15630709222,
+        "expires": "see artifact metadata",
+        "local_reverified": true
+      },
+      "local_reverified": true,
+      "bundled_page_form_count": 205,
+      "structure_check": "IFF DJVM container, page FORM DJVU count only; not decoded"
     },
     {
       "id": "CADAL06040588",
@@ -455,7 +550,29 @@
       "priority": false,
       "rights": "file-level rights pending automated metadata check",
       "notes": "WYG witness; last file includes out-of-scope 74",
-      "acquisition_status": "located_not_downloaded"
+      "acquisition_status": "downloaded_hash_verified",
+      "actual_receipt": {
+        "id": "CADAL06040588",
+        "title": "CADAL06040588 薛氏醫案·卷六十六~卷六十七.djvu",
+        "status": "downloaded_hash_verified",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/CADAL06040588_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E5%85%AD%E5%8D%81%E5%85%AD~%E5%8D%B7%E5%85%AD%E5%8D%81%E4%B8%83.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "commons_sha1": "a76db55156e501fdbc8e4cb703a6d8d34152a1a8",
+        "expected_bytes": 6024776,
+        "bytes": 6024776,
+        "sha256": "d1a49e7edb77bf782de5f599bdd3c0091af65b1ae055b1f674b6883c1b3fbbe2",
+        "filename": "CADAL06040588.djvu"
+      },
+      "archive": {
+        "type": "workflow_artifact",
+        "run": 46926839213,
+        "id": 15630709222,
+        "expires": "see artifact metadata",
+        "local_reverified": true
+      },
+      "local_reverified": true,
+      "bundled_page_form_count": 177,
+      "structure_check": "IFF DJVM container, page FORM DJVU count only; not decoded"
     },
     {
       "id": "CADAL06040589",
@@ -466,7 +583,29 @@
       "priority": false,
       "rights": "file-level rights pending automated metadata check",
       "notes": "WYG witness; last file includes out-of-scope 74",
-      "acquisition_status": "located_not_downloaded"
+      "acquisition_status": "downloaded_hash_verified",
+      "actual_receipt": {
+        "id": "CADAL06040589",
+        "title": "CADAL06040589 薛氏醫案·卷六十八.djvu",
+        "status": "downloaded_hash_verified",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/CADAL06040589_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E5%85%AD%E5%8D%81%E5%85%AB.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "commons_sha1": "b54808d52b53d0403a8b7115ed8523e6c03a05d2",
+        "expected_bytes": 4433932,
+        "bytes": 4433932,
+        "sha256": "936c748695d02344bec0c89da34334fbb8693aaa8f58ba71a10aec5c35c85bd8",
+        "filename": "CADAL06040589.djvu"
+      },
+      "archive": {
+        "type": "workflow_artifact",
+        "run": 46926839213,
+        "id": 15630709222,
+        "expires": "see artifact metadata",
+        "local_reverified": true
+      },
+      "local_reverified": true,
+      "bundled_page_form_count": 132,
+      "structure_check": "IFF DJVM container, page FORM DJVU count only; not decoded"
     },
     {
       "id": "CADAL06040590",
@@ -477,7 +616,29 @@
       "priority": false,
       "rights": "file-level rights pending automated metadata check",
       "notes": "WYG witness; last file includes out-of-scope 74",
-      "acquisition_status": "located_not_downloaded"
+      "acquisition_status": "downloaded_hash_verified",
+      "actual_receipt": {
+        "id": "CADAL06040590",
+        "title": "CADAL06040590 薛氏醫案·卷六十九~卷七十.djvu",
+        "status": "downloaded_hash_verified",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/CADAL06040590_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E5%85%AD%E5%8D%81%E4%B9%9D~%E5%8D%B7%E4%B8%83%E5%8D%81.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "commons_sha1": "5510c9f9e2789dd6ca9fee887052c91e789ce468",
+        "expected_bytes": 6627523,
+        "bytes": 6627523,
+        "sha256": "061c93fbdc5db73d9685e04d514c069fb66c9eb9ecbc86652e18e0f0c569375b",
+        "filename": "CADAL06040590.djvu"
+      },
+      "archive": {
+        "type": "workflow_artifact",
+        "run": 46926839213,
+        "id": 15630709222,
+        "expires": "see artifact metadata",
+        "local_reverified": true
+      },
+      "local_reverified": true,
+      "bundled_page_form_count": 185,
+      "structure_check": "IFF DJVM container, page FORM DJVU count only; not decoded"
     },
     {
       "id": "CADAL06040591",
@@ -488,7 +649,29 @@
       "priority": false,
       "rights": "file-level rights pending automated metadata check",
       "notes": "WYG witness; last file includes out-of-scope 74",
-      "acquisition_status": "located_not_downloaded"
+      "acquisition_status": "downloaded_hash_verified",
+      "actual_receipt": {
+        "id": "CADAL06040591",
+        "title": "CADAL06040591 薛氏醫案·卷七十一~卷七十二.djvu",
+        "status": "downloaded_hash_verified",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/CADAL06040591_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%B8%83%E5%8D%81%E4%B8%80~%E5%8D%B7%E4%B8%83%E5%8D%81%E4%BA%8C.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "commons_sha1": "af5ebe7f3405b03d51dd4496a7132248e3c18ed4",
+        "expected_bytes": 6422056,
+        "bytes": 6422056,
+        "sha256": "704b3b80301bad4ffce9d732a620813f063e5d8e335911407d81d9c1b2b71e51",
+        "filename": "CADAL06040591.djvu"
+      },
+      "archive": {
+        "type": "workflow_artifact",
+        "run": 46926839213,
+        "id": 15630709222,
+        "expires": "see artifact metadata",
+        "local_reverified": true
+      },
+      "local_reverified": true,
+      "bundled_page_form_count": 189,
+      "structure_check": "IFF DJVM container, page FORM DJVU count only; not decoded"
     },
     {
       "id": "CADAL06040592",
@@ -499,7 +682,29 @@
       "priority": false,
       "rights": "file-level rights pending automated metadata check",
       "notes": "WYG witness; last file includes out-of-scope 74",
-      "acquisition_status": "located_not_downloaded"
+      "acquisition_status": "downloaded_hash_verified",
+      "actual_receipt": {
+        "id": "CADAL06040592",
+        "title": "CADAL06040592 薛氏醫案·卷七十三~卷七十四.djvu",
+        "status": "downloaded_hash_verified",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/CADAL06040592_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%B8%83%E5%8D%81%E4%B8%89~%E5%8D%B7%E4%B8%83%E5%8D%81%E5%9B%9B.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "license": "Public domain",
+        "commons_sha1": "a03767a14b1737b0a9bbbb4a43601d6a82944db2",
+        "expected_bytes": 5079426,
+        "bytes": 5079426,
+        "sha256": "2dcd239c068741cd25a4c5a934872d8efa903dbf2bc87afce4ec522c155f4ed6",
+        "filename": "CADAL06040592.djvu"
+      },
+      "archive": {
+        "type": "workflow_artifact",
+        "run": 46926839213,
+        "id": 15630709222,
+        "expires": "see artifact metadata",
+        "local_reverified": true
+      },
+      "local_reverified": true,
+      "bundled_page_form_count": 153,
+      "structure_check": "IFF DJVM container, page FORM DJVU count only; not decoded"
     }
   ],
   "official_and_japan": [
