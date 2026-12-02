@@ -1,5 +1,5 @@
 {
-  "batch": "xj02-02",
+  "batch": "xj02-03",
   "date": "2026-12-02",
   "branch": "research/xj02-pediatrics-minor",
   "base_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
@@ -18,7 +18,15 @@
     "vernacular_final": 0,
     "additional_witness_register": 4,
     "figure_textual_labels": 13,
-    "priority_required_electronic_leaves": 9
+    "priority_required_electronic_leaves": 9,
+    "images_acquired": 266,
+    "hash_verified": 269,
+    "scan_full_first_pass_skqs": 10,
+    "scan_full_first_pass_kyoto": 11,
+    "scan_partial_skqs": 1,
+    "figure_labels_verified": 13,
+    "simplified_drafts": 11,
+    "vernacular_drafts": 11
   },
   "remaining": [
     "image mapping and full-case reviews 44",
@@ -54,8 +62,13 @@
     "batch02/electronic_variants.jsonl",
     "batch02/validation.json",
     "batch02/HANDOFF.md",
-    "batch02/fetch_kyoto.py"
+    "batch02/fetch_kyoto.py",
+    "batch03/image_evidence_index.jsonl",
+    "batch03/case_reviews.jsonl",
+    "batch03/figure_reviews.jsonl",
+    "batch03/validation.json",
+    "batch03/HANDOFF.md"
   ],
-  "next": "Obtain Kyoto IIIF ZIP using network-enabled runtime or original uploaded scan, validate SHA-256, identify canvas by text, read all 11 case spans and figure leaves. Do not count acquisition as verification.",
-  "previous_commit": "39d1c4340ceb827d5ebc58f4c65aca5401acd320"
+  "next": "Complete second-pass case adjudication, missing SKQS 12a–13b, extra diagrams, NCL cross-check, rights-cleared image archival; remaining 33 cases",
+  "previous_commit": "b515229efbc63d321895ebf6b95ae8eeb87ebf3e"
 }

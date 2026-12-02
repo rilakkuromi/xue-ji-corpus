@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-03",
+  "execution": "actual local Python zip CRC, SHA-256, byte counts, PIL full image decode/dimension checks; model visual review; JS cross-reference checks",
+  "zip_crc_pass": 2,
+  "hash_matches": 269,
+  "images_decoded": 266,
+  "by_witness": {
+    "KYOTO": 57,
+    "CADAL": 155,
+    "NCL": 54
+  },
+  "source_file_missing_leaves": [
+    "12a",
+    "12b",
+    "13a",
+    "13b"
+  ],
+  "case_drafts": 11,
+  "skqs_full_span_first_pass": 10,
+  "skqs_partial": 1,
+  "kyoto_full_span_first_pass": 11,
+  "ncl_full_span_first_pass": 1,
+  "figure_labels_three_witnesses": 13,
+  "expert_confirmed": 0,
+  "remote_image_bytes": 0,
+  "source_links_valid": true,
+  "unique_ids": true,
+  "all_pending": true,
+  "global_checks": "not rerun locally; remote CI status separately"
+}
