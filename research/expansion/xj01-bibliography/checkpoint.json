@@ -1,47 +1,42 @@
 {
-  "batch": "001",
-  "date": "2026-12-02",
+  "batch": "002",
+  "previous_commit": "c74f1ee8e84fde7edb6827073a24629ff6ee0405",
+  "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/xj01-bibliography",
-  "base_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
-  "commit_locator": "当前分支提交；本文件无法内嵌自身提交哈希",
+  "completed": [
+    "original CI actual success and logs",
+    "local exact original XJ01 Python validate.py success",
+    "29 existing historical snapshot files retrieved and title/metadata inspected",
+    "all 193 scan manifest rows parsed",
+    "SKQS v1-19 book volume map",
+    "18 NAJ catalogue item locators for all five priority titles"
+  ],
   "counts": {
     "works": 25,
     "editions": 3,
     "contents": 56,
-    "witnesses": 23,
-    "aliases": 12,
-    "edition_totals": {
-      "SKQS": {
-        "count": 16,
-        "volumes": 77
-      },
-      "NCL1654": {
-        "count": 16,
-        "volumes": 78
-      },
-      "DXT": {
-        "count": 24,
-        "volumes": 107
-      }
-    },
-    "priority_catalog_or_file_list": 5,
-    "priority_complete_image_witnesses": 0,
-    "new_full_text": 0,
+    "historical_snapshots": 29,
+    "scan_manifest_rows": 193,
+    "source_pdfs_confirmed": 0,
+    "complete_priority_witnesses": 0,
     "new_cases": 0,
-    "new_case_scan_review": 0,
-    "new_expert_review": 0
+    "new_expert_reviews": 0
   },
-  "status": "catalog_batch_complete_image_and_attribution_pending",
-  "next": [
-    "核NCL四个优先子书文件页、字节、页数及权利，逐卷首尾",
-    "核早稻田外科心法与卷24独立详情及影像",
-    "核四库逐卷题署及真实编排",
-    "核东溪堂与日本公文书馆不同藏本",
-    "核家居医录、过庭新录、本草约言、其他历史著录"
+  "pending": [
+    "read actual isolated CI log and store results if available",
+    "verify original PDF and physical pages/volume boundaries; no rights assumptions",
+    "investigate 24th volume text and remaining historic editions"
   ],
+  "run": {
+    "id": 46919622451,
+    "head": "c74f1ee8e84fde7edb6827073a24629ff6ee0405",
+    "job_id": 143597122959,
+    "status": "queued",
+    "conclusion": null
+  },
   "limitations": [
-    "未逐读全部仓库快照及manifest",
-    "未运行既有Python校验",
-    "完整影像0/5；全文整理/提取/复核/专家审查未启动"
+    "Local Git DNS failure remains; full suite passed on GitHub at batch001.",
+    "No visual full-book verification; catalogue ranges do not establish image completeness.",
+    "Prior 002 numbered files retained; this checkpoint supersedes them."
   ]
 }

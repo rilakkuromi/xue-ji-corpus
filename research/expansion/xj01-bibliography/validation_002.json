@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "validated_commit": "886cc26fd59f0914ebdcad69493f7f4682f511fb",
+  "method": "losslessly transferred complete six files via reversible compression; locally decoded exact UTF-8 bytes; recomputed Git blob SHA-1 header+content for every file; all matched remote; executed original validate.py in Python",
+  "files": {
+    "works.jsonl": "5e0a25740863a1355035df39c61a93a19419a205",
+    "editions.jsonl": "ad7827a60837603edd3c2ce002878207193511da",
+    "witnesses.jsonl": "92458dedc665245dc4c23aaca9584faebebb0113",
+    "title_aliases.jsonl": "796f86045d04b7ae6ec974c3729d08d1b576471a",
+    "edition_contents.csv": "7672f04bdc1f6181ea2212f3d1296873992f8e2d",
+    "validate.py": "da04565c18611df4b289f58698be6590d1f38f09"
+  },
+  "exit_code": 0,
+  "stdout": "PASS: 25 works, 3 editions, 56 contents; catalogue-level only",
+  "local_git_clone": "DNS failure persists; original CI executed all checks successfully on same commit",
+  "source_download_run": {
+    "id": 46919622451,
+    "head": "c74f1ee8e84fde7edb6827073a24629ff6ee0405",
+    "job_id": 143597122959,
+    "status": "queued",
+    "conclusion": null
+  },
+  "local_pdf_download": "failed on direct URL for NCL-06248-0015; no bytes or SHA-256 asserted"
+}
