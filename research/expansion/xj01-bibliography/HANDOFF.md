@@ -1,3 +1,3 @@
-# XJ-01 current handoff (batch 002)
+# XJ-01 handoff batch 003
 
-See checkpoint.json, baseline_audit_002.json, validation_002.json, naj_302_0001_priority_contents.jsonl and REPORT_002.md. Local Python specialty validator actually passed against exact blob-matched inputs. Original full CI succeeded for batch001. Isolated source audit run 46919622451: queued; do not claim PDF acquisition until output inspected. 18 NAJ item records cover catalogued volumes of all five priority titles, not visual verification. Keep separate from NCL and Tokyo holdings. Preserve all prior claims and no core changes.
+Read checkpoint.json and REPORT_003.md. Four source PDFs acquired and hashed in GitHub Actions; details in runner_audit_003.json, witnesses.jsonl and rights_register.csv. Runner files were temporary, not preserved. Re-download from fixed source_url and assert expected SHA-256 before examining title leaves, volume starts/ends and colophons. 外科心法 remains catalogue-only. Do not redistribute without institutional rights verification. No core modifications.

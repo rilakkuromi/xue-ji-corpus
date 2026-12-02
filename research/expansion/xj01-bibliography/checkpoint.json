@@ -1,6 +1,6 @@
 {
-  "batch": "002",
-  "previous_commit": "c74f1ee8e84fde7edb6827073a24629ff6ee0405",
+  "batch": "003",
+  "previous_commit": "b3cbb236c7014141a7d3d31619804153c25c9751",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/xj01-bibliography",
   "completed": [
@@ -9,7 +9,10 @@
     "29 existing historical snapshot files retrieved and title/metadata inspected",
     "all 193 scan manifest rows parsed",
     "SKQS v1-19 book volume map",
-    "18 NAJ catalogue item locators for all five priority titles"
+    "18 NAJ catalogue item locators for all five priority titles",
+    "isolated runner verified four original PDF downloads; source file size, SHA-1, SHA-256 and physical pages recorded",
+    "all 29 snapshot SHA-256 calculated; all 20 registered Wikisource hashes matched",
+    "original manifest raw-byte SHA-256 calculated"
   ],
   "counts": {
     "works": 25,
@@ -17,26 +20,31 @@
     "contents": 56,
     "historical_snapshots": 29,
     "scan_manifest_rows": 193,
-    "source_pdfs_confirmed": 0,
+    "source_pdfs_confirmed": 4,
     "complete_priority_witnesses": 0,
     "new_cases": 0,
-    "new_expert_reviews": 0
+    "new_expert_reviews": 0,
+    "source_pdfs_targeted": 4,
+    "source_pdf_pages": 2087,
+    "source_pdf_bytes": 477513478
   },
   "pending": [
-    "read actual isolated CI log and store results if available",
-    "verify original PDF and physical pages/volume boundaries; no rights assumptions",
-    "investigate 24th volume text and remaining historic editions"
+    "verify institutional terms; retain reproducible access; no PDF bytes permanently archived yet",
+    "check each volume beginning/end and title-leaf / colophon against original PDF pages",
+    "acquire independent 外科心法 original witness; verify five-priority-work completeness",
+    "investigate volume 24 text and remaining historical editions"
   ],
   "run": {
     "id": 46919622451,
     "head": "c74f1ee8e84fde7edb6827073a24629ff6ee0405",
     "job_id": 143597122959,
-    "status": "queued",
-    "conclusion": null
+    "status": "completed",
+    "conclusion": "success"
   },
   "limitations": [
     "Local Git DNS failure remains; full suite passed on GitHub at batch001.",
     "No visual full-book verification; catalogue ranges do not establish image completeness.",
-    "Prior 002 numbered files retained; this checkpoint supersedes them."
+    "Prior 002 numbered files retained; this checkpoint supersedes them.",
+    "Four PDF downloads were temporary runner files, removed at exit. Source integrity confirmed, permanent retention and volume completeness not confirmed."
   ]
 }
