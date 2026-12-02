@@ -1,0 +1,21 @@
+{
+  "batch": "002",
+  "base_commit": "886cc26fd59f0914ebdcad69493f7f4682f511fb",
+  "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "branch": "research/xj01-bibliography",
+  "completed": [
+    "existing CI log audited",
+    "all 29 snapshots read",
+    "193 manifest rows parsed",
+    "19 SKQS volume locations recorded",
+    "three supplementary evidence leads"
+  ],
+  "pending": [
+    "isolated runner actual result and log verification",
+    "four source PDF bytes and hashes unless runner succeeds",
+    "volume and title-leaf image review",
+    "rights check",
+    "remaining historical catalogue investigation"
+  ],
+  "checkpoint_note": "Results of the new workflow are not known at commit time. Read run logs and record actual outcomes."
+}

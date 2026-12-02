@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-02",
+  "upstream_sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "review_method": "complete file contents fetched and parsed through GitHub connector; title/header and metadata audit, not line-by-line scholarly reading or rehash of raw bytes",
+  "snapshot_count": 29,
+  "snapshot_breakdown": {
+    "html": 7,
+    "kanripo": 1,
+    "wikisource_volumes": 19,
+    "toc": 1,
+    "manifest": 1
+  },
+  "skqs_ranges": [
+    [
+      "內科摘要",
+      1,
+      2
+    ],
+    [
+      "女科撮要",
+      3,
+      4
+    ],
+    [
+      "保嬰粹要",
+      5,
+      5
+    ],
+    [
+      "保嬰金鏡錄",
+      6,
+      6
+    ],
+    [
+      "原機啟微",
+      7,
+      9
+    ],
+    [
+      "口齒類要",
+      10,
+      10
+    ],
+    [
+      "正體類要",
+      11,
+      12
+    ],
+    [
+      "外科樞要",
+      13,
+      16
+    ],
+    [
+      "癘瘍機要",
+      17,
+      19
+    ]
+  ],
+  "attribution_observations": [
+    {
+      "volume": 19,
+      "transcription": "明　薛已　訂",
+      "note": "vols 17 and 18 撰; image verification pending"
+    }
+  ],
+  "scan_manifest": {
+    "git_blob": "866b5b6bce1a22e5835a27e14770e5cc7a8276ed",
+    "rows": 193,
+    "cases": 160,
+    "witnesses": 11,
+    "archived": 191,
+    "rights_unresolved": 2,
+    "missing_recorded_source_sha256": 0,
+    "rights_unresolved_witnesses": [
+      "RYUKOKU-690-9-365-W-1",
+      "WASEDA-ya09-00584-0040"
+    ]
+  },
+  "existing_ci": {
+    "head": "886cc26fd59f0914ebdcad69493f7f4682f511fb",
+    "run_id": 46886388283,
+    "conclusion": "success",
+    "structural_errors": 0,
+    "duplicate_ids": 0,
+    "source_records": 5361,
+    "cases": 1532,
+    "warnings": 8,
+    "text_sha256": "a719e844641d9b610848a923e108f663d0fc1620d4f28c26f1925bfc9d5d27aa",
+    "inheritance_gaps": 0,
+    "tests_close_read": 164,
+    "tests_simplified": 3
+  }
+}

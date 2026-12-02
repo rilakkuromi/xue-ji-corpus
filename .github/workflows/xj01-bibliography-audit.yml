@@ -1,0 +1,25 @@
+name: XJ-01 isolated bibliography audit
+on:
+  push:
+    branches:
+      - research/xj01-bibliography
+    paths:
+      - 'research/expansion/xj01-bibliography/audit_sources.py'
+      - '.github/workflows/xj01-bibliography-audit.yml'
+permissions:
+  contents: read
+jobs:
+  xj01:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify PDF tooling
+        run: command -v pdfinfo || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+      - name: Execute XJ-01 validation and public source audit
+        run: python3 research/expansion/xj01-bibliography/audit_sources.py
