@@ -1,0 +1,68 @@
+{
+  "audited_data_commit": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+  "core_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "execution": "Replayed actual pure JS function in connector execution runtime against frozen files; exact same function exported in standalone Node script. Node CLI has not independently run.",
+  "records": 182,
+  "core_cases": 1532,
+  "nkcz": 185,
+  "core_pairs": 278824,
+  "extension_directed_pairs": 32942,
+  "exact_ranking_matches": 182,
+  "ranking_mismatches": [],
+  "local_queue": [
+    {
+      "candidate_id": "XJ04-WYG27-L0639",
+      "scope": "extension",
+      "global": {
+        "case_id": "XJ04-WYG29-L0240",
+        "jaccard": 0.299,
+        "containment": 0.595,
+        "shared_trigrams": 66
+      },
+      "local": {
+        "case_id": "XJ04-WYG29-L0240",
+        "local_jaccard": 0.551,
+        "shared_trigrams": 27,
+        "query_normalized_char_offset": 147,
+        "target_normalized_char_offset": 76
+      },
+      "status": "manual_review_required"
+    },
+    {
+      "candidate_id": "XJ04-WYG29-L0240",
+      "scope": "extension",
+      "global": {
+        "case_id": "XJ04-WYG27-L0639",
+        "jaccard": 0.299,
+        "containment": 0.595,
+        "shared_trigrams": 66
+      },
+      "local": {
+        "case_id": "XJ04-WYG27-L0639",
+        "local_jaccard": 0.551,
+        "shared_trigrams": 27,
+        "query_normalized_char_offset": 76,
+        "target_normalized_char_offset": 147
+      },
+      "status": "manual_review_required"
+    },
+    {
+      "candidate_id": "XJ04-WYG29-L0263",
+      "scope": "core",
+      "global": {
+        "case_id": "XJ-NKCZ-C-V1-P022-1",
+        "jaccard": 0.288,
+        "containment": 0.474,
+        "shared_trigrams": 45
+      },
+      "local": {
+        "case_id": "XJ-NKCZ-C-V1-P022-1",
+        "local_jaccard": 0.767,
+        "shared_trigrams": 33,
+        "query_normalized_char_offset": 0,
+        "target_normalized_char_offset": 20
+      },
+      "status": "manual_review_required"
+    }
+  ]
+}

@@ -71,7 +71,7 @@
   "python_qa_result": "success_actual_logs_verified",
   "existing_ci": "success at audited commit",
   "local_network": "git ls-remote failed DNS; PDF screenshot and case image thumbnail access failed",
-  "gate": "BLOCKED: real case images, attribution review, algorithm reproduction",
+  "gate": "BLOCKED: actual case-image review and final attribution",
   "python_qa_proof": {
     "validation_commit": "d7e5df2254c3502a712974079aa1c65439c62119",
     "data_commit": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
@@ -95,5 +95,11 @@
     ],
     "proof": "Actual job logs retrieved. All three PASS lines verified. Standalone validation workflow only on dedicated branch.",
     "limits": "Scripts verify integrity, not historical accuracy nor ranking algorithm reproduction."
+  },
+  "ranking_reproduction": {
+    "status": "success_exact_replay",
+    "proof_file": "qa01/ranking_replay_result.json",
+    "records": 182,
+    "matches": 182
   }
 }

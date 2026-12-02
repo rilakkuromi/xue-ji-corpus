@@ -1,0 +1,49 @@
+[
+  {
+    "ids": [
+      "XJ04-WYG26-L0645",
+      "XJ04-WYG27-L0639",
+      "XJ04-WYG29-L0240",
+      "XJ-NKCZ-C-V1-P056-1"
+    ],
+    "relation": "high_confidence_parallel_candidate_with_continuations",
+    "evidence": "同见鬱怒、肝脾、内热晡热、月经不调、早晚两方次序；卷27及卷29后段均见经血如注、浮洪数脉、六君加芎归炮姜及益气后归脾逍遥。初段百余剂/半载、孀妇/妇人、带下文字不同。",
+    "status": "electronic_manual_review_only_no_merge"
+  },
+  {
+    "ids": [
+      "XJ04-WYG29-L0263",
+      "XJ-NKCZ-C-V1-P022-1"
+    ],
+    "relation": "high_confidence_partial_parallel_candidate",
+    "evidence": "盗汗、日晡热及十余味药物序列高度一致；女科含长期经行淋沥，卷29另有丧子后复发。初段高度相似，不先合并整案或续诊。",
+    "status": "electronic_manual_review_only_no_merge"
+  },
+  {
+    "ids": [
+      "XJ04-WYG26-L0161",
+      "XJ04-WYG29-L0270",
+      "XJ-NKCZ-C-V1-P006-1"
+    ],
+    "relation": "high_confidence_parallel_with_prescription_variant",
+    "evidence": "初症、二膝浮肿、两月后形体饮食改善及消肿吻合；卷26及女科六味八味二丸，卷29六味丸逍遥散，必须核图，不以同案推定方名相同。",
+    "status": "electronic_manual_review_only_no_merge"
+  },
+  {
+    "ids": [
+      "XJ04-WYG30-L0463",
+      "XJ-NKZY-C-V1-P132-1"
+    ],
+    "relation": "high_confidence_cross_work_parallel_candidate",
+    "evidence": "日夜五六碗痰、喘咳、不食、崩血如涌及两方、结局相合；内科载表弟妇，妇人良方匿名且原注全见女科撮要，而核心女科未找到强匹配。需核女科底本与原注，不修改指向。",
+    "status": "electronic_manual_review_only_no_merge"
+  },
+  {
+    "ids": [
+      "XJ04-WYG26-L0083"
+    ],
+    "relation": "unresolved_possible_new_documentary_record",
+    "evidence": "37岁早孀、两腿骨痛、颈项双侧结核等组合，既有排名无强匹配；不足以证明新独立事件。",
+    "status": "needs_source_image_and_variant_review"
+  }
+]
