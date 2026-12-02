@@ -1,0 +1,48 @@
+{
+  "accessed": "2026-12-02",
+  "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "working_witness": {
+    "title": "薛氏醫案 文淵閣四庫全書 WYG",
+    "repo": "kanripo/KR3e0070",
+    "commit": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+    "blob_sha": "9f28d5690cd69452a7d41abe90f213d6fe0fe42f",
+    "url": "https://github.com/kanripo/KR3e0070/blob/209c8bf77fe33f1e533689e83a73861403d5eb9e/KR3e0070_020.txt",
+    "rights": "Kanripo organization CC BY-SA 4.0; per-file license absent; attribution and share-alike retained",
+    "rights_url": "https://github.com/kanripo",
+    "attribution": "Kanseki Repository 漢籍リポジトリ (KR3e0070), https://www.kanripo.org/",
+    "holding_institution": null,
+    "scan_status": "not_located_in_this_batch"
+  },
+  "bibliography": [
+    {
+      "title": "明医杂著 六卷四册",
+      "institution": "龍谷大学大宮図書館",
+      "shelfmark": "690.9-31-4",
+      "date": "嘉靖三十年（1551）宋陽山刊本，解题版式鉴定；1549钱薇序",
+      "url": "https://square.umin.ac.jp/mayanagi/paper03/ryukoku/zattyo.html",
+      "status": "bibliographic_record_only"
+    },
+    {
+      "title": "薛氏醫按 24種",
+      "institution": "東京大学 東洋文化研究所図書室",
+      "edition": "東溪堂梓行",
+      "url": "https://ci.nii.ac.jp/ncid/BB16937850?l=ja",
+      "status": "catalog_only_scan_unlocated"
+    },
+    {
+      "title": "明醫雜著 卷一",
+      "url": "https://zh.wikisource.org/wiki/明醫雜著/卷一",
+      "status": "parallel electronic text, genealogy and scan unverified; no redistribution this batch"
+    },
+    {
+      "title": "四庫全書總目提要 卷104",
+      "url": "https://ctext.org/wiki.pl?chapter=821539&if=gb",
+      "status": "王綸 attribution; differs from WYG 卷首提要 王履"
+    }
+  ],
+  "responsibility": {
+    "original_author": "王綸",
+    "annotator": "薛己",
+    "evidence": "龍谷大宮図書館解題：1502王纶一卷本系、1551薛己序六卷本系；WYG卷首提要王履另存为异记。卷20端明薛已訂。尚未亲核早刊序跋书影。"
+  }
+}

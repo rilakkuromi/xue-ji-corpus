@@ -1,0 +1,69 @@
+[
+  {
+    "type": "collective_observation",
+    "source_lines": [
+      57,
+      60
+    ],
+    "leaf": "3b",
+    "note": "苏轼黄州圣散子及余目击西北死亡，非单一患者亲诊"
+  },
+  {
+    "type": "quoted_self_experience",
+    "source_lines": [
+      302,
+      303
+    ],
+    "leaf": "17a",
+    "note": "昔人有云，不能归王或薛亲诊"
+  },
+  {
+    "type": "collective_practice",
+    "source_lines": [
+      810,
+      814
+    ],
+    "leaf": "45b",
+    "note": "余以治妇人丧子乳房胀痛，无可分单例"
+  },
+  {
+    "type": "collective_epidemic",
+    "source_lines": [
+      941,
+      942
+    ],
+    "leaf": "52b",
+    "note": "南京大疫普济，非单一患者"
+  },
+  {
+    "type": "patient_testimony",
+    "source_lines": [
+      553,
+      558
+    ],
+    "leaf": "31a–31b",
+    "linked_candidate": "XJ05-MYZ-V01-C020",
+    "note": "敬臣署名见证，立斋为医者；不是另一医案"
+  },
+  {
+    "type": "possible_repeat",
+    "candidates": [
+      "XJ05-MYZ-V01-C008",
+      "XJ05-MYZ-V01-C038"
+    ],
+    "note": "李孟卿/李仪部：反复腹痛、怒后加剧、补中益气加山栀及左金丸，待核身份及跨书"
+  },
+  {
+    "type": "explicit_cross_work_reference",
+    "candidate": "XJ05-MYZ-V01-C019",
+    "work": "内科摘要",
+    "note": "详见内科摘要，尚未核对核心案号"
+  },
+  {
+    "type": "external_repeat_lead",
+    "candidate": "XJ05-MYZ-V01-C002",
+    "work": "内科摘要",
+    "url": "https://zh.wikisource.org/wiki/內科摘要",
+    "note": "同起首及便血盗汗描述；候选非确证，核心案号待查"
+  }
+]

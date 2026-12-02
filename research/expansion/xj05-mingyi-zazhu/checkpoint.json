@@ -1,0 +1,25 @@
+{
+  "batch": "2026-12-02-v01",
+  "branch": "research/xj05-mingyi-zazhu",
+  "parent_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "source_commit": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+  "source_blob_sha": "9f28d5690cd69452a7d41abe90f213d6fe0fe42f",
+  "volume_inventory": "6/6 header inspection",
+  "volume_text_read": "1/6",
+  "v01_half_leaves": 118,
+  "source_lines": 944,
+  "source_codepoints": 19077,
+  "section_count": 7,
+  "layer_segments": 419,
+  "candidates": 52,
+  "attribution_counts": {
+    "xue_ji_explicit": 36,
+    "xue_ji_context": 14,
+    "wang_lun_probable": 1,
+    "other_or_uncertain_treater": 1
+  },
+  "scan_verified": 0,
+  "expert_verified": 0,
+  "validation": "JS exact span and coverage checks passed; Python validator provided but not executed in connector; core unchanged, full Python suite not executed",
+  "next": "卷21完整电子文本逐段候选提取；卷20优先查5a–7b、51b–54b及全部病例；跨书匹配核心案号；补简体及译解。"
+}
