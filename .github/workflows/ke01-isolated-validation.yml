@@ -1,0 +1,35 @@
+name: KE01 v0.3 isolated validation
+on:
+  push:
+    branches: [research/ke01-validation-v03]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate-ke01:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout pinned research commit
+        uses: actions/checkout@v4
+        with:
+          ref: 80b8322aaeb993b3e1613b7d824ada09aac6e627
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check exact research revision
+        run: test "$(git rev-parse HEAD)" = "80b8322aaeb993b3e1613b7d824ada09aac6e627"
+      - name: Run upstream structural validation
+        run: python3 work/validate_complete_corpus.py
+      - name: Run upstream source digest and span checks
+        run: python3 work/audit_corpus.py
+      - name: Run upstream pending-status inheritance
+        run: python3 work/check_retrieval_inheritance.py
+      - name: Run KE01 v0.1 checks
+        run: python3 knowledge_engineering/ke01_symptom_semantics/validate.py --check-upstream
+      - name: Run KE01 v0.2 checks
+        run: python3 knowledge_engineering/ke01_symptom_semantics/validate_v0_2.py
+      - name: Run KE01 v0.3 checks
+        run: python3 knowledge_engineering/ke01_symptom_semantics/validate_v0_3.py
