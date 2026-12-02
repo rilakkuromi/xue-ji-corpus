@@ -1,5 +1,5 @@
 {
-  "batch": "03",
+  "batch": "04",
   "date": "2026-12-02",
   "branch": "research/xj06-ophthalmology-diagnostics",
   "base_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
@@ -27,15 +27,14 @@
     "prior case-like exclusions"
   ],
   "pending": [
-    "early print scan actual page reads (NLC CBM1393 vol29 starts at PDF link page25; NCL06003)",
-    "remaining low/unmatched rows against other works",
-    "context adjudication and edition differences",
-    "core-eight repeat check",
-    "SHJL vol49"
+    "YJQW early images and remaining unresolved groups",
+    "SHJL early/independent edition image acquisition, 36 diagrams individually identify and align",
+    "SHJL two cases narrator and variants; source classification and cross-book duplicate search",
+    "full validators and specialist review"
   ],
-  "validation": "batch03 all W9 IDs covered; connector algorithm executed; Python validators not run; CI pending",
+  "validation": "in-memory coverage and references verified; repository CI pending; no local Python run",
   "commit_note": "checkpoint is stored in resulting commit; self SHA cannot be embedded",
-  "previous_commit": "94a9c094fde64bf0d30b134dee785d22544895b3",
+  "previous_commit": "70bb26bcfb9dcd1d73ca8debeb3a354b69fdea2b",
   "batch02": {
     "notes_reviewed": 34,
     "notes_with_prior_text_parallel": 34,
@@ -66,6 +65,25 @@
     "notes_previous_batch": 34,
     "case_candidates_previous_batch": 11,
     "scan_verified": 0,
+    "expert_reviewed": 0
+  },
+  "batch04": {
+    "appendix_later_lines": 134,
+    "appendix_later_groups": 49,
+    "group_counts": {
+      "structural": 6,
+      "prior_parallel": 11,
+      "internal_named_source_pending": 6,
+      "unresolved": 14,
+      "xue_corpus_parallel": 3,
+      "internal_group_source_pending": 7,
+      "parallel_later_or_transmitted": 2
+    },
+    "shjl_indexed_nonblank_text_lines": 259,
+    "shjl_folio_markers": 42,
+    "shjl_named_case_candidates": 2,
+    "shjl_xue_personal_confirmed": 0,
+    "shjl_scan_verified": 0,
     "expert_reviewed": 0
   }
 }

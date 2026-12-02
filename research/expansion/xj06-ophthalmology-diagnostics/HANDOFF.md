@@ -1,2 +1,2 @@
-# Batch03 handoff
-Use appendix_alignment.jsonl and alignment_summary.json to triage unresolved W9 lines, prioritize longer lines and context; do not infer authorship from no match. Verify early print scans NLC CBM1393 vol11 and NCL06003. Read volume29 at physical page25 link, check actual title and folio. Then locate other prior works, classify candidate physician attribution and cross-book matches. SHJL volume49 still pending. Batch02 notes/cases IDs unchanged.
+# Batch04
+Read REPORT_BATCH04.md and appendix_later_groups.jsonl; finish unresolved prior sources and early-image comparison. Notify KE02 about formula variant candidates (not merges). SHJL now indexed; use Tokyo V11:1309 and Kyoto RB00002370 IIIF manifest to locate original 36 diagram images, verify titles and two cases. Never count diagram as patient. Confirm explicit author and variant evidence. Run Python validators; no core edits.
