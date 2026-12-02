@@ -65,5 +65,18 @@
       "conclusion": null,
       "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46918500274"
     }
-  ]
+  ],
+  "scan_batch02": {
+    "registry": "scan_sources_batch02.json",
+    "commons_files_located": 34,
+    "priority_downloads_requested": 7,
+    "download_verified": 0,
+    "physical_pages_reviewed": 0,
+    "parallel_cases_located": 13,
+    "download_run": 46920371031,
+    "run_status": "queued at last check",
+    "workflow_commit": "02e1cdfe52263a5d7cbec465e20c581245c0aeca",
+    "archive_note": "Artifact only if download succeeds and item-level PD confirmed. No restricted scans publicly uploaded. Artifact retention 14 days, not permanent GitHub archival.",
+    "next": "Inspect run receipt; fetch actual permitted files to durable research storage; map physical pages; read official Taiwan/NLC sites and Waseda; obtain Tokyo images via library if not digitized."
+  }
 }

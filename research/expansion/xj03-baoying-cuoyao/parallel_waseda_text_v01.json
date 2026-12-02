@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-02",
+  "base": "Kanripo KR3e0070 WYG volume54",
+  "parallel": "https://jicheng.tw/tcm/book/保嬰撮要/index.html",
+  "parallel_source_claim": "Waseda library scan",
+  "evidence_level": "electronic transcription comparison only; no image inspected",
+  "rows": [
+    {
+      "candidate_id": "XJ03-WYG054-C001",
+      "parallel_web_line": 177,
+      "anchor": "痊愈",
+      "finding": "全愈 vs 痊愈",
+      "status": "parallel_passage_located_pending_scan"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C002",
+      "parallel_web_line": 179,
+      "anchor": "鉤藤鉤",
+      "finding": "WYG 鈎藤 vs parallel 鉤藤鉤",
+      "status": "parallel_passage_located_pending_scan"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C003",
+      "parallel_web_line": 181,
+      "anchor": "胸腹膨脹",
+      "finding": "graphic variants",
+      "status": "parallel_passage_located_pending_scan"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C004",
+      "parallel_web_line": 183,
+      "anchor": "余曰",
+      "finding": "first-person preserved; recurrence preserved",
+      "status": "parallel_passage_located_pending_scan"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C005",
+      "parallel_web_line": 184,
+      "anchor": "山楂",
+      "finding": "WYG 山查 vs parallel 山楂",
+      "status": "parallel_passage_located_pending_scan"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C006",
+      "parallel_web_line": 186,
+      "anchor": "睡臥驚悸",
+      "finding": "same sequence",
+      "status": "parallel_passage_located_pending_scan"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C007",
+      "parallel_web_line": 188,
+      "anchor": "沉默昏倦",
+      "finding": "same sequence",
+      "status": "parallel_passage_located_pending_scan"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C008",
+      "parallel_web_line": 190,
+      "anchor": "余視",
+      "finding": "first-person preserved",
+      "status": "parallel_passage_located_pending_scan"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C009",
+      "parallel_web_line": 192,
+      "anchor": "亂魚骨",
+      "finding": "same sequence",
+      "status": "parallel_passage_located_pending_scan"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C010",
+      "parallel_web_line": 194,
+      "anchor": "後去杏仁、柴胡",
+      "finding": "same change of prescription",
+      "status": "parallel_passage_located_pending_scan"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C011",
+      "parallel_web_line": 196,
+      "anchor": "水字",
+      "finding": "same sequence",
+      "status": "parallel_passage_located_pending_scan"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C012",
+      "parallel_web_line": 197,
+      "anchor": "余以為；余曰",
+      "finding": "both first-person markers preserved",
+      "status": "parallel_passage_located_pending_scan"
+    },
+    {
+      "candidate_id": "XJ03-WYG054-C013",
+      "parallel_web_line": 199,
+      "anchor": "其間",
+      "finding": "collective commentary after individual outcome; same boundary",
+      "status": "parallel_passage_located_pending_scan"
+    }
+  ],
+  "numbering": {
+    "WYG064": "保嬰撮要丸",
+    "parallel_volume": "卷十一",
+    "section": "腫瘍",
+    "status": "content-level mapping corroborated; actual WYG glyph still unresolved"
+  },
+  "embedded_case": "C014 not matched in this pass; no absence claim"
+}
