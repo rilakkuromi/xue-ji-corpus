@@ -1,0 +1,47 @@
+{
+  "batch": "001",
+  "date": "2026-12-02",
+  "branch": "research/xj01-bibliography",
+  "base_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "commit_locator": "当前分支提交；本文件无法内嵌自身提交哈希",
+  "counts": {
+    "works": 25,
+    "editions": 3,
+    "contents": 56,
+    "witnesses": 23,
+    "aliases": 12,
+    "edition_totals": {
+      "SKQS": {
+        "count": 16,
+        "volumes": 77
+      },
+      "NCL1654": {
+        "count": 16,
+        "volumes": 78
+      },
+      "DXT": {
+        "count": 24,
+        "volumes": 107
+      }
+    },
+    "priority_catalog_or_file_list": 5,
+    "priority_complete_image_witnesses": 0,
+    "new_full_text": 0,
+    "new_cases": 0,
+    "new_case_scan_review": 0,
+    "new_expert_review": 0
+  },
+  "status": "catalog_batch_complete_image_and_attribution_pending",
+  "next": [
+    "核NCL四个优先子书文件页、字节、页数及权利，逐卷首尾",
+    "核早稻田外科心法与卷24独立详情及影像",
+    "核四库逐卷题署及真实编排",
+    "核东溪堂与日本公文书馆不同藏本",
+    "核家居医录、过庭新录、本草约言、其他历史著录"
+  ],
+  "limitations": [
+    "未逐读全部仓库快照及manifest",
+    "未运行既有Python校验",
+    "完整影像0/5；全文整理/提取/复核/专家审查未启动"
+  ]
+}
