@@ -1,0 +1,29 @@
+name: KE02 B04c acceptance
+on:
+  push:
+    branches: ['research/ke02-b04c-acceptance']
+permissions:
+  contents: read
+jobs:
+  ke02:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: rilakkuromi/xue-ji-corpus
+          ref: a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f
+          path: ke03-checkout
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install schema validator
+        run: python -m pip install 'jsonschema==4.26.0'
+      - name: Recheck B03 loader
+        run: python knowledge_engineering/ke02_formula_knowledge/unified/loader.py --research-only --validate
+      - name: B04 sidecars and KE03 bridge
+        run: python knowledge_engineering/ke02_formula_knowledge/round4c/validate.py --ke03-dir ke03-checkout/knowledge_engineering/ke03_materia_medica
