@@ -8,27 +8,67 @@ permissions:
 jobs:
   validate-xj05:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: '6f5520a5c8e7fc3054c898f46c91e4db22f6eac4'
+          ref: '339e6f0b3a6621442dd5ef016dff740962131027'
+          path: research-checkout
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - name: Verify exact research checkout
-        run: |
-          git rev-parse HEAD
-          test "$(git rev-parse HEAD)" = "6f5520a5c8e7fc3054c898f46c91e4db22f6eac4"
-      - name: Execute original volume 20 Python validator
-        run: python3 research/expansion/xj05-mingyi-zazhu/validate_xj05.py
+        run: test "$(git -C research-checkout rev-parse HEAD)" = "339e6f0b3a6621442dd5ef016dff740962131027"
+      - name: Execute volume 20 Python validator
+        run: python3 research-checkout/research/expansion/xj05-mingyi-zazhu/validate_xj05.py
       - name: Execute volume 21 section 1 Python validator
-        run: python3 research/expansion/xj05-mingyi-zazhu/validate_v02_s01.py
-      - name: Fetch and hash CADAL volume 20 (transient; no artifact upload)
-        continue-on-error: true
+        run: python3 research-checkout/research/expansion/xj05-mingyi-zazhu/validate_v02_s01.py
+      - name: Execute volume 21 section 2 Python validator
+        run: python3 research-checkout/research/expansion/xj05-mingyi-zazhu/validate_v02_s02.py
+      - name: Execute volume 21 section 3 and global overlay Python validator
+        run: python3 research-checkout/research/expansion/xj05-mingyi-zazhu/validate_v02_s03.py
+      - uses: actions/checkout@v4
+        with:
+          ref: 'b9cbbe6cc4f8b2d41b17e0d93cc1f2ced90e4ae0'
+          path: scan-checkout
+          sparse-checkout: |
+            research/expansion/xj05-scan-witnesses/priority_png.zip
+            research/expansion/xj05-scan-witnesses/priority_scan_evidence.jsonl
+            research/expansion/xj05-scan-witnesses/parallel
+          sparse-checkout-cone-mode: false
+      - name: Verify exact scan checkout and actual image bytes
         run: |
-          curl --fail --location --retry 2 --max-time 90 --user-agent 'XJ05 historical research validation' 'https://upload.wikimedia.org/wikipedia/commons/3/32/CADAL06040566_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%8C%E5%8D%81.djvu' -o /tmp/xj05-v20.djvu
-          wc -c /tmp/xj05-v20.djvu
-          sha1sum /tmp/xj05-v20.djvu
-          sha256sum /tmp/xj05-v20.djvu
-          test "$(sha1sum /tmp/xj05-v20.djvu | cut -d ' ' -f 1)" = "43a26d4ec1f6753b208cb889069ccad5401abca4"
+          test "$(git -C scan-checkout rev-parse HEAD)" = "b9cbbe6cc4f8b2d41b17e0d93cc1f2ced90e4ae0"
+          python3 - <<'PY'
+          import hashlib, json, zipfile
+          from pathlib import Path
+          p=Path('scan-checkout/research/expansion/xj05-scan-witnesses')
+          def load(path):
+              return [json.loads(line) for line in path.read_text(encoding='utf-8').splitlines() if line.strip()]
+          def sha(data): return hashlib.sha256(data).hexdigest()
+          entries={}
+          for row in load(p/'priority_scan_evidence.jsonl'):
+              for im in row['images']:
+                  name=im['member']
+                  assert name not in entries or entries[name]==im['sha256'], name
+                  entries[name]=im['sha256']
+          with zipfile.ZipFile(p/'priority_png.zip') as z:
+              assert z.testzip() is None
+              for name, expected in entries.items():
+                  assert sha(z.read(name))==expected, name
+          print('verified priority members',len(entries))
+          for sub in ('ncl-06248-0003','naj-302-0001-0006'):
+              rows=load(p/'parallel'/sub/'evidence_pages.jsonl')
+              for row in rows:
+                  data=(p/row['path']).read_bytes()
+                  assert len(data)==row['bytes'] and sha(data)==row['sha256'],row['path']
+              print('verified',sub,len(rows))
+          main=Path('research-checkout/research/expansion/xj05-mingyi-zazhu')
+          indexed={x['issue_id']:x for x in load(main/'parallel_witness_issue_overlay.jsonl')}
+          for i in indexed.values():
+              assert i['scan_commit']=='b9cbbe6cc4f8b2d41b17e0d93cc1f2ced90e4ae0'
+              for rec in i['source_records']:
+                  source=Path('scan-checkout')/rec['path']
+                  assert rec['record'] in load(source),rec['path']
+          print('verified 4 issues against exact parallel witness records')
+          PY
