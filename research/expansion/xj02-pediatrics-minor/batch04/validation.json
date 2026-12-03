@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-03",
+  "parent": "83e211b8f90e31be6a21aa5d013a7549b7f94529",
+  "upstream_main": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "previous_ci": {
+    "run_id": 46931605140,
+    "conclusion": "success"
+  },
+  "new_cases": 9,
+  "new_full_skqs": 9,
+  "new_full_kyoto": 9,
+  "full_skqs_cumulative": 19,
+  "full_kyoto_cumulative": 20,
+  "remaining_not_first_read": 24,
+  "parallel_new": 9,
+  "parallel_cumulative": 13,
+  "source_image_hashes": 12,
+  "targeted_correction": 1,
+  "unique_new_ids": true,
+  "not_previously_reviewed": true,
+  "links_valid": true,
+  "all_pending": true,
+  "boundary_comment_retained": true,
+  "full_checks": "previous commit CI success; this commit pending; standalone Python not yet run",
+  "remote_images": 0
+}

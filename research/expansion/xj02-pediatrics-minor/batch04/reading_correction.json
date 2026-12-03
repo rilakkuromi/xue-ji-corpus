@@ -1,0 +1,26 @@
+{
+  "candidate_id": "XJ02-BYJML-C-L0346",
+  "supersedes_commit": "83e211b8f90e31be6a21aa5d013a7549b7f94529",
+  "supersedes_path": "batch03/case_reviews.jsonl",
+  "prior_proposal": "煩悶",
+  "accepted_reading": "頓悶",
+  "image_refs": [
+    {
+      "key": "C43",
+      "location": "左起第一正文列，發熱下"
+    },
+    {
+      "key": "K25",
+      "location": "右半叶環珠形症下首正文列，發熱下"
+    },
+    {
+      "key": "N23",
+      "location": "右半叶環珠形症下首正文列，發熱下"
+    }
+  ],
+  "reason": "三份实际图像均见頓字左部屯而非火。四库电子底本原读正确。撤销上一批暂拟异读，原始电子文本不变。",
+  "simplified_draft": "一小儿胸腹膨胀，发热顿闷，脉纹如环珠，以手按腹即哭。此属脾胃虚而饮食停滞也。先用保和丸一服，前症如失；更加烦渴，按其腹不哭矣。此宿食去而脾胃复伤也。用五味异功散加柴胡治之，顿瘳。",
+  "vernacular_draft": "一名孩子胸腹膨胀、发热并有顿闷（原书用语），指纹如环珠，按腹就哭。原书认为是脾胃虚弱、饮食停滞。记载用保和丸一次后前症消退，但更加烦渴，按腹已不哭；原书认为宿食已去而脾胃再受损，记载用五味异功散加柴胡后很快好转。",
+  "status": "model_targeted_second_read_not_expert",
+  "retrieval_status": "needs_review"
+}
