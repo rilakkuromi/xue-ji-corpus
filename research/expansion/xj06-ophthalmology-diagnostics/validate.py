@@ -16,5 +16,12 @@ for x in notes+cases:
     assert x['source_ref'] in lookup
     assert 0<=x['start']<x['end']<=lookup[x['source_ref']]['end']
     assert len(x['quote'])==x['end']-x['start']
-    assert x['scan_status'] in ('not_started','full_short_note_pair_read_normalized') and x['expert_status']=='not_reviewed'
+    assert x['scan_status'] in ('not_started','full_short_note_pair_read_normalized','full_pair_read_normalized','pair_located_partial_legibility','whole_quoted_span_visual_read_normalized') and x['expert_status']=='not_reviewed'
 print('XJ06 structural checks passed; no image/expert validation implied')
+
+obs=load('scan_observations.jsonl')
+pairs=load('note_scan_comparisons.jsonl')
+assert len({x['id'] for x in obs})==len(obs)
+assert len({x['note_id'] for x in pairs})==len(pairs)==8
+assert all(set(x['source_refs']) <= {y['id'] for y in obs} for x in pairs)
+assert all(x['note_id'] in {n['id'] for n in notes} for x in pairs)

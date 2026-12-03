@@ -1,5 +1,5 @@
 {
-  "batch": "06",
+  "batch": "07",
   "date": "2026-12-02",
   "branch": "research/xj06-ophthalmology-diagnostics",
   "base_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
@@ -27,16 +27,15 @@
     "prior case-like exclusions"
   ],
   "pending": [
-    "positive Xue-edition case witness (NCL-06248-0016 or Tokyo/Kyoto); do not treat negative witness as positive verification",
-    "remaining 33 note pairs; volume9 wash heart formula early scan via 1439 YM",
-    "NLC204834 remaining 31 diagram positions and both witnesses full text/glyph collation",
-    "YJQW 11 case candidates and other source groups",
-    "rights verification and raw image archiving",
-    "full validator CI"
+    "26 remaining formula/discourse note pairs including YM v9 wash heart formula; 2 partial faded spans seek NCL06003",
+    "10 remaining YJQW quoted/candidate cases and exact glyph collation of first",
+    "SHJL positive witness NCL06248-0016; remaining diagram mapping and two case verification",
+    "rights review and actual image archive",
+    "standalone Python and CI validation"
   ],
-  "validation": "connector structural checks; no local Python full validator run; batch06 CI not yet confirmed",
+  "validation": "batch06 full repo CI success; batch07 in-memory reference/count/offset guards executed; standalone Python not executed",
   "commit_note": "checkpoint is stored in resulting commit; self SHA cannot be embedded",
-  "previous_commit": "65f29595378ae32212848675b7eba8e1febd7742",
+  "previous_commit": "c39e66cbb6cabc1192e8140c68a3441b88959f2e",
   "batch02": {
     "notes_reviewed": 34,
     "notes_with_prior_text_parallel": 34,
@@ -110,5 +109,19 @@
     "remaining_note_pairs": 33,
     "expert_reviewed": 0,
     "images_uploaded": 0
+  },
+  "batch07": {
+    "note_pairs_new_located": 7,
+    "note_pairs_total_located": 8,
+    "note_pairs_new_full_read": 5,
+    "note_pairs_total_full_read": 6,
+    "note_pairs_partial": 2,
+    "note_pairs_not_located": 26,
+    "yjqw_quoted_case_full_span_read": 1,
+    "yjqw_personal_cases_confirmed": 0,
+    "shjl_positive_cases": 0,
+    "expert_reviewed": 0,
+    "image_bytes_archived": 0,
+    "batch06_ci": "success 46931470371"
   }
 }
