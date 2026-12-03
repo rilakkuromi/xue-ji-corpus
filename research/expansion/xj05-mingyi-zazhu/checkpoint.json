@@ -21,7 +21,7 @@
   "scan_verified": 0,
   "expert_verified": 0,
   "validation": "JS exact span and coverage checks passed both pre-commit and remote read-back, original source blob identical; full existing Python suite not executed; core unchanged",
-  "next": "补卷20 C003的8a；按52案剩余名册分批图读（需从原始DjVu渲染未在优先包内的页面）；同时卷21第290行瘧疾提取；早刊复核断接及主语。",
+  "next": "补痢疾和瘧疾专项Python；四项异文独立图读；卷20剩余48案及卷21瘧疾6案图读；卷21第422行咳𠻳继续；S3跨书筛查未做。",
   "cross_book_screen": {
     "core_cases": 1532,
     "candidates": 52,
@@ -31,7 +31,7 @@
     "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
     "status": "machine_screen_complete; selected leads model text compared; no confirmed merges"
   },
-  "latest_batch": "scan-collation-02",
+  "latest_batch": "v02-s03-and-parallel-evidence-intake",
   "reviewed_commit": "714861620bba8928fa3d1698023c2b3091250812",
   "independent_audit": {
     "file": "v01_independent_audit.json",
@@ -41,7 +41,7 @@
     "scan_verified": 0,
     "expert_verified": 0
   },
-  "previous_head": "6f5520a5c8e7fc3054c898f46c91e4db22f6eac4",
+  "previous_head": "a1e4eb0d8880dd0d7ef54ff2cac0821c87d9a467",
   "v02": {
     "section": "泄㵼",
     "section_index": 1,
@@ -79,8 +79,8 @@
     "next_source_line": 290,
     "validation": "Independent remote read-back: 133 rows, 9 candidates and 44 layer spans, 2655 codepoints; errors 0. Python pending."
   },
-  "cumulative_candidates": 66,
-  "v02_sections_completed": 2,
+  "cumulative_candidates": 72,
+  "v02_sections_completed": 3,
   "v02_cross_book_screen": {
     "file": "v02_cross_book_screen_s01_s02.json",
     "candidates": 14,
@@ -95,8 +95,8 @@
     "scan_image_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
     "full": 18,
     "partial": 3,
-    "pending": 45,
-    "total": 66,
+    "pending": 51,
+    "total": 72,
     "expert_verified": 0,
     "overlay": "scan_review_status.jsonl",
     "evidence": "scan_collation_batch01.jsonl",
@@ -106,5 +106,28 @@
     "v21_s01_s02_full": 14,
     "v20_full": 4,
     "v20_partial": 3
+  },
+  "v02_s03": {
+    "section": "瘧疾",
+    "section_index": 3,
+    "source_blob": "b5378065b80f18e821252d661074895f74f34fdc",
+    "source_lines_covered": [
+      290,
+      421
+    ],
+    "physical_text_rows": 117,
+    "codepoints": 2341,
+    "layer_segments": 32,
+    "candidates": 6,
+    "scan_verified": 0,
+    "expert_verified": 0,
+    "next_source_line": 422,
+    "validation": "JS exact spans and coverage passed; independent readback and Python pending"
+  },
+  "parallel_witness_intake": {
+    "scan_commit": "b9cbbe6cc4f8b2d41b17e0d93cc1f2ced90e4ae0",
+    "issues": 4,
+    "status": "source records read back; independent visual review pending",
+    "file": "parallel_witness_issue_overlay.jsonl"
   }
 }
