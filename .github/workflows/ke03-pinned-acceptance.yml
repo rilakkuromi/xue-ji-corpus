@@ -1,0 +1,70 @@
+name: KE03 pinned research acceptance
+on:
+  push:
+    branches: [research/ke03-acceptance-v021]
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate pinned KE03 research data
+        run: |
+          python -m pip install 'jsonschema==4.23.0'
+          python knowledge_engineering/ke03_materia_medica/validate_schema.py
+          node knowledge_engineering/ke03_materia_medica/verify.cjs
+          node knowledge_engineering/ke03_materia_medica/verify_v2.cjs
+      - uses: actions/checkout@v4
+        with:
+          ref: 15aac3f5be3d6bf8423bda5102d8d7c7797492c6
+          path: ke02-pinned
+          persist-credentials: false
+      - name: Independently reconcile KE02 span candidates
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from collections import Counter, defaultdict
+          def rows(p):
+              return [json.loads(x) for x in Path(p).read_text(encoding='utf-8').splitlines() if x.strip()]
+          p=Path('knowledge_engineering/ke03_materia_medica')
+          d=json.loads((p/'data.json').read_text(encoding='utf-8'))
+          mentions=rows(p/'mentions_v2.jsonl')
+          cross=rows('ke02-pinned/knowledge_engineering/ke02_formula_knowledge/round4b/ke03_span_candidates.jsonl')
+          idx=defaultdict(list)
+          for m in mentions:
+              idx[(m['source_id'],m['start'],m['end'],m['raw'])].append(m)
+          ids={x['id'] for x in d['herb_concept']}
+          counts=Counter()
+          assert len(mentions)==7447 and len(cross)==94
+          assert len({x['id'] for x in cross})==len(cross)
+          for x in cross:
+              e=x['evidence']
+              assert x['ke03_commit']=='a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f'
+              assert x['default_retrieval'] is False and x['resolved_drug_entity_id'] is None
+              assert x['raw']==e['quote']
+              assert set(x['candidate_concept_ids'])<=ids
+              hits=idx[(e['source_id'],e['start'],e['end'],x['raw'])]
+              matching=[m for m in hits if x['group_id'] in m['formula_refs']]
+              if x['link_status']=='exact_span_candidate_only':
+                  assert matching, x['id']
+                  assert any(set(m['concept_candidates'])==set(x['candidate_concept_ids']) and m['status']==x['ke03_mention_status'] for m in matching),x['id']
+                  assert x['ke03_formula_ref_match'] is True
+                  counts['exact']+=1
+              else:
+                  assert not matching, x['id']
+                  assert not x['candidate_concept_ids'],x['id']
+                  counts['unmatched']+=1
+          assert counts=={'exact':73,'unmatched':21},counts
+          print(dict(counts))
+          PY
