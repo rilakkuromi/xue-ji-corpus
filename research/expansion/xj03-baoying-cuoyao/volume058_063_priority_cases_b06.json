@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-03",
+  "method": "Frozen exact line excerpts and actual WYG scan spans; first-pass not independent diplomatic transcription; six candidates, not added to core",
+  "rows": [
+    {
+      "candidate_id": "XJ03-WYG058-C001",
+      "source_path": "source-snapshots/wyg/KR3e0070_058.txt",
+      "source_lines": [
+        26,
+        27
+      ],
+      "source_line_excerpt": "　一小兒體瘦腿細不能行齒不堅髪不茂属足三隂¶\n　經虚也用六味丸補中益氣湯服年餘愈¶",
+      "original_text": "一小兒體瘦腿細不能行齒不堅髪不茂属足三隂經虚也用六味丸補中益氣湯服年餘愈",
+      "section": "鶴膝行遲",
+      "source_witness": "CADAL06040584",
+      "source_sha256": "0a65376df2bd9b6d3a152bb4c6adee25ee24b362b32483f16b7f017ee1fd08a9",
+      "physical_pages": [
+        5
+      ],
+      "columns": [
+        "p5 c1–2"
+      ],
+      "leaf_span": [
+        "2a",
+        "2a"
+      ],
+      "status": "candidate_actual_WYG_scan_first_pass",
+      "author_attribution": "unconfirmed",
+      "expert_status": "not_started",
+      "note": "ends 服年餘愈"
+    },
+    {
+      "candidate_id": "XJ03-WYG058-C002",
+      "source_path": "source-snapshots/wyg/KR3e0070_058.txt",
+      "source_lines": [
+        28,
+        33
+      ],
+      "source_line_excerpt": "　一小兒六嵗靣色㿠白眼白睛多久患下痢忽聲音¶\n　不亮腿足無力先用四神丸止其痢後用地黄丸加¶\n　牛膝五加皮鹿茸補其腎兩月餘漸能行半載後其¶\n　聲響亮後停食另用消食丸連瀉五七次去後益頻¶\n　五更侵晨為甚聲音復瘖歩履復難而腿足作痛仍¶\n　服前丸兼補中益氣湯而愈¶",
+      "original_text": "一小兒六嵗靣色㿠白眼白睛多久患下痢忽聲音不亮腿足無力先用四神丸止其痢後用地黄丸加牛膝五加皮鹿茸補其腎兩月餘漸能行半載後其聲響亮後停食另用消食丸連瀉五七次去後益頻五更侵晨為甚聲音復瘖歩履復難而腿足作痛仍服前丸兼補中益氣湯而愈",
+      "section": "鶴膝行遲",
+      "source_witness": "CADAL06040584",
+      "source_sha256": "0a65376df2bd9b6d3a152bb4c6adee25ee24b362b32483f16b7f017ee1fd08a9",
+      "physical_pages": [
+        5
+      ],
+      "columns": [
+        "p5 c3–8"
+      ],
+      "leaf_span": [
+        "2a",
+        "2a"
+      ],
+      "status": "candidate_actual_WYG_scan_first_pass",
+      "author_attribution": "unconfirmed",
+      "expert_status": "not_started",
+      "note": "six-year-old, full relapse course; no first-person physician named"
+    },
+    {
+      "candidate_id": "XJ03-WYG058-C003",
+      "source_path": "source-snapshots/wyg/KR3e0070_058.txt",
+      "source_lines": [
+        35,
+        46
+      ],
+      "source_line_excerpt": "　一小兒七嵗左腿自膝下至脛細小行歩無力用地¶\n　黄丸加鹿茸五味子牛膝為主佐以補中益氣湯半¶\n　載腿膝漸強而能歩畢姻後其腿内熱足心如炙唾¶\n　痰口渇余謂當補脾腎不信另用滋隂丸痰熱益甚¶\n　服四物黄栢知母之類飲食日少服二陳青皮枳殻¶\n　之類胸滿吐血服犀角地黄湯唾血不時大便頻數¶\n　復請視仍泥實火余辭不能治略服犀角地黄湯而¶\n　唾血益甚不時發熱後復懇治余曰兩足心熱唾痰¶\n<pb:KR3e0070_WYG_058-3a>¶\n　口乾腎虛水泛也飲食少思胸膈痞滿唾血不止脾¶\n　虛失攝也晝發夜伏夜作晝止不時而熱無根虚火¶\n　也遂用四君子及八珍湯地黄丸間服而愈¶",
+      "original_text": "一小兒七嵗左腿自膝下至脛細小行歩無力用地黄丸加鹿茸五味子牛膝為主佐以補中益氣湯半載腿膝漸強而能歩畢姻後其腿内熱足心如炙唾痰口渇余謂當補脾腎不信另用滋隂丸痰熱益甚服四物黄栢知母之類飲食日少服二陳青皮枳殻之類胸滿吐血服犀角地黄湯唾血不時大便頻數復請視仍泥實火余辭不能治略服犀角地黄湯而唾血益甚不時發熱後復懇治余曰兩足心熱唾痰口乾腎虛水泛也飲食少思胸膈痞滿唾血不止脾虛失攝也晝發夜伏夜作晝止不時而熱無根虚火也遂用四君子及八珍湯地黄丸間服而愈",
+      "section": "鶴膝行遲",
+      "source_witness": "CADAL06040584",
+      "source_sha256": "0a65376df2bd9b6d3a152bb4c6adee25ee24b362b32483f16b7f017ee1fd08a9",
+      "physical_pages": [
+        6,
+        7
+      ],
+      "columns": [
+        "p6 c1–8",
+        "p7 c1–3"
+      ],
+      "leaf_span": [
+        "2b",
+        "3a"
+      ],
+      "status": "candidate_actual_WYG_scan_first_pass",
+      "author_attribution": "unconfirmed",
+      "expert_status": "not_started",
+      "note": "same patient followed past marriage; preserves 不信, 余辭不能治, 後復懇治 and recovery; do not split episodes"
+    },
+    {
+      "candidate_id": "XJ03-WYG063-C001",
+      "source_path": "source-snapshots/wyg/KR3e0070_063.txt",
+      "source_lines": [
+        42,
+        46
+      ],
+      "source_line_excerpt": "　一小兒四嵗因驚自汗左闗無脉以此為憂余曰肝¶\n<pb:KR3e0070_WYG_063-3a>¶\n　主驚此禀肝氣不足因驚則氣散脉必在臂腕於尺¶\n　部盡處候之果得用補中益氣湯六味地黄丸半載¶\n　脉復本位其脉在合谷之間者皆自㓜被驚而然也¶",
+      "original_text": "一小兒四嵗因驚自汗左闗無脉以此為憂余曰肝主驚此禀肝氣不足因驚則氣散脉必在臂腕於尺部盡處候之果得用補中益氣湯六味地黄丸半載脉復本位其脉在合谷之間者皆自㓜被驚而然也",
+      "section": "自汗",
+      "source_witness": "CADAL06040586",
+      "source_sha256": "e3e72fcee7724190051c2fcaae8f7b4d3bb49d4df220d2523041b97de1b3d768",
+      "physical_pages": [
+        99,
+        100
+      ],
+      "columns": [
+        "p99 c8",
+        "p100 c1–3"
+      ],
+      "leaf_span": [
+        "2b",
+        "3a"
+      ],
+      "status": "candidate_actual_WYG_scan_first_pass",
+      "author_attribution": "unconfirmed",
+      "expert_status": "not_started",
+      "note": "individual outcome 脉復本位; following 其脉在合谷之間者皆自㓜被驚而然也 retained as separate post-case general statement in exact line span; attribution not proven"
+    },
+    {
+      "candidate_id": "XJ03-WYG063-C002",
+      "source_path": "source-snapshots/wyg/KR3e0070_063.txt",
+      "source_lines": [
+        47,
+        49
+      ],
+      "source_line_excerpt": "　一小兒五嵗因驚自汗發熱虗症悉具右寸脉短此¶\n　胃氣復傷也用獨参湯月餘又用補中益氣湯仍佐¶\n　以六君子及加味地黄湯半載而愈¶",
+      "original_text": "一小兒五嵗因驚自汗發熱虗症悉具右寸脉短此胃氣復傷也用獨参湯月餘又用補中益氣湯仍佐以六君子及加味地黄湯半載而愈",
+      "section": "自汗",
+      "source_witness": "CADAL06040586",
+      "source_sha256": "e3e72fcee7724190051c2fcaae8f7b4d3bb49d4df220d2523041b97de1b3d768",
+      "physical_pages": [
+        100
+      ],
+      "columns": [
+        "p100 c4–6"
+      ],
+      "leaf_span": [
+        "3a",
+        "3a"
+      ],
+      "status": "candidate_actual_WYG_scan_first_pass",
+      "author_attribution": "unconfirmed",
+      "expert_status": "not_started",
+      "note": "five-year-old; ends 半載而愈"
+    },
+    {
+      "candidate_id": "XJ03-WYG063-C003",
+      "source_path": "source-snapshots/wyg/KR3e0070_063.txt",
+      "source_lines": [
+        50,
+        55
+      ],
+      "source_line_excerpt": "　一小兒自汗目直項強頓悶余謂肝經實熱先用柴¶\n　胡梔子散随用六味地黄丸而愈後因驚自汗咬牙¶\n<pb:KR3e0070_WYG_063-3b>¶\n　呵欠屬肝經虗熱生風用六味地黄丸補中益氣湯¶\n　而痊後又驚自汗怔悸&KR0405;赤發熱悉屬肝經虗熱用¶\n　六味丸而愈¶",
+      "original_text": "一小兒自汗目直項強頓悶余謂肝經實熱先用柴胡梔子散随用六味地黄丸而愈後因驚自汗咬牙呵欠屬肝經虗熱生風用六味地黄丸補中益氣湯而痊後又驚自汗怔悸&KR0405;赤發熱悉屬肝經虗熱用六味丸而愈",
+      "section": "自汗",
+      "source_witness": "CADAL06040586",
+      "source_sha256": "e3e72fcee7724190051c2fcaae8f7b4d3bb49d4df220d2523041b97de1b3d768",
+      "physical_pages": [
+        100,
+        101
+      ],
+      "columns": [
+        "p100 c7–8",
+        "p101 c1–3"
+      ],
+      "leaf_span": [
+        "3a",
+        "3b"
+      ],
+      "status": "candidate_actual_WYG_scan_first_pass",
+      "author_attribution": "unconfirmed",
+      "expert_status": "not_started",
+      "note": "all recurrent episodes one case; electronic &KR0405;赤 visual reading 面赤, record without overwriting original"
+    }
+  ]
+}

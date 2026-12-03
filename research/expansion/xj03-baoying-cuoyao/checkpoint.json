@@ -59,11 +59,9 @@
   },
   "latest_core_ci_observed": [
     {
-      "id": 46918500274,
-      "name": "validate-corpus",
-      "status": "in_progress",
-      "conclusion": null,
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46918500274"
+      "run": 46931235190,
+      "commit": "6a214e329f1db79befe87fbaa9651b1fc02c2d86",
+      "conclusion": "success"
     }
   ],
   "scan_batch02": {
@@ -95,7 +93,7 @@
     "retry_receipt": "scan_acquisition_receipt_retry_b02.json",
     "local_originals_reverified": 16,
     "pdf_originals_opened": 4,
-    "visual_evidence_pages": 14,
+    "visual_evidence_pages": 36,
     "case_spans_located": 14,
     "case_spans_located_in_tw06016": 14,
     "case_spans_complete_in_tw06016": 13,
@@ -113,7 +111,7 @@
     "page_archive_status": "14 reproducible evidence pages in release xj03-pdf-evidence-pages-20261203-b05; 7 render SHA256 identical to local, 7 differ by renderer",
     "cadal_files_verified": 11,
     "cadal_iff_page_forms": 1973,
-    "cadal_pages_decoded": 90,
+    "cadal_pages_decoded": 96,
     "tw_files_verified": 3,
     "tw06016_physical_pdf_pages": 1138,
     "cn_files_verified": 12,
@@ -123,11 +121,16 @@
     "waseda_files_located": 10,
     "waseda_files_verified": 0,
     "cadal_decoded_artifact": 15631729461,
-    "cadal_decoded_status": "remote decoding succeeded, no local visual review in this batch yet",
+    "cadal_decoded_status": "90 remote images locally verified; 6 extra local pages decoded; 22 full-size images read",
     "cn_acquisition_receipt": "scan_acquisition_receipt_cn_b06.json",
     "cn_artifact": 15634288260,
     "cn_remaining": 8,
-    "decoder_package_artifact": 15634573401
+    "decoder_package_artifact": 15634573401,
+    "cadal_pages_visually_inspected": 22,
+    "cadal_evidence_manifest": "cadal_visual_manifest_b06.json",
+    "cadal_case_span_count": 20,
+    "cadal_figure_count": 13,
+    "offline_decoder": "locally executed from pinned extracted Debian packages, no network installation"
   },
   "publication_ci_remediation": {
     "run": 46921963410,
@@ -153,5 +156,13 @@
       "validate_b05.py",
       "research/check_publication.py"
     ]
+  },
+  "expansion_candidate_counts": {
+    "wyg054": 14,
+    "wyg058": 3,
+    "wyg063": 3,
+    "total": 20,
+    "scan_first_pass": 20,
+    "expert_reviewed": 0
   }
 }
