@@ -1,0 +1,2335 @@
+{
+  "schema": "xj04-scan-leaf-work-queue-v1",
+  "date": "2026-12-03",
+  "source_commit": "1157d59ac6a5d048b43a1331e61beb1fe5d1ca36",
+  "source_path": "research/expansion/xj04-furen-liangfang/qa01/candidate_evidence_audit.jsonl",
+  "source_blob": "f36a46105c33bf41bc6dd9703476cbb49fdbf330",
+  "scope": "Derived scheduling index only; all leaf IDs belong to electronic WYG witness; CADAL physical-page alignment not established. Contiguous electronic runs are not physical ranges. No clinical attribution or visual status upgrade.",
+  "source_receipt": {
+    "xj01_registry": "research/xj01-bibliography/assets/assets.json",
+    "xj01_continuation": "research/xj01-bibliography/reports/continuation_audit_20261203.md",
+    "alternate_asset": {
+      "id": "NCL-06248-0001",
+      "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+      "pages": 784,
+      "bytes": 172033050,
+      "retained": false,
+      "role": "separate annotated witness; no direct page equivalence"
+    },
+    "library_folder": "/中医大模型/原始影像资产库_研究用途",
+    "target_assets_found": 0,
+    "local_download": "curl exit 6 DNS failure upload.wikimedia.org; no new bytes",
+    "rights": {
+      "official_statement": "https://cadal.edu.cn/index/copyrightStatement",
+      "faq": "https://cadal.edu.cn/index/showHelp",
+      "commons_catalogue": "https://commons.wikimedia.org/wiki/Category:薛氏醫案",
+      "policy": "CADAL official service permits compliant research access but restricts bulk downloading and full-file download via its portal; public Commons source is distinct. No bypass, no public mirroring, no commercial clearance; private research access subject to rights review."
+    }
+  },
+  "summary": {
+    "records": 182,
+    "distinct_electronic_leaf_sides": 152,
+    "multiple_leaf_records": 78,
+    "contiguous_runs": 56,
+    "verified_physical_mappings": 0,
+    "whole_case_reviews": 0
+  },
+  "workflow": [
+    "Acquire original public-source files and verify SHA1/SHA256; privately persist and read back before claiming retention.",
+    "Inspect actual title and first/last leaves and multiple interior anchors for every volume, including transitions within combined DJVU; establish witness-specific mapping, record omissions and shifts. Do not infer a constant offset from page counts.",
+    "Use leaf_to_candidates to review each page once and propagate only observed mapping. For every case check all relevant pages and neighboring boundary text, preserving image hashes and discrepancy notes; do not infer attribution from textual match.",
+    "Volume 31 is not a target until QA gate passes. NCL witness is independent and must not be treated as same-edition substitute."
+  ],
+  "files": [
+    {
+      "cadal_id": "06040570",
+      "catalogue_volumes": [
+        26
+      ],
+      "catalogue_pages": 108,
+      "volumes": [
+        {
+          "volume": 26,
+          "records": 46,
+          "unique_electronic_leaf_sides": 40,
+          "records_spanning_multiple_leaf_sides": 21,
+          "leaf_to_candidates": [
+            {
+              "electronic_leaf": "5a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0083"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "5b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0089",
+                "XJ04-WYG26-L0091",
+                "XJ04-WYG26-L0095"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "6a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0095"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "9b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0161",
+                "XJ04-WYG26-L0165"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "10a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0165",
+                "XJ04-WYG26-L0171",
+                "XJ04-WYG26-L0177"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "10b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0177"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "13b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0236"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "14a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0242",
+                "XJ04-WYG26-L0248"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "14b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0248",
+                "XJ04-WYG26-L0253",
+                "XJ04-WYG26-L0257"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "15a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0257",
+                "XJ04-WYG26-L0262",
+                "XJ04-WYG26-L0267"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "15b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0267",
+                "XJ04-WYG26-L0272",
+                "XJ04-WYG26-L0275"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "16a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0275"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "20b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0359"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "21a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0375"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "21b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0375"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "22b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0396"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "25b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0449"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "28a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0495",
+                "XJ04-WYG26-L0501"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "28b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0501",
+                "XJ04-WYG26-L0509"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "29a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0509",
+                "XJ04-WYG26-L0514"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "30a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0534"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "32a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0568",
+                "XJ04-WYG26-L0573"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "32b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0573",
+                "XJ04-WYG26-L0579"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "33a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0584"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "36a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0645"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "36b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0645",
+                "XJ04-WYG26-L0651",
+                "XJ04-WYG26-L0654"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "37a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0654",
+                "XJ04-WYG26-L0658",
+                "XJ04-WYG26-L0661"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "37b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0661",
+                "XJ04-WYG26-L0666",
+                "XJ04-WYG26-L0668"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "39a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0698"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "39b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0698",
+                "XJ04-WYG26-L0708"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "40a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0708",
+                "XJ04-WYG26-L0716"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "40b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0716"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "43a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0769"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "43b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0769"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "45a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0800"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "46b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0834"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "47a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0834",
+                "XJ04-WYG26-L0839",
+                "XJ04-WYG26-L0841"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "47b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0841"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "50b",
+              "candidate_ids": [
+                "XJ04-WYG26-L0905"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "51a",
+              "candidate_ids": [
+                "XJ04-WYG26-L0905"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            }
+          ],
+          "contiguous_electronic_leaf_runs": [
+            {
+              "leaves": [
+                "5a",
+                "5b",
+                "6a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0083",
+                "XJ04-WYG26-L0089",
+                "XJ04-WYG26-L0091",
+                "XJ04-WYG26-L0095"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "9b",
+                "10a",
+                "10b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0161",
+                "XJ04-WYG26-L0165",
+                "XJ04-WYG26-L0171",
+                "XJ04-WYG26-L0177"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "13b",
+                "14a",
+                "14b",
+                "15a",
+                "15b",
+                "16a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0236",
+                "XJ04-WYG26-L0242",
+                "XJ04-WYG26-L0248",
+                "XJ04-WYG26-L0253",
+                "XJ04-WYG26-L0257",
+                "XJ04-WYG26-L0262",
+                "XJ04-WYG26-L0267",
+                "XJ04-WYG26-L0272",
+                "XJ04-WYG26-L0275"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "20b",
+                "21a",
+                "21b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0359",
+                "XJ04-WYG26-L0375"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "22b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0396"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "25b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0449"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "28a",
+                "28b",
+                "29a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0495",
+                "XJ04-WYG26-L0501",
+                "XJ04-WYG26-L0509",
+                "XJ04-WYG26-L0514"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "30a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0534"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "32a",
+                "32b",
+                "33a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0568",
+                "XJ04-WYG26-L0573",
+                "XJ04-WYG26-L0579",
+                "XJ04-WYG26-L0584"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "36a",
+                "36b",
+                "37a",
+                "37b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0645",
+                "XJ04-WYG26-L0651",
+                "XJ04-WYG26-L0654",
+                "XJ04-WYG26-L0658",
+                "XJ04-WYG26-L0661",
+                "XJ04-WYG26-L0666",
+                "XJ04-WYG26-L0668"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "39a",
+                "39b",
+                "40a",
+                "40b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0698",
+                "XJ04-WYG26-L0708",
+                "XJ04-WYG26-L0716"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "43a",
+                "43b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0769"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "45a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0800"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "46b",
+                "47a",
+                "47b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0834",
+                "XJ04-WYG26-L0839",
+                "XJ04-WYG26-L0841"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "50b",
+                "51a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG26-L0905"
+              ],
+              "physical_pages": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cadal_id": "06040571",
+      "catalogue_volumes": [
+        27
+      ],
+      "catalogue_pages": 140,
+      "volumes": [
+        {
+          "volume": 27,
+          "records": 47,
+          "unique_electronic_leaf_sides": 42,
+          "records_spanning_multiple_leaf_sides": 22,
+          "leaf_to_candidates": [
+            {
+              "electronic_leaf": "4b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0073"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "5a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0073"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "5b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0089"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "6a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0089",
+                "XJ04-WYG27-L0105"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "6b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0105",
+                "XJ04-WYG27-L0110",
+                "XJ04-WYG27-L0113"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "7a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0113",
+                "XJ04-WYG27-L0118",
+                "XJ04-WYG27-L0121"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "7b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0121",
+                "XJ04-WYG27-L0126",
+                "XJ04-WYG27-L0130"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "8a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0134",
+                "XJ04-WYG27-L0137",
+                "XJ04-WYG27-L0140"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "8b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0140",
+                "XJ04-WYG27-L0144",
+                "XJ04-WYG27-L0148"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "9a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0148",
+                "XJ04-WYG27-L0154",
+                "XJ04-WYG27-L0157"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "9b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0161"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "10a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0161",
+                "XJ04-WYG27-L0172"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "25b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0454"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "26a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0454"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "28a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0499"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "28b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0499",
+                "XJ04-WYG27-L0504"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "30a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0537"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "30b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0537",
+                "XJ04-WYG27-L0541"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "35b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0634"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "36a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0634",
+                "XJ04-WYG27-L0639"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "36b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0639",
+                "XJ04-WYG27-L0650"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "37a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0650"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "42a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0753"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "42b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0753",
+                "XJ04-WYG27-L0757"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "44a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0784",
+                "XJ04-WYG27-L0788"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "44b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0788"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "45b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0810",
+                "XJ04-WYG27-L0816"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "46a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0816"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "47b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0848"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "52b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0935"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "54b",
+              "candidate_ids": [
+                "XJ04-WYG27-L0976"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "55a",
+              "candidate_ids": [
+                "XJ04-WYG27-L0976"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "56b",
+              "candidate_ids": [
+                "XJ04-WYG27-L1007"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "57a",
+              "candidate_ids": [
+                "XJ04-WYG27-L1019"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "57b",
+              "candidate_ids": [
+                "XJ04-WYG27-L1019",
+                "XJ04-WYG27-L1026",
+                "XJ04-WYG27-L1029"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "58a",
+              "candidate_ids": [
+                "XJ04-WYG27-L1029",
+                "XJ04-WYG27-L1035"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "64a",
+              "candidate_ids": [
+                "XJ04-WYG27-L1142"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "64b",
+              "candidate_ids": [
+                "XJ04-WYG27-L1156"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "66b",
+              "candidate_ids": [
+                "XJ04-WYG27-L1190",
+                "XJ04-WYG27-L1192"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "67a",
+              "candidate_ids": [
+                "XJ04-WYG27-L1192",
+                "XJ04-WYG27-L1197",
+                "XJ04-WYG27-L1197-B"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "69a",
+              "candidate_ids": [
+                "XJ04-WYG27-L1239"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "69b",
+              "candidate_ids": [
+                "XJ04-WYG27-L1239"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            }
+          ],
+          "contiguous_electronic_leaf_runs": [
+            {
+              "leaves": [
+                "4b",
+                "5a",
+                "5b",
+                "6a",
+                "6b",
+                "7a",
+                "7b",
+                "8a",
+                "8b",
+                "9a",
+                "9b",
+                "10a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L0073",
+                "XJ04-WYG27-L0089",
+                "XJ04-WYG27-L0105",
+                "XJ04-WYG27-L0110",
+                "XJ04-WYG27-L0113",
+                "XJ04-WYG27-L0118",
+                "XJ04-WYG27-L0121",
+                "XJ04-WYG27-L0126",
+                "XJ04-WYG27-L0130",
+                "XJ04-WYG27-L0134",
+                "XJ04-WYG27-L0137",
+                "XJ04-WYG27-L0140",
+                "XJ04-WYG27-L0144",
+                "XJ04-WYG27-L0148",
+                "XJ04-WYG27-L0154",
+                "XJ04-WYG27-L0157",
+                "XJ04-WYG27-L0161",
+                "XJ04-WYG27-L0172"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "25b",
+                "26a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L0454"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "28a",
+                "28b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L0499",
+                "XJ04-WYG27-L0504"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "30a",
+                "30b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L0537",
+                "XJ04-WYG27-L0541"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "35b",
+                "36a",
+                "36b",
+                "37a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L0634",
+                "XJ04-WYG27-L0639",
+                "XJ04-WYG27-L0650"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "42a",
+                "42b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L0753",
+                "XJ04-WYG27-L0757"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "44a",
+                "44b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L0784",
+                "XJ04-WYG27-L0788"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "45b",
+                "46a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L0810",
+                "XJ04-WYG27-L0816"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "47b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L0848"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "52b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L0935"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "54b",
+                "55a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L0976"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "56b",
+                "57a",
+                "57b",
+                "58a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L1007",
+                "XJ04-WYG27-L1019",
+                "XJ04-WYG27-L1026",
+                "XJ04-WYG27-L1029",
+                "XJ04-WYG27-L1035"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "64a",
+                "64b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L1142",
+                "XJ04-WYG27-L1156"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "66b",
+                "67a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L1190",
+                "XJ04-WYG27-L1192",
+                "XJ04-WYG27-L1197",
+                "XJ04-WYG27-L1197-B"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "69a",
+                "69b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG27-L1239"
+              ],
+              "physical_pages": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cadal_id": "06040572",
+      "catalogue_volumes": [
+        28,
+        29
+      ],
+      "catalogue_pages": 141,
+      "volumes": [
+        {
+          "volume": 28,
+          "records": 31,
+          "unique_electronic_leaf_sides": 22,
+          "records_spanning_multiple_leaf_sides": 10,
+          "leaf_to_candidates": [
+            {
+              "electronic_leaf": "2a",
+              "candidate_ids": [
+                "XJ04-WYG28-L0026",
+                "XJ04-WYG28-L0030",
+                "XJ04-WYG28-L0033"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "2b",
+              "candidate_ids": [
+                "XJ04-WYG28-L0033"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "6a",
+              "candidate_ids": [
+                "XJ04-WYG28-L0098",
+                "XJ04-WYG28-L0101"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "6b",
+              "candidate_ids": [
+                "XJ04-WYG28-L0101",
+                "XJ04-WYG28-L0112"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "7a",
+              "candidate_ids": [
+                "XJ04-WYG28-L0112"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "7b",
+              "candidate_ids": [
+                "XJ04-WYG28-L0132"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "8a",
+              "candidate_ids": [
+                "XJ04-WYG28-L0132",
+                "XJ04-WYG28-L0140",
+                "XJ04-WYG28-L0141"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "8b",
+              "candidate_ids": [
+                "XJ04-WYG28-L0141"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "11a",
+              "candidate_ids": [
+                "XJ04-WYG28-L0188",
+                "XJ04-WYG28-L0191",
+                "XJ04-WYG28-L0194"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "11b",
+              "candidate_ids": [
+                "XJ04-WYG28-L0194",
+                "XJ04-WYG28-L0198",
+                "XJ04-WYG28-L0201"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "14b",
+              "candidate_ids": [
+                "XJ04-WYG28-L0252",
+                "XJ04-WYG28-L0257"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "19b",
+              "candidate_ids": [
+                "XJ04-WYG28-L0346"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "20a",
+              "candidate_ids": [
+                "XJ04-WYG28-L0346",
+                "XJ04-WYG28-L0352"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "24a",
+              "candidate_ids": [
+                "XJ04-WYG28-L0426"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "24b",
+              "candidate_ids": [
+                "XJ04-WYG28-L0431"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "25b",
+              "candidate_ids": [
+                "XJ04-WYG28-L0450"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "27b",
+              "candidate_ids": [
+                "XJ04-WYG28-L0487",
+                "XJ04-WYG28-L0490"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "30b",
+              "candidate_ids": [
+                "XJ04-WYG28-L0546"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "31a",
+              "candidate_ids": [
+                "XJ04-WYG28-L0546",
+                "XJ04-WYG28-L0551",
+                "XJ04-WYG28-L0554"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "31b",
+              "candidate_ids": [
+                "XJ04-WYG28-L0554",
+                "XJ04-WYG28-L0558",
+                "XJ04-WYG28-L0561"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "35a",
+              "candidate_ids": [
+                "XJ04-WYG28-L0624",
+                "XJ04-WYG28-L0627"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "35b",
+              "candidate_ids": [
+                "XJ04-WYG28-L0627",
+                "XJ04-WYG28-L0631"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            }
+          ],
+          "contiguous_electronic_leaf_runs": [
+            {
+              "leaves": [
+                "2a",
+                "2b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG28-L0026",
+                "XJ04-WYG28-L0030",
+                "XJ04-WYG28-L0033"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "6a",
+                "6b",
+                "7a",
+                "7b",
+                "8a",
+                "8b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG28-L0098",
+                "XJ04-WYG28-L0101",
+                "XJ04-WYG28-L0112",
+                "XJ04-WYG28-L0132",
+                "XJ04-WYG28-L0140",
+                "XJ04-WYG28-L0141"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "11a",
+                "11b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG28-L0188",
+                "XJ04-WYG28-L0191",
+                "XJ04-WYG28-L0194",
+                "XJ04-WYG28-L0198",
+                "XJ04-WYG28-L0201"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "14b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG28-L0252",
+                "XJ04-WYG28-L0257"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "19b",
+                "20a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG28-L0346",
+                "XJ04-WYG28-L0352"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "24a",
+                "24b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG28-L0426",
+                "XJ04-WYG28-L0431"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "25b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG28-L0450"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "27b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG28-L0487",
+                "XJ04-WYG28-L0490"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "30b",
+                "31a",
+                "31b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG28-L0546",
+                "XJ04-WYG28-L0551",
+                "XJ04-WYG28-L0554",
+                "XJ04-WYG28-L0558",
+                "XJ04-WYG28-L0561"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "35a",
+                "35b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG28-L0624",
+                "XJ04-WYG28-L0627",
+                "XJ04-WYG28-L0631"
+              ],
+              "physical_pages": null
+            }
+          ]
+        },
+        {
+          "volume": 29,
+          "records": 22,
+          "unique_electronic_leaf_sides": 16,
+          "records_spanning_multiple_leaf_sides": 9,
+          "leaf_to_candidates": [
+            {
+              "electronic_leaf": "2a",
+              "candidate_ids": [
+                "XJ04-WYG29-L0029"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "3a",
+              "candidate_ids": [
+                "XJ04-WYG29-L0045",
+                "XJ04-WYG29-L0048"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "12b",
+              "candidate_ids": [
+                "XJ04-WYG29-L0216"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "13a",
+              "candidate_ids": [
+                "XJ04-WYG29-L0224",
+                "XJ04-WYG29-L0229"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "13b",
+              "candidate_ids": [
+                "XJ04-WYG29-L0229",
+                "XJ04-WYG29-L0234",
+                "XJ04-WYG29-L0240"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "14a",
+              "candidate_ids": [
+                "XJ04-WYG29-L0240",
+                "XJ04-WYG29-L0247"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "14b",
+              "candidate_ids": [
+                "XJ04-WYG29-L0247",
+                "XJ04-WYG29-L0252",
+                "XJ04-WYG29-L0258"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "15a",
+              "candidate_ids": [
+                "XJ04-WYG29-L0258",
+                "XJ04-WYG29-L0263"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "15b",
+              "candidate_ids": [
+                "XJ04-WYG29-L0263",
+                "XJ04-WYG29-L0270",
+                "XJ04-WYG29-L0273"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "16a",
+              "candidate_ids": [
+                "XJ04-WYG29-L0278",
+                "XJ04-WYG29-L0282"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "16b",
+              "candidate_ids": [
+                "XJ04-WYG29-L0282"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "23b",
+              "candidate_ids": [
+                "XJ04-WYG29-L0415",
+                "XJ04-WYG29-L0419"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "24a",
+              "candidate_ids": [
+                "XJ04-WYG29-L0419"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "27b",
+              "candidate_ids": [
+                "XJ04-WYG29-L0485",
+                "XJ04-WYG29-L0488",
+                "XJ04-WYG29-L0492"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "28a",
+              "candidate_ids": [
+                "XJ04-WYG29-L0492",
+                "XJ04-WYG29-L0496"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "28b",
+              "candidate_ids": [
+                "XJ04-WYG29-L0496"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            }
+          ],
+          "contiguous_electronic_leaf_runs": [
+            {
+              "leaves": [
+                "2a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG29-L0029"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "3a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG29-L0045",
+                "XJ04-WYG29-L0048"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "12b",
+                "13a",
+                "13b",
+                "14a",
+                "14b",
+                "15a",
+                "15b",
+                "16a",
+                "16b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG29-L0216",
+                "XJ04-WYG29-L0224",
+                "XJ04-WYG29-L0229",
+                "XJ04-WYG29-L0234",
+                "XJ04-WYG29-L0240",
+                "XJ04-WYG29-L0247",
+                "XJ04-WYG29-L0252",
+                "XJ04-WYG29-L0258",
+                "XJ04-WYG29-L0263",
+                "XJ04-WYG29-L0270",
+                "XJ04-WYG29-L0273",
+                "XJ04-WYG29-L0278",
+                "XJ04-WYG29-L0282"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "23b",
+                "24a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG29-L0415",
+                "XJ04-WYG29-L0419"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "27b",
+                "28a",
+                "28b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG29-L0485",
+                "XJ04-WYG29-L0488",
+                "XJ04-WYG29-L0492",
+                "XJ04-WYG29-L0496"
+              ],
+              "physical_pages": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cadal_id": "06040573",
+      "catalogue_volumes": [
+        30,
+        31
+      ],
+      "catalogue_pages": 215,
+      "volumes": [
+        {
+          "volume": 30,
+          "records": 36,
+          "unique_electronic_leaf_sides": 32,
+          "records_spanning_multiple_leaf_sides": 16,
+          "leaf_to_candidates": [
+            {
+              "electronic_leaf": "2b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0037",
+                "XJ04-WYG30-L0040"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "3a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0040"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "5b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0096"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "6a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0096"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "7b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0128"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "8a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0128"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "10a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0177"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "10b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0177",
+                "XJ04-WYG30-L0181",
+                "XJ04-WYG30-L0185"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "11a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0188",
+                "XJ04-WYG30-L0190"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "14b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0258"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "15a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0258",
+                "XJ04-WYG30-L0263"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "15b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0263",
+                "XJ04-WYG30-L0274"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "16a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0274",
+                "XJ04-WYG30-L0280",
+                "XJ04-WYG30-L0283"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "16b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0287"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "22a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0390"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "22b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0390",
+                "XJ04-WYG30-L0396",
+                "XJ04-WYG30-L0399"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "26a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0459",
+                "XJ04-WYG30-L0463"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "26b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0467",
+                "XJ04-WYG30-L0470",
+                "XJ04-WYG30-L0473"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "27a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0473",
+                "XJ04-WYG30-L0479"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "27b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0479"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "35b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0632"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "36a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0632",
+                "XJ04-WYG30-L0641"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "40a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0713",
+                "XJ04-WYG30-L0716"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "40b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0716"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "41a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0732"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "43b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0779"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "44a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0779",
+                "XJ04-WYG30-L0787"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "44b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0787"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "46b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0832"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "47a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0832",
+                "XJ04-WYG30-L0837",
+                "XJ04-WYG30-L0840",
+                "XJ04-WYG30-L0843"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "47b",
+              "candidate_ids": [
+                "XJ04-WYG30-L0843"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            },
+            {
+              "electronic_leaf": "48a",
+              "candidate_ids": [
+                "XJ04-WYG30-L0854"
+              ],
+              "physical_page": null,
+              "visual_anchor": null,
+              "status": "unmapped"
+            }
+          ],
+          "contiguous_electronic_leaf_runs": [
+            {
+              "leaves": [
+                "2b",
+                "3a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG30-L0037",
+                "XJ04-WYG30-L0040"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "5b",
+                "6a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG30-L0096"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "7b",
+                "8a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG30-L0128"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "10a",
+                "10b",
+                "11a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG30-L0177",
+                "XJ04-WYG30-L0181",
+                "XJ04-WYG30-L0185",
+                "XJ04-WYG30-L0188",
+                "XJ04-WYG30-L0190"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "14b",
+                "15a",
+                "15b",
+                "16a",
+                "16b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG30-L0258",
+                "XJ04-WYG30-L0263",
+                "XJ04-WYG30-L0274",
+                "XJ04-WYG30-L0280",
+                "XJ04-WYG30-L0283",
+                "XJ04-WYG30-L0287"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "22a",
+                "22b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG30-L0390",
+                "XJ04-WYG30-L0396",
+                "XJ04-WYG30-L0399"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "26a",
+                "26b",
+                "27a",
+                "27b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG30-L0459",
+                "XJ04-WYG30-L0463",
+                "XJ04-WYG30-L0467",
+                "XJ04-WYG30-L0470",
+                "XJ04-WYG30-L0473",
+                "XJ04-WYG30-L0479"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "35b",
+                "36a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG30-L0632",
+                "XJ04-WYG30-L0641"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "40a",
+                "40b",
+                "41a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG30-L0713",
+                "XJ04-WYG30-L0716",
+                "XJ04-WYG30-L0732"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "43b",
+                "44a",
+                "44b"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG30-L0779",
+                "XJ04-WYG30-L0787"
+              ],
+              "physical_pages": null
+            },
+            {
+              "leaves": [
+                "46b",
+                "47a",
+                "47b",
+                "48a"
+              ],
+              "candidate_ids": [
+                "XJ04-WYG30-L0832",
+                "XJ04-WYG30-L0837",
+                "XJ04-WYG30-L0840",
+                "XJ04-WYG30-L0843",
+                "XJ04-WYG30-L0854"
+              ],
+              "physical_pages": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
