@@ -5,7 +5,8 @@
     "batch3_priority_pages",
     "batch4_all_cadal_positions_verified",
     "batch5_ncl_1654_parallel_evidence",
-    "batch6_naj_parallel_and_early_witness_search"
+    "batch6_naj_parallel_and_early_witness_search",
+    "batch7_early_transcription_triage_and_naj_imprint_review"
   ],
   "original_archive_commit": "be92c21f2f77a8c1c626187e2f90749727de80ea",
   "files": 4,
@@ -17,7 +18,7 @@
   "priority_leaves": 40,
   "needs_review": [],
   "full_case_collations": 0,
-  "next": "优先定位 1551 宋阳山影印本目标叶、1603 乔山堂上卷目标叶及日本公文书馆 302-0001 版刻信息。",
+  "next": "核取識典所用宋阳山底本卷一目标页，优先复核便血案终句及相邻条目。另循故宫古籍调阅查乔山堂上卷，续查日本公文书馆本丛书级刊记。",
   "prior_checkpoint_commit": "f99dda664e5c4a27f4ff38a13f9f54204fa8e6e4",
   "cadal_leaf_mapping_completed_on": "2026-12-03",
   "parallel_pdf_titles_verified": 1,
@@ -34,5 +35,9 @@
     136
   ],
   "naj_302_0001_verified_jpegs": 14,
-  "naj_302_0001_focused_readings": 4
+  "naj_302_0001_focused_readings": 4,
+  "song_1551_platform_transcription_anchors": 4,
+  "song_1551_verified_target_images": 0,
+  "qiaoshantang_1603_verified_target_images": 0,
+  "naj_302_0001_catalog_period": "Ming, year and publisher unresolved"
 }
