@@ -1,0 +1,56 @@
+name: KE03 v031 HK evidence acceptance
+on:
+  push:
+    branches: [research/ke03-acceptance-v031-hk]
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 1a5690fa34488cb0a7f03847f730792b4abee222
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate sidecar and evidence boundaries
+        run: |
+          python -m pip install 'jsonschema==4.23.0'
+          python - <<'PY'
+          import json, copy, subprocess
+          from pathlib import Path
+          from jsonschema import Draft202012Validator, FormatChecker
+          p=Path('knowledge_engineering/ke03_materia_medica/round3')
+          a=json.loads((p/'candidate_batch01.json').read_text())
+          b=json.loads((p/'modern_hk_evidence_batch01.json').read_text())
+          s=json.loads((p/'modern_hk_evidence.schema.json').read_text())
+          Draft202012Validator.check_schema(s)
+          v=Draft202012Validator(s, format_checker=FormatChecker())
+          v.validate(b)
+          assert subprocess.check_output(['git','hash-object',str(p/'candidate_batch01.json')],text=True).strip()==b['candidate_batch_blob']
+          c={x['id']:x for x in a['cards']}
+          assert len(c)==7
+          assert b['corpus_commit']==a['corpus_commit']
+          rr=b['records']
+          assert len({r['id'] for r in rr})==6
+          assert len({r['source']['url'] for r in rr})==6
+          assert len({r['concept_id'] for r in rr})==5
+          for r in rr:
+              assert r['concept_id'] in c
+              assert r['source']['url'].startswith('https://www.cmro.gov.hk/files/hkcmms/vol'+str(r['source']['volume'])+'/pdf_e/')
+              if r['relation_to_historical_concept']=='exact_modern_name_only':
+                  assert r['chinese_name']==c[r['concept_id']]['raw_name']
+              else:
+                  assert r['chinese_name']=='南五味子' and r['concept_id']=='KE03-H-0042'
+          assert {x['concept_id'] for x in b['unresolved']}==set(c)-{x['concept_id'] for x in rr}
+          assert not any(x['concept_id']=='KE03-H-0047' for x in rr)
+          tests=[('default_reasoning',True),('clinical_use',True),('historical_identity','confirmed'),('accepted_taxon','unverified name'),('safety_status','safe')]
+          for key,val in tests:
+              x=copy.deepcopy(b); x['records'][0][key]=val
+              assert not v.is_valid(x),key
+          x=copy.deepcopy(b); del x['records'][0]['source']['printed_page']
+          assert not v.is_valid(x)
+          print('PASS: 6 modern source records, 5 candidate concepts, 2 unresolved, 6 negative schema tests')
+          PY
