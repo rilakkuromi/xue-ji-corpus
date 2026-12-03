@@ -130,7 +130,30 @@
     "cadal_evidence_manifest": "cadal_visual_manifest_b06.json",
     "cadal_case_span_count": 20,
     "cadal_figure_count": 13,
-    "offline_decoder": "locally executed from pinned extracted Debian packages, no network installation"
+    "offline_decoder": "locally executed from pinned extracted Debian packages, no network installation",
+    "next_acquisition": {
+      "selected": [
+        "CN05335-13",
+        "CN05335-14",
+        "CN05335-15",
+        "CN05335-16",
+        "CN05335-17",
+        "CN05335-18",
+        "CN05335-19",
+        "CN05335-20",
+        "WUL-ya09-00584-0009-01",
+        "WUL-ya09-00584-0009-02",
+        "WUL-ya09-00584-0009-03",
+        "WUL-ya09-00584-0009-04",
+        "WUL-ya09-00584-0009-05",
+        "WUL-ya09-00584-0009-06",
+        "WUL-ya09-00584-0009-07",
+        "WUL-ya09-00584-0009-08",
+        "WUL-ya09-00584-0009-09",
+        "WUL-ya09-00584-0009-10"
+      ],
+      "strategy": "two priority Waseda mirrors then CN13–20 then remaining Waseda; sequential 25-second spacing; stop on prolonged Retry-After; no new success claimed"
+    }
   },
   "publication_ci_remediation": {
     "run": 46921963410,
