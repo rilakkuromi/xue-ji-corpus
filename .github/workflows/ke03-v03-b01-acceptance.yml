@@ -1,0 +1,90 @@
+name: KE03 v03 batch01 acceptance
+on:
+  push:
+    branches: [research/ke03-acceptance-v03-b01]
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: e42a48fc502e0a863e9ec79c13228fa2a7c62b1a
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Re-run unchanged base validators
+        run: |
+          python -m pip install 'jsonschema==4.23.0'
+          python knowledge_engineering/ke03_materia_medica/validate_schema.py
+          node knowledge_engineering/ke03_materia_medica/verify.cjs
+          node knowledge_engineering/ke03_materia_medica/verify_v2.cjs
+      - uses: actions/checkout@v4
+        with:
+          ref: 15aac3f5be3d6bf8423bda5102d8d7c7797492c6
+          path: ke02-pinned
+          persist-credentials: false
+      - name: Validate batch candidate data and original spans
+        run: |
+          python - <<'PY'
+          import re,json
+          from pathlib import Path
+          from collections import Counter
+          p=Path('knowledge_engineering/ke03_materia_medica')
+          b=json.loads((p/'round3/candidate_batch01.json').read_text())
+          d=json.loads((p/'data.json').read_text())
+          s=Path(d['corpus_path']).read_text()
+          headings=list(re.finditer(r'^# 《([^》]+)》[^\n]*$',s,re.M))
+          assert len(headings)==8
+          records={}
+          for i,h in enumerate(headings):
+              sec=s[h.start():headings[i+1].start() if i+1<len(headings) else len(s)]
+              for m in re.finditer(r'^##### (\S+)\n\n```yaml\n([\s\S]*?)\n```\n\n([\s\S]*?)(?=\n#{3,5} |\Z)',sec,re.M):
+                  assert m[1] not in records
+                  records[m[1]]=m[3].rstrip()
+          assert len(records)==5361
+          assert b['base']=='a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f' and b['corpus_commit']==d['base']
+          assert b['policy']['clinical_use'] is False and b['policy']['default_reasoning'] is False
+          cards,forms,links=b['cards'],b['forms'],b['links']
+          assert (len(cards),len(forms),len(links))==(7,4,21)
+          ids={x['id'] for x in d['herb_concept']}
+          new={x['id'] for x in cards}; formids={x['id'] for x in forms}
+          assert len(new)==7 and len(formids)==4 and not ids&new
+          inv={x['raw_name']:x for x in d['inventory']}
+          refs={x['id'] for x in b['sources']}
+          byid={x['id']:x for x in cards+forms}
+          spans=0
+          for x in cards:
+              assert x['default_reasoning'] is False and x['clinical_use'] is False
+              assert x['taxon'] is None and x['part'] is None and x['modern_identity_relation']=='unconfirmed'
+              assert x['inventory_count']==inv[x['raw_name']]['count']
+              assert x['evidence']==inv[x['raw_name']]['examples']
+              assert set(x['historical_source_refs'])<=refs
+              if x['modern_catalogue']:
+                  assert x['modern_catalogue']['monograph_verified'] is False
+              for e in x['evidence']:
+                  assert records[e['source_id']][e['start']:e['end']]==e['quote']==x['raw_name']
+                  spans+=1
+          for x in forms:
+              assert x['target_candidate'] in ids|new and not x['resolved'] and not x['clinical_use'] and not x['default_reasoning']
+              assert set(x['historical_source_refs'])<=refs
+          cross=[json.loads(l) for l in Path('ke02-pinned/knowledge_engineering/ke02_formula_knowledge/round4b/ke03_span_candidates.jsonl').read_text().splitlines() if l.strip()]
+          unmatched={x['id']:x for x in cross if x['link_status']=='no_exact_span_match'}
+          assert len(cross)==94 and len(unmatched)==21
+          assert {x['ke02_id'] for x in links}==set(unmatched)
+          for x in links:
+              old=unmatched[x['ke02_id']]
+              e=old['evidence']
+              assert (x['source_id'],x['start'],x['end'],x['raw'])==(e['source_id'],e['start'],e['end'],old['raw'])
+              assert x['role']==old['role'] and x['group_id']==old['group_id']
+              assert records[x['source_id']][x['start']:x['end']]==x['raw']==byid[x['candidate_ref']]['raw_name']
+              assert x['resolved_drug_entity_id'] is None and x['default_retrieval'] is False
+              spans+=1
+          assert sum(x['role']=='removed_drug_mention' for x in links)==1
+          print('PASS',len(records),'source records;',spans,'span checks;',len(cards),'cards;',len(forms),'forms;',len(links),'crosswalk candidates')
+          PY
