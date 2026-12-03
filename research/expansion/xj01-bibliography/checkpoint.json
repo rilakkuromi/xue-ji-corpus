@@ -1,6 +1,6 @@
 {
-  "batch": "005",
-  "previous_commit": "7dc65c67e079a2cd7c8ec30e4c8730e0d2ca2d1d",
+  "batch": "006",
+  "previous_commit": "923bd2801cbc9529fdb04f151d1d8afa2de2fe89",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/xj01-bibliography",
   "completed": [
@@ -18,7 +18,8 @@
     "source asset registry and explicitly configured local research cache client committed; runner validation requested",
     "58 primary volume review slots and 5 alternate edition slots registered",
     "private Library three objects copied and all three raw bytes readback verified; 2 complete primary PDFs persisted",
-    "26 primary volume start/end pairs visually reviewed: BYCY20 20 and MYZZ 6; BYJL title and colophon partial"
+    "26 primary volume start/end pairs visually reviewed: BYCY20 20 and MYZZ 6; BYJL title and colophon partial",
+    "Batch006: recovered NCL-06248-0015 from full XJ02 handoff ZIP; original hash and 54 pages verified; private Library persisted and independently re-materialized with matching hash; body end p53 and opening p3 visually reviewed"
   ],
   "counts": {
     "works": 25,
@@ -27,7 +28,7 @@
     "historical_snapshots": 29,
     "scan_manifest_rows": 193,
     "source_pdfs_confirmed": 4,
-    "complete_priority_witnesses": 2,
+    "complete_priority_witnesses": 3,
     "new_cases": 0,
     "new_expert_reviews": 0,
     "source_pdfs_targeted": 4,
@@ -36,17 +37,17 @@
     "asset_registry_files": 8,
     "asset_byte_verified": 4,
     "primary_volume_review_slots": 58,
-    "primary_volume_pairs_visually_reviewed": 26,
+    "primary_volume_pairs_visually_reviewed": 27,
     "alternate_volume_review_slots": 5,
     "shared_persistent_cache_verified": false,
-    "private_library_objects": 3,
-    "private_library_full_priority_pdfs": 2,
+    "private_library_objects": 4,
+    "private_library_full_priority_pdfs": 3,
     "private_library_readback_verified": true
   },
   "pending": [
-    "obtain/persist NCL-06248-0001 and NCL-06248-0015 original PDFs; BYJL body end pending",
-    "obtain DXT seven-juan WKXF actual images and NLC 1538 five-juan four PDF bytes; prior workflow not observed to run",
-    "remaining 32 primary and 5 alternate volume boundary pairs",
+    "obtain/persist NCL-06248-0001 original PDF and verify 24 FRLF boundaries",
+    "obtain DXT seven-juan WKXF actual images and NLC 1538 five-juan four PDF bytes",
+    "remaining 31 primary and 5 alternate volume boundary pairs",
     "verify Work access to same-account Library or authorized mount separately",
     "institution rights remain research-only; no commercial/public permission"
   ],
@@ -64,6 +65,7 @@
     "Four PDF downloads were temporary runner files, removed at exit. Source integrity confirmed, permanent retention and volume completeness not confirmed.",
     "Local cache client does not by itself provision cross-agent shared storage. No permanent PDF upload; CI files temporary. User declined Work handoff; no authorized durable shared byte store is currently established.",
     "Batch005 supersedes no durable storage statement: private account Library exists and readback verified; universal mounted cache still unverified.",
-    "Visual boundary checks are model review, not expert/full collation. No new workflow run observed for batch004 head."
+    "Visual boundary checks are model review, not expert/full collation. No new workflow run observed for batch004 head.",
+    "Batch006 supersedes BYJL partial status; no fresh corpus CI or new external image downloads. Other three private objects not rehashed this batch. Rendering hash is derivative."
   ]
 }
