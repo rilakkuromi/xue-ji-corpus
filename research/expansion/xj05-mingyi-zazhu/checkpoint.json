@@ -5,7 +5,7 @@
   "source_commit": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
   "source_blob_sha": "9f28d5690cd69452a7d41abe90f213d6fe0fe42f",
   "volume_inventory": "6/6 header inspection",
-  "volume_text_read": "1/6",
+  "volume_text_read": "2/6 (volumes 20–21 electronic coverage; no claim of full visual review)",
   "v01_half_leaves": 118,
   "source_lines": 944,
   "source_codepoints": 19077,
@@ -21,7 +21,7 @@
   "scan_verified": 0,
   "expert_verified": 0,
   "validation": "JS exact span and coverage checks passed both pre-commit and remote read-back, original source blob identical; full existing Python suite not executed; core unchanged",
-  "next": "核专项CI；补卷20、卷21 S3/S4整案书影；从622行痰飲继续；同刊补叶与乔山堂本追查。",
+  "next": "先取P0逐页图，补整案图读；对读S5优先线索及MYZ-005；卷22电子原文续做；新专项Python待CI。",
   "cross_book_screen": {
     "core_cases": 1532,
     "candidates": 52,
@@ -31,7 +31,7 @@
     "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
     "status": "machine_screen_complete; selected leads model text compared; no confirmed merges"
   },
-  "latest_batch": "tianyige-independent-review-and-17-pair-text-comparison",
+  "latest_batch": "v02-s05-s06-complete-and-scan-delivery-queue",
   "reviewed_commit": "714861620bba8928fa3d1698023c2b3091250812",
   "independent_audit": {
     "file": "v01_independent_audit.json",
@@ -41,7 +41,7 @@
     "scan_verified": 0,
     "expert_verified": 0
   },
-  "previous_head": "d36b3e344a22e100c442cb03fcc1d4285a225af6",
+  "previous_head": "6dc729cc1e540d23d752db83237af38554f7beae",
   "v02": {
     "section": "泄㵼",
     "section_index": 1,
@@ -79,8 +79,8 @@
     "next_source_line": 290,
     "validation": "Independent remote read-back: 133 rows, 9 candidates and 44 layer spans, 2655 codepoints; errors 0. Python pending."
   },
-  "cumulative_candidates": 86,
-  "v02_sections_completed": 4,
+  "cumulative_candidates": 99,
+  "v02_sections_completed": 6,
   "v02_cross_book_screen": {
     "file": "v02_cross_book_screen_s01_s02.json",
     "candidates": 14,
@@ -95,8 +95,8 @@
     "scan_image_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
     "full": 18,
     "partial": 3,
-    "pending": 65,
-    "total": 86,
+    "pending": 78,
+    "total": 99,
     "expert_verified": 0,
     "overlay": "scan_review_status.jsonl",
     "evidence": "scan_collation_batch01.jsonl",
@@ -142,15 +142,13 @@
     "suspected_replacement_leaf": true
   },
   "latest_confirmed_ci": {
-    "research_sha": "339e6f0b3a6621442dd5ef016dff740962131027",
-    "main_run": 47073294936,
+    "research_sha": "6dc729cc1e540d23d752db83237af38554f7beae",
+    "main_run": 47296308237,
     "main_conclusion": "success",
-    "validation_sha": "64eb9fdd089a7705cf35d5a9397c0fe95d269792",
-    "specialist_run": 47073473793,
+    "validation_sha": "ce684cd4e328c667636e08aa11eb094b1622384d",
+    "specialist_run": 47296389090,
     "specialist_conclusion": "success",
-    "core_on_validation_run": 47073473751,
-    "core_on_validation_conclusion": "success",
-    "scope": "72 candidates and previous CADAL/NCL/NAJ actual image bytes; Shanghai PNGs independently verified separately in this batch; no claim of expert review"
+    "scope": "86 candidates, Tianyige 7 and Shanghai 10 actual derived image bytes, prior scans, 17 cross-book pairs"
   },
   "v02_s04": {
     "section": "咳𠻳",
@@ -186,12 +184,67 @@
     "independent_image_review": true,
     "file": "tianyige_witness_intake.jsonl",
     "images_viewed": 7,
-    "sha256_independently_recomputed": false,
-    "review_file": "tianyige_witness_review.jsonl"
+    "sha256_independently_recomputed": true,
+    "review_file": "tianyige_witness_review.jsonl",
+    "sha256_ci_run": 47296389090
   },
   "latest_confirmed_core_ci": {
     "research_sha": "6be5c845cccf1e8ad148b3614153ef0ad44dfaaf",
     "run": 47291662053,
     "conclusion": "success"
+  },
+  "v02_s05": {
+    "section": "痰飲",
+    "section_index": 5,
+    "source_lines_covered": [
+      622,
+      823
+    ],
+    "physical_text_rows": 180,
+    "codepoints": 3600,
+    "layer_segments": 46,
+    "candidates": 13,
+    "scan_verified": 0,
+    "expert_verified": 0,
+    "next_source_line": 824
+  },
+  "v02_s06": {
+    "section": "擬治嶺南諸病",
+    "section_index": 6,
+    "source_lines_covered": [
+      824,
+      942
+    ],
+    "physical_text_rows": 106,
+    "codepoints": 2093,
+    "layer_segments": 22,
+    "candidates": 0,
+    "scan_verified": 0,
+    "expert_verified": 0,
+    "next": "卷22/明医杂著卷三",
+    "note": "MYZ-005 suspicious sequence, collective warning not individualized"
+  },
+  "v02_s05_cross_book_screen": {
+    "file": "v02_cross_book_screen_s05.json",
+    "candidates": 13,
+    "core": 1532,
+    "pairs": 19916,
+    "priority": 3,
+    "status": "machine_screen_only"
+  },
+  "scan_delivery_queue": {
+    "scan_commit": "4575af012c912d09fb3dcea12d44f64e5814d0c6",
+    "baseline_roster_parent": "6dc729cc1e540d23d752db83237af38554f7beae",
+    "roster_count": 99,
+    "pending_or_partial_candidates": 81,
+    "unique_pages": 87,
+    "priority_counts": {
+      "P0": 25,
+      "P1": 18,
+      "P2": 44
+    },
+    "delivery_request": "Reuse exact local render path and registered SHA-256; deliver individual PNG/JPEG files addressable by GitHub fetch_file, not ZIP-only. For JPEG derivative record original PNG SHA, derivative SHA, dimensions and mapping. No new scan download required. P0 first. Additional issue MYZ-005 needs v21 51b–52b plus context; not included in case queue unless covered.",
+    "status": "requested_in_main_research_not_yet_delivered",
+    "file": "scan_delivery_queue_v01_v02.jsonl"
   }
 }

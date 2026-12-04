@@ -1,0 +1,556 @@
+{
+  "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "candidate_count": 13,
+  "core_cases": 1532,
+  "pairs": 19916,
+  "method": "Same as S3/S4: normalized distinct character trigrams over first core case paragraph; threshold coverage>=.35 and shared>=12; machine only. Explicit cross references included in frozen original, not confirmed matches.",
+  "results": [
+    {
+      "candidate_id": "XJ05-MYZ-V02-C035",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P054-1",
+          "person_quote": "家母",
+          "coverage": 0.3171,
+          "jaccard": 0.1026,
+          "shared": 39
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P138-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0569,
+          "jaccard": 0.0395,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P158-1",
+          "person_quote": "一男子",
+          "coverage": 0.0407,
+          "jaccard": 0.0296,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P008-1",
+          "person_quote": "昆庠吳輔之父",
+          "coverage": 0.0407,
+          "jaccard": 0.0292,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P072-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0325,
+          "jaccard": 0.0234,
+          "shared": 4
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C036",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P114-1",
+          "person_quote": "大參李北泉",
+          "coverage": 0.6,
+          "jaccard": 0.3717,
+          "shared": 42
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P065",
+          "person_quote": "",
+          "coverage": 0.1,
+          "jaccard": 0.0417,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P086",
+          "person_quote": "",
+          "coverage": 0.0857,
+          "jaccard": 0.0343,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P039",
+          "person_quote": "",
+          "coverage": 0.0857,
+          "jaccard": 0.0284,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P026-1",
+          "person_quote": "通府張敬之",
+          "coverage": 0.0857,
+          "jaccard": 0.0231,
+          "shared": 6
+        }
+      ],
+      "priority": "priority_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C037",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P080-1",
+          "person_quote": "一產婦",
+          "coverage": 0.2453,
+          "jaccard": 0.1625,
+          "shared": 13
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P071-1",
+          "person_quote": "一儒者",
+          "coverage": 0.2453,
+          "jaccard": 0.0977,
+          "shared": 13
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P020",
+          "person_quote": "",
+          "coverage": 0.2075,
+          "jaccard": 0.1325,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P163-1",
+          "person_quote": "一上舍",
+          "coverage": 0.1887,
+          "jaccard": 0.0962,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P125-1",
+          "person_quote": "一男子",
+          "coverage": 0.1887,
+          "jaccard": 0.0847,
+          "shared": 10
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C038",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P153-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1321,
+          "jaccard": 0.0619,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P091-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1321,
+          "jaccard": 0.029,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P058-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1132,
+          "jaccard": 0.0556,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P107-1",
+          "person_quote": "一男子",
+          "coverage": 0.1132,
+          "jaccard": 0.0438,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P019-1",
+          "person_quote": "一膏粱之客",
+          "coverage": 0.1132,
+          "jaccard": 0.033,
+          "shared": 6
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C039",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P016-1",
+          "person_quote": "一婦人",
+          "coverage": 0.6567,
+          "jaccard": 0.5,
+          "shared": 44
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P160-1",
+          "person_quote": "一婦人",
+          "coverage": 0.4925,
+          "jaccard": 0.3333,
+          "shared": 33
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P058-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1791,
+          "jaccard": 0.1034,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P042-1",
+          "person_quote": "唐儀部",
+          "coverage": 0.1493,
+          "jaccard": 0.0893,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P038-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1194,
+          "jaccard": 0.062,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C040",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P019-1",
+          "person_quote": "一男子",
+          "coverage": 0.1359,
+          "jaccard": 0.0571,
+          "shared": 14
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P062-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1262,
+          "jaccard": 0.0774,
+          "shared": 13
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P016-1",
+          "person_quote": "州同劉禹功",
+          "coverage": 0.1262,
+          "jaccard": 0.0432,
+          "shared": 13
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P017-1",
+          "person_quote": "一富商",
+          "coverage": 0.0971,
+          "jaccard": 0.0562,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P103-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0971,
+          "jaccard": 0.0513,
+          "shared": 10
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C041",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P082-1",
+          "person_quote": "進士劉華甫",
+          "coverage": 0.2258,
+          "jaccard": 0.0946,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P160-1",
+          "person_quote": "一婦人",
+          "coverage": 0.2258,
+          "jaccard": 0.0787,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P074-1",
+          "person_quote": "一產婦",
+          "coverage": 0.1935,
+          "jaccard": 0.0536,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P095-1",
+          "person_quote": "一上舍",
+          "coverage": 0.129,
+          "jaccard": 0.0571,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P088-1",
+          "person_quote": "一男子",
+          "coverage": 0.129,
+          "jaccard": 0.05,
+          "shared": 4
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C042",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P013-1",
+          "person_quote": "一婦人",
+          "coverage": 0.25,
+          "jaccard": 0.082,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P047-1",
+          "person_quote": "一婦人",
+          "coverage": 0.25,
+          "jaccard": 0.0676,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P041-1",
+          "person_quote": "一婦人",
+          "coverage": 0.25,
+          "jaccard": 0.0549,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P040-1",
+          "person_quote": "一婦人",
+          "coverage": 0.25,
+          "jaccard": 0.0521,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P046-1",
+          "person_quote": "一婦人",
+          "coverage": 0.25,
+          "jaccard": 0.0505,
+          "shared": 5
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C043",
+      "top5": [
+        {
+          "core_case_id": "XJ-KCLY-C-H2-P010-1",
+          "person_quote": "一男子",
+          "coverage": 0.1724,
+          "jaccard": 0.0595,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H2-P014-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1379,
+          "jaccard": 0.069,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P152-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1379,
+          "jaccard": 0.0625,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P040-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1379,
+          "jaccard": 0.0258,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H3-P023-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1034,
+          "jaccard": 0.0517,
+          "shared": 3
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C044",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P010-1",
+          "person_quote": "儒者楊澤之",
+          "coverage": 0.9155,
+          "jaccard": 0.8442,
+          "shared": 65
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P029-1",
+          "person_quote": "儒者楊澤之",
+          "coverage": 0.4648,
+          "jaccard": 0.292,
+          "shared": 33
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P082-1",
+          "person_quote": "儒者章立之",
+          "coverage": 0.1127,
+          "jaccard": 0.0645,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P049-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1127,
+          "jaccard": 0.062,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P069-1",
+          "person_quote": "吳江晚生沈察",
+          "coverage": 0.1127,
+          "jaccard": 0.0273,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C045",
+      "top5": [
+        {
+          "core_case_id": "XJ-KCLY-C-H2-P010-1",
+          "person_quote": "一男子",
+          "coverage": 0.0645,
+          "jaccard": 0.0408,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H5-P011-1",
+          "person_quote": "秋官葉",
+          "coverage": 0.0645,
+          "jaccard": 0.033,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P149-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0645,
+          "jaccard": 0.0324,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P029-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0645,
+          "jaccard": 0.0228,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P037",
+          "person_quote": "",
+          "coverage": 0.0645,
+          "jaccard": 0.0147,
+          "shared": 6
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C046",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P013-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1311,
+          "jaccard": 0.0816,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P014-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1311,
+          "jaccard": 0.0672,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P140-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1148,
+          "jaccard": 0.0473,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H2-P013-1",
+          "person_quote": "一婦人",
+          "coverage": 0.082,
+          "jaccard": 0.0588,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V1-P048-1",
+          "person_quote": "一婦人",
+          "coverage": 0.082,
+          "jaccard": 0.05,
+          "shared": 5
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C047",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P013-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0847,
+          "jaccard": 0.0649,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P037",
+          "person_quote": "",
+          "coverage": 0.0847,
+          "jaccard": 0.0233,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P030",
+          "person_quote": "",
+          "coverage": 0.0763,
+          "jaccard": 0.0169,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P041-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0678,
+          "jaccard": 0.043,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P090-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0678,
+          "jaccard": 0.0364,
+          "shared": 8
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    }
+  ]
+}

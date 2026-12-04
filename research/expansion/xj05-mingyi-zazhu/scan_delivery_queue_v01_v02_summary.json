@@ -1,0 +1,14 @@
+{
+  "scan_commit": "4575af012c912d09fb3dcea12d44f64e5814d0c6",
+  "baseline_roster_parent": "6dc729cc1e540d23d752db83237af38554f7beae",
+  "roster_count": 99,
+  "pending_or_partial_candidates": 81,
+  "unique_pages": 87,
+  "priority_counts": {
+    "P0": 25,
+    "P1": 18,
+    "P2": 44
+  },
+  "delivery_request": "Reuse exact local render path and registered SHA-256; deliver individual PNG/JPEG files addressable by GitHub fetch_file, not ZIP-only. For JPEG derivative record original PNG SHA, derivative SHA, dimensions and mapping. No new scan download required. P0 first. Additional issue MYZ-005 needs v21 51b–52b plus context; not included in case queue unless covered.",
+  "status": "requested_in_main_research_not_yet_delivered"
+}
