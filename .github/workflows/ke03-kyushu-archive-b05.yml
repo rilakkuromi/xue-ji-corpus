@@ -1,0 +1,96 @@
+name: KE03 Kyushu original image archival B05
+on:
+  push:
+    branches: [research/ke03-kyushu-archive-b05]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/ke03-source-assets-kyushu
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: ke03-witness-recovery-b02
+          run-id: 47294145771
+          github-token: ${{ github.token }}
+          path: /tmp/ke03-b02
+      - uses: actions/download-artifact@v4
+        with:
+          name: ke03-source-witnesses-b04
+          run-id: 47295230636
+          github-token: ${{ github.token }}
+          path: /tmp/ke03-b04
+      - name: Reuse original bytes, retrieve next limited batch, and preserve attribution
+        run: |
+          python -m pip install 'Pillow==11.3.0'
+          python - <<'PY'
+          import hashlib,json,urllib.request,time,io
+          from pathlib import Path
+          from PIL import Image,ImageOps,ImageDraw
+          root=Path('research/ke03_source_assets/KYU4491619')
+          root.mkdir(parents=True,exist_ok=True)
+          p2=Path('/tmp/ke03-b02');p4=Path('/tmp/ke03-b04')
+          def unique(root,name):
+              a=list(root.rglob(name));assert len(a)==1,(name,a);return a[0]
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          raw=unique(p2,'manifest.json').read_bytes()
+          assert sha(raw)=='a71a553eac197fdd55fb47624a9ac292108284182505113d0278afdc6de85115'
+          (root/'manifest.json').write_bytes(raw)
+          j=json.loads(raw);cs=j.get('items') or j['sequences'][0]['canvases'];assert len(cs)==70
+          evidence=json.loads(Path('knowledge_engineering/ke03_materia_medica/unified/historical_visual_evidence_b04.json').read_text())
+          register=json.loads(Path('knowledge_engineering/ke03_materia_medica/unified/source_acquisition.json').read_text())
+          ky=next(x for x in register['historical_witnesses'] if x['id']=='KE03-W-KYU4491619')
+          prev={r['page_1based']:r['sha256'] for r in ky['remote_retrieval']['samples']}
+          prev.update({r['page']:r['sha256'] for r in evidence['retrieval_report']['kyushu']})
+          rows=[]
+          ua='KE03 scholarly archive, limited sequential public domain source retrieval; https://github.com/rilakkuromi/xue-ji-corpus'
+          for n in list(range(1,36))+[70]:
+              c=cs[n-1];res=c['items'][0]['items'][0]['body'] if 'items' in c else c['images'][0]['resource'];url=res.get('id') or res.get('@id')
+              if n in (1,2,3,70): b=unique(p2,f'page-{n:03d}.jpg').read_bytes()
+              elif n<=16:b=unique(p4,f'kyushu-page-{n:03d}.jpg').read_bytes()
+              else:
+                  req=urllib.request.Request(url,headers={'User-Agent':ua})
+                  with urllib.request.urlopen(req,timeout=35) as r:b=r.read(16000001)
+                  assert len(b)<=16000000
+                  time.sleep(0.7)
+              digest=sha(b)
+              if n in prev:assert digest==prev[n],n
+              im=Image.open(io.BytesIO(b));im.verify();assert im.format=='JPEG'
+              f=f'page-{n:03d}.jpg';(root/f).write_bytes(b)
+              rows.append({'page_1based':n,'file':f,'canvas':c.get('id') or c.get('@id'),'source_url':url,'sha256':digest,'bytes':len(b),'size':[im.width,im.height],'reused_verified_artifact':n in prev})
+          obj={'witness_id':'KE03-W-KYU4491619','title':'本草綱目 第34卷','holder':'九州大学附属図書館所蔵','catalogue':'https://catalog.lib.kyushu-u.ac.jp/ja/recordID/4491619/','manifest_url':'https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/4491619.json','manifest_sha256':sha(raw),'rights':'Public Domain per item catalogue; source attribution required','reuse_terms':'https://www.lib.kyushu-u.ac.jp/ja/reuse','images_modified':False,'pages_total':70,'pages_archived':len(rows),'images':rows,'visual_body_verified':False}
+          (root/'index.json').write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
+          (root/'SOURCE.md').write_text('# 本草綱目 第34卷\n\n九州大学附属図書館所蔵。Unmodified original JPEGs. Public Domain per catalogue. See index.json for individual source URLs and SHA-256.\n')
+          # Contact sheets for locating target text; no image recognition asserted.
+          sheetdir=Path('/tmp/ke03-review');sheetdir.mkdir(exist_ok=True)
+          for a in range(17,36,4):
+              pages=list(range(a,min(a+4,36)));sheet=Image.new('RGB',(1800,650*len(pages)),'white')
+              draw=ImageDraw.Draw(sheet)
+              for i,n in enumerate(pages):
+                  with Image.open(root/f'page-{n:03d}.jpg') as im:
+                      thumb=ImageOps.contain(im,(1800,620))
+                      sheet.paste(thumb,((1800-thumb.width)//2,i*650+25));draw.text((15,i*650+5),str(n),fill='black')
+              sheet.save(sheetdir/f'pages-{pages[0]:03d}-{pages[-1]:03d}.jpg',quality=90)
+          (sheetdir/'index.json').write_text(json.dumps(obj,ensure_ascii=False,indent=2))
+          print('ARCHIVE_REPORT_BEGIN');print(json.dumps(obj,ensure_ascii=False));print('ARCHIVE_REPORT_END')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/ke03_source_assets/KYU4491619
+          git commit -m 'Archive original Kyushu public-domain witness pages 1–35 and 70 with attribution'
+          git push origin HEAD:research/ke03-source-assets-kyushu
+          git rev-parse HEAD
+          git ls-remote origin refs/heads/research/ke03-source-assets-kyushu
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ke03-kyushu-b05-review
+          path: /tmp/ke03-review/
+          retention-days: 30
