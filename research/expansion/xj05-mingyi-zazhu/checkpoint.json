@@ -21,7 +21,7 @@
   "scan_verified": 0,
   "expert_verified": 0,
   "validation": "JS exact span and coverage checks passed both pre-commit and remote read-back, original source blob identical; full existing Python suite not executed; core unchanged",
-  "next": "补痢疾和瘧疾专项Python；四项异文独立图读；卷20剩余48案及卷21瘧疾6案图读；卷21第422行咳𠻳继续；S3跨书筛查未做。",
+  "next": "卷20剩余48案（含3局部）及卷21瘧疾6案书影；瘧疾跨书筛查；卷21第422行咳𠻳；MYZ-001疑补叶同刊他本、MYZ-002段序源流及故宫乔山堂本。既有NCL/NAJ异文记录仍需独立逐图核读。",
   "cross_book_screen": {
     "core_cases": 1532,
     "candidates": 52,
@@ -31,7 +31,7 @@
     "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
     "status": "machine_screen_complete; selected leads model text compared; no confirmed merges"
   },
-  "latest_batch": "v02-s03-and-parallel-evidence-intake",
+  "latest_batch": "shanghai-1551-independent-witness-review",
   "reviewed_commit": "714861620bba8928fa3d1698023c2b3091250812",
   "independent_audit": {
     "file": "v01_independent_audit.json",
@@ -41,7 +41,7 @@
     "scan_verified": 0,
     "expert_verified": 0
   },
-  "previous_head": "a1e4eb0d8880dd0d7ef54ff2cac0821c87d9a467",
+  "previous_head": "339e6f0b3a6621442dd5ef016dff740962131027",
   "v02": {
     "section": "泄㵼",
     "section_index": 1,
@@ -129,5 +129,27 @@
     "issues": 4,
     "status": "source records read back; independent visual review pending",
     "file": "parallel_witness_issue_overlay.jsonl"
+  },
+  "shanghai_witness_review": {
+    "scan_commit": "c7377fe01db25ed59848fd88b25e88eb4fad44c6",
+    "witness_id": "SHA-GJ2300660",
+    "issue_count": 4,
+    "independent_images": 10,
+    "image_hash_matches": 10,
+    "original_pdf_independently_hashed": false,
+    "issues_file": "shanghai_witness_review.jsonl",
+    "receipt_file": "shanghai_witness_integrity.json",
+    "suspected_replacement_leaf": true
+  },
+  "latest_confirmed_ci": {
+    "research_sha": "339e6f0b3a6621442dd5ef016dff740962131027",
+    "main_run": 47073294936,
+    "main_conclusion": "success",
+    "validation_sha": "64eb9fdd089a7705cf35d5a9397c0fe95d269792",
+    "specialist_run": 47073473793,
+    "specialist_conclusion": "success",
+    "core_on_validation_run": 47073473751,
+    "core_on_validation_conclusion": "success",
+    "scope": "72 candidates and previous CADAL/NCL/NAJ actual image bytes; Shanghai PNGs independently verified separately in this batch; no claim of expert review"
   }
 }

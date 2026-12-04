@@ -1,0 +1,128 @@
+{
+  "scan_commit": "c7377fe01db25ed59848fd88b25e88eb4fad44c6",
+  "main_parent": "339e6f0b3a6621442dd5ef016dff740962131027",
+  "source_path": "research/expansion/xj05-scan-witnesses/parallel/shanghai-gj2300660/source.json",
+  "method": "Each fixed-commit PNG independently retrieved via base64, decoded to actual bytes, and SHA-256 recalculated using JS implementation tested against SHA-256('abc'); all ten matched source register. All ten images rendered and visually inspected. Original PDF not independently retrieved by main research in this batch.",
+  "sha256_test_vector": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+  "images": [
+    {
+      "path": "research/expansion/xj05-scan-witnesses/parallel/shanghai-gj2300660/pages/p005.png",
+      "pdf_page": 5,
+      "bytes": 82079,
+      "git_blob": "661df6b8f74e3307aad2f3f322591826aa1b9e16",
+      "expected_sha256": "c737b896a18d41409408875ad1923db09d54e5674469adcfd8da14f23f0f3148",
+      "recomputed_sha256": "c737b896a18d41409408875ad1923db09d54e5674469adcfd8da14f23f0f3148",
+      "match": true,
+      "visually_inspected": true
+    },
+    {
+      "path": "research/expansion/xj05-scan-witnesses/parallel/shanghai-gj2300660/pages/p006.png",
+      "pdf_page": 6,
+      "bytes": 39450,
+      "git_blob": "b770f2c90b48a9ed9190ab1e2d5c49604df5dd49",
+      "expected_sha256": "fb220eba49b43d504e18122910ee3d11da9bce2b9084846f86b05d68574d4b6a",
+      "recomputed_sha256": "fb220eba49b43d504e18122910ee3d11da9bce2b9084846f86b05d68574d4b6a",
+      "match": true,
+      "visually_inspected": true
+    },
+    {
+      "path": "research/expansion/xj05-scan-witnesses/parallel/shanghai-gj2300660/pages/p009.png",
+      "pdf_page": 9,
+      "bytes": 66076,
+      "git_blob": "50ee33eda553eb69ffd204da3650ba4adf15e64d",
+      "expected_sha256": "2a3c4f67051db748b40a2ef6ed3ab686f2f2255287c6a1726b69dc58a8cecc30",
+      "recomputed_sha256": "2a3c4f67051db748b40a2ef6ed3ab686f2f2255287c6a1726b69dc58a8cecc30",
+      "match": true,
+      "visually_inspected": true
+    },
+    {
+      "path": "research/expansion/xj05-scan-witnesses/parallel/shanghai-gj2300660/pages/p013.png",
+      "pdf_page": 13,
+      "bytes": 78484,
+      "git_blob": "eff74942561638f4b4fed323937a4ab24dbd997f",
+      "expected_sha256": "0573c82d1f76a4b990e327eb25b2dc2f47739b854ef3887256e55f179254b2b2",
+      "recomputed_sha256": "0573c82d1f76a4b990e327eb25b2dc2f47739b854ef3887256e55f179254b2b2",
+      "match": true,
+      "visually_inspected": true
+    },
+    {
+      "path": "research/expansion/xj05-scan-witnesses/parallel/shanghai-gj2300660/pages/p014.png",
+      "pdf_page": 14,
+      "bytes": 87619,
+      "git_blob": "f2c593b3bfd596b6dbd7425d1a6f607b073d973b",
+      "expected_sha256": "24b2abf0110fd763565f986732ef09a9d0168aecc13d4031b60f1897a4ec131e",
+      "recomputed_sha256": "24b2abf0110fd763565f986732ef09a9d0168aecc13d4031b60f1897a4ec131e",
+      "match": true,
+      "visually_inspected": true
+    },
+    {
+      "path": "research/expansion/xj05-scan-witnesses/parallel/shanghai-gj2300660/pages/p022.png",
+      "pdf_page": 22,
+      "bytes": 88780,
+      "git_blob": "cc48f9ad7262b744af1192ad83fc8655dfbb9d09",
+      "expected_sha256": "e4a1048342c8327d62b3d0631225cdd1f70b272a9aeaf16546163158e978d1e8",
+      "recomputed_sha256": "e4a1048342c8327d62b3d0631225cdd1f70b272a9aeaf16546163158e978d1e8",
+      "match": true,
+      "visually_inspected": true
+    },
+    {
+      "path": "research/expansion/xj05-scan-witnesses/parallel/shanghai-gj2300660/pages/p055.png",
+      "pdf_page": 55,
+      "bytes": 82290,
+      "git_blob": "9a9053b47c0696f096fb347d334a30258244366f",
+      "expected_sha256": "186e1cf72904695fe3b675621d95ec148985e0b25b17daed3f5ae0e5f320bbe7",
+      "recomputed_sha256": "186e1cf72904695fe3b675621d95ec148985e0b25b17daed3f5ae0e5f320bbe7",
+      "match": true,
+      "visually_inspected": true
+    },
+    {
+      "path": "research/expansion/xj05-scan-witnesses/parallel/shanghai-gj2300660/pages/p056.png",
+      "pdf_page": 56,
+      "bytes": 82525,
+      "git_blob": "886eef19fc4b6de543a1c036ba4ad96cd47f843c",
+      "expected_sha256": "3bee7412475f2213452f3f9d54d981826482919bce901984e3406893f7347499",
+      "recomputed_sha256": "3bee7412475f2213452f3f9d54d981826482919bce901984e3406893f7347499",
+      "match": true,
+      "visually_inspected": true
+    },
+    {
+      "path": "research/expansion/xj05-scan-witnesses/parallel/shanghai-gj2300660/pages/p057.png",
+      "pdf_page": 57,
+      "bytes": 82009,
+      "git_blob": "7a4c63632dd3b7c8318294eae574d37bcf242dcf",
+      "expected_sha256": "cd62b5797ae87696969e0cf2f36e5f523c0d7d34f9843715a82b48fa73061552",
+      "recomputed_sha256": "cd62b5797ae87696969e0cf2f36e5f523c0d7d34f9843715a82b48fa73061552",
+      "match": true,
+      "visually_inspected": true
+    },
+    {
+      "path": "research/expansion/xj05-scan-witnesses/parallel/shanghai-gj2300660/pages/p058.png",
+      "pdf_page": 58,
+      "bytes": 74185,
+      "git_blob": "a777aef6c44d51217a773a7327c10adbece7e1a6",
+      "expected_sha256": "6c48513131a45868ba5bc160a8b433b3966ce22c000c87a04210ad2f9305c4c7",
+      "recomputed_sha256": "6c48513131a45868ba5bc160a8b433b3966ce22c000c87a04210ad2f9305c4c7",
+      "match": true,
+      "visually_inspected": true
+    }
+  ],
+  "pdf_integrity": "Reported by XJ-05-SCAN, not independently recomputed by main research",
+  "edition_visual_evidence": [
+    {
+      "page": 5,
+      "side": "left",
+      "reading": "吳邑宋尹陽山梓之；大明嘉靖辛亥冬仲吉日"
+    },
+    {
+      "page": 6,
+      "side": "right",
+      "reading": "太醫院院使後學薛己謹序"
+    },
+    {
+      "page": 9,
+      "side": "left",
+      "reading": "明醫雜著卷之一；吳郡後學薛己註"
+    }
+  ],
+  "edition_limit": "GJ2300660 是數字文件號；實體索書號與疑補葉來源未確認。重印、補葉與個別字形須獨立判斷。"
+}
