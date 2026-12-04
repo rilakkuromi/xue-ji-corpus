@@ -1,0 +1,76 @@
+{
+  "witness_id": "SHA-GJ2300660",
+  "title": "明醫雜著六卷",
+  "source_institution": "上海圖書館",
+  "source_file_identifier": "GJ2300660",
+  "shelfmark": null,
+  "edition": "明嘉靖三十年（1551）宋陽山刻本",
+  "edition_basis": [
+    "Commons 登記明嘉靖三十年刻本，來源上海圖書館及 GJ2300660",
+    "PDF 第5頁左半薛己序可見「吳邑宋尹陽山梓之」「大明嘉靖辛亥冬仲吉日」，署名接第6頁右半",
+    "善本書目二級著錄列上海圖書館藏宋陽山刻本"
+  ],
+  "edition_limit": "GJ2300660 是數字文件號；實體索書號與疑補葉來源未確認。重印、補葉與個別字形須獨立判斷。",
+  "commons_file_page": "https://commons.wikimedia.org/wiki/File:Shanghai_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97%E5%85%AD%E5%8D%B7.pdf",
+  "original_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Shanghai_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97%E5%85%AD%E5%8D%B7.pdf",
+  "original_pdf_bytes": 29472893,
+  "original_pdf_sha256": "2a20d1fbd6c4044dfaf9078b00a74cf06c54946c8dca61128ebf3b23fca6fbb3",
+  "original_pdf_sha1": "aa6431d25d799ce053fc516e0442845cd4f79626",
+  "pdf_pages": 304,
+  "physical_page_index_base": 1,
+  "local_render_check": "Ghostscript nullpage 全卷解碼退出碼 0。方位和欄號由實圖核讀，半頁內欄由右向左。",
+  "rights": "Commons 標註 PD-scan (PD-old) 及 Public Domain Mark。圖像保留原版面，局部掃描缺損照錄。",
+  "derivative_render": "Ghostscript pnggray 115 dpi, full PDF page",
+  "priority_pages": [
+    {
+      "pdf_page": 5,
+      "path": "pages/p005.png",
+      "sha256": "c737b896a18d41409408875ad1923db09d54e5674469adcfd8da14f23f0f3148"
+    },
+    {
+      "pdf_page": 6,
+      "path": "pages/p006.png",
+      "sha256": "fb220eba49b43d504e18122910ee3d11da9bce2b9084846f86b05d68574d4b6a"
+    },
+    {
+      "pdf_page": 9,
+      "path": "pages/p009.png",
+      "sha256": "2a3c4f67051db748b40a2ef6ed3ab686f2f2255287c6a1726b69dc58a8cecc30"
+    },
+    {
+      "pdf_page": 13,
+      "path": "pages/p013.png",
+      "sha256": "0573c82d1f76a4b990e327eb25b2dc2f47739b854ef3887256e55f179254b2b2"
+    },
+    {
+      "pdf_page": 14,
+      "path": "pages/p014.png",
+      "sha256": "24b2abf0110fd763565f986732ef09a9d0168aecc13d4031b60f1897a4ec131e"
+    },
+    {
+      "pdf_page": 22,
+      "path": "pages/p022.png",
+      "sha256": "e4a1048342c8327d62b3d0631225cdd1f70b272a9aeaf16546163158e978d1e8"
+    },
+    {
+      "pdf_page": 55,
+      "path": "pages/p055.png",
+      "sha256": "186e1cf72904695fe3b675621d95ec148985e0b25b17daed3f5ae0e5f320bbe7"
+    },
+    {
+      "pdf_page": 56,
+      "path": "pages/p056.png",
+      "sha256": "3bee7412475f2213452f3f9d54d981826482919bce901984e3406893f7347499"
+    },
+    {
+      "pdf_page": 57,
+      "path": "pages/p057.png",
+      "sha256": "cd62b5797ae87696969e0cf2f36e5f523c0d7d34f9843715a82b48fa73061552"
+    },
+    {
+      "pdf_page": 58,
+      "path": "pages/p058.png",
+      "sha256": "6c48513131a45868ba5bc160a8b433b3966ce22c000c87a04210ad2f9305c4c7"
+    }
+  ]
+}
