@@ -1,0 +1,34 @@
+{
+  "source": "Kanseki Repository KR3e0070 WYG",
+  "commit": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+  "blob": "d10846444100f877cd4b18c564eab7adb29aa917",
+  "section": "續醫論",
+  "batch": "02",
+  "lines": [
+    207,
+    397
+  ],
+  "next_source_line": 398,
+  "leaves": "12a–22b",
+  "physical_text_rows": 170,
+  "codepoints": 3480,
+  "layer_segments": 46,
+  "candidates": 23,
+  "attribution_counts": {
+    "other_or_uncertain_treater": 9,
+    "xue_ji_explicit": 7,
+    "xue_ji_context": 7
+  },
+  "coordinate_scope": "section_v03_s01_batch02",
+  "rights": "See source_register.json and prior batch; frozen transcription retained",
+  "layer_boundary_note": "Indentation proxy only. Xu Yongcheng quote boundary unresolved. General one/two people at lines 274–276 lacks individual boundaries, not counted.",
+  "status": "electronic_partial_volume",
+  "validation": "JS span and layer checks passed; remote read-back pending",
+  "previous_roster_count": 116,
+  "cumulative_candidate_count": 139,
+  "issues": [
+    "MYZ-V03-DENTAL-01",
+    "Line 274 一二人 collective anecdote not split into invented patients",
+    "Line 388 &KR0357; preserved"
+  ]
+}
