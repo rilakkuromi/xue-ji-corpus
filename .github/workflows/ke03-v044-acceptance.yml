@@ -1,0 +1,65 @@
+name: KE03 v044 acceptance and original target page readback
+on:
+  push:
+    branches: [research/ke03-acceptance-v044]
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 201f5bad177edc3306c458763b1a0a59521dd18e
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v4
+        with:
+          ref: 425313ccca1d5d89fc728667359ef17ca7bfc2e0
+          path: ke02-previous
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 50695df952d08122fcc84024b365459098887246
+          path: ke02-current
+          persist-credentials: false
+      - name: Validate v044 integrated view
+        run: |
+          python -m pip install 'jsonschema==4.23.0'
+          python knowledge_engineering/ke03_materia_medica/unified/view_v044.py --ke02-previous ke02-previous --ke02-current ke02-current
+  target_pages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Retrieve original target pages from permanent archive, not from holding institution
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download ke03-source-kyushu-4491619-v1 --repo "$GITHUB_REPOSITORY" --pattern kyushu-4491619-vol34-original-jpeg.zip
+          python - <<'PY'
+          import zipfile,json,hashlib
+          from pathlib import Path
+          z=Path('kyushu-4491619-vol34-original-jpeg.zip')
+          digest=lambda b:hashlib.sha256(b).hexdigest()
+          assert digest(z.read_bytes())=='c98520f9a860dbc589cc0eb24874e47a1a47cb4bb33f4cb17491ae8e9c4c4029'
+          out=Path('original-target');out.mkdir()
+          with zipfile.ZipFile(z) as f:
+              i=f.read('page_index.json')
+              assert digest(i)=='acfb09f78a827f13d5219118ee9942abdc5ae4b602cc8ebf774d631248ad8159'
+              rows=json.loads(i)['images'];selected=[]
+              for row in rows:
+                  if 17<=row['page_1based']<=21:
+                      b=f.read(row['filename']);assert digest(b)==row['sha256']
+                      (out/row['filename']).write_bytes(b);selected.append(row)
+              assert len(selected)==5
+              (out/'target_index.json').write_text(json.dumps(selected,ensure_ascii=False,indent=2))
+              (out/'SOURCE.txt').write_bytes(f.read('SOURCE.txt'))
+              print('TARGET_PAGES_BEGIN');print(json.dumps(selected,ensure_ascii=False));print('TARGET_PAGES_END')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ke03-kyushu-original-target-p017-021
+          path: original-target/
+          retention-days: 90
