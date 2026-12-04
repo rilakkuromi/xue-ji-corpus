@@ -1,0 +1,1262 @@
+{
+  "method": "Compare stored top1 and priority fields without overwriting legacy screens; vocabulary differences preserved.",
+  "prior_records_found": 47,
+  "priority": 58,
+  "changed_top": [
+    {
+      "candidate_id": "XJ05-MYZ-V02-C037",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-NKCZ-C-V2-P080-1",
+      "new_top": "XJ-WKSY-C-V2-P071-1",
+      "new_coverage": 0.2407,
+      "new_shared": 13
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C038",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-NKCZ-C-V1-P153-1",
+      "new_top": "XJ-BYCY-C-V5-L0521",
+      "new_coverage": 0.1321,
+      "new_shared": 7
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C040",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-NKZY-C-V2-P019-1",
+      "new_top": "XJ-NKZY-C-V2-P016-1",
+      "new_coverage": 0.1456,
+      "new_shared": 15
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C043",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-KCLY-C-H2-P010-1",
+      "new_top": "XJ-NKCZ-C-V1-P152-1",
+      "new_coverage": 0.1379,
+      "new_shared": 4
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C045",
+      "old_priority": "low_similarity",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-KCLY-C-H2-P010-1",
+      "new_top": "XJ-BYCY-C-V5-L0052",
+      "new_coverage": 0.4086,
+      "new_shared": 38
+    }
+  ],
+  "changed_priority": [
+    {
+      "candidate_id": "XJ05-MYZ-V02-C003",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P083-1",
+      "new_top": "XJ-NKZY-C-V1-P083-1",
+      "new_coverage": 0.7083,
+      "new_shared": 34
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C004",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P084-1",
+      "new_top": "XJ-NKZY-C-V1-P084-1",
+      "new_coverage": 0.7097,
+      "new_shared": 44
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C007",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P091-1",
+      "new_top": "XJ-NKZY-C-V1-P091-1",
+      "new_coverage": 0.4868,
+      "new_shared": 37
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C008",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P090-1",
+      "new_top": "XJ-NKZY-C-V1-P090-1",
+      "new_coverage": 0.8028,
+      "new_shared": 57
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C009",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P092-1",
+      "new_top": "XJ-NKZY-C-V1-P092-1",
+      "new_coverage": 0.6071,
+      "new_shared": 34
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C010",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P093-1",
+      "new_top": "XJ-NKZY-C-V1-P093-1",
+      "new_coverage": 0.7209,
+      "new_shared": 31
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C011",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P094-1",
+      "new_top": "XJ-NKZY-C-V1-P094-1",
+      "new_coverage": 0.4884,
+      "new_shared": 21
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C013",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P098-1",
+      "new_top": "XJ-NKZY-C-V1-P098-1",
+      "new_coverage": 0.7436,
+      "new_shared": 58
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C014",
+      "old_priority": "priority_review",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-NKZY-C-V1-P099-1",
+      "new_top": "XJ-NKZY-C-V1-P099-1",
+      "new_coverage": 0.3492,
+      "new_shared": 22
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C016",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P101-1",
+      "new_top": "XJ-NKZY-C-V1-P101-1",
+      "new_coverage": 0.6545,
+      "new_shared": 72
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C017",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P135-1",
+      "new_top": "XJ-NKZY-C-V1-P135-1",
+      "new_coverage": 0.6047,
+      "new_shared": 52
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C018",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P107-1",
+      "new_top": "XJ-NKZY-C-V1-P107-1",
+      "new_coverage": 0.7582,
+      "new_shared": 69
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C019",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P108-1",
+      "new_top": "XJ-NKZY-C-V1-P108-1",
+      "new_coverage": 0.7091,
+      "new_shared": 39
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C020",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P111-1",
+      "new_top": "XJ-NKZY-C-V1-P111-1",
+      "new_coverage": 0.5946,
+      "new_shared": 22
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C021",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P007-1",
+      "new_top": "XJ-NKZY-C-V1-P007-1",
+      "new_coverage": 0.6515,
+      "new_shared": 43
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C022",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P128-1",
+      "new_top": "XJ-NKZY-C-V1-P128-1",
+      "new_coverage": 0.5469,
+      "new_shared": 35
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C024",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P130-1",
+      "new_top": "XJ-NKZY-C-V1-P130-1",
+      "new_coverage": 0.8143,
+      "new_shared": 57
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C027",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P124-1",
+      "new_top": "XJ-NKZY-C-V1-P124-1",
+      "new_coverage": 0.49,
+      "new_shared": 49
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C028",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P129-1",
+      "new_top": "XJ-NKZY-C-V1-P129-1",
+      "new_coverage": 0.6809,
+      "new_shared": 64
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C029",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P121-1",
+      "new_top": "XJ-NKZY-C-V1-P121-1",
+      "new_coverage": 0.7742,
+      "new_shared": 72
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C030",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P123-1",
+      "new_top": "XJ-NKZY-C-V1-P123-1",
+      "new_coverage": 0.6867,
+      "new_shared": 57
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C031",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P133-1",
+      "new_top": "XJ-NKZY-C-V1-P133-1",
+      "new_coverage": 1,
+      "new_shared": 42
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C032",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P131-1",
+      "new_top": "XJ-NKZY-C-V1-P131-1",
+      "new_coverage": 0.5152,
+      "new_shared": 34
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C033",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P125-1",
+      "new_top": "XJ-NKZY-C-V1-P125-1",
+      "new_coverage": 0.5616,
+      "new_shared": 82
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C034",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P126-1",
+      "new_top": "XJ-NKZY-C-V1-P126-1",
+      "new_coverage": 0.5,
+      "new_shared": 47
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C036",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P114-1",
+      "new_top": "XJ-NKZY-C-V1-P114-1",
+      "new_coverage": 0.6429,
+      "new_shared": 45
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C039",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P016-1",
+      "new_top": "XJ-NKZY-C-V1-P016-1",
+      "new_coverage": 0.6866,
+      "new_shared": 46
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C044",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V2-P010-1",
+      "new_top": "XJ-NKZY-C-V2-P010-1",
+      "new_coverage": 0.9577,
+      "new_shared": 68
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C045",
+      "old_priority": "low_similarity",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-KCLY-C-H2-P010-1",
+      "new_top": "XJ-BYCY-C-V5-L0052",
+      "new_coverage": 0.4086,
+      "new_shared": 38
+    }
+  ],
+  "missing_prior": [
+    "XJ05-MYZ-V01-C001",
+    "XJ05-MYZ-V01-C002",
+    "XJ05-MYZ-V01-C003",
+    "XJ05-MYZ-V01-C004",
+    "XJ05-MYZ-V01-C005",
+    "XJ05-MYZ-V01-C006",
+    "XJ05-MYZ-V01-C007",
+    "XJ05-MYZ-V01-C008",
+    "XJ05-MYZ-V01-C009",
+    "XJ05-MYZ-V01-C010",
+    "XJ05-MYZ-V01-C011",
+    "XJ05-MYZ-V01-C012",
+    "XJ05-MYZ-V01-C013",
+    "XJ05-MYZ-V01-C014",
+    "XJ05-MYZ-V01-C015",
+    "XJ05-MYZ-V01-C016",
+    "XJ05-MYZ-V01-C017",
+    "XJ05-MYZ-V01-C018",
+    "XJ05-MYZ-V01-C019",
+    "XJ05-MYZ-V01-C020",
+    "XJ05-MYZ-V01-C021",
+    "XJ05-MYZ-V01-C022",
+    "XJ05-MYZ-V01-C023",
+    "XJ05-MYZ-V01-C024",
+    "XJ05-MYZ-V01-C025",
+    "XJ05-MYZ-V01-C026",
+    "XJ05-MYZ-V01-C027",
+    "XJ05-MYZ-V01-C028",
+    "XJ05-MYZ-V01-C029",
+    "XJ05-MYZ-V01-C030",
+    "XJ05-MYZ-V01-C031",
+    "XJ05-MYZ-V01-C032",
+    "XJ05-MYZ-V01-C033",
+    "XJ05-MYZ-V01-C034",
+    "XJ05-MYZ-V01-C035",
+    "XJ05-MYZ-V01-C036",
+    "XJ05-MYZ-V01-C037",
+    "XJ05-MYZ-V01-C038",
+    "XJ05-MYZ-V01-C039",
+    "XJ05-MYZ-V01-C040",
+    "XJ05-MYZ-V01-C041",
+    "XJ05-MYZ-V01-C042",
+    "XJ05-MYZ-V01-C043",
+    "XJ05-MYZ-V01-C044",
+    "XJ05-MYZ-V01-C045",
+    "XJ05-MYZ-V01-C046",
+    "XJ05-MYZ-V01-C047",
+    "XJ05-MYZ-V01-C048",
+    "XJ05-MYZ-V01-C049",
+    "XJ05-MYZ-V01-C050",
+    "XJ05-MYZ-V01-C051",
+    "XJ05-MYZ-V01-C052"
+  ],
+  "delta": [
+    {
+      "candidate_id": "XJ05-MYZ-V01-C001",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P030-1",
+      "new_coverage": 0.4675,
+      "new_shared": 36
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C002",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P033-1",
+      "new_coverage": 0.8028,
+      "new_shared": 57
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C003",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-BYCY-C-V5-L0227",
+      "new_coverage": 0.0155,
+      "new_shared": 3
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C004",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKCZ-C-V1-P038-1",
+      "new_coverage": 0.589,
+      "new_shared": 43
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C005",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P025-1",
+      "new_coverage": 0.0988,
+      "new_shared": 8
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C006",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-LYJY-C-V2-P029",
+      "new_coverage": 0.0923,
+      "new_shared": 12
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C007",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-WKSY-C-V3-P038-1",
+      "new_coverage": 0.0789,
+      "new_shared": 6
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C008",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P043-1",
+      "new_coverage": 0.525,
+      "new_shared": 21
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C009",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P048-1",
+      "new_coverage": 0.25,
+      "new_shared": 5
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C010",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P046-1",
+      "new_coverage": 0.3267,
+      "new_shared": 33
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C011",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P047-1",
+      "new_coverage": 0.798,
+      "new_shared": 79
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C012",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P070-1",
+      "new_coverage": 0.4318,
+      "new_shared": 19
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C013",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P084-1",
+      "new_coverage": 0.6053,
+      "new_shared": 23
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C014",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P027-1",
+      "new_coverage": 0.8054,
+      "new_shared": 120
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C015",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-WKSY-C-V3-P124-1",
+      "new_coverage": 0.0806,
+      "new_shared": 5
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C016",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKCZ-C-V1-P006-1",
+      "new_coverage": 0.5614,
+      "new_shared": 32
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C017",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-WKSY-C-V2-P130-1",
+      "new_coverage": 0.0896,
+      "new_shared": 6
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C018",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P067-1",
+      "new_coverage": 0.7012,
+      "new_shared": 115
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C019",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P068-1",
+      "new_coverage": 0.6395,
+      "new_shared": 55
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C020",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-WKSY-C-V1-P055-1",
+      "new_coverage": 0.071,
+      "new_shared": 12
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C021",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P080-1",
+      "new_coverage": 0.55,
+      "new_shared": 22
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C022",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P079-1",
+      "new_coverage": 0.3571,
+      "new_shared": 40
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C023",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P080-1",
+      "new_coverage": 0.5,
+      "new_shared": 21
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C024",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P078-1",
+      "new_coverage": 0.609,
+      "new_shared": 95
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C025",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKCZ-C-V1-P012-1",
+      "new_coverage": 0.6812,
+      "new_shared": 47
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C026",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKCZ-C-V1-P032-1",
+      "new_coverage": 0.6985,
+      "new_shared": 95
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C027",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-WKSY-C-V3-P026-1",
+      "new_coverage": 0.069,
+      "new_shared": 6
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C028",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P086-1",
+      "new_coverage": 0.7368,
+      "new_shared": 56
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C029",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P090-1",
+      "new_coverage": 0.8125,
+      "new_shared": 65
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C030",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P091-1",
+      "new_coverage": 0.8,
+      "new_shared": 52
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C031",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P066-1",
+      "new_coverage": 1,
+      "new_shared": 60
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C032",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P056-1",
+      "new_coverage": 0.5217,
+      "new_shared": 24
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C033",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P061-1",
+      "new_coverage": 0.2128,
+      "new_shared": 10
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C034",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-LZWKFH-C-V3-P110-1",
+      "new_coverage": 0.0755,
+      "new_shared": 4
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C035",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-LYJY-C-V2-P030",
+      "new_coverage": 0.1351,
+      "new_shared": 10
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C036",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-NKCZ-C-V2-P095-1",
+      "new_coverage": 0.1951,
+      "new_shared": 8
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C037",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P042-1",
+      "new_coverage": 0.6316,
+      "new_shared": 36
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C038",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P043-1",
+      "new_coverage": 0.4828,
+      "new_shared": 28
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C039",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P044-1",
+      "new_coverage": 0.5833,
+      "new_shared": 56
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C040",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P045-1",
+      "new_coverage": 0.5909,
+      "new_shared": 91
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C041",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P052-1",
+      "new_coverage": 0.5577,
+      "new_shared": 58
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C042",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-NKCZ-C-V1-P136-1",
+      "new_coverage": 0.0918,
+      "new_shared": 9
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C043",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P092-1",
+      "new_coverage": 0.7089,
+      "new_shared": 56
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C044",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P088-1",
+      "new_coverage": 0.8077,
+      "new_shared": 63
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C045",
+      "old_priority": null,
+      "new_priority": "priority_text_review",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P019-1",
+      "new_coverage": 0.7892,
+      "new_shared": 131
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C046",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-NKCZ-C-V2-P093-1",
+      "new_coverage": 0.0845,
+      "new_shared": 6
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C047",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P007-1",
+      "new_coverage": 0.0833,
+      "new_shared": 2
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C048",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-WKSY-C-V1-P071-1",
+      "new_coverage": 0.1905,
+      "new_shared": 12
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C049",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P030-1",
+      "new_coverage": 0.2083,
+      "new_shared": 5
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C050",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P030-1",
+      "new_coverage": 0.1346,
+      "new_shared": 7
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C051",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V2-P086-1",
+      "new_coverage": 0.1059,
+      "new_shared": 9
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C052",
+      "old_priority": null,
+      "new_priority": "low_similarity",
+      "old_top": null,
+      "new_top": "XJ-NKZY-C-V1-P121-1",
+      "new_coverage": 0.0517,
+      "new_shared": 9
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C001",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-WKSY-C-V3-P099-1",
+      "new_top": "XJ-WKSY-C-V3-P099-1",
+      "new_coverage": 0.087,
+      "new_shared": 6
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C002",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-LYJY-C-V1-P096",
+      "new_top": "XJ-LYJY-C-V1-P096",
+      "new_coverage": 0.0769,
+      "new_shared": 4
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C003",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P083-1",
+      "new_top": "XJ-NKZY-C-V1-P083-1",
+      "new_coverage": 0.7083,
+      "new_shared": 34
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C004",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P084-1",
+      "new_top": "XJ-NKZY-C-V1-P084-1",
+      "new_coverage": 0.7097,
+      "new_shared": 44
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C005",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-NKZY-C-V1-P089-2",
+      "new_top": "XJ-NKZY-C-V1-P089-2",
+      "new_coverage": 0.2031,
+      "new_shared": 13
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C006",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-NKZY-C-V1-P095-1",
+      "new_top": "XJ-NKZY-C-V1-P095-1",
+      "new_coverage": 0.2195,
+      "new_shared": 9
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C007",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P091-1",
+      "new_top": "XJ-NKZY-C-V1-P091-1",
+      "new_coverage": 0.4868,
+      "new_shared": 37
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C008",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P090-1",
+      "new_top": "XJ-NKZY-C-V1-P090-1",
+      "new_coverage": 0.8028,
+      "new_shared": 57
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C009",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P092-1",
+      "new_top": "XJ-NKZY-C-V1-P092-1",
+      "new_coverage": 0.6071,
+      "new_shared": 34
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C010",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P093-1",
+      "new_top": "XJ-NKZY-C-V1-P093-1",
+      "new_coverage": 0.7209,
+      "new_shared": 31
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C011",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P094-1",
+      "new_top": "XJ-NKZY-C-V1-P094-1",
+      "new_coverage": 0.4884,
+      "new_shared": 21
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C012",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-WKSY-C-V3-P020-1",
+      "new_top": "XJ-WKSY-C-V3-P020-1",
+      "new_coverage": 0.175,
+      "new_shared": 14
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C013",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P098-1",
+      "new_top": "XJ-NKZY-C-V1-P098-1",
+      "new_coverage": 0.7436,
+      "new_shared": 58
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C014",
+      "old_priority": "priority_review",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-NKZY-C-V1-P099-1",
+      "new_top": "XJ-NKZY-C-V1-P099-1",
+      "new_coverage": 0.3492,
+      "new_shared": 22
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C015",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-NKZY-C-V1-P110-1",
+      "new_top": "XJ-NKZY-C-V1-P110-1",
+      "new_coverage": 0.1781,
+      "new_shared": 13
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C016",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P101-1",
+      "new_top": "XJ-NKZY-C-V1-P101-1",
+      "new_coverage": 0.6545,
+      "new_shared": 72
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C017",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P135-1",
+      "new_top": "XJ-NKZY-C-V1-P135-1",
+      "new_coverage": 0.6047,
+      "new_shared": 52
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C018",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P107-1",
+      "new_top": "XJ-NKZY-C-V1-P107-1",
+      "new_coverage": 0.7582,
+      "new_shared": 69
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C019",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P108-1",
+      "new_top": "XJ-NKZY-C-V1-P108-1",
+      "new_coverage": 0.7091,
+      "new_shared": 39
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C020",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P111-1",
+      "new_top": "XJ-NKZY-C-V1-P111-1",
+      "new_coverage": 0.5946,
+      "new_shared": 22
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C021",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P007-1",
+      "new_top": "XJ-NKZY-C-V1-P007-1",
+      "new_coverage": 0.6515,
+      "new_shared": 43
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C022",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P128-1",
+      "new_top": "XJ-NKZY-C-V1-P128-1",
+      "new_coverage": 0.5469,
+      "new_shared": 35
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C023",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-WKSY-C-V2-P071-1",
+      "new_top": "XJ-WKSY-C-V2-P071-1",
+      "new_coverage": 0.2338,
+      "new_shared": 18
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C024",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P130-1",
+      "new_top": "XJ-NKZY-C-V1-P130-1",
+      "new_coverage": 0.8143,
+      "new_shared": 57
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C025",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-ZTLY-C-V1-P106-1",
+      "new_top": "XJ-ZTLY-C-V1-P106-1",
+      "new_coverage": 0.0676,
+      "new_shared": 5
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C026",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-WKSY-C-V3-P073-1",
+      "new_top": "XJ-WKSY-C-V3-P073-1",
+      "new_coverage": 0.0364,
+      "new_shared": 6
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C027",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P124-1",
+      "new_top": "XJ-NKZY-C-V1-P124-1",
+      "new_coverage": 0.49,
+      "new_shared": 49
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C028",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P129-1",
+      "new_top": "XJ-NKZY-C-V1-P129-1",
+      "new_coverage": 0.6809,
+      "new_shared": 64
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C029",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P121-1",
+      "new_top": "XJ-NKZY-C-V1-P121-1",
+      "new_coverage": 0.7742,
+      "new_shared": 72
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C030",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P123-1",
+      "new_top": "XJ-NKZY-C-V1-P123-1",
+      "new_coverage": 0.6867,
+      "new_shared": 57
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C031",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P133-1",
+      "new_top": "XJ-NKZY-C-V1-P133-1",
+      "new_coverage": 1,
+      "new_shared": 42
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C032",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P131-1",
+      "new_top": "XJ-NKZY-C-V1-P131-1",
+      "new_coverage": 0.5152,
+      "new_shared": 34
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C033",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P125-1",
+      "new_top": "XJ-NKZY-C-V1-P125-1",
+      "new_coverage": 0.5616,
+      "new_shared": 82
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C034",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P126-1",
+      "new_top": "XJ-NKZY-C-V1-P126-1",
+      "new_coverage": 0.5,
+      "new_shared": 47
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C035",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-NKZY-C-V1-P054-1",
+      "new_top": "XJ-NKZY-C-V1-P054-1",
+      "new_coverage": 0.3171,
+      "new_shared": 39
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C036",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P114-1",
+      "new_top": "XJ-NKZY-C-V1-P114-1",
+      "new_coverage": 0.6429,
+      "new_shared": 45
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C037",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-NKCZ-C-V2-P080-1",
+      "new_top": "XJ-WKSY-C-V2-P071-1",
+      "new_coverage": 0.2407,
+      "new_shared": 13
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C038",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-NKCZ-C-V1-P153-1",
+      "new_top": "XJ-BYCY-C-V5-L0521",
+      "new_coverage": 0.1321,
+      "new_shared": 7
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C039",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V1-P016-1",
+      "new_top": "XJ-NKZY-C-V1-P016-1",
+      "new_coverage": 0.6866,
+      "new_shared": 46
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C040",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-NKZY-C-V2-P019-1",
+      "new_top": "XJ-NKZY-C-V2-P016-1",
+      "new_coverage": 0.1456,
+      "new_shared": 15
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C041",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-NKZY-C-V1-P082-1",
+      "new_top": "XJ-NKZY-C-V1-P082-1",
+      "new_coverage": 0.2258,
+      "new_shared": 7
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C042",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-WKSY-C-V2-P013-1",
+      "new_top": "XJ-WKSY-C-V2-P013-1",
+      "new_coverage": 0.25,
+      "new_shared": 5
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C043",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-KCLY-C-H2-P010-1",
+      "new_top": "XJ-NKCZ-C-V1-P152-1",
+      "new_coverage": 0.1379,
+      "new_shared": 4
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C044",
+      "old_priority": "priority_review",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-NKZY-C-V2-P010-1",
+      "new_top": "XJ-NKZY-C-V2-P010-1",
+      "new_coverage": 0.9577,
+      "new_shared": 68
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C045",
+      "old_priority": "low_similarity",
+      "new_priority": "priority_text_review",
+      "old_top": "XJ-KCLY-C-H2-P010-1",
+      "new_top": "XJ-BYCY-C-V5-L0052",
+      "new_coverage": 0.4086,
+      "new_shared": 38
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C046",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-NKCZ-C-V1-P013-1",
+      "new_top": "XJ-NKCZ-C-V1-P013-1",
+      "new_coverage": 0.1311,
+      "new_shared": 8
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C047",
+      "old_priority": "low_similarity",
+      "new_priority": "low_similarity",
+      "old_top": "XJ-WKSY-C-V2-P013-1",
+      "new_top": "XJ-WKSY-C-V2-P013-1",
+      "new_coverage": 0.0847,
+      "new_shared": 10
+    }
+  ]
+}

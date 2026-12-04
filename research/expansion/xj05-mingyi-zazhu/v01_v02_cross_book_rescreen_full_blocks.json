@@ -1,0 +1,4171 @@
+{
+  "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "research_commit": "4cbfd9a72e329956c29f89d58559c849a94a1cee",
+  "candidate_count": 99,
+  "core_cases": 1532,
+  "pairs": 151668,
+  "core_multiline_blocks": 113,
+  "method": "Same as v03_cross_book_screen_b01_b03.json: complete core Markdown case blocks, distinct normalized character trigrams, coverage >=.35 and shared >=12; machine screening only. Original results retained.",
+  "priority_candidates": 58,
+  "results": [
+    {
+      "candidate_id": "XJ05-MYZ-V01-C001",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P030-1",
+          "person_quote": "一男子",
+          "coverage": 0.4675,
+          "jaccard": 0.2517,
+          "shared": 36
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P030",
+          "person_quote": "一婦人（經水先期，勞役或氣惱則寒熱搔癢，心肝二經風熱）",
+          "coverage": 0.1818,
+          "jaccard": 0.0288,
+          "shared": 14
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P054-1",
+          "person_quote": "州守姜節甫",
+          "coverage": 0.1299,
+          "jaccard": 0.0529,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P027-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1299,
+          "jaccard": 0.0309,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H3-P005-1",
+          "person_quote": "楊考功",
+          "coverage": 0.1169,
+          "jaccard": 0.0796,
+          "shared": 9
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C002",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P033-1",
+          "person_quote": "一儒者",
+          "coverage": 0.8028,
+          "jaccard": 0.3701,
+          "shared": 57
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P062-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0986,
+          "jaccard": 0.0493,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P026-1",
+          "person_quote": "光祿高署丞",
+          "coverage": 0.0704,
+          "jaccard": 0.0267,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P007-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0563,
+          "jaccard": 0.0278,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P022-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0563,
+          "jaccard": 0.0247,
+          "shared": 4
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C003",
+      "top5": [
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0227",
+          "person_quote": "張儀部子（每停食則身發赤暈，後又搖頭咬牙痰盛發搐）",
+          "coverage": 0.0155,
+          "jaccard": 0.0114,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V3-P085-1",
+          "person_quote": "一男子",
+          "coverage": 0.0155,
+          "jaccard": 0.0093,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H2-P005-1",
+          "person_quote": "武庫劉君",
+          "coverage": 0.0103,
+          "jaccard": 0.009,
+          "shared": 2
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P031-1",
+          "person_quote": "一產婦",
+          "coverage": 0.0103,
+          "jaccard": 0.009,
+          "shared": 2
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P046-1",
+          "person_quote": "一產婦",
+          "coverage": 0.0103,
+          "jaccard": 0.0085,
+          "shared": 2
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C004",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P038-1",
+          "person_quote": "一婦人",
+          "coverage": 0.589,
+          "jaccard": 0.3839,
+          "shared": 43
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P156-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1507,
+          "jaccard": 0.0728,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P027-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1096,
+          "jaccard": 0.0248,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P047-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0959,
+          "jaccard": 0.056,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P050-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0959,
+          "jaccard": 0.0493,
+          "shared": 7
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C005",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P025-1",
+          "person_quote": "大司徒李蒲汀",
+          "coverage": 0.0988,
+          "jaccard": 0.0479,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P020-1",
+          "person_quote": "府庠李達卿",
+          "coverage": 0.0494,
+          "jaccard": 0.0116,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P034-1",
+          "person_quote": "少宰李蒲汀",
+          "coverage": 0.037,
+          "jaccard": 0.0254,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P035-1",
+          "person_quote": "少宰李蒲汀",
+          "coverage": 0.037,
+          "jaccard": 0.0254,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P115-1",
+          "person_quote": "鴻臚蘇龍溪",
+          "coverage": 0.037,
+          "jaccard": 0.0152,
+          "shared": 3
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C006",
+      "top5": [
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P029",
+          "person_quote": "一男子（脾腎氣血虛熱，恪服四物黃柏知母之類元氣愈虛；後至閩為商遍身搔癢）",
+          "coverage": 0.0923,
+          "jaccard": 0.049,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P042-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0692,
+          "jaccard": 0.0497,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P154-1",
+          "person_quote": "舉人於廷器",
+          "coverage": 0.0692,
+          "jaccard": 0.0433,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P099-1",
+          "person_quote": "一膏粱之人",
+          "coverage": 0.0692,
+          "jaccard": 0.0429,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P120-1",
+          "person_quote": "一膏粱之人",
+          "coverage": 0.0692,
+          "jaccard": 0.0367,
+          "shared": 9
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C007",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P038-1",
+          "person_quote": "一男子",
+          "coverage": 0.0789,
+          "jaccard": 0.048,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0560",
+          "person_quote": "一小兒（睾丸腫硬，小便黄澁）",
+          "coverage": 0.0658,
+          "jaccard": 0.0515,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V3-P002-1",
+          "person_quote": "一男子",
+          "coverage": 0.0658,
+          "jaccard": 0.0515,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V7-P038-1",
+          "person_quote": "一男子",
+          "coverage": 0.0658,
+          "jaccard": 0.0505,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0558",
+          "person_quote": "劉武庫子（睾丸作痛，小便赤澁，寒熱作嘔）",
+          "coverage": 0.0658,
+          "jaccard": 0.05,
+          "shared": 5
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C008",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P043-1",
+          "person_quote": "儀部李北川",
+          "coverage": 0.525,
+          "jaccard": 0.2386,
+          "shared": 21
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P007-1",
+          "person_quote": "文選姚海山",
+          "coverage": 0.15,
+          "jaccard": 0.08,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P003-1",
+          "person_quote": "一男子",
+          "coverage": 0.15,
+          "jaccard": 0.0682,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P148-1",
+          "person_quote": "一男子",
+          "coverage": 0.15,
+          "jaccard": 0.0531,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P147-1",
+          "person_quote": "一婦人",
+          "coverage": 0.15,
+          "jaccard": 0.0451,
+          "shared": 6
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C009",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P048-1",
+          "person_quote": "一婦人",
+          "coverage": 0.25,
+          "jaccard": 0.1136,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V3-P104-1",
+          "person_quote": "一婦人",
+          "coverage": 0.25,
+          "jaccard": 0.0877,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P078-1",
+          "person_quote": "一婦人",
+          "coverage": 0.25,
+          "jaccard": 0.0847,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V7-P119-1",
+          "person_quote": "一男子",
+          "coverage": 0.25,
+          "jaccard": 0.0725,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V5-P108-1",
+          "person_quote": "一婦人",
+          "coverage": 0.2,
+          "jaccard": 0.0909,
+          "shared": 4
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C010",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P046-1",
+          "person_quote": "儒者沈尼文",
+          "coverage": 0.3267,
+          "jaccard": 0.1864,
+          "shared": 33
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P026-1",
+          "person_quote": "光祿高署丞",
+          "coverage": 0.0495,
+          "jaccard": 0.023,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P079-1",
+          "person_quote": "家母",
+          "coverage": 0.0495,
+          "jaccard": 0.018,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0445",
+          "person_quote": "考功楊璞菴幼子（服敗毒之劑後喘嗽唇白，藥傷脾肺）",
+          "coverage": 0.0396,
+          "jaccard": 0.0267,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0058",
+          "person_quote": "一女子（耳下結核，焮痛寒熱，後因怒耳前後并額兩角作痛寒熱）",
+          "coverage": 0.0396,
+          "jaccard": 0.0261,
+          "shared": 4
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C011",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P047-1",
+          "person_quote": "府庠徐道夫母",
+          "coverage": 0.798,
+          "jaccard": 0.6639,
+          "shared": 79
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V5-P183-1",
+          "person_quote": "一男子",
+          "coverage": 0.0202,
+          "jaccard": 0.0132,
+          "shared": 2
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P042-1",
+          "person_quote": "唐儀部",
+          "coverage": 0.0202,
+          "jaccard": 0.0132,
+          "shared": 2
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P044-1",
+          "person_quote": "太守朱陽山",
+          "coverage": 0.0202,
+          "jaccard": 0.0122,
+          "shared": 2
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P086",
+          "person_quote": "一儒者（懷抱久郁，先四肢如癘，恪祛風消毒氣血愈虛）",
+          "coverage": 0.0202,
+          "jaccard": 0.0096,
+          "shared": 2
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C012",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P070-1",
+          "person_quote": "朱工部",
+          "coverage": 0.4318,
+          "jaccard": 0.2836,
+          "shared": 19
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P037-1",
+          "person_quote": "一產婦",
+          "coverage": 0.1818,
+          "jaccard": 0.1143,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H3-P010-1",
+          "person_quote": "朱工部",
+          "coverage": 0.1818,
+          "jaccard": 0.1096,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P080",
+          "person_quote": "一男子（愈後惡寒頭暈，食少體倦）",
+          "coverage": 0.1818,
+          "jaccard": 0.1039,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P140-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1818,
+          "jaccard": 0.0889,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C013",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P084-1",
+          "person_quote": "一男子",
+          "coverage": 0.6053,
+          "jaccard": 0.451,
+          "shared": 23
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P071-1",
+          "person_quote": "一男子",
+          "coverage": 0.5,
+          "jaccard": 0.3519,
+          "shared": 19
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H3-P019-1",
+          "person_quote": "一男子",
+          "coverage": 0.2632,
+          "jaccard": 0.1587,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H6-P010-1",
+          "person_quote": "一儒者",
+          "coverage": 0.2368,
+          "jaccard": 0.1216,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P084-1",
+          "person_quote": "一婦人",
+          "coverage": 0.2368,
+          "jaccard": 0.1154,
+          "shared": 9
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C014",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P027-1",
+          "person_quote": "大尹徐克明",
+          "coverage": 0.8054,
+          "jaccard": 0.6522,
+          "shared": 120
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P125-1",
+          "person_quote": "錦衣李大用",
+          "coverage": 0.0738,
+          "jaccard": 0.0298,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P029-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0604,
+          "jaccard": 0.0285,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P068-1",
+          "person_quote": "舉人陳履賢",
+          "coverage": 0.0604,
+          "jaccard": 0.0262,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P130-1",
+          "person_quote": "一男子",
+          "coverage": 0.0537,
+          "jaccard": 0.0386,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C015",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P124-1",
+          "person_quote": "長洲庠王天爵",
+          "coverage": 0.0806,
+          "jaccard": 0.0143,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P002-1",
+          "person_quote": "都憲孟有涯",
+          "coverage": 0.0645,
+          "jaccard": 0.0374,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P029-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0645,
+          "jaccard": 0.0342,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P008-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0484,
+          "jaccard": 0.0309,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P085-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0484,
+          "jaccard": 0.0291,
+          "shared": 3
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C016",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P006-1",
+          "person_quote": "一婦人",
+          "coverage": 0.5614,
+          "jaccard": 0.3168,
+          "shared": 32
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P106",
+          "person_quote": "一婦人（遍身疙瘩搔癢，敷追毒之藥，成瘡出水）",
+          "coverage": 0.1228,
+          "jaccard": 0.0473,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P046-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1053,
+          "jaccard": 0.0375,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P154-1",
+          "person_quote": "舉人於廷器",
+          "coverage": 0.0877,
+          "jaccard": 0.036,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P005-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0877,
+          "jaccard": 0.0333,
+          "shared": 5
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C017",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P130-1",
+          "person_quote": "一男子",
+          "coverage": 0.0896,
+          "jaccard": 0.0484,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P020-1",
+          "person_quote": "府庠李達卿",
+          "coverage": 0.0746,
+          "jaccard": 0.0152,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P089",
+          "person_quote": "一男子（秋間發疙瘩，兩月餘漸高有赤暈）",
+          "coverage": 0.0597,
+          "jaccard": 0.0292,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P088",
+          "person_quote": "一男子（遍身生瘡，似疥非疥，膿水淋漓，兩腿為甚）",
+          "coverage": 0.0448,
+          "jaccard": 0.0278,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P002-1",
+          "person_quote": "都憲孟有涯",
+          "coverage": 0.0448,
+          "jaccard": 0.0265,
+          "shared": 3
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C018",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P067-1",
+          "person_quote": "州同韓用之",
+          "coverage": 0.7012,
+          "jaccard": 0.3795,
+          "shared": 115
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P063-1",
+          "person_quote": "大尹沈用之",
+          "coverage": 0.0549,
+          "jaccard": 0.0373,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P075-1",
+          "person_quote": "一男子",
+          "coverage": 0.0427,
+          "jaccard": 0.0266,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P064-1",
+          "person_quote": "通安橋顧大有父",
+          "coverage": 0.0427,
+          "jaccard": 0.0226,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P007",
+          "person_quote": "一男子（內臁作癢色黯，搔起白皮，腎經虛火復傷其血）",
+          "coverage": 0.0366,
+          "jaccard": 0.0227,
+          "shared": 6
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C019",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P068-1",
+          "person_quote": "舉人陳履賢",
+          "coverage": 0.6395,
+          "jaccard": 0.234,
+          "shared": 55
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P125-1",
+          "person_quote": "進士劉華甫",
+          "coverage": 0.1047,
+          "jaccard": 0.0471,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P125-1",
+          "person_quote": "錦衣李大用",
+          "coverage": 0.1047,
+          "jaccard": 0.0292,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P136-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0698,
+          "jaccard": 0.0408,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V5-P117-1",
+          "person_quote": "一男子",
+          "coverage": 0.0698,
+          "jaccard": 0.0397,
+          "shared": 6
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C020",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V1-P055-1",
+          "person_quote": "吳庠史邦直之內",
+          "coverage": 0.071,
+          "jaccard": 0.0438,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P124-1",
+          "person_quote": "長洲庠王天爵",
+          "coverage": 0.0533,
+          "jaccard": 0.0199,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P003-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0473,
+          "jaccard": 0.0351,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P041-1",
+          "person_quote": "乾內錢氏",
+          "coverage": 0.0473,
+          "jaccard": 0.0206,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P079-1",
+          "person_quote": "家母",
+          "coverage": 0.0414,
+          "jaccard": 0.0203,
+          "shared": 7
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C021",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P080-1",
+          "person_quote": "星士張東谷",
+          "coverage": 0.55,
+          "jaccard": 0.1392,
+          "shared": 22
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P076-1",
+          "person_quote": "一儒者",
+          "coverage": 0.25,
+          "jaccard": 0.1235,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P012-1",
+          "person_quote": "一婦人",
+          "coverage": 0.225,
+          "jaccard": 0.0826,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P126-1",
+          "person_quote": "一男子",
+          "coverage": 0.2,
+          "jaccard": 0.0976,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P007-1",
+          "person_quote": "一儒者",
+          "coverage": 0.2,
+          "jaccard": 0.0734,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C022",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P079-1",
+          "person_quote": "一男子",
+          "coverage": 0.3571,
+          "jaccard": 0.2685,
+          "shared": 40
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P020-1",
+          "person_quote": "府庠李達卿",
+          "coverage": 0.1071,
+          "jaccard": 0.0327,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P130-1",
+          "person_quote": "一男子",
+          "coverage": 0.0982,
+          "jaccard": 0.0659,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P126-1",
+          "person_quote": "一男子",
+          "coverage": 0.0893,
+          "jaccard": 0.0658,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P010-1",
+          "person_quote": "憲幕顧斐齋",
+          "coverage": 0.0893,
+          "jaccard": 0.0437,
+          "shared": 10
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C023",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P080-1",
+          "person_quote": "星士張東谷",
+          "coverage": 0.5,
+          "jaccard": 0.1304,
+          "shared": 21
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P079-1",
+          "person_quote": "一男子",
+          "coverage": 0.2143,
+          "jaccard": 0.0818,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-ZTLY-C-V1-P037-1",
+          "person_quote": "有一患者",
+          "coverage": 0.2143,
+          "jaccard": 0.0526,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P083",
+          "person_quote": "一男子（愈後寒熱往來，體瘦倦怠）",
+          "coverage": 0.1905,
+          "jaccard": 0.1,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P078-1",
+          "person_quote": "一男子",
+          "coverage": 0.1905,
+          "jaccard": 0.0702,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C024",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P078-1",
+          "person_quote": "一童子",
+          "coverage": 0.609,
+          "jaccard": 0.4502,
+          "shared": 95
+        },
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0425",
+          "person_quote": "南都姚太守子（腿膝腫痛，因脾胃虚而毒流注）",
+          "coverage": 0.0513,
+          "jaccard": 0.0419,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P080-1",
+          "person_quote": "一產婦",
+          "coverage": 0.0449,
+          "jaccard": 0.037,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P065-1",
+          "person_quote": "一男子",
+          "coverage": 0.0449,
+          "jaccard": 0.0343,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0038",
+          "person_quote": "大尹周應昌子（年十五，患此恪用化痰等劑，虛症悉至）",
+          "coverage": 0.0449,
+          "jaccard": 0.032,
+          "shared": 7
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C025",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P012-1",
+          "person_quote": "一婦人",
+          "coverage": 0.6812,
+          "jaccard": 0.47,
+          "shared": 47
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P084-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1739,
+          "jaccard": 0.1132,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P073",
+          "person_quote": "欽天薛天契（年逾六旬，兩臁膿水淋漓，屬腎臟風症）",
+          "coverage": 0.1594,
+          "jaccard": 0.0659,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P083-1",
+          "person_quote": "欽天薛循齋",
+          "coverage": 0.1594,
+          "jaccard": 0.0632,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H6-P010-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1449,
+          "jaccard": 0.0962,
+          "shared": 10
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C026",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P032-1",
+          "person_quote": "一婦人",
+          "coverage": 0.6985,
+          "jaccard": 0.4872,
+          "shared": 95
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P146-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0882,
+          "jaccard": 0.0545,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P020-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0662,
+          "jaccard": 0.0409,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P046-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0588,
+          "jaccard": 0.0377,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P037",
+          "person_quote": "一婦人（性急善怒，月經不調，內熱口苦，患疙瘩作癢）",
+          "coverage": 0.0588,
+          "jaccard": 0.0178,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C027",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P026-1",
+          "person_quote": "通府張敬之",
+          "coverage": 0.069,
+          "jaccard": 0.0217,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P061-1",
+          "person_quote": "一男子",
+          "coverage": 0.0575,
+          "jaccard": 0.0388,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P089-1",
+          "person_quote": "一男子",
+          "coverage": 0.0575,
+          "jaccard": 0.0235,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P166-1",
+          "person_quote": "一男子",
+          "coverage": 0.0575,
+          "jaccard": 0.0206,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P037-1",
+          "person_quote": "一男子",
+          "coverage": 0.046,
+          "jaccard": 0.0294,
+          "shared": 4
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C028",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P086-1",
+          "person_quote": "一儒者",
+          "coverage": 0.7368,
+          "jaccard": 0.5833,
+          "shared": 56
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P103-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1447,
+          "jaccard": 0.0659,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P007-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1316,
+          "jaccard": 0.0641,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P121-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1316,
+          "jaccard": 0.049,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P082-1",
+          "person_quote": "儒者章立之",
+          "coverage": 0.1184,
+          "jaccard": 0.0703,
+          "shared": 9
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C029",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P090-1",
+          "person_quote": "一儒者",
+          "coverage": 0.8125,
+          "jaccard": 0.52,
+          "shared": 65
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P037",
+          "person_quote": "一婦人（性急善怒，月經不調，內熱口苦，患疙瘩作癢）",
+          "coverage": 0.1625,
+          "jaccard": 0.0334,
+          "shared": 13
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P103-1",
+          "person_quote": "一婦人",
+          "coverage": 0.15,
+          "jaccard": 0.0706,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P149-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1125,
+          "jaccard": 0.0533,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P062-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1,
+          "jaccard": 0.0533,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C030",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P091-1",
+          "person_quote": "一男子",
+          "coverage": 0.8,
+          "jaccard": 0.7429,
+          "shared": 52
+        },
+        {
+          "core_case_id": "XJ-ZTLY-C-V1-P080-1",
+          "person_quote": "一男子",
+          "coverage": 0.0923,
+          "jaccard": 0.0462,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V3-P085-1",
+          "person_quote": "一男子",
+          "coverage": 0.0923,
+          "jaccard": 0.0313,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P020-1",
+          "person_quote": "一男子",
+          "coverage": 0.0769,
+          "jaccard": 0.0485,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V4-P010-1",
+          "person_quote": "一男子",
+          "coverage": 0.0615,
+          "jaccard": 0.0444,
+          "shared": 4
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C031",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P066-1",
+          "person_quote": "一儒者",
+          "coverage": 1,
+          "jaccard": 1,
+          "shared": 60
+        },
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0168",
+          "person_quote": "地官王天成姪（患此大潰不斂，體倦食少，口乾發熱日晡尤甚）",
+          "coverage": 0.15,
+          "jaccard": 0.0769,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P136-1",
+          "person_quote": "一男子",
+          "coverage": 0.1333,
+          "jaccard": 0.0471,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P158-1",
+          "person_quote": "一男子",
+          "coverage": 0.1167,
+          "jaccard": 0.0673,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P064",
+          "person_quote": "一男子（面發紫疙瘩，膿水淋漓，睡中搐搦）",
+          "coverage": 0.1167,
+          "jaccard": 0.035,
+          "shared": 7
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C032",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P056-1",
+          "person_quote": "廷評張汝翰",
+          "coverage": 0.5217,
+          "jaccard": 0.2667,
+          "shared": 24
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P132-1",
+          "person_quote": "表弟婦",
+          "coverage": 0.1304,
+          "jaccard": 0.0625,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P057-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1304,
+          "jaccard": 0.0566,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P041-1",
+          "person_quote": "乾內錢氏",
+          "coverage": 0.1304,
+          "jaccard": 0.0224,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V1-P043-1",
+          "person_quote": "一男子",
+          "coverage": 0.1087,
+          "jaccard": 0.0505,
+          "shared": 5
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C033",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P061-1",
+          "person_quote": "工部陳禪亭",
+          "coverage": 0.2128,
+          "jaccard": 0.0709,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P032-1",
+          "person_quote": "陸子溫",
+          "coverage": 0.0851,
+          "jaccard": 0.0385,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P026-1",
+          "person_quote": "通府張敬之",
+          "coverage": 0.0851,
+          "jaccard": 0.0167,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P087-1",
+          "person_quote": "一羽士",
+          "coverage": 0.0638,
+          "jaccard": 0.0278,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P044-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0638,
+          "jaccard": 0.0268,
+          "shared": 3
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C034",
+      "top5": [
+        {
+          "core_case_id": "XJ-LZWKFH-C-V3-P110-1",
+          "person_quote": "一老人",
+          "coverage": 0.0755,
+          "jaccard": 0.0444,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P095-1",
+          "person_quote": "一上舍",
+          "coverage": 0.0755,
+          "jaccard": 0.0435,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P004-1",
+          "person_quote": "一男子",
+          "coverage": 0.0755,
+          "jaccard": 0.0426,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P082-1",
+          "person_quote": "進士劉華甫",
+          "coverage": 0.0755,
+          "jaccard": 0.0404,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P091-1",
+          "person_quote": "一產婦",
+          "coverage": 0.0755,
+          "jaccard": 0.0388,
+          "shared": 4
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C035",
+      "top5": [
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P030",
+          "person_quote": "一婦人（經水先期，勞役或氣惱則寒熱搔癢，心肝二經風熱）",
+          "coverage": 0.1351,
+          "jaccard": 0.0205,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H3-P017-1",
+          "person_quote": "一男子",
+          "coverage": 0.0946,
+          "jaccard": 0.0778,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V7-P112-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0676,
+          "jaccard": 0.0394,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P074-1",
+          "person_quote": "一產婦",
+          "coverage": 0.0676,
+          "jaccard": 0.0321,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P095-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0676,
+          "jaccard": 0.0291,
+          "shared": 5
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C036",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P095-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1951,
+          "jaccard": 0.0588,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P017-1",
+          "person_quote": "一婦人",
+          "coverage": 0.122,
+          "jaccard": 0.0321,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P118-1",
+          "person_quote": "侍御譚希曾",
+          "coverage": 0.0976,
+          "jaccard": 0.0615,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P029-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0976,
+          "jaccard": 0.0417,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P084",
+          "person_quote": "一男子（遍身搔癢，後成瘡出水，灑淅惡寒，屬肺火）",
+          "coverage": 0.0976,
+          "jaccard": 0.0235,
+          "shared": 4
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C037",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P042-1",
+          "person_quote": "唐儀部",
+          "coverage": 0.6316,
+          "jaccard": 0.4737,
+          "shared": 36
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P016-1",
+          "person_quote": "一婦人",
+          "coverage": 0.2105,
+          "jaccard": 0.1091,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P160-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1754,
+          "jaccard": 0.0893,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P037",
+          "person_quote": "一婦人（性急善怒，月經不調，內熱口苦，患疙瘩作癢）",
+          "coverage": 0.1579,
+          "jaccard": 0.0243,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P043-1",
+          "person_quote": "儀部李北川",
+          "coverage": 0.1404,
+          "jaccard": 0.0678,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C038",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P043-1",
+          "person_quote": "儀部李北川",
+          "coverage": 0.4828,
+          "jaccard": 0.2828,
+          "shared": 28
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P012-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1379,
+          "jaccard": 0.0741,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P052-1",
+          "person_quote": "儒者周雨峰",
+          "coverage": 0.1379,
+          "jaccard": 0.0593,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P076",
+          "person_quote": "一儒者（身發疙瘩，時起赤暈，憎寒發熱，後因怒復作）",
+          "coverage": 0.1379,
+          "jaccard": 0.0317,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P103",
+          "person_quote": "一婦人（日晡身癢，內外用追毒祛風之劑）",
+          "coverage": 0.1207,
+          "jaccard": 0.0667,
+          "shared": 7
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C039",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P044-1",
+          "person_quote": "太守朱陽山",
+          "coverage": 0.5833,
+          "jaccard": 0.5234,
+          "shared": 56
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P046-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0833,
+          "jaccard": 0.0465,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P032-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0833,
+          "jaccard": 0.0331,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P011-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0729,
+          "jaccard": 0.0391,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P098",
+          "person_quote": "一婦人（性急善怒，月經不調，內熱口苦，患時瘡）",
+          "coverage": 0.0729,
+          "jaccard": 0.0271,
+          "shared": 7
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C040",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P045-1",
+          "person_quote": "陽山之內",
+          "coverage": 0.5909,
+          "jaccard": 0.35,
+          "shared": 91
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P022-1",
+          "person_quote": "州守胡廷器",
+          "coverage": 0.0584,
+          "jaccard": 0.0386,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P019-1",
+          "person_quote": "一膏粱之客",
+          "coverage": 0.0584,
+          "jaccard": 0.0321,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P015-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0584,
+          "jaccard": 0.029,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P091-1",
+          "person_quote": "一產婦",
+          "coverage": 0.0519,
+          "jaccard": 0.04,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C041",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P052-1",
+          "person_quote": "一男子",
+          "coverage": 0.5577,
+          "jaccard": 0.3694,
+          "shared": 58
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P017-1",
+          "person_quote": "一富商",
+          "coverage": 0.0865,
+          "jaccard": 0.05,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P019-1",
+          "person_quote": "一男子",
+          "coverage": 0.0865,
+          "jaccard": 0.0359,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H1-P006-1",
+          "person_quote": "一男子",
+          "coverage": 0.0769,
+          "jaccard": 0.0488,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P121-1",
+          "person_quote": "司廳陳國華",
+          "coverage": 0.0769,
+          "jaccard": 0.0406,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C042",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P136-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0918,
+          "jaccard": 0.0577,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P081-1",
+          "person_quote": "通府黃廷用",
+          "coverage": 0.0612,
+          "jaccard": 0.0319,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P086",
+          "person_quote": "一儒者（懷抱久郁，先四肢如癘，恪祛風消毒氣血愈虛）",
+          "coverage": 0.0612,
+          "jaccard": 0.0296,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P075-1",
+          "person_quote": "一上舍",
+          "coverage": 0.0612,
+          "jaccard": 0.0253,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P057-1",
+          "person_quote": "庶吉士黃伯鄰",
+          "coverage": 0.0612,
+          "jaccard": 0.0218,
+          "shared": 6
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C043",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P092-1",
+          "person_quote": "職坊陳莪齋",
+          "coverage": 0.7089,
+          "jaccard": 0.5333,
+          "shared": 56
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V5-P111-1",
+          "person_quote": "一男子",
+          "coverage": 0.1139,
+          "jaccard": 0.0672,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V1-P043-1",
+          "person_quote": "一男子",
+          "coverage": 0.0886,
+          "jaccard": 0.0538,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P121-1",
+          "person_quote": "司廳陳國華",
+          "coverage": 0.0759,
+          "jaccard": 0.0345,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P077-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0759,
+          "jaccard": 0.0309,
+          "shared": 6
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C044",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P088-1",
+          "person_quote": "一婦人",
+          "coverage": 0.8077,
+          "jaccard": 0.6058,
+          "shared": 63
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P154-1",
+          "person_quote": "舉人於廷器",
+          "coverage": 0.1154,
+          "jaccard": 0.0577,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P084-1",
+          "person_quote": "一產婦",
+          "coverage": 0.1154,
+          "jaccard": 0.0545,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P120-1",
+          "person_quote": "一膏粱之人",
+          "coverage": 0.1154,
+          "jaccard": 0.0466,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-ZTLY-C-V1-P051-1",
+          "person_quote": "有一患者",
+          "coverage": 0.1026,
+          "jaccard": 0.0406,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C045",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P019-1",
+          "person_quote": "一男子",
+          "coverage": 0.7892,
+          "jaccard": 0.6859,
+          "shared": 131
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P018-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0663,
+          "jaccard": 0.04,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P120-1",
+          "person_quote": "一膏粱之人",
+          "coverage": 0.0602,
+          "jaccard": 0.0357,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P100-1",
+          "person_quote": "上舍周一元",
+          "coverage": 0.0602,
+          "jaccard": 0.0337,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P014-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0602,
+          "jaccard": 0.027,
+          "shared": 10
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C046",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P093-1",
+          "person_quote": "一產婦",
+          "coverage": 0.0845,
+          "jaccard": 0.0408,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P132-1",
+          "person_quote": "表弟婦",
+          "coverage": 0.0563,
+          "jaccard": 0.0325,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P124-1",
+          "person_quote": "長洲庠王天爵",
+          "coverage": 0.0563,
+          "jaccard": 0.0111,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H2-P006-1",
+          "person_quote": "廷評曲汝為",
+          "coverage": 0.0423,
+          "jaccard": 0.0288,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V1-P043-1",
+          "person_quote": "一男子",
+          "coverage": 0.0423,
+          "jaccard": 0.0238,
+          "shared": 3
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C047",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P007-1",
+          "person_quote": "桐石",
+          "coverage": 0.0833,
+          "jaccard": 0.0303,
+          "shared": 2
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P074-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0833,
+          "jaccard": 0.0198,
+          "shared": 2
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P073-1",
+          "person_quote": "一男子",
+          "coverage": 0.0833,
+          "jaccard": 0.0175,
+          "shared": 2
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P009-1",
+          "person_quote": "秀才劉允功",
+          "coverage": 0.0833,
+          "jaccard": 0.0157,
+          "shared": 2
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P016-1",
+          "person_quote": "州同劉禹功",
+          "coverage": 0.0833,
+          "jaccard": 0.0086,
+          "shared": 2
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C048",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V1-P071-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1905,
+          "jaccard": 0.0529,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P124-1",
+          "person_quote": "長洲庠王天爵",
+          "coverage": 0.1746,
+          "jaccard": 0.032,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P116-1",
+          "person_quote": "地官李北川",
+          "coverage": 0.1429,
+          "jaccard": 0.0744,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P028-1",
+          "person_quote": "上舍劉克新",
+          "coverage": 0.127,
+          "jaccard": 0.0552,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P029-1",
+          "person_quote": "一儒者",
+          "coverage": 0.127,
+          "jaccard": 0.0346,
+          "shared": 8
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C049",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P030-1",
+          "person_quote": "一男子",
+          "coverage": 0.2083,
+          "jaccard": 0.1316,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H2-P007-1",
+          "person_quote": "儒者費懷德",
+          "coverage": 0.1667,
+          "jaccard": 0.05,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P070-1",
+          "person_quote": "大司馬王浚川",
+          "coverage": 0.125,
+          "jaccard": 0.0462,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P082-1",
+          "person_quote": "進士劉華甫",
+          "coverage": 0.125,
+          "jaccard": 0.0423,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P132-1",
+          "person_quote": "表弟婦",
+          "coverage": 0.125,
+          "jaccard": 0.039,
+          "shared": 3
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C050",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P030-1",
+          "person_quote": "一男子",
+          "coverage": 0.1346,
+          "jaccard": 0.1094,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P102-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1154,
+          "jaccard": 0.0364,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P073-1",
+          "person_quote": "一上舍",
+          "coverage": 0.0962,
+          "jaccard": 0.0472,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H2-P007-1",
+          "person_quote": "儒者費懷德",
+          "coverage": 0.0962,
+          "jaccard": 0.0467,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P015-1",
+          "person_quote": "州守王用之",
+          "coverage": 0.0769,
+          "jaccard": 0.0364,
+          "shared": 4
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C051",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P086-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1059,
+          "jaccard": 0.0592,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P086",
+          "person_quote": "一儒者（懷抱久郁，先四肢如癘，恪祛風消毒氣血愈虛）",
+          "coverage": 0.1059,
+          "jaccard": 0.0481,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P121-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1059,
+          "jaccard": 0.0421,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P026-1",
+          "person_quote": "通府張敬之",
+          "coverage": 0.1059,
+          "jaccard": 0.0331,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P012-1",
+          "person_quote": "一妊娠",
+          "coverage": 0.0824,
+          "jaccard": 0.056,
+          "shared": 7
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V01-C052",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P121-1",
+          "person_quote": "司廳陳國華",
+          "coverage": 0.0517,
+          "jaccard": 0.0338,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P132-1",
+          "person_quote": "表弟婦",
+          "coverage": 0.046,
+          "jaccard": 0.036,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P093-1",
+          "person_quote": "一產婦",
+          "coverage": 0.046,
+          "jaccard": 0.0323,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P125-1",
+          "person_quote": "錦衣李大用",
+          "coverage": 0.046,
+          "jaccard": 0.0202,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P028-1",
+          "person_quote": "一婦人",
+          "coverage": 0.046,
+          "jaccard": 0.0186,
+          "shared": 8
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C001",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P099-1",
+          "person_quote": "一膏粱之人",
+          "coverage": 0.087,
+          "jaccard": 0.0395,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P121-1",
+          "person_quote": "司廳陳國華",
+          "coverage": 0.087,
+          "jaccard": 0.0366,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P081-1",
+          "person_quote": "通府黃廷用",
+          "coverage": 0.0725,
+          "jaccard": 0.0313,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P018",
+          "person_quote": "一儒者（自知醫，遍身生瘡搔癢，服八珍荊防之類益甚，氣血虛熱；繼娶後兩足生瘡）",
+          "coverage": 0.058,
+          "jaccard": 0.0288,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H1-P011-1",
+          "person_quote": "一男子",
+          "coverage": 0.058,
+          "jaccard": 0.024,
+          "shared": 4
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C002",
+      "top5": [
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P096",
+          "person_quote": "一男子（足三陰虛患血風瘡症，誤服祛風散毒之劑，不越月而歿）",
+          "coverage": 0.0769,
+          "jaccard": 0.0367,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V4-P025-1",
+          "person_quote": "一男子",
+          "coverage": 0.0769,
+          "jaccard": 0.0336,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P026-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0577,
+          "jaccard": 0.0313,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P063-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0577,
+          "jaccard": 0.0244,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P110-1",
+          "person_quote": "一男子",
+          "coverage": 0.0577,
+          "jaccard": 0.0216,
+          "shared": 3
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C003",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P083-1",
+          "person_quote": "光祿柴黼庵",
+          "coverage": 0.7083,
+          "jaccard": 0.5574,
+          "shared": 34
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P108-1",
+          "person_quote": "一男子",
+          "coverage": 0.2292,
+          "jaccard": 0.0957,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P112-1",
+          "person_quote": "一男子",
+          "coverage": 0.2292,
+          "jaccard": 0.0932,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P051-1",
+          "person_quote": "一男子",
+          "coverage": 0.2083,
+          "jaccard": 0.1282,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P092-1",
+          "person_quote": "一婦人",
+          "coverage": 0.2083,
+          "jaccard": 0.1111,
+          "shared": 10
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C004",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P084-1",
+          "person_quote": "舊僚錢可久",
+          "coverage": 0.7097,
+          "jaccard": 0.5641,
+          "shared": 44
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P031-1",
+          "person_quote": "一男子",
+          "coverage": 0.0645,
+          "jaccard": 0.0364,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P119-1",
+          "person_quote": "職方王用之",
+          "coverage": 0.0484,
+          "jaccard": 0.033,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P091-1",
+          "person_quote": "一產婦",
+          "coverage": 0.0484,
+          "jaccard": 0.0265,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0492",
+          "person_quote": "侍御陸釣雪子（患痔瘡，彼執用寒凉之藥，肢體倦怠，肛門重墜大便不實）",
+          "coverage": 0.0484,
+          "jaccard": 0.0254,
+          "shared": 3
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C005",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P089-2",
+          "person_quote": "羅給事",
+          "coverage": 0.2031,
+          "jaccard": 0.1548,
+          "shared": 13
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P093-1",
+          "person_quote": "一產婦",
+          "coverage": 0.1875,
+          "jaccard": 0.0896,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P124-1",
+          "person_quote": "長洲庠王天爵",
+          "coverage": 0.1406,
+          "jaccard": 0.0259,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P088-1",
+          "person_quote": "一男子",
+          "coverage": 0.125,
+          "jaccard": 0.0842,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P053-1",
+          "person_quote": "儒者楊文魁",
+          "coverage": 0.125,
+          "jaccard": 0.0541,
+          "shared": 8
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C006",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P095-1",
+          "person_quote": "一上舍",
+          "coverage": 0.2195,
+          "jaccard": 0.12,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P075-1",
+          "person_quote": "儒者楊啟元",
+          "coverage": 0.0732,
+          "jaccard": 0.0366,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P004-1",
+          "person_quote": "一男子",
+          "coverage": 0.0732,
+          "jaccard": 0.0361,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0234",
+          "person_quote": "張廷評子（停食面赤，誤服清熱發散之劑後腹脹痰喘倦怠惡寒）",
+          "coverage": 0.0732,
+          "jaccard": 0.0341,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P091-1",
+          "person_quote": "一產婦",
+          "coverage": 0.0732,
+          "jaccard": 0.0326,
+          "shared": 3
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C007",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P091-1",
+          "person_quote": "太常邊華泉",
+          "coverage": 0.4868,
+          "jaccard": 0.3491,
+          "shared": 37
+        },
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0359",
+          "person_quote": "太常邊華泉子（三歲，面生小瘡，内服發散外敷蝕藥後面目腫焮）",
+          "coverage": 0.1184,
+          "jaccard": 0.0692,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P104-1",
+          "person_quote": "大尹曹時用",
+          "coverage": 0.1184,
+          "jaccard": 0.0616,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0329",
+          "person_quote": "吏部姚海山子（口内生瘡，誤服寒凉之劑後更加發熱飲湯不絶）",
+          "coverage": 0.1053,
+          "jaccard": 0.0784,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P094-1",
+          "person_quote": "通府薛允頫",
+          "coverage": 0.0921,
+          "jaccard": 0.0603,
+          "shared": 7
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C008",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P090-1",
+          "person_quote": "少宗伯顧東江",
+          "coverage": 0.8028,
+          "jaccard": 0.6706,
+          "shared": 57
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P098-1",
+          "person_quote": "先母",
+          "coverage": 0.1127,
+          "jaccard": 0.0576,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P097-1",
+          "person_quote": "一老婦",
+          "coverage": 0.0704,
+          "jaccard": 0.0307,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P034-1",
+          "person_quote": "馬生",
+          "coverage": 0.0704,
+          "jaccard": 0.0291,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P045-1",
+          "person_quote": "陽山之內",
+          "coverage": 0.0704,
+          "jaccard": 0.019,
+          "shared": 5
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C009",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P092-1",
+          "person_quote": "廷評曲汝為",
+          "coverage": 0.6071,
+          "jaccard": 0.425,
+          "shared": 34
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P022-1",
+          "person_quote": "山妻趙氏",
+          "coverage": 0.0893,
+          "jaccard": 0.015,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H2-P006-1",
+          "person_quote": "廷評曲汝為",
+          "coverage": 0.0714,
+          "jaccard": 0.0455,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P096-1",
+          "person_quote": "一老人",
+          "coverage": 0.0714,
+          "jaccard": 0.0342,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P090-1",
+          "person_quote": "少宗伯顧東江",
+          "coverage": 0.0714,
+          "jaccard": 0.0325,
+          "shared": 4
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C010",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P093-1",
+          "person_quote": "判官汪天錫",
+          "coverage": 0.7209,
+          "jaccard": 0.5254,
+          "shared": 31
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P094-1",
+          "person_quote": "一產婦",
+          "coverage": 0.093,
+          "jaccard": 0.0435,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V8-P087-1",
+          "person_quote": "一男子",
+          "coverage": 0.0698,
+          "jaccard": 0.0441,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P095-1",
+          "person_quote": "一上舍",
+          "coverage": 0.0698,
+          "jaccard": 0.0361,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P089-1",
+          "person_quote": "崔司空",
+          "coverage": 0.0698,
+          "jaccard": 0.0309,
+          "shared": 3
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C011",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P094-1",
+          "person_quote": "通府薛允頫",
+          "coverage": 0.4884,
+          "jaccard": 0.3043,
+          "shared": 21
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P077-1",
+          "person_quote": "舉人於時正",
+          "coverage": 0.186,
+          "jaccard": 0.0684,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P017",
+          "person_quote": "一男子（患前症多在臀腳，勞役則癢益甚，脾氣下陷）",
+          "coverage": 0.186,
+          "jaccard": 0.063,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0329",
+          "person_quote": "吏部姚海山子（口内生瘡，誤服寒凉之劑後更加發熱飲湯不絶）",
+          "coverage": 0.1628,
+          "jaccard": 0.1,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P088-1",
+          "person_quote": "一男子",
+          "coverage": 0.1628,
+          "jaccard": 0.0933,
+          "shared": 7
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C012",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P020-1",
+          "person_quote": "府庠李達卿",
+          "coverage": 0.175,
+          "jaccard": 0.042,
+          "shared": 14
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H1-P004-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1625,
+          "jaccard": 0.1092,
+          "shared": 13
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P073-1",
+          "person_quote": "一上舍",
+          "coverage": 0.15,
+          "jaccard": 0.0945,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P063-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1375,
+          "jaccard": 0.0769,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H1-P010-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1375,
+          "jaccard": 0.0361,
+          "shared": 11
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C013",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P098-1",
+          "person_quote": "先母",
+          "coverage": 0.7436,
+          "jaccard": 0.6042,
+          "shared": 58
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P090-1",
+          "person_quote": "少宗伯顧東江",
+          "coverage": 0.0769,
+          "jaccard": 0.042,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P034-1",
+          "person_quote": "馬生",
+          "coverage": 0.0769,
+          "jaccard": 0.0337,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P025-1",
+          "person_quote": "進士王汝和",
+          "coverage": 0.0641,
+          "jaccard": 0.0323,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P100-1",
+          "person_quote": "上舍周一元",
+          "coverage": 0.0641,
+          "jaccard": 0.0234,
+          "shared": 5
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C014",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P099-1",
+          "person_quote": "橫金陳梓園",
+          "coverage": 0.3492,
+          "jaccard": 0.1272,
+          "shared": 22
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P077-1",
+          "person_quote": "一婦人",
+          "coverage": 0.127,
+          "jaccard": 0.0526,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P101-1",
+          "person_quote": "冬官朱省庵",
+          "coverage": 0.0952,
+          "jaccard": 0.0326,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P074-1",
+          "person_quote": "儒者胡濟之",
+          "coverage": 0.0794,
+          "jaccard": 0.0321,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P015-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0794,
+          "jaccard": 0.0224,
+          "shared": 5
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C015",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P110-1",
+          "person_quote": "東洞庭馬志卿",
+          "coverage": 0.1781,
+          "jaccard": 0.114,
+          "shared": 13
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V1-P071-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1781,
+          "jaccard": 0.0551,
+          "shared": 13
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P053-1",
+          "person_quote": "一男子",
+          "coverage": 0.137,
+          "jaccard": 0.0649,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P039-1",
+          "person_quote": "一產婦",
+          "coverage": 0.1096,
+          "jaccard": 0.0597,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P019-1",
+          "person_quote": "一男子",
+          "coverage": 0.1096,
+          "jaccard": 0.0362,
+          "shared": 8
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C016",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P101-1",
+          "person_quote": "冬官朱省庵",
+          "coverage": 0.6545,
+          "jaccard": 0.4364,
+          "shared": 72
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P077-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0818,
+          "jaccard": 0.0455,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P072-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0636,
+          "jaccard": 0.0452,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P064",
+          "person_quote": "一小兒（遍身生瘡大便下血發熱作渴腹大青筋眉毛漸落）",
+          "coverage": 0.0636,
+          "jaccard": 0.0407,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P049-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0636,
+          "jaccard": 0.0402,
+          "shared": 7
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C017",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P135-1",
+          "person_quote": "一婦人",
+          "coverage": 0.6047,
+          "jaccard": 0.4522,
+          "shared": 52
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P007-1",
+          "person_quote": "一妊娠",
+          "coverage": 0.2093,
+          "jaccard": 0.1333,
+          "shared": 18
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P018-1",
+          "person_quote": "一產婦",
+          "coverage": 0.1047,
+          "jaccard": 0.0769,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H1-P009-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1047,
+          "jaccard": 0.0629,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P165-1",
+          "person_quote": "一婦人",
+          "coverage": 0.093,
+          "jaccard": 0.053,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C018",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P107-1",
+          "person_quote": "一上舍",
+          "coverage": 0.7582,
+          "jaccard": 0.5074,
+          "shared": 69
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P069-1",
+          "person_quote": "吳江晚生沈察",
+          "coverage": 0.1209,
+          "jaccard": 0.0355,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H1-P004-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1099,
+          "jaccard": 0.0752,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P063-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1099,
+          "jaccard": 0.0645,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P026-1",
+          "person_quote": "通府張敬之",
+          "coverage": 0.1099,
+          "jaccard": 0.0361,
+          "shared": 10
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C019",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P108-1",
+          "person_quote": "一婦人",
+          "coverage": 0.7091,
+          "jaccard": 0.6,
+          "shared": 39
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P057-1",
+          "person_quote": "一婦人",
+          "coverage": 0.6545,
+          "jaccard": 0.507,
+          "shared": 36
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P156-1",
+          "person_quote": "一婦人",
+          "coverage": 0.2182,
+          "jaccard": 0.0909,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P029-1",
+          "person_quote": "一儒者",
+          "coverage": 0.2182,
+          "jaccard": 0.0548,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P140-1",
+          "person_quote": "一儒者",
+          "coverage": 0.2,
+          "jaccard": 0.1122,
+          "shared": 11
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C020",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P111-1",
+          "person_quote": "一婦人",
+          "coverage": 0.5946,
+          "jaccard": 0.4074,
+          "shared": 22
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P063-1",
+          "person_quote": "一儒者",
+          "coverage": 0.2703,
+          "jaccard": 0.099,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H1-P004-1",
+          "person_quote": "一儒者",
+          "coverage": 0.2432,
+          "jaccard": 0.1125,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P052-1",
+          "person_quote": "儒者周雨峰",
+          "coverage": 0.2432,
+          "jaccard": 0.0796,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P047-1",
+          "person_quote": "一婦人",
+          "coverage": 0.2162,
+          "jaccard": 0.0909,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C021",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P007-1",
+          "person_quote": "一儒者",
+          "coverage": 0.6515,
+          "jaccard": 0.43,
+          "shared": 43
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P033-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1364,
+          "jaccard": 0.0457,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P029-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1364,
+          "jaccard": 0.0386,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P083",
+          "person_quote": "一男子（愈後寒熱往來，體瘦倦怠）",
+          "coverage": 0.1212,
+          "jaccard": 0.0769,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P079-1",
+          "person_quote": "一男子",
+          "coverage": 0.1212,
+          "jaccard": 0.0593,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C022",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P128-1",
+          "person_quote": "上舍史瞻之",
+          "coverage": 0.5469,
+          "jaccard": 0.3241,
+          "shared": 35
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P025-1",
+          "person_quote": "趙州守",
+          "coverage": 0.1563,
+          "jaccard": 0.0671,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P020-1",
+          "person_quote": "府庠李達卿",
+          "coverage": 0.1563,
+          "jaccard": 0.0312,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P009-1",
+          "person_quote": "秀才劉允功",
+          "coverage": 0.1406,
+          "jaccard": 0.0563,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P027-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1406,
+          "jaccard": 0.0288,
+          "shared": 9
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C023",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P071-1",
+          "person_quote": "一儒者",
+          "coverage": 0.2338,
+          "jaccard": 0.1184,
+          "shared": 18
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P007-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1948,
+          "jaccard": 0.0987,
+          "shared": 15
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P029",
+          "person_quote": "一男子（脾腎氣血虛熱，恪服四物黃柏知母之類元氣愈虛；後至閩為商遍身搔癢）",
+          "coverage": 0.1688,
+          "jaccard": 0.0681,
+          "shared": 13
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P123-1",
+          "person_quote": "中書鮑希伏",
+          "coverage": 0.1558,
+          "jaccard": 0.0714,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P042-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1299,
+          "jaccard": 0.0787,
+          "shared": 10
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C024",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P130-1",
+          "person_quote": "一男子",
+          "coverage": 0.8143,
+          "jaccard": 0.7215,
+          "shared": 57
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P027-1",
+          "person_quote": "大尹徐克明",
+          "coverage": 0.1714,
+          "jaccard": 0.0563,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P083",
+          "person_quote": "一男子（愈後寒熱往來，體瘦倦怠）",
+          "coverage": 0.1429,
+          "jaccard": 0.0943,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P079-1",
+          "person_quote": "一男子",
+          "coverage": 0.1429,
+          "jaccard": 0.073,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P078-1",
+          "person_quote": "一男子",
+          "coverage": 0.1429,
+          "jaccard": 0.0714,
+          "shared": 10
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C025",
+      "top5": [
+        {
+          "core_case_id": "XJ-ZTLY-C-V1-P106-1",
+          "person_quote": "云間曹子容",
+          "coverage": 0.0676,
+          "jaccard": 0.0275,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P088-1",
+          "person_quote": "一男子",
+          "coverage": 0.0541,
+          "jaccard": 0.0325,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P107-1",
+          "person_quote": "一男子",
+          "coverage": 0.0541,
+          "jaccard": 0.025,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V7-P113-1",
+          "person_quote": "一男子",
+          "coverage": 0.0405,
+          "jaccard": 0.0306,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V2-P051-1",
+          "person_quote": "一男子",
+          "coverage": 0.0405,
+          "jaccard": 0.0294,
+          "shared": 3
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C026",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P073-1",
+          "person_quote": "一男子",
+          "coverage": 0.0364,
+          "jaccard": 0.0239,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P015-1",
+          "person_quote": "州守王用之",
+          "coverage": 0.0303,
+          "jaccard": 0.0225,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P060-1",
+          "person_quote": "羅工部",
+          "coverage": 0.0303,
+          "jaccard": 0.0204,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H1-P011-1",
+          "person_quote": "一男子",
+          "coverage": 0.0303,
+          "jaccard": 0.0191,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P124-1",
+          "person_quote": "武選汪用之",
+          "coverage": 0.0303,
+          "jaccard": 0.017,
+          "shared": 5
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C027",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P124-1",
+          "person_quote": "武選汪用之",
+          "coverage": 0.49,
+          "jaccard": 0.2649,
+          "shared": 49
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P081-1",
+          "person_quote": "通府黃廷用",
+          "coverage": 0.1,
+          "jaccard": 0.0538,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P128-1",
+          "person_quote": "上舍史瞻之",
+          "coverage": 0.07,
+          "jaccard": 0.0407,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V4-P025-1",
+          "person_quote": "一男子",
+          "coverage": 0.06,
+          "jaccard": 0.0364,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P125-1",
+          "person_quote": "一男子",
+          "coverage": 0.05,
+          "jaccard": 0.0294,
+          "shared": 5
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C028",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P129-1",
+          "person_quote": "儒者張克明",
+          "coverage": 0.6809,
+          "jaccard": 0.5333,
+          "shared": 64
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P029-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1064,
+          "jaccard": 0.0699,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P050-1",
+          "person_quote": "上舍張克恭",
+          "coverage": 0.0745,
+          "jaccard": 0.0315,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0231",
+          "person_quote": "杜欽天之子（停食，大便不通，四肢赤色）",
+          "coverage": 0.0638,
+          "jaccard": 0.0432,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P125-1",
+          "person_quote": "錦衣李大用",
+          "coverage": 0.0638,
+          "jaccard": 0.0188,
+          "shared": 6
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C029",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P121-1",
+          "person_quote": "司廳陳國華",
+          "coverage": 0.7742,
+          "jaccard": 0.5902,
+          "shared": 72
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P020-1",
+          "person_quote": "府庠李達卿",
+          "coverage": 0.129,
+          "jaccard": 0.0345,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P123-1",
+          "person_quote": "中書鮑希伏",
+          "coverage": 0.0753,
+          "jaccard": 0.037,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P090-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0753,
+          "jaccard": 0.0357,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-ZTLY-C-V1-P037-1",
+          "person_quote": "有一患者",
+          "coverage": 0.0753,
+          "jaccard": 0.0313,
+          "shared": 7
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C030",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P123-1",
+          "person_quote": "中書鮑希伏",
+          "coverage": 0.6867,
+          "jaccard": 0.4419,
+          "shared": 57
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P029",
+          "person_quote": "一男子（脾腎氣血虛熱，恪服四物黃柏知母之類元氣愈虛；後至閩為商遍身搔癢）",
+          "coverage": 0.2169,
+          "jaccard": 0.0938,
+          "shared": 18
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P020-1",
+          "person_quote": "府庠李達卿",
+          "coverage": 0.1807,
+          "jaccard": 0.0448,
+          "shared": 15
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P019-1",
+          "person_quote": "一膏粱之客",
+          "coverage": 0.1687,
+          "jaccard": 0.0686,
+          "shared": 14
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P027-1",
+          "person_quote": "大尹徐克明",
+          "coverage": 0.1687,
+          "jaccard": 0.0625,
+          "shared": 14
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C031",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P133-1",
+          "person_quote": "一婦人",
+          "coverage": 1,
+          "jaccard": 0.7636,
+          "shared": 42
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P136-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1667,
+          "jaccard": 0.0686,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P078-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1667,
+          "jaccard": 0.0619,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H1-P007-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1667,
+          "jaccard": 0.0522,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P106",
+          "person_quote": "一婦人（遍身疙瘩搔癢，敷追毒之藥，成瘡出水）",
+          "coverage": 0.1429,
+          "jaccard": 0.0448,
+          "shared": 6
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C032",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P131-1",
+          "person_quote": "一婦人",
+          "coverage": 0.5152,
+          "jaccard": 0.3333,
+          "shared": 34
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P037",
+          "person_quote": "一婦人（性急善怒，月經不調，內熱口苦，患疙瘩作癢）",
+          "coverage": 0.1667,
+          "jaccard": 0.0292,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P131-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1364,
+          "jaccard": 0.1071,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P011-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1364,
+          "jaccard": 0.0612,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P140-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1364,
+          "jaccard": 0.0596,
+          "shared": 9
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C033",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P125-1",
+          "person_quote": "錦衣李大用",
+          "coverage": 0.5616,
+          "jaccard": 0.278,
+          "shared": 82
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P123-1",
+          "person_quote": "中書鮑希伏",
+          "coverage": 0.089,
+          "jaccard": 0.0551,
+          "shared": 13
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P068-1",
+          "person_quote": "舉人陳履賢",
+          "coverage": 0.089,
+          "jaccard": 0.0386,
+          "shared": 13
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P017-1",
+          "person_quote": "一富商",
+          "coverage": 0.0616,
+          "jaccard": 0.0405,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P077-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0616,
+          "jaccard": 0.0349,
+          "shared": 9
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C034",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P126-1",
+          "person_quote": "絲客姚荃者",
+          "coverage": 0.5,
+          "jaccard": 0.235,
+          "shared": 47
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P007-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0851,
+          "jaccard": 0.0455,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P125-1",
+          "person_quote": "錦衣李大用",
+          "coverage": 0.0851,
+          "jaccard": 0.0252,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P020-1",
+          "person_quote": "府庠李達卿",
+          "coverage": 0.0745,
+          "jaccard": 0.0198,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P071-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0638,
+          "jaccard": 0.0331,
+          "shared": 6
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C035",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P054-1",
+          "person_quote": "家母",
+          "coverage": 0.3171,
+          "jaccard": 0.1026,
+          "shared": 39
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P138-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0569,
+          "jaccard": 0.0395,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P158-1",
+          "person_quote": "一男子",
+          "coverage": 0.0407,
+          "jaccard": 0.0296,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P008-1",
+          "person_quote": "昆庠吳輔之父",
+          "coverage": 0.0407,
+          "jaccard": 0.0292,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P072-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0325,
+          "jaccard": 0.0234,
+          "shared": 4
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C036",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P114-1",
+          "person_quote": "大參李北泉",
+          "coverage": 0.6429,
+          "jaccard": 0.4091,
+          "shared": 45
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P065",
+          "person_quote": "一小兒（十五歲，遍身似疥非疥膿水淋漓晡熱口乾形體骨立四年，腎肝之症）",
+          "coverage": 0.1,
+          "jaccard": 0.0417,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P149-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0857,
+          "jaccard": 0.037,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V1-P086",
+          "person_quote": "一儒者（懷抱久郁，先四肢如癘，恪祛風消毒氣血愈虛）",
+          "coverage": 0.0857,
+          "jaccard": 0.0343,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P039",
+          "person_quote": "一婦人（患前症膿水淋漓發熱作渴，肝脾虧損虛熱；又產後患疥）",
+          "coverage": 0.0857,
+          "jaccard": 0.0284,
+          "shared": 6
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C037",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P071-1",
+          "person_quote": "一儒者",
+          "coverage": 0.2407,
+          "jaccard": 0.097,
+          "shared": 13
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P080-1",
+          "person_quote": "一產婦",
+          "coverage": 0.2222,
+          "jaccard": 0.1463,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P020",
+          "person_quote": "稽勳季龍岡（遍身患此，腿足為甚，日晡益焮，腎經虛熱）",
+          "coverage": 0.2037,
+          "jaccard": 0.131,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0038",
+          "person_quote": "大尹周應昌子（年十五，患此恪用化痰等劑，虛症悉至）",
+          "coverage": 0.2037,
+          "jaccard": 0.0973,
+          "shared": 11
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P163-1",
+          "person_quote": "一上舍",
+          "coverage": 0.1852,
+          "jaccard": 0.0952,
+          "shared": 10
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C038",
+      "top5": [
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0521",
+          "person_quote": "司徒李杏岡仲子（小便澁滯腫痛寒熱，肝經濕熱；後見内熱倦怠兼脾氣虚弱）",
+          "coverage": 0.1321,
+          "jaccard": 0.0729,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P153-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1321,
+          "jaccard": 0.0619,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P091-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1321,
+          "jaccard": 0.029,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P058-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1132,
+          "jaccard": 0.0556,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P107-1",
+          "person_quote": "一男子",
+          "coverage": 0.1132,
+          "jaccard": 0.0438,
+          "shared": 6
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C039",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P016-1",
+          "person_quote": "一婦人",
+          "coverage": 0.6866,
+          "jaccard": 0.5349,
+          "shared": 46
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P160-1",
+          "person_quote": "一婦人",
+          "coverage": 0.5224,
+          "jaccard": 0.3608,
+          "shared": 35
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P058-1",
+          "person_quote": "一儒者",
+          "coverage": 0.1791,
+          "jaccard": 0.1034,
+          "shared": 12
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P042-1",
+          "person_quote": "唐儀部",
+          "coverage": 0.1493,
+          "jaccard": 0.0893,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P038-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1194,
+          "jaccard": 0.062,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C040",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P016-1",
+          "person_quote": "州同劉禹功",
+          "coverage": 0.1456,
+          "jaccard": 0.0502,
+          "shared": 15
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P019-1",
+          "person_quote": "一男子",
+          "coverage": 0.1359,
+          "jaccard": 0.0571,
+          "shared": 14
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P062-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1262,
+          "jaccard": 0.0774,
+          "shared": 13
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P017-1",
+          "person_quote": "一富商",
+          "coverage": 0.0971,
+          "jaccard": 0.0562,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P103-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0971,
+          "jaccard": 0.0513,
+          "shared": 10
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C041",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P082-1",
+          "person_quote": "進士劉華甫",
+          "coverage": 0.2258,
+          "jaccard": 0.0946,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P160-1",
+          "person_quote": "一婦人",
+          "coverage": 0.2258,
+          "jaccard": 0.0787,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V2-P074-1",
+          "person_quote": "一產婦",
+          "coverage": 0.1935,
+          "jaccard": 0.0536,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P095-1",
+          "person_quote": "一上舍",
+          "coverage": 0.129,
+          "jaccard": 0.0571,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P088-1",
+          "person_quote": "一男子",
+          "coverage": 0.129,
+          "jaccard": 0.05,
+          "shared": 4
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C042",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P013-1",
+          "person_quote": "一婦人",
+          "coverage": 0.25,
+          "jaccard": 0.082,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P047-1",
+          "person_quote": "一婦人",
+          "coverage": 0.25,
+          "jaccard": 0.0676,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P041-1",
+          "person_quote": "一婦人",
+          "coverage": 0.25,
+          "jaccard": 0.0549,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P040-1",
+          "person_quote": "一婦人",
+          "coverage": 0.25,
+          "jaccard": 0.0521,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P046-1",
+          "person_quote": "一婦人",
+          "coverage": 0.25,
+          "jaccard": 0.0505,
+          "shared": 5
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C043",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P152-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1379,
+          "jaccard": 0.0625,
+          "shared": 4
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H3-P023-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1034,
+          "jaccard": 0.0517,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P080-1",
+          "person_quote": "一室女",
+          "coverage": 0.1034,
+          "jaccard": 0.0517,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-LZWKFH-C-V8-P031-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1034,
+          "jaccard": 0.0484,
+          "shared": 3
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P048-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1034,
+          "jaccard": 0.0484,
+          "shared": 3
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C044",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P010-1",
+          "person_quote": "儒者楊澤之",
+          "coverage": 0.9577,
+          "jaccard": 0.9189,
+          "shared": 68
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P029-1",
+          "person_quote": "儒者楊澤之",
+          "coverage": 0.4648,
+          "jaccard": 0.292,
+          "shared": 33
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P082-1",
+          "person_quote": "儒者章立之",
+          "coverage": 0.1127,
+          "jaccard": 0.0645,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P049-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1127,
+          "jaccard": 0.062,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V1-P069-1",
+          "person_quote": "吳江晚生沈察",
+          "coverage": 0.1127,
+          "jaccard": 0.0273,
+          "shared": 8
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C045",
+      "top5": [
+        {
+          "core_case_id": "XJ-BYCY-C-V5-L0052",
+          "person_quote": "一女子（年十六，經事不調，項側兩臂胸乳脇肋兩股兩腿内外膁有核如榛如豆不計其數）",
+          "coverage": 0.4086,
+          "jaccard": 0.2184,
+          "shared": 38
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H2-P010-1",
+          "person_quote": "一男子",
+          "coverage": 0.0645,
+          "jaccard": 0.0408,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H5-P011-1",
+          "person_quote": "秋官葉",
+          "coverage": 0.0645,
+          "jaccard": 0.033,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P149-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0645,
+          "jaccard": 0.0324,
+          "shared": 6
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P029-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0645,
+          "jaccard": 0.0228,
+          "shared": 6
+        }
+      ],
+      "priority": "priority_text_review",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C046",
+      "top5": [
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P013-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1311,
+          "jaccard": 0.0816,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P014-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1311,
+          "jaccard": 0.0672,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKCZ-C-V1-P140-1",
+          "person_quote": "一婦人",
+          "coverage": 0.1148,
+          "jaccard": 0.0473,
+          "shared": 7
+        },
+        {
+          "core_case_id": "XJ-KCLY-C-H2-P013-1",
+          "person_quote": "一婦人",
+          "coverage": 0.082,
+          "jaccard": 0.0588,
+          "shared": 5
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V1-P048-1",
+          "person_quote": "一婦人",
+          "coverage": 0.082,
+          "jaccard": 0.05,
+          "shared": 5
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    },
+    {
+      "candidate_id": "XJ05-MYZ-V02-C047",
+      "top5": [
+        {
+          "core_case_id": "XJ-WKSY-C-V2-P013-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0847,
+          "jaccard": 0.0649,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P037",
+          "person_quote": "一婦人（性急善怒，月經不調，內熱口苦，患疙瘩作癢）",
+          "coverage": 0.0847,
+          "jaccard": 0.0233,
+          "shared": 10
+        },
+        {
+          "core_case_id": "XJ-LYJY-C-V2-P030",
+          "person_quote": "一婦人（經水先期，勞役或氣惱則寒熱搔癢，心肝二經風熱）",
+          "coverage": 0.0763,
+          "jaccard": 0.0169,
+          "shared": 9
+        },
+        {
+          "core_case_id": "XJ-WKSY-C-V3-P041-1",
+          "person_quote": "一婦人",
+          "coverage": 0.0678,
+          "jaccard": 0.043,
+          "shared": 8
+        },
+        {
+          "core_case_id": "XJ-NKZY-C-V2-P090-1",
+          "person_quote": "一儒者",
+          "coverage": 0.0678,
+          "jaccard": 0.0364,
+          "shared": 8
+        }
+      ],
+      "priority": "low_similarity",
+      "status": "candidate_not_confirmed_same_patient"
+    }
+  ]
+}
