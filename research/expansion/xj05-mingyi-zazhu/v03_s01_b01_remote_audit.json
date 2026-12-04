@@ -1,0 +1,17 @@
+{
+  "reviewed_commit": "faa6b45777ac02bba2e842dd23867dc821b2d9d0",
+  "source_blob": "d10846444100f877cd4b18c564eab7adb29aa917",
+  "rows": 173,
+  "codepoints": 3497,
+  "cases": 17,
+  "layers": 40,
+  "errors": [],
+  "old_ci": [
+    {
+      "id": 47315506830,
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "method": "independent remote read-back against original source; exact physical rows and leaf map; ordered candidate spans; clinical layers and full coverage; pending overlay."
+}

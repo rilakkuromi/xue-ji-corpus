@@ -5,7 +5,7 @@
   "source_commit": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
   "source_blob_sha": "9f28d5690cd69452a7d41abe90f213d6fe0fe42f",
   "volume_inventory": "6/6 header inspection",
-  "volume_text_read": "2/6 (volumes 20–21 electronic coverage; no claim of full visual review)",
+  "volume_text_read": "2/6 complete; volume 22 partial lines 12–206",
   "v01_half_leaves": 118,
   "source_lines": 944,
   "source_codepoints": 19077,
@@ -21,7 +21,7 @@
   "scan_verified": 0,
   "expert_verified": 0,
   "validation": "JS exact span and coverage checks passed both pre-commit and remote read-back, original source blob identical; full existing Python suite not executed; core unchanged",
-  "next": "先取P0逐页图，补整案图读；对读S5优先线索及MYZ-005；卷22电子原文续做；新专项Python待CI。",
+  "next": "卷22续医论第207行牙床腫痛；跨书筛查首批17条；P0书影待辅助专项；新专项Python待CI。",
   "cross_book_screen": {
     "core_cases": 1532,
     "candidates": 52,
@@ -31,7 +31,7 @@
     "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
     "status": "machine_screen_complete; selected leads model text compared; no confirmed merges"
   },
-  "latest_batch": "v02-completion-cross_reference_review",
+  "latest_batch": "v03-s01-b01",
   "reviewed_commit": "714861620bba8928fa3d1698023c2b3091250812",
   "independent_audit": {
     "file": "v01_independent_audit.json",
@@ -41,7 +41,7 @@
     "scan_verified": 0,
     "expert_verified": 0
   },
-  "previous_head": "01c158835c93e5ac2c8d81bf306d70d9125463be",
+  "previous_head": "faa6b45777ac02bba2e842dd23867dc821b2d9d0",
   "v02": {
     "section": "泄㵼",
     "section_index": 1,
@@ -79,7 +79,7 @@
     "next_source_line": 290,
     "validation": "Independent remote read-back: 133 rows, 9 candidates and 44 layer spans, 2655 codepoints; errors 0. Python pending."
   },
-  "cumulative_candidates": 99,
+  "cumulative_candidates": 116,
   "v02_sections_completed": 6,
   "v02_cross_book_screen": {
     "file": "v02_cross_book_screen_s01_s02.json",
@@ -249,5 +249,56 @@
     "delivery_request": "Reuse exact local render path and registered SHA-256; deliver individual PNG/JPEG files addressable by GitHub fetch_file, not ZIP-only. For JPEG derivative record original PNG SHA, derivative SHA, dimensions and mapping. No new scan download required. P0 first. Additional issue MYZ-005 needs v21 51b–52b plus context; not included in case queue unless covered.",
     "status": "requested_in_main_research_not_yet_delivered",
     "file": "scan_delivery_queue_v01_v02.jsonl"
+  },
+  "v03_s01_b01": {
+    "source": "Kanseki Repository KR3e0070 WYG",
+    "commit": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+    "blob": "d10846444100f877cd4b18c564eab7adb29aa917",
+    "url": "https://github.com/kanripo/KR3e0070/blob/209c8bf77fe33f1e533689e83a73861403d5eb9e/KR3e0070_022.txt",
+    "section": "續醫論",
+    "batch": "01",
+    "lines": [
+      12,
+      206
+    ],
+    "next_source_line": 207,
+    "leaves": "1a–12a",
+    "physical_text_rows": 173,
+    "codepoints": 3497,
+    "layer_segments": 40,
+    "candidates": 17,
+    "attribution_counts": {
+      "xue_ji_context": 5,
+      "wang_lun_probable": 3,
+      "xue_ji_explicit": 9
+    },
+    "coordinate_scope": "section_v03_s01_batch01; Unicode codepoints, physical rows unique volume-wide",
+    "rights": "Kanseki Repository attribution and CC BY-SA 4.0 organization license, per-file license absent; see prior source_register.json.",
+    "layer_boundary_note": "Nonclinical role uses indentation proxy, embedded quotes including 東垣先生云 need separate role refinement. Clinical spans are manually anchored to exact text; no scan or expert review.",
+    "status": "electronic_partial_volume",
+    "validation": "Independent remote read-back errors 0; specialist Python pending",
+    "prior_head": "42f1e37d564e25187ab7d0f71a766ed91c17bb72",
+    "previous_roster_count": 99,
+    "cumulative_candidate_count": 116,
+    "overlay_note": "Separate V03 batch overlay; old 99-row overlay frozen for prior validators.",
+    "issues": [
+      "Line 50 &KR1840; and line 164 &KR0037; retained as source placeholders.",
+      "Line 109 cross-reference 異症名要 unresolved.",
+      "Three original-discourse cases are not attributable to Xue Ji merely due to first-person narration."
+    ],
+    "remote_audit": "v03_s01_b01_remote_audit.json",
+    "remote_checked_commit": "faa6b45777ac02bba2e842dd23867dc821b2d9d0"
+  },
+  "current_aggregate_scan": {
+    "total": 116,
+    "full": 18,
+    "partial": 3,
+    "pending": 95,
+    "expert_verified": 0,
+    "overlays": [
+      "scan_review_status.jsonl",
+      "v03_s01_b01_scan_review_status.jsonl"
+    ],
+    "note": "Original scan_review block remains frozen at 99 for earlier validators; new aggregate includes 17 additional pending candidates."
   }
 }
