@@ -1,0 +1,58 @@
+{
+  "source": "Kanseki Repository KR3e0070 WYG",
+  "commit": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+  "blob": "d10846444100f877cd4b18c564eab7adb29aa917",
+  "section": "附滑伯仁先生診家樞要",
+  "batch": "04",
+  "lines": [
+    605,
+    924
+  ],
+  "leaves": [
+    "34a",
+    "51b"
+  ],
+  "physical_text_rows": 285,
+  "codepoints": 5325,
+  "layer_segments": 21,
+  "candidates": 0,
+  "coordinate_scope": "section_v03_s03_batch04",
+  "status": "volume03_electronic_coverage_complete",
+  "next": "KR3e0070_023.txt / 明醫雜著卷四",
+  "rights": "See source_register.json",
+  "note": "No individually identifiable clinical patient in appendix; generic pulse patterns not case evidence. Attribution of appendix as a work is not proof of every embedded passage; retain third-party layer.",
+  "issues": [
+    {
+      "id": "MYZ-V03-APP-01",
+      "lines": [
+        633,
+        634
+      ],
+      "note": "Indented paragraph within Hua Shou appendix; possible commentary/editorial layer, attribution unresolved; do not assign to Xue Ji from indentation alone."
+    },
+    {
+      "id": "MYZ-V03-APP-02",
+      "lines": [
+        716,
+        723
+      ],
+      "note": "Explicit 東垣云 nested attribution; record as citation within appendix, not Xue Ji direct claim."
+    },
+    {
+      "id": "MYZ-V03-APP-03",
+      "lines": [
+        860,
+        861
+      ],
+      "note": "伏末與促起同一物理行; keep continuous exact transcription, later fine-grained pulse entry boundary."
+    },
+    {
+      "id": "MYZ-V03-APP-04",
+      "lines": [
+        911,
+        924
+      ],
+      "note": "Blank full-width-space rows and volume colophon retained; line925 trailing empty line not physical text."
+    }
+  ]
+}
