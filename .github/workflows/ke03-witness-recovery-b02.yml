@@ -1,0 +1,152 @@
+name: KE03 public witness recovery B02
+on:
+  push:
+    branches: [research/ke03-witness-recovery-b02]
+permissions:
+  contents: read
+jobs:
+  recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Resolve public catalogue file URLs and verify images
+        run: |
+          python -m pip install 'pypdf==5.9.0' 'Pillow==11.3.0'
+          python - <<'PY'
+          import hashlib,json,urllib.request,urllib.parse,io
+          from pathlib import Path
+          from PIL import Image
+          from pypdf import PdfReader
+          ua='KE03 scholarly source verification (limited public research; contact via https://github.com/rilakkuromi/xue-ji-corpus)'
+          def get(url,limit=160000000):
+              req=urllib.request.Request(url,headers={'User-Agent':ua})
+              with urllib.request.urlopen(req,timeout=25) as r:
+                  b=r.read(limit+1)
+                  if len(b)>limit: raise ValueError('byte limit')
+                  return b,r.geturl()
+          def sha(b): return hashlib.sha256(b).hexdigest()
+          report={'commons':[],'kyushu':{},'cadal':{},'visual_review':False}
+          names=[
+            ('NCL06212','NCL-06212 1 經史證類大觀本草.pdf'),
+            ('NLC18358','NLC892-412004000777-148987 經史證類大觀本草 第1冊.pdf'),
+            ('NLC12210-V1','NLC892-412004000784-402251 經史證類大觀本草 三十一卷 宗文書院元大德六年刻本 第2冊.pdf')]
+          for id,name in names:
+              row={'id':id,'title':name,'status':'not_retrieved','sha256':None,'bytes':0}
+              try:
+                  q=urllib.parse.urlencode({'action':'query','titles':'File:'+name,'prop':'imageinfo','iiprop':'url|size|sha1|mime','format':'json'})
+                  b,_=get('https://commons.wikimedia.org/w/api.php?'+q,1000000)
+                  page=next(iter(json.loads(b)['query']['pages'].values()))
+                  info=page['imageinfo'][0]
+                  row['official_file_url']=info['url']; row['api_sha1']=info.get('sha1')
+                  pdf,u=get(info['url']); assert pdf.startswith(b'%PDF-')
+                  row.update(status='pdf_bytes_verified_not_visually_reviewed',bytes=len(pdf),sha256=sha(pdf),pdf_pages=len(PdfReader(io.BytesIO(pdf)).pages),final_url=u)
+              except Exception as e: row['error']=str(e)[:300]
+              report['commons'].append(row)
+          # Kyushu official catalogue explicitly identifies this item as public domain.
+          out=Path('kyushu_public_domain');out.mkdir()
+          try:
+              url='https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/4491619.json'
+              raw,_=get(url,2000000); j=json.loads(raw)
+              assert sha(raw)=='a71a553eac197fdd55fb47624a9ac292108284182505113d0278afdc6de85115'
+              (out/'manifest.json').write_bytes(raw)
+              canvases=j.get('items') or j['sequences'][0]['canvases']
+              index=[]
+              for n,c in enumerate(canvases,1):
+                  if 'images' in c:
+                      resource=c['images'][0]['resource']; image_url=resource.get('@id') or resource.get('id')
+                  else:
+                      resource=c['items'][0]['items'][0]['body']; image_url=resource.get('id') or resource.get('@id')
+                  index.append({'page_1based':n,'canvas':c.get('@id') or c.get('id'),'label':c.get('label'),'image_url':image_url})
+              (out/'page_index.json').write_text(json.dumps(index,ensure_ascii=False,indent=2))
+              samples=[]
+              for p in [1,2,3,len(index)]:
+                  r=dict(index[p-1]);r['status']='not_retrieved'
+                  try:
+                      b,u=get(r['image_url'],16000000)
+                      im=Image.open(io.BytesIO(b)); im.verify()
+                      fmt=im.format.lower(); ext='jpg' if fmt=='jpeg' else fmt
+                      name=f'page-{p:03d}.{ext}'
+                      (out/name).write_bytes(b)
+                      r.update(status='image_bytes_verified',file=name,sha256=sha(b),bytes=len(b),width=im.width,height=im.height,final_url=u)
+                  except Exception as e: r['error']=str(e)[:300]
+                  samples.append(r)
+              report['kyushu']={'manifest_sha256':sha(raw),'canvases':len(index),'samples':samples,'rights_url':'https://www.lib.kyushu-u.ac.jp/ja/reuse','catalogue':'https://catalog.lib.kyushu-u.ac.jp/ja/recordID/4491619/','rights':'public domain per item catalogue; source attribution retained','status':'manifest_and_page_index_archived'}
+              (out/'SOURCE.txt').write_text('Kyushu University Library, Honzo Komoku vol. 34, record 4491619. Public domain. Source: '+url+' ; reuse: https://www.lib.kyushu-u.ac.jp/ja/reuse\n')
+          except Exception as e: report['kyushu']['error']=str(e)[:300]
+          # Use the text layer for page candidates only; no OCR or image adjudication.
+          try:
+              pdf,_=get('https://archive.org/download/06048808.cn/06048808.cn.pdf')
+              assert sha(pdf)=='df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc'
+              reader=PdfReader(io.BytesIO(pdf))
+              hits=[]
+              for n,p in enumerate(reader.pages,1):
+                  t=''.join((p.extract_text() or '').split())
+                  terms=[v for v in ('桂心','肉桂','桂枝','桂皮') if v in t]
+                  if terms:hits.append({'page_1based':n,'terms':terms})
+              report['cadal']={'sha256':sha(pdf),'pages':len(reader.pages),'text_layer_candidates':hits,'visual_review':False,'bytes_archived':False}
+          except Exception as e:report['cadal']['error']=str(e)[:300]
+          Path('recovery_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print('RECOVERY_REPORT_BEGIN')
+          print(json.dumps(report,ensure_ascii=False))
+          print('RECOVERY_REPORT_END')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ke03-witness-recovery-b02
+          path: |
+            recovery_report.json
+            kyushu_public_domain/
+          retention-days: 90
+  chp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Inspect normal public official reader interface
+        run: |
+          python -m pip install 'playwright==1.51.0'
+          python -m playwright install chromium
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          r={'url':'https://2025.chp.org.cn/','monograph_verified':False,'status':'not_retrieved','rights_verified':False}
+          try:
+              with sync_playwright() as p:
+                  browser=p.chromium.launch(headless=True)
+                  page=browser.new_page()
+                  resp=page.goto(r['url'],wait_until='domcontentloaded',timeout=30000)
+                  r['http_status']=resp.status if resp else None
+                  try: page.get_by_text('陈皮',exact=True).first.wait_for(timeout=15000)
+                  except Exception: pass
+                  r['title']=page.title()
+                  loc=page.get_by_text('陈皮',exact=True)
+                  r['visible_chenpi_links']=loc.count()
+                  r['public_page_visible_chars']=len(page.locator('body').inner_text())
+                  if loc.count():
+                      loc.first.click(timeout=8000)
+                      try:page.wait_for_load_state('networkidle',timeout=10000)
+                      except Exception:pass
+                      page.wait_for_timeout(1000)
+                      r['entry_url']=page.url
+                      t=page.locator('body').inner_text()
+                      r['entry_visible_chars']=len(t)
+                      r['visible_entry_markers']={k:k in t for k in ['陈皮','来源','性状','鉴别','检查','含量测定']}
+                      r['status']='entry_ui_opened_manual_review_required'
+                      # Do not save full protected monograph text or screenshot publicly.
+                  else:r['status']='portal_rendered_entry_link_not_found'
+                  browser.close()
+          except Exception as e:r['error']=str(e)[:300]
+          Path('chp_report.json').write_text(json.dumps(r,ensure_ascii=False,indent=2))
+          print('CHP_REPORT_BEGIN'); print(json.dumps(r,ensure_ascii=False)); print('CHP_REPORT_END')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ke03-chp-interface-report
+          path: chp_report.json
+          retention-days: 30
