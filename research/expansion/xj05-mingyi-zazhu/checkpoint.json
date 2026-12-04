@@ -21,7 +21,7 @@
   "scan_verified": 0,
   "expert_verified": 0,
   "validation": "JS exact span and coverage checks passed both pre-commit and remote read-back, original source blob identical; full existing Python suite not executed; core unchanged",
-  "next": "补卷20、卷21 S3/S4整案图读；天一阁图读与早刊对照；逐对复核机器重出线索；从622行痰飲继续。",
+  "next": "核专项CI；补卷20、卷21 S3/S4整案书影；从622行痰飲继续；同刊补叶与乔山堂本追查。",
   "cross_book_screen": {
     "core_cases": 1532,
     "candidates": 52,
@@ -31,7 +31,7 @@
     "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
     "status": "machine_screen_complete; selected leads model text compared; no confirmed merges"
   },
-  "latest_batch": "v02-s04-and-cross-book-screen-tianyige-intake",
+  "latest_batch": "tianyige-independent-review-and-17-pair-text-comparison",
   "reviewed_commit": "714861620bba8928fa3d1698023c2b3091250812",
   "independent_audit": {
     "file": "v01_independent_audit.json",
@@ -41,7 +41,7 @@
     "scan_verified": 0,
     "expert_verified": 0
   },
-  "previous_head": "6be5c845cccf1e8ad148b3614153ef0ad44dfaaf",
+  "previous_head": "d36b3e344a22e100c442cb03fcc1d4285a225af6",
   "v02": {
     "section": "泄㵼",
     "section_index": 1,
@@ -174,13 +174,20 @@
     "core": 1532,
     "pairs": 30640,
     "priority": 16,
-    "status": "machine_screen_only"
+    "status": "machine_screen_and_model_text_review_no_merges",
+    "manual_text_comparisons": 17,
+    "strong_parallel_narratives": 16,
+    "distinct_patient_as_written": 1,
+    "manual_file": "v02_cross_book_text_review_s03_s04.jsonl"
   },
   "tianyige_intake": {
     "scan_commit": "4575af012c912d09fb3dcea12d44f64e5814d0c6",
     "issues": 4,
-    "independent_image_review": false,
-    "file": "tianyige_witness_intake.jsonl"
+    "independent_image_review": true,
+    "file": "tianyige_witness_intake.jsonl",
+    "images_viewed": 7,
+    "sha256_independently_recomputed": false,
+    "review_file": "tianyige_witness_review.jsonl"
   },
   "latest_confirmed_core_ci": {
     "research_sha": "6be5c845cccf1e8ad148b3614153ef0ad44dfaaf",
