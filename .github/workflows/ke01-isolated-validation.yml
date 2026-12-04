@@ -13,7 +13,7 @@ jobs:
       - name: Checkout pinned research commit
         uses: actions/checkout@v4
         with:
-          ref: 4d135c773434dbbb5c84b9b10313ba48e60c69f9
+          ref: 96d8088736971f5182796bdef879731d91026bf1
           persist-credentials: false
           fetch-depth: 0
       - name: Set up Python
@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Check exact research revision
-        run: test "$(git rev-parse HEAD)" = "4d135c773434dbbb5c84b9b10313ba48e60c69f9"
+        run: test "$(git rev-parse HEAD)" = "96d8088736971f5182796bdef879731d91026bf1"
       - name: Run upstream structural validation
         run: python3 work/validate_complete_corpus.py
       - name: Run upstream source digest and span checks
@@ -48,3 +48,5 @@ jobs:
         run: python3 knowledge_engineering/ke01_symptom_semantics/validate_normalization02.py
       - name: Validate final no-hit batch03
         run: python3 knowledge_engineering/ke01_symptom_semantics/validate_nohit_batch03.py
+      - name: Validate context batch03
+        run: python3 knowledge_engineering/ke01_symptom_semantics/validate_context_batch03.py
