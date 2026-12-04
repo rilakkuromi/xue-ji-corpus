@@ -1,0 +1,18 @@
+{
+  "reviewed_commit": "4cc23e8b9dcd9fd4325038a4ec1748c334b84386",
+  "source_blob": "d10846444100f877cd4b18c564eab7adb29aa917",
+  "rows": 184,
+  "codepoints": 3824,
+  "cases": 4,
+  "layers": 30,
+  "volume03_unique_ids": 44,
+  "screen_pairs": 67408,
+  "screen_priority": 15,
+  "errors": [],
+  "method": "Independent source row/leaf/coordinate reconstruction, case span read-back, layer coverage, overlay and screen ID/pair/top5 counts checked in JavaScript. 15 priority top1 pairs directly compared by model; not expert verification.",
+  "core_ci_prior": {
+    "run": 47319282121,
+    "conclusion": "success",
+    "commit": "8fc9cf79b79407774673abeb13d3be184a2db41b"
+  }
+}
