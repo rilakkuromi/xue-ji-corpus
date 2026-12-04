@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-04",
+  "parent": "b61a7415536dbe07df6e84c0474efa3bb0a2895f",
+  "frozen_data": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+  "source": {
+    "id": "06040571",
+    "volume": 27,
+    "sha256": "15f7558f1e54adcf2f8df4484c6d93458d393036b26c4ea3e4672049d0fdf38f",
+    "actual_page_count": 140,
+    "archive_sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60",
+    "decoder_archive_sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409",
+    "render": "ddjvu -format=ppm -page=N -size=1500x1500; Pillow Image.open(...).save(PNG)",
+    "mapping": "6 target pages plus 2 context pages actually viewed; other rendered pages 133,136 not credited"
+  },
+  "pages": [
+    {
+      "page": 129,
+      "leaf": "64a",
+      "sha256": "a26d7982f35028d0de6d71fab3f5a4160ab95000a7f2db5c3b3ea2d4f051fb32",
+      "anchor": "婦人眼見鬼物；立愈；愚按前症",
+      "queue_credit": true
+    },
+    {
+      "page": 130,
+      "leaf": "64b",
+      "sha256": "79d56b7e52dee94672ba139dd00c75c2a659765b4baa37d0d6eaadda15a395af",
+      "anchor": "附治驗；一婦人素清苦；竹瀝；方愈",
+      "queue_credit": true
+    },
+    {
+      "page": 134,
+      "leaf": "66b",
+      "sha256": "0578a21339915d0e471460d880e2d2d6355c666eaac3cd1089970476649fadc5",
+      "anchor": "附治驗；錦衣楊永興；一婦人忽昏憒",
+      "queue_credit": true
+    },
+    {
+      "page": 135,
+      "leaf": "67a",
+      "sha256": "3ed13378c676e918314a99039dd47d0cddaa7ffbaf480a02f3cad007b8b99691",
+      "anchor": "藤兩許；一婦人入古墓；通政余子華；蘇合香丸",
+      "queue_credit": true
+    },
+    {
+      "page": 139,
+      "leaf": "69a",
+      "sha256": "3786778dcdd14c1d271197dbfc24d9028238dccf2c59b582ceefe79944d1f9c4",
+      "anchor": "方注末昔有女子",
+      "queue_credit": true
+    },
+    {
+      "page": 140,
+      "leaf": "69b",
+      "sha256": "c532e064710fb0f032d5f12184c626066701549e06ade4b72d551a86eb7ef7e8",
+      "anchor": "勞瘵為尸蟲所噬；丸遂愈；卷末題",
+      "queue_credit": true
+    }
+  ],
+  "context_pages": [
+    {
+      "page": 128,
+      "leaf": "63b",
+      "sha256": "07cf83fa9b0edec54ed759112b6e98feaf3043002d2c57c50d982f850a77aaf9",
+      "anchor": "婦人風邪顛狂方論第十四",
+      "queue_credit": false
+    },
+    {
+      "page": 138,
+      "leaf": "68b",
+      "sha256": "17b45341513b30f8ef02c047b1ef961d61960c962b8e5f8b7f0fe528322924fa",
+      "anchor": "神仙追毒丸題及又名紫金錠",
+      "queue_credit": false
+    }
+  ],
+  "cases": [
+    {
+      "candidate_id": "XJ04-WYG27-L1156",
+      "electronic_leaves": [
+        "64b"
+      ],
+      "physical_columns": [
+        {
+          "page": 130,
+          "right_first": 6,
+          "right_last": 7
+        }
+      ],
+      "start_anchor": "一婦人素清苦",
+      "end_anchor": "三觔餘方愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "full_span_compared; exact_glyph_collation_not_final",
+      "note": "附治驗後；余用參芪歸术濃煎佐以薑汁竹瀝，竹後字與既有&KR0377;候選瀝相符；原圖三觔餘方愈後小字仍參十八十九卷狂言譫語乍見鬼神方，另記交叉參照；不擅定三觔餘所指或換算現代劑量。",
+      "original_attribution": "editorial_first_person_case_candidate",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L1190",
+      "electronic_leaves": [
+        "66b"
+      ],
+      "physical_columns": [
+        {
+          "page": 134,
+          "right_first": 4,
+          "right_last": 5
+        }
+      ],
+      "start_anchor": "錦衣楊永興舉家避",
+      "end_anchor": "灌之即愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "full_span_compared; exact_glyph_collation_not_final",
+      "note": "附治驗後；記有僕沈醉失避及遍身青傷，各煎金銀藤湯，患者為僕而非楊永興本人或明示婦人；人数不明，不擅拆分。避青字上部/電子𤯝待精校。",
+      "original_attribution": "editorial_added_case_candidate_treating_person_uncertain",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L1192",
+      "electronic_leaves": [
+        "66b",
+        "67a"
+      ],
+      "physical_columns": [
+        {
+          "page": 134,
+          "right_first": 6,
+          "right_last": 8
+        },
+        {
+          "page": 135,
+          "right_first": 1,
+          "right_last": 1
+        }
+      ],
+      "start_anchor": "一婦人忽昏憒發譫語",
+      "end_anchor": "藤兩許水煎服即愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "full_span_compared; exact_glyph_collation_not_final",
+      "note": "自云為前謀賴某人銀兩等是原書所記患者言語，不視為已證客觀事件；次日方甦痛尚不止與服後即愈分開；跨頁金銀/藤。",
+      "original_attribution": "editorial_added_case_candidate_treating_person_uncertain",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L1197",
+      "electronic_leaves": [
+        "67a"
+      ],
+      "physical_columns": [
+        {
+          "page": 135,
+          "right_first": 2,
+          "right_last": 2
+        }
+      ],
+      "start_anchor": "一婦人入古墓患前症",
+      "end_anchor": "灌之即甦",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "full_span_compared; exact_glyph_collation_not_final",
+      "note": "第2列即甦後立即接通政余，屬另段報告，凍結分段有圖像支持；原文前症關聯上案但不補寫具體症狀，即甦非完全痊愈。",
+      "original_attribution": "editorial_added_case_candidate_treating_person_uncertain",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L1197-B",
+      "electronic_leaves": [
+        "67a"
+      ],
+      "physical_columns": [
+        {
+          "page": 135,
+          "right_first": 2,
+          "right_last": 3
+        }
+      ],
+      "start_anchor": "通政余子華太常汪用之",
+      "end_anchor": "喪家想即是症",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "full_span_compared; exact_glyph_collation_not_final",
+      "note": "同列起於通政余，跨至第3列；兩個人名與卒死記述明示，沒有逐人診治、具體症狀或方藥；想即是症為推測，維持集體死亡報告隔離，不拆成兩案。",
+      "original_attribution": "collective_death_report_not_individual_case",
+      "attribution_status": "isolated_unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L1239",
+      "electronic_leaves": [
+        "69a",
+        "69b"
+      ],
+      "physical_columns": [
+        {
+          "page": 139,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 140,
+          "right_first": 1,
+          "right_last": 2
+        }
+      ],
+      "start_anchor": "昔有女子",
+      "end_anchor": "更服蘇合香丸遂愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "full_span_compared; exact_glyph_collation_not_final",
+      "note": "P138右5列神仙追毒丸題及又名紫金錠等，P139方注連續至昔有女子；P140丸遂愈後接若菌蕈等一般方論；不將方注所述勞瘵尸蟲作現代診斷，無明確診治者。保持隔離；P139較早另有嶺外有婦句，屬未入凍結名冊的另段敘事，留待新一輪查漏，不計完成。",
+      "original_attribution": "quoted_formula_case_uncertain",
+      "attribution_status": "isolated_unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L1142",
+      "electronic_leaves": [
+        "64a"
+      ],
+      "physical_columns": [
+        {
+          "page": 129,
+          "right_first": 1,
+          "right_last": 2
+        }
+      ],
+      "start_anchor": "婦人眼見鬼物言語失常",
+      "end_anchor": "煎乳香送三生飲立愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "full_span_compared; exact_glyph_collation_not_final",
+      "note": "P128婦人風邪顛狂方論第十四正文，P129開首此案，案末小字養正丹三生飲方見本卷第一論；第4列始愚按前症劉宗厚先生云，故此案處於愚按前的舊文層。僅支持舊文分類，尚未實際對照陳自明未校原本，不作最終作者確認。",
+      "original_attribution": "retained_chen_ziming_case_candidate",
+      "attribution_status": "isolated_unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    }
+  ],
+  "issues": [
+    {
+      "id": "L1142",
+      "type": "attribution",
+      "status": "old text before 愚按 confirmed by layout; original Chen Ziming witness not yet compared"
+    },
+    {
+      "id": "L1197-B",
+      "type": "boundary",
+      "status": "collective report, separately isolated; no individual treatment"
+    },
+    {
+      "id": "L1190",
+      "type": "patient_scope",
+      "status": "servant(s), not named owner, sex and count unresolved"
+    },
+    {
+      "id": "L1156",
+      "type": "gaiji",
+      "token": "&KR0377;",
+      "candidate": "瀝",
+      "page": 130,
+      "column": 7,
+      "status": "same witness corroboration; independent print pending"
+    },
+    {
+      "id": "L1239",
+      "type": "formula_note",
+      "status": "isolated; formula heading confirmed from P138; not Xue direct treatment"
+    },
+    {
+      "id": "L1239",
+      "type": "scope_followup",
+      "page": 139,
+      "observed": "嶺外有婦",
+      "status": "additional narrative noticed outside frozen roster, needs later screening; not counted as newly reviewed case"
+    }
+  ],
+  "summary": {
+    "batch_records": 7,
+    "batch_new_target_leaves": 6,
+    "batch_context_pages": 2,
+    "volume26_reviewed": 46,
+    "volume27_reviewed": 47,
+    "volume27_remaining": 0,
+    "cumulative_model_whole_span_reviews": 93,
+    "cumulative_target_leaf_mappings": 82,
+    "all_remaining": 89,
+    "expert_reviews": 0,
+    "confirmed_attribution": 0,
+    "coverage_check": "all 47 frozen IDs and 42 target leaves exactly covered, no duplicates; does not prove exhaustive case extraction"
+  },
+  "limitations": [
+    "No frozen data edits. No final exact-character collation, independent NCL print collation, or author confirmation. Do not treat this as expert review.",
+    "Historical patient utterances and therapeutic narratives not factual proof of supernatural causes or clinical effectiveness.",
+    "New possible narrative outside frozen roster flagged but not admitted."
+  ],
+  "next": {
+    "file": "batch02/candidate_cases.jsonl",
+    "candidate_id": "XJ04-WYG28-L0026",
+    "leaf_start": "2a",
+    "volume": 28,
+    "note": "CADAL06040572 combined volumes28–29; independently locate each volume opening and verify visual anchors, no assumed offset."
+  }
+}
