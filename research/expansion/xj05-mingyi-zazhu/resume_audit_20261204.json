@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-04",
+  "prior_head": "9302d4ceeda3e6510468ebfb3728a5562a8026d4",
+  "scan_head": "4575af012c912d09fb3dcea12d44f64e5814d0c6",
+  "status": {
+    "candidates": 99,
+    "volumes_electronic": 2,
+    "volumes_total": 6,
+    "full_scan": 18,
+    "partial_scan": 3,
+    "pending_scan": 78,
+    "expert": 0,
+    "queued_unique_half_leaves": 87,
+    "priority": {
+      "P0": 25,
+      "P1": 18,
+      "P2": 44
+    }
+  },
+  "c046": {
+    "candidate_id": "XJ05-MYZ-V02-C046",
+    "source_lines": [
+      806,
+      810
+    ],
+    "leaves": "45a–45b",
+    "status": "explicit_reference_unresolved_after_targeted_full_text_search",
+    "sources": [
+      {
+        "repo": "kanripo/KR3e0070",
+        "commit": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+        "files": [
+          {
+            "path": "KR3e0070_013.txt",
+            "blob_sha": "bc2d6d30ea59576f1d1402cbc46959b4ec43756b"
+          },
+          {
+            "path": "KR3e0070_014.txt",
+            "blob_sha": "16c3e07ad18691148437f15797a649e745b1047f"
+          },
+          {
+            "path": "KR3e0070_015.txt",
+            "blob_sha": "9cd46cb754a136ad6b2e2701d24fd46383a1992c"
+          },
+          {
+            "path": "KR3e0070_016.txt",
+            "blob_sha": "be9ed1dacc40f8f12aeebb62aba9fc2cca2ee10f"
+          }
+        ]
+      },
+      {
+        "repo": "caic99/xue-ji-corpus",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "path": "work/source-snapshots/wksy-index-2026-09-29.html",
+        "blob_sha": "ecdc65f780830d97e175abe3f42d7717399f46e4"
+      },
+      {
+        "repo": "caic99/xue-ji-corpus",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "path": "work/source-snapshots/wikisource-skqs/v13.json through v16.json",
+        "blob_shas": [
+          "337e0464b7925abbfa8a40b337cfee31f048bba1",
+          "7cb743460a4863b41dc1d6a336dae0d5cfe04cea",
+          "ce57df59847105460285ebafe11bce877dc29b3b",
+          "59066e3f3dcfa1fcb6993b37ce3f6cecd85137d4"
+        ]
+      }
+    ],
+    "method": "Read all four Kanripo text files and four Wikisource snapshots, strip whitespace and selected markup, normalize 内/內 腫/瘇 後/后 in Kanripo; strip HTML tags and punctuation in stored WKSY HTML. Search distinctive strings and inspect near ear-related hits. Not exhaustive fuzzy alignment or independent image collation.",
+    "negative_anchors": [
+      "耳前後結核",
+      "頭兩角俱痛",
+      "耳内微腫",
+      "發熱憎寒",
+      "桔梗羌活"
+    ],
+    "near_matches": [
+      {
+        "source": "KR3e0070_014.txt, near 4b",
+        "text": "一婦人耳内腫痛寒熱口苦耳内出水焮連頸項飲食少思",
+        "distinction": "different manifestations, 丹皮 treatment, no matching two-stage recurrence; same patient unconfirmed"
+      },
+      {
+        "source": "KR3e0070_014.txt, near 7b",
+        "text": "其候多生於耳前後項腋間結聚成核",
+        "distinction": "general discussion, not individual case"
+      }
+    ],
+    "next": "Inspect early editions and alternate cross-references; verify case against actual images and compare relevant WKSY passages; do not merge."
+  },
+  "issue_identity": {
+    "collision": "MYZ-005 occurs both in issues.json (general attribution/indentation) and v02_s06_sequence_issue.json (volume 21 misplaced text).",
+    "resolution": "Use compound references issues.json#MYZ-005 and v02_s06_sequence_issue.json#MYZ-005 until formal migration. Preserve IDs and frozen text.",
+    "sequence_anchor": "難出此等之痰皆因火邪炎上",
+    "sequence_next": "Compare v21 51b–52b + context with v20 MYZ-002 and early editions."
+  },
+  "next": "Receive individual P0 images; review full candidate spans; continue volume 22 electronic text; verify new CI; no edits to core or candidates."
+}
