@@ -1,0 +1,575 @@
+{
+  "date": "2026-12-04",
+  "parent": "8e872e04fb7d3a87f52afe1595ed7e32530263e4",
+  "frozen_data": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+  "source": {
+    "id": "06040570",
+    "volume": 26,
+    "sha256": "1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+    "archive_sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60",
+    "decoder_archive_sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409",
+    "render": "ddjvu -format=ppm -page=N -size=1500x1500; Pillow Image.open(...).save(PNG)",
+    "actual_hashes": "computed from local rendered files"
+  },
+  "pages": [
+    {
+      "page": 73,
+      "leaf": "36a",
+      "sha256": "aee08151bfde8cbc00b5a87c984cf4ab02e0244cbd3ae05d6b64a779e286c342",
+      "anchor": "附治驗；一孀婦腹脹",
+      "queue_credit": true
+    },
+    {
+      "page": 74,
+      "leaf": "36b",
+      "sha256": "031d2c09d8a8dc9b234f73b48828dffbf5cae673f7b455dbe824d245937175c5",
+      "anchor": "時吐痰；久瘧兼帶；頭暈吐痰",
+      "queue_credit": true
+    },
+    {
+      "page": 75,
+      "leaf": "37a",
+      "sha256": "a45445e389d7433bd2df69b6fde45930654c347237faaa42a7a26a9f96028b30",
+      "anchor": "十餘年；耳鳴胸痞；吞酸飽滿",
+      "queue_credit": true
+    },
+    {
+      "page": 76,
+      "leaf": "37b",
+      "sha256": "419b3b86084dbb3d703f280f48a5298ac54f947be6c374fb71ec6b2fd8641399",
+      "anchor": "炮薑而愈；帶下四肢無力；帶下黄白；附方",
+      "queue_credit": true
+    },
+    {
+      "page": 79,
+      "leaf": "39a",
+      "sha256": "63f03052fb00cf81d61d365f909c2aaf9ce1792a8120c70aaf72800c61b8dbbe",
+      "anchor": "附治驗；年將七十",
+      "queue_credit": true
+    },
+    {
+      "page": 80,
+      "leaf": "39b",
+      "sha256": "fc220e7a16ea35a749f7c3677ca57a336eeea56a6199b87a63b8f3d9d832f25f",
+      "anchor": "余用逍遙散；一劑頓止；年六十有四",
+      "queue_credit": true
+    },
+    {
+      "page": 81,
+      "leaf": "40a",
+      "sha256": "a64f7272a7a3c2bea6f90b77159e3b5a60686fcc758bfe1e8de04314a381f9b8",
+      "anchor": "痛服流氣飲；表弟方健甫内",
+      "queue_credit": true
+    },
+    {
+      "page": 82,
+      "leaf": "40b",
+      "sha256": "f920f13f759a4c90081680ddf34fcf27e014abe12fe9a3f77d995036ba77e6bb",
+      "anchor": "發熱絶粒；始得全愈；備見女科提要",
+      "queue_credit": true
+    },
+    {
+      "page": 87,
+      "leaf": "43a",
+      "sha256": "4f37c313f6a879fbb8d7e589cd244371ce925c1a5786a748f0f8220c0e5f8604",
+      "anchor": "主治；一婦人善怒",
+      "queue_credit": true
+    },
+    {
+      "page": 88,
+      "leaf": "43b",
+      "sha256": "d74ed3de89ea7b43faae4fabceded9304e457edfa54ac6809de697b6ee0a8059",
+      "anchor": "湯而安；鎖精丸",
+      "queue_credit": true
+    },
+    {
+      "page": 91,
+      "leaf": "45a",
+      "sha256": "8396b5b042f6833dee74ef52a9f58579654811dfb7e681c0d6fd8d83f1ac5b14",
+      "anchor": "年五十；六味丸而安；當歸散",
+      "queue_credit": true
+    },
+    {
+      "page": 94,
+      "leaf": "46b",
+      "sha256": "239748d932e08aae6f8ceef393828dc1371d050f6ba586ccfddbcc0ae1cbde3f",
+      "anchor": "血分水分通論；附治驗；月經不調",
+      "queue_credit": true
+    },
+    {
+      "page": 95,
+      "leaf": "47a",
+      "sha256": "2b749aa28bc64ee94add7eca1738f285e7956b96f1b83a999c9995f125824d76",
+      "anchor": "此血分也；此水分也；素性急",
+      "queue_credit": true
+    },
+    {
+      "page": 96,
+      "leaf": "47b",
+      "sha256": "c771ab0f1f09db0b5b7c53b28bf3f3a0baf6735bbe421363dde364de4c49c8b9",
+      "anchor": "面肢體腫脹；東垣云；加附子五分而安",
+      "queue_credit": true
+    },
+    {
+      "page": 102,
+      "leaf": "50b",
+      "sha256": "4f79c1abf7c5d5a45f97f74f463b2cee75b6c1c87a6c840ac19d8171bd2df88b",
+      "anchor": "府庠徐道夫母；上部無脈",
+      "queue_credit": true
+    },
+    {
+      "page": 103,
+      "leaf": "51a",
+      "sha256": "8b49ca60fc265c59205508cff685fc4462aff30cf91e7b5a230cd86092e221e9",
+      "anchor": "察其眼胞；再進諸病悉愈；通用方序論第四",
+      "queue_credit": true
+    }
+  ],
+  "cases": [
+    {
+      "candidate_id": "XJ04-WYG26-L0645",
+      "electronic_leaves": [
+        "36a",
+        "36b"
+      ],
+      "physical_columns": [
+        {
+          "page": 73,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 74,
+          "right_first": 1,
+          "right_last": 4
+        }
+      ],
+      "start_anchor": "一孀婦腹脹脇痛",
+      "end_anchor": "百餘劑而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "P73末不接P74時吐痰；前附治驗。朝歸脾湯、夕加味逍遙散、百餘劑結局可見；肢體痰麻原樣保留。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0651",
+      "electronic_leaves": [
+        "36b"
+      ],
+      "physical_columns": [
+        {
+          "page": 74,
+          "right_first": 5,
+          "right_last": 7
+        }
+      ],
+      "start_anchor": "一婦人久瘧兼帶",
+      "end_anchor": "十餘劑而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "七味白术散加麥門五味、再發稍可、補中益氣加茯苓半夏；不可將稍可直接作全愈。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0654",
+      "electronic_leaves": [
+        "36b",
+        "37a"
+      ],
+      "physical_columns": [
+        {
+          "page": 74,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 75,
+          "right_first": 1,
+          "right_last": 2
+        }
+      ],
+      "start_anchor": "一婦人頭暈吐痰",
+      "end_anchor": "不月而驗",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "P74末二接P75十餘年；朝六君子湯夕六味地黄丸；不月而驗不等同完整痊愈，保留原詞。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0658",
+      "electronic_leaves": [
+        "37a"
+      ],
+      "physical_columns": [
+        {
+          "page": 75,
+          "right_first": 3,
+          "right_last": 5
+        }
+      ],
+      "start_anchor": "一婦人耳鳴胸痞",
+      "end_anchor": "白丸子而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "余以為可見；歸脾湯加半夏山梔升麻柴胡，間以四七湯下白丸子；不擅改方名。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0661",
+      "electronic_leaves": [
+        "37a",
+        "37b"
+      ],
+      "physical_columns": [
+        {
+          "page": 75,
+          "right_first": 6,
+          "right_last": 8
+        },
+        {
+          "page": 76,
+          "right_first": 1,
+          "right_last": 1
+        }
+      ],
+      "start_anchor": "一婦人吞酸飽滿",
+      "end_anchor": "炮薑而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "清氣化痰丸後病勢；補中益氣倍參术加茯苓半夏，P76接炮薑而愈。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0666",
+      "electronic_leaves": [
+        "37b"
+      ],
+      "physical_columns": [
+        {
+          "page": 76,
+          "right_first": 2,
+          "right_last": 3
+        }
+      ],
+      "start_anchor": "一婦人帶下四肢無力",
+      "end_anchor": "治之而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "余曰四肢者土也；補中益氣、濟生歸脾二藥。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0668",
+      "electronic_leaves": [
+        "37b"
+      ],
+      "physical_columns": [
+        {
+          "page": 76,
+          "right_first": 4,
+          "right_last": 7
+        }
+      ],
+      "start_anchor": "一婦人帶下黄白",
+      "end_anchor": "而痊",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "消導利氣後痰喘胸滿大便下血；余曰、四劑頓減、八珎加柴胡山梔而痊；後為附方。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0698",
+      "electronic_leaves": [
+        "39a",
+        "39b"
+      ],
+      "physical_columns": [
+        {
+          "page": 79,
+          "right_first": 7,
+          "right_last": 8
+        },
+        {
+          "page": 80,
+          "right_first": 1,
+          "right_last": 7
+        }
+      ],
+      "start_anchor": "一婦人年將七十",
+      "end_anchor": "一劑頓止",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "附治驗後；多次病作、憂女孀居吐紫血、復因怒吐赤血垂死均同一人；末一劑頓止，不能擴大為最終全愈。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0708",
+      "electronic_leaves": [
+        "39b",
+        "40a"
+      ],
+      "physical_columns": [
+        {
+          "page": 80,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 81,
+          "right_first": 1,
+          "right_last": 6
+        }
+      ],
+      "start_anchor": "一婦人年六十有四",
+      "end_anchor": "諸症悉愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "P80末時接P81痛；流氣飲益甚，驚恐後不寐；逍遙散加龍膽草山梔二劑頓退又二劑全消，後歸脾湯加炒梔貝母。肝藏魂魄無所附保留，標點待議。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0716",
+      "electronic_leaves": [
+        "40a",
+        "40b"
+      ],
+      "physical_columns": [
+        {
+          "page": 81,
+          "right_first": 7,
+          "right_last": 8
+        },
+        {
+          "page": 82,
+          "right_first": 1,
+          "right_last": 8
+        }
+      ],
+      "start_anchor": "表弟方健甫内五十嵗",
+      "end_anchor": "始得全愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "辛丑、壬寅、癸卯、甲辰病程連續，同一患者；余診之；先八味丸料及丸、後十全大補加附子與日服八味丸。P82末小字備見女科提要為跨書參照，非患者轉歸。未核實實際重出。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0769",
+      "electronic_leaves": [
+        "43a",
+        "43b"
+      ],
+      "physical_columns": [
+        {
+          "page": 87,
+          "right_first": 6,
+          "right_last": 8
+        },
+        {
+          "page": 88,
+          "right_first": 1,
+          "right_last": 1
+        }
+      ],
+      "start_anchor": "一婦人善怒",
+      "end_anchor": "湯而安",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "上文主治標題；余以為、龍膽瀉肝湯而愈、加味逍遙散八珎湯而安；下接鎖精丸方。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0800",
+      "electronic_leaves": [
+        "45a"
+      ],
+      "physical_columns": [
+        {
+          "page": 91,
+          "right_first": 1,
+          "right_last": 3
+        }
+      ],
+      "start_anchor": "一婦人年五十",
+      "end_anchor": "六味丸而安",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "經水兩三月一至；逍遙散加山茱萸而愈，後痰渴等用六味丸而安；下接當歸散方。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0834",
+      "electronic_leaves": [
+        "46b",
+        "47a"
+      ],
+      "physical_columns": [
+        {
+          "page": 94,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 95,
+          "right_first": 1,
+          "right_last": 3
+        }
+      ],
+      "start_anchor": "一婦人月經不調",
+      "end_anchor": "五十餘劑而平",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "附治驗後；P94末小接P95便；余曰此血分也；椒仁丸、歸脾湯、人參丸；末專用歸脾湯。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0839",
+      "electronic_leaves": [
+        "47a"
+      ],
+      "physical_columns": [
+        {
+          "page": 95,
+          "right_first": 4,
+          "right_last": 5
+        }
+      ],
+      "start_anchor": "一婦人面目浮腫",
+      "end_anchor": "而全愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "此水分也；P95右4列葶後字形支持藶候選；與P94右2列一般方論同方名。夕歸脾湯，兼人參丸而全愈；無明示第一人稱。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0841",
+      "electronic_leaves": [
+        "47a",
+        "47b"
+      ],
+      "physical_columns": [
+        {
+          "page": 95,
+          "right_first": 6,
+          "right_last": 8
+        },
+        {
+          "page": 96,
+          "right_first": 1,
+          "right_last": 8
+        }
+      ],
+      "start_anchor": "一婦人素性急",
+      "end_anchor": "加附子五分而安",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "理氣化痰、烏藥蓬术、猪苓澤瀉後惡化；余曰、東垣云為引用理論；金匱加減腎氣丸料、六君加木香肉桂炮薑，後再泄瀉仍用前藥加附子。同一患者復發，不另立案。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0905",
+      "electronic_leaves": [
+        "50b",
+        "51a"
+      ],
+      "physical_columns": [
+        {
+          "page": 102,
+          "right_first": 7,
+          "right_last": 8
+        },
+        {
+          "page": 103,
+          "right_first": 1,
+          "right_last": 4
+        }
+      ],
+      "start_anchor": "府庠徐道夫母",
+      "end_anchor": "再進諸病悉愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "先判不治後察眼胞青黯、遂改辨脾虚肝木所勝；參术茯苓陳皮甘草、木香、呉茱萸；連去二次原語義未明，不擅指定排泄物。後通用方序論第四為新篇。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    }
+  ],
+  "issues": [
+    {
+      "id": "L0839",
+      "token": "&KR1047;",
+      "line": 839,
+      "page": 95,
+      "column": 4,
+      "proposed_normalized_reading": "藶",
+      "support": "visible glyph after 葶, repeated in same witness p94 right column2",
+      "status": "candidate_not_final; independent print witness pending"
+    },
+    {
+      "id": "L0716",
+      "page": 82,
+      "column": 8,
+      "observed": "備見女科提要",
+      "status": "cross-reference noted; exact parallel case not verified"
+    },
+    {
+      "id": "L0698",
+      "status": "outcome scope: 一劑頓止, not confirmed global cure"
+    },
+    {
+      "id": "L0654",
+      "status": "outcome scope: 不月而驗, not automatically full cure"
+    },
+    {
+      "id": "L0905",
+      "status": "retain ambiguous 連去二次; do not infer details"
+    }
+  ],
+  "summary": {
+    "batch_records": 16,
+    "batch_target_leaves": 16,
+    "cumulative_model_whole_span_reviews": 46,
+    "cumulative_target_leaf_mappings": 40,
+    "volume26_reviewed": 46,
+    "volume26_remaining": 0,
+    "all_remaining": 136,
+    "expert_reviews": 0,
+    "confirmed_attribution": 0,
+    "coverage_check": "all 46 unique frozen candidate IDs and 40 unique target leaves exactly covered by four receipts; this is not proof of completeness of all possible cases in the book"
+  },
+  "limitations": [
+    "No exact-character final collation or independent annotated print witness review this batch. Earlier gaiji readings remain candidates.",
+    "No core or candidate text modified; original visual evidence privately retained, render hashes are reproducible.",
+    "Frozen roster coverage is model review only; not clinical or author attribution confirmation."
+  ],
+  "next": "Volume27, batch02/candidate_cases.jsonl first record XJ04-WYG27-L0073 (4b–5a); verify independent physical page anchors, no offset extrapolation. Continue pending NCL gaiji/attribution collation."
+}
