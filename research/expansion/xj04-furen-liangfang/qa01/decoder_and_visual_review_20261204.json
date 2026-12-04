@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-04",
+  "parent": "f17429e7b9e566c1830cfc16ad4bbea0a744af53",
+  "frozen_data": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+  "original_receipt": "qa01/scan_acquisition_receipt_20261204.json",
+  "decoder": {
+    "version": "DjVuLibre 3.5.28-2.2",
+    "architecture": "Debian trixie amd64",
+    "bootstrap_commit": "2e809a484f1c15c96eb845d817a7f07d8931bf9f",
+    "workflow_run": 47291395500,
+    "artifact_id": 15819483694,
+    "archive_sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409",
+    "private_library": "/中医大模型/工具环境/xj04-debian-trixie-decoder.zip",
+    "library_readback_hash_match": true,
+    "package_checks": "SHA256SUMS pass; dpkg-deb -x; LD_LIBRARY_PATH=<root>/usr/lib/x86_64-linux-gnu; ldd no missing libraries",
+    "render_command": "ddjvu -format=ppm -page=N -size=1500x1500 ORIGINAL OUTPUT.ppm; PIL Image.open(...).save(...png)",
+    "smoke_command": "ddjvu -format=tiff -size=350x350 ORIGINAL OUTPUT.tiff; Pillow iterate every frame and load"
+  },
+  "smoke": [
+    {
+      "id": "06040570",
+      "frames": 108,
+      "all_frames_loaded": true,
+      "tiff_sha256": "eb41c516f88e5b26fa0e67d3df02379dcd85d5a815036f6e146915b2985f4e40"
+    },
+    {
+      "id": "06040571",
+      "frames": 140,
+      "all_frames_loaded": true,
+      "tiff_sha256": "bd88ef92add9ef5022ef32448206c4e8b66457c08df2422b4df4d5db986f89d1"
+    },
+    {
+      "id": "06040572",
+      "frames": 141,
+      "all_frames_loaded": true,
+      "tiff_sha256": "d1a2ec4eb5c409fffc42a8efe1c3c04ff1edad582e1feeeaaa8809abff363f78"
+    },
+    {
+      "id": "06040573",
+      "frames": 215,
+      "all_frames_loaded": true,
+      "tiff_sha256": "fcbbd24cc3082133c0550555dfb54629a7619700e4db6109cfb221ca8e4f3fef"
+    }
+  ],
+  "witness": {
+    "id": "06040570",
+    "source_sha256": "1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+    "volume": 26,
+    "pagination": "Only listed anchors verified. Do not extrapolate offset to remaining leaves or other volumes.",
+    "pages": [
+      {
+        "page": 11,
+        "leaf": "5a",
+        "sha256": "2a7c87422b594eb3cedd3d2b21b7c6f43ae40314e1c511822079f64ba74827be",
+        "anchor": "附治驗；首案",
+        "queue_credit": true
+      },
+      {
+        "page": 12,
+        "leaf": "5b",
+        "sha256": "9a1a5f3be5fb64c3bfe2fa46a848f9494eeae16535ec0ef8d9263adb09d5a673",
+        "anchor": "一孀婦；兩放出宮人",
+        "queue_credit": true
+      },
+      {
+        "page": 13,
+        "leaf": "6a",
+        "sha256": "724dfae2a6fca86500d4092b5888720871a9dc566b0fdd8abf22b30eb6ea9164",
+        "anchor": "劑益甚；遂致不起；附方",
+        "queue_credit": true
+      },
+      {
+        "page": 19,
+        "leaf": "9a",
+        "sha256": "b7637672157cc6cb71c0f918e872d8b29bf8a37767a02e8cd98e9c84bf36d432",
+        "anchor": "附治驗標題；鄰接邊界",
+        "queue_credit": false
+      },
+      {
+        "page": 20,
+        "leaf": "9b",
+        "sha256": "8ca6ba0dae6d732ba418e37486e8cb5f6d5e205a4ddd4f315b9bb987ecd8a1c4",
+        "anchor": "一婦人發熱口乾；一婦人月事未期",
+        "queue_credit": true
+      },
+      {
+        "page": 21,
+        "leaf": "10a",
+        "sha256": "d046dc48002a6c0528d83dde9f80e795b2346250ee063a947fe00acd609aa222",
+        "anchor": "劑汗止；一婦人經行勞役；一婦人性善怒",
+        "queue_credit": true
+      },
+      {
+        "page": 22,
+        "leaf": "10b",
+        "sha256": "61ce4b009861b2e3c21d0919ae1e350233b2a672dad3ae109c5257d79e7730a3",
+        "anchor": "口腫脹；諸症悉愈；薑黃散",
+        "queue_credit": true
+      }
+    ]
+  },
+  "cases": [
+    {
+      "candidate_id": "XJ04-WYG26-L0083",
+      "electronic_leaves": [
+        "5a"
+      ],
+      "physical_columns": [
+        {
+          "page": 11,
+          "right_first": 4,
+          "right_last": 8
+        }
+      ],
+      "start_anchor": "一婦人年三十有七",
+      "end_anchor": "年餘而安",
+      "visual_review": "whole_span_and_neighbor_boundaries_read_model_only",
+      "text_comparison": "content_and_sequence_aligned_no_confirmed_substantive_difference; glyph_variants_and_exact_readings_not_fully_adjudicated",
+      "note": "前為附治驗小標，後接另一獨立案；無明示診治者",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0089",
+      "electronic_leaves": [
+        "5b"
+      ],
+      "physical_columns": [
+        {
+          "page": 12,
+          "right_first": 1,
+          "right_last": 2
+        }
+      ],
+      "start_anchor": "一孀婦兩腿作痛",
+      "end_anchor": "而歿",
+      "visual_review": "whole_span_and_neighbor_boundaries_read_model_only",
+      "text_comparison": "content_and_sequence_aligned_no_confirmed_substantive_difference; glyph_variants_and_exact_readings_not_fully_adjudicated",
+      "note": "前案已於p11結束；後接放出宮人案；余曰可見；䖏/處、殁/歿字形待細校",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0091",
+      "electronic_leaves": [
+        "5b"
+      ],
+      "physical_columns": [
+        {
+          "page": 12,
+          "right_first": 3,
+          "right_last": 6
+        }
+      ],
+      "start_anchor": "一放出宮人年四十餘",
+      "end_anchor": "二百餘劑而痊",
+      "visual_review": "whole_span_and_neighbor_boundaries_read_model_only",
+      "text_comparison": "content_and_sequence_aligned_no_confirmed_substantive_difference; glyph_variants_and_exact_readings_not_fully_adjudicated",
+      "note": "與前孀婦及後另一放出宮人案分開；無明示診治者",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0095",
+      "electronic_leaves": [
+        "5b",
+        "6a"
+      ],
+      "physical_columns": [
+        {
+          "page": 12,
+          "right_first": 7,
+          "right_last": 8
+        },
+        {
+          "page": 13,
+          "right_first": 1,
+          "right_last": 5
+        }
+      ],
+      "start_anchor": "一放出宮人臀腿腫痛",
+      "end_anchor": "遂致不起",
+      "visual_review": "whole_span_and_neighbor_boundaries_read_model_only",
+      "text_comparison": "content_and_sequence_aligned_no_confirmed_substantive_difference; glyph_variants_and_exact_readings_not_fully_adjudicated",
+      "note": "p12末清熱理氣之接p13首劑益甚；後為附方；余曰可見；蓋/葢等字形待細校",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0161",
+      "electronic_leaves": [
+        "9b"
+      ],
+      "physical_columns": [
+        {
+          "page": 20,
+          "right_first": 1,
+          "right_last": 4
+        }
+      ],
+      "start_anchor": "一婦人發熱口乾",
+      "end_anchor": "半載而痊",
+      "visual_review": "whole_span_and_neighbor_boundaries_read_model_only",
+      "text_comparison": "content_and_sequence_aligned_no_confirmed_substantive_difference; glyph_variants_and_exact_readings_not_fully_adjudicated",
+      "note": "p19末附治驗；p20第2列可見余作足三陰，現有標籤未反映第一人稱，需歸屬專項復核；不得直接確認親診；祛/袪字形待細校",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0165",
+      "electronic_leaves": [
+        "9b",
+        "10a"
+      ],
+      "physical_columns": [
+        {
+          "page": 20,
+          "right_first": 5,
+          "right_last": 8
+        },
+        {
+          "page": 21,
+          "right_first": 1,
+          "right_last": 1
+        }
+      ],
+      "start_anchor": "一婦人月事未期而至",
+      "end_anchor": "更用補中益氣而愈",
+      "visual_review": "whole_span_and_neighbor_boundaries_read_model_only",
+      "text_comparison": "content_and_sequence_aligned_no_confirmed_substantive_difference; glyph_variants_and_exact_readings_not_fully_adjudicated",
+      "note": "p20末二接p21首劑汗止；余曰可見；數量與跨頁連續性核對",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0171",
+      "electronic_leaves": [
+        "10a"
+      ],
+      "physical_columns": [
+        {
+          "page": 21,
+          "right_first": 2,
+          "right_last": 7
+        }
+      ],
+      "start_anchor": "一婦人經行勞役",
+      "end_anchor": "而愈",
+      "visual_review": "whole_span_and_neighbor_boundaries_read_model_only",
+      "text_comparison": "content_and_sequence_aligned_no_confirmed_substantive_difference; glyph_variants_and_exact_readings_not_fully_adjudicated",
+      "note": "與前案結局及後一婦人性善怒相鄰；余曰可見；昏/昬、玄/𤣥字形待細校",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0177",
+      "electronic_leaves": [
+        "10a",
+        "10b"
+      ],
+      "physical_columns": [
+        {
+          "page": 21,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 22,
+          "right_first": 1,
+          "right_last": 7
+        }
+      ],
+      "start_anchor": "一婦人性善怒產後",
+      "end_anchor": "元氣漸復諸症悉愈",
+      "visual_review": "whole_span_and_neighbor_boundaries_read_model_only",
+      "text_comparison": "content_and_sequence_aligned_no_confirmed_substantive_difference; glyph_variants_and_exact_readings_not_fully_adjudicated",
+      "note": "p21末唇接p22首口腫脹；後為薑黃散方，非案內延續；余曰可見",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    }
+  ],
+  "summary": {
+    "decoded_pages": 604,
+    "decode_failures": 0,
+    "visual_queue_mappings": 6,
+    "visual_boundary_only_mappings": 1,
+    "whole_span_model_reviews": 8,
+    "remaining_records": 174,
+    "expert_reviews": 0,
+    "confirmed_attribution": 0,
+    "gate": "blocked: remaining physical mappings, exact readings, attribution, expert review"
+  },
+  "limitations": [
+    "No published original or derivative images; reproduce from privately retained original and pinned render method. Rendered PNG hashes are local evidence, not independently durable image files.",
+    "Low-resolution complete decode smoke is not visual review. Eight cases are full-span model comparison, not expert approval or final exact-character collation. Prior JSON data remains unchanged.",
+    "Old isolated QA workflow was also triggered and returned failure; separate decoder bootstrap passed. Do not interpret this as new research-data failure or claim full CI pass."
+  ],
+  "next": "Resume queue after L0177; process remaining volume26 38 records, then volume27 47; confirm every page against actual visible anchors, audit first-person label mismatch L0161, keep volume31–32 paused."
+}
