@@ -1,0 +1,35 @@
+name: XJ04 offline decoder bootstrap
+on:
+  push:
+    branches: [research/xj04-furen-liangfang-validation]
+    paths: [.github/workflows/xj04-decoder-bootstrap.yml]
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtain authenticated Debian trixie packages and verify decoder
+        run: |
+          mkdir -p "$RUNNER_TEMP/xj04-decoder"
+          docker run --rm -v "$RUNNER_TEMP/xj04-decoder:/out" debian:trixie-slim sh -euxc '
+            apt-get update
+            apt-get install -y --no-install-recommends djvulibre-bin
+            cd /out
+            apt-get download djvulibre-bin libdjvulibre21 libdjvulibre-text
+            dpkg-query -W djvulibre-bin libdjvulibre21 libdjvulibre-text > versions.txt
+            ldd /usr/bin/ddjvu > dependencies.txt
+            printf "P1\n8 8\n1 0 1 0 1 0 1 0\n0 1 0 1 0 1 0 1\n1 0 1 0 1 0 1 0\n0 1 0 1 0 1 0 1\n1 0 1 0 1 0 1 0\n0 1 0 1 0 1 0 1\n1 0 1 0 1 0 1 0\n0 1 0 1 0 1 0 1\n" > /tmp/test.pbm
+            cjb2 /tmp/test.pbm /tmp/test.djvu
+            ddjvu -format=ppm /tmp/test.djvu /tmp/test.ppm
+            test -s /tmp/test.ppm
+            sha256sum *.deb > SHA256SUMS
+            chmod -R a+rX /out
+          '
+      - name: Upload software packages only
+        uses: actions/upload-artifact@v4
+        with:
+          name: xj04-debian-trixie-decoder
+          path: ${{ runner.temp }}/xj04-decoder/
+          retention-days: 7
+          if-no-files-found: error
