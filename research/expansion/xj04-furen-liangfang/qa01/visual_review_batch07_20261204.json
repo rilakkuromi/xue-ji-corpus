@@ -1,0 +1,563 @@
+{
+  "date": "2026-12-04",
+  "parent": "6b2bea22bcbb7a4efdd8188c3f0934ed765c42c6",
+  "frozen_data": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+  "source": {
+    "id": "06040571",
+    "volume": 27,
+    "sha256": "15f7558f1e54adcf2f8df4484c6d93458d393036b26c4ea3e4672049d0fdf38f",
+    "render": "ddjvu -format=ppm -page=N -size=1500x1500; Pillow Image.open(...).save(PNG)",
+    "mapping": "16 target pages read; P74 repeat hash verified, plus P91/P113 context not counted"
+  },
+  "pages": [
+    {
+      "page": 74,
+      "leaf": "36b",
+      "sha256": "91732a44712e7ec968eab50ed2ba904f36d8d0415f6424920464289918bf32b1",
+      "anchor": "一婦人頭暈吐痰",
+      "queue_credit": false,
+      "previously_mapped": true
+    },
+    {
+      "page": 75,
+      "leaf": "37a",
+      "sha256": "d2ef7fa27b4ceaefa100e9c8bdbf84950155f5ab8a2732dcb37da4cac6a70e0e",
+      "anchor": "胸脇脹滿；康；三痺湯",
+      "queue_credit": true,
+      "previously_mapped": false
+    },
+    {
+      "page": 85,
+      "leaf": "42a",
+      "sha256": "765d040a0c4cbc3e4c21e55fbbb9ec1ac31d7011f3172806b8c8919a5a414b1d",
+      "anchor": "附治驗方；素口苦",
+      "queue_credit": true,
+      "previously_mapped": false
+    },
+    {
+      "page": 86,
+      "leaf": "42b",
+      "sha256": "87ecbcbd66e5f40922445a47ab62485e0c1d9a2f27c3f1a4dcbc0e0132d34f24",
+      "anchor": "拘急或緩縱；姙婦因怒；附方",
+      "queue_credit": true,
+      "previously_mapped": false
+    },
+    {
+      "page": 89,
+      "leaf": "44a",
+      "sha256": "0c5feeee7d7ee9b127a00ea9bf1aeeb7e4871e80a080434b6b418db010a93f38",
+      "anchor": "附治驗方藥；性善怒；身顫振",
+      "queue_credit": true,
+      "previously_mapped": false
+    },
+    {
+      "page": 90,
+      "leaf": "44b",
+      "sha256": "14a7e1cfaca657596525c3d8296b930c40b373445adfadb217d7365d22089306",
+      "anchor": "稍可又用加味歸脾湯；附方",
+      "queue_credit": true,
+      "previously_mapped": false
+    },
+    {
+      "page": 92,
+      "leaf": "45b",
+      "sha256": "ffd15b458479fe67d9dca1ce2c178ec75bb441585a256120884fbd0ef6a68de6",
+      "anchor": "素患足；本事星附丸；予在桐廬",
+      "queue_credit": true,
+      "previously_mapped": false
+    },
+    {
+      "page": 93,
+      "leaf": "46a",
+      "sha256": "88a87e610ce3536a4be21d4a9eb30395404f7ea4572ec047733d75f709c2c33f",
+      "anchor": "三服得汗；三因獨活散",
+      "queue_credit": true,
+      "previously_mapped": false
+    },
+    {
+      "page": 96,
+      "leaf": "47b",
+      "sha256": "5db390b123c3cab94553b114be6feb0c55a5d4e690bec2268fbbf101ce7deebf",
+      "anchor": "附治驗；先太宜人",
+      "queue_credit": true,
+      "previously_mapped": false
+    },
+    {
+      "page": 106,
+      "leaf": "52b",
+      "sha256": "5346877f146c0525997ae0d070670b25964baa6bbca7c1c8132d8a388d075901",
+      "anchor": "性善怒常自汗；大八風湯",
+      "queue_credit": true,
+      "previously_mapped": false
+    },
+    {
+      "page": 110,
+      "leaf": "54b",
+      "sha256": "5c9b140941fddbdc035bd4a72c793b16ba0b1687a332f53b6c583ace3c316f19",
+      "anchor": "附治驗；懷抱鬱結",
+      "queue_credit": true,
+      "previously_mapped": false
+    },
+    {
+      "page": 111,
+      "leaf": "55a",
+      "sha256": "12fc3df4a068d3c92b37261b8fc07c90a8c42417ac1a87c21df47e59b51cee43",
+      "anchor": "湯二十餘劑；升陽益胃湯；附方",
+      "queue_credit": true,
+      "previously_mapped": false
+    },
+    {
+      "page": 114,
+      "leaf": "56b",
+      "sha256": "3d8c6501d0de7cb1c02befa9e34533073bd6dbe08e70fde551c80b0eaf565635",
+      "anchor": "金氏婦暑月赴筵；故滑伯仁先生云",
+      "queue_credit": true,
+      "previously_mapped": false
+    },
+    {
+      "page": 115,
+      "leaf": "57a",
+      "sha256": "270b1885400da9d5649da750a03f561c220ff8a00dc166dd7ee816345b61eba3",
+      "anchor": "附治驗方藥；文學歸雲橋内",
+      "queue_credit": true,
+      "previously_mapped": false
+    },
+    {
+      "page": 116,
+      "leaf": "57b",
+      "sha256": "3d7aa4bbf60a86cd7aa472e39507a5c78ee569b537d55eb83ffa963085ec8053",
+      "anchor": "遂如初；勞則心跳；患驚悸",
+      "queue_credit": true,
+      "previously_mapped": false
+    },
+    {
+      "page": 117,
+      "leaf": "58a",
+      "sha256": "362f3c19209750bfea106a93fb429ccdab095df433d0e08d6ef7c6be807a09c7",
+      "anchor": "散熱退經止；驚悸怔忡無寐；茯神散",
+      "queue_credit": true,
+      "previously_mapped": false
+    }
+  ],
+  "context_pages": [
+    {
+      "page": 91,
+      "leaf": "45a",
+      "sha256": "ccb4f74dc6ed2bc9d0262a434c701d7073a119dcd794f8748ca67cb06ec17c39",
+      "anchor": "本事青鹽丸題及方論",
+      "queue_credit": false
+    },
+    {
+      "page": 113,
+      "leaf": "56a",
+      "sha256": "4b3b1351e97d4736fbe3e58bc02cfbc5ba761625dd224dfd2660232d09535512",
+      "anchor": "愚按丹溪先生云",
+      "queue_credit": false
+    }
+  ],
+  "cases": [
+    {
+      "candidate_id": "XJ04-WYG27-L0650",
+      "electronic_leaves": [
+        "36b",
+        "37a"
+      ],
+      "physical_columns": [
+        {
+          "page": 74,
+          "right_first": 4,
+          "right_last": 8
+        },
+        {
+          "page": 75,
+          "right_first": 1,
+          "right_last": 2
+        }
+      ],
+      "start_anchor": "一婦人頭暈吐痰",
+      "end_anchor": "康",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "先化痰理氣、祛風化痰後肢體麻；補中益氣加茯苓半夏炮薑二十餘劑稍愈，逍遙散三十餘劑而愈；後怒再作、余用六君子倍參术少加木香數劑而康。同一患者。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0753",
+      "electronic_leaves": [
+        "42a",
+        "42b"
+      ],
+      "physical_columns": [
+        {
+          "page": 85,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 86,
+          "right_first": 1,
+          "right_last": 2
+        }
+      ],
+      "start_anchor": "一婦人素口苦月經不調",
+      "end_anchor": "治之而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "附治驗方後；姙娠五月，兩臂拘急或緩縱；四物加柴胡山梔丹皮釣藤鈎。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0757",
+      "electronic_leaves": [
+        "42b"
+      ],
+      "physical_columns": [
+        {
+          "page": 86,
+          "right_first": 3,
+          "right_last": 4
+        }
+      ],
+      "start_anchor": "一姙婦因怒寒熱",
+      "end_anchor": "數劑而痊",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "頸項動掉四肢抽搐；加味逍遙加釣藤鈎；附方為後界。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0784",
+      "electronic_leaves": [
+        "44a"
+      ],
+      "physical_columns": [
+        {
+          "page": 89,
+          "right_first": 3,
+          "right_last": 6
+        }
+      ],
+      "start_anchor": "一婦人性善怒發熱",
+      "end_anchor": "兩月餘而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "午前調中益氣湯加茯苓貝母送六味丸，午後逍遙散送六味丸；余以為。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0788",
+      "electronic_leaves": [
+        "44a",
+        "44b"
+      ],
+      "physical_columns": [
+        {
+          "page": 89,
+          "right_first": 7,
+          "right_last": 8
+        },
+        {
+          "page": 90,
+          "right_first": 1,
+          "right_last": 1
+        }
+      ],
+      "start_anchor": "一婦人身顫振口妄言",
+      "end_anchor": "加味歸脾湯而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "詢其故素嫌其夫含怒；小柴胡湯稍可，再加味歸脾湯；附方為後界。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0810",
+      "electronic_leaves": [
+        "45b"
+      ],
+      "physical_columns": [
+        {
+          "page": 92,
+          "right_first": 2,
+          "right_last": 3
+        }
+      ],
+      "start_anchor": "一婦人素患足",
+      "end_anchor": "履地如故",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "P91右6列本事青鹽丸題及方論，P92接煎服法後短案，非明示薛己；軃曳字形待細校。",
+      "attribution_status": "isolated_unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0816",
+      "electronic_leaves": [
+        "45b",
+        "46a"
+      ],
+      "physical_columns": [
+        {
+          "page": 92,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 93,
+          "right_first": 1,
+          "right_last": 1
+        }
+      ],
+      "start_anchor": "予在桐廬有患此症",
+      "end_anchor": "手足即能舉動",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "P92右4列本事星附丸題，後為方與服法；此句雖第一人稱仍在方注內，敘述者不可直接歸薛己。P93右2列三因獨活散為後界。",
+      "attribution_status": "isolated_unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0848",
+      "electronic_leaves": [
+        "47b"
+      ],
+      "physical_columns": [
+        {
+          "page": 96,
+          "right_first": 4,
+          "right_last": 7
+        }
+      ],
+      "start_anchor": "先太宜人遍身作痛",
+      "end_anchor": "山梔柴胡而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "附治驗後；六味地黄丸料加山梔柴胡；先太宜人為親屬稱謂線索，須另證敘述者，不能單據此定薛己親診。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0935",
+      "electronic_leaves": [
+        "52b"
+      ],
+      "physical_columns": [
+        {
+          "page": 106,
+          "right_first": 1,
+          "right_last": 5
+        }
+      ],
+      "start_anchor": "一婦人性善怒常自汗",
+      "end_anchor": "十餘劑全愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "余以為肝火血熱；不信汎用降火後月經過期；八珍麥門五味山梔丹皮數劑漸愈，逍遙散六味丸各三十餘劑全愈。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0976",
+      "electronic_leaves": [
+        "54b",
+        "55a"
+      ],
+      "physical_columns": [
+        {
+          "page": 110,
+          "right_first": 6,
+          "right_last": 8
+        },
+        {
+          "page": 111,
+          "right_first": 1,
+          "right_last": 4
+        }
+      ],
+      "start_anchor": "一婦人懷抱鬱結",
+      "end_anchor": "生肝血而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "附治驗方藥與前諸治驗參看；歸脾二十餘劑、逍遙十餘劑、升陽益胃數劑階段改善，最後六味地黄丸；臂不能伸尚存於中途。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L1007",
+      "electronic_leaves": [
+        "56b"
+      ],
+      "physical_columns": [
+        {
+          "page": 114,
+          "right_first": 1,
+          "right_last": 8
+        }
+      ],
+      "start_anchor": "金氏婦暑月赴筵",
+      "end_anchor": "待",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "P113右4列愚按丹溪先生云，連續論述至P114金氏婦；引文終界未標明，余曰/予曰不可直接歸薛己，保留隔離。原文不信巫者噴水咒之而死，後為醫學解釋；當補脾導痰清熱為建議非實施。待字後故滑伯仁先生云為一般論述。",
+      "attribution_status": "isolated_unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L1019",
+      "electronic_leaves": [
+        "57a",
+        "57b"
+      ],
+      "physical_columns": [
+        {
+          "page": 115,
+          "right_first": 4,
+          "right_last": 8
+        },
+        {
+          "page": 116,
+          "right_first": 1,
+          "right_last": 1
+        }
+      ],
+      "start_anchor": "文學歸雲橋内",
+      "end_anchor": "遂如初",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "附治驗方藥後；血熱及胎傷均他人判斷；補中益氣加炮薑不數劑而驗，少寐驚悸別服八物湯不效，再歸脾湯加炮薑。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L1026",
+      "electronic_leaves": [
+        "57b"
+      ],
+      "physical_columns": [
+        {
+          "page": 116,
+          "right_first": 2,
+          "right_last": 4
+        }
+      ],
+      "start_anchor": "一婦人勞則心跳怔忡",
+      "end_anchor": "即愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "歸脾湯為主佐八珍、加味逍遙散寧志丸而安；復作歸脾定志二藥；寧志與定志原名保留不自動歸並。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L1029",
+      "electronic_leaves": [
+        "57b",
+        "58a"
+      ],
+      "physical_columns": [
+        {
+          "page": 116,
+          "right_first": 5,
+          "right_last": 8
+        },
+        {
+          "page": 117,
+          "right_first": 1,
+          "right_last": 1
+        }
+      ],
+      "start_anchor": "一婦人患驚悸怔忡",
+      "end_anchor": "治之而痊",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "八珍加遠志山藥酸棗仁三十餘劑、佐歸脾全愈；勞後補中益氣、怒後經血不止再逍遙散、養心湯；同一患者復發。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L1035",
+      "electronic_leaves": [
+        "58a"
+      ],
+      "physical_columns": [
+        {
+          "page": 117,
+          "right_first": 2,
+          "right_last": 4
+        }
+      ],
+      "start_anchor": "一婦人驚悸怔忡無寐",
+      "end_anchor": "仍用前湯而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "歸脾湯而愈，年餘懷抱鬱結復發兼衂血便血仍用前湯；後茯神散為方論。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    }
+  ],
+  "issues": [
+    {
+      "id": "L0810",
+      "status": "本事青鹽丸方注，敘述者待核"
+    },
+    {
+      "id": "L0816",
+      "status": "本事星附丸方注，予在桐廬不直接歸薛己"
+    },
+    {
+      "id": "L1007",
+      "status": "前文愚按丹溪先生云；引文終界未明；死亡明示，建議未採納；保持隔離"
+    },
+    {
+      "id": "L0848",
+      "status": "先太宜人親屬稱謂，敘述者待證"
+    },
+    {
+      "id": "L1026",
+      "status": "寧志丸/定志原名不合併"
+    }
+  ],
+  "summary": {
+    "batch_records": 15,
+    "batch_target_pages_read": 16,
+    "batch_context_pages_read": 2,
+    "batch_new_target_leaves": 15,
+    "volume26_reviewed": 46,
+    "volume27_reviewed": 40,
+    "volume27_remaining": 7,
+    "cumulative_model_whole_span_reviews": 86,
+    "cumulative_target_leaf_mappings": 76,
+    "all_remaining": 96,
+    "expert_reviews": 0,
+    "confirmed_attribution": 0
+  },
+  "limitations": [
+    "No frozen data changed. No exact-character final collation, NCL print comparison, or expert review.",
+    "Context pages P91/P113 are not credited as target mappings. Quoted records remain isolated."
+  ],
+  "next": {
+    "file": "batch02/candidate_cases.jsonl",
+    "candidate_id": "XJ04-WYG27-L1156",
+    "leaf_start": "64b",
+    "additional": "6 remaining batch02 volume27 records then isolated batch03 L1142."
+  }
+}
