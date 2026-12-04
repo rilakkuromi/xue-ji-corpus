@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-04",
+  "parent": "85272d53cdbd538101b4a8778884b3dae2db2feb",
+  "frozen_data": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+  "source": {
+    "id": "06040571",
+    "volume": 27,
+    "sha256": "15f7558f1e54adcf2f8df4484c6d93458d393036b26c4ea3e4672049d0fdf38f",
+    "actual_page_count": 140,
+    "archive_sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60",
+    "decoder_archive_sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409",
+    "render": "ddjvu -format=ppm -page=N -size=1500x1500; Pillow Image.open(...).save(PNG)",
+    "mapping": "Volume27 pp10–18 verified visually; 1–20 rendered but only 10–18 fully read; no extrapolation."
+  },
+  "pages": [
+    {
+      "page": 10,
+      "leaf": "4b",
+      "sha256": "a430a7962d28c1688bac6fe876b259d65f3ed2f08e5366ac4eaba6e15fcf59ca",
+      "anchor": "附治驗；靳閣老夫人",
+      "queue_credit": true
+    },
+    {
+      "page": 11,
+      "leaf": "5a",
+      "sha256": "f28e4212009323a41fbc4331999e347bbb606f733ad45e9800ad286828eaeac7",
+      "anchor": "能養筋也；版心五；藥即愈",
+      "queue_credit": true
+    },
+    {
+      "page": 12,
+      "leaf": "5b",
+      "sha256": "3ecca98e79da9bdc5f2caeac5e172ac5407d46c84401919a9b8e2effd7f7f34b",
+      "anchor": "大叅朱雲溪母；予以六君",
+      "queue_credit": true
+    },
+    {
+      "page": 13,
+      "leaf": "6a",
+      "sha256": "db25065144492ef7b12308563a0803a5aad63972df770a57794e48352286623e",
+      "anchor": "加木香呉茱；版心六；誤服寒劑而卒；因怒仆地",
+      "queue_credit": true
+    },
+    {
+      "page": 14,
+      "leaf": "6b",
+      "sha256": "c037175a9d92338d8259629f6c9513c5fd2937317b68f7153f8f5b971d162a23",
+      "anchor": "出遺尿；兩臂不遂；經行口眼歪斜",
+      "queue_credit": true
+    },
+    {
+      "page": 15,
+      "leaf": "7a",
+      "sha256": "1b24ec44a5e13f19c969a7b320625526c587bc2922bb20a579900530bbc47d49",
+      "anchor": "日吐痰涎；版心七；因怒口眼歪斜；産婦勤於女工",
+      "queue_credit": true
+    },
+    {
+      "page": 16,
+      "leaf": "7b",
+      "sha256": "adf104b7c18d2cb7fd0a4a489da59305b79fafec0e9698500ed5d19d61907ca6",
+      "anchor": "未復藥之未及；不能伸；不能屈",
+      "queue_credit": true
+    },
+    {
+      "page": 17,
+      "leaf": "8a",
+      "sha256": "8a0a9497764f41e25cf60b64bd8b14b451bf5295ccbf7df53ba70eb2f4283dca",
+      "anchor": "四肢攣屈；版心八；昏瞶；肢節作痛",
+      "queue_credit": true
+    },
+    {
+      "page": 18,
+      "leaf": "8b",
+      "sha256": "cee7247a156731b5f2c734a870d3f02bed7dfb185476a353ee6bb09773da4dbb",
+      "anchor": "經用甘草附子湯；後一婦人因怒發搐",
+      "queue_credit": true
+    }
+  ],
+  "cases": [
+    {
+      "candidate_id": "XJ04-WYG27-L0073",
+      "electronic_leaves": [
+        "4b",
+        "5a"
+      ],
+      "physical_columns": [
+        {
+          "page": 10,
+          "right_first": 3,
+          "right_last": 8
+        },
+        {
+          "page": 11,
+          "right_first": 1,
+          "right_last": 8
+        }
+      ],
+      "start_anchor": "靳閣老夫人先胸脇脹痛",
+      "end_anchor": "復用前藥即愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "附治驗後；他人中臟判斷與余曰非也分開；犀角散四劑、加味逍遙散、鬱怒後再作、加味歸脾湯為主佐加味逍遙散、後復用前藥；同一患者多階段。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0089",
+      "electronic_leaves": [
+        "5b",
+        "6a"
+      ],
+      "physical_columns": [
+        {
+          "page": 12,
+          "right_first": 1,
+          "right_last": 8
+        },
+        {
+          "page": 13,
+          "right_first": 1,
+          "right_last": 7
+        }
+      ],
+      "start_anchor": "大叅朱雲溪母於九月内",
+      "end_anchor": "誤服寒劑而卒",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "九月、次年四月、六月終、十月、後陽虚惡寒均同一患者；六味丸加五味麥門芎歸、補中益氣加味、兩次六君加味後階段改善；設以目緊口喎誤作風中等是假設警語非實際用藥；末圍火過熱致痰喘、誤服寒劑而卒為明確終局。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0105",
+      "electronic_leaves": [
+        "6a",
+        "6b"
+      ],
+      "physical_columns": [
+        {
+          "page": 13,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 14,
+          "right_first": 1,
+          "right_last": 3
+        }
+      ],
+      "start_anchor": "一婦人因怒仆地",
+      "end_anchor": "味丸尋愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "P13末汗接P14首出；肝脈尤甚、肝火熾盛、加味逍遙散加釣藤及六味丸；無明示第一人稱。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0110",
+      "electronic_leaves": [
+        "6b"
+      ],
+      "physical_columns": [
+        {
+          "page": 14,
+          "right_first": 4,
+          "right_last": 6
+        }
+      ],
+      "start_anchor": "一老婦兩臂不遂",
+      "end_anchor": "年餘而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "祛風藥反致筋攣骨痛；余謂；八珍湯、地黄丸、排風湯；年餘而愈。祛/袪字形待細校。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0113",
+      "electronic_leaves": [
+        "6b",
+        "7a"
+      ],
+      "physical_columns": [
+        {
+          "page": 14,
+          "right_first": 7,
+          "right_last": 8
+        },
+        {
+          "page": 15,
+          "right_first": 1,
+          "right_last": 2
+        }
+      ],
+      "start_anchor": "一婦人經行口眼歪斜",
+      "end_anchor": "十餘劑而安",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "先加味逍遙散加牡丹皮尋愈，後飲食停滯日吐痰涎，六君子二十餘劑而安；二跨頁接十餘。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0118",
+      "electronic_leaves": [
+        "7a"
+      ],
+      "physical_columns": [
+        {
+          "page": 15,
+          "right_first": 3,
+          "right_last": 5
+        }
+      ],
+      "start_anchor": "一婦人因怒口眼歪斜",
+      "end_anchor": "調理而安",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "口噤發搐；六君子加木香釣藤柴胡漸愈，加味歸脾湯調理而安。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0121",
+      "electronic_leaves": [
+        "7a",
+        "7b"
+      ],
+      "physical_columns": [
+        {
+          "page": 15,
+          "right_first": 6,
+          "right_last": 8
+        },
+        {
+          "page": 16,
+          "right_first": 1,
+          "right_last": 1
+        }
+      ],
+      "start_anchor": "一産婦勤於女工",
+      "end_anchor": "又五十餘劑尋愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "先朝補中益氣加茯苓半夏、夕八珍湯加半夏各三十餘劑不應；仍用前二湯又五十餘劑尋愈；後一數量原文未再言各。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0126",
+      "electronic_leaves": [
+        "7b"
+      ],
+      "physical_columns": [
+        {
+          "page": 16,
+          "right_first": 2,
+          "right_last": 5
+        }
+      ],
+      "start_anchor": "一婦人素有内熱",
+      "end_anchor": "兩月餘而瘥",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "經行後不能伸、卧床半載；風濕痰火藥不效；加味逍遙散加肉桂防風四劑頓愈，八珍湯兩月餘而瘥；瘈字形待細校。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0130",
+      "electronic_leaves": [
+        "7b"
+      ],
+      "physical_columns": [
+        {
+          "page": 16,
+          "right_first": 6,
+          "right_last": 8
+        }
+      ],
+      "start_anchor": "一婦人素經行後期",
+      "end_anchor": "調理而痊",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "因勞怒不能屈，與前案不能伸有別；八珍湯加釣藤柴胡漸愈、佐加味逍遙散而痊；瘲字形待細校。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0134",
+      "electronic_leaves": [
+        "8a"
+      ],
+      "physical_columns": [
+        {
+          "page": 17,
+          "right_first": 1,
+          "right_last": 3
+        }
+      ],
+      "start_anchor": "一婦人四肢攣屈煩痛",
+      "end_anchor": "加牡丹皮而痊",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "東垣清燥湯漸愈，後加味逍遙散及八珍湯加牡丹皮；相摶/搏字形待細校；方名冠東垣不等於東垣診治。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0137",
+      "electronic_leaves": [
+        "8a"
+      ],
+      "physical_columns": [
+        {
+          "page": 17,
+          "right_first": 4,
+          "right_last": 6
+        }
+      ],
+      "start_anchor": "一婦人素有火",
+      "end_anchor": "六味丸兼服尋愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "昏瞶、瘈瘲抽搐、善伸數欠、筋攣痰涎；清燥湯六味丸兼服；瘈瘲字形待細校。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG27-L0140",
+      "electronic_leaves": [
+        "8a",
+        "8b"
+      ],
+      "physical_columns": [
+        {
+          "page": 17,
+          "right_first": 7,
+          "right_last": 8
+        },
+        {
+          "page": 18,
+          "right_first": 1,
+          "right_last": 1
+        }
+      ],
+      "start_anchor": "一婦人肢節作痛不能轉側",
+      "end_anchor": "一劑而瘥",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "P17末太陽接P18經；雖夏亦不必表保留不擅改；甘草附子湯一劑而瘥，P18第2列新案。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    }
+  ],
+  "roster_reconciliation": {
+    "batch02_volume27": 46,
+    "batch03_volume27": 1,
+    "isolated_id": "XJ04-WYG27-L1142",
+    "isolated_status": "retained_chen_ziming_case_candidate; pending visual review, do not treat as Xue case",
+    "queue_total": 47,
+    "exact_id_set_match": true
+  },
+  "summary": {
+    "batch_records": 12,
+    "batch_target_leaves": 9,
+    "volume26_reviewed": 46,
+    "volume27_reviewed": 12,
+    "volume27_remaining": 35,
+    "cumulative_model_whole_span_reviews": 58,
+    "cumulative_target_leaf_mappings": 49,
+    "all_remaining": 124,
+    "expert_reviews": 0,
+    "confirmed_attribution": 0
+  },
+  "limitations": [
+    "No candidate text changed; no final exact-character collation or independent NCL visual collation in this batch.",
+    "First-person evidence not proof of author. Historical treatment evidence only.",
+    "Rendered page hashes locally computed, originals privately retained, no public image redistribution."
+  ],
+  "next": {
+    "file": "batch02/candidate_cases.jsonl",
+    "candidate_id": "XJ04-WYG27-L0144",
+    "leaf_start": "8b",
+    "leaf_end": "8b",
+    "additional": "After remaining 34 batch02 records review batch03 L1142 separately."
+  }
+}
