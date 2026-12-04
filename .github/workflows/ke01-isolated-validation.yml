@@ -13,7 +13,7 @@ jobs:
       - name: Checkout pinned research commit
         uses: actions/checkout@v4
         with:
-          ref: 3408a93011086a0853c7b99552f0dfce69302070
+          ref: 02dd031d309c99bdec30431bb714f4f1e20de91a
           persist-credentials: false
           fetch-depth: 0
       - name: Set up Python
@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Check exact research revision
-        run: test "$(git rev-parse HEAD)" = "3408a93011086a0853c7b99552f0dfce69302070"
+        run: test "$(git rev-parse HEAD)" = "02dd031d309c99bdec30431bb714f4f1e20de91a"
       - name: Run upstream structural validation
         run: python3 work/validate_complete_corpus.py
       - name: Run upstream source digest and span checks
@@ -38,3 +38,5 @@ jobs:
         run: python3 -m pip install jsonschema==4.23.0
       - name: Validate continuation 02 and actual Draft 2020-12 schema
         run: python3 knowledge_engineering/ke01_symptom_semantics/validate_continuation02.py
+      - name: Validate context batch02
+        run: python3 knowledge_engineering/ke01_symptom_semantics/validate_context_batch02.py
