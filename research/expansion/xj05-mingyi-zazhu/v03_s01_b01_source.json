@@ -1,0 +1,37 @@
+{
+  "source": "Kanseki Repository KR3e0070 WYG",
+  "commit": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+  "blob": "d10846444100f877cd4b18c564eab7adb29aa917",
+  "url": "https://github.com/kanripo/KR3e0070/blob/209c8bf77fe33f1e533689e83a73861403d5eb9e/KR3e0070_022.txt",
+  "section": "續醫論",
+  "batch": "01",
+  "lines": [
+    12,
+    206
+  ],
+  "next_source_line": 207,
+  "leaves": "1a–12a",
+  "physical_text_rows": 173,
+  "codepoints": 3497,
+  "layer_segments": 40,
+  "candidates": 17,
+  "attribution_counts": {
+    "xue_ji_context": 5,
+    "wang_lun_probable": 3,
+    "xue_ji_explicit": 9
+  },
+  "coordinate_scope": "section_v03_s01_batch01; Unicode codepoints, physical rows unique volume-wide",
+  "rights": "Kanseki Repository attribution and CC BY-SA 4.0 organization license, per-file license absent; see prior source_register.json.",
+  "layer_boundary_note": "Nonclinical role uses indentation proxy, embedded quotes including 東垣先生云 need separate role refinement. Clinical spans are manually anchored to exact text; no scan or expert review.",
+  "status": "electronic_partial_volume",
+  "validation": "JS exact spans, ordered disjoint cases, continuous layers checked; independent remote read-back and Python pending.",
+  "prior_head": "42f1e37d564e25187ab7d0f71a766ed91c17bb72",
+  "previous_roster_count": 99,
+  "cumulative_candidate_count": 116,
+  "overlay_note": "Separate V03 batch overlay; old 99-row overlay frozen for prior validators.",
+  "issues": [
+    "Line 50 &KR1840; and line 164 &KR0037; retained as source placeholders.",
+    "Line 109 cross-reference 異症名要 unresolved.",
+    "Three original-discourse cases are not attributable to Xue Ji merely due to first-person narration."
+  ]
+}
