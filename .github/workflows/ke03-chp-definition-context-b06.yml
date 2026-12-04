@@ -1,0 +1,75 @@
+name: KE03 CHP definition context B06
+on:
+  push:
+    branches: [research/ke03-chp-definition-context-b06]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Review ambiguous official entry context without copying monographs
+        run: |
+          python -m pip install 'playwright==1.51.0'
+          python -m playwright install --with-deps chromium
+          python - <<'PY'
+          import json,re,unicodedata
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          tasks=[
+            ('泽泻',355,['Alisma orientale(Sam.)Juzep.','Alisma plantago-aquatica Linn.']),
+            ('山药',39,['Dioscorea opposita Thunb.']),
+            ('远志',242,['Polygala tenuifolia Willd.','Polygala sibirica L.']),
+            ('茯神',1526,[]),
+            ('陈皮',293,['Citrus reticulata Blanco']),
+            ('橘红',604,['Citrus reticulata Blanco'])]
+          out=[]
+          with sync_playwright() as p:
+              browser=p.chromium.launch(headless=True);ctx=browser.new_context(locale='zh-CN')
+              for name,id,taxa in tasks:
+                  r={'query':name,'entry_id':id,'clinical_use':False,'historical_identity':'unconfirmed','status':'not_retrieved'}
+                  page=ctx.new_page()
+                  try:
+                      page.goto(f'https://2025.chp.org.cn/#/item?bookId=1&entryId={id}',wait_until='domcontentloaded',timeout=30000)
+                      page.get_by_text(re.compile('性状|处方|制法')).first.wait_for(timeout=15000)
+                      t=unicodedata.normalize('NFKC',page.locator('body').inner_text()).replace('\u200b','').replace('\u00ad','')
+                      # Record title-level tokens only, not article paragraphs.
+                      lines=[x.strip() for x in t.splitlines() if x.strip()]
+                      headings=[x for x in lines[:16] if len(x)<=20 and not re.search('[。；，、：:！?？]',x)]
+                      r.update(url=page.url,visible_chars=len(t),opening_heading_candidates=headings[:8],exact_name_opening_line=name in lines[:16],section_markers={k:bool(re.search(r'[【\[]?'+k+r'[】\]]?',t)) for k in ['处方','制法','性状','鉴别','检查','含量测定','饮片']})
+                      m=re.search(r'本品(?:为|系)[\s\S]{1,800}?(?=\s*[【\[]?性状[】\]]?)',t)
+                      if not m:m=re.search(r'本品(?:为|系)[^。]{1,350}',t)
+                      if m:
+                          x=m.group(0)
+                          # First complete definition sentence, separate from harvest/processing.
+                          sentence=x.split('。',1)[0]
+                          r['first_sentence_latin_tokens']=[' '.join(a.split()) for a in re.findall(r'[A-Za-z][A-Za-z .()\-–&,]{2,}',sentence) if len(a.strip())>2]
+                          parts=['干燥成熟果皮','干燥成熟果实','干燥树皮','干燥块茎','干燥根茎','干燥根','干燥成熟种子','外层果皮','假种皮','成熟果肉','菌核']
+                          # Longest non-overlapping tokens, to avoid 根/根茎 substring conflation.
+                          r['first_sentence_part_tokens']=re.findall('|'.join(map(re.escape,sorted(parts,key=len,reverse=True))),sentence)
+                          r['first_sentence_family_tokens']=re.findall(r'([\u4e00-\u9fff]{1,10}科)(?:植物|真菌)',sentence)
+                          if len(taxa)==2:
+                              a=sentence.find(taxa[0]);b=sentence.find(taxa[1])
+                              if 0<=a<b:
+                                  gap=sentence[a+len(taxa[0]):b]
+                                  r['between_taxa_connectives']=[z for z in ['或','及','又名','即','异名','亦称','同物异名','别名'] if z in gap]
+                          r['status']='definition_context_tokens_read'
+                      else:r['status']='definition_not_located'
+                  except Exception as e:r['error']=str(e)[:200]
+                  finally:page.close()
+                  out.append(r)
+              browser.close()
+          result={'edition':'2025 official online reader','records':out,'full_text_redistributed':False,'manual_review_pending':True}
+          Path('report.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
+          print('CHP_B06_BEGIN');print(json.dumps(result,ensure_ascii=False));print('CHP_B06_END')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ke03-chp-definition-context-b06
+          path: report.json
+          retention-days: 30
