@@ -12,13 +12,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: '6dc729cc1e540d23d752db83237af38554f7beae'
+          ref: '9302d4ceeda3e6510468ebfb3728a5562a8026d4'
           path: research-checkout
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - name: Verify exact research checkout
-        run: test "$(git -C research-checkout rev-parse HEAD)" = "6dc729cc1e540d23d752db83237af38554f7beae"
+        run: test "$(git -C research-checkout rev-parse HEAD)" = "9302d4ceeda3e6510468ebfb3728a5562a8026d4"
       - name: Execute volume 20 Python validator
         run: python3 research-checkout/research/expansion/xj05-mingyi-zazhu/validate_xj05.py
       - name: Execute volume 21 section 1 Python validator
@@ -29,6 +29,8 @@ jobs:
         run: python3 research-checkout/research/expansion/xj05-mingyi-zazhu/validate_v02_s03.py
       - name: Execute volume 21 section 4 and cumulative overlay validator
         run: python3 research-checkout/research/expansion/xj05-mingyi-zazhu/validate_v02_s04.py
+      - name: Execute volume 21 sections 5 and 6 and 99-case roster validator
+        run: python3 research-checkout/research/expansion/xj05-mingyi-zazhu/validate_v02_s05_s06.py
       - uses: actions/checkout@v4
         with:
           ref: '4575af012c912d09fb3dcea12d44f64e5814d0c6'
