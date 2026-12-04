@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-04",
+  "parent": "76b0369a56974c5cec8405a1d250eaa38bfc584e",
+  "frozen_data": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+  "supersedes_status_only": [
+    "scan_byte_validation.json",
+    "QA01_STATUS.md",
+    "../HANDOFF.md",
+    "../checkpoint.json"
+  ],
+  "source": "User-supplied archive; original member names normalized only; payload unchanged",
+  "input_archive_sha256": "3a21f5db61a1632588a0540b107e82f3969affe9c3ad380b61d19cb1f12b1c5d",
+  "private_library_folder": "/中医大模型/原始影像资产库_研究用途",
+  "objects": [
+    {
+      "filename": "xj04-cadal-originals.zip",
+      "bytes": 16162447,
+      "sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60",
+      "library_readback_verified": true,
+      "zip_crc_pass": true,
+      "members": [
+        {
+          "id": "06040570",
+          "filename": "CADAL06040570.djvu",
+          "volumes": [
+            26
+          ],
+          "bytes": 2821023,
+          "sha1": "7cf7e34e97a5fc6509fcdae968264004b7503375",
+          "sha256": "1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+          "source_sha1_match": true,
+          "readback_bytes_identical": true,
+          "structural_page_form_count": 108,
+          "catalogue_count_match": true,
+          "decoded_page_count": null,
+          "full_case_review": false
+        },
+        {
+          "id": "06040571",
+          "filename": "CADAL06040571.djvu",
+          "volumes": [
+            27
+          ],
+          "bytes": 3940469,
+          "sha1": "5773c9cb554c94d75981353c8479d8f3bd643d1a",
+          "sha256": "15f7558f1e54adcf2f8df4484c6d93458d393036b26c4ea3e4672049d0fdf38f",
+          "source_sha1_match": true,
+          "readback_bytes_identical": true,
+          "structural_page_form_count": 140,
+          "catalogue_count_match": true,
+          "decoded_page_count": null,
+          "full_case_review": false
+        },
+        {
+          "id": "06040572",
+          "filename": "CADAL06040572.djvu",
+          "volumes": [
+            28,
+            29
+          ],
+          "bytes": 3992031,
+          "sha1": "e91a613743ea7e0424ac49b1dd94cd1dd0e1b750",
+          "sha256": "f60a6423424d66466c9feeb0523c6cef089790779db5d5fc2945547343142185",
+          "source_sha1_match": true,
+          "readback_bytes_identical": true,
+          "structural_page_form_count": 141,
+          "catalogue_count_match": true,
+          "decoded_page_count": null,
+          "full_case_review": false
+        },
+        {
+          "id": "06040573",
+          "filename": "CADAL06040573.djvu",
+          "volumes": [
+            30,
+            31
+          ],
+          "bytes": 5408454,
+          "sha1": "b57d7c77479a08663ba15953d53665b49ff77cdf",
+          "sha256": "d681775c0314b523a46cd0737262d2d3d78da18abd820b2d7601afd14fc1972d",
+          "source_sha1_match": true,
+          "readback_bytes_identical": true,
+          "structural_page_form_count": 215,
+          "catalogue_count_match": true,
+          "decoded_page_count": null,
+          "full_case_review": false
+        }
+      ]
+    },
+    {
+      "filename": "NCL-06248-0001.pdf",
+      "asset_id": "NCL-06248-0001",
+      "bytes": 172033050,
+      "sha1": "06b173a88abfab069e4bcd622d3ef29b5a2dded7",
+      "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+      "matches_xj01_registry": true,
+      "library_readback_verified": true,
+      "pdfinfo_pages": 784,
+      "visual_anchors": [
+        {
+          "physical_page": 1,
+          "observed": "婦人良方卷之首；古吳薛己撰；凡例",
+          "render_sha256": "cc1a0f1e2589bf56e442f33a354e36acb5cc5b8d1110a920ce6f6daadc630919"
+        },
+        {
+          "physical_page": 3,
+          "observed": "婦人良方卷之首；月經不通者；艾附丸；四物湯",
+          "render_sha256": "7b3de27fde12f86be34e2545cb158af8d5f3ba988420c6a8c94586ade4e8abba"
+        }
+      ],
+      "render_method": "pdftoppm -f 1 -l 6 -scale-to 1400 -png",
+      "role": "Independent annotated witness; not a substitute for WYG folio mapping"
+    }
+  ],
+  "status": {
+    "cadal_files_sha1_verified": 4,
+    "cadal_files_private_readback_verified": 4,
+    "ncl_pdf_private_readback_verified": 1,
+    "cadal_decoded_pages_this_round": 0,
+    "verified_wyg_physical_mappings": 0,
+    "whole_case_reviews": 0,
+    "expert_reviews": 0,
+    "qa_gate": "blocked: visual mapping, complete case review and attribution remain"
+  },
+  "limitations": [
+    "DjVu decoder unavailable in this execution environment; structural FORM count is not full visual decoding.",
+    "Initial combined archive upload returned success but did not appear in Library and could not be materialized; separate PDF and normalized four-member ZIP were independently retrieved and rehashed successfully.",
+    "Research-only private access; no public redistribution clearance, no binaries committed.",
+    "Prior historical reports are retained; this dated receipt supersedes acquisition/retention status only."
+  ],
+  "next": "Reuse Library originals, install or obtain a supported DjVu decoder, establish physical page anchors volume 26 then 27; use scan_leaf_work_queue.json; independently inspect NCL annotated witness, do not equate pagination; keep volume31–32 expansion paused."
+}
