@@ -1,0 +1,112 @@
+name: KE03 Kyushu public domain durable source archive
+on:
+  push:
+    branches: [research/ke03-kyushu-durable-archive]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ke03-witness-recovery-b02
+          run-id: 47294145771
+          github-token: ${{ github.token }}
+          path: reuse-b02
+      - uses: actions/download-artifact@v4
+        with:
+          name: ke03-source-witnesses-b04
+          run-id: 47295230636
+          github-token: ${{ github.token }}
+          path: reuse-b04
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Assemble verified unchanged Kyushu original JPEG archive
+        run: |
+          python -m pip install 'Pillow==11.3.0'
+          python - <<'PY'
+          import json,hashlib,io,time,urllib.request,zipfile,concurrent.futures
+          from pathlib import Path
+          from PIL import Image,ImageDraw
+          root=Path('archive');root.mkdir()
+          review=Path('review');review.mkdir()
+          def digest(b):return hashlib.sha256(b).hexdigest()
+          def get(url):
+              req=urllib.request.Request(url,headers={'User-Agent':'KE03 historical source research; https://github.com/rilakkuromi/xue-ji-corpus'})
+              with urllib.request.urlopen(req,timeout=25) as r:
+                  b=r.read(16000001);assert len(b)<=16000000
+                  return b
+          m=next(Path('reuse-b02').rglob('manifest.json')).read_bytes()
+          assert digest(m)=='a71a553eac197fdd55fb47624a9ac292108284182505113d0278afdc6de85115'
+          (root/'manifest.json').write_bytes(m)
+          j=json.loads(m);canvases=j.get('items') or j['sequences'][0]['canvases']
+          assert len(canvases)==70
+          b02=json.loads(next(Path('reuse-b02').rglob('recovery_report.json')).read_text())
+          b04=json.loads(next(Path('reuse-b04').rglob('report.json')).read_text())
+          previous={x['page_1based']:(x['sha256'],next(Path('reuse-b02').rglob(x['file']))) for x in b02['kyushu']['samples']}
+          previous.update({x['page']:(x['sha256'],next(Path('reuse-b04').rglob(x['file']))) for x in b04['kyushu']})
+          assert len(previous)==17
+          def fetch(n):
+              c=canvases[n-1];r=c['items'][0]['items'][0]['body'] if 'items' in c else c['images'][0]['resource']
+              url=r.get('id') or r.get('@id')
+              if n in previous:
+                  expected,p=previous[n];b=p.read_bytes();assert digest(b)==expected
+                  method='verified_existing_artifact'
+              else:
+                  for attempt in range(2):
+                      try:b=get(url);break
+                      except Exception:
+                          if attempt:raise
+                          time.sleep(2)
+                  method='public_iiif_fetch';time.sleep(0.4)
+              im=Image.open(io.BytesIO(b));assert im.format=='JPEG';im.verify()
+              fn=f'page-{n:03d}.jpg';(root/fn).write_bytes(b)
+              return {'page_1based':n,'canvas':c.get('id') or c.get('@id'),'source_url':url,'filename':fn,'sha256':digest(b),'bytes':len(b),'dimensions':[im.width,im.height],'acquisition':method}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
+              rows=list(ex.map(fetch,range(1,71)))
+          assert len(rows)==70 and sum(x['acquisition']=='verified_existing_artifact' for x in rows)==17
+          report={'source_id':'KE03-W-KYU4491619','title':'本草綱目 第34卷','holding':'九州大学附属図書館所蔵','catalogue':'https://ndlsearch.ndl.go.jp/books/R100000092-I2324_4491619','manifest_sha256':digest(m),'rights':'Public Domain; source institution attribution required; images unchanged','rights_url':'https://www.lib.kyushu-u.ac.jp/ja/reuse','rights_metadata_checked':'2026-12-04','images':rows,'human_review':'pending','scope':'Original JPEG bytes delivered by public IIIF; not archival TIFF originals. No other institution scans or pharmacopoeia text included.'}
+          (root/'page_index.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          (root/'SOURCE.txt').write_text('本草綱目 第34卷（九州大学附属図書館所蔵）\nPublic Domain; original delivered JPEGs unchanged.\nhttps://ndlsearch.ndl.go.jp/books/R100000092-I2324_4491619\nhttps://www.lib.kyushu-u.ac.jp/ja/reuse\n')
+          z=Path('kyushu-4491619-vol34-original-jpeg.zip')
+          with zipfile.ZipFile(z,'w',compression=zipfile.ZIP_STORED) as f:
+              for p in sorted(root.iterdir()):f.write(p,p.name)
+          # Derived screening thumbnails are kept separately, explicitly not original images.
+          for start in range(17,70,4):
+              nums=list(range(start,min(start+4,70)))
+              sheet=Image.new('RGB',(2400,1640),'white');draw=ImageDraw.Draw(sheet)
+              for k,n in enumerate(nums):
+                  im=Image.open(root/f'page-{n:03d}.jpg');im.thumbnail((1180,780))
+                  x=(k%2)*1200;y=(k//2)*820;draw.text((x+8,y+5),f'KYU4491619 p{n:03d} - derived thumbnail',fill='black');sheet.paste(im,(x,y+26))
+              sheet.save(review/f'p{nums[0]:03d}-{nums[-1]:03d}.jpg',quality=90)
+          info={'pages':70,'reused':17,'new':53,'zip_sha256':digest(z.read_bytes()),'zip_bytes':z.stat().st_size,'manifest_sha256':digest(m),'image_index_sha256':digest((root/'page_index.json').read_bytes()),'visual_body_review':False}
+          Path('archive_report.json').write_text(json.dumps(info,indent=2))
+          print('KYUSHU_ARCHIVE_BEGIN');print(json.dumps(info));print('KYUSHU_ARCHIVE_END')
+          PY
+      - name: Store durable archive in the fork only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=ke03-source-kyushu-4491619-v1
+          repo="$GITHUB_REPOSITORY"
+          if gh release view "$tag" --repo "$repo" >/dev/null 2>&1; then
+            echo 'Existing archive release; refusing overwrite'; exit 1
+          fi
+          gh release create "$tag" kyushu-4491619-vol34-original-jpeg.zip archive/page_index.json archive/SOURCE.txt archive_report.json --repo "$repo" --target "$GITHUB_SHA" --title "KE03 source archive: Kyushu University Library, Bencao Gangmu vol.34" --notes "Source: 本草綱目 第34卷（九州大学附属図書館所蔵）, record 4491619. Public Domain. Unchanged 70 public IIIF JPEG pages, manifest and SHA-256 index. Research source asset, not a software release. No pharmacopoeia text or other institutions' scans. Conditions: https://www.lib.kyushu-u.ac.jp/ja/reuse" --prerelease
+          mkdir verify
+          gh release download "$tag" --repo "$repo" --pattern kyushu-4491619-vol34-original-jpeg.zip --dir verify
+          cmp kyushu-4491619-vol34-original-jpeg.zip verify/kyushu-4491619-vol34-original-jpeg.zip
+          echo 'RELEASE_READBACK_BYTE_EQUAL'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ke03-kyushu-archive-screening
+          path: |
+            archive_report.json
+            archive/page_index.json
+            review/
+          retention-days: 90
