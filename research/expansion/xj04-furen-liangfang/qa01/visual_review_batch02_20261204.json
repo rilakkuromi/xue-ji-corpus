@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-04",
+  "parent": "c25135528c88116ab70ef2108a3d619282054a11",
+  "frozen_data": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+  "prior_review": "qa01/decoder_and_visual_review_20261204.json",
+  "source": {
+    "id": "06040570",
+    "sha256": "1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+    "volume": 26,
+    "library_archive": "xj04-cadal-originals.zip",
+    "archive_sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60",
+    "decoder_archive_sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409",
+    "render": "ddjvu -format=ppm -page=N -size=1500x1500; Pillow Image.open(...).save(PNG)",
+    "note": "Verified from visible anchors; pages 27 and 34 rendered but not read and not counted."
+  },
+  "pages": [
+    {
+      "page": 28,
+      "leaf": "13b",
+      "sha256": "8d469d6163fffc7540d5ea8992c306cb47aeb8b530cb831b584245431603e173",
+      "anchor": "附治驗；一婦人停食飽悶",
+      "queue_credit": true
+    },
+    {
+      "page": 29,
+      "leaf": "14a",
+      "sha256": "9d1b3f7ba01bd84a2a048c8c6e74f53fa0ea3d8791234c556a97096242879976",
+      "anchor": "版心十四；一婦人飲食後；一婦人性沈多慮",
+      "queue_credit": true
+    },
+    {
+      "page": 30,
+      "leaf": "14b",
+      "sha256": "4403b5a5effe125285ed5e21bbd415e09fdf8fe6dc317751dfcdd97eef1b2679",
+      "anchor": "二劑胸膈和；一婦人素有胃火；一婦人久患瘧",
+      "queue_credit": true
+    },
+    {
+      "page": 31,
+      "leaf": "15a",
+      "sha256": "6840d851302eaa22741eaa654e361e944f7c69b4d10770089ce2f551a5010db0",
+      "anchor": "版心十五；各百餘劑；一婦人久患瘧；一婦人因勞",
+      "queue_credit": true
+    },
+    {
+      "page": 32,
+      "leaf": "15b",
+      "sha256": "2e8b3f4fbb7a40e2dcafc5596ac6adf7a27d0e691bdb720d85430d399096d164",
+      "anchor": "氣加麥門五味；一婦人胃氣素弱；一〔缺字〕婦少寐",
+      "queue_credit": true
+    },
+    {
+      "page": 33,
+      "leaf": "16a",
+      "sha256": "003284777ff89b911ececfe5dd9b4d501190fad9227e0e4f700e0792eefb2b6c",
+      "anchor": "版心十六；年餘而瘡愈；餘詳見各門；附方",
+      "queue_credit": true
+    }
+  ],
+  "cases": [
+    {
+      "candidate_id": "XJ04-WYG26-L0236",
+      "electronic_leaves": [
+        "13b"
+      ],
+      "physical_columns": [
+        {
+          "page": 28,
+          "right_first": 4,
+          "right_last": 8
+        }
+      ],
+      "start_anchor": "一婦人停食飽悶發熱",
+      "end_anchor": "又二十餘劑而經自行",
+      "visual_review": "whole_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "第3列附治驗；人參養胃湯、木香梹榔丸、二陳黄連厚朴、補中益氣加茯苓半夏先後一致；三十餘、二十餘劑及余以為均可見。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0242",
+      "electronic_leaves": [
+        "14a"
+      ],
+      "physical_columns": [
+        {
+          "page": 29,
+          "right_first": 1,
+          "right_last": 6
+        }
+      ],
+      "start_anchor": "一婦人飲食後或腹脹或吞酸",
+      "end_anchor": "兩月餘而經行",
+      "visual_review": "whole_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "枳术丸、養胃湯、四君二陳芎歸、越鞠丸、歸脾八珎二湯次序一致；余謂跨第3/4列。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0248",
+      "electronic_leaves": [
+        "14a",
+        "14b"
+      ],
+      "physical_columns": [
+        {
+          "page": 29,
+          "right_first": 7,
+          "right_last": 8
+        },
+        {
+          "page": 30,
+          "right_first": 1,
+          "right_last": 2
+        }
+      ],
+      "start_anchor": "一婦人性沈多慮",
+      "end_anchor": "脾胃健而經自調矣",
+      "visual_review": "whole_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "P29末煨薑接P30首二劑；補中益氣加砂仁香附煨薑，後六君加芎歸貝母桔梗生薑大棗；余以為可見。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0253",
+      "electronic_leaves": [
+        "14b"
+      ],
+      "physical_columns": [
+        {
+          "page": 30,
+          "right_first": 3,
+          "right_last": 6
+        }
+      ],
+      "start_anchor": "一婦人素有胃火",
+      "end_anchor": "而經自行矣",
+      "visual_review": "whole_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "清胃散而安、勞役後再病、逍遙散加丹皮炒梔及八珎湯加茯苓遠志；余謂可見。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0257",
+      "electronic_leaves": [
+        "14b",
+        "15a"
+      ],
+      "physical_columns": [
+        {
+          "page": 30,
+          "right_first": 7,
+          "right_last": 8
+        },
+        {
+          "page": 31,
+          "right_first": 1,
+          "right_last": 2
+        }
+      ],
+      "start_anchor": "一婦人久患瘧形體怯弱",
+      "end_anchor": "各百餘劑瘧愈而經自行",
+      "visual_review": "whole_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "P30末此因虚接P31首而致瘧；補中益氣及六味地黄丸各百餘劑；余曰可見。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0262",
+      "electronic_leaves": [
+        "15a"
+      ],
+      "physical_columns": [
+        {
+          "page": 31,
+          "right_first": 3,
+          "right_last": 7
+        }
+      ],
+      "start_anchor": "一婦人久患瘧瘧作則經不行",
+      "end_anchor": "經行",
+      "visual_review": "whole_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "第4列小便淋後一字對應電子 &KR0377;，已定位，水旁字形待獨立參校；補中益氣湯、蔓荆子、六味地黄丸及結局可見；無明示第一人稱。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0267",
+      "electronic_leaves": [
+        "15a",
+        "15b"
+      ],
+      "physical_columns": [
+        {
+          "page": 31,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 32,
+          "right_first": 1,
+          "right_last": 3
+        }
+      ],
+      "start_anchor": "一婦人因勞耳鳴頭痛體倦",
+      "end_anchor": "補中益氣湯頓愈",
+      "visual_review": "whole_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "P31末補中益接P32首氣；先加麥門五味而痊、三年後得子、再病及六味地黄丸/補中益氣湯頓愈；無明示第一人稱。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0272",
+      "electronic_leaves": [
+        "15b"
+      ],
+      "physical_columns": [
+        {
+          "page": 32,
+          "right_first": 4,
+          "right_last": 6
+        }
+      ],
+      "start_anchor": "一婦人胃氣素弱為哭母吐血",
+      "end_anchor": "歸脾湯送地黄丸而愈",
+      "visual_review": "whole_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "悲傷肺、思傷脾；朝服補中益氣加桔梗貝母知母、夕用歸脾湯送地黄丸；余以為可見。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0275",
+      "electronic_leaves": [
+        "15b",
+        "16a"
+      ],
+      "physical_columns": [
+        {
+          "page": 32,
+          "right_first": 7,
+          "right_last": 8
+        },
+        {
+          "page": 33,
+          "right_first": 1,
+          "right_last": 2
+        }
+      ],
+      "start_anchor": "一〔缺字〕婦少寐",
+      "end_anchor": "年餘而瘡愈",
+      "visual_review": "whole_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "第7列一後病旁字對應 &KR0659;，字形已定位未定讀；P32末用歸接P33首脾湯；兩月餘得寐、半載經行如期、年餘而瘡愈；第2列後餘詳見各門為案後交叉參照，附方自第3列起。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    }
+  ],
+  "issues": [
+    {
+      "candidate_id": "XJ04-WYG26-L0262",
+      "electronic_line": 263,
+      "token": "&KR0377;",
+      "physical_page": 31,
+      "column_from_right": 4,
+      "status": "glyph_located_reading_unresolved"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0275",
+      "electronic_line": 275,
+      "token": "&KR0659;",
+      "physical_page": 32,
+      "column_from_right": 7,
+      "status": "glyph_located_reading_unresolved"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0275",
+      "physical_page": 33,
+      "column_from_right": 2,
+      "note": "餘詳見各門 follows 年餘而瘡愈; cross-reference not outcome; frozen candidate ends before it",
+      "status": "boundary_confirmed"
+    }
+  ],
+  "summary": {
+    "batch_records": 9,
+    "batch_target_leaves": 6,
+    "cumulative_model_whole_span_reviews": 17,
+    "cumulative_target_leaf_mappings": 12,
+    "volume26_reviewed": 17,
+    "volume26_remaining": 29,
+    "all_remaining": 165,
+    "expert_reviews": 0,
+    "confirmed_attribution": 0
+  },
+  "limitations": [
+    "No core/candidate text changes; missing glyphs remain unresolved pending independent collation.",
+    "Model image review not final exact-character collation or expert approval.",
+    "Private originals retained; rendered PNG hashes allow reproduction, not publication. No extrapolated physical page mapping."
+  ],
+  "next": "Continue volume26 candidate_cases.jsonl row18 XJ04-WYG26-L0359; prioritize missing glyph &KR0659; retain QA gate."
+}
