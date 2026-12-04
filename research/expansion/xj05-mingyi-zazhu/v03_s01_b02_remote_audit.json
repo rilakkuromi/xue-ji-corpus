@@ -1,0 +1,19 @@
+{
+  "reviewed_commit": "6c8437937bb5dc19a886ff2de2a8baca2c314660",
+  "source_blob": "d10846444100f877cd4b18c564eab7adb29aa917",
+  "rows": 170,
+  "codepoints": 3480,
+  "cases": 23,
+  "layers": 46,
+  "volume03_unique_ids": 40,
+  "shared_outcome_count": 9,
+  "errors": [],
+  "previous_ci": [
+    {
+      "id": 47317152580,
+      "status": "queued",
+      "conclusion": null
+    }
+  ],
+  "method": "Independent readback against fixed source; exact rows, coordinates, case spans, continuous layer coverage, overlay, shared outcome and ID uniqueness."
+}

@@ -5,7 +5,7 @@
   "source_commit": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
   "source_blob_sha": "9f28d5690cd69452a7d41abe90f213d6fe0fe42f",
   "volume_inventory": "6/6 header inspection",
-  "volume_text_read": "2/6 complete; volume 22 partial lines 12–206",
+  "volume_text_read": "2/6 complete; volume 22 partial lines 12–397",
   "v01_half_leaves": 118,
   "source_lines": 944,
   "source_codepoints": 19077,
@@ -21,7 +21,7 @@
   "scan_verified": 0,
   "expert_verified": 0,
   "validation": "JS exact span and coverage checks passed both pre-commit and remote read-back, original source blob identical; full existing Python suite not executed; core unchanged",
-  "next": "卷22续医论第207行牙床腫痛；跨书筛查首批17条；P0书影待辅助专项；新专项Python待CI。",
+  "next": "卷22续医论398行东垣丹溪治病多自製方；跨书筛查卷三40案；P0书影待交付；执行validate_v03_s01_b01_b02.py。",
   "cross_book_screen": {
     "core_cases": 1532,
     "candidates": 52,
@@ -31,7 +31,7 @@
     "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
     "status": "machine_screen_complete; selected leads model text compared; no confirmed merges"
   },
-  "latest_batch": "v03-s01-b01",
+  "latest_batch": "v03-s01-b02",
   "reviewed_commit": "714861620bba8928fa3d1698023c2b3091250812",
   "independent_audit": {
     "file": "v01_independent_audit.json",
@@ -41,7 +41,7 @@
     "scan_verified": 0,
     "expert_verified": 0
   },
-  "previous_head": "faa6b45777ac02bba2e842dd23867dc821b2d9d0",
+  "previous_head": "6c8437937bb5dc19a886ff2de2a8baca2c314660",
   "v02": {
     "section": "泄㵼",
     "section_index": 1,
@@ -79,7 +79,7 @@
     "next_source_line": 290,
     "validation": "Independent remote read-back: 133 rows, 9 candidates and 44 layer spans, 2655 codepoints; errors 0. Python pending."
   },
-  "cumulative_candidates": 116,
+  "cumulative_candidates": 139,
   "v02_sections_completed": 6,
   "v02_cross_book_screen": {
     "file": "v02_cross_book_screen_s01_s02.json",
@@ -290,15 +290,52 @@
     "remote_checked_commit": "faa6b45777ac02bba2e842dd23867dc821b2d9d0"
   },
   "current_aggregate_scan": {
-    "total": 116,
+    "total": 139,
     "full": 18,
     "partial": 3,
-    "pending": 95,
+    "pending": 118,
     "expert_verified": 0,
     "overlays": [
       "scan_review_status.jsonl",
-      "v03_s01_b01_scan_review_status.jsonl"
+      "v03_s01_b01_scan_review_status.jsonl",
+      "v03_s01_b02_scan_review_status.jsonl"
     ],
-    "note": "Original scan_review block remains frozen at 99 for earlier validators; new aggregate includes 17 additional pending candidates."
+    "note": "Old 99-case overlay frozen for prior validators; new aggregate includes 40 volume-three candidates."
+  },
+  "v03_s01_b02": {
+    "source": "Kanseki Repository KR3e0070 WYG",
+    "commit": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+    "blob": "d10846444100f877cd4b18c564eab7adb29aa917",
+    "section": "續醫論",
+    "batch": "02",
+    "lines": [
+      207,
+      397
+    ],
+    "next_source_line": 398,
+    "leaves": "12a–22b",
+    "physical_text_rows": 170,
+    "codepoints": 3480,
+    "layer_segments": 46,
+    "candidates": 23,
+    "attribution_counts": {
+      "other_or_uncertain_treater": 9,
+      "xue_ji_explicit": 7,
+      "xue_ji_context": 7
+    },
+    "coordinate_scope": "section_v03_s01_batch02",
+    "rights": "See source_register.json and prior batch; frozen transcription retained",
+    "layer_boundary_note": "Indentation proxy only. Xu Yongcheng quote boundary unresolved. General one/two people at lines 274–276 lacks individual boundaries, not counted.",
+    "status": "electronic_partial_volume",
+    "validation": "Independent remote read-back errors 0; Python validator saved, not run",
+    "previous_roster_count": 116,
+    "cumulative_candidate_count": 139,
+    "issues": [
+      "MYZ-V03-DENTAL-01",
+      "Line 274 一二人 collective anecdote not split into invented patients",
+      "Line 388 &KR0357; preserved"
+    ],
+    "remote_audit": "v03_s01_b02_remote_audit.json",
+    "remote_checked_commit": "6c8437937bb5dc19a886ff2de2a8baca2c314660"
   }
 }
