@@ -5,7 +5,7 @@
   "source_commit": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
   "source_blob_sha": "9f28d5690cd69452a7d41abe90f213d6fe0fe42f",
   "volume_inventory": "6/6 header inspection",
-  "volume_text_read": "2/6 complete; volume 22 partial lines 12–604",
+  "volume_text_read": "3/6 complete (volumes 20–22)",
   "v01_half_leaves": 118,
   "source_lines": 944,
   "source_codepoints": 19077,
@@ -21,7 +21,7 @@
   "scan_verified": 0,
   "expert_verified": 0,
   "validation": "JS exact span and coverage checks passed both pre-commit and remote read-back, original source blob identical; full existing Python suite not executed; core unchanged",
-  "next": "卷22第605行附滑伯仁先生診家樞要，明确第三方归属；检查卷三附录至卷末；复核早期筛查首段截断风险；补P0图像及专项Python实际运行。",
+  "next": "卷23 / 明医杂著卷四从卷端开始；逐条复核前两卷补筛新增和变化线索；保持原筛查证据；P0书影待交付；Python专项实际运行待完成。",
   "cross_book_screen": {
     "core_cases": 1532,
     "candidates": 52,
@@ -31,7 +31,7 @@
     "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
     "status": "machine_screen_complete; selected leads model text compared; no confirmed merges"
   },
-  "latest_batch": "v03-s02-b03-and-cross-book-screen",
+  "latest_batch": "v03-complete-and-v01-v02-full-block-rescreen",
   "reviewed_commit": "714861620bba8928fa3d1698023c2b3091250812",
   "independent_audit": {
     "file": "v01_independent_audit.json",
@@ -41,7 +41,7 @@
     "scan_verified": 0,
     "expert_verified": 0
   },
-  "previous_head": "4cc23e8b9dcd9fd4325038a4ec1748c334b84386",
+  "previous_head": "4ba86368397b53c27b5af7d79c623866d4235d20",
   "v02": {
     "section": "泄㵼",
     "section_index": 1,
@@ -387,5 +387,80 @@
     "screen": "v03_cross_book_screen_b01_b03.json",
     "review": "v03_cross_book_priority_review_b01_b03.jsonl",
     "method_caveat": "Full Markdown case block instead of first paragraph; previous results not overwritten. 113 multiline blocks; incidental prose possible, model review needed."
+  },
+  "v03_s03_b04": {
+    "source": "Kanseki Repository KR3e0070 WYG",
+    "commit": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+    "blob": "d10846444100f877cd4b18c564eab7adb29aa917",
+    "section": "附滑伯仁先生診家樞要",
+    "batch": "04",
+    "lines": [
+      605,
+      924
+    ],
+    "leaves": [
+      "34a",
+      "51b"
+    ],
+    "physical_text_rows": 285,
+    "codepoints": 5325,
+    "layer_segments": 21,
+    "candidates": 0,
+    "coordinate_scope": "section_v03_s03_batch04",
+    "status": "volume03_electronic_coverage_complete",
+    "next": "KR3e0070_023.txt / 明醫雜著卷四",
+    "rights": "See source_register.json",
+    "note": "No individually identifiable clinical patient in appendix; generic pulse patterns not case evidence. Attribution of appendix as a work is not proof of every embedded passage; retain third-party layer.",
+    "issues": [
+      {
+        "id": "MYZ-V03-APP-01",
+        "lines": [
+          633,
+          634
+        ],
+        "note": "Indented paragraph within Hua Shou appendix; possible commentary/editorial layer, attribution unresolved; do not assign to Xue Ji from indentation alone."
+      },
+      {
+        "id": "MYZ-V03-APP-02",
+        "lines": [
+          716,
+          723
+        ],
+        "note": "Explicit 東垣云 nested attribution; record as citation within appendix, not Xue Ji direct claim."
+      },
+      {
+        "id": "MYZ-V03-APP-03",
+        "lines": [
+          860,
+          861
+        ],
+        "note": "伏末與促起同一物理行; keep continuous exact transcription, later fine-grained pulse entry boundary."
+      },
+      {
+        "id": "MYZ-V03-APP-04",
+        "lines": [
+          911,
+          924
+        ],
+        "note": "Blank full-width-space rows and volume colophon retained; line925 trailing empty line not physical text."
+      }
+    ],
+    "remote_audit": "v03_s03_b04_remote_audit.json",
+    "remote_checked_commit": "4ba86368397b53c27b5af7d79c623866d4235d20",
+    "validation": "Independent remote read-back errors 0"
+  },
+  "v01_v02_full_block_rescreen": {
+    "candidates": 99,
+    "core_cases": 1532,
+    "pairs": 151668,
+    "priority": 58,
+    "prior_records": 99,
+    "changed_top": 7,
+    "changed_priority": 3,
+    "one_new_priority_reviewed": "XJ05-MYZ-V02-C045",
+    "screen": "v01_v02_cross_book_rescreen_full_blocks.json",
+    "delta": "v01_v02_cross_book_rescreen_delta.json",
+    "review": "v01_v02_cross_book_rescreen_priority_review.jsonl",
+    "note": "Other changed leads pending direct review; compare normalized old priorities, preserve legacy results."
   }
 }
