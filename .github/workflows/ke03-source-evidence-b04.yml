@@ -1,0 +1,141 @@
+name: KE03 source evidence B04
+on:
+  push:
+    branches: [research/ke03-source-evidence-b04]
+permissions:
+  contents: read
+jobs:
+  chp:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Review public monograph entry access and factual anchors
+        run: |
+          python -m pip install 'playwright==1.51.0'
+          python -m playwright install --with-deps chromium
+          python - <<'PY'
+          import json,re
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          home='https://2025.chp.org.cn/'
+          names=['陈皮','五味子','南五味子','肉桂','泽泻','山药','山茱萸']
+          results=[]
+          with sync_playwright() as p:
+              browser=p.chromium.launch(headless=True)
+              ctx=browser.new_context(locale='zh-CN')
+              for name in names:
+                  r={'name':name,'status':'not_retrieved','historical_identity':'unconfirmed','clinical_use':False,'default_reasoning':False}
+                  try:
+                      page=ctx.new_page()
+                      if name=='陈皮':
+                          page.goto(home+'#/item?bookId=1&entryId=293',wait_until='domcontentloaded',timeout=30000)
+                      else:
+                          page.goto(home,wait_until='domcontentloaded',timeout=30000)
+                          inp=page.get_by_placeholder('请输入关键字')
+                          inp.wait_for(timeout=20000)
+                          inp.fill(name)
+                          inp.press('Enter')
+                          pattern=re.compile(r'^\s*[•·]?\s*'+re.escape(name)+r'\s*$')
+                          loc=page.get_by_text(pattern)
+                          try:loc.first.wait_for(timeout=10000)
+                          except Exception:
+                              for label in ('搜索','检索','查询'):
+                                  btn=page.get_by_role('button',name=label,exact=True)
+                                  if btn.count():
+                                      btn.first.click(timeout=5000)
+                                      break
+                              loc.first.wait_for(timeout=10000)
+                          loc.first.click(timeout=8000)
+                          page.wait_for_timeout(1000)
+                          page=ctx.pages[-1]
+                      page.get_by_text(re.compile('性状')).first.wait_for(timeout=15000)
+                      t=page.locator('body').inner_text()
+                      r.update(url=page.url,title=page.title(),visible_chars=len(t),section_markers={k:k in t for k in ['性状','鉴别','检查','含量测定','饮片']})
+                      # Extract only narrow factual tokens from the first drug definition, not a complete monograph.
+                      m=re.search(r'本品(?:为|系)[\s\S]{1,500}?(?=【\s*性状|\n性状|\[性状\])',t)
+                      if not m:
+                          m=re.search(r'本品(?:为|系)[^。\n]{2,180}',t)
+                      if m:
+                          x=m.group(0)
+                          family=re.findall(r'([\u4e00-\u9fff]{1,10}科)(?:植物|真菌)',x)
+                          taxa=re.findall(r'\b[A-Z][a-z]{2,}\s+[a-z][a-z-]{2,}\b',x)
+                          parts=[q for q in ['干燥成熟果皮','干燥成熟果实','干燥树皮','干燥茎皮','干燥块茎','干燥根茎','干燥果肉','成熟果肉'] if q in x]
+                          qualifiers=[q for q in ['栽培变种','栽培品种','广陈皮','去核','晒干','阴干','低温干燥','蒸','煮','刮去外皮'] if q in x]
+                          r.update(family_tokens=family,taxon_binomial_tokens=taxa,part_tokens=parts,qualifier_tokens=qualifiers,definition_marker=True)
+                          r['status']='official_definition_factual_tokens_extracted' if 'entryId=' in page.url and r['section_markers']['性状'] else 'definition_token_candidate_pending'
+                      else:r['status']='entry_opened_definition_not_located'
+                  except Exception as e:r['error']=str(e)[:300]
+                  finally:
+                      for pg in list(ctx.pages):pg.close()
+                  results.append(r)
+              browser.close()
+          report={'edition':'2025一部','entries':results,'full_text_redistributed':False,'rights_verified':False,'manual_field_review_pending':True}
+          Path('chp_b04.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print('CHP_B04_BEGIN');print(json.dumps(report,ensure_ascii=False));print('CHP_B04_END')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ke03-chp-b04-factual-tokens
+          path: chp_b04.json
+          retention-days: 30
+  witnesses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Retrieve contiguous public-domain source pages and volume one witness
+        run: |
+          python -m pip install 'Pillow==11.3.0' 'pypdf==5.9.0'
+          python - <<'PY'
+          import json,hashlib,urllib.request,io
+          from pathlib import Path
+          from PIL import Image
+          from pypdf import PdfReader
+          out=Path('witnesses');out.mkdir()
+          def get(url,limit=50000000):
+              req=urllib.request.Request(url,headers={'User-Agent':'KE03 scholarly research (limited retrieval; https://github.com/rilakkuromi/xue-ji-corpus)'})
+              with urllib.request.urlopen(req,timeout=30) as r:
+                  data=r.read(limit+1)
+                  if len(data)>limit:raise ValueError('size limit')
+                  return data
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          report={'kyushu':[],'nlc12210':{},'visual_review':False}
+          raw=get('https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/4491619.json',2000000)
+          assert sha(raw)=='a71a553eac197fdd55fb47624a9ac292108284182505113d0278afdc6de85115'
+          j=json.loads(raw)
+          c=j.get('items') or j['sequences'][0]['canvases']
+          for n in range(4,17):
+              x=c[n-1]
+              res=x['items'][0]['items'][0]['body'] if 'items' in x else x['images'][0]['resource']
+              url=res.get('id') or res.get('@id')
+              r={'page':n,'url':url,'canvas':x.get('id') or x.get('@id'),'status':'not_retrieved'}
+              try:
+                  b=get(url,16000000);im=Image.open(io.BytesIO(b));im.verify()
+                  f=f'kyushu-page-{n:03d}.jpg';(out/f).write_bytes(b)
+                  r.update(status='image_bytes_verified',file=f,sha256=sha(b),bytes=len(b),size=[im.width,im.height])
+              except Exception as e:r['error']=str(e)[:300]
+              report['kyushu'].append(r)
+          try:
+              url='https://upload.wikimedia.org/wikipedia/commons/8/82/NLC892-412004000784-402251_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E4%B8%89%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%AE%97%E6%96%87%E6%9B%B8%E9%99%A2%E5%85%83%E5%A4%A7%E5%BE%B7%E5%85%AD%E5%B9%B4%E5%88%BB%E6%9C%AC_%E7%AC%AC2%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
+              b=get(url,30000000)
+              assert sha(b)=='ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0'
+              n=len(PdfReader(io.BytesIO(b)).pages);assert n==33
+              (out/'nlc12210-volume01.pdf').write_bytes(b)
+              report['nlc12210']={'status':'public_domain_scan_bytes_verified','url':url,'sha256':sha(b),'pages':n,'bytes':len(b),'rights_source':'https://commons.wikimedia.org/wiki/File:NLC892-412004000784-402251_經史證類大觀本草_三十一卷_宗文書院元大德六年刻本_第2冊.pdf','rights':'Commons PD-scan/PDM; original institution conditions remain recorded separately','file':'nlc12210-volume01.pdf'}
+          except Exception as e:report['nlc12210']={'status':'not_retrieved','error':str(e)[:300]}
+          report['kyushu_rights']='public domain per Kyushu University Library item 4491619, source attribution retained'
+          (out/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print('WITNESS_B04_BEGIN');print(json.dumps(report,ensure_ascii=False));print('WITNESS_B04_END')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ke03-source-witnesses-b04
+          path: witnesses/
+          retention-days: 90
