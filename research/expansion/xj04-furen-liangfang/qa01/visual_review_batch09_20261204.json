@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-04",
+  "parent": "3bd81d78a3a7d723909c915d837ef0af14838919",
+  "frozen_data": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+  "source": {
+    "id": "06040572",
+    "volume": 28,
+    "sha256": "f60a6423424d66466c9feeb0523c6cef089790779db5d5fc2945547343142185",
+    "actual_combined_file_page_count": 141,
+    "archive_sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60",
+    "decoder_archive_sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409",
+    "render": "ddjvu -format=ppm -page=N -size=1500x1500; Pillow Image.open(...).save(PNG)",
+    "mapping": "P3 volume28 title actually viewed; 10 target pages independently matched by content and foliation; P4 context; no extrapolation to volume29."
+  },
+  "pages": [
+    {
+      "page": 5,
+      "leaf": "2a",
+      "sha256": "756707f9ffd296d83904a495a79e7aa53a8cdd8f572ba4cd9abc36bf942bff86",
+      "anchor": "自汗盗汗；月經不調且素有痛風；肢體作痛",
+      "queue_credit": true
+    },
+    {
+      "page": 6,
+      "leaf": "2b",
+      "sha256": "d116ced3ac90d80ef57b8c221ff4d2e6c1274f681daf88b2d17da399d1caa652",
+      "anchor": "瀉食少；諸症悉痊；芎藭散",
+      "queue_credit": true
+    },
+    {
+      "page": 13,
+      "leaf": "6a",
+      "sha256": "36c69c6f7bf293cf1b3d2e3a4936fa30d4ac0960769b814687c679c25b507906",
+      "anchor": "厯節發熱；體肥胖；又因怒氣小",
+      "queue_credit": true
+    },
+    {
+      "page": 14,
+      "leaf": "6b",
+      "sha256": "e21514997886cee073063f069cd7fd86d53579b0fb02f2e809395767ca178540",
+      "anchor": "腹痞悶；益氣而安；飲食少思",
+      "queue_credit": true
+    },
+    {
+      "page": 15,
+      "leaf": "7a",
+      "sha256": "9ac937caa004b35ef3fe9583baba7b7caffe44bd461cc02ca5cdfa129d73ad14",
+      "anchor": "元氣復；漏蘆散",
+      "queue_credit": true
+    },
+    {
+      "page": 16,
+      "leaf": "7b",
+      "sha256": "007183b1125781f62b39abc1de174baaf946bdea482cdd70f779e4b81edd90f5",
+      "anchor": "麝香丸；許學士云；治一",
+      "queue_credit": true
+    },
+    {
+      "page": 17,
+      "leaf": "8a",
+      "sha256": "37aa2f9794ca969577576c41ad465cb969ec971cdb25f0d20c0ead912e3e2c5b",
+      "anchor": "貴婦遍身走痛；小續命湯；兩踝作痛；鄧安人",
+      "queue_credit": true
+    },
+    {
+      "page": 18,
+      "leaf": "8b",
+      "sha256": "f867ef0c1accc5aa67905b25d2321cb183716d8a9ff0e61140f697bf3a16ec86",
+      "anchor": "患此人迎脈虚；酒蒸黄連丸；附方",
+      "queue_credit": true
+    },
+    {
+      "page": 23,
+      "leaf": "11a",
+      "sha256": "9eb7f4744b2ceeeee1df3d8a9413da5d060c0cc754b076343ce917cad50947aa",
+      "anchor": "身發疙瘩；患前症；因忿怒",
+      "queue_credit": true
+    },
+    {
+      "page": 24,
+      "leaf": "11b",
+      "sha256": "3a29d04c5d89d5a6569dd8fe90476be006be02260049ef9e4de3ade0851406b5",
+      "anchor": "瀝復用前藥；夜間譫語；室女十四嵗",
+      "queue_credit": true
+    }
+  ],
+  "context_pages": [
+    {
+      "page": 3,
+      "leaf": "1a",
+      "sha256": "dc9f75ed114e0b282bb8ca0c6b2f3a19be0d5177927615d8c4dec66043c2e04e",
+      "anchor": "薛氏醫案卷二十八；明薛己訂；婦人良方",
+      "queue_credit": false
+    },
+    {
+      "page": 4,
+      "leaf": "1b",
+      "sha256": "069a133bb3c3383c555d9417e6468cd784bb0f86177238f69e4ac2318cb32193",
+      "anchor": "附治驗",
+      "queue_credit": false
+    }
+  ],
+  "cases": [
+    {
+      "candidate_id": "XJ04-WYG28-L0026",
+      "electronic_leaves": [
+        "2a"
+      ],
+      "physical_columns": [
+        {
+          "page": 5,
+          "right_first": 1,
+          "right_last": 4
+        }
+      ],
+      "start_anchor": "一婦人自汗盗汗",
+      "end_anchor": "三十餘劑諸症悉愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "二年後遍身作痛；陰雨益甚，小續命湯疼痛頓止，補中益氣加味歸脾三十餘劑後諸症悉愈；不將階段止痛作全愈。",
+      "original_attribution": "editorial_added_case_candidate_treating_person_uncertain",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG28-L0030",
+      "electronic_leaves": [
+        "2a"
+      ],
+      "physical_columns": [
+        {
+          "page": 5,
+          "right_first": 5,
+          "right_last": 7
+        }
+      ],
+      "start_anchor": "一婦人月經不調且素有痛風",
+      "end_anchor": "六味丸逍遥散而經調",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "勞則作痛、衆手重按稍止；十全大補加獨活而痛痊，六味丸逍遥散而經調；痛風為歷史原詞，不自動映射現代痛風。",
+      "original_attribution": "editorial_added_case_candidate_treating_person_uncertain",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG28-L0033",
+      "electronic_leaves": [
+        "2a",
+        "2b"
+      ],
+      "physical_columns": [
+        {
+          "page": 5,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 6,
+          "right_first": 1,
+          "right_last": 4
+        }
+      ],
+      "start_anchor": "一婦人肢體作痛",
+      "end_anchor": "兼服月餘諸症悉痊",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "P5末吐接P6瀉；長症狀串為同一病人，原文或字保留不解為必然同時發生；十全大補加味歸脾兼服；芎藭散為後方。",
+      "original_attribution": "editorial_added_case_candidate_treating_person_uncertain",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG28-L0098",
+      "electronic_leaves": [
+        "6a"
+      ],
+      "physical_columns": [
+        {
+          "page": 13,
+          "right_first": 1,
+          "right_last": 3
+        }
+      ],
+      "start_anchor": "一婦人厯節發熱",
+      "end_anchor": "六味丸而月經調",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "脈舉之洪大按之微細；附子八物四劑痛止、加味逍遥元氣復、六味丸月經調，分別保留。",
+      "original_attribution": "editorial_added_case_candidate_treating_person_uncertain",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG28-L0101",
+      "electronic_leaves": [
+        "6a",
+        "6b"
+      ],
+      "physical_columns": [
+        {
+          "page": 13,
+          "right_first": 4,
+          "right_last": 8
+        },
+        {
+          "page": 14,
+          "right_first": 1,
+          "right_last": 5
+        }
+      ],
+      "start_anchor": "一婦人體肥胖",
+      "end_anchor": "後用補中益氣而安",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "先羌活勝濕湯二劑、清燥湯數劑、加味逍遥；後飲食停滯、又因怒、後勞怒，屬同一患者縱向病程。下墜似欲去後保留原義，不擅作現代診斷。",
+      "original_attribution": "editorial_added_case_candidate_treating_person_uncertain",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG28-L0112",
+      "electronic_leaves": [
+        "6b",
+        "7a"
+      ],
+      "physical_columns": [
+        {
+          "page": 14,
+          "right_first": 6,
+          "right_last": 8
+        },
+        {
+          "page": 15,
+          "right_first": 1,
+          "right_last": 1
+        }
+      ],
+      "start_anchor": "一婦人飲食少思畏風寒",
+      "end_anchor": "元氣復",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "附子八物、獨活寄生、大防風湯、歸脾逍遥；分部位的改善，不擅作整體全愈；後漏蘆散。",
+      "original_attribution": "editorial_added_case_candidate_treating_person_uncertain",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG28-L0132",
+      "electronic_leaves": [
+        "7b",
+        "8a"
+      ],
+      "physical_columns": [
+        {
+          "page": 16,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 17,
+          "right_first": 1,
+          "right_last": 1
+        }
+      ],
+      "start_anchor": "治一貴婦遍身走痛",
+      "end_anchor": "三服而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "P16右7列末許學士、右8列云予得此方，治一跨頁接貴婦；明示許學士引文框架，維持他醫引用隔離，不以薛己親診計。",
+      "original_attribution": "quoted_other_physician_case",
+      "attribution_status": "isolated_unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG28-L0140",
+      "electronic_leaves": [
+        "8a"
+      ],
+      "physical_columns": [
+        {
+          "page": 17,
+          "right_first": 7,
+          "right_last": 8
+        }
+      ],
+      "start_anchor": "一婦人兩踝作痛",
+      "end_anchor": "一劑而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "小續命湯方見後，同列起案；痛上行膝髀肩肘，至夜尤劇；方注無明示治者。",
+      "original_attribution": "formula_note_case_uncertain",
+      "attribution_status": "isolated_unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG28-L0141",
+      "electronic_leaves": [
+        "8a",
+        "8b"
+      ],
+      "physical_columns": [
+        {
+          "page": 17,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 18,
+          "right_first": 1,
+          "right_last": 2
+        }
+      ],
+      "start_anchor": "又鄧安人夏月",
+      "end_anchor": "一服亦安",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "同列緊接前案而另起患者；P18人迎脈虚、因暑而得、酒蒸黄連丸；不可沿用前案方或合併患者；後附方。",
+      "original_attribution": "formula_note_case_uncertain",
+      "attribution_status": "isolated_unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG28-L0188",
+      "electronic_leaves": [
+        "11a"
+      ],
+      "physical_columns": [
+        {
+          "page": 23,
+          "right_first": 1,
+          "right_last": 3
+        }
+      ],
+      "start_anchor": "一婦人身發疙瘩",
+      "end_anchor": "治之而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "或如丹毒、痒痛、搔碎成瘡膿水淋漓；血虚内熱；當歸飲加柴胡山梔；不作現代診斷。",
+      "original_attribution": "editorial_added_case_candidate_treating_person_uncertain",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG28-L0191",
+      "electronic_leaves": [
+        "11a"
+      ],
+      "physical_columns": [
+        {
+          "page": 23,
+          "right_first": 4,
+          "right_last": 6
+        }
+      ],
+      "start_anchor": "一婦人患前症",
+      "end_anchor": "逍遥散治之而痊",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "前症指篇章上下文，保留參照；先人參荆芥散後逍遥散。",
+      "original_attribution": "editorial_added_case_candidate_treating_person_uncertain",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG28-L0194",
+      "electronic_leaves": [
+        "11a",
+        "11b"
+      ],
+      "physical_columns": [
+        {
+          "page": 23,
+          "right_first": 7,
+          "right_last": 8
+        },
+        {
+          "page": 24,
+          "right_first": 1,
+          "right_last": 1
+        }
+      ],
+      "start_anchor": "一婦人因忿怒身發疙瘩",
+      "end_anchor": "瀝復用前藥全愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "余謂肝火；小柴胡湯加山梔黄連；後口苦脇痛小便淋瀝，再用前藥；P24首瀝提供同版明字，可作&KR0377;候選讀法的同版比較，不改凍結原文。",
+      "original_attribution": "editorial_first_person_case_candidate",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG28-L0198",
+      "electronic_leaves": [
+        "11b"
+      ],
+      "physical_columns": [
+        {
+          "page": 24,
+          "right_first": 2,
+          "right_last": 4
+        }
+      ],
+      "start_anchor": "一婦人患前症發熱夜間譫語",
+      "end_anchor": "又用逍遥散全愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "小柴胡湯加生地而安、四物湯加柴胡山梔丹皮熱退、逍遥散全愈；階段轉歸分開。",
+      "original_attribution": "editorial_added_case_candidate_treating_person_uncertain",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG28-L0201",
+      "electronic_leaves": [
+        "11b"
+      ],
+      "physical_columns": [
+        {
+          "page": 24,
+          "right_first": 5,
+          "right_last": 7
+        }
+      ],
+      "start_anchor": "一室女十四嵗天癸未至",
+      "end_anchor": "治之而愈",
+      "visual_review": "whole_frozen_span_and_adjacent_boundaries_read_model_only",
+      "text_comparison": "substantive_content_and_sequence_aligned; exact_glyph_collation_not_final",
+      "note": "十四嵗、天癸未至、赤斑痒痛；小柴胡湯加山梔生地丹皮。第7列而愈後若因怒而致者亦宜治以前藥為一般治法，後小字治驗餘見二十四卷血風門（第7至8列），單列關聯，不作案內病因。",
+      "original_attribution": "editorial_added_case_candidate_treating_person_uncertain",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    }
+  ],
+  "issues": [
+    {
+      "id": "L0132",
+      "type": "attribution",
+      "observed": "許學士云",
+      "status": "explicit quotation frame, preserve isolation; exact original source still pending"
+    },
+    {
+      "id": "L0140/L0141",
+      "type": "boundary_and_attribution",
+      "status": "separate patients sharing a column in formula note; treating person unresolved"
+    },
+    {
+      "id": "L0194",
+      "type": "gaiji_comparison",
+      "observed": "小便淋/瀝",
+      "status": "same edition full-character comparator for &KR0377; not global replacement"
+    },
+    {
+      "id": "L0201",
+      "type": "boundary",
+      "observed": "若因怒而致者亦宜治以前藥；治驗餘見二十四卷血風門",
+      "status": "general treatment comment and cross-reference distinct from case"
+    }
+  ],
+  "summary": {
+    "batch_records": 14,
+    "batch_target_leaves": 10,
+    "batch_context_pages": 2,
+    "volume26_reviewed": 46,
+    "volume27_reviewed": 47,
+    "volume28_reviewed": 14,
+    "volume28_remaining": 17,
+    "cumulative_model_whole_span_reviews": 107,
+    "cumulative_target_leaf_mappings": 92,
+    "all_remaining": 75,
+    "expert_reviews": 0,
+    "confirmed_attribution": 0
+  },
+  "limitations": [
+    "No frozen text edits; exact-character final collation, independent NCL print comparison, and expert review not completed.",
+    "Volume29 title not yet located; this batch covers only verified volume28 page anchors.",
+    "All treatment descriptions are historical records, not present-day treatment guidance."
+  ],
+  "next": {
+    "file": "batch02/candidate_cases.jsonl",
+    "candidate_id": "XJ04-WYG28-L0252",
+    "leaf_start": "14b",
+    "volume": 28
+  }
+}
