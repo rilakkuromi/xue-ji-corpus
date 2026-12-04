@@ -1,0 +1,76 @@
+{
+  "commit": "b8c9663cd992b7777fb1505f5e0f4a0f2d03899a",
+  "encoding": "base64",
+  "verification": "All ten PNGs fetched by path from the fixed commit. Decoded remote bytes equal local PNGs whose SHA-256 values are listed below.",
+  "images": [
+    {
+      "name": "p005.png",
+      "identical": true,
+      "remote_blob": "661df6b8f74e3307aad2f3f322591826aa1b9e16",
+      "sha256": "c737b896a18d41409408875ad1923db09d54e5674469adcfd8da14f23f0f3148"
+    },
+    {
+      "name": "p006.png",
+      "identical": true,
+      "remote_blob": "b770f2c90b48a9ed9190ab1e2d5c49604df5dd49",
+      "sha256": "fb220eba49b43d504e18122910ee3d11da9bce2b9084846f86b05d68574d4b6a"
+    },
+    {
+      "name": "p009.png",
+      "identical": true,
+      "remote_blob": "50ee33eda553eb69ffd204da3650ba4adf15e64d",
+      "sha256": "2a3c4f67051db748b40a2ef6ed3ab686f2f2255287c6a1726b69dc58a8cecc30"
+    },
+    {
+      "name": "p013.png",
+      "identical": true,
+      "remote_blob": "eff74942561638f4b4fed323937a4ab24dbd997f",
+      "sha256": "0573c82d1f76a4b990e327eb25b2dc2f47739b854ef3887256e55f179254b2b2"
+    },
+    {
+      "name": "p014.png",
+      "identical": true,
+      "remote_blob": "f2c593b3bfd596b6dbd7425d1a6f607b073d973b",
+      "sha256": "24b2abf0110fd763565f986732ef09a9d0168aecc13d4031b60f1897a4ec131e"
+    },
+    {
+      "name": "p022.png",
+      "identical": true,
+      "remote_blob": "cc48f9ad7262b744af1192ad83fc8655dfbb9d09",
+      "sha256": "e4a1048342c8327d62b3d0631225cdd1f70b272a9aeaf16546163158e978d1e8"
+    },
+    {
+      "name": "p055.png",
+      "identical": true,
+      "remote_blob": "9a9053b47c0696f096fb347d334a30258244366f",
+      "sha256": "186e1cf72904695fe3b675621d95ec148985e0b25b17daed3f5ae0e5f320bbe7"
+    },
+    {
+      "name": "p056.png",
+      "identical": true,
+      "remote_blob": "886eef19fc4b6de543a1c036ba4ad96cd47f843c",
+      "sha256": "3bee7412475f2213452f3f9d54d981826482919bce901984e3406893f7347499"
+    },
+    {
+      "name": "p057.png",
+      "identical": true,
+      "remote_blob": "7a4c63632dd3b7c8318294eae574d37bcf242dcf",
+      "sha256": "cd62b5797ae87696969e0cf2f36e5f523c0d7d34f9843715a82b48fa73061552"
+    },
+    {
+      "name": "p058.png",
+      "identical": true,
+      "remote_blob": "a777aef6c44d51217a773a7327c10adbece7e1a6",
+      "sha256": "6c48513131a45868ba5bc160a8b433b3966ce22c000c87a04210ad2f9305c4c7"
+    }
+  ],
+  "target_pdf_pages": [
+    13,
+    14,
+    22,
+    55,
+    56,
+    57,
+    58
+  ]
+}
