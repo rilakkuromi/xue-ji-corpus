@@ -12,13 +12,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: '339e6f0b3a6621442dd5ef016dff740962131027'
+          ref: '6dc729cc1e540d23d752db83237af38554f7beae'
           path: research-checkout
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - name: Verify exact research checkout
-        run: test "$(git -C research-checkout rev-parse HEAD)" = "339e6f0b3a6621442dd5ef016dff740962131027"
+        run: test "$(git -C research-checkout rev-parse HEAD)" = "6dc729cc1e540d23d752db83237af38554f7beae"
       - name: Execute volume 20 Python validator
         run: python3 research-checkout/research/expansion/xj05-mingyi-zazhu/validate_xj05.py
       - name: Execute volume 21 section 1 Python validator
@@ -27,9 +27,11 @@ jobs:
         run: python3 research-checkout/research/expansion/xj05-mingyi-zazhu/validate_v02_s02.py
       - name: Execute volume 21 section 3 and global overlay Python validator
         run: python3 research-checkout/research/expansion/xj05-mingyi-zazhu/validate_v02_s03.py
+      - name: Execute volume 21 section 4 and cumulative overlay validator
+        run: python3 research-checkout/research/expansion/xj05-mingyi-zazhu/validate_v02_s04.py
       - uses: actions/checkout@v4
         with:
-          ref: 'b9cbbe6cc4f8b2d41b17e0d93cc1f2ced90e4ae0'
+          ref: '4575af012c912d09fb3dcea12d44f64e5814d0c6'
           path: scan-checkout
           sparse-checkout: |
             research/expansion/xj05-scan-witnesses/priority_png.zip
@@ -38,7 +40,7 @@ jobs:
           sparse-checkout-cone-mode: false
       - name: Verify exact scan checkout and actual image bytes
         run: |
-          test "$(git -C scan-checkout rev-parse HEAD)" = "b9cbbe6cc4f8b2d41b17e0d93cc1f2ced90e4ae0"
+          test "$(git -C scan-checkout rev-parse HEAD)" = "4575af012c912d09fb3dcea12d44f64e5814d0c6"
           python3 - <<'PY'
           import hashlib, json, zipfile
           from pathlib import Path
@@ -71,4 +73,23 @@ jobs:
                   source=Path('scan-checkout')/rec['path']
                   assert rec['record'] in load(source),rec['path']
           print('verified 4 issues against exact parallel witness records')
+          for sub,field in [('shanghai-gj2300660','priority_pages'),('tianyige-0004701','derivatives')]:
+              root=p/'parallel'/sub
+              src=json.loads((root/'source.json').read_text(encoding='utf-8'))
+              for row in src[field]:
+                  data=(root/row['path']).read_bytes()
+                  assert sha(data)==row['sha256'],row['path']
+                  if 'bytes' in row: assert len(data)==row['bytes']
+              print('verified actual image hashes',sub,len(src[field]))
+          review=load(main/'tianyige_witness_review.jsonl')
+          original=load(p/'parallel/tianyige-0004701/parallel_readings.jsonl')
+          assert len(review)==4
+          for row in review:
+              assert row['source_record'] in original
+              for im in row['pages']:
+                  assert sha((Path('scan-checkout')/im['path']).read_bytes())==im['sha256_from_scan_register']
+          pairs=load(main/'v02_cross_book_text_review_s03_s04.jsonl')
+          assert len(pairs)==17 and sum(x['classification']=='strong_parallel_narrative' for x in pairs)==16
+          assert all(not x['merge_allowed'] and not x['same_patient_confirmed'] for x in pairs)
+          print('verified Tianyige evidence links and 17 text-review pairs')
           PY
