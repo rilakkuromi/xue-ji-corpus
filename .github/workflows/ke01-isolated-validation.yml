@@ -13,7 +13,7 @@ jobs:
       - name: Checkout pinned research commit
         uses: actions/checkout@v4
         with:
-          ref: 06669a701325a6af51a24791f3c5cd7b10f6a06c
+          ref: 3408a93011086a0853c7b99552f0dfce69302070
           persist-credentials: false
           fetch-depth: 0
       - name: Set up Python
@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Check exact research revision
-        run: test "$(git rev-parse HEAD)" = "06669a701325a6af51a24791f3c5cd7b10f6a06c"
+        run: test "$(git rev-parse HEAD)" = "3408a93011086a0853c7b99552f0dfce69302070"
       - name: Run upstream structural validation
         run: python3 work/validate_complete_corpus.py
       - name: Run upstream source digest and span checks
