@@ -31,7 +31,7 @@
     "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
     "status": "machine_screen_complete; selected leads model text compared; no confirmed merges"
   },
-  "latest_batch": "v02-s05-s06-complete-and-scan-delivery-queue",
+  "latest_batch": "v02-completion-cross_reference_review",
   "reviewed_commit": "714861620bba8928fa3d1698023c2b3091250812",
   "independent_audit": {
     "file": "v01_independent_audit.json",
@@ -41,7 +41,7 @@
     "scan_verified": 0,
     "expert_verified": 0
   },
-  "previous_head": "6dc729cc1e540d23d752db83237af38554f7beae",
+  "previous_head": "01c158835c93e5ac2c8d81bf306d70d9125463be",
   "v02": {
     "section": "泄㵼",
     "section_index": 1,
@@ -230,7 +230,10 @@
     "core": 1532,
     "pairs": 19916,
     "priority": 3,
-    "status": "machine_screen_only"
+    "status": "machine screening and four direct text comparisons, one unresolved reference",
+    "manual_review_file": "v02_cross_book_text_review_s05.jsonl",
+    "strong_parallel_narratives": 4,
+    "explicit_reference_unresolved": 1
   },
   "scan_delivery_queue": {
     "scan_commit": "4575af012c912d09fb3dcea12d44f64e5814d0c6",
