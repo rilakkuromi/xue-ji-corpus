@@ -1,0 +1,72 @@
+name: KE03 CHP scientific names B05
+on:
+  push:
+    branches: [research/ke03-chp-scientific-b05]
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read official public monograph definitions
+        run: |
+          python -m pip install 'playwright==1.51.0'
+          python -m playwright install --with-deps chromium
+          python - <<'PY'
+          import json,re,unicodedata
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          home='https://2025.chp.org.cn/'
+          fixed={'陈皮':293,'五味子':96,'南五味子':381,'肉桂':209,'泽泻':355,'山药':39,'山茱萸':38}
+          names=list(fixed)+['龙眼肉','酸枣仁','远志','茯神','橘红']
+          results=[]
+          with sync_playwright() as p:
+              browser=p.chromium.launch(headless=True)
+              ctx=browser.new_context(locale='zh-CN')
+              for name in names:
+                  r={'name':name,'status':'not_retrieved','clinical_use':False,'historical_identity':'unconfirmed'}
+                  try:
+                      page=ctx.new_page()
+                      if name in fixed:
+                          page.goto(home+'#/item?bookId=1&entryId='+str(fixed[name]),wait_until='domcontentloaded',timeout=30000)
+                      else:
+                          page.goto(home,wait_until='domcontentloaded',timeout=30000)
+                          inp=page.get_by_placeholder('请输入关键字')
+                          inp.wait_for(timeout=15000)
+                          inp.fill(name);inp.press('Enter')
+                          loc=page.get_by_text(re.compile(r'^\s*[•·]?\s*'+re.escape(name)+r'\s*$'))
+                          loc.first.wait_for(timeout=10000);loc.first.click(timeout=8000)
+                          page.wait_for_timeout(1000);page=ctx.pages[-1]
+                      page.get_by_text(re.compile('性状')).first.wait_for(timeout=15000)
+                      t=unicodedata.normalize('NFKC',page.locator('body').inner_text()).replace('\u200b','').replace('\u00ad','')
+                      m=re.search(r'本品(?:为|系)[\s\S]{1,800}?(?=\s*[【\[]?性状[】\]]?)',t)
+                      if not m:
+                          m=re.search(r'本品(?:为|系)[^。]{1,350}',t)
+                      r.update(url=page.url,visible_chars=len(t))
+                      if m:
+                          x=m.group(0)
+                          # Scientific names and narrow identity facts only. Whitespace may be absent between italic DOM spans.
+                          latin=re.findall(r'[A-Za-z][A-Za-z .()\-–&,]{2,}',x)
+                          latin=[' '.join(z.split()) for z in latin if len(z.strip())>2]
+                          r.update(latin_segments=latin, family_tokens=re.findall(r'([\u4e00-\u9fff]{1,10}科)(?:植物|真菌)',x),part_tokens=[q for q in ['干燥成熟果皮','干燥成熟果实','干燥树皮','干燥块茎','干燥根茎','干燥成熟种子','干燥种子','干燥根','假种皮','成熟果肉','外层果皮','菌核'] if q in x],definition_found=True,status='definition_tokens_read')
+                          r['italic_segments']=[z.strip() for z in page.locator('i,em').all_text_contents() if re.search('[A-Za-z]{3}',z) and len(z)<200][:20]
+                      else:r['status']='definition_not_located'
+                  except Exception as e:r['error']=str(e)[:250]
+                  finally:
+                      for pg in list(ctx.pages):pg.close()
+                  results.append(r)
+              browser.close()
+          report={'edition':'2025一部','entries':results,'full_text_redistributed':False,'historical_identity_resolved':False,'manual_review_pending':True}
+          Path('report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print('CHP_B05_BEGIN');print(json.dumps(report,ensure_ascii=False));print('CHP_B05_END')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ke03-chp-scientific-b05
+          path: report.json
+          retention-days: 30
