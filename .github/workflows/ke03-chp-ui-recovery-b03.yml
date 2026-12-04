@@ -1,0 +1,63 @@
+name: KE03 CHP public UI recovery B03
+on:
+  push:
+    branches: [research/ke03-chp-ui-recovery-b03]
+permissions:
+  contents: read
+jobs:
+  chp:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install compatible browser and inspect public reader
+        run: |
+          python -m pip install 'playwright==1.51.0'
+          python -m playwright install --with-deps chromium
+          python - <<'PY'
+          import json,re
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          r={'url':'https://2025.chp.org.cn/','status':'not_retrieved','monograph_verified':False,'rights_verified':False,'entries':[]}
+          try:
+              with sync_playwright() as p:
+                  browser=p.chromium.launch(headless=True)
+                  ctx=browser.new_context(locale='zh-CN')
+                  page=ctx.new_page()
+                  resp=page.goto(r['url'],wait_until='domcontentloaded',timeout=30000)
+                  r['http_status']=resp.status if resp else None
+                  try: page.get_by_text(re.compile(r'^\s*[•·]?\s*陈皮\s*$')).first.wait_for(timeout=20000)
+                  except Exception: pass
+                  r['title']=page.title()
+                  r['home_visible_chars']=len(page.locator('body').inner_text())
+                  r['input_labels']=[{k:el.get_attribute(k) for k in ('placeholder','aria-label','type')} for el in page.locator('input:visible').all()]
+                  loc=page.get_by_text(re.compile(r'^\s*[•·]?\s*陈皮\s*$'))
+                  r['chenpi_title_matches']=loc.count()
+                  if loc.count():
+                      loc.first.click(timeout=10000)
+                      page.wait_for_timeout(2500)
+                      detail=ctx.pages[-1]
+                      try: detail.wait_for_load_state('domcontentloaded',timeout=10000)
+                      except Exception:pass
+                      detail.wait_for_timeout(1500)
+                      t=detail.locator('body').inner_text()
+                      markers={k:k in t for k in ['陈皮','来源','性状','鉴别','检查','含量测定','饮片']}
+                      r['entries'].append({'name':'陈皮','url':detail.url,'title':detail.title(),'visible_chars':len(t),'section_markers':markers,'status':'entry_ui_opened_content_review_pending'})
+                      r['status']='entry_ui_opened' if markers['陈皮'] and any(markers[k] for k in ['性状','鉴别','检查']) else 'entry_content_not_confirmed'
+                  else:
+                      r['status']='public_title_not_visible'
+                  browser.close()
+          except Exception as e:r['error']=str(e)[:400]
+          Path('chp_report.json').write_text(json.dumps(r,ensure_ascii=False,indent=2))
+          print('CHP_REPORT_BEGIN')
+          print(json.dumps(r,ensure_ascii=False))
+          print('CHP_REPORT_END')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ke03-chp-ui-recovery-b03
+          path: chp_report.json
+          retention-days: 30
