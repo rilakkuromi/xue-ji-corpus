@@ -1,0 +1,535 @@
+{
+  "date": "2026-12-04",
+  "parent": "04f649d2db31c8b164ac3a4be53c075aeb48d58f",
+  "frozen_data": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+  "prior_review": "qa01/visual_review_batch02_20261204.json",
+  "source": {
+    "id": "06040570",
+    "volume": 26,
+    "sha256": "1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+    "render": "ddjvu -format=ppm -page=N -size=1500x1500; Pillow save PNG",
+    "glyph_render": "ddjvu -format=ppm -page=N -size=3000x3000; crop columns",
+    "library_archive_sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60",
+    "decoder_archive_sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409"
+  },
+  "pages": [
+    {
+      "page": 42,
+      "leaf": "20b",
+      "sha256": "9850884b2e1302442da587bf360be96c866a9cf4cdbe0653e8a22ba22c5a632f",
+      "anchor": "室女年十七；柏子仁丸",
+      "queue_credit": true
+    },
+    {
+      "page": 43,
+      "leaf": "21a",
+      "sha256": "5ca1ec0daf560e871d84c350b5f51d62911c54658aa45e38bcf4002b6d6f3707",
+      "anchor": "劫勞散；楊元鼎女",
+      "queue_credit": true
+    },
+    {
+      "page": 44,
+      "leaf": "21b",
+      "sha256": "ae666e6bbd53037d625530b1f76ccb935463de7efa1303fc04a891fdf0243557",
+      "anchor": "百藥無效；血枯方論第十",
+      "queue_credit": true
+    },
+    {
+      "page": 46,
+      "leaf": "22b",
+      "sha256": "92e1429b0c3eaf18f240db640026d00a33f7817d97545c53419ba183e06d47c0",
+      "anchor": "附治驗；久患血崩",
+      "queue_credit": true
+    },
+    {
+      "page": 52,
+      "leaf": "25b",
+      "sha256": "afe8fcbb0667b6fa9d1c52aa5157cd1d66f9bfb28f768e8f8964f44bf758698f",
+      "anchor": "經行腹痛；地黄通經丸",
+      "queue_credit": true
+    },
+    {
+      "page": 57,
+      "leaf": "28a",
+      "sha256": "4e752ebda3f4f078732371aace63da0a9318b6db75abae5cb8c3765feb23aecd",
+      "anchor": "附治驗；錢思習子室；一婦人性急",
+      "queue_credit": true
+    },
+    {
+      "page": 58,
+      "leaf": "28b",
+      "sha256": "b551c7c7c4aae49f9c4b6f465ac5cf20c1fe7c7e8eafcbf41891b617805335d0",
+      "anchor": "滿吞酸；余先以四物；一婦人多怒",
+      "queue_credit": true
+    },
+    {
+      "page": 59,
+      "leaf": "29a",
+      "sha256": "d757ea5fd1619313f4b90f913b523b5137771766bc26af9802321b55a07ba5ae",
+      "anchor": "生發元氣；懷抱不舒；附方",
+      "queue_credit": true
+    },
+    {
+      "page": 61,
+      "leaf": "30a",
+      "sha256": "8bf91fefdb44ae5b697d5a04054fc9ff8f9edb1afcab3a61a94a5621934992aa",
+      "anchor": "附治驗；血崩兼心痛三年",
+      "queue_credit": true
+    },
+    {
+      "page": 65,
+      "leaf": "32a",
+      "sha256": "f4173f0d257974c9bbfb03a488dc6784c850b17ae77c6a41ff548562699992d7",
+      "anchor": "王大成；楊永興",
+      "queue_credit": true
+    },
+    {
+      "page": 66,
+      "leaf": "32b",
+      "sha256": "d34a47223e55a4086eb5effd8fe78bd3ecc55f67013d431cffecca9a49579b8b",
+      "anchor": "更加肚腹痞悶；面黄或赤",
+      "queue_credit": true
+    },
+    {
+      "page": 67,
+      "leaf": "33a",
+      "sha256": "36015b7a886919c678a07982854cf5ddf2d8e824cf8fd5fbceac79d389137309",
+      "anchor": "因怒崩血；案后治法；奇效四物湯",
+      "queue_credit": true
+    },
+    {
+      "page": 41,
+      "leaf": "20a",
+      "sha256": "8565b24e4020ae893adcd83ccbd7fad18dbc326659b06f45fa3a99fcd0c0b6e1",
+      "anchor": "附治驗，L0359前界",
+      "queue_credit": false
+    }
+  ],
+  "cases": [
+    {
+      "candidate_id": "XJ04-WYG26-L0359",
+      "electronic_leaves": [
+        "20b"
+      ],
+      "physical_columns": [
+        {
+          "page": 42,
+          "right_first": 1,
+          "right_last": 6
+        }
+      ],
+      "start_anchor": "一室女年十七",
+      "end_anchor": "遂致不救",
+      "visual_review": "whole_frozen_span_read_model_only",
+      "text_comparison": "substantive_sequence_aligned; exact_glyph_collation_and_boundary_adjudication_not_final",
+      "note": "P41末附治驗；缺字在P42右1列七后，候选癧；先劝养气血益津液，仍用通经丸，后经血妄行、饮食愈少、不救；非治愈案。余曰两见；下接柏子仁丸。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0375",
+      "electronic_leaves": [
+        "21a",
+        "21b"
+      ],
+      "physical_columns": [
+        {
+          "page": 43,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 44,
+          "right_first": 1,
+          "right_last": 1
+        }
+      ],
+      "start_anchor": "鄉人楊元鼎女及笄病此甚危",
+      "end_anchor": "遂愈不發",
+      "visual_review": "whole_frozen_span_read_model_only",
+      "text_comparison": "substantive_sequence_aligned; exact_glyph_collation_and_boundary_adjudication_not_final",
+      "note": "紧接劫勞散煎服法，P44次列新篇血枯方論第十。偶遇名醫得此方，未明示薛己；维持他医方注隔离。",
+      "attribution_status": "other_physician_isolated",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0396",
+      "electronic_leaves": [
+        "22b"
+      ],
+      "physical_columns": [
+        {
+          "page": 46,
+          "right_first": 2,
+          "right_last": 5
+        }
+      ],
+      "start_anchor": "一婦人久患血崩",
+      "end_anchor": "百餘劑而安",
+      "visual_review": "whole_frozen_span_read_model_only",
+      "text_comparison": "substantive_sequence_aligned; exact_glyph_collation_and_boundary_adjudication_not_final",
+      "note": "首列附治驗；八珍湯、烏賊骨丸兼服兩月而經行、百餘劑而安；下接烏賊魚骨丸方。无明确第一人称。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0449",
+      "electronic_leaves": [
+        "25b"
+      ],
+      "physical_columns": [
+        {
+          "page": 52,
+          "right_first": 1,
+          "right_last": 4
+        }
+      ],
+      "start_anchor": "一婦人經行腹痛",
+      "end_anchor": "方愈",
+      "visual_review": "whole_frozen_span_read_model_only",
+      "text_comparison": "substantive_sequence_aligned; exact_glyph_collation_and_boundary_adjudication_not_final",
+      "note": "八珍湯二十餘劑而愈；生子二年後复发；八珍湯逍遙散百餘劑方愈。下接地黄通經丸方。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0495",
+      "electronic_leaves": [
+        "28a"
+      ],
+      "physical_columns": [
+        {
+          "page": 57,
+          "right_first": 2,
+          "right_last": 7
+        }
+      ],
+      "start_anchor": "儒者錢思習子室年三十餘",
+      "end_anchor": "果病愈次年生子",
+      "visual_review": "whole_frozen_span_read_model_only",
+      "text_comparison": "substantive_sequence_aligned; exact_glyph_collation_and_boundary_adjudication_not_final",
+      "note": "附治驗后；月經淋&KR0377;無期，字形定位右2列；余意、告其姑均可见，四劑、次年生子；不等于归属终审。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0501",
+      "electronic_leaves": [
+        "28a",
+        "28b"
+      ],
+      "physical_columns": [
+        {
+          "page": 57,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 58,
+          "right_first": 1,
+          "right_last": 6
+        }
+      ],
+      "start_anchor": "一婦人性急每怒",
+      "end_anchor": "兼服而安",
+      "visual_review": "whole_frozen_span_read_model_only",
+      "text_comparison": "substantive_sequence_aligned; exact_glyph_collation_and_boundary_adjudication_not_final",
+      "note": "P57末胸接P58滿；P58右2列明确余先以四物，既有标签未反映第一人称；保留疑难「非太陽」，不改；四物、四君、逍遙散、補中益氣次序可见。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0509",
+      "electronic_leaves": [
+        "28b",
+        "29a"
+      ],
+      "physical_columns": [
+        {
+          "page": 58,
+          "right_first": 7,
+          "right_last": 8
+        },
+        {
+          "page": 59,
+          "right_first": 1,
+          "right_last": 2
+        }
+      ],
+      "start_anchor": "一婦人多怒經行旬餘方止",
+      "end_anchor": "治之獲痊",
+      "visual_review": "whole_frozen_span_read_model_only",
+      "text_comparison": "substantive_sequence_aligned; exact_glyph_collation_and_boundary_adjudication_not_final",
+      "note": "右7列淋后缺字；P58末無以接P59生發元氣；药列与结局对读。无显式第一人称。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0514",
+      "electronic_leaves": [
+        "29a"
+      ],
+      "physical_columns": [
+        {
+          "page": 59,
+          "right_first": 3,
+          "right_last": 5
+        }
+      ],
+      "start_anchor": "一婦人懷抱不舒",
+      "end_anchor": "濟生歸脾而愈",
+      "visual_review": "whole_frozen_span_read_model_only",
+      "text_comparison": "substantive_sequence_aligned; exact_glyph_collation_and_boundary_adjudication_not_final",
+      "note": "余曰、脾統血而主涎、補中益氣与濟生歸脾；后附方。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0534",
+      "electronic_leaves": [
+        "30a"
+      ],
+      "physical_columns": [
+        {
+          "page": 61,
+          "right_first": 5,
+          "right_last": 8
+        }
+      ],
+      "start_anchor": "一婦人血崩兼心痛三年矣",
+      "end_anchor": "百餘劑全愈",
+      "visual_review": "whole_frozen_span_read_model_only",
+      "text_comparison": "substantive_sequence_aligned; exact_glyph_collation_and_boundary_adjudication_not_final",
+      "note": "附治驗后；十全大補湯、參术倍之、三十餘劑稍愈百餘劑全愈；余曰。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0568",
+      "electronic_leaves": [
+        "32a"
+      ],
+      "physical_columns": [
+        {
+          "page": 65,
+          "right_first": 3,
+          "right_last": 7
+        }
+      ],
+      "start_anchor": "大尹王大成之内久患崩",
+      "end_anchor": "崩血頓愈",
+      "visual_review": "whole_frozen_span_read_model_only",
+      "text_comparison": "substantive_sequence_aligned; exact_glyph_collation_and_boundary_adjudication_not_final",
+      "note": "附治驗后；附子理中湯、濟生歸脾補中益氣；右7列结局后若泥痛無補法則誤矣为案后治法按语，未纳入冻结案文，建议关联保存。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0573",
+      "electronic_leaves": [
+        "32a",
+        "32b"
+      ],
+      "physical_columns": [
+        {
+          "page": 65,
+          "right_first": 8,
+          "right_last": 8
+        },
+        {
+          "page": 66,
+          "right_first": 1,
+          "right_last": 4
+        }
+      ],
+      "start_anchor": "錦衣楊永興之内患前症",
+      "end_anchor": "緩不及治矣",
+      "visual_review": "whole_frozen_span_read_model_only",
+      "text_comparison": "substantive_sequence_aligned; exact_glyph_collation_and_boundary_adjudication_not_final",
+      "note": "P65末益甚接P66更加；余曰、八珍湯加炮薑为建议，不信另服止血降火；始信已缓不及治，勿标成已实施八珍或明确死亡。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0579",
+      "electronic_leaves": [
+        "32b"
+      ],
+      "physical_columns": [
+        {
+          "page": 66,
+          "right_first": 5,
+          "right_last": 8
+        }
+      ],
+      "start_anchor": "一婦人面黄或赤",
+      "end_anchor": "而血始歸經",
+      "visual_review": "whole_frozen_span_read_model_only",
+      "text_comparison": "substantive_sequence_aligned; exact_glyph_collation_and_boundary_adjudication_not_final",
+      "note": "補中益氣加防風芍藥炒黒黄栢，间以歸脾湯，终血始归经；无显式第一人称。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG26-L0584",
+      "electronic_leaves": [
+        "33a"
+      ],
+      "physical_columns": [
+        {
+          "page": 67,
+          "right_first": 1,
+          "right_last": 3
+        }
+      ],
+      "start_anchor": "一婦人因怒崩血久不已",
+      "end_anchor": "而瘥",
+      "visual_review": "whole_frozen_span_read_model_only",
+      "text_comparison": "substantive_sequence_aligned; exact_glyph_collation_and_boundary_adjudication_not_final",
+      "note": "小柴胡合四物、歸脾補中二湯；右3列而瘥后此症若因肝經風熱等为一般性治法，至右7列，须关联但不能算患者实际用药；后奇效四物湯。",
+      "attribution_status": "unresolved",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    }
+  ],
+  "issues": [
+    {
+      "type": "gaiji",
+      "token": "&KR0659;",
+      "occurrences": [
+        {
+          "id": "L0275",
+          "page": 32,
+          "column": 7,
+          "line": 275
+        },
+        {
+          "id": "L0359",
+          "page": 42,
+          "column": 1,
+          "line": 359
+        }
+      ],
+      "proposed_normalized_reading": "癧",
+      "status": "supported_candidate_not_final_glyph_mapping",
+      "sources": [
+        {
+          "url": "https://jicheng.tw/tcm/book/%E6%A0%A1%E8%A8%BB%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9/index.html",
+          "locator": "L165; 室女年十七",
+          "evidence": "same work online text supports both occurrences"
+        },
+        {
+          "url": "https://zh.wikisource.org/zh/%E8%AD%89%E6%B2%BB%E6%BA%96%E7%B9%A9_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7056",
+          "locator": "卷056",
+          "evidence": "parallel text supports L0275"
+        },
+        {
+          "url": "https://www.shidianguji.com/zh/book/HY1357/chapter/1koi7tkc637s5",
+          "locator": "室女月水不通方論第八",
+          "evidence": "parallel online annotated text supports L0359"
+        }
+      ],
+      "note": "same visible manuscript glyph in P32/P42; digital witnesses may be derivative; no global substitution, no independent printed witness visually checked"
+    },
+    {
+      "type": "gaiji",
+      "token": "&KR0377;",
+      "occurrences": [
+        {
+          "id": "L0262",
+          "page": 31,
+          "column": 4,
+          "line": 263
+        },
+        {
+          "id": "L0495",
+          "page": 57,
+          "column": 2,
+          "line": 495
+        },
+        {
+          "id": "L0509",
+          "page": 58,
+          "column": 7,
+          "line": 509
+        }
+      ],
+      "proposed_normalized_reading": "瀝",
+      "status": "supported_candidate_not_final_glyph_mapping",
+      "sources": [
+        {
+          "url": "https://jicheng.tw/tcm/book/%E6%A0%A1%E8%A8%BB%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9/index.html",
+          "locator": "L159; 一婦人多怒",
+          "evidence": "小便淋瀝 and 後淋瀝無期 in digital text"
+        },
+        {
+          "url": "https://zh.wikisource.org/zh/%E8%AD%89%E6%B2%BB%E6%BA%96%E7%B9%A9_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7056",
+          "locator": "卷056",
+          "evidence": "小便淋瀝"
+        }
+      ],
+      "note": "P57/P58 show same water-radical glyph; exact Unicode identity not confirmed; L0495 candidate by same token and visible glyph, not independently verified printed parallel"
+    },
+    {
+      "type": "attribution",
+      "id": "L0501",
+      "page": 58,
+      "column": 2,
+      "observed": "余先以四物",
+      "status": "first_person_evidence_missing_from_prior_label; author not confirmed"
+    },
+    {
+      "type": "boundary",
+      "id": "L0568",
+      "page": 65,
+      "column": 7,
+      "observed": "若泥痛無補法則誤矣",
+      "status": "associated post-case comment; not patient outcome"
+    },
+    {
+      "type": "boundary",
+      "id": "L0584",
+      "page": 67,
+      "columns": [
+        3,
+        7
+      ],
+      "observed": "此症若因肝經風熱",
+      "status": "general post-case treatment discussion; not actual patient treatment"
+    },
+    {
+      "type": "attribution",
+      "id": "L0375",
+      "status": "other physician formula note; keep isolated"
+    }
+  ],
+  "summary": {
+    "batch_records": 13,
+    "batch_target_leaves": 12,
+    "cumulative_model_whole_span_reviews": 30,
+    "cumulative_target_leaf_mappings": 24,
+    "volume26_reviewed": 30,
+    "volume26_remaining": 16,
+    "all_remaining": 152,
+    "expert_reviews": 0,
+    "confirmed_attribution": 0
+  },
+  "limitations": [
+    "No corpus edits; all case statuses remain needs_review. Visual comparison not final exact-character collation or expert review.",
+    "No printed independent witness visually compared this round; candidate gaiji readings do not establish exact historic glyph identity.",
+    "P41 is contextual page, excluded from queue count; rendered P45 not read or counted. All physical mappings above observed from source; no extrapolated mapping."
+  ],
+  "next": "Continue volume26 candidate_cases.jsonl row31. Verify exact next ID from frozen source. Compare NCL independent witness for both gaiji and post-case comments; no expansion until gate."
+}
