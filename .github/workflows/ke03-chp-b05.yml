@@ -1,0 +1,77 @@
+name: KE03 CHP printed-name evidence B05
+on:
+  push:
+    branches: [research/ke03-chp-b05]
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Review official public monograph definition fields
+        run: |
+          python -m pip install 'playwright==1.51.0'
+          python -m playwright install --with-deps chromium
+          python - <<'PY'
+          import json,re
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          home='https://2025.chp.org.cn/'
+          targets={'陈皮':293,'五味子':96,'南五味子':381,'肉桂':209,'泽泻':355,'山药':39,'山茱萸':38,'龙眼肉':None,'酸枣仁':None,'远志':None,'橘红':None,'茯神':None}
+          out=[]
+          with sync_playwright() as p:
+              browser=p.chromium.launch(headless=True)
+              ctx=browser.new_context(locale='zh-CN')
+              for name,eid in targets.items():
+                  r={'name':name,'status':'not_retrieved','historical_identity':'unconfirmed','clinical_use':False,'default_reasoning':False}
+                  try:
+                      page=ctx.new_page()
+                      if eid:
+                          page.goto(home+f'#/item?bookId=1&entryId={eid}',wait_until='domcontentloaded',timeout=25000)
+                      else:
+                          page.goto(home,wait_until='domcontentloaded',timeout=25000)
+                          inp=page.get_by_placeholder('请输入关键字')
+                          inp.wait_for(timeout=15000);inp.fill(name);inp.press('Enter')
+                          loc=page.get_by_text(re.compile(r'^\s*[•·]?\s*'+re.escape(name)+r'\s*$'))
+                          try:loc.first.wait_for(timeout=8000)
+                          except Exception:
+                              for label in ('搜索','检索','查询'):
+                                  btn=page.get_by_role('button',name=label,exact=True)
+                                  if btn.count():
+                                      btn.first.click(timeout=5000);break
+                              loc.first.wait_for(timeout=8000)
+                          loc.first.click(timeout=8000);page.wait_for_timeout(1000);page=ctx.pages[-1]
+                      page.get_by_text(re.compile('性状')).first.wait_for(timeout=15000)
+                      t=page.locator('body').inner_text()
+                      # Preserve printed Latin tokens only, not monograph prose.
+                      m=re.search(r'本品(?:为|系)[\s\S]{1,600}?(?=【\s*性状|\n性状|\[性状\])',t)
+                      if not m:m=re.search(r'本品(?:为|系)[^。\n]{2,300}',t)
+                      if not m:raise ValueError('definition marker missing')
+                      x=m.group(0)
+                      latin=[re.sub(r'\s+',' ',q).strip() for q in re.findall(r'[A-Za-z][A-Za-z0-9\s.()×\-–&]+',x) if len(q.strip())>=3]
+                      family=re.findall(r'(?:本品为|本品系)?([\u4e00-\u9fff]{1,10}科)(?:植物|真菌)',x)
+                      # Text may place spaces in separate inline HTML nodes.
+                      compact=re.sub(r'\s+','',x)
+                      taxa_tokens=[q for q in re.findall(r'[A-Za-z][A-Za-z0-9.()×\-–&]+',compact) if len(q)>5]
+                      parts=[q for q in ['干燥成熟果皮','干燥成熟果实','干燥树皮','干燥茎皮','干燥块茎','干燥根茎','干燥果肉','成熟果肉','干燥成熟种子','干燥根','干燥外层果皮','干燥假种皮','菌核','假种皮','果肉'] if q in compact]
+                      r.update(url=page.url,visible_chars=len(t),definition_latin_runs=latin,compact_latin_tokens=taxa_tokens,family_tokens=family,part_tokens=parts,definition_marker=True,source_field_candidate=True)
+                      r['status']='official_definition_field_candidates' if 'entryId=' in page.url else 'unconfirmed_entry'
+                  except Exception as e:r['error']=str(e)[:250]
+                  finally:
+                      for pg in list(ctx.pages):pg.close()
+                  out.append(r)
+              browser.close()
+          report={'edition':'2025一部','entries':out,'full_text_redistributed':False,'manual_field_review_pending':True,'amendment_review_pending':True}
+          Path('chp_b05.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print('CHP_B05_BEGIN');print(json.dumps(report,ensure_ascii=False));print('CHP_B05_END')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ke03-chp-b05
+          path: chp_b05.json
+          retention-days: 30
