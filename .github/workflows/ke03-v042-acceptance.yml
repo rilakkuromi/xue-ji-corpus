@@ -1,0 +1,27 @@
+name: KE03 v042 literal research acceptance
+on:
+  push:
+    branches: [research/ke03-acceptance-v042]
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 93e4ad06e5543d3b1f7c93477c8242d8aa6b74c1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v4
+        with:
+          ref: 425313ccca1d5d89fc728667359ef17ca7bfc2e0
+          path: ke02-pinned
+          persist-credentials: false
+      - name: Validate full literal rescan and KE02 exact crosswalk
+        run: |
+          python -m pip install 'jsonschema==4.23.0'
+          python knowledge_engineering/ke03_materia_medica/unified/loader.py
+          python knowledge_engineering/ke03_materia_medica/unified/literal_view.py --ke02-root ke02-pinned
