@@ -1,0 +1,65 @@
+name: KE02 B04-W acquisition
+on:
+  push:
+    branches: ['research/ke02-b04w-acquisition']
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Install PDF renderer
+        run: |
+          command -v pdftoppm || (sudo apt-get update -q && sudo apt-get install -y poppler-utils)
+      - name: Fetch and verify fixed public domain PDF witnesses
+        shell: bash
+        run: |
+          mkdir -p evidence downloads
+          python3 - <<'PY'
+          import hashlib, json, pathlib, subprocess
+          sources=[
+            ("NCL-06248-0009","https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf","658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",[94,107]),
+            ("NCL-06248-0014","https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf","6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",[30]),
+            ("NCL-06248-0008","https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf","31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",[52])
+          ]
+          manifest=[]
+          for witness,url,expected,pages in sources:
+              item=dict(witness_id=witness,source_url=url,expected_source_sha256=expected,source_manifest_commit="0b6208d000c0ef2823456a970f60b14782183dfa",rights="public_domain_commons",target_physical_pages=pages,pages=[],status="not_acquired")
+              f=pathlib.Path("downloads")/(witness+".pdf")
+              try:
+                  subprocess.run(["curl","--fail","--location","--silent","--show-error","--connect-timeout","20","--max-time","180","--max-filesize","250000000","--user-agent","KE02 research witness acquisition (public domain scholarly evidence)","--output",str(f),url],check=True)
+                  with f.open("rb") as stream:
+                      observed=hashlib.file_digest(stream,"sha256").hexdigest()
+                  item["actual_source_sha256"]=observed
+                  if observed!=expected:
+                      raise ValueError("source SHA-256 mismatch; no rendering")
+                  info=subprocess.check_output(["pdfinfo",str(f)],text=True)
+                  total=int(next(line.split(":",1)[1].strip() for line in info.splitlines() if line.startswith("Pages:")))
+                  item["physical_page_count"]=total
+                  for page in pages:
+                      if not 1<=page<=total:
+                          raise ValueError("page outside verified PDF")
+                      prefix=pathlib.Path("evidence")/f"{witness}-p{page:04d}"
+                      subprocess.run(["pdftoppm","-f",str(page),"-l",str(page),"-scale-to","4000","-png","-singlefile",str(f),str(prefix)],check=True)
+                      img=prefix.with_suffix(".png")
+                      item["pages"].append(dict(physical_pdf_page=page,file=img.name,sha256=hashlib.sha256(img.read_bytes()).hexdigest(),bytes=img.stat().st_size,reading_status="not_reviewed"))
+                  item["status"]="hash_verified_rendered_not_read"
+              except Exception as e:
+                  item["error"]=str(e)
+              finally:
+                  f.unlink(missing_ok=True)
+                  manifest.append(item)
+          pathlib.Path("evidence/acquisition.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print(json.dumps(manifest,ensure_ascii=False))
+          if any(x["status"]!="hash_verified_rendered_not_read" for x in manifest):
+              raise SystemExit(1)
+          PY
+      - name: Preserve acquisition evidence and verified renders
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ke02-b04w-ncl-pages
+          path: evidence/
+          retention-days: 14
+          if-no-files-found: warn
