@@ -1,0 +1,76 @@
+[
+  {
+    "witness_id": "NCL-06248-0009",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+    "expected_source_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+    "source_manifest_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "rights": "public_domain_commons",
+    "target_physical_pages": [
+      94,
+      107
+    ],
+    "pages": [
+      {
+        "physical_pdf_page": 94,
+        "file": "NCL-06248-0009-p0094.png",
+        "sha256": "2eafa71b306fc6dc820bf9f4f113404962d96e39877b6ac4860478eefad4c876",
+        "bytes": 3440195,
+        "reading_status": "not_reviewed"
+      },
+      {
+        "physical_pdf_page": 107,
+        "file": "NCL-06248-0009-p0107.png",
+        "sha256": "a187414f645fdd030c616c014a61c93aab9cfcee3aa1e340fa5c86d61a391e58",
+        "bytes": 3527754,
+        "reading_status": "not_reviewed"
+      }
+    ],
+    "status": "hash_verified_rendered_not_read",
+    "actual_source_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+    "physical_page_count": 116
+  },
+  {
+    "witness_id": "NCL-06248-0014",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+    "expected_source_sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+    "source_manifest_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "rights": "public_domain_commons",
+    "target_physical_pages": [
+      30
+    ],
+    "pages": [
+      {
+        "physical_pdf_page": 30,
+        "file": "NCL-06248-0014-p0030.png",
+        "sha256": "44bc8639386f23bddad3559cc9b37dfc23813e9ff3259f63edcc0d440cf45a87",
+        "bytes": 4203036,
+        "reading_status": "not_reviewed"
+      }
+    ],
+    "status": "hash_verified_rendered_not_read",
+    "actual_source_sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+    "physical_page_count": 48
+  },
+  {
+    "witness_id": "NCL-06248-0008",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+    "expected_source_sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+    "source_manifest_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "rights": "public_domain_commons",
+    "target_physical_pages": [
+      52
+    ],
+    "pages": [
+      {
+        "physical_pdf_page": 52,
+        "file": "NCL-06248-0008-p0052.png",
+        "sha256": "9aa00fdf33918544c958f57d533aa309c59e961ee256aad5cfbe458b253a4ff0",
+        "bytes": 3882525,
+        "reading_status": "not_reviewed"
+      }
+    ],
+    "status": "hash_verified_rendered_not_read",
+    "actual_source_sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+    "physical_page_count": 106
+  }
+]
