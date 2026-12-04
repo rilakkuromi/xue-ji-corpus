@@ -21,7 +21,7 @@
   "scan_verified": 0,
   "expert_verified": 0,
   "validation": "JS exact span and coverage checks passed both pre-commit and remote read-back, original source blob identical; full existing Python suite not executed; core unchanged",
-  "next": "卷20剩余48案（含3局部）及卷21瘧疾6案书影；瘧疾跨书筛查；卷21第422行咳𠻳；MYZ-001疑补叶同刊他本、MYZ-002段序源流及故宫乔山堂本。既有NCL/NAJ异文记录仍需独立逐图核读。",
+  "next": "补卷20、卷21 S3/S4整案图读；天一阁图读与早刊对照；逐对复核机器重出线索；从622行痰飲继续。",
   "cross_book_screen": {
     "core_cases": 1532,
     "candidates": 52,
@@ -31,7 +31,7 @@
     "core_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
     "status": "machine_screen_complete; selected leads model text compared; no confirmed merges"
   },
-  "latest_batch": "shanghai-1551-independent-witness-review",
+  "latest_batch": "v02-s04-and-cross-book-screen-tianyige-intake",
   "reviewed_commit": "714861620bba8928fa3d1698023c2b3091250812",
   "independent_audit": {
     "file": "v01_independent_audit.json",
@@ -41,7 +41,7 @@
     "scan_verified": 0,
     "expert_verified": 0
   },
-  "previous_head": "339e6f0b3a6621442dd5ef016dff740962131027",
+  "previous_head": "6be5c845cccf1e8ad148b3614153ef0ad44dfaaf",
   "v02": {
     "section": "泄㵼",
     "section_index": 1,
@@ -79,8 +79,8 @@
     "next_source_line": 290,
     "validation": "Independent remote read-back: 133 rows, 9 candidates and 44 layer spans, 2655 codepoints; errors 0. Python pending."
   },
-  "cumulative_candidates": 72,
-  "v02_sections_completed": 3,
+  "cumulative_candidates": 86,
+  "v02_sections_completed": 4,
   "v02_cross_book_screen": {
     "file": "v02_cross_book_screen_s01_s02.json",
     "candidates": 14,
@@ -95,8 +95,8 @@
     "scan_image_commit": "6beda59cf3342a7eab2c2924c29c5d9e417ac00f",
     "full": 18,
     "partial": 3,
-    "pending": 51,
-    "total": 72,
+    "pending": 65,
+    "total": 86,
     "expert_verified": 0,
     "overlay": "scan_review_status.jsonl",
     "evidence": "scan_collation_batch01.jsonl",
@@ -151,5 +151,40 @@
     "core_on_validation_run": 47073473751,
     "core_on_validation_conclusion": "success",
     "scope": "72 candidates and previous CADAL/NCL/NAJ actual image bytes; Shanghai PNGs independently verified separately in this batch; no claim of expert review"
+  },
+  "v02_s04": {
+    "section": "咳𠻳",
+    "section_index": 4,
+    "source_lines_covered": [
+      422,
+      621
+    ],
+    "physical_text_rows": 178,
+    "codepoints": 3476,
+    "layer_segments": 50,
+    "candidates": 14,
+    "scan_verified": 0,
+    "expert_verified": 0,
+    "next_source_line": 622,
+    "validation": "JS exact spans, coverage, unique overlay IDs passed; Python pending"
+  },
+  "v02_s03_s04_cross_book_screen": {
+    "file": "v02_cross_book_screen_s03_s04.json",
+    "candidates": 20,
+    "core": 1532,
+    "pairs": 30640,
+    "priority": 16,
+    "status": "machine_screen_only"
+  },
+  "tianyige_intake": {
+    "scan_commit": "4575af012c912d09fb3dcea12d44f64e5814d0c6",
+    "issues": 4,
+    "independent_image_review": false,
+    "file": "tianyige_witness_intake.jsonl"
+  },
+  "latest_confirmed_core_ci": {
+    "research_sha": "6be5c845cccf1e8ad148b3614153ef0ad44dfaaf",
+    "run": 47291662053,
+    "conclusion": "success"
   }
 }

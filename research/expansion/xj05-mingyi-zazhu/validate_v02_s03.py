@@ -41,7 +41,7 @@ for l in layers:
         seen.add(l['candidate_id'])
     end=l['end']
 assert end==len(text) and seen==set(byid)
-overlay=load('scan_review_status.jsonl')
+overlay=[x for x in load('scan_review_status.jsonl') if x['candidate_id'] in ids]
 assert len(overlay)==len(ids)==72 and {x['candidate_id'] for x in overlay}==ids
 assert Counter(x['status'] for x in overlay)=={'full_case_model_visual_review':18,'partial_case_model_visual_review':3,'pending_model_visual_review':51}
 issues=load('parallel_witness_issue_overlay.jsonl')
