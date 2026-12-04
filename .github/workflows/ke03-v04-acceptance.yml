@@ -1,0 +1,21 @@
+name: KE03 v04 unified research acceptance
+on:
+  push:
+    branches: [research/ke03-acceptance-v04]
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c14c73a8e5cbfd72dc0a96296258b030738dd8a7
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Independently validate pinned unified research view
+        run: |
+          python -m pip install 'jsonschema==4.23.0'
+          python knowledge_engineering/ke03_materia_medica/unified/loader.py
