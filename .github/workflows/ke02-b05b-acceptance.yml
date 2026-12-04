@@ -1,0 +1,25 @@
+name: KE02 B05b acceptance
+on:
+  push:
+    branches: ['research/ke02-b05b-acceptance']
+permissions:
+  contents: read
+jobs:
+  ke02:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install validator dependencies
+        run: python -m pip install 'jsonschema==4.26.0' pyyaml
+      - name: Verify legacy inventory
+        run: python knowledge_engineering/ke02_formula_knowledge/validate.py
+      - name: Verify B05a case evidence
+        run: python knowledge_engineering/ke02_formula_knowledge/round5a/validate.py
+      - name: Verify B05b case evidence and separation
+        run: python knowledge_engineering/ke02_formula_knowledge/round5b/validate.py
