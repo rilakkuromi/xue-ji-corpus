@@ -1,0 +1,173 @@
+{
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "source_branch": "research/ke01-symptom-semantics",
+  "source_ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+  "hash_method": "SHA-256 of connector base64 decoded bytes; abc self-test passed",
+  "files": [
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/inventory_case_quotes_v0_2.jsonl",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "63073995d41678b06dfcdd4441afa24eff430677",
+      "bytes": 796528,
+      "sha256": "ecac5101417691747185a8643b69c016168a56799024cb9f02d3517ef904375e",
+      "json_valid": true,
+      "records_including_header": 1533,
+      "structure": "array"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/missing_field_literal_candidates_v0_3.jsonl",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "93ae800c29ff683ac5f6d8365ae8fc81f6d5dace",
+      "bytes": 331776,
+      "sha256": "b0fd73544002dcf71a69dd4713cf2dde7e6352a43fbb624105295190c2affa17",
+      "json_valid": true,
+      "records_including_header": 245,
+      "structure": "array"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/nohit_review_batch01_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+      "bytes": 48598,
+      "sha256": "b1d40a9bdd7c2429ae278e48f2206183502f7d7e3a63368b48adca119473f753",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "batch",
+        "baseline",
+        "source_blob",
+        "candidate_blob",
+        "source_revision",
+        "method",
+        "summary",
+        "rows"
+      ]
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/nohit_review_batch02_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+      "bytes": 54683,
+      "sha256": "c17838ca2bf696971767e58e488754ac597e1086224521851b56e2640527a103",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "batch",
+        "baseline",
+        "source_blob",
+        "candidate_blob",
+        "source_revision",
+        "method",
+        "summary",
+        "rows"
+      ]
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/nohit_review_batch03_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "43180748c7302f0ba27d543b91871f57959f3544",
+      "bytes": 74178,
+      "sha256": "a73b6daf4fe9fd9e085b440a04ef86f8c0d8dbecd5335ff551a848fb7af247db",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "batch",
+        "baseline",
+        "source_blob",
+        "candidate_blob",
+        "source_revision",
+        "method",
+        "summary",
+        "rows"
+      ]
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/normalization_proposals_batch01_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "39a88a22743fdd74d4b028b2d1d3592c784065e2",
+      "bytes": 47292,
+      "sha256": "97ca0085218033530bb8b04ad513ba2642934bc305cd4785fc5207dffe100112",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "batch",
+        "baseline",
+        "source_blob",
+        "consolidated_blob",
+        "input_files",
+        "relation_direction",
+        "method",
+        "summary",
+        "rows"
+      ]
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/normalization_proposals_batch02_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "802886278589ed6fcd0f0e28d4ac7bd87933359f",
+      "bytes": 21858,
+      "sha256": "1803edb394d5b089e4c919ffc8c5688f156dc1532585c92937f7c4e2a245b346",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "batch",
+        "baseline",
+        "source_blob",
+        "consolidated_blob",
+        "input_files",
+        "relation_direction",
+        "method",
+        "summary",
+        "rows"
+      ]
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/pilot_batch_02_v0_2.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "e6d38de86988ac33c2c08b7cbeb034148e7b7a1b",
+      "bytes": 103019,
+      "sha256": "44f55b4fa8ddd43c0314c10492e955f5ab160280e84f633ee775063292120033",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "baseline",
+        "source_blob",
+        "description",
+        "cases",
+        "mappings",
+        "unresolved",
+        "resolved_exceptions"
+      ]
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/pilot_v0_1.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "044360fe684f92c4bf83cba379e51f41bf07f787",
+      "bytes": 201345,
+      "sha256": "c1903346cabd492cc8db087570174097743208de4db8cd0d7257f97c50463481",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "upstream_commit",
+        "concepts",
+        "ancient_terms",
+        "modern_variants",
+        "mappings",
+        "negative_rules",
+        "cases",
+        "context_contract",
+        "tests",
+        "results"
+      ]
+    }
+  ]
+}
