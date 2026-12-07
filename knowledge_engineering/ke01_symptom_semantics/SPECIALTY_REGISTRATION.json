@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "KE-01",
+  "name": "古今症状语义映射",
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/ke01-handoff-v2",
+  "payload_commit": "9caba9761e9c8d9ad1c086fc86b535a42ce709b6",
+  "entry": {
+    "path": "knowledge_engineering/ke01_symptom_semantics/HANDOFF.md",
+    "ref": "9caba9761e9c8d9ad1c086fc86b535a42ce709b6"
+  },
+  "asset_manifests": [
+    "knowledge_engineering/ke01_symptom_semantics/asset_manifest_v2.json",
+    "knowledge_engineering/ke01_symptom_semantics/dependency_manifest_v2.json"
+  ],
+  "task_state": "knowledge_engineering/ke01_symptom_semantics/task_state_v2.json",
+  "migration_log": "knowledge_engineering/ke01_symptom_semantics/migration_log_v2.json",
+  "historical_validation": "knowledge_engineering/ke01_symptom_semantics/handoff_verification_v2.json",
+  "restore_script": "knowledge_engineering/ke01_symptom_semantics/verify_repository_only_restore.py",
+  "expected_acceptance": {
+    "branch": "research/ke01-handoff-acceptance-v2",
+    "status": "pending actual CI result",
+    "result_file": "repository_only_acceptance_v2.json"
+  },
+  "status": "saved_research_pending_review",
+  "handoff_standard": "repository_only; no original account, chat, workstation or external search for previously acquired assets; unfinished research not a handoff blocker",
+  "known_dependency_counts": {
+    "direct_assets": 36,
+    "pinned_text": 78,
+    "shared_images_and_crop": 32,
+    "covered_mapping_cases": 29
+  },
+  "archive_ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+  "prior_research_ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+  "source_baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "historical_pr": "https://github.com/caic99/xue-ji-corpus/pull/7",
+  "registration_target": "project-level PROJECT_HANDOFF.md and registry; KE coordination registry on research/ke-control-handoff-v2; update by total control (no shared-main modifications)",
+  "research_status": "frozen for transfer; 109 model mapping records / 104 concept IDs, zero admission",
+  "handoff_rule": "read entry and manifests at payload_commit; use final acceptance record when available; verify actual access under receiving identity; no separate per-specialty user prompt"
+}
