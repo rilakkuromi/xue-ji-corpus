@@ -1,0 +1,298 @@
+{
+  "schema": "xj04-asset-register-v2",
+  "date": "2026-12-07",
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "scope": "research/expansion/xj04-furen-liangfang/",
+  "pre_handoff_ref": "a4c3f83de6063fe7316b90e343504cf0a34945cc",
+  "asset_count_required": 4,
+  "asset_count_readback_verified": 4,
+  "assets": [
+    {
+      "asset_id": "XJ04-CADAL-ARCHIVE",
+      "filename": "xj04-cadal-originals.zip",
+      "bytes": 16162447,
+      "sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60",
+      "storage": "private_library",
+      "path": "/中医大模型/原始影像资产库_研究用途/xj04-cadal-originals.zip",
+      "library_file_id": "libfile_7c97b1e1b16c8191ae4a80a6948e9fc3",
+      "status": "archived_readback_verified",
+      "rights": "research only; Commons PD Old/PDM labels not blanket authorization; underlying provider/public redistribution not cleared",
+      "access": "owner-authorized Library export or transfer of identical bytes to approved shared research storage",
+      "members": [
+        {
+          "id": "06040570",
+          "filename": "CADAL06040570.djvu",
+          "volumes": [
+            26
+          ],
+          "bytes": 2821023,
+          "sha1": "7cf7e34e97a5fc6509fcdae968264004b7503375",
+          "sha256": "1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+          "source_sha1_match": true,
+          "readback_bytes_identical": true,
+          "structural_page_form_count": 108,
+          "catalogue_count_match": true,
+          "decoded_page_count": 108,
+          "full_case_review": false,
+          "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/CADAL06040570_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%85%AD.djvu",
+          "source_page": "https://commons.wikimedia.org/wiki/File:CADAL06040570_薛氏醫案·卷二十六.djvu",
+          "source": "CADAL via Wikimedia Commons"
+        },
+        {
+          "id": "06040571",
+          "filename": "CADAL06040571.djvu",
+          "volumes": [
+            27
+          ],
+          "bytes": 3940469,
+          "sha1": "5773c9cb554c94d75981353c8479d8f3bd643d1a",
+          "sha256": "15f7558f1e54adcf2f8df4484c6d93458d393036b26c4ea3e4672049d0fdf38f",
+          "source_sha1_match": true,
+          "readback_bytes_identical": true,
+          "structural_page_form_count": 140,
+          "catalogue_count_match": true,
+          "decoded_page_count": 140,
+          "full_case_review": false,
+          "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/CADAL06040571_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%8C%E5%8D%81%E4%B8%83.djvu",
+          "source_page": "https://commons.wikimedia.org/wiki/File:CADAL06040571_薛氏醫案·卷二十七.djvu",
+          "source": "CADAL via Wikimedia Commons"
+        },
+        {
+          "id": "06040572",
+          "filename": "CADAL06040572.djvu",
+          "volumes": [
+            28,
+            29
+          ],
+          "bytes": 3992031,
+          "sha1": "e91a613743ea7e0424ac49b1dd94cd1dd0e1b750",
+          "sha256": "f60a6423424d66466c9feeb0523c6cef089790779db5d5fc2945547343142185",
+          "source_sha1_match": true,
+          "readback_bytes_identical": true,
+          "structural_page_form_count": 141,
+          "catalogue_count_match": true,
+          "decoded_page_count": 141,
+          "full_case_review": false,
+          "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/CADAL06040572_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%85%AB~%E5%8D%B7%E4%BA%8C%E5%8D%81%E4%B9%9D.djvu",
+          "source_page": "https://commons.wikimedia.org/wiki/File:CADAL06040572_薛氏醫案·卷二十八~卷二十九.djvu",
+          "source": "CADAL via Wikimedia Commons"
+        },
+        {
+          "id": "06040573",
+          "filename": "CADAL06040573.djvu",
+          "volumes": [
+            30,
+            31
+          ],
+          "bytes": 5408454,
+          "sha1": "b57d7c77479a08663ba15953d53665b49ff77cdf",
+          "sha256": "d681775c0314b523a46cd0737262d2d3d78da18abd820b2d7601afd14fc1972d",
+          "source_sha1_match": true,
+          "readback_bytes_identical": true,
+          "structural_page_form_count": 215,
+          "catalogue_count_match": true,
+          "decoded_page_count": 215,
+          "full_case_review": false,
+          "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/CADAL06040573_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%B8%89%E5%8D%81~%E5%8D%B7%E4%B8%89%E5%8D%81%E4%B8%80.djvu",
+          "source_page": "https://commons.wikimedia.org/wiki/File:CADAL06040573_薛氏醫案·卷三十~卷三十一.djvu",
+          "source": "CADAL via Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "asset_id": "XJ04-NCL-ANNOTATED",
+      "filename": "NCL-06248-0001.pdf",
+      "bytes": 172033050,
+      "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+      "sha1": "06b173a88abfab069e4bcd622d3ef29b5a2dded7",
+      "pages": 784,
+      "storage": "private_library",
+      "path": "/中医大模型/原始影像资产库_研究用途/NCL-06248-0001.pdf",
+      "library_file_id": "libfile_f20888949ee8819185aa8961cffb3219",
+      "status": "archived_readback_verified",
+      "source": "臺灣國家圖書館，304.34 06248-0001，日本承應三年1654，24卷校注本",
+      "catalog": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=850c9de99d334e26acd98796b262d26ffDcyNDY10.ve6CfT1HKEIzlYoNqS7C09dzx5bRyS53mVpAxsDft0k_&page=",
+      "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/NCL-06248-0001_%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%99.pdf",
+      "rights": "provider terms/public redistribution not cleared; private research only",
+      "access": "owner-authorized export",
+      "note": "Independent witness, not WYG page mapping; only p1,p3 title/content anchors reviewed"
+    },
+    {
+      "asset_id": "XJ04-DECODER",
+      "filename": "xj04-debian-trixie-decoder.zip",
+      "bytes": 966447,
+      "sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409",
+      "storage": "private_library",
+      "path": "/中医大模型/工具环境/xj04-debian-trixie-decoder.zip",
+      "library_file_id": "libfile_2e63f4d500288191979481ca18e54e9c",
+      "status": "archived_readback_verified",
+      "source": "Debian trixie official APT packages, DjVuLibre 3.5.28-2.2 amd64; validation commit 2e809a484f1c15c96eb845d817a7f07d8931bf9f, workflow 47291395500, artifact 15819483694",
+      "rights": "software package licenses apply; preserve Debian notices, no public binary upload this round",
+      "note": "SHA256SUMS 3/3 verified; extracted binaries actually report all 604 pages; Linux amd64 compatible environment only"
+    },
+    {
+      "asset_id": "XJ04-VISUAL-EVIDENCE-20261207",
+      "filename": "xj04-visual-evidence-20261207.zip",
+      "bytes": 47860790,
+      "sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08",
+      "storage": "private_library",
+      "path": "/中医大模型/原始影像资产库_研究用途/xj04-visual-evidence-20261207.zip",
+      "library_file_id": "libfile_4491bf089ba08191b1ef939bd1253302",
+      "status": "archived_readback_verified",
+      "rights": "same restrictions as underlying images; private research use only",
+      "access": "owner-authorized export; archive contains actual previous review PNG bytes, not regenerated",
+      "cadal_pages": 100,
+      "queue_target_pages": 92,
+      "context_pages": 8,
+      "ncl_pages": 2,
+      "auxiliary_images": 6,
+      "archive_members": 109,
+      "manifest_sha256": "23329670a3353506453546b1bd08b73003d4a7fbcfbe01a4e6f9d08dfc507102",
+      "canonical_cadal_page_index_sha256": "3605cfc4f1eb88a2d866b5230c6f52f70147797c5df8c089e951ae6e4b51f8b4",
+      "validation": "Python CRC + member hash 108/108 on actual Library readback; all 100 CADAL page hashes independently match nine pinned remote receipts by SHA256 of sorted path<TAB>sha256<LF> records; all 108 images decoded with Pillow; NCL p1,p3 match original receipt."
+    },
+    {
+      "asset_id": "XJ04-ORIGINAL-USER-UPLOAD",
+      "filename": "归档 2.zip",
+      "bytes": 178216962,
+      "sha256": "3a21f5db61a1632588a0540b107e82f3969affe9c3ad380b61d19cb1f12b1c5d",
+      "status": "content_redundant_original_conversation_upload",
+      "storage": "historical upload; independently verified locally; identical payload normalized into XJ04-CADAL-ARCHIVE and XJ04-NCL-ANNOTATED",
+      "note": "ZIP CRC pass, five actual member SHA256 all identical to retained payloads; filenames encoding normalized, no content changes. Original ZIP wrapper not required for scientific recovery; no new redundant copy necessary."
+    }
+  ],
+  "electronic_sources": [
+    {
+      "volume": 26,
+      "path": "sources/KR3e0070_026.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob_sha": "2aa7176a1ea4964877c52381000ee63ec86025b5",
+      "sha256": "8ac4e28a8105b9e366b794675e52500032a2a90c01b993328bd81f66f18b3a6c",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_026.txt",
+      "rights": "CC BY-SA 4.0 per organization profile; no independent single-book license field verified; retain attribution, upstream NOTICE, share-alike",
+      "status": "saved_research_branch_pending_review",
+      "ref": "a4c3f83de6063fe7316b90e343504cf0a34945cc"
+    },
+    {
+      "volume": 27,
+      "path": "sources/KR3e0070_027.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob_sha": "760f22801113a73a7c957f9e527f5f3bdd6b7994",
+      "sha256": "ff15a51afc510a1dacc1c7c417d5ed6c823c30729ea08563f1f0fdf1f7849879",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_027.txt",
+      "rights": "CC BY-SA 4.0 per organization profile; no independent single-book license field verified; retain attribution, upstream NOTICE, share-alike",
+      "status": "saved_research_branch_pending_review",
+      "ref": "a4c3f83de6063fe7316b90e343504cf0a34945cc"
+    },
+    {
+      "volume": 28,
+      "path": "sources/KR3e0070_028.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob_sha": "94920afcb7314fe0586d4b1510738bb64f226266",
+      "sha256": "2e1ab6037e1479e5e6849d4e14f87960c6845bdb3607f6bdc6c1939ac120daa5",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_028.txt",
+      "rights": "CC BY-SA 4.0 per organization profile; no independent single-book license field verified; retain attribution, upstream NOTICE, share-alike",
+      "status": "saved_research_branch_pending_review",
+      "ref": "a4c3f83de6063fe7316b90e343504cf0a34945cc"
+    },
+    {
+      "volume": 29,
+      "path": "sources/KR3e0070_029.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob_sha": "23440bb348183b289df5d362ea52d3c521754a7c",
+      "sha256": "920e42d0691ae1e82992cc26835a60ed395e222e503ab87b7e2487a3c0a04cbe",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_029.txt",
+      "rights": "CC BY-SA 4.0 per organization profile; no independent single-book license field verified; retain attribution, upstream NOTICE, share-alike",
+      "status": "saved_research_branch_pending_review",
+      "ref": "a4c3f83de6063fe7316b90e343504cf0a34945cc"
+    },
+    {
+      "volume": 30,
+      "path": "sources/KR3e0070_030.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob_sha": "8e2e957bbc32d73e19d8ec98618703b07843e37f",
+      "sha256": "f1438041c568d48162e075f900eaea31da3108b78c5fb88f91296073578e91c5",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_030.txt",
+      "rights": "CC BY-SA 4.0 per organization profile; no independent single-book license field verified; retain attribution, upstream NOTICE, share-alike",
+      "status": "saved_research_branch_pending_review",
+      "ref": "a4c3f83de6063fe7316b90e343504cf0a34945cc"
+    }
+  ],
+  "other_witnesses": [
+    {
+      "id": "WUL-e1503",
+      "title": "婦人良方",
+      "holding": "早稻田大学",
+      "shelfmark": "bunko31 e1503",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/WUL-bunko31_e1503_%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9.pdf",
+      "leaf_or_page": "PDF physical page 2 indexed as 卷二十四首",
+      "status": "link_or_catalog_only_or_partial_visual; see original source_register.json; full files not verified retained",
+      "rights": "not independently cleared; link only",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "NWU-1653",
+      "title": "太醫院校註婦人良方大全",
+      "holding": "奈良女子大学",
+      "edition": "承應二年1653 風月庄左衛門板",
+      "volumes": 24,
+      "books": 8,
+      "url": "https://www.nara-wu.ac.jp/aic/gdb/nwugdb/josei/edo-j/html/j012/",
+      "status": "link_or_catalog_only_or_partial_visual; see original source_register.json; full files not verified retained",
+      "rights": "site copyright; link only",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "UTOKYO-1653",
+      "title": "太醫院校註婦人良方大全",
+      "holding": "東京大学総合図書館",
+      "shelfmark": "V11:1818; 卷24 item 0005810080",
+      "edition": "1653 風月庄左衛門, based on 萬暦余彰徳刊本 per catalog",
+      "url": "https://ci.nii.ac.jp/ncid/BB19115188",
+      "volumes": 24,
+      "status": "link_or_catalog_only_or_partial_visual; see original source_register.json; full files not verified retained",
+      "rights": "not cleared",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "NCL-06165",
+      "title": "太醫院校註婦人良方大全",
+      "holding": "國家圖書館（臺灣）",
+      "shelfmark": "304.4 06165",
+      "edition": "明金陵書林富春堂刊本",
+      "volumes": 24,
+      "books": 12,
+      "url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=bbe52680451b451c8ea85e39b9e94810fDkwODA2Mg2.KTC5zjehEBHqrcODHqHR6OByydgBafE__GjY_iSZ740_&page=109",
+      "status": "link_or_catalog_only_or_partial_visual; see original source_register.json; full files not verified retained",
+      "rights": "not cleared",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "YUAN-QINYOU",
+      "title": "新編婦人大全良方",
+      "holding": "中央研究院目录；元勤有書堂刻本影印",
+      "url": "https://ascdc.digitalarchives.tw/collection_8448270.html",
+      "status": "link_or_catalog_only_or_partial_visual; see original source_register.json; full files not verified retained",
+      "rights": "not cleared",
+      "access_date": "2026-12-02"
+    },
+    {
+      "id": "SHIDIAN-NA06104",
+      "title": "薛氏医按・婦人良方卷首",
+      "url": "https://www.shidianguji.com/book/NA06104/chapter/1m7npwmqpuwbu",
+      "status": "link_or_catalog_only_or_partial_visual; see original source_register.json; full files not verified retained",
+      "rights": "link only",
+      "access_date": "2026-12-02"
+    }
+  ],
+  "repo_inventory": "handoff/remote_inventory_20261207.json (pending isolated audit result, if not present use pinned tree and comparison)",
+  "derived_records": "qa01/decoder_and_visual_review_20261204.json and visual_review_batch02–09; page-level SHA256 in individual receipts",
+  "access_warning": "Private Library path is an index, not a cross-account grant. New agent must obtain owner-authorized export or approved shared private storage; do not put credentials or private signed URLs in GitHub. No new agent access was tested.",
+  "supersedes_status_only": [
+    "qa01/source_register.json",
+    "qa01/scan_byte_validation.json",
+    "qa01/scan_acquisition_receipt_20261204.json",
+    "qa01/QA01_STATUS.md"
+  ],
+  "unverified_local": "Cannot inspect user's Mac, downloads or other agents' private environments. Current container actual archive and evidence bytes verified. Other external witnesses are research dependencies, not proven lost files."
+}
