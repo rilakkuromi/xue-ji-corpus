@@ -1,0 +1,114 @@
+{
+  "as_of": "2026-12-07",
+  "source": "caic99/xue-ji-corpus",
+  "destination": "rilakkuromi/xue-ji-corpus",
+  "source_main": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "destination_main": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+  "branch_count_observed": {
+    "source": 1,
+    "destination_before_new_branch": 57,
+    "xj_before_new_branch": 13
+  },
+  "decision": "使用已存在于主控的历史调查SHA建立独立协调交接分支；不改main，不同步、不合并、不创建PR（main基线待总控核验）",
+  "history_prs": [
+    {
+      "n": 1,
+      "state": "merged",
+      "url": "https://github.com/caic99/xue-ji-corpus/pull/1"
+    },
+    {
+      "n": 2,
+      "state": "merged",
+      "url": "https://github.com/caic99/xue-ji-corpus/pull/2"
+    },
+    {
+      "n": 3,
+      "state": "merged",
+      "url": "https://github.com/caic99/xue-ji-corpus/pull/3"
+    },
+    {
+      "n": 4,
+      "state": "merged",
+      "url": "https://github.com/caic99/xue-ji-corpus/pull/4"
+    },
+    {
+      "n": 5,
+      "state": "merged",
+      "url": "https://github.com/caic99/xue-ji-corpus/pull/5"
+    },
+    {
+      "n": 6,
+      "state": "merged",
+      "url": "https://github.com/caic99/xue-ji-corpus/pull/6"
+    },
+    {
+      "n": 7,
+      "state": "open_draft",
+      "destination_branch": "research/ke01-symptom-semantics",
+      "head_sha": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "head_matches_observed_destination": true,
+      "action": "保留历史PR，所属专项负责承接，勿重复迁移",
+      "url": "https://github.com/caic99/xue-ji-corpus/pull/7"
+    },
+    {
+      "n": 8,
+      "state": "open_draft",
+      "destination_branch": "research/ke02-formula-knowledge",
+      "head_sha": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "head_matches_observed_destination": true,
+      "action": "保留历史PR，所属专项负责承接，勿重复迁移",
+      "url": "https://github.com/caic99/xue-ji-corpus/pull/8"
+    },
+    {
+      "n": 9,
+      "state": "open_draft",
+      "destination_branch": "research/ke03-materia-medica",
+      "head_sha": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "head_matches_observed_destination": true,
+      "action": "保留历史PR，所属专项负责承接，勿重复迁移",
+      "url": "https://github.com/caic99/xue-ji-corpus/pull/9"
+    },
+    {
+      "n": 10,
+      "state": "open_draft",
+      "destination_branch": "research/xj07-surgery-expansion",
+      "head_sha": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "head_matches_observed_destination": true,
+      "action": "保留历史PR，所属专项负责承接，勿重复迁移",
+      "url": "https://github.com/caic99/xue-ji-corpus/pull/10"
+    },
+    {
+      "n": 11,
+      "state": "open_draft",
+      "destination_branch": "research/xj07-aux-source-infrastructure",
+      "head_sha": "ca21e9c2b73003b60fb5ec86285ccb994c26b62a",
+      "head_matches_observed_destination": true,
+      "action": "保留历史PR，所属专项负责承接，勿重复迁移",
+      "url": "https://github.com/caic99/xue-ji-corpus/pull/11"
+    }
+  ],
+  "destination_pr_count": 0,
+  "migration_items": [
+    {
+      "asset": "原调查与分工仅在对话中的研究结论",
+      "action": "重建为RESEARCH_BASELINE.md、AGENT_PROTOCOL.md及台账",
+      "destination_branch": "research/xj-coordination-handoff-v2"
+    },
+    {
+      "asset": "历史基线及原八书数据",
+      "action": "同一SHA已在主控，索引不重复迁移"
+    },
+    {
+      "asset": "各XJ分支",
+      "action": "固定SHA文件树索引；各专项自行迁移与校验"
+    },
+    {
+      "asset": "本地未推送及临时材料",
+      "status": "无法核实",
+      "action": "人工或本地Work清点"
+    }
+  ],
+  "main_change": false,
+  "pr_created": false,
+  "verification": "待回读本次新文件及检查CI；未执行全库Python。"
+}
