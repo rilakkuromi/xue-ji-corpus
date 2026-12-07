@@ -1,0 +1,50 @@
+name: XJ06 exact historical rendered witness archive
+on:
+  push:
+    branches: ['research/xj06-github-render-archive']
+    paths: ['.github/workflows/xj06-render-release.yml']
+permissions:
+  contents: write
+concurrency:
+  group: xj06-render-release-v1
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reassemble exact historic ZIP and verify all members
+        run: |
+          python research/expansion/xj06-ophthalmology-diagnostics/archive/rendered-witnesses-v1/restore_rendered_witnesses.py --out /tmp/xj06-render/rendered_witnesses.zip
+          cp research/expansion/xj06-ophthalmology-diagnostics/historical_render_manifest.json /tmp/xj06-render/historical_render_manifest.json
+          cd /tmp/xj06-render
+          sha256sum rendered_witnesses.zip historical_render_manifest.json > SHA256SUMS
+          sha256sum -c SHA256SUMS
+      - name: Draft release, download exact bytes, verify and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GH_REPO" = 'rilakkuromi/xue-ji-corpus'
+          tag=xj06-rendered-witnesses-v1
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo 'Existing release; refusing to overwrite'
+            exit 1
+          fi
+          gh release create "$tag" /tmp/xj06-render/rendered_witnesses.zip /tmp/xj06-render/historical_render_manifest.json /tmp/xj06-render/SHA256SUMS --target "$GITHUB_SHA" --title 'XJ-06 historical rendered witnesses v1' --notes 'Exact original 39-image research ZIP, restored byte-for-byte from 26 Git blobs, with complete member checksums. Derived from the credited public-domain Commons witnesses in xj06-witnesses-v1; original scan watermarks preserved. No new research or re-rendering.' --draft
+          mkdir -p /tmp/xj06-render-readback
+          gh release download "$tag" --dir /tmp/xj06-render-readback --pattern rendered_witnesses.zip --pattern historical_render_manifest.json --pattern SHA256SUMS
+          cmp /tmp/xj06-render/rendered_witnesses.zip /tmp/xj06-render-readback/rendered_witnesses.zip
+          cmp /tmp/xj06-render/historical_render_manifest.json /tmp/xj06-render-readback/historical_render_manifest.json
+          cmp /tmp/xj06-render/SHA256SUMS /tmp/xj06-render-readback/SHA256SUMS
+          python research/expansion/xj06-ophthalmology-diagnostics/archive/rendered-witnesses-v1/restore_rendered_witnesses.py --out /tmp/xj06-render-readback/rendered_witnesses.zip --verify-existing
+          gh release edit "$tag" --draft=false
+          gh release view "$tag" --json url,isDraft,assets

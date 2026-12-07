@@ -1,0 +1,166 @@
+{
+  "archive": "rendered_witnesses.zip",
+  "bytes": 27039585,
+  "sha256": "fd267307c36e3887de31a1856cee0e213d3467ff6a29ffdc585372c10859cced",
+  "source_manifest": "../../historical_render_manifest.json",
+  "member_count": 39,
+  "chunks": [
+    {
+      "name": "part-000.bin",
+      "bytes": 1048576,
+      "sha256": "508cb6285f57ebd8b31acf091556884c7612c16e220057aaf403421180d746df",
+      "git_blob_sha": "a5aa424b7edd332ea4849cd14affa8fb913235f2"
+    },
+    {
+      "name": "part-001.bin",
+      "bytes": 1048576,
+      "sha256": "32ba43fb2eced9e2fc1338ee0e97b98c5ebb9f7a8505172f38df5af7756402d4",
+      "git_blob_sha": "568b353ade959cf229a30122dba817f653007a6a"
+    },
+    {
+      "name": "part-002.bin",
+      "bytes": 1048576,
+      "sha256": "d65b51852dc3c10d3efc82bf2857257daab9b5bfc5eaab15d9c00042267e8f47",
+      "git_blob_sha": "58af0f2716f01452817f68bce0723f8896d5c9f1"
+    },
+    {
+      "name": "part-003.bin",
+      "bytes": 1048576,
+      "sha256": "6681746b6ae31f8aec22e3be9909f36385f7e42874d2a80b195a6fe4eadd55bb",
+      "git_blob_sha": "464ed9033238095a9c18e4285d3add98940cc339"
+    },
+    {
+      "name": "part-004.bin",
+      "bytes": 1048576,
+      "sha256": "80f4372ae7f591e8b6d95231a710b1490b75c07b0ea95ff7437417a8c6ab920c",
+      "git_blob_sha": "560c7f83e973c2a66beb3846e9306a5b784bd8ba"
+    },
+    {
+      "name": "part-005.bin",
+      "bytes": 1048576,
+      "sha256": "a871605f33ab5d0cafe2ede5daea6bba7aee4dedbcb93a88d059c531e3e71c70",
+      "git_blob_sha": "de7be09470da56f4dd6ef5e66b4ca676ca55913c"
+    },
+    {
+      "name": "part-006.bin",
+      "bytes": 1048576,
+      "sha256": "27cb38e633da3a711e270e0604d8bdf1bb3c64260441e4505745aadf7fe92dd9",
+      "git_blob_sha": "cf722b165e697b120b334a1fc8ec1aaf4c7d60a6"
+    },
+    {
+      "name": "part-007.bin",
+      "bytes": 1048576,
+      "sha256": "12cc6e655d08d4194bc2fd5a37cef1fe2590e8a3d2500288535d6e11116a33a2",
+      "git_blob_sha": "f0947ea13337b545bc5a8021ab38299eb3d66244"
+    },
+    {
+      "name": "part-008.bin",
+      "bytes": 1048576,
+      "sha256": "41b74920865267183f6640a3765f8a3a22a6719e44e93ced663f6e638d5ade73",
+      "git_blob_sha": "87b2725ad9fa30ad889d4a6e4bb98d1f8296ceaa"
+    },
+    {
+      "name": "part-009.bin",
+      "bytes": 1048576,
+      "sha256": "67016011053d32347357babce83cee4a65d46144476a7d3ec59781586777c3ad",
+      "git_blob_sha": "c10ffd6d7d5d78e8ffb6216d7699454c21048918"
+    },
+    {
+      "name": "part-010.bin",
+      "bytes": 1048576,
+      "sha256": "05892ca5f3b51548dbad3426d4f1873b3407b477c397a6d82a1544c3f6b50842",
+      "git_blob_sha": "2de781ffebf17fb7122ea80db4b3341761de5d99"
+    },
+    {
+      "name": "part-011.bin",
+      "bytes": 1048576,
+      "sha256": "d738c0f5e63829027e824f8615382c9c67490e7ca4e3e83d6111f1cb9be5666f",
+      "git_blob_sha": "9522a5cbdb65f3bf282033c8253d43c1fd47e1ff"
+    },
+    {
+      "name": "part-012.bin",
+      "bytes": 1048576,
+      "sha256": "3df1264e5ec5181f3066ad655c7ea2f92677409b3ccc6f085ccb96d2579d416a",
+      "git_blob_sha": "15667b6febdf07026b70d407009c79e9ff3ac379"
+    },
+    {
+      "name": "part-013.bin",
+      "bytes": 1048576,
+      "sha256": "5b956524b03f40657ec2d39f018fea20570941dc3398647c1f4c989351c4d1c9",
+      "git_blob_sha": "377af92f0bfc98ce51005d760dd5704705d4a07f"
+    },
+    {
+      "name": "part-014.bin",
+      "bytes": 1048576,
+      "sha256": "ebaf67d988185d9eac48b8f57773533207773442dfba1d2d0d268076d832ce71",
+      "git_blob_sha": "d7805d58e944121b30009a1313683901a6e32e95"
+    },
+    {
+      "name": "part-015.bin",
+      "bytes": 1048576,
+      "sha256": "811ddd4acbf5ba9666e24f43895ea5ee293025345ca179abddaa575e400189ab",
+      "git_blob_sha": "06611e56b08b5793461cfcf9ea90d2ebf7edd8b4"
+    },
+    {
+      "name": "part-016.bin",
+      "bytes": 1048576,
+      "sha256": "fb11e23d162e137b000034849118128e264b832a858f528270774cc46624e9c7",
+      "git_blob_sha": "ed4eab5fc49a79dcc3cbd6628fc7dddccd6f7646"
+    },
+    {
+      "name": "part-017.bin",
+      "bytes": 1048576,
+      "sha256": "6f1fd01d303304dcb55bff64b9066fe4cd3e0e4c3b002be43880b334939f4908",
+      "git_blob_sha": "df347180bc1d5070a8f9768adc3af0de976e96e2"
+    },
+    {
+      "name": "part-018.bin",
+      "bytes": 1048576,
+      "sha256": "b148027f3d88085325dcc79af8624e03fb6b9c2fa2bdd0e2021373a51da76311",
+      "git_blob_sha": "d3ac5abed72292ad2cf69c0bf1d42fca1fb7fa95"
+    },
+    {
+      "name": "part-019.bin",
+      "bytes": 1048576,
+      "sha256": "37a5b3deffa27b30ad6dfcefc4fd1e96138170bdbc4e4db34dd2fb99d0bc15a7",
+      "git_blob_sha": "3bd63f6ae18eba3d3b4275ba944ef0201745ae36"
+    },
+    {
+      "name": "part-020.bin",
+      "bytes": 1048576,
+      "sha256": "834a863cf20cf2b245372a93cadac47c6e78256cd33ddbdfd97bdfedf305c493",
+      "git_blob_sha": "9f18c596baea3542dd502f2cbcd02afa4db39e78"
+    },
+    {
+      "name": "part-021.bin",
+      "bytes": 1048576,
+      "sha256": "9f66ff6ac16db2f9091cb010a1c6e81d1e996f27fb7297d222c6fb6f9ab630d9",
+      "git_blob_sha": "188902d5525d440209af634717f3d13adaeb7355"
+    },
+    {
+      "name": "part-022.bin",
+      "bytes": 1048576,
+      "sha256": "ef3b5c066ae1737d77ec602cfc16e38109d3db828f19c07a71229fda8ba1e43d",
+      "git_blob_sha": "1b0786700a358ee69e40db2216230dd66e391329"
+    },
+    {
+      "name": "part-023.bin",
+      "bytes": 1048576,
+      "sha256": "34cf7318e4978df572316c0fc3e043173023bb106082d0836581dd30014a1627",
+      "git_blob_sha": "28ffc6aeaccb1d9610be02fee1f5372ad4ff0dc1"
+    },
+    {
+      "name": "part-024.bin",
+      "bytes": 1048576,
+      "sha256": "4802b08eee706ecc56948566d7d60020be6b9047352523e1f6fda7c9ee08aeb5",
+      "git_blob_sha": "fd1395b59c29f26077f3f21981788ea028d3b8a9"
+    },
+    {
+      "name": "part-025.bin",
+      "bytes": 825185,
+      "sha256": "f28286701ad3a95324b6537c2c4250e4e385d1d14626e9d21de8363140d77a03",
+      "git_blob_sha": "6e83b94f078c95811e62434a2116c0a95c97bfbf"
+    }
+  ],
+  "transfer_verification": "All 26 remote Git blob SHAs matched SHA-1 of exact original bytes with Git blob header before commit; full ZIP and member verification to run from checkout."
+}
