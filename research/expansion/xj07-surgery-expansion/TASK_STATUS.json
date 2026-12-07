@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-07",
+  "status_vocabulary": {
+    "primary_main": "已合并至主控仓库",
+    "primary_research_branch": "已保存至主控仓库研究分支，待审核",
+    "historical_upstream_only": "已完成但仍位于历史上游仓库",
+    "committed_unpushed": "已完成但尚未 Push",
+    "not_persisted": "已完成但尚未持久化",
+    "downloaded_unarchived": "已下载但尚未归档",
+    "in_progress": "正在推进",
+    "blocked": "阻塞",
+    "not_started": "待开展",
+    "unverified": "无法核实"
+  },
+  "tasks": [
+    {
+      "id": "B01",
+      "title": "三书书目、卷74候选和跨书检索",
+      "status": "primary_research_branch",
+      "evidence": "22候选，1532核心医案，33704组比较，12组复核，10组强候选，122行级跨度",
+      "next": "保留重出候选，不升级为最终裁定",
+      "depends_on": []
+    },
+    {
+      "id": "B02a",
+      "title": "22候选释读草案和责任子单元",
+      "status": "primary_research_branch",
+      "evidence": "22稿、10电子异文、8责任子单元；均待审核",
+      "next": "依据书影复核",
+      "depends_on": []
+    },
+    {
+      "id": "B02b",
+      "title": "承应本整页定位及对读",
+      "status": "primary_research_branch",
+      "evidence": "13图、22案半叶定位；AUX固定索引",
+      "next": "复用原图",
+      "depends_on": []
+    },
+    {
+      "id": "B02c",
+      "title": "承应本前10案逐列转录",
+      "status": "primary_research_branch",
+      "evidence": "10记录、51列、47异文；第二读者0",
+      "next": "不要重做前10案",
+      "depends_on": []
+    },
+    {
+      "id": "B02d",
+      "title": "承应本011–022逐列转录及三卷穷尽",
+      "status": "not_started",
+      "evidence": "B02c剩12案",
+      "next": "逐列转录，校核卷上范围，再卷中下",
+      "depends_on": [
+        "B02c"
+      ]
+    },
+    {
+      "id": "B03a",
+      "title": "NAJ外科经验方候选边界与半叶索引",
+      "status": "primary_research_branch",
+      "evidence": "16候选、52半叶；1明示第一人称、13省略主语、1旧验、1第三方",
+      "next": "保留共享结局，不重复计数",
+      "depends_on": []
+    },
+    {
+      "id": "B03b",
+      "title": "NAJ16候选逐字校勘、责任归属、重出检索",
+      "status": "blocked",
+      "evidence": "主线当前原始书影无法读取；尚无逐字完毕或重出检索",
+      "next": "优先恢复24–27页，再全卷穷尽；保留电子跨度",
+      "depends_on": [
+        "ACCESS"
+      ]
+    },
+    {
+      "id": "B04a",
+      "title": "外科心法七卷书影接收与卷界",
+      "status": "primary_research_branch",
+      "evidence": "94+101页与AUX登记一致；独立原字节未核",
+      "next": "核哈希及古籍原叶连续性",
+      "depends_on": [
+        "ACCESS"
+      ]
+    },
+    {
+      "id": "B04b",
+      "title": "外科心法前六卷候选提取及卷七附方识别",
+      "status": "not_started",
+      "evidence": "卷七附方不得直接计为医案",
+      "next": "电子本对读，逐叶定位、归属、重出",
+      "depends_on": [
+        "B04a",
+        "ACCESS"
+      ]
+    },
+    {
+      "id": "JIAJING",
+      "title": "嘉靖05933补充见证",
+      "status": "in_progress",
+      "evidence": "AUX：12案初步首尾、2仅止点、8待定位",
+      "next": "完成坐标后交主线逐字比较；两组LOC PDF有重合页",
+      "depends_on": [
+        "AUX"
+      ]
+    },
+    {
+      "id": "AUX",
+      "title": "辅助资产台账交叉接收",
+      "status": "primary_research_branch",
+      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ca21e9c2b73003b60fb5ec86285ccb994c26b62a/research/expansion/xj07-aux-source-infrastructure/HANDOFF.md",
+      "next": "复用固定索引及受控档案，不另建重复资产",
+      "depends_on": []
+    },
+    {
+      "id": "ACCESS",
+      "title": "原件跨Agent读取及核哈希",
+      "status": "blocked",
+      "evidence": "先前raw materialization denied、Image unavailable；AUX三包已登记，接手账号未验证",
+      "next": "实际取24–27页，验证图像及哈希，再批量取222页",
+      "depends_on": [
+        "AUX"
+      ]
+    },
+    {
+      "id": "EXPERT",
+      "title": "新增候选专家审核、正式语料",
+      "status": "not_started",
+      "evidence": "全书整案核验0，专家0",
+      "next": "完成校勘和责任裁定后送审，不直接纳入核心",
+      "depends_on": []
+    },
+    {
+      "id": "CI",
+      "title": "当前提交全量与专项校验",
+      "status": "blocked",
+      "evidence": "历史主线CI 47296768650 success；本轮五项JSONL实读解析通过；正式Python未运行",
+      "next": "从本仓检出后按原规范执行，不降低标准",
+      "depends_on": []
+    },
+    {
+      "id": "LOCAL",
+      "title": "旧工作树、未推送和未归档工件",
+      "status": "unverified",
+      "evidence": "当前无旧设备工作树访问；AUX报告可见旧工作树无本地提交，不代表全设备",
+      "next": "旧设备git status / log及工作目录盘点",
+      "depends_on": []
+    },
+    {
+      "id": "HISTORY",
+      "title": "全量早期历史及中断工件恢复",
+      "status": "unverified",
+      "evidence": "已回读部分前序交接；不可保证完整",
+      "next": "恢复导出，按SHA和路径比对",
+      "depends_on": []
+    },
+    {
+      "id": "BASELINE",
+      "title": "主控基线及本仓PR",
+      "status": "blocked",
+      "evidence": "两main均无专项路径；主控main比较含共享文件且结果300条上限",
+      "next": "总控核对共享基线后再建本仓Draft PR；不关闭旧PR",
+      "depends_on": []
+    }
+  ]
+}

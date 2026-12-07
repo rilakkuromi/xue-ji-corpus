@@ -1,0 +1,415 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-07",
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/xj07-surgery-expansion",
+  "baseline": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+  "git_assets": [
+    {
+      "path": "research/expansion/xj07-surgery-expansion/HANDOFF.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "42e97a4fa9f0a9c4452ede38b1ce7e8051256bd8",
+      "bytes": 528,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/HANDOFF.md"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/REPORT.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "603cc0298aadec7c319fc3abffa85b25480534cf",
+      "bytes": 2728,
+      "sha256": "0e712e31a4c7a693c21f2dee2f7e3d78986d60c3db813ab472c7108eecebb904",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/REPORT.md"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/REPORT_B01_R.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "ae2a646b56e6753795df697da6c90f01d6a47361",
+      "bytes": 1454,
+      "sha256": "76efdb75b4a1cb8ed5924d2f481a59ba3156072ba6bc7e7475cbba102a9ab57b",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/REPORT_B01_R.md"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/REPORT_B02a.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "8d617352a91ef6236f1b465c0fc7a9a983e00888",
+      "bytes": 1882,
+      "sha256": "88fa17b130bff1c412de39cdc9e1a3f26187883f4681ad847d6bcc46160f4bf4",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/REPORT_B02a.md"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/REPORT_B02b.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "8b0e81b092df3fadbe20a39403806f83483179ce",
+      "bytes": 1200,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/REPORT_B02b.md"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/REPORT_B02c.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "286c3ea7e009182bb8a0a458a49a8560d17cf324",
+      "bytes": 1063,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/REPORT_B02c.md"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/REPORT_B03a_NAJ.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "145222cd98d391f012d103fb5912940d9c1735e3",
+      "bytes": 1722,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/REPORT_B03a_NAJ.md"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/RIGHTS_B01_R.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "9ad1ded04dd2ae383cc0e941922ba9906a38636e",
+      "bytes": 792,
+      "sha256": "e3c6ad4354766c4ddca8e5afcaeb0cb560031933aeccd35bd1e273de65afd3d6",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/RIGHTS_B01_R.md"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/aux_source_receipt_b02b.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "03f95836bf3c6b54ce3457241050bf6419678769",
+      "bytes": 6072,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/aux_source_receipt_b02b.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/bibliography.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "e275786ff5ffc5353f112da089149d056682f41c",
+      "bytes": 2964,
+      "sha256": "991cc78b8335815bdbc90c10ef71f29cdb0df6f98cfe0a5ffa1b2a7f5e76ea0d",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/bibliography.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/case_candidates.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "5d2edcc808442f56b342eed65a443c0f6331636f",
+      "bytes": 29451,
+      "sha256": "ae907d7c52e86e1520ba7325de72d05462e7ef1b71d922c51a9d675a42a5f73e",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": {
+        "jsonl_parsed": true,
+        "rows": 22
+      },
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/case_candidates.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/case_line_spans.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "72bb61bb347587252ac9b26310af141096b35480",
+      "bytes": 30453,
+      "sha256": "15403a798491055ce2cf5d7588f209a2c155f6c1c45899c0d04fa0ba2094bdbf",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/case_line_spans.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/checkpoint.json",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "ea0a9bdbad92d25c3ae870052b6d406e25098129",
+      "bytes": 3972,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/checkpoint.json"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/cross_work_relations.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "da75b25547899c3747a7dea301b5e04795500283",
+      "bytes": 10765,
+      "sha256": "a515f82856a1731547e1a2ed02080bc263e8727b2e4c1826a0c237748de5a3ae",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/cross_work_relations.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/electronic_variants_b02a.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "3c997df692c5829fb1f601da4c182df0090cb1fa",
+      "bytes": 3220,
+      "sha256": "835ef0140637200243e7c27299c343657f12f1151b4a02912ca87350e415d40d",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/electronic_variants_b02a.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/naj_wkjyf_case_candidates_b03a.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "4f930daa3ed7b0e65baf3132abf654b6cdd0b3d6",
+      "bytes": 29994,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": {
+        "jsonl_parsed": true,
+        "rows": 16
+      },
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/naj_wkjyf_case_candidates_b03a.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/naj_wkjyf_halfleaf_alignment_b03a.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "667a90918be0109688e828e46f263eceaa2936ca",
+      "bytes": 42372,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": {
+        "jsonl_parsed": true,
+        "rows": 52
+      },
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/naj_wkjyf_halfleaf_alignment_b03a.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/naj_wkjyf_source_b03a.json",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "65519fdf3b607b756ff744166d500fd94a7aa50a",
+      "bytes": 2254,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/naj_wkjyf_source_b03a.json"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/naj_wkjyf_variants_b03a.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "ea8ff52bb67f9ce5e24ef3822b520c6fea7906ea",
+      "bytes": 1463,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/naj_wkjyf_variants_b03a.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/ncl_column_transcriptions_b02c.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "58d60fb725f37777fb3b8fab841a0e9defc8d72b",
+      "bytes": 41572,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": {
+        "jsonl_parsed": true,
+        "rows": 10
+      },
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/ncl_column_transcriptions_b02c.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/ncl_wyg_character_diff_b02c.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "61e71ecc16a606092102928657e7f6daa874faa3",
+      "bytes": 7321,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": {
+        "jsonl_parsed": true,
+        "rows": 47
+      },
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/ncl_wyg_character_diff_b02c.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/readings_b02a.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "ffa877a9363a264b04d539147c063f35b13e8e50",
+      "bytes": 53335,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/readings_b02a.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/repeat_pair_review_b01r.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "914030a804dbff3486d4fcc91b3bf23951492236",
+      "bytes": 5667,
+      "sha256": "36b2e224b93dbc409d253757ecd240ee86c6fe9f76e9615745c23fb181cf0f86",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/repeat_pair_review_b01r.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/repeat_search.cjs",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "6d7b6314cdba66a05ef231a5796d55dd43feacbf",
+      "bytes": 4667,
+      "sha256": "df891db46a07c248eb656036728f721c0fdb7cb7cbfa7f3718ae3066f3c20b10",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/repeat_search.cjs"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/repeat_search_b01r.json",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "bc8bec01f3f796d42bf34e6ebece983aad82b38e",
+      "bytes": 110641,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/repeat_search_b01r.json"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/role_subunits_b02a.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "c018e5eea2300caed9fb0f0cfbcf818515c9e35e",
+      "bytes": 2358,
+      "sha256": "3d2b3f6b56fce57cb7bcd1f1af6caee944b0c59584a6fd9c5572fcca3166c5ef",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/role_subunits_b02a.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/scan_collation_b02b.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "77b4843e092a9b3ffdba133e3c8777677fd626ef",
+      "bytes": 44472,
+      "sha256": null,
+      "sha256_verification": "not calculated",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/scan_collation_b02b.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/sources.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "2ccadcef3a34e5212d375e74f701a630ff631470",
+      "bytes": 5456,
+      "sha256": "260a2d0fc0343a2313b3992644d43af8e29d112dbc3e4848bb6f51c2b7647fa7",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/sources.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/textual_relations_b02a.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "ca25809e389f8cdb280e72f5f433a1618473f7cc",
+      "bytes": 1808,
+      "sha256": "de348e6144c884323882eec2a06ff89390411d105b0a0d796590497bec28f8de",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/textual_relations_b02a.jsonl"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/validate.py",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "27d09e952ebb55d3c953f33b123acd4430d4c724",
+      "bytes": 900,
+      "sha256": "826b50d601ab5e1cdeb91d6ca3c6a2f215a7f619435d5232832415b4213a90e7",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/validate.py"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/validate_readings_b02a.py",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "70cc34f76310f1c75f0b9d18e43439dcc14ae163",
+      "bytes": 2417,
+      "sha256": "69163d58668dd8c40709ed5ec110fddf4939675ff02d8f8f68f98010b8252780",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/validate_readings_b02a.py"
+    },
+    {
+      "path": "research/expansion/xj07-surgery-expansion/volume74_leaf_index.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "5a443db2d4dde3a9ce74e4d27fed546274682cce",
+      "bytes": 9036,
+      "sha256": "334a9260e3f93cf5b3cd195e843e7154d5ada9b1107b9f44a9b7cd25870e609d",
+      "sha256_verification": "AUX historical recorded value; not recalculated this round",
+      "status": "primary_research_branch",
+      "current_check": "remote directory metadata; not full content verification",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/volume74_leaf_index.jsonl"
+    }
+  ],
+  "external_asset_register": {
+    "commit": "ca21e9c2b73003b60fb5ec86285ccb994c26b62a",
+    "path": "research/expansion/xj07-aux-source-infrastructure/ASSET_REGISTER.json",
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ca21e9c2b73003b60fb5ec86285ccb994c26b62a/research/expansion/xj07-aux-source-infrastructure/ASSET_REGISTER.json",
+    "binary_asset_count": 11,
+    "note": "Canonical AUX register contains source, rights, size, SHA-256, recovery route and controlled storage. Do not duplicate restricted binaries. Controlled storage authorization and independent download remain outstanding."
+  },
+  "known_project_pdfs": [
+    {
+      "id": "NAJ-578375",
+      "filename": "NAJ-578375-Waike-Xinfa-vol-1-3.pdf",
+      "pages": 94,
+      "bytes": 95770812,
+      "sha256": "c211c3928e300443658b6a2e045c1e4c4bf72a79e09775079e265d4b3c534f4b",
+      "verification": "AUX SHA; previous main agent page count and size; raw access blocked"
+    },
+    {
+      "id": "NAJ-578376",
+      "filename": "NAJ-578376-Waike-Xinfa-vol-4-7.pdf",
+      "pages": 101,
+      "bytes": 100374919,
+      "sha256": "d204dc8b474fc5a844a2766d24d01d3ad81ea5c99fad1f0fbdc8251e1ab929fa",
+      "verification": "AUX SHA; previous main agent page count and size; raw access blocked"
+    },
+    {
+      "id": "NAJ-578379",
+      "filename": "578379_３０２－０００１-0036.pdf",
+      "pages": 27,
+      "bytes": 26708288,
+      "sha256": "11c5f5dc630b1095269ced4a970c0dd1422f029a73925a00d6733c3ad91f873d",
+      "verification": "B03a recorded independent SHA; not repeated this round"
+    }
+  ],
+  "unverified": [
+    "Unpushed local commits and uncommitted files outside accessible workspace",
+    "Complete historical chat and expired execution artifacts",
+    "New-agent permission to controlled storage",
+    "Priority page 24–27 images readable by main agent; no confirmed end-to-end delivery"
+  ]
+}

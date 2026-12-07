@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "primary": "rilakkuromi/xue-ji-corpus",
+  "historical": "caic99/xue-ji-corpus",
+  "primary_main": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+  "historical_main": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "main_research": {
+    "branch": "research/xj07-surgery-expansion",
+    "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+    "history_pr": "https://github.com/caic99/xue-ji-corpus/pull/10",
+    "state": "open_draft_unmerged",
+    "files": 32,
+    "commits": 7,
+    "comparison": "historical main to research head: ahead 7, behind 0; all 32 paths in scope; primary main comparison includes shared files, capped 300",
+    "action": "already in primary branch; preserve history; append handoff only"
+  },
+  "aux_research": {
+    "branch": "research/xj07-aux-source-infrastructure",
+    "commit": "ca21e9c2b73003b60fb5ec86285ccb994c26b62a",
+    "history_pr": "https://github.com/caic99/xue-ji-corpus/pull/11",
+    "state": "open_draft_unmerged",
+    "files": 49,
+    "action": "reference fixed AUX register; no duplicate migration"
+  },
+  "checks": {
+    "main_scope_directory_lookup_both": "404",
+    "primary_pr_search": "no XJ-07 result",
+    "historical_branch_lookup": "422 both branch names",
+    "historical_main_ci": {
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "run_id": 47296768650,
+      "conclusion": "success"
+    },
+    "aux_ci": {
+      "commit": "ca21e9c2b73003b60fb5ec86285ccb994c26b62a",
+      "run_id": 47770874558,
+      "status": "in_progress at observation"
+    },
+    "current_python": "not_run",
+    "full_old_content": "directory listed 32; selected five JSONL parsed; not full rehash",
+    "raw_rehash": "not_run",
+    "new_ci": "check after publication"
+  },
+  "actions": [
+    "No main modifications",
+    "No force or deletion",
+    "No old PR closure",
+    "No new PR until baseline confirmation",
+    "No source files copied because both heads already primary"
+  ],
+  "unknown": [
+    "other devices",
+    "unpublished execution artifacts",
+    "cross-account controlled file access"
+  ]
+}
