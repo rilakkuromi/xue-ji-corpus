@@ -1,0 +1,15 @@
+{
+  "scope": "retired temporary research copies",
+  "checked": 18,
+  "readable_git_copies": 3,
+  "metadata_missing_copies": 15,
+  "readable_source_files_in_metadata_missing_copies": 0,
+  "readable_copy_distinct_working_files_preserved": 6,
+  "status": "unable_to_verify",
+  "last_known_location": "早期临时研究副本；本机受控清单保留副本识别符与盘点结果",
+  "private_inventory": {
+    "file": "recovered-temporary-copies.json",
+    "sha256": "0a5a94ae58265326c3d92a8c96f4aca14c246a9ed007d0bf9af8ba274fb7f519"
+  },
+  "recovery_path": "如需追索特定阶段，先检索历史PR提交和受控的早期交接包，再核对原文件哈希。"
+}
