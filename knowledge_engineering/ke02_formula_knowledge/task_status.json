@@ -165,7 +165,7 @@
       "id": "local-audit",
       "status": "unverified",
       "priority": "P0",
-      "description": "Current execution container /mnt/data empty, no Git worktree, DNS resolution unsuccessful. Desktop/old Work/Codex worktrees, downloads, uncommitted/unpushed files inaccessible. Deduplicate source PDFs by recorded hashes; report to project control. This is not a claim of no local assets.",
+      "description": "Known three source PDFs and historical temporary ZIP are now durably preserved and validated. Original device/old worktrees, downloads, uncommitted/unpushed files still cannot be exhaustively enumerated; origin-side project-wide audit remains unverified. Do not delegate rediscovery to receiving agent.",
       "depends_on": [],
       "evidence": "assets.json",
       "owner": "designated project-wide desktop asset-audit agent"
@@ -186,10 +186,18 @@
       "description": "Available historical KE02 excerpts were re-searched; known milestones and outstanding gaps corroborated, no specific additional chat-only deliverable or local path identified. Full original conversations and any inaccessible auxiliary-agent assets remain unverified.",
       "depends_on": [],
       "evidence": "assets.json missing/history-retrieval-2026-12-07"
+    },
+    {
+      "id": "original-asset-preservation",
+      "status": "saved_primary_branch_pending_review",
+      "priority": "done",
+      "description": "All three previously acquired original PDFs and exact original temporary ZIP recovered, persisted and independently verified from a fresh Git checkout; 81406258 bytes; all four historical SHA-256 match; five ZIP payload members match prior archival bytes. No new research.",
+      "depends_on": [],
+      "evidence": "assets.json preservation; HANDOFF.md section 11; preservation manifest at 85c89411ddbb06650575610f4364ef27fc1ba8b3; clean checkout run 47810266777/job 146598543691"
     }
   ],
   "handoff": {
-    "status": "ready_for_control_review_with_two_external_audit_gaps",
+    "status": "known_assets_preserved_control_and_origin_audit_pending",
     "coverage": {
       "completed": 8,
       "total": 10,
@@ -201,6 +209,13 @@
       ]
     },
     "control_entry": "HANDOFF.md",
-    "no_new_research_in_this_round": true
+    "no_new_research_in_this_round": true,
+    "known_acquired_assets": {
+      "status": "preserved_and_verified",
+      "count": 4,
+      "bytes": 81406258,
+      "archive_ref": "85c89411ddbb06650575610f4364ef27fc1ba8b3",
+      "verification_run": 47810266777
+    }
   }
 }
