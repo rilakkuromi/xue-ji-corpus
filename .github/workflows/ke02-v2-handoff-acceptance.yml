@@ -1,0 +1,85 @@
+name: KE02 V2 handoff acceptance
+on:
+  push:
+    branches: ['research/ke02-v2-handoff-acceptance']
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/ke02-v2-handoff-acceptance
+      - uses: actions/checkout@v4
+        with:
+          ref: 60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f
+          path: archive-checkout
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f
+          path: ke03-checkout
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'jsonschema==4.26.0' pyyaml
+      - name: Existing actual validators
+        run: |
+          K=knowledge_engineering/ke02_formula_knowledge
+          python "$K/validate.py"
+          python "$K/round2/validate_round2.py"
+          python "$K/unified/loader.py" --research-only --validate
+          python "$K/round4e/validate.py" --ke03-dir ke03-checkout/knowledge_engineering/ke03_materia_medica
+          python "$K/round4f/validate.py" --ke03-dir ke03-checkout/knowledge_engineering/ke03_materia_medica
+          for b in a b c; do python "$K/round5$b/validate.py"; done
+      - name: Independently verify all research and archive file bytes
+        run: |
+          python - <<'PY'
+          import hashlib,json,pathlib,subprocess
+          R=pathlib.Path(".")
+          K=R/"knowledge_engineering/ke02_formula_knowledge"
+          A=json.loads((K/"assets.json").read_text())
+          T=json.loads((K/"task_status.json").read_text())
+          M=json.loads((K/"migration.json").read_text())
+          research=A["research_snapshot"]
+          archive=A["archive_snapshot"]
+          def git(*a): return subprocess.check_output(["git",*a])
+          def row(path,ref,base=R):
+              data=(base/path).read_bytes()
+              # Compare exact committed bytes to the declared fixed ref, not just current filenames.
+              original=subprocess.check_output(["git","-C",str(base),"show",ref+":"+path])
+              assert original==data,path
+              if path.endswith(".json"): json.loads(data)
+              if path.endswith(".jsonl"):
+                  for line in data.splitlines():
+                      if line.strip(): json.loads(line)
+              return dict(path=path,ref=ref,bytes=len(data),sha256=hashlib.sha256(data).hexdigest(),git_blob=hashlib.sha1(f"blob {len(data)}\0".encode()+data).hexdigest())
+          # Shallow checkout does not guarantee historic objects, fetch exact refs.
+          subprocess.run(["git","fetch","--no-tags","--depth=1","origin",research,"71296d4964090ffd84bf4a41fa4559c4034bca47","0b6208d000c0ef2823456a970f60b14782183dfa"],check=True)
+          rows=[row(x["path"],research) for x in A["research_files"]]
+          assert len(rows)==len({x["path"] for x in rows})==87
+          ar=[]
+          for x in A["archive_files"]:
+              z=row(x["path"],archive,pathlib.Path("archive-checkout"))
+              if x["sha256"] is not None: assert x["sha256"]==z["sha256"] and x["bytes"]==z["bytes"],x["path"]
+              ar.append(z)
+          assert len(ar)==6
+          hand=[row(str(K/n),"71296d4964090ffd84bf4a41fa4559c4034bca47") for n in ("HANDOFF.md","task_status.json","assets.json","migration.json")]
+          corpus=row("outputs/薛己核心医案_结构化样本.md","0b6208d000c0ef2823456a970f60b14782183dfa")
+          assert corpus["git_blob"]=="e8459e27e93711c44357fafcf7d106f97ecaca26"
+          assert T["counts"]["usage_context_reviewed"]+T["counts"]["usage_pending"]==807
+          assert T["counts"]["ke03_exact_span_only"]+T["counts"]["ke03_unmatched"]==327
+          assert T["clinical_default"] is False and M["primary"]=="rilakkuromi/xue-ji-corpus"
+          out=dict(status="PASS",research_snapshot=research,archive_snapshot=archive,handoff_snapshot="71296d4964090ffd84bf4a41fa4559c4034bca47",research_files=rows,archive_files=ar,handoff_files=hand,fixed_corpus=corpus,scope="actual checkout byte readback, JSON/JSONL parse, four archive PNG exact hashes, prior validators executed; no expert or local desktop audit")
+          (K/"handoff_byte_manifest.json").write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print("PASS research_files=87 archive_files=6 handoff_files=4 fixed_corpus=1")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- knowledge_engineering/ke02_formula_knowledge/handoff_byte_manifest.json
+          git commit -m "KE02 V2 verified byte manifest"
+          git push origin HEAD:research/ke02-v2-handoff-acceptance
+          git rev-parse HEAD
