@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-12-07",
+  "scope": "KE-CTRL only",
+  "primary_repo": "rilakkuromi/xue-ji-corpus",
+  "historical_repo": "caic99/xue-ji-corpus",
+  "control_branch": "research/ke-control-handoff-v2",
+  "control_base": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+  "historical_research_base": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "status_vocabulary": [
+    "merged_primary",
+    "saved_research_pending_review",
+    "historical_only",
+    "committed_not_pushed",
+    "not_persisted",
+    "downloaded_not_archived",
+    "in_progress",
+    "blocked",
+    "not_started",
+    "unverified"
+  ],
+  "specialists": [
+    {
+      "id": "KE-01",
+      "branch": "research/ke01-symptom-semantics",
+      "head": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "pr": 7,
+      "path": "knowledge_engineering/ke01_symptom_semantics/CHECKPOINT.md",
+      "blob": "a3e06b3ce22cdfa0f14334d37af49a6436f342d6",
+      "ahead": 181,
+      "fixed_blob_verified": true,
+      "fixed_blob": "a3e06b3ce22cdfa0f14334d37af49a6436f342d6",
+      "status": "saved_research_pending_review",
+      "pr_url": "https://github.com/caic99/xue-ji-corpus/pull/7",
+      "historical_pr_state": "open_draft_unmerged",
+      "head_repo": "rilakkuromi/xue-ji-corpus",
+      "migration": "already_in_primary_no_copy",
+      "fixed_link": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/CHECKPOINT.md",
+      "validation": "checkpoint readback only; full validation delegated",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "id": "KE-02",
+      "branch": "research/ke02-formula-knowledge",
+      "head": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "pr": 8,
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/HANDOFF.md",
+      "blob": "4eaf8457daab66fdae29faf9c0a7a4583074d964",
+      "ahead": 154,
+      "fixed_blob_verified": true,
+      "fixed_blob": "4eaf8457daab66fdae29faf9c0a7a4583074d964",
+      "status": "saved_research_pending_review",
+      "pr_url": "https://github.com/caic99/xue-ji-corpus/pull/8",
+      "historical_pr_state": "open_draft_unmerged",
+      "head_repo": "rilakkuromi/xue-ji-corpus",
+      "migration": "already_in_primary_no_copy",
+      "fixed_link": "https://github.com/rilakkuromi/xue-ji-corpus/blob/31e4ed9be5ab46b39bafabcd4ac815c4e87631d5/knowledge_engineering/ke02_formula_knowledge/unified/HANDOFF.md",
+      "validation": "checkpoint readback only; full validation delegated",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "id": "KE-03",
+      "branch": "research/ke03-materia-medica",
+      "head": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "pr": 9,
+      "path": "knowledge_engineering/ke03_materia_medica/CHECKPOINT.md",
+      "blob": "785a49011556635cd857f06b7fe1a06b2c86843d",
+      "ahead": 142,
+      "fixed_blob_verified": true,
+      "fixed_blob": "785a49011556635cd857f06b7fe1a06b2c86843d",
+      "status": "saved_research_pending_review",
+      "pr_url": "https://github.com/caic99/xue-ji-corpus/pull/9",
+      "historical_pr_state": "open_draft_unmerged",
+      "head_repo": "rilakkuromi/xue-ji-corpus",
+      "migration": "already_in_primary_no_copy",
+      "fixed_link": "https://github.com/rilakkuromi/xue-ji-corpus/blob/b463a4dd3764ea633b6cf225e2b58385cc1a2580/knowledge_engineering/ke03_materia_medica/CHECKPOINT.md",
+      "validation": "checkpoint readback only; full validation delegated",
+      "bytes": null,
+      "sha256": null
+    }
+  ],
+  "auxiliary_branches": [
+    {
+      "branch": "research/ke01-validation-v03",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke02-b04b-acceptance",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke02-b04c-acceptance",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke02-b04d-acceptance",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke02-b04e-acceptance",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke02-b04f-acceptance",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke02-b04w-acquisition",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke02-b05a-acceptance",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke02-b05b-acceptance",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke02-b05c-acceptance",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke02-python-acceptance",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-acceptance-current-v042",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-acceptance-v03-b01",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-acceptance-v04",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-acceptance-v021",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-acceptance-v031-hk",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-acceptance-v042",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-acceptance-v043",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-acceptance-v044",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-chp-b05",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-chp-definition-context-b06",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-chp-scientific-b05",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-chp-ui-recovery-b03",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-kyushu-archive-b05",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-kyushu-durable-archive",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-public-witness-fetch",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-source-assets-kyushu",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-source-evidence-b04",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    },
+    {
+      "branch": "research/ke03-witness-recovery-b02",
+      "status": "unverified",
+      "observed": "branch name exists; head/content not verified"
+    }
+  ],
+  "branch_query_cursor": "MzI",
+  "branch_enumeration_complete": false,
+  "assets": [
+    {
+      "id": "CTRL-01",
+      "path": "knowledge_engineering/ke_control/HANDOFF.md",
+      "commit": "eca1b4ecd07c95174c2aa86f4f4c1afa63f33f00",
+      "status": "saved_research_pending_review",
+      "source": "current conversation and verified GitHub metadata",
+      "sha256": null,
+      "bytes": null
+    },
+    {
+      "id": "CTRL-02",
+      "path": "knowledge_engineering/ke_control/SPECIALIST_MANDATES.md",
+      "status": "in_progress",
+      "source": "current conversation; consolidated instructions"
+    },
+    {
+      "id": "CTRL-03",
+      "path": "knowledge_engineering/ke_control/registry.json",
+      "status": "saved_research_pending_review",
+      "source": "GitHub queries; self-referential checksum omitted"
+    },
+    {
+      "id": "CTRL-LOCAL",
+      "status": "unverified",
+      "source": "local disk / prior Work and Codex / inaccessible old chats",
+      "location": null,
+      "sha256": null,
+      "bytes": null,
+      "recovery": "specialist agents inventory worktrees and downloads; do not infer absence"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "status": "saved_research_pending_review",
+      "action": "preserve control architecture and mandates"
+    },
+    {
+      "id": "T2",
+      "status": "in_progress",
+      "action": "collect current specialist fixed handoffs, SHA256, CI and local asset inventory",
+      "owner": "KE-01/02/03 and KE-CTRL"
+    },
+    {
+      "id": "T3",
+      "status": "blocked",
+      "action": "main baseline reconciliation and new PR target",
+      "dependency": "project-wide coordinator approval"
+    },
+    {
+      "id": "T4",
+      "status": "not_started",
+      "action": "physician-specific theory and differentiation",
+      "dependency": "expert adjudication"
+    },
+    {
+      "id": "T5",
+      "status": "not_started",
+      "action": "ablation experiment with held-out expert evaluation"
+    },
+    {
+      "id": "T6",
+      "status": "not_started",
+      "action": "cross-library interface acceptance, permission and retrieval-isolation tests"
+    },
+    {
+      "id": "T7",
+      "status": "not_started",
+      "action": "full classical/scholarship research library",
+      "note": "deferred; no default reasoning use"
+    },
+    {
+      "id": "T8",
+      "status": "not_started",
+      "action": "unified generic diagnostic reasoning library",
+      "note": "excluded from current architecture"
+    }
+  ],
+  "migration_policy": "No duplicate copy; preserve old PR, independent branch, no main write or merge. New PR only after baseline approval.",
+  "validation_limits": "No Python/full corpus run in control turn; no local worktree access; no independent clinical or source evidence review; Git blob SHA is not SHA256."
+}
