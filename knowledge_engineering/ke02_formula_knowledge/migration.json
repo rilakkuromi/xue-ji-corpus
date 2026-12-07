@@ -123,6 +123,16 @@
         "scope": "B05c",
         "kind": "acceptance",
         "result": "success documented in checkpoint"
+      },
+      {
+        "branch": "research/ke02-v2-handoff-acceptance",
+        "sha": "832350cae3e78c8513398e2aff56c52d6fb8d67a",
+        "workflow_sha": "45b8f5bba4df8bd2d943a1dc1b385a3944d35bee",
+        "run": 47771741802,
+        "job": 146469565815,
+        "scope": "V2 handoff and historical validator re-execution",
+        "kind": "acceptance",
+        "result": "success"
       }
     ]
   },
@@ -166,7 +176,26 @@
     "publication_boundary_previous_failure": 47075491240,
     "repaired_run": 47291520883,
     "archive_run": 47333225042,
-    "archive_job": 145041938978
+    "archive_job": 145041938978,
+    "v2": {
+      "status": "success",
+      "run": 47771741802,
+      "job": 146469565815,
+      "manifest_ref": "832350cae3e78c8513398e2aff56c52d6fb8d67a",
+      "manifest_path": "knowledge_engineering/ke02_formula_knowledge/handoff_byte_manifest.json",
+      "manifest_blob": "30e5cc6ee0ff160c8cc51850c79dd87b3418b7f0",
+      "research_files": 87,
+      "archive_files": 6,
+      "handoff_foundation_files": 4,
+      "fixed_corpus": 1,
+      "scope": "actual isolated Python checkout and existing validators; not all later metadata commits or whole repository global CI",
+      "independent_archive_readback": {
+        "ref": "169225ccabee70bc42fc6a408685fd32d59f98d7",
+        "path": "knowledge_engineering/ke02_formula_knowledge/handoff_archive_readback.json",
+        "status": "PASS",
+        "files": 6
+      }
+    }
   },
   "prohibitions": [
     "no main writes",
@@ -174,5 +203,15 @@
     "no branch/PR deletion",
     "no original research data overwrite",
     "no unapproved clinical enablement"
-  ]
+  ],
+  "control_review": {
+    "status": "ready_for_control_review_with_external_gaps",
+    "entry": "knowledge_engineering/ke02_formula_knowledge/HANDOFF.md",
+    "research_snapshot_unchanged": true,
+    "external_audit_domains": [
+      "desktop and old Work/Codex assets",
+      "inaccessible full conversation and auxiliary handoffs"
+    ],
+    "main_or_pr_changes": false
+  }
 }
