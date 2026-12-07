@@ -285,7 +285,16 @@
       "access_date": "2026-12-02"
     }
   ],
-  "repo_inventory": "handoff/remote_inventory_20261207.json (pending isolated audit result, if not present use pinned tree and comparison)",
+  "repo_inventory": {
+    "path": "handoff/remote_inventory_20261207.json",
+    "fixed_pre_handoff_ref": "a4c3f83de6063fe7316b90e343504cf0a34945cc",
+    "audit_commit": "1408230f411c6403b517a7b86a38ca1b4f32c1ba",
+    "workflow_run": 47733376133,
+    "artifact_id": 16022716615,
+    "artifact_zip_sha256": "366b4018d7c95bb22a99a574561b4c09d5d3cd7a6c1fccb3f2c7aad10d1c646d",
+    "runner_json_sha256": "5b01d586cb53a8b982bce3018c08c18020d66ff0eb332071e4970a8bc6095230",
+    "status": "python_audit_success; downloaded runner artifact; 73 files, 2,725,304 bytes; 50 JSON/JSONL syntax passes; three original validators rerun pass"
+  },
   "derived_records": "qa01/decoder_and_visual_review_20261204.json and visual_review_batch02–09; page-level SHA256 in individual receipts",
   "access_warning": "Private Library path is an index, not a cross-account grant. New agent must obtain owner-authorized export or approved shared private storage; do not put credentials or private signed URLs in GitHub. No new agent access was tested.",
   "supersedes_status_only": [
@@ -294,5 +303,6 @@
     "qa01/scan_acquisition_receipt_20261204.json",
     "qa01/QA01_STATUS.md"
   ],
-  "unverified_local": "Cannot inspect user's Mac, downloads or other agents' private environments. Current container actual archive and evidence bytes verified. Other external witnesses are research dependencies, not proven lost files."
+  "unverified_local": "Cannot inspect user's Mac, downloads or other agents' private environments. Current container actual archive and evidence bytes verified. Other external witnesses are research dependencies, not proven lost files.",
+  "recovery_note": "Original user upload CRC and 5 payloads matched all five archived originals, so no need to copy redundant wrapper. Prior low-resolution smoke TIFF and historic cover/title views not separately persisted; original files and rendering method available, no claim of byte-exact recovery of unregistered historical derivatives. NCL actual two page PNGs and current 100 CADAL pages plus 6 auxiliary images preserved byte-for-byte."
 }
