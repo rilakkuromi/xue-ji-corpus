@@ -1,0 +1,114 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "XJ coordination handoff",
+  "verified_commit": "cacf8b6639807d1b3bb9d5fcf00eb12a5d1a3af7",
+  "previous_commit": "77267feb20f4e8d8cadf11c74a65d5f97c58224f",
+  "checks": {
+    "eight_files_read": true,
+    "all_blob_shas_match": true,
+    "all_five_json_parse": true,
+    "metadata_regex_clean_changed_files": true,
+    "only_specialist_docs_changed": true,
+    "tree_complete": true,
+    "thirteen_handoffs_read": true,
+    "two_archives_indexed": true,
+    "head_matches": true,
+    "main_unchanged": true
+  },
+  "files": [
+    {
+      "path": "research/expansion/xj-coordination-handoff/RESEARCH_BASELINE.md",
+      "blob_sha": "17953d61e1244b344d8531b1cc42a36254580aea",
+      "bytes": 7270,
+      "metadata_findings": [],
+      "json_valid": null
+    },
+    {
+      "path": "research/expansion/xj-coordination-handoff/AGENT_PROTOCOL.md",
+      "blob_sha": "64f232ce9da666623638a65c37b80d4a14d21050",
+      "bytes": 7334,
+      "metadata_findings": [],
+      "json_valid": null
+    },
+    {
+      "path": "research/expansion/xj-coordination-handoff/ASSETS.json",
+      "blob_sha": "99cc6731ab59b87f9d66c2e6e2828a00be3c375b",
+      "bytes": 18313,
+      "metadata_findings": [],
+      "json_valid": true
+    },
+    {
+      "path": "research/expansion/xj-coordination-handoff/TASKS.json",
+      "blob_sha": "7c3b6830d9a15f99372a0e3b4b493655798b5a8f",
+      "bytes": 5760,
+      "metadata_findings": [],
+      "json_valid": true
+    },
+    {
+      "path": "research/expansion/xj-coordination-handoff/MIGRATION.json",
+      "blob_sha": "e5c845c19126dc26d005a0072b975615f19a25f3",
+      "bytes": 4302,
+      "metadata_findings": [],
+      "json_valid": true
+    },
+    {
+      "path": "research/expansion/xj-coordination-handoff/HANDOFF.md",
+      "blob_sha": "80a0cc662b3e745e3fb21a03fcef9588e1ac92fb",
+      "bytes": 5312,
+      "metadata_findings": [],
+      "json_valid": null
+    },
+    {
+      "path": "research/expansion/xj-coordination-handoff/VALIDATION.json",
+      "blob_sha": "e285bbdbd56230c8effa4341c532023ad3b8c7a3",
+      "bytes": 3126,
+      "metadata_findings": [],
+      "json_valid": true
+    },
+    {
+      "path": "research/expansion/xj-coordination-handoff/SPECIALIST_ENTRY_REGISTER.json",
+      "blob_sha": "8bae98e6a7645dc56282a6db8fe7b90e063734da",
+      "bytes": 8843,
+      "metadata_findings": [],
+      "json_valid": true
+    }
+  ],
+  "changed_paths": [
+    "research/expansion/xj-coordination-handoff/AGENT_PROTOCOL.md",
+    "research/expansion/xj-coordination-handoff/ASSETS.json",
+    "research/expansion/xj-coordination-handoff/HANDOFF.md",
+    "research/expansion/xj-coordination-handoff/MIGRATION.json",
+    "research/expansion/xj-coordination-handoff/RESEARCH_BASELINE.md",
+    "research/expansion/xj-coordination-handoff/SPECIALIST_ENTRY_REGISTER.json",
+    "research/expansion/xj-coordination-handoff/TASKS.json",
+    "research/expansion/xj-coordination-handoff/VALIDATION.json"
+  ],
+  "previous_ci": {
+    "run_id": 47771716357,
+    "job_id": 146469480064,
+    "conclusion": "failure",
+    "failed_step": "Publication metadata boundary",
+    "finding_count": 8,
+    "root_cause": "新增协调文本含非研究元数据；已清理，不修改校验器。结构、原文摘要、待审继承、冻结样本、观察与快照、来源证据声明检查通过；简体阅读稿测试跳过。",
+    "logs": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47771716357"
+  },
+  "current_ci": [
+    {
+      "id": 47811368382,
+      "status": "queued",
+      "conclusion": null,
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811368382"
+    }
+  ],
+  "validation_limit": "对固定提交新增文件执行与原发布检查一致的正则条件及远端Blob校验；未本地执行全库Python；CI以实际完成结果为准。原VALIDATION.json保留历史SHA-256及历史核验，不应用于修订文件。",
+  "transfer": {
+    "known_specialist_outputs": "全部已登记并持久化，8份已回读；历史调查无已下载独立资产记录",
+    "accessible_environment": "当前挂载无文件、无Git工作树；原设备不可访问",
+    "local_device_clearance": "全局原设备盘点由现有项目总控及对应执行方确认，不能标记已完成",
+    "historical_evidence_gap": "前期未保留的内部检索结果详情无法完整重建；已保存已知来源及定位。未取得原件为后续研究缺口",
+    "project_entry": "当前主控main未见PROJECT_HANDOFF.md；由现有项目总控注册此固定入口",
+    "scientific_research": "frozen; unfinished research registered only",
+    "acceptance": "本专项已知成果可由仓库独立读取；最终接管验收仍待CI结果、项目级入口及原设备资产清点确认，不以文件数宣称100%"
+  },
+  "owner": "现有专项处理本地可访问的移交缺陷；项目总控处理全局入口、main基线和原设备协调；接收方只接续登记的研究任务。"
+}
