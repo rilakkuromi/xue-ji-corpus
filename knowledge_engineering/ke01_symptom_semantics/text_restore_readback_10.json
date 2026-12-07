@@ -1,0 +1,59 @@
+{
+  "method": "raw base64 readback; SHA256; compare recorded Git blob when present",
+  "results": [
+    {
+      "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P087.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "bytes": 3132,
+      "sha256": "b54633fbb5be64e3b2e90aa890c5fcdb4fcbb6e84f1c542ee0550114e7fa1fa6",
+      "git_blob_sha": "9ec4b70f06961eb651eae234c9ed0404ca2adde9",
+      "expected_blob": null,
+      "match": true
+    },
+    {
+      "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P086.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "bytes": 4042,
+      "sha256": "82b35691f1f607c5da6717b2fdb314049ecac7359aa7b4834e5ce2ed69a9f6b8",
+      "git_blob_sha": "2e2b4fe4cea38b375d14de6a91b9b2c8c8093146",
+      "expected_blob": "2e2b4fe4cea38b375d14de6a91b9b2c8c8093146",
+      "match": true
+    },
+    {
+      "path": "outputs/薛己核心医案_结构化样本.md",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "bytes": 9625810,
+      "sha256": "65b0b26472c54ae394bfd99f92a2d36b750a7cd5704c6adaadd829983b1ffe27",
+      "git_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "expected_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "match": true
+    },
+    {
+      "path": "NOTICE.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 3493,
+      "sha256": "67a651ec08e3a54ace5b12a85b118d073308b85ea27eca21566d14581a038075",
+      "git_blob_sha": "daa64aa7a7ecb4d050747a72f273f36b96e6a5d0",
+      "expected_blob": null,
+      "match": true
+    },
+    {
+      "path": "LICENSE-CODE",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1090,
+      "sha256": "a9b5425bf406e658d782f7887643e97b2b9330e89ac48cfac7528cf1f0605d66",
+      "git_blob_sha": "4a083bc630eb5e95eef4831cd26c6acabb305a28",
+      "expected_blob": null,
+      "match": true
+    },
+    {
+      "path": "LICENSE-DATA",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 20138,
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+      "git_blob_sha": "2d58298e6eda10e7204abb52722efbc840db2390",
+      "expected_blob": null,
+      "match": true
+    }
+  ]
+}
