@@ -23,9 +23,17 @@
   "acceptance": "BLOCKED_GITHUB_BINARY_UPLOAD_AND_RECIPIENT_ACCESS",
   "agent_entry": "Project controller reads this entry, resolves latest specialist branch, validates fixed handoff and any actual release receipt; no separate prompt required. Do not start research to compensate for missing transfer. No receipt means no verified GitHub binary transfer.",
   "validation": {
-    "package_preflight": "passed actual Python; six original packages + process archive + manifest SHA256",
-    "upload": "not executed; no binary release upload operation in connected GitHub interface; local DNS api.github.com failed and GitHub CLI/auth unavailable",
+    "package_preflight": "Re-executed actual Python, 8/8 exact SHA256 matched. No upload attempted.",
+    "upload": "Still blocked. Current owner repository list has no dedicated private asset repository; no binary release upload operation; direct DNS unresolved and gh absent.",
     "recipient_access": "not tested",
-    "other_device_scope": "unknown external device data remains explicitly unverified"
-  }
+    "other_device_scope": "unknown external device data remains explicitly unverified",
+    "accessible_local_inventory": {
+      "instances": 91,
+      "unique_sha256": 82,
+      "matched": 91,
+      "unmatched": 0,
+      "excluded_reproducible_cache": 1
+    }
+  },
+  "local_inventory_receipt_path": "research/expansion/xj01-bibliography/handoff/LOCAL_ASSET_CLOSURE_20261207.json"
 }
