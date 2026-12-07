@@ -180,43 +180,154 @@
   "own_assets": [
     {
       "path": "RESEARCH_BASELINE.md",
-      "source": "本对话历史研究结论及可定位证据",
+      "source": "前期研究结论及可定位证据",
       "rights": "研究摘要及链接，未复制受限图像",
-      "status": "本轮提交候选"
+      "status": "已保存至主控仓库研究分支，待审核",
+      "original_verified_commit": "77267feb20f4e8d8cadf11c74a65d5f97c58224f",
+      "note": "历史版摘要见VALIDATION.json；最新文件以当前移交分支固定提交及验收记录为准"
     },
     {
       "path": "AGENT_PROTOCOL.md",
-      "source": "本对话历史分工与Prompt重建",
-      "status": "本轮提交候选"
+      "source": "前期分工与Prompt重建",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "original_verified_commit": "77267feb20f4e8d8cadf11c74a65d5f97c58224f",
+      "note": "历史版摘要见VALIDATION.json；最新文件以当前移交分支固定提交及验收记录为准"
     },
     {
       "path": "TASKS.json",
       "source": "原工作计划及远端核查",
-      "status": "本轮提交候选"
+      "status": "已保存至主控仓库研究分支，待审核",
+      "original_verified_commit": "77267feb20f4e8d8cadf11c74a65d5f97c58224f",
+      "note": "历史版摘要见VALIDATION.json；最新文件以当前移交分支固定提交及验收记录为准"
     },
     {
       "path": "MIGRATION.json",
       "source": "本轮仓库状态",
-      "status": "本轮提交候选"
+      "status": "已保存至主控仓库研究分支，待审核",
+      "original_verified_commit": "77267feb20f4e8d8cadf11c74a65d5f97c58224f",
+      "note": "历史版摘要见VALIDATION.json；最新文件以当前移交分支固定提交及验收记录为准"
     },
     {
       "path": "HANDOFF.md",
       "source": "本轮交接",
-      "status": "本轮提交候选"
+      "status": "已保存至主控仓库研究分支，待审核",
+      "original_verified_commit": "77267feb20f4e8d8cadf11c74a65d5f97c58224f",
+      "note": "历史版摘要见VALIDATION.json；最新文件以当前移交分支固定提交及验收记录为准"
     }
   ],
   "unverified": [
     {
       "asset": "用户设备Downloads、本地Git未提交/未推送成果及其他临时文件",
       "status": "无法核实",
-      "last_known_location": "用户本地或其他执行环境；本专项历史对话未报告下载",
-      "recovery": "在有本地访问权限的Work中盘点目录、git status/log、sha256后由所属专项登记；不要认定不存在"
+      "last_known_location": "原设备或其他执行环境；本专项初始调查无已下载独立资产的记录",
+      "recovery": "现有项目总控或原设备执行方盘点归档；当前独立运行环境挂载目录为空，未发现本专项二进制、工作区或待推送文件。不能由此认定原设备无文件。"
     },
     {
-      "asset": "历史网络检索结果的内部引用及部分馆藏影像",
+      "asset": "早期网络检索引用细节与未取得的馆藏影像",
       "status": "无法核实",
-      "recovery": "按RESEARCH_BASELINE.md稳定目录线索逐件重新定位；XJ-01负责"
+      "recovery": "历史调查未取得完整原件，保留已有定位线索；未开展的原件取得及书目核实为后续研究任务，非本专项已下载材料待归档。未保留的早期检索详情列作历史证据缺口。"
     }
   ],
-  "hash_policy": "Git blob SHA与文件SHA-256不同；专项二进制的大小、SHA-256见其自有资产登记，不能从树SHA推定。未访问本地/二进制不得虚构hash。交接新文件的SHA-256在回读验证报告单列。"
+  "hash_policy": "Git blob SHA与文件SHA-256不同；专项二进制的大小、SHA-256见其自有资产登记，不能从树SHA推定。未访问本地/二进制不得虚构hash。交接新文件的SHA-256在回读验证报告单列。 2026-12-07修订保留历史验证记录，不以旧摘要冒充修订文件摘要。",
+  "latest_xj_branch_snapshot": [
+    {
+      "branch": "research/xj01-bibliography",
+      "sha": "4707d0b5e0d6a584a83ba365dc6bee5412ec4e44",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/4707d0b5e0d6a584a83ba365dc6bee5412ec4e44",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    },
+    {
+      "branch": "research/xj02-pediatrics-minor",
+      "sha": "c281bf68f35d33b758424c758595ffe8fbb6db27",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/c281bf68f35d33b758424c758595ffe8fbb6db27",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    },
+    {
+      "branch": "research/xj02-scan-witnesses",
+      "sha": "08cec29857f147bcff8aa2c1758b99314b9aeeae",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/08cec29857f147bcff8aa2c1758b99314b9aeeae",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    },
+    {
+      "branch": "research/xj03-baoying-cuoyao",
+      "sha": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    },
+    {
+      "branch": "research/xj03-baoying-cuoyao-validation",
+      "sha": "e7ac18fc8f6163cfaa36728ce851ba6b92b989dd",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/e7ac18fc8f6163cfaa36728ce851ba6b92b989dd",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    },
+    {
+      "branch": "research/xj04-furen-liangfang",
+      "sha": "fa2aa92b406d5183182f2da9523cecd4b41e825c",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/fa2aa92b406d5183182f2da9523cecd4b41e825c",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    },
+    {
+      "branch": "research/xj04-furen-liangfang-validation",
+      "sha": "1408230f411c6403b517a7b86a38ca1b4f32c1ba",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/1408230f411c6403b517a7b86a38ca1b4f32c1ba",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    },
+    {
+      "branch": "research/xj05-final-asset-archive-20261207",
+      "sha": "90e762c6f4546593e0b7d4af050b420a707589c9",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/90e762c6f4546593e0b7d4af050b420a707589c9",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    },
+    {
+      "branch": "research/xj05-mingyi-zazhu",
+      "sha": "f5d2af6538a9f187efd4ad6ce28681ac5ba31a54",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/f5d2af6538a9f187efd4ad6ce28681ac5ba31a54",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    },
+    {
+      "branch": "research/xj05-mingyi-zazhu-validation",
+      "sha": "4194353df87cdc67d60c02d3c69278afb9e250e2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/4194353df87cdc67d60c02d3c69278afb9e250e2",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    },
+    {
+      "branch": "research/xj05-scan-witnesses",
+      "sha": "7bb6a16930c8861aebf59d52b29a86a95e18b4b6",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/7bb6a16930c8861aebf59d52b29a86a95e18b4b6",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    },
+    {
+      "branch": "research/xj06-ophthalmology-diagnostics",
+      "sha": "03e05cd2e96eef5a43f3d5fc0ef4508fc4ae5fe3",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/03e05cd2e96eef5a43f3d5fc0ef4508fc4ae5fe3",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    },
+    {
+      "branch": "research/xj07-aux-source-infrastructure",
+      "sha": "0066a15d8835abb689f1d8120337cf4f08af7feb",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/0066a15d8835abb689f1d8120337cf4f08af7feb",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    },
+    {
+      "branch": "research/xj07-public-originals-archive",
+      "sha": "7a1e3044ab31525f19c3c3a50a6782d2956658eb",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/7a1e3044ab31525f19c3c3a50a6782d2956658eb",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    },
+    {
+      "branch": "research/xj07-surgery-expansion",
+      "sha": "8726a062b35e8e730cf0d7088bc0031066bed7b8",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/8726a062b35e8e730cf0d7088bc0031066bed7b8",
+      "verification": "branch ref observed; individual asset verification belongs to specialist"
+    }
+  ],
+  "local_check": {
+    "date": "2026-12-07",
+    "accessible_mount": "/mnt/data",
+    "entries": 0,
+    "git_worktree": false,
+    "original_device": "not_accessible",
+    "known_own_binary_assets": 0,
+    "scope": "仅当前独立运行环境；不代表其他专项或原设备"
+  }
 }
