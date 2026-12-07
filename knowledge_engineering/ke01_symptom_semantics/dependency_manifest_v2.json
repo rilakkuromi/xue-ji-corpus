@@ -1,0 +1,2519 @@
+{
+  "version": "1.0",
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "scope": "existing KE-01 evidence only; do not reacquire unused or unfinished research materials",
+  "prior_handoff": "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+  "source_archive": {
+    "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+    "path": "research/scan_images/manifest.jsonl",
+    "git_blob": "2be2b6ed0436d6ac3642306b9b76fba763007b84",
+    "branches_observed": [
+      {
+        "branch": "research/scan-image-archive"
+      },
+      {
+        "branch": "research/xj02-scan-witnesses"
+      },
+      {
+        "branch": "research/xj05-scan-witnesses"
+      }
+    ]
+  },
+  "counts": {
+    "mapping_cases": 29,
+    "case_rows": 35,
+    "case_coverage": 29,
+    "full_page_images": 31,
+    "image_and_crop_files": 32,
+    "pinned_text_dependencies": 78,
+    "external_historical_page_links": 8
+  },
+  "text_dependencies": [
+    {
+      "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "3323cda934b60d9bf5bea8d1b688e4cbf183d57c",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "ccc2d00f9318ed6a86a4cf3ecd51e2f87a0770e2",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "de39147cd1cea4133fd2d2e62b3ac164c3dc5a4d",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V4-P086-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "0ddd39b0cd0f888e46e8cb37cf8136ed7a3dc5ed",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V4-P086-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "9d2707254ad4d6574ffd6ee4dea26fa6ecc382a4",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P010-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "e40de068435ff835d4d062a241a904a0ef1b1162",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P010-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P098-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "5c23be79c1b5baa9fa9d0a49c8ca99079650e8fe",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P098-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P020-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "6c92a1a62854a2693a82aa61c9ba4e143b6ed38b",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P020-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P122-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "6d467a7e4da900d56a5b31ed7cf4faaa38d1a18e",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P122-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "92f497cc7b45277631286c571910e3699d1a3976",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "1160dabfe6962792614b7aa6796e44246bf2c962",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0061.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "b20f43ba4912c1a7ce6019aa763acb3024980bda",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0061.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P011-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "679ed801cc0086b22823be88f2498811ddf7715a",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P011-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P072.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "08ff83fed644c296b9d25f8f17f8576f72e08d06",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P072.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V2-P006-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "f86be3d9fc9f674282855fe2ab59b6aebe220b39",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V2-P006-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P022-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "830a7275fe9edaa43f57b345cc3cb82f3e6b8c2d",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P022-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P021-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "7811e2f578ff6c0be2bb46c49c0cd00cbc91e747",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P021-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V1-P082-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "b20b8ebc35c731d021766b5a649387b887feb818",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/WKSY/XJ-WKSY-C-V1-P082-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "238f898d08f2e9f9e0294d08e48eb8f0c28b5b8f",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0234.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "0db245ed71129e35184e7199e95383de053b4299",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0234.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0119.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "ec2834026b3345991957d5cb87e0cc6a9bf23686",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0119.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0546.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "5b4c946b8a2d6683df7e3f9e11d641f1617cb124",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0546.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0185.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "fd82644a710003cf9d688d654d36ae48e8c0d47f",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0185.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0052.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "14fda22b5a927ded5b6897bd10842e7dff528315",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0052.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P075.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "aca8e76fa7024e71b0babbd09cf6b30e499f3570",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P075.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P080.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "14a9179316fac9bf02ab2e35b805a32a58c9363e",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P080.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P081.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "3aae23afa666186268e9618ad575de2823d912da",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P081.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P087.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "dca2daf4c40d490e6f8a1b29be76ccee98ef028b",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P087.md"
+    },
+    {
+      "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P086.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "expected_blob": "be0538c5e56f357d2f608c231373e86096d3352a",
+      "role": "simplified evidence",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P086.md"
+    },
+    {
+      "path": "research/print_case_reviews/BYCY_V5_L0046_2026-11-02.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0046"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0046_2026-11-02.json"
+    },
+    {
+      "path": "research/samples/print_case_bycy_v5_l0046_2026-11-02.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0046"
+      ],
+      "expected_blob": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0046_2026-11-02.json"
+    },
+    {
+      "path": "research/print_case_reviews/KCLY_H1_P012_2026-10-28.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-KCLY-C-H1-P012-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P012_2026-10-28.json"
+    },
+    {
+      "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-KCLY-C-H1-P012-1"
+      ],
+      "expected_blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p012_2026-10-28.json"
+    },
+    {
+      "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P064"
+      ],
+      "expected_blob": "6918eb9a7bee951c1c50fa92795019e775eef3a8",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json"
+    },
+    {
+      "path": "research/iiif_reviews/LZWKFH_V4_P086_2026-12-01.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-LZWKFH-C-V4-P086-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/iiif_reviews/LZWKFH_V4_P086_2026-12-01.json"
+    },
+    {
+      "path": "research/samples/iiif_case_lzwkfh_v4_p086.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-LZWKFH-C-V4-P086-1"
+      ],
+      "expected_blob": "19d9fbb02b0664ac367b902a9b044f9c9b868ce9",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/iiif_case_lzwkfh_v4_p086.json"
+    },
+    {
+      "path": "research/print_case_reviews/NKCZ_V1_P106_2026-10-30.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-NKCZ-C-V1-P106-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P106_2026-10-30.json"
+    },
+    {
+      "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-NKCZ-C-V1-P106-1"
+      ],
+      "expected_blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p106_2026-10-30.json"
+    },
+    {
+      "path": "research/print_case_reviews/NKCZ_V1_P010_1_2026-11-09.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-NKCZ-C-V1-P010-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P010_1_2026-11-09.json"
+    },
+    {
+      "path": "research/samples/print_case_nkcz_v1_p010_1_2026-11-09.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-NKCZ-C-V1-P010-1"
+      ],
+      "expected_blob": "106a6e7d2df137ed93a6af70e564bd136f74640d",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p010_1_2026-11-09.json"
+    },
+    {
+      "path": "research/print_case_reviews/NKZY_V1_P098_1_2026-12-01.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-NKZY-C-V1-P098-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/print_case_reviews/NKZY_V1_P098_1_2026-12-01.json"
+    },
+    {
+      "path": "research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-NKZY-C-V1-P098-1"
+      ],
+      "expected_blob": "e4063d04c3dea63a5dc226c2e89768b4155ba482",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json"
+    },
+    {
+      "path": "research/print_case_reviews/NKZY_V1_P020_1_2026-11-19.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-NKZY-C-V1-P020-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKZY_V1_P020_1_2026-11-19.json"
+    },
+    {
+      "path": "research/samples/print_case_nkzy_v1_p020_1_2026-11-19.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-NKZY-C-V1-P020-1"
+      ],
+      "expected_blob": "7268a6c0d397b115a8a7a4c0757b850bf91442c1",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkzy_v1_p020_1_2026-11-19.json"
+    },
+    {
+      "path": "research/print_case_reviews/WKSY_V2_P122_1_2026-11-09.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-WKSY-C-V2-P122-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/WKSY_V2_P122_1_2026-11-09.json"
+    },
+    {
+      "path": "research/samples/print_case_wksy_v2_p122_1_2026-11-09.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-WKSY-C-V2-P122-1"
+      ],
+      "expected_blob": "02a36e08c7a6283f029b80adbba56239bae96799",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_wksy_v2_p122_1_2026-11-09.json"
+    },
+    {
+      "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-ZTLY-C-V1-P022-1"
+      ],
+      "expected_blob": "fbff6cac9cc04ab2d1310e08ef05df41702989e9",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json"
+    },
+    {
+      "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-ZTLY-C-V1-P028-1"
+      ],
+      "expected_blob": "e1a6c0dca166313713aaa4c19eb016daa596ca98",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json"
+    },
+    {
+      "path": "research/print_case_reviews/BYCY_V5_L0061_2026-11-02.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0061"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0061_2026-11-02.json"
+    },
+    {
+      "path": "research/samples/print_case_bycy_v5_l0061_2026-11-02.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0061"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0061_2026-11-02.json"
+    },
+    {
+      "path": "research/print_case_reviews/KCLY_H1_P011_2026-10-28.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-KCLY-C-H1-P011-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P011_2026-10-28.json"
+    },
+    {
+      "path": "research/samples/print_case_kcly_h1_p011_2026-10-28.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-KCLY-C-H1-P011-1"
+      ],
+      "expected_blob": "ed974d2b96641c7b58bd6d2f2a3f46ded8824cba",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json"
+    },
+    {
+      "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P072.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P072"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P072.json"
+    },
+    {
+      "path": "research/iiif_reviews/LZWKFH_V2_P006_1_2026-12-01.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-LZWKFH-C-V2-P006-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/iiif_reviews/LZWKFH_V2_P006_1_2026-12-01.json"
+    },
+    {
+      "path": "research/samples/iiif_case_lzwkfh_v2_p006_1.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-LZWKFH-C-V2-P006-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/iiif_case_lzwkfh_v2_p006_1.json"
+    },
+    {
+      "path": "research/print_case_reviews/NKCZ_V1_P022_1_2026-11-30.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-NKCZ-C-V1-P022-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P022_1_2026-11-30.json"
+    },
+    {
+      "path": "research/samples/print_case_nkcz_v1_p022_1_2026-11-30.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-NKCZ-C-V1-P022-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p022_1_2026-11-30.json"
+    },
+    {
+      "path": "research/print_case_reviews/NKZY_V1_P021_1_2026-11-19.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-NKZY-C-V1-P021-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKZY_V1_P021_1_2026-11-19.json"
+    },
+    {
+      "path": "research/samples/print_case_nkzy_v1_p021_1_2026-11-19.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-NKZY-C-V1-P021-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkzy_v1_p021_1_2026-11-19.json"
+    },
+    {
+      "path": "research/print_case_reviews/WKSY_V1_P082_1_2026-12-01.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-WKSY-C-V1-P082-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/print_case_reviews/WKSY_V1_P082_1_2026-12-01.json"
+    },
+    {
+      "path": "research/samples/print_case_wksy_v1_p082_1_2026-12-01.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-WKSY-C-V1-P082-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_wksy_v1_p082_1_2026-12-01.json"
+    },
+    {
+      "path": "research/print_case_reviews/ZTLY_V1_P034_1_2026-11-24.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-ZTLY-C-V1-P034-1"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/ZTLY_V1_P034_1_2026-11-24.json"
+    },
+    {
+      "path": "research/samples/print_case_ztly_v1_p034_1_2026-11-24.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-ZTLY-C-V1-P034-1"
+      ],
+      "expected_blob": "d124f8761e5ce53e03907ca5c2b9c296711931e0",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_ztly_v1_p034_1_2026-11-24.json"
+    },
+    {
+      "path": "research/print_case_reviews/BYCY_V5_L0234_2026-11-04.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0234"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0234_2026-11-04.json"
+    },
+    {
+      "path": "research/samples/print_case_bycy_v5_l0234_2026-11-04.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0234"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0234_2026-11-04.json"
+    },
+    {
+      "path": "research/djvu_reviews/BYCY_CADAL_2026-11-05.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0119",
+        "XJ-BYCY-C-V5-L0546",
+        "XJ-BYCY-C-V5-L0185"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/djvu_reviews/BYCY_CADAL_2026-11-05.json"
+    },
+    {
+      "path": "research/samples/djvu_cases_bycy.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0119",
+        "XJ-BYCY-C-V5-L0546",
+        "XJ-BYCY-C-V5-L0185"
+      ],
+      "expected_blob": "7e3dc8c07bea692881cff69d40aa2a0f2193e5f1",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/djvu_cases_bycy.json"
+    },
+    {
+      "path": "research/print_case_reviews/BYCY_V5_L0052_2026-11-04.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0052"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0052_2026-11-04.json"
+    },
+    {
+      "path": "research/samples/print_case_bycy_v5_l0052_2026-11-04.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0052"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0052_2026-11-04.json"
+    },
+    {
+      "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P075.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P075"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P075.json"
+    },
+    {
+      "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P080.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P080"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P080.json"
+    },
+    {
+      "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P081.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P081"
+      ],
+      "expected_blob": "d231a78753fe43f836fa52998655a06f73b9fe7d",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P081.json"
+    },
+    {
+      "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P087.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P087"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P087.json"
+    },
+    {
+      "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P086.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "role": "registered transcription or alignment",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P086"
+      ],
+      "expected_blob": "2e2b4fe4cea38b375d14de6a91b9b2c8c8093146",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P086.json"
+    },
+    {
+      "path": "outputs/薛己核心医案_结构化样本.md",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "expected_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "role": "frozen corpus",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md"
+    },
+    {
+      "path": "NOTICE.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "role": "license",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/NOTICE.md"
+    },
+    {
+      "path": "LICENSE-CODE",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "role": "license",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/LICENSE-CODE"
+    },
+    {
+      "path": "LICENSE-DATA",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "role": "license",
+      "case_ids": [],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/LICENSE-DATA"
+    }
+  ],
+  "image_dependencies": [
+    {
+      "path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0007.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "b114153313f76406b73662dec8bfc0d706805e1678237a27c5f0e31597f785f4",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0046",
+        "XJ-BYCY-C-V5-L0052"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0013_保嬰粹要.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0013，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0007.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0008.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "08c9ddcf5395adfb4bd3916166fea6f79d5678a93c05fcc106f69fd7b6490ea5",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0061"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0013_保嬰粹要.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0013，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0008.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0017.png",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "4446fcb4b7b8a837cacd350ac22e348488d66e2ffa197cc1812db30b8fb3b4eb",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0119"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:CADAL06040558_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94.djvu",
+      "attribution": "浙江大学馆藏，CADAL 06040558，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/BYCY/CADAL06040558/djvu-0017.png"
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0018.png",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "4c5e98634c45c7d410843d96f974925fe932d36e24a4b858944c667d9ac9e95b",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0119"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:CADAL06040558_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94.djvu",
+      "attribution": "浙江大学馆藏，CADAL 06040558，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/BYCY/CADAL06040558/djvu-0018.png"
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0026.png",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "69e4ef06316367b8504463227ce942cafa033f7b4b0d3c598ceba5bcf786c882",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0185"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:CADAL06040558_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94.djvu",
+      "attribution": "浙江大学馆藏，CADAL 06040558，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/BYCY/CADAL06040558/djvu-0026.png"
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0027.png",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "9e3d28257baea463982c91151cf64100b3c6057ca07e1aec7a13ead107c29662",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0185"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:CADAL06040558_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94.djvu",
+      "attribution": "浙江大学馆藏，CADAL 06040558，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/BYCY/CADAL06040558/djvu-0027.png"
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0018.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "15e2d235fcb858dc08632f088a874846163d2842f57764490a61899b9bc4f565",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0234"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0013_保嬰粹要.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0013，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0018.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0071.png",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "f395a5222953378947e6612e99198f78a561b26121adac87d9365dec21391b96",
+      "case_ids": [
+        "XJ-BYCY-C-V5-L0546"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:CADAL06040558_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94.djvu",
+      "attribution": "浙江大学馆藏，CADAL 06040558，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/BYCY/CADAL06040558/djvu-0071.png"
+    },
+    {
+      "path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0006.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "ef09489a5ab86d82f01e1834f4b96e576e41228b2164ed207634b66bb570b3d2",
+      "case_ids": [
+        "XJ-KCLY-C-H1-P011-1",
+        "XJ-KCLY-C-H1-P012-1"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0014，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0006.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0026.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "4f109b2408b032a483faf0e2c4d6b452e40a33bcfe44719836615d4bd0a2194d",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P064"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0010，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0026.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0027.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "fcab824784966f70dc9ce9703e33808f3ac8bb36e43a6547938d5f014558bd11",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P064"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0010，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0027.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0029.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "0f30105f5b6256cea672e72183fead4141981610330ceac8e7c975c107ea9e49",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P072"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0010，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0029.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0030.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "91a2c90a966956462ee9fd3246a06886804d4ecfc8983017cf59a752c15c2acf",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P075"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0010，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0030.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0032.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "ce0bb3d3f95dbe46c3535d047fd8f4d18a6f71d9558774cd1e7e512828db12aa",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P080",
+        "XJ-LYJY-C-V1-P081"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0010，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0032.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0033.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "90f3fcce2b666051b1f502cae4dcfdcba8e2a18248cce5e00ebf70ffb3100464",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P086"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0010，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0033.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0034.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "e05de19f060888f575aca39af53306cb7b07a40b2aaa13bad8f4ae8921d0ebee",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P087"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0010，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0034.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-1-0022.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "6b61e19ba5c50d68c74ee1f2961cd4e5b9c867c5ea71fc67df5604990d9fce50",
+      "case_ids": [
+        "XJ-LZWKFH-C-V2-P006-1"
+      ],
+      "rights_status": "public_domain_institution_terms",
+      "rights_url": "https://www.lib.u-tokyo.ac.jp/ja/library/general/reuse",
+      "attribution": "Image courtesy of the University of Tokyo General Library – 立齋外科發揮 8巻 [1] (V11:1104).",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-1-0022.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-2-0039.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "ebde19297baa64eee630b2d07a29b0dce845132597718f26727fee6fe99cb1d9",
+      "case_ids": [
+        "XJ-LZWKFH-C-V4-P086-1"
+      ],
+      "rights_status": "public_domain_institution_terms",
+      "rights_url": "https://www.lib.u-tokyo.ac.jp/ja/library/general/reuse",
+      "attribution": "Image courtesy of the University of Tokyo General Library – 立齋外科發揮 8巻 [2] (V11:1104). Ancillary image cropped from the corresponding full canvas.",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-2-0039.jpg"
+    },
+    {
+      "path": "research/scan_images/crops/LZWKFH/XJ-LZWKFH-C-V4-P086-1/01.png",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "8c22362732a8495cc20e50cee31ab907d18b03b4f29a9ac1a4ea5373c95de67d",
+      "case_ids": [
+        "XJ-LZWKFH-C-V4-P086-1"
+      ],
+      "rights_status": "public_domain_institution_terms",
+      "rights_url": "https://www.lib.u-tokyo.ac.jp/ja/library/general/reuse",
+      "attribution": "Image courtesy of the University of Tokyo General Library – 立齋外科發揮 8巻 [2] (V11:1104). Ancillary image cropped from the corresponding full canvas.",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/crops/LZWKFH/XJ-LZWKFH-C-V4-P086-1/01.png"
+    },
+    {
+      "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0007.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "a2e89e75b6420b1b503a76b89d395d68c3f1dc7957e7ad8d3fb43307f463c881",
+      "case_ids": [
+        "XJ-NKCZ-C-V1-P010-1"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0009，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0007.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0008.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "1dff41b06012837611db801310aecaa8adc4f5358a144e94d5fa2d89013bb498",
+      "case_ids": [
+        "XJ-NKCZ-C-V1-P010-1"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0009，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0008.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0011.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "266b4fe40ae0119e72d9d00304edb0cbfc119b74e044529fa9ea410ba6beef0f",
+      "case_ids": [
+        "XJ-NKCZ-C-V1-P022-1"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0009，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0011.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0012.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "73f43e7bc9a3d7b17d8f1ec6fb08e78050129c194217bb6656caae9bbd970dad",
+      "case_ids": [
+        "XJ-NKCZ-C-V1-P022-1"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0009，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0012.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0038.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "d445ded47a488e39b807d60938568fda5440b12b860f7e61dd461d5e8220429c",
+      "case_ids": [
+        "XJ-NKCZ-C-V1-P106-1"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0009，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0038.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0010.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "235df2c900efbec066c45d410e2cd493d2aba8b4e39c08dbebc7a0cffa88feb3",
+      "case_ids": [
+        "XJ-NKZY-C-V1-P020-1",
+        "XJ-NKZY-C-V1-P021-1"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0008，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0010.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0037.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "ae9eef9842b3db248696a6e6afbb1026be564f0a75ff6632d1c71c164d9590ce",
+      "case_ids": [
+        "XJ-NKZY-C-V1-P098-1"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0008，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0037.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0037.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "fddab97425d1c74a6ed15359677ba6a6115252d0daee1447e26931bdce079254",
+      "case_ids": [
+        "XJ-WKSY-C-V1-P082-1"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0005，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0037.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0083.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "64485282cd043f208611ec82e7cb7cdd20b694b988bf8b54c35b6213e94256bc",
+      "case_ids": [
+        "XJ-WKSY-C-V2-P122-1"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0005，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0083.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0012.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "eef7b8facf93960bc9fc0eb30bc14216432b27ac0999d16aec9eec777d420b64",
+      "case_ids": [
+        "XJ-ZTLY-C-V1-P022-1"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0011，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0012.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0013.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "b82a7433a132e672263d4da4887ed904c2cafd34951423df8f5c3240c9d7e876",
+      "case_ids": [
+        "XJ-ZTLY-C-V1-P022-1"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0011，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0013.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0014.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "378958aede19e3e100cc2908b9391d22463820257ae3b46c08a68d88142f4741",
+      "case_ids": [
+        "XJ-ZTLY-C-V1-P028-1"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0011，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0014.jpg"
+    },
+    {
+      "path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0016.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "sha256": "3444c0059ac7946cc8a41f24d90463955162d0e3e2aad8418e75aa7d55fc919b",
+      "case_ids": [
+        "XJ-ZTLY-C-V1-P034-1"
+      ],
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "attribution": "國家圖書館（臺灣），NCL-06248-0011，Wikimedia Commons。",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0016.jpg"
+    }
+  ],
+  "case_image_rows": [
+    {
+      "case_id": "XJ-BYCY-C-V5-L0046",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/NCL-06248-0013_%E4%BF%9D%E5%AC%B0%E7%B2%B9%E8%A6%81.pdf",
+      "source_page": 7,
+      "witness_id": "NCL-06248-0013",
+      "image_path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0007.jpg",
+      "image_sha256": "b114153313f76406b73662dec8bfc0d706805e1678237a27c5f0e31597f785f4",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "6ad34811aff376298258f8b5c6ee358ef4259805c7cc575cd1b069000218ab0c",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 7,
+          "page_half": "right",
+          "column_from_right": 4
+        },
+        {
+          "pdf_page": 7,
+          "page_half": "right",
+          "column_from_right": 5
+        },
+        {
+          "pdf_page": 7,
+          "page_half": "right",
+          "column_from_right": 6
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0052",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/NCL-06248-0013_%E4%BF%9D%E5%AC%B0%E7%B2%B9%E8%A6%81.pdf",
+      "source_page": 7,
+      "witness_id": "NCL-06248-0013",
+      "image_path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0007.jpg",
+      "image_sha256": "b114153313f76406b73662dec8bfc0d706805e1678237a27c5f0e31597f785f4",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "6ad34811aff376298258f8b5c6ee358ef4259805c7cc575cd1b069000218ab0c",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 7,
+          "page_half": "left",
+          "column_from_right": 1
+        },
+        {
+          "pdf_page": 7,
+          "page_half": "left",
+          "column_from_right": 2
+        },
+        {
+          "pdf_page": 7,
+          "page_half": "left",
+          "column_from_right": 3
+        },
+        {
+          "pdf_page": 7,
+          "page_half": "left",
+          "column_from_right": 4
+        },
+        {
+          "pdf_page": 7,
+          "page_half": "left",
+          "column_from_right": 5
+        },
+        {
+          "pdf_page": 7,
+          "page_half": "left",
+          "column_from_right": 6
+        },
+        {
+          "pdf_page": 7,
+          "page_half": "left",
+          "column_from_right": 7
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0061",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/NCL-06248-0013_%E4%BF%9D%E5%AC%B0%E7%B2%B9%E8%A6%81.pdf",
+      "source_page": 8,
+      "witness_id": "NCL-06248-0013",
+      "image_path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0008.jpg",
+      "image_sha256": "08c9ddcf5395adfb4bd3916166fea6f79d5678a93c05fcc106f69fd7b6490ea5",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "6ad34811aff376298258f8b5c6ee358ef4259805c7cc575cd1b069000218ab0c",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 8,
+          "page_half": "right",
+          "column_from_right": 3
+        },
+        {
+          "pdf_page": 8,
+          "page_half": "right",
+          "column_from_right": 4
+        },
+        {
+          "pdf_page": 8,
+          "page_half": "right",
+          "column_from_right": 5
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0119",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/CADAL06040558_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94.djvu",
+      "source_page": 17,
+      "witness_id": "CADAL06040558",
+      "image_path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0017.png",
+      "image_sha256": "4446fcb4b7b8a837cacd350ac22e348488d66e2ffa197cc1812db30b8fb3b4eb",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "616279ce69c2518e4abfce5b5a556361e2c1dbda416b76a635cb51af4ef92138",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "djvu_page": 17,
+          "column_from_right": 7
+        },
+        {
+          "djvu_page": 17,
+          "column_from_right": 8
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0119",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/CADAL06040558_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94.djvu",
+      "source_page": 18,
+      "witness_id": "CADAL06040558",
+      "image_path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0018.png",
+      "image_sha256": "4c5e98634c45c7d410843d96f974925fe932d36e24a4b858944c667d9ac9e95b",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "616279ce69c2518e4abfce5b5a556361e2c1dbda416b76a635cb51af4ef92138",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "djvu_page": 18,
+          "column_from_right": 1
+        },
+        {
+          "djvu_page": 18,
+          "column_from_right": 2
+        },
+        {
+          "djvu_page": 18,
+          "column_from_right": 3
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0185",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/CADAL06040558_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94.djvu",
+      "source_page": 26,
+      "witness_id": "CADAL06040558",
+      "image_path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0026.png",
+      "image_sha256": "69e4ef06316367b8504463227ce942cafa033f7b4b0d3c598ceba5bcf786c882",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "616279ce69c2518e4abfce5b5a556361e2c1dbda416b76a635cb51af4ef92138",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "djvu_page": 26,
+          "column_from_right": 1
+        },
+        {
+          "djvu_page": 26,
+          "column_from_right": 2
+        },
+        {
+          "djvu_page": 26,
+          "column_from_right": 3
+        },
+        {
+          "djvu_page": 26,
+          "column_from_right": 4
+        },
+        {
+          "djvu_page": 26,
+          "column_from_right": 5
+        },
+        {
+          "djvu_page": 26,
+          "column_from_right": 6
+        },
+        {
+          "djvu_page": 26,
+          "column_from_right": 7
+        },
+        {
+          "djvu_page": 26,
+          "column_from_right": 8
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0185",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/CADAL06040558_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94.djvu",
+      "source_page": 27,
+      "witness_id": "CADAL06040558",
+      "image_path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0027.png",
+      "image_sha256": "9e3d28257baea463982c91151cf64100b3c6057ca07e1aec7a13ead107c29662",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "616279ce69c2518e4abfce5b5a556361e2c1dbda416b76a635cb51af4ef92138",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "djvu_page": 27,
+          "column_from_right": 1
+        },
+        {
+          "djvu_page": 27,
+          "column_from_right": 2
+        },
+        {
+          "djvu_page": 27,
+          "column_from_right": 3
+        },
+        {
+          "djvu_page": 27,
+          "column_from_right": 4
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0234",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/NCL-06248-0013_%E4%BF%9D%E5%AC%B0%E7%B2%B9%E8%A6%81.pdf",
+      "source_page": 18,
+      "witness_id": "NCL-06248-0013",
+      "image_path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0018.jpg",
+      "image_sha256": "15e2d235fcb858dc08632f088a874846163d2842f57764490a61899b9bc4f565",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "6ad34811aff376298258f8b5c6ee358ef4259805c7cc575cd1b069000218ab0c",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 18,
+          "page_half": "left",
+          "column_from_right": 5
+        },
+        {
+          "pdf_page": 18,
+          "page_half": "left",
+          "column_from_right": 6
+        },
+        {
+          "pdf_page": 18,
+          "page_half": "left",
+          "column_from_right": 7
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0546",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/CADAL06040558_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94.djvu",
+      "source_page": 71,
+      "witness_id": "CADAL06040558",
+      "image_path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0071.png",
+      "image_sha256": "f395a5222953378947e6612e99198f78a561b26121adac87d9365dec21391b96",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "616279ce69c2518e4abfce5b5a556361e2c1dbda416b76a635cb51af4ef92138",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "djvu_page": 71,
+          "column_from_right": 2
+        },
+        {
+          "djvu_page": 71,
+          "column_from_right": 3
+        },
+        {
+          "djvu_page": 71,
+          "column_from_right": 4
+        },
+        {
+          "djvu_page": 71,
+          "column_from_right": 5
+        },
+        {
+          "djvu_page": 71,
+          "column_from_right": 6
+        },
+        {
+          "djvu_page": 71,
+          "column_from_right": 7
+        },
+        {
+          "djvu_page": 71,
+          "column_from_right": 8
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-KCLY-C-H1-P011-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+      "source_page": 6,
+      "witness_id": "NCL-06248-0014",
+      "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0006.jpg",
+      "image_sha256": "ef09489a5ab86d82f01e1834f4b96e576e41228b2164ed207634b66bb570b3d2",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 6,
+          "page_half": "right",
+          "column_from_right": 8
+        },
+        {
+          "pdf_page": 6,
+          "page_half": "right",
+          "column_from_right": 9
+        },
+        {
+          "pdf_page": 6,
+          "page_half": "left",
+          "column_from_right": 1
+        },
+        {
+          "pdf_page": 6,
+          "page_half": "left",
+          "column_from_right": 2
+        },
+        {
+          "pdf_page": 6,
+          "page_half": "left",
+          "column_from_right": 3
+        },
+        {
+          "pdf_page": 6,
+          "page_half": "left",
+          "column_from_right": 4
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+      "source_page": 6,
+      "witness_id": "NCL-06248-0014",
+      "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0006.jpg",
+      "image_sha256": "ef09489a5ab86d82f01e1834f4b96e576e41228b2164ed207634b66bb570b3d2",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 6,
+          "page_half": "left",
+          "column_from_right": 5
+        },
+        {
+          "pdf_page": 6,
+          "page_half": "left",
+          "column_from_right": 6
+        },
+        {
+          "pdf_page": 6,
+          "page_half": "left",
+          "column_from_right": 7
+        },
+        {
+          "pdf_page": 6,
+          "page_half": "left",
+          "column_from_right": 8
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P064",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "source_page": 26,
+      "witness_id": "NCL-06248-0010",
+      "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0026.jpg",
+      "image_sha256": "4f109b2408b032a483faf0e2c4d6b452e40a33bcfe44719836615d4bd0a2194d",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 26,
+          "page_half": "left",
+          "column_from_right": 4
+        },
+        {
+          "pdf_page": 26,
+          "page_half": "left",
+          "column_from_right": 5
+        },
+        {
+          "pdf_page": 26,
+          "page_half": "left",
+          "column_from_right": 6
+        },
+        {
+          "pdf_page": 26,
+          "page_half": "left",
+          "column_from_right": 7
+        },
+        {
+          "pdf_page": 26,
+          "page_half": "left",
+          "column_from_right": 8
+        },
+        {
+          "pdf_page": 26,
+          "page_half": "left",
+          "column_from_right": 9
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P064",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "source_page": 27,
+      "witness_id": "NCL-06248-0010",
+      "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0027.jpg",
+      "image_sha256": "fcab824784966f70dc9ce9703e33808f3ac8bb36e43a6547938d5f014558bd11",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 27,
+          "page_half": "right",
+          "column_from_right": 1
+        },
+        {
+          "pdf_page": 27,
+          "page_half": "right",
+          "column_from_right": 2
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P072",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "source_page": 29,
+      "witness_id": "NCL-06248-0010",
+      "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0029.jpg",
+      "image_sha256": "0f30105f5b6256cea672e72183fead4141981610330ceac8e7c975c107ea9e49",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 29,
+          "page_half": "left",
+          "column_from_right": 5
+        },
+        {
+          "pdf_page": 29,
+          "page_half": "left",
+          "column_from_right": 6
+        },
+        {
+          "pdf_page": 29,
+          "page_half": "left",
+          "column_from_right": 7
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P075",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "source_page": 30,
+      "witness_id": "NCL-06248-0010",
+      "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0030.jpg",
+      "image_sha256": "91a2c90a966956462ee9fd3246a06886804d4ecfc8983017cf59a752c15c2acf",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 30,
+          "page_half": "left",
+          "column_from_right": 1
+        },
+        {
+          "pdf_page": 30,
+          "page_half": "left",
+          "column_from_right": 2
+        },
+        {
+          "pdf_page": 30,
+          "page_half": "left",
+          "column_from_right": 3
+        },
+        {
+          "pdf_page": 30,
+          "page_half": "left",
+          "column_from_right": 4
+        },
+        {
+          "pdf_page": 30,
+          "page_half": "left",
+          "column_from_right": 5
+        },
+        {
+          "pdf_page": 30,
+          "page_half": "left",
+          "column_from_right": 6
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P080",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "source_page": 32,
+      "witness_id": "NCL-06248-0010",
+      "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0032.jpg",
+      "image_sha256": "ce0bb3d3f95dbe46c3535d047fd8f4d18a6f71d9558774cd1e7e512828db12aa",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 32,
+          "page_half": "right",
+          "column_from_right": 5
+        },
+        {
+          "pdf_page": 32,
+          "page_half": "right",
+          "column_from_right": 6
+        },
+        {
+          "pdf_page": 32,
+          "page_half": "right",
+          "column_from_right": 7
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P081",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "source_page": 32,
+      "witness_id": "NCL-06248-0010",
+      "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0032.jpg",
+      "image_sha256": "ce0bb3d3f95dbe46c3535d047fd8f4d18a6f71d9558774cd1e7e512828db12aa",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 32,
+          "page_half": "right",
+          "column_from_right": 8
+        },
+        {
+          "pdf_page": 32,
+          "page_half": "right",
+          "column_from_right": 9
+        },
+        {
+          "pdf_page": 32,
+          "page_half": "left",
+          "column_from_right": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P086",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "source_page": 33,
+      "witness_id": "NCL-06248-0010",
+      "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0033.jpg",
+      "image_sha256": "90f3fcce2b666051b1f502cae4dcfdcba8e2a18248cce5e00ebf70ffb3100464",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 33,
+          "page_half": "left",
+          "column_from_right": 4
+        },
+        {
+          "pdf_page": 33,
+          "page_half": "left",
+          "column_from_right": 5
+        },
+        {
+          "pdf_page": 33,
+          "page_half": "left",
+          "column_from_right": 6
+        },
+        {
+          "pdf_page": 33,
+          "page_half": "left",
+          "column_from_right": 7
+        },
+        {
+          "pdf_page": 33,
+          "page_half": "left",
+          "column_from_right": 8
+        },
+        {
+          "pdf_page": 33,
+          "page_half": "left",
+          "column_from_right": 9
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P087",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "source_page": 34,
+      "witness_id": "NCL-06248-0010",
+      "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0034.jpg",
+      "image_sha256": "e05de19f060888f575aca39af53306cb7b07a40b2aaa13bad8f4ae8921d0ebee",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 34,
+          "page_half": "right",
+          "column_from_right": 1
+        },
+        {
+          "pdf_page": 34,
+          "page_half": "right",
+          "column_from_right": 2
+        },
+        {
+          "pdf_page": 34,
+          "page_half": "right",
+          "column_from_right": 3
+        },
+        {
+          "pdf_page": 34,
+          "page_half": "right",
+          "column_from_right": 4
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LZWKFH-C-V2-P006-1",
+      "source_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/001/V11_1104_001_0022.tif/full/2600,/0/default.jpg",
+      "source_page": 22,
+      "witness_id": "UTOKYO-V11-1104",
+      "image_path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-1-0022.jpg",
+      "image_sha256": "6b61e19ba5c50d68c74ee1f2961cd4e5b9c867c5ea71fc67df5604990d9fce50",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "6b61e19ba5c50d68c74ee1f2961cd4e5b9c867c5ea71fc67df5604990d9fce50",
+      "rights_status": "public_domain_institution_terms",
+      "column_location": [
+        {
+          "canvas_ordinal_one_based": 22,
+          "page_half": "right",
+          "column_from_right": 15,
+          "start_char_one_based": 1
+        },
+        {
+          "canvas_ordinal_one_based": 22,
+          "page_half": "right",
+          "column_from_right": 16,
+          "start_char_one_based": 1
+        },
+        {
+          "canvas_ordinal_one_based": 22,
+          "page_half": "right",
+          "column_from_right": 17,
+          "start_char_one_based": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LZWKFH-C-V4-P086-1",
+      "source_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/002/V11_1104_002_0039.tif/full/3600,/0/default.jpg",
+      "source_page": 39,
+      "witness_id": "UTOKYO-V11-1104",
+      "image_path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-2-0039.jpg",
+      "image_sha256": "ebde19297baa64eee630b2d07a29b0dce845132597718f26727fee6fe99cb1d9",
+      "crop_path": "research/scan_images/crops/LZWKFH/XJ-LZWKFH-C-V4-P086-1/01.png",
+      "crop_sha256": "8c22362732a8495cc20e50cee31ab907d18b03b4f29a9ac1a4ea5373c95de67d",
+      "source_file_sha256": "ebde19297baa64eee630b2d07a29b0dce845132597718f26727fee6fe99cb1d9",
+      "rights_status": "public_domain_institution_terms",
+      "column_location": [
+        {
+          "page_half": "right",
+          "column_from_right": 11
+        },
+        {
+          "page_half": "right",
+          "column_from_right": 12
+        },
+        {
+          "page_half": "right",
+          "column_from_right": 13
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKCZ-C-V1-P010-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "source_page": 7,
+      "witness_id": "NCL-06248-0009",
+      "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0007.jpg",
+      "image_sha256": "a2e89e75b6420b1b503a76b89d395d68c3f1dc7957e7ad8d3fb43307f463c881",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 7,
+          "page_half": "left",
+          "column_from_right": 9
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKCZ-C-V1-P010-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "source_page": 8,
+      "witness_id": "NCL-06248-0009",
+      "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0008.jpg",
+      "image_sha256": "1dff41b06012837611db801310aecaa8adc4f5358a144e94d5fa2d89013bb498",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 8,
+          "page_half": "right",
+          "column_from_right": 1
+        },
+        {
+          "pdf_page": 8,
+          "page_half": "right",
+          "column_from_right": 2
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKCZ-C-V1-P022-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "source_page": 11,
+      "witness_id": "NCL-06248-0009",
+      "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0011.jpg",
+      "image_sha256": "266b4fe40ae0119e72d9d00304edb0cbfc119b74e044529fa9ea410ba6beef0f",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 11,
+          "page_half": "left",
+          "column_from_right": 9
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKCZ-C-V1-P022-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "source_page": 12,
+      "witness_id": "NCL-06248-0009",
+      "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0012.jpg",
+      "image_sha256": "73f43e7bc9a3d7b17d8f1ec6fb08e78050129c194217bb6656caae9bbd970dad",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 12,
+          "page_half": "right",
+          "column_from_right": 1
+        },
+        {
+          "pdf_page": 12,
+          "page_half": "right",
+          "column_from_right": 2
+        },
+        {
+          "pdf_page": 12,
+          "page_half": "right",
+          "column_from_right": 3
+        },
+        {
+          "pdf_page": 12,
+          "page_half": "right",
+          "column_from_right": 4
+        },
+        {
+          "pdf_page": 12,
+          "page_half": "right",
+          "column_from_right": 5
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKCZ-C-V1-P106-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "source_page": 38,
+      "witness_id": "NCL-06248-0009",
+      "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0038.jpg",
+      "image_sha256": "d445ded47a488e39b807d60938568fda5440b12b860f7e61dd461d5e8220429c",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 38,
+          "page_half": "left",
+          "column_from_right": 3
+        },
+        {
+          "pdf_page": 38,
+          "page_half": "left",
+          "column_from_right": 4
+        },
+        {
+          "pdf_page": 38,
+          "page_half": "left",
+          "column_from_right": 5
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKZY-C-V1-P020-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "source_page": 10,
+      "witness_id": "NCL-06248-0008",
+      "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0010.jpg",
+      "image_sha256": "235df2c900efbec066c45d410e2cd493d2aba8b4e39c08dbebc7a0cffa88feb3",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 10,
+          "page_half": "left",
+          "column_from_right": 5
+        },
+        {
+          "pdf_page": 10,
+          "page_half": "left",
+          "column_from_right": 6
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKZY-C-V1-P021-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "source_page": 10,
+      "witness_id": "NCL-06248-0008",
+      "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0010.jpg",
+      "image_sha256": "235df2c900efbec066c45d410e2cd493d2aba8b4e39c08dbebc7a0cffa88feb3",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 10,
+          "page_half": "left",
+          "column_from_right": 7
+        },
+        {
+          "pdf_page": 10,
+          "page_half": "left",
+          "column_from_right": 8
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKZY-C-V1-P098-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "source_page": 37,
+      "witness_id": "NCL-06248-0008",
+      "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0037.jpg",
+      "image_sha256": "ae9eef9842b3db248696a6e6afbb1026be564f0a75ff6632d1c71c164d9590ce",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 37,
+          "page_half": "right",
+          "column_from_right": 1
+        },
+        {
+          "pdf_page": 37,
+          "page_half": "right",
+          "column_from_right": 2
+        },
+        {
+          "pdf_page": 37,
+          "page_half": "right",
+          "column_from_right": 3
+        },
+        {
+          "pdf_page": 37,
+          "page_half": "right",
+          "column_from_right": 4
+        },
+        {
+          "pdf_page": 37,
+          "page_half": "right",
+          "column_from_right": 5
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-WKSY-C-V1-P082-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "source_page": 37,
+      "witness_id": "NCL-06248-0005",
+      "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0037.jpg",
+      "image_sha256": "fddab97425d1c74a6ed15359677ba6a6115252d0daee1447e26931bdce079254",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 37,
+          "page_half": "right",
+          "column_from_right": 2
+        },
+        {
+          "pdf_page": 37,
+          "page_half": "right",
+          "column_from_right": 3
+        },
+        {
+          "pdf_page": 37,
+          "page_half": "right",
+          "column_from_right": 4
+        },
+        {
+          "pdf_page": 37,
+          "page_half": "right",
+          "column_from_right": 5
+        },
+        {
+          "pdf_page": 37,
+          "page_half": "right",
+          "column_from_right": 6
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-WKSY-C-V2-P122-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "source_page": 83,
+      "witness_id": "NCL-06248-0005",
+      "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0083.jpg",
+      "image_sha256": "64485282cd043f208611ec82e7cb7cdd20b694b988bf8b54c35b6213e94256bc",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 83,
+          "page_half": "right",
+          "column_from_right": 3
+        },
+        {
+          "pdf_page": 83,
+          "page_half": "right",
+          "column_from_right": 4
+        },
+        {
+          "pdf_page": 83,
+          "page_half": "right",
+          "column_from_right": 5
+        },
+        {
+          "pdf_page": 83,
+          "page_half": "right",
+          "column_from_right": 6
+        },
+        {
+          "pdf_page": 83,
+          "page_half": "right",
+          "column_from_right": 7
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-ZTLY-C-V1-P022-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "source_page": 12,
+      "witness_id": "NCL-06248-0011",
+      "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0012.jpg",
+      "image_sha256": "eef7b8facf93960bc9fc0eb30bc14216432b27ac0999d16aec9eec777d420b64",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "9856a213a331da98be8c2d16c4968a804893ad917fdd63229c70ec420045fb28",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 12,
+          "page_half": "left",
+          "column_from_right": 7
+        },
+        {
+          "pdf_page": 12,
+          "page_half": "left",
+          "column_from_right": 8
+        },
+        {
+          "pdf_page": 12,
+          "page_half": "left",
+          "column_from_right": 9
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-ZTLY-C-V1-P022-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "source_page": 13,
+      "witness_id": "NCL-06248-0011",
+      "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0013.jpg",
+      "image_sha256": "b82a7433a132e672263d4da4887ed904c2cafd34951423df8f5c3240c9d7e876",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "9856a213a331da98be8c2d16c4968a804893ad917fdd63229c70ec420045fb28",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 13,
+          "page_half": "right",
+          "column_from_right": 1
+        },
+        {
+          "pdf_page": 13,
+          "page_half": "right",
+          "column_from_right": 2
+        },
+        {
+          "pdf_page": 13,
+          "page_half": "right",
+          "column_from_right": 3
+        },
+        {
+          "pdf_page": 13,
+          "page_half": "right",
+          "column_from_right": 4
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-ZTLY-C-V1-P028-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "source_page": 14,
+      "witness_id": "NCL-06248-0011",
+      "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0014.jpg",
+      "image_sha256": "378958aede19e3e100cc2908b9391d22463820257ae3b46c08a68d88142f4741",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "9856a213a331da98be8c2d16c4968a804893ad917fdd63229c70ec420045fb28",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 14,
+          "page_half": "left",
+          "column_from_right": 2
+        },
+        {
+          "pdf_page": 14,
+          "page_half": "left",
+          "column_from_right": 3
+        },
+        {
+          "pdf_page": 14,
+          "page_half": "left",
+          "column_from_right": 4
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-ZTLY-C-V1-P034-1",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "source_page": 16,
+      "witness_id": "NCL-06248-0011",
+      "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0016.jpg",
+      "image_sha256": "3444c0059ac7946cc8a41f24d90463955162d0e3e2aad8418e75aa7d55fc919b",
+      "crop_path": null,
+      "crop_sha256": null,
+      "source_file_sha256": "9856a213a331da98be8c2d16c4968a804893ad917fdd63229c70ec420045fb28",
+      "rights_status": "public_domain_commons",
+      "column_location": [
+        {
+          "pdf_page": 16,
+          "page_half": "left",
+          "column_from_right": 2
+        },
+        {
+          "pdf_page": 16,
+          "page_half": "left",
+          "column_from_right": 3
+        },
+        {
+          "pdf_page": 16,
+          "page_half": "left",
+          "column_from_right": 4
+        },
+        {
+          "pdf_page": 16,
+          "page_half": "left",
+          "column_from_right": 5
+        },
+        {
+          "pdf_page": 16,
+          "page_half": "left",
+          "column_from_right": 6
+        },
+        {
+          "pdf_page": 16,
+          "page_half": "left",
+          "column_from_right": 7
+        },
+        {
+          "pdf_page": 16,
+          "page_half": "left",
+          "column_from_right": 8
+        },
+        {
+          "pdf_page": 16,
+          "page_half": "left",
+          "column_from_right": 9
+        }
+      ]
+    }
+  ],
+  "external_links": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=26",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P064"
+      ],
+      "substitute_rows": [
+        {
+          "case_id": "XJ-LYJY-C-V1-P064",
+          "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0026.jpg",
+          "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+          "source_page": 26
+        },
+        {
+          "case_id": "XJ-LYJY-C-V1-P064",
+          "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0027.jpg",
+          "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+          "source_page": 27
+        }
+      ],
+      "status": "historical provenance; corresponding archived case images indexed; no claim of newly acquired full original PDF"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf#page=12",
+      "case_ids": [
+        "XJ-ZTLY-C-V1-P022-1"
+      ],
+      "substitute_rows": [
+        {
+          "case_id": "XJ-ZTLY-C-V1-P022-1",
+          "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0012.jpg",
+          "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+          "source_page": 12
+        },
+        {
+          "case_id": "XJ-ZTLY-C-V1-P022-1",
+          "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0013.jpg",
+          "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+          "source_page": 13
+        }
+      ],
+      "status": "historical provenance; corresponding archived case images indexed; no claim of newly acquired full original PDF"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf#page=14",
+      "case_ids": [
+        "XJ-ZTLY-C-V1-P028-1"
+      ],
+      "substitute_rows": [
+        {
+          "case_id": "XJ-ZTLY-C-V1-P028-1",
+          "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0014.jpg",
+          "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+          "source_page": 14
+        }
+      ],
+      "status": "historical provenance; corresponding archived case images indexed; no claim of newly acquired full original PDF"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=29",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P072"
+      ],
+      "substitute_rows": [
+        {
+          "case_id": "XJ-LYJY-C-V1-P072",
+          "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0029.jpg",
+          "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+          "source_page": 29
+        }
+      ],
+      "status": "historical provenance; corresponding archived case images indexed; no claim of newly acquired full original PDF"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=30",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P075"
+      ],
+      "substitute_rows": [
+        {
+          "case_id": "XJ-LYJY-C-V1-P075",
+          "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0030.jpg",
+          "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+          "source_page": 30
+        }
+      ],
+      "status": "historical provenance; corresponding archived case images indexed; no claim of newly acquired full original PDF"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=32",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P080",
+        "XJ-LYJY-C-V1-P081"
+      ],
+      "substitute_rows": [
+        {
+          "case_id": "XJ-LYJY-C-V1-P080",
+          "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0032.jpg",
+          "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+          "source_page": 32
+        },
+        {
+          "case_id": "XJ-LYJY-C-V1-P081",
+          "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0032.jpg",
+          "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+          "source_page": 32
+        }
+      ],
+      "status": "historical provenance; corresponding archived case images indexed; no claim of newly acquired full original PDF"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=34",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P087"
+      ],
+      "substitute_rows": [
+        {
+          "case_id": "XJ-LYJY-C-V1-P087",
+          "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0034.jpg",
+          "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+          "source_page": 34
+        }
+      ],
+      "status": "historical provenance; corresponding archived case images indexed; no claim of newly acquired full original PDF"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=33",
+      "case_ids": [
+        "XJ-LYJY-C-V1-P086"
+      ],
+      "substitute_rows": [
+        {
+          "case_id": "XJ-LYJY-C-V1-P086",
+          "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0033.jpg",
+          "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+          "source_page": 33
+        }
+      ],
+      "status": "historical provenance; corresponding archived case images indexed; no claim of newly acquired full original PDF"
+    }
+  ],
+  "limitations": "manifest read and exact case match completed; full byte recheck of images and all pinned text dependencies requires clean checkout acceptance. Original full source volumes were not downloaded by KE-01 per recovered execution history; shared full source holdings managed by XJ/total control. Do not infer loss or completion from missing local access."
+}
