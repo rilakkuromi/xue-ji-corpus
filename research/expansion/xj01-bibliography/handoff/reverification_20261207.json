@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "scope": "XJ-01 V2.0 repeat verification, no duplicate migration or new research",
+  "verified_head": "d36b10f36829c707e231db960f5f5f9f83498a56",
+  "prior_handoff_commit": "837124d89495b5e2951bae69303e319fd33eb658",
+  "prior_receipt_blob_sha1": "0808c0d5c229f4d08c4ef1d7c278bd48eaa1e59e",
+  "checks": [
+    {
+      "path": "HANDOFF.md",
+      "git_blob_sha1": "9d5047bcae009d2998beda95ff05ab808b85f75a",
+      "matches_prior_receipt": true,
+      "valid_json": null
+    },
+    {
+      "path": "RESUME_PROMPT.md",
+      "git_blob_sha1": "e97f248b5969807bf0be705026027b4a4eab2fd3",
+      "matches_prior_receipt": true,
+      "valid_json": null
+    },
+    {
+      "path": "checkpoint.json",
+      "git_blob_sha1": "ed62624bbec3fdeb4799c2d807624640d9a0b953",
+      "matches_prior_receipt": true,
+      "valid_json": true
+    },
+    {
+      "path": "assets/assets.json",
+      "git_blob_sha1": "d710d2e330d6a161f659f231ec99a987b5cf4aff",
+      "matches_prior_receipt": true,
+      "valid_json": true
+    },
+    {
+      "path": "assets/asset_reuse_007.json",
+      "git_blob_sha1": "88fcafcea7f1e3c56334b19e98db6b5d5b68f555",
+      "matches_prior_receipt": true,
+      "valid_json": true
+    },
+    {
+      "path": "handoff/task_register_20261207.json",
+      "git_blob_sha1": "a7fe62d133d90de06cadce0634ade7dd6b9c96ce",
+      "matches_prior_receipt": true,
+      "valid_json": true
+    },
+    {
+      "path": "handoff/asset_register_20261207.json",
+      "git_blob_sha1": "0bf0d9ecb371a53073ab39fa04e43d0425d633fa",
+      "matches_prior_receipt": true,
+      "valid_json": true
+    },
+    {
+      "path": "handoff/migration_register_20261207.json",
+      "git_blob_sha1": "03f067dcd1f8f8d4b7623954970ed91b7d4d69fd",
+      "matches_prior_receipt": true,
+      "valid_json": true
+    },
+    {
+      "path": "handoff/remote_inventory_20261207.json",
+      "git_blob_sha1": "42486a81e76cf2a91ebee349460dcd660a0f80dc",
+      "matches_prior_receipt": true,
+      "valid_json": true
+    },
+    {
+      "path": "handoff/validation_20261207.json",
+      "git_blob_sha1": "217bd050fe96aa781c16086b9d06a5d15b58504f",
+      "matches_prior_receipt": true,
+      "valid_json": true
+    }
+  ],
+  "controlled_objects": [
+    {
+      "filename": "xj03-research-scans-retry-b02.zip",
+      "expected_bytes": 252504843,
+      "listed_bytes": 252504843,
+      "size_matches": true
+    },
+    {
+      "filename": "NCL-06248-0003.pdf",
+      "expected_bytes": 78291538,
+      "listed_bytes": 78291538,
+      "size_matches": true
+    },
+    {
+      "filename": "xj02_scan_priority.zip",
+      "expected_bytes": 32861103,
+      "listed_bytes": 32861103,
+      "size_matches": true
+    },
+    {
+      "filename": "NCL-06248-0015.pdf",
+      "expected_bytes": 12847463,
+      "listed_bytes": 12847463,
+      "size_matches": true
+    },
+    {
+      "filename": "NCL-06248-0001.pdf",
+      "expected_bytes": 172033050,
+      "listed_bytes": 172033050,
+      "size_matches": true
+    },
+    {
+      "filename": "xj01-byjl-boundary-evidence-20261207.zip",
+      "expected_bytes": 5282661,
+      "listed_bytes": 5282661,
+      "size_matches": true
+    }
+  ],
+  "asset_verification_scope": "This repeat read checks existence and exact size of 6 registered objects. Prior fixed validation receipt documents actual original and derivative SHA256; no claim that this repeat read independently rehashed bytes.",
+  "repository_observation": {
+    "historical_main": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "control_main": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+    "visible_historical_branches": 1,
+    "visible_control_branches": 61,
+    "historical_pr_count": 11,
+    "control_pr_count": 0,
+    "matching_xj01_pr_count": 0,
+    "vs_historical_main": {
+      "ahead": 10,
+      "behind": 0,
+      "files": 41
+    },
+    "vs_control_main": {
+      "ahead": 116,
+      "behind": 0,
+      "shared_baseline_delta": 106
+    }
+  },
+  "ci": [
+    {
+      "head": "837124d89495b5e2951bae69303e319fd33eb658",
+      "run": 47773725102,
+      "job": 146475917341,
+      "status": "completed",
+      "conclusion": "failure",
+      "failed_step": "Verify pinned source assets and cache reuse",
+      "evidence": "command -v pdfinfo, exit 1, no executable path logged; likely Poppler missing, verify environment before change"
+    },
+    {
+      "head": "837124d89495b5e2951bae69303e319fd33eb658",
+      "run": 47773725177,
+      "job": 146475917268,
+      "status": "completed",
+      "conclusion": "failure",
+      "failed_step": "Publication metadata boundary",
+      "evidence": "structural 5361 records, errors 0; 164 tests ran; rights_policies.json:5; simplified reading skipped"
+    },
+    {
+      "head": "d36b10f36829c707e231db960f5f5f9f83498a56",
+      "run": 47773842820,
+      "job": 146476294235,
+      "status": "completed",
+      "conclusion": "failure",
+      "failed_step": "Publication metadata boundary",
+      "evidence": "structural 5361 records, errors 0; 164 tests ran; rights_policies.json:5; simplified reading skipped"
+    }
+  ],
+  "acceptance": {
+    "passed": 10,
+    "total": 14,
+    "percent": 71.4285714286,
+    "criterion": "equal-weight HANDOFF criteria; research progress separate",
+    "pending": [
+      "complete earlier environment and records",
+      "all target originals and old derivatives",
+      "independent account access",
+      "fresh formal CI"
+    ]
+  },
+  "decision": "Preserve original source URL and common publication validator; controller to address false-positive possibility and baseline; no workflow/rule change in this receipt. No new PR, no main edits. Other-device work and independent-account authorization remain unverified. New receipt commit CI not assumed passed."
+}
