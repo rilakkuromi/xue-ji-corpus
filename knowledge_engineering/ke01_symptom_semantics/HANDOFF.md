@@ -140,3 +140,8 @@ done
 新增 `verify_repository_only_restore.py`：从主控仓库干净 checkout 通过 git show 读取36项直接资产、78项固定文本依赖及32项图像资产，计算 SHA-256、核对已有哈希和 Git blob、检查 JSON/JSONL，并拒绝 LFS 指针；脚本只读，不改研究数据。独立验收结论以专用 GitHub Actions 实际运行及固定验收记录为准，不能以索引或历史学术 CI 代替当前恢复测试。
 
 供项目级注册表使用的 `SPECIALTY_REGISTRATION.json` 登记固定入口、资产清单、决策、任务及恢复程序。新接收方只需依项目级 PROJECT_HANDOFF.md 与专项注册表读取本文件，无需手动接收各专项 Prompt；本文件内原接续指令为仓库内研发规范，不是需额外分发的材料。原70%等权评分停止作为验收指标；改用独立恢复结果、已知资产缺口、项目级入口登记是否闭环来评价。未完成的学术任务全部仅登记，不在本轮执行。
+
+
+### V2.1 既有资产实际恢复核验结论
+
+已从主控仓库直接取回并计算146项固定资产的实际字节与SHA-256：36项直接研究资产、78项文本依赖、32项已归档整页/裁图，累计55,103,123字节（按引用项计，非去重仓库容量）。78项文本全部读取成功，其中46项已有预期Git blob全部一致；32项图像全部与历史归档SHA-256一致；29/29个权威映射证据案均有可访问的归档图像。零已知清单内资产回读失败。详细逐项实际哈希和固定来源见 [repository_only_acceptance_v2.json](https://github.com/rilakkuromi/xue-ji-corpus/blob/8c25cae8246643226aab240e174066cebbcb3065/knowledge_engineering/ke01_symptom_semantics/repository_only_acceptance_v2.json)，此前分批回读记录也在本分支。未改变研究数据、未新增研究结论、未修改main。GitHub接口字节恢复已完成；独立干净checkout的专项验收 [47811062300](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811062300) 最后查询仍queued，不冒称通过。项目级入口尚待总控汇入；接收方必须拥有主控仓库读取权限，但不需要原ChatGPT账号、历史对话或原设备。此前完整度百分比不再作为验收判据。
