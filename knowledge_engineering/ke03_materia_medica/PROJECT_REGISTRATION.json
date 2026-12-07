@@ -1,0 +1,60 @@
+{
+  "version": "2.1",
+  "specialty_id": "KE-03",
+  "title": "中药本草知识库",
+  "master_repository": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/ke03-materia-medica",
+  "registration_scope": "Single entry for PROJECT_HANDOFF.md / project registry; no separate prompts or original account/chat/device required. The coordinator records this file's containing commit as the project pin.",
+  "entrypoint": "knowledge_engineering/ke03_materia_medica/HANDOFF.md",
+  "files": {
+    "task_state": "knowledge_engineering/ke03_materia_medica/TASK_STATE_V2.json",
+    "asset_register": "knowledge_engineering/ke03_materia_medica/ASSET_REGISTER_V2.json",
+    "migration": "knowledge_engineering/ke03_materia_medica/MIGRATION_V2.json",
+    "history": "knowledge_engineering/ke03_materia_medica/HISTORICAL_RESEARCH_RECORDS.json",
+    "registration": "knowledge_engineering/ke03_materia_medica/PROJECT_REGISTRATION.json",
+    "transfer_status": "knowledge_engineering/ke03_materia_medica/TRANSFER_STATUS_V2.json"
+  },
+  "prior_handoff_commit": "74e25b09fb88c6db5ae12d27a3fb366d7b641a79",
+  "history_commit": "928d29886e22da8de464d8ea5a550a98475e7ee2",
+  "research_data_commit": "201f5bad177edc3306c458763b1a0a59521dd18e",
+  "corpus_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "dependency_pins": {
+    "ke02_previous": "425313ccca1d5d89fc728667359ef17ca7bfc2e0",
+    "ke02_current": "50695df952d08122fcc84024b365459098887246"
+  },
+  "accepted_research_validation": {
+    "run": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47315721591",
+    "conclusion": "success",
+    "scope": "fixed v044 research data and original target-page readback, not clinical identity or final migration"
+  },
+  "durable_assets": [
+    {
+      "id": "KE03-W-KYU4491619",
+      "location": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-source-kyushu-4491619-v1",
+      "sha256": "c98520f9a860dbc589cc0eb24874e47a1a47cb4bb33f4cb17491ae8e9c4c4029",
+      "bytes": 182716754,
+      "status": "verified durable release"
+    }
+  ],
+  "transfer_workflow": {
+    "branch": "research/ke03-transfer-assets-v2",
+    "commit": "bcca081f7f73e7c8c6e23a47abe955672250220a",
+    "run": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811156518",
+    "state": "queued at registration; not yet an archived asset",
+    "expected_release_tag": "ke03-transfer-assets-v2-20261207"
+  },
+  "handoff_acceptance": {
+    "standard": "No recipient dependence on old conversations, original device, original personal account or expiring run artifacts. All prior formed work preserved in master or stable indexed accessible storage. Research backlog not a delivery condition.",
+    "state": "not yet complete pending verified public-source release and inaccessible local-only/rights-limited asset resolution",
+    "project_entrypoint": "PROJECT_HANDOFF.md (coordinator-managed; not found in main at time of check; do not overwrite or create shared main files independently)",
+    "coordinator_action": "Add this single registration file to project registry at fixed SHA after reviewing transfer_status. Recipient only reads project-level entrypoint then follows registry."
+  },
+  "policy": {
+    "research_only": true,
+    "clinical_use": false,
+    "default_reasoning": false,
+    "automatic_identity_resolution": false,
+    "no_main_write": true,
+    "no_new_research_this_round": true
+  }
+}
