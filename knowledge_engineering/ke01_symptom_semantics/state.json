@@ -43,7 +43,7 @@
     "last_data_validator_commit": "80b8322aaeb993b3e1613b7d824ada09aac6e627"
   },
   "next": [
-    "verify exact CI for continuation 09 workflow 3c0f16aa5af9656b64bb0223aa332aaf4e384940; repair actual failures",
+    "Continuation 09 pinned CI completed success; continue remaining sequential queue",
     "resume 140 cases and 385 literal mentions at XJ-LYJY-C-V1-P113",
     "normalize remaining 183 of 225 raw strings; build unified evidence index across all overlays; independently check simplified and witness evidence before formal mapping expansion",
     "independent image review, context/retrieval evaluation, expert approval before admission"
@@ -344,8 +344,8 @@
     "validation_script": "validate_context_batch04.py",
     "data_validation_target": "6a73ed3a77ba1fad818021e65887f97ef3a01bd8",
     "validation_workflow_commit": "3c0f16aa5af9656b64bb0223aa332aaf4e384940",
-    "validation_run_status": "in_progress",
-    "validation_run_conclusion": null,
+    "validation_run_status": "completed",
+    "validation_run_conclusion": "success",
     "validation_run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47732836898",
     "remote_readback": "Frozen source blob verified; 5361 source records; 12 ordered cases, 41 original mention references and exact spans, 54 new candidate occurrences and source spans, 3 nested containment checks, one improved outcome, 48 new unique raw expressions, zero admissions.",
     "scope": "Selected model review, not exhaustive annotation or expert gold. Improved outcome is not active positive or complete resolution. No independent new simplified or original image checks. Existing exact mapped terms excluded from new expression candidates."
