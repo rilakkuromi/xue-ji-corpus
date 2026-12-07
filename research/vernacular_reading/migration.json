@@ -47,8 +47,12 @@
       "local_zip": "/mnt/data/xueji_retrieval_v1.zip",
       "zip_sha256": "6d47febd9e0ab2985017bb6e96944501ba8ea722ad208872b8ecf37d649d4f92",
       "zip_bytes": 15290,
-      "status": "completed_not_persisted",
-      "note": "Verified local ZIP and scripts, independent migration must preserve original bytes; update this entry or cross-reference receipt once uploaded."
+      "status": "saved_research_branch_pending_review",
+      "note": "Original ZIP migrated byte-identically and remote base64 readback confirmed (15290 bytes, Git blob matches local); 4 original members independently SHA-256 verified locally. Default/historical modes rerun; --repo still not executed.",
+      "commit": "3116f6185bba741c0a7ff7f7a5d7041731370d23",
+      "archived_path": "research/retrieval_smoke_v1/xueji_retrieval_v1.zip",
+      "git_blob": "309ab01279633190837d6a1b8851a7cf191ac603",
+      "handoff_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/3116f6185bba741c0a7ff7f7a5d7041731370d23/research/retrieval_smoke_v1/HANDOFF.md"
     }
   ],
   "unverified": [

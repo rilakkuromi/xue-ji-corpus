@@ -22,7 +22,7 @@ XJ-VR 为本次采用的专项编号，尚待总控统一编号。主控仓库 `
 - 15批译解、README、两份复审报告、书影追溯说明共19件历史文本资产；[assets.json](assets.json) 登记哈希、路径、来源、许可访问方式。
 - [case_sources.json](case_sources.json) 为160案的来源、批次、简体稿blob、已登记直接证据路径及状态索引；未直接列证据字段的案以简体稿自身的书影链接及 scan_traceability_153_v1.md 追溯。7案BYCY共享CADAL DjVu复核JSON，LYJY P094另有IIIF见证。原始书影存取通过固定 [scan_images/manifest.jsonl](https://github.com/rilakkuromi/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/scan_images/manifest.jsonl)，原始材料的馆方条款、实际PDF/DjVu字节、原件哈希和受控存储由书影专项负责，本轮未逐个下载或重新验证原始二进制。沿用 LICENSE-CODE、LICENSE-DATA、NOTICE，不因科研用途自行推定传播授权。
 - 专家HTML由 [XJ-ER HANDOFF](https://github.com/rilakkuromi/xue-ji-corpus/blob/a52b94bbc1aa9678e1a96e735a6efb3423faa017/research/expert-review/HANDOFF.md) 承接：其登记20/24案技术交付，4案未发布；固定白话版本921cf292，简体668cdc7e，书影7fa20ae6，真实专家反馈未核实。本专项不覆盖已发版或重复迁移受控HTML。
-- 本对话还做过首轮只读检索验证（独立于白话），固定0fa5255b6dd00c8305a449b56b598fdf5495f98c；实际本地文件 /mnt/data/xueji_retrieval_v1.zip 与目录仍存在，已重新复跑。其独立迁移状态见 migration.json；不把旧冒烟测试误称临床检索或混入160案译解。
+- 本对话还做过首轮只读检索验证（独立于白话），固定0fa5255b6dd00c8305a449b56b598fdf5495f98c；已将本地原始ZIP逐字节迁入主控独立检索分支固定提交 3116f6185bba741c0a7ff7f7a5d7041731370d23，远端回读Git blob与本地一致。见 [检索专项HANDOFF](https://github.com/rilakkuromi/xue-ji-corpus/blob/3116f6185bba741c0a7ff7f7a5d7041731370d23/research/retrieval_smoke_v1/HANDOFF.md) 和 [原ZIP](https://github.com/rilakkuromi/xue-ji-corpus/blob/3116f6185bba741c0a7ff7f7a5d7041731370d23/research/retrieval_smoke_v1/xueji_retrieval_v1.zip)，完整四文件SHA-256和复跑结果见其assets.json、validation.json；不把旧冒烟测试误称临床检索或混入160案译解。
 - 当前容器可访问 /mnt/data，未发现本专项独立本地Git工作树；GitHub DNS 失败。无法读取个人电脑、其他Work/Codex临时目录及完整历史对话，未知未push提交与未归档文件明确列为无法核实。新发现资产先按SHA-256、来源、权限去重。
 
 ## 4. 待办

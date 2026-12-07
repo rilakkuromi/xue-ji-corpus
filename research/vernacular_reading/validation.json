@@ -63,6 +63,21 @@
       "name": "Expert review",
       "status": "not_executed",
       "reason": "No verified expert feedback"
+    },
+    {
+      "name": "Handoff 7 files remote readback",
+      "status": "passed",
+      "commit": "16d7f8c1b1d1c4834b80009035c4ba19b536d604",
+      "scope": "all seven Git blob SHAs and byte sizes read back; change paths only vernacular_reading"
+    },
+    {
+      "name": "Retrieval archive exact remote readback",
+      "status": "passed",
+      "commit": "3116f6185bba741c0a7ff7f7a5d7041731370d23",
+      "bytes": 15290,
+      "git_blob": "309ab01279633190837d6a1b8851a7cf191ac603",
+      "sha256": "6d47febd9e0ab2985017bb6e96944501ba8ea722ad208872b8ecf37d649d4f92",
+      "method": "Local SHA-256, local git-object SHA-1 and remote base64 readback/tree exact Git blob; Python original rerun output cmp matched."
     }
   ]
 }

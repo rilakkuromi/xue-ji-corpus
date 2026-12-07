@@ -273,6 +273,19 @@
       "scope": "desktop local, other workspaces and old chat attachments",
       "status": "unverified",
       "note": "Not visible to current container. No claim of complete inventory."
+    },
+    {
+      "scope": "original read-only retrieval smoke-test ZIP",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/case-retrieval-v1",
+      "commit": "3116f6185bba741c0a7ff7f7a5d7041731370d23",
+      "path": "research/retrieval_smoke_v1/xueji_retrieval_v1.zip",
+      "bytes": 15290,
+      "sha256": "6d47febd9e0ab2985017bb6e96944501ba8ea722ad208872b8ecf37d649d4f92",
+      "git_blob": "309ab01279633190837d6a1b8851a7cf191ac603",
+      "status": "saved_research_branch_pending_review",
+      "handoff": "https://github.com/rilakkuromi/xue-ji-corpus/blob/3116f6185bba741c0a7ff7f7a5d7041731370d23/research/retrieval_smoke_v1/HANDOFF.md",
+      "note": "Independent earlier task; no private case material; exact original binary."
     }
   ]
 }
