@@ -1,0 +1,8 @@
+# XJ-06 GitHub-first asset access
+- The authoritative entry is HANDOFF.md and AGENT_PROMPT.md on the specialist branch.
+- Six exact original PDF streams can be recovered directly from the public source records in public_witness_sources.json; run `python restore_assets.py --out ./xj06-assets` (Python >=3.11). Network source access required; failure or digest mismatch stops recovery.
+- Deterministic clean package: xj06-original-pdfs-v1.zip, 257599844 bytes, SHA256 d09cb6a4328bc62d64eb9fe819efef105d0567a7e1ab20f241e0f5361e84be83. Same six PDF byte streams, excludes __MACOSX. Not byte-identical to the legacy ZIP.
+- Planned Release tag: xj06-witnesses-v1. Publication pending verification; do not present the release as available until the GitHub release exists, lists the correct assets, and actual download hashes match. No force overwrite. Legacy ZIP SHA256 74d6ac00fcb00c565e77b95511726f5ea96b793d913c0e298e4e348920f41919.
+- Exact historical render archive: rendered_witnesses.zip (27039585 bytes, SHA256 fd267307c36e3887de31a1856cee0e213d3467ff6a29ffdc585372c10859cced). All 39 member hashes and sizes in historical_render_manifest.json, locally verified. Actual binary upload still pending; regeneration does not establish identical historical bytes.
+- Five XJ06 source file pages carry Commons PD-scan/PD-old; XJ05 fixed source and rights register corroborate NCL06248-0003 with identical SHA256. Credit institutions, preserve watermarks; do not generalize rights to different scans.
+- 2026-12-07 local Git DNS error; GitHub connector does not offer direct release binary upload. Use network-capable GitHub-authenticated runner or isolated archival workflow. No unrelated local metadata is to be published.

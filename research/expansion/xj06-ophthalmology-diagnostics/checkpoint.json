@@ -135,5 +135,15 @@
     "task_count": 18,
     "receiver_access": "pending",
     "validation": "prior CI 7 success; remote 27 full reads and hash; actual archive Python and Library readback; standalone scripts not run"
+  },
+  "github_first_handoff": {
+    "date": "2026-12-07",
+    "prior_commit": "b0ea734711af380460c7eb07daaceef426d2b0bd",
+    "release_tag_planned": "xj06-witnesses-v1",
+    "public_zip_hash": "d09cb6a4328bc62d64eb9fe819efef105d0567a7e1ab20f241e0f5361e84be83",
+    "public_zip_bytes": 257599844,
+    "github_release_verified": false,
+    "history_render_upload_verified": false,
+    "prompt_in_repo": true
   }
 }

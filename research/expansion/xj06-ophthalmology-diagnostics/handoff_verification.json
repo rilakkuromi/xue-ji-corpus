@@ -85,5 +85,29 @@
   "local_git": "git ls-remote: Could not resolve host github.com",
   "external_electronic_sha256": "not independently rehashed except historical manifest values",
   "new_ci": "not yet checked",
-  "receiver_access": "not verified"
+  "receiver_access": "not verified",
+  "previous_handoff_ci": {
+    "run": 47772680108,
+    "conclusion": "failure",
+    "job": 146472547223,
+    "failed_step": "Publication metadata boundary",
+    "findings": [
+      "HANDOFF.md:17",
+      "task_status.jsonl:16"
+    ],
+    "core_structural_step": "success",
+    "action": "specialty text sanitized; shared validator unchanged"
+  },
+  "public_archive_local_check": {
+    "raw_original_sha256": "74d6ac00fcb00c565e77b95511726f5ea96b793d913c0e298e4e348920f41919",
+    "historical_render_sha256": "fd267307c36e3887de31a1856cee0e213d3467ff6a29ffdc585372c10859cced",
+    "clean_zip_sha256": "d09cb6a4328bc62d64eb9fe819efef105d0567a7e1ab20f241e0f5361e84be83",
+    "clean_zip_bytes": 257599844,
+    "pdf_members": 6,
+    "historical_render_members": 39,
+    "crc": "pass",
+    "publication": "not verified",
+    "local_git": "Could not resolve host: github.com",
+    "release_upload_connector": "no binary upload action"
+  }
 }

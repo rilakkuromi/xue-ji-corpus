@@ -8,11 +8,11 @@
 {"id":"T08","title":"金镜录电子索引","status":"已保存至主控仓库研究分支，待审核","progress":"259行、42卷叶","evidence":"shjl_line_index.jsonl; shjl_roles.jsonl","next":"保留责任者分层"}
 {"id":"T09","title":"舌图映射","status":"正在推进","progress":"1559本36/36；嘉靖本5/36；完整对校0/36","evidence":"shjl_diagram_positions.jsonl","next":"P2余31及36对全文"}
 {"id":"T10","title":"金镜录两具名治验正面书影","status":"阻塞","progress":"两个明刊预期位置缺载；正面0/2","evidence":"shjl_cases.jsonl","next":"P1 NCL06248-0016或日藏薛校本"}
-{"id":"T11","title":"原件与衍生资产归档","status":"已保存至主控仓库研究分支，待审核","progress":"6PDF/1499页、39图，两个ZIP已归档且回读","evidence":"asset_manifest.jsonl","next":"P0接收者授权/转交，权利核查"}
+{"id":"T11","title":"原件与衍生资产归档","status":"正在推进","progress":"6 PDF/1499页、39张书影已受控持久化；公开原件干净ZIP已本地验证，Release未验证","evidence":"asset_manifest.jsonl","next":"发布原件及历史图包；逐项远端下载校验；接收Agent由仓库读取"}
 {"id":"T12","title":"馆藏权利核查","status":"正在推进","progress":"书目入口登记，公开再传播未完全确认","evidence":"sources.jsonl","next":"不擅自公开图像"}
 {"id":"T13","title":"八书全量重出排查","status":"待开展","progress":"仅三组跨书方剂关系初筛","evidence":"REPORT_BATCH04.md","next":"P3全量排重、KE02共享"}
 {"id":"T14","title":"专家审核与正式验收","status":"待开展","progress":"0专家，0新增确认亲诊","evidence":"notes.jsonl; cases.jsonl; shjl_cases.jsonl","next":"P4总控审核"}
 {"id":"T15","title":"独立脚本复现","status":"阻塞","progress":"七批CI成功；本地Git DNS失败；Python/JS未实际执行","evidence":"validate.py; align_batch03.js","next":"P0网络环境实际复现"}
-{"id":"T16","title":"未Push、未Commit、旧对话额外资产","status":"无法核实","progress":"可见目录无.git，Mac及其他执行环境不可见","evidence":"migration_log.jsonl","next":"P0原持有人复查"}
+{"id":"T16","title":"未Push、未Commit及其他执行环境额外资产","status":"无法核实","progress":"可见目录无.git，Mac及其他执行环境不可见","evidence":"migration_log.jsonl","next":"P0原持有人复查"}
 {"id":"T17","title":"主控main基线与PR","status":"待开展","progress":"主控main旧于上游；专项7提交未merge、无PR","evidence":"migration_log.jsonl","next":"仅总控协调"}
 {"id":"T18","title":"协作材料移交","status":"正在推进","progress":"XJ01书目；XJ05明医杂著；KE02方剂；无其他已核实辅助交付","evidence":"asset_manifest.jsonl","next":"总控协调接收"}
