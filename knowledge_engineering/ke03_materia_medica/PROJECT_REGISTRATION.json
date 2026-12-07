@@ -34,20 +34,33 @@
       "sha256": "c98520f9a860dbc589cc0eb24874e47a1a47cb4bb33f4cb17491ae8e9c4c4029",
       "bytes": 182716754,
       "status": "verified durable release"
+    },
+    {
+      "id": "KE03-prior-pdf-and-evidence",
+      "location": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-transfer-assets-v2-20261207",
+      "status": "verified durable release, three PDF originals + evidence ZIP + report",
+      "manifest": "knowledge_engineering/ke03_materia_medica/TRANSFER_STATUS_V2.json"
+    },
+    {
+      "id": "KE03-raw-report-artifacts",
+      "location": "knowledge_engineering/ke03_materia_medica/archive/ke03-original-factual-reports.zip",
+      "sha256": "afd48c3be5a7a4d04a6b0bb460b70537eb3f8ed14eba266a0a2284372fbede79",
+      "bytes": 5590,
+      "status": "verified Git blob"
     }
   ],
   "transfer_workflow": {
     "branch": "research/ke03-transfer-assets-v2",
     "commit": "bcca081f7f73e7c8c6e23a47abe955672250220a",
     "run": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811156518",
-    "state": "queued at registration; not yet an archived asset",
+    "state": "completed/success; 3 PDF originals and evidence zip published, independently read back",
     "expected_release_tag": "ke03-transfer-assets-v2-20261207"
   },
   "handoff_acceptance": {
     "standard": "No recipient dependence on old conversations, original device, original personal account or expiring run artifacts. All prior formed work preserved in master or stable indexed accessible storage. Research backlog not a delivery condition.",
-    "state": "not yet complete pending verified public-source release and inaccessible local-only/rights-limited asset resolution",
+    "state": "All known remote research and nine prior temporary artifacts unique contents are durable. Three of four prior PDF originals controlled; remaining CADAL PDF exact public file verified/indexed, no independent republication permission. Old-device-only unknowns not certified. Coordinator integrates registration without separate prompts.",
     "project_entrypoint": "PROJECT_HANDOFF.md (coordinator-managed; not found in main at time of check; do not overwrite or create shared main files independently)",
-    "coordinator_action": "Add this single registration file to project registry at fixed SHA after reviewing transfer_status. Recipient only reads project-level entrypoint then follows registry."
+    "coordinator_action": "Add this single registration file to PROJECT_HANDOFF.md / central registry at fixed final SHA. Resolve residual custody/old-device audit centrally, do not assign to recipient research Agent."
   },
   "policy": {
     "research_only": true,
@@ -56,5 +69,12 @@
     "automatic_identity_resolution": false,
     "no_main_write": true,
     "no_new_research_this_round": true
+  },
+  "external_exact_source": {
+    "location": "https://archive.org/download/06048808.cn/06048808.cn.pdf",
+    "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
+    "bytes": 7192716,
+    "pages": 152,
+    "status": "verified exact public source, no independently controlled copy; see transfer status"
   }
 }
