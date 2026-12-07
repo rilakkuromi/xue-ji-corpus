@@ -1,0 +1,851 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-07",
+  "project": "KE-03 中药本草知识库",
+  "master_repo": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/ke03-materia-medica",
+  "audited_commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+  "source_corpus_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "states": {
+    "merged": "已合并至主控仓库",
+    "branch": "已保存至主控仓库研究分支，待审核",
+    "upstream": "已完成但仍位于历史上游仓库",
+    "unpushed": "已完成但尚未 Push",
+    "unpersisted": "已完成但尚未持久化",
+    "downloaded": "已下载但尚未归档",
+    "active": "正在推进",
+    "blocked": "阻塞",
+    "todo": "待开展",
+    "unknown": "无法核实",
+    "indexed": "已在主控仓库持久化索引（资产另存）"
+  },
+  "scope_note": "Remote PR path inventory, selected file readbacks and prior hashes; not a complete independent byte audit of all files. Git blob SHA1 is NOT SHA256. Null means not computed or unknown.",
+  "files": [
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/CHECKPOINT.md",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/data.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": "7f0e7c8bc808fb2776ed2efe83b93dc525a7bdb0",
+      "sha256": null,
+      "bytes": null,
+      "verification": "registered blob or current readback"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/mention_links_v2.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": "6c5e990d315b0a3fec3189311b7cd89afb758e33",
+      "sha256": null,
+      "bytes": null,
+      "verification": "registered blob or current readback"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/mentions_v2.jsonl",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": "0242234b80c35ebc79592bea8a1574ade5b096c1",
+      "sha256": null,
+      "bytes": null,
+      "verification": "registered blob or current readback"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/parser_correction.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/round3/candidate_batch01.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": "8fcf93b3d5784e65a0ebafd1e519ed56b1b3821c",
+      "sha256": null,
+      "bytes": null,
+      "verification": "registered blob or current readback"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/round3/candidate_batch02.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/round3/chp_edition_review_b05.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/round3/modern_chp_evidence_batch01.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/round3/modern_chp_scientific_b05.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": "049699e1b3415c04237ce3192bc12b7bedc92b1d",
+      "sha256": null,
+      "bytes": null,
+      "verification": "registered blob or current readback"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/round3/modern_hk_evidence.schema.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/round3/modern_hk_evidence_batch01.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": "59693245293b84b91174d334dfe21f2db987fcdc",
+      "sha256": null,
+      "bytes": null,
+      "verification": "registered blob or current readback"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/round3/qualified_forms_batch02.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": "a42c682703e8e72064898460f211cd89e99b867b",
+      "sha256": null,
+      "bytes": null,
+      "verification": "registered blob or current readback"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/schema.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/status.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": "13cd616da5219e0c3d9cd61b09146ed9c8fcb95f",
+      "sha256": null,
+      "bytes": null,
+      "verification": "registered blob or current readback"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/acquisition_run_47292283489.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/acquisition_run_47294145771.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/acquisition_run_47294634140.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/archive_and_context_b06.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": "ce4bed13c1adc9d12b3810ec6a648686e1e4f06a",
+      "sha256": null,
+      "bytes": null,
+      "verification": "registered blob or current readback"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/current_view.py",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/historical_visual_evidence_b04.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/index.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": "a0a5c173a4fa6dbc047e3ed01c7cc2e819fbfb86",
+      "sha256": null,
+      "bytes": null,
+      "verification": "registered blob or current readback"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/index.schema.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/literal_reindex_v042.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/literal_view.py",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/loader.py",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/resume_audit_v044.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": "e2274f1c73dda7994c06c683af4eeaf46314c2e7",
+      "sha256": null,
+      "bytes": null,
+      "verification": "registered blob or current readback"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/source_acquisition.json",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": "98322d6130d3d27cf3ad75495c99e1ee62deebd3",
+      "sha256": null,
+      "bytes": null,
+      "verification": "registered blob or current readback"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/view_v043.py",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/unified/view_v044.py",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": "ace73a9b159df02e81c372bede4856edb4d60d22",
+      "sha256": null,
+      "bytes": null,
+      "verification": "registered blob or current readback"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/validate_schema.py",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/verify.cjs",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/verify_v2.cjs",
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha1": null,
+      "sha256": null,
+      "bytes": null,
+      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+    }
+  ],
+  "historical_witnesses": [
+    {
+      "id": "KE03-W-NCL06212",
+      "title": "經史證類大觀本草",
+      "holder": "國家圖書館（臺灣）",
+      "edition": "元大德六年（1302）宗文書院刊本，31卷22冊，館方定年；楊守敬南宋本說有異議",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/93/NCL-06212_1_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mirror": "https://commons.wikimedia.org/wiki/File:NCL-06212_1_經史證類大觀本草.pdf",
+      "rights": "Commons PD-scan/PDM; original institution terms separately review",
+      "sha256": "f1f6fcafee7e040a3614fbf1a45419f68f76ef12a02c37c661bf7b9e1562a6f7",
+      "bytes": 127098513,
+      "pages": 1000,
+      "status": "已下载但尚未归档",
+      "storage": null,
+      "recovery": "Use registered source URL to recover exact bytes; no public redistribution until rights reviewed",
+      "evidence_register_status": "pdf_bytes_verified_not_visually_reviewed",
+      "acquisition_run": 47294145771,
+      "visual_scope": "not visually verified"
+    },
+    {
+      "id": "KE03-W-NLC18358",
+      "title": "經史證類大觀本草",
+      "holder": "中国国家图书馆",
+      "edition": "元大德六年宗文书院刊本；善本18358，存17卷（2、13–24、28–31）",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/76/NLC892-412004000777-148987_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E7%AC%AC1%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mirror": "https://commons.wikimedia.org/wiki/File:NLC892-412004000777-148987_經史證類大觀本草_第1冊.pdf",
+      "rights": "Commons PD-scan, 水印保留；馆方条件待核",
+      "sha256": "aeca74739e8d604fb3fed0ef771502fad99555da3adfb1095c2da0800860e281",
+      "bytes": 17063759,
+      "pages": 53,
+      "status": "已下载但尚未归档",
+      "storage": null,
+      "recovery": "Use registered source URL to recover exact bytes; no public redistribution until rights reviewed",
+      "evidence_register_status": "pdf_bytes_verified_not_visually_reviewed",
+      "acquisition_run": 47294145771,
+      "visual_scope": "not visually verified"
+    },
+    {
+      "id": "KE03-W-KYU4491619",
+      "title": "本草綱目 第34卷",
+      "holder": "九州大学附属図書館",
+      "edition": "萬曆三十一年重訂刊本翻刻；實際刊年未明",
+      "source": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/4491619.json",
+      "mirror": null,
+      "rights": "NDL书目登记 public domain；馆方具体引用条件另核",
+      "sha256": null,
+      "bytes": null,
+      "pages": null,
+      "status": "已在主控仓库持久化索引（资产另存）",
+      "storage": {
+        "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-source-kyushu-4491619-v1",
+        "asset": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-source-kyushu-4491619-v1/kyushu-4491619-vol34-original-jpeg.zip",
+        "sha256": "c98520f9a860dbc589cc0eb24874e47a1a47cb4bb33f4cb17491ae8e9c4c4029",
+        "bytes": 182716754,
+        "pages": 70,
+        "index_sha256": "acfb09f78a827f13d5219118ee9942abdc5ae4b602cc8ebf774d631248ad8159",
+        "manifest_sha256": "a71a553eac197fdd55fb47624a9ac292108284182505113d0278afdc6de85115",
+        "verified_run": 47315721591
+      },
+      "recovery": "Use permanent release; no duplicate upload",
+      "evidence_register_status": "full_volume_70_public_domain_iiif_jpegs_durably_archived",
+      "acquisition_run": 47294145771,
+      "visual_scope": "directory and thumbnail locators; original body review pending"
+    },
+    {
+      "id": "KE03-W-CADAL06048808",
+      "title": "本草綱目 卷三十四",
+      "holder": "浙江大学图书馆（CADAL影印）",
+      "edition": "四库全书本影印，非明代原刻",
+      "source": "https://archive.org/download/06048808.cn/06048808.cn.pdf",
+      "mirror": "https://archive.org/details/06048808.cn",
+      "rights": "影印来源明确，具体再分发条款待核",
+      "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
+      "bytes": 7192716,
+      "pages": 152,
+      "status": "已下载但尚未归档",
+      "storage": null,
+      "recovery": "Use registered source URL to recover exact bytes; no public redistribution until rights reviewed",
+      "evidence_register_status": "pdf_retrieved_hash_reproduced_no_text_layer_hits",
+      "acquisition_run": 47292283489,
+      "visual_scope": "not visually verified"
+    },
+    {
+      "id": "KE03-W-NDL2556201",
+      "title": "本草綱目卷34,45,46",
+      "holder": "日本国立国会図書館",
+      "edition": "明刊；Commons年代字段异常，不采用其数值",
+      "source": "https://doi.org/10.11501/2556201",
+      "mirror": "https://commons.wikimedia.org/wiki/File:NDL2556201_本草綱目卷34,45,46.(1).pdf",
+      "rights": "Commons PD-Japan/PD-scan；具体馆方条件待核",
+      "sha256": null,
+      "bytes": null,
+      "pages": 71,
+      "status": "待开展",
+      "storage": null,
+      "recovery": "Use registered source URL to recover exact bytes; no public redistribution until rights reviewed",
+      "evidence_register_status": "mirror_metadata_read_asset_not_retrieved",
+      "acquisition_run": null,
+      "visual_scope": "not visually verified"
+    },
+    {
+      "id": "KE03-W-NLC12210-V1",
+      "title": "經史證類大觀本草 卷一",
+      "holder": "中国国家图书馆",
+      "edition": "元大德六年宗文书院刊本，善本12210，32册影像序列的第2册",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/NLC892-412004000784-402251_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E4%B8%89%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%AE%97%E6%96%87%E6%9B%B8%E9%99%A2%E5%85%83%E5%A4%A7%E5%BE%B7%E5%85%AD%E5%B9%B4%E5%88%BB%E6%9C%AC_%E7%AC%AC2%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mirror": "https://commons.wikimedia.org/wiki/File:NLC892-412004000784-402251_經史證類大觀本草_三十一卷_宗文書院元大德六年刻本_第2冊.pdf",
+      "rights": "Commons PD-scan/PDM; item-specific original institution terms pending",
+      "sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
+      "bytes": 12598608,
+      "pages": 33,
+      "status": "已下载但尚未归档",
+      "storage": {
+        "artifact_id": 15822380359,
+        "expires": "2027-03-04T08:10:27Z",
+        "run_id": 47295230636
+      },
+      "recovery": "Recover temporary artifact before expiry; verify PDF SHA256; obtain permission or controlled persistent storage",
+      "evidence_register_status": "volume_one_pdf_archived_temporary_artifact_visual_anchors_verified",
+      "acquisition_run": 47294145771,
+      "visual_scope": "4 short anchors at PDF pages 25/27; not whole volume"
+    }
+  ],
+  "kyushu_git_subset": {
+    "repo": "rilakkuromi/xue-ji-corpus",
+    "branch": "research/ke03-source-assets-kyushu",
+    "commit": "492f41a0344625a6da6a2d0356f890478ab0704f",
+    "path": "research/ke03_source_assets/KYU4491619/",
+    "index_git_blob": "9b6850a5666d348f9e071a9fab687d85716b5f13",
+    "rights": "Public Domain per item catalogue; source attribution required",
+    "count": 36,
+    "images": [
+      {
+        "page": 1,
+        "path": "research/ke03_source_assets/KYU4491619/page-001.jpg",
+        "sha256": "8793a679a0d2b46f41cfaa456a2fdbe650f18f3b689864e71a5e5618270f892f",
+        "bytes": 2456661,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861679.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 2,
+        "path": "research/ke03_source_assets/KYU4491619/page-002.jpg",
+        "sha256": "5f9848969a7d6e2da06876757568155ad81a586b3797e4e38a0b7fa36a8aea81",
+        "bytes": 2386815,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861680.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 3,
+        "path": "research/ke03_source_assets/KYU4491619/page-003.jpg",
+        "sha256": "f4c796dd52e12c7c225edef168128bc48cc2eba24733cfcc8859225306ed67af",
+        "bytes": 2316540,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861681.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 4,
+        "path": "research/ke03_source_assets/KYU4491619/page-004.jpg",
+        "sha256": "d8ab591fa93839b1ec813aa310ab06d28a5a8c641fb90c6c19c235690c61e0b2",
+        "bytes": 2400303,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861682.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 5,
+        "path": "research/ke03_source_assets/KYU4491619/page-005.jpg",
+        "sha256": "112d74d5362fbb300f53708911f21be7941e33da42a3470a9cfc19e8a23c8e85",
+        "bytes": 2512221,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861683.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 6,
+        "path": "research/ke03_source_assets/KYU4491619/page-006.jpg",
+        "sha256": "dcea2f96fdb0d169d3c4a97c9a7970d9eb04967d43c570c62d89c0afdb8344fd",
+        "bytes": 2533044,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861684.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 7,
+        "path": "research/ke03_source_assets/KYU4491619/page-007.jpg",
+        "sha256": "41ddc5790a697c16ffdf3060f8cbed5175b64748704432039607eff04b9b408c",
+        "bytes": 2546303,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861685.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 8,
+        "path": "research/ke03_source_assets/KYU4491619/page-008.jpg",
+        "sha256": "f54885016bedb4d08f1f44b064e50741ac110b11553e9c7594adcc12b2f2fa2c",
+        "bytes": 2569237,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861686.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 9,
+        "path": "research/ke03_source_assets/KYU4491619/page-009.jpg",
+        "sha256": "41b8105445918aedc34dae73ba92716c508c2834a212403b859e5f0c651d9146",
+        "bytes": 2560254,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861687.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 10,
+        "path": "research/ke03_source_assets/KYU4491619/page-010.jpg",
+        "sha256": "0733045b4f75e8ab59218a8e9520605d7aa04fcb3fb6fb0fc4d5fa5a4a15188d",
+        "bytes": 2621209,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861688.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 11,
+        "path": "research/ke03_source_assets/KYU4491619/page-011.jpg",
+        "sha256": "7f04707d0a5f1ef15b828ecfa822ae5d0dcb1fe9fc481a09480eedfe6aaf289f",
+        "bytes": 2572367,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861689.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 12,
+        "path": "research/ke03_source_assets/KYU4491619/page-012.jpg",
+        "sha256": "c4d9a779d2725386c559685634affad0c16e409f1bfe1901e1ae5f8c33f7c2eb",
+        "bytes": 2576582,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861690.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 13,
+        "path": "research/ke03_source_assets/KYU4491619/page-013.jpg",
+        "sha256": "58ea25100bd85d01cec278232d75e8c5460efe5c67f8ede4ad00e8d0d2b3e0ec",
+        "bytes": 2502536,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861691.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 14,
+        "path": "research/ke03_source_assets/KYU4491619/page-014.jpg",
+        "sha256": "929d28c2fc3182952c340d52bae0f95ea1f5e7e9e8a98e89ca915b3b47fd9d8c",
+        "bytes": 2604897,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861692.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 15,
+        "path": "research/ke03_source_assets/KYU4491619/page-015.jpg",
+        "sha256": "312829f91196f041681fa53ef2e7368a46f817d72f6955364f7d8bf6c7cc6c07",
+        "bytes": 2595664,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861693.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 16,
+        "path": "research/ke03_source_assets/KYU4491619/page-016.jpg",
+        "sha256": "08a6447e691e08786a60f73810cad61f3d3dafb9b253afe6865ceed9236151cb",
+        "bytes": 2643090,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861694.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 17,
+        "path": "research/ke03_source_assets/KYU4491619/page-017.jpg",
+        "sha256": "0fa737a75e265ed3faae521276203dae0133c9e357470206516e372b8a8c90f0",
+        "bytes": 2643753,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861695.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 18,
+        "path": "research/ke03_source_assets/KYU4491619/page-018.jpg",
+        "sha256": "70c5a504018b756b08d2e45e51ea4ef190f88e47e3ae897e9752a9f33758f2b6",
+        "bytes": 2591303,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861696.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 19,
+        "path": "research/ke03_source_assets/KYU4491619/page-019.jpg",
+        "sha256": "29bbd01790c016df941938acc4b60d923ed886908ec3a8a58ad13274c90cbe11",
+        "bytes": 2668950,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861697.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 20,
+        "path": "research/ke03_source_assets/KYU4491619/page-020.jpg",
+        "sha256": "011cc90cc273966648881dceada520aa3bd18782fadd3c7e52fb5222701ff6fd",
+        "bytes": 2676993,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861698.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 21,
+        "path": "research/ke03_source_assets/KYU4491619/page-021.jpg",
+        "sha256": "71824b950442cebcf1909d183780f7b06eeba7f64d0380d6ba39406370e96253",
+        "bytes": 2685955,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861699.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 22,
+        "path": "research/ke03_source_assets/KYU4491619/page-022.jpg",
+        "sha256": "a8f78a98a969c3dc10972673d937ab91d2ac3f765c71e36442cbec6ad7f30ea8",
+        "bytes": 2521593,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861700.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 23,
+        "path": "research/ke03_source_assets/KYU4491619/page-023.jpg",
+        "sha256": "c8a35e2cd5bb6586df33fdb0c2a10cc83cf57c8c011132aade2d7b6772406a5d",
+        "bytes": 2610869,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861701.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 24,
+        "path": "research/ke03_source_assets/KYU4491619/page-024.jpg",
+        "sha256": "138483e59b1c5ecf35ef11a82e8352497acba7fe2a6391a9ce3c79595b7dfac6",
+        "bytes": 2592901,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861702.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 25,
+        "path": "research/ke03_source_assets/KYU4491619/page-025.jpg",
+        "sha256": "17e6a8d0910c80fbb07083681f68f1fdfbd002aff3d08b363367f056f525566d",
+        "bytes": 2621543,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861703.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 26,
+        "path": "research/ke03_source_assets/KYU4491619/page-026.jpg",
+        "sha256": "5a967f277df2fa066604bcc1e9e073476ff0897b14f63e358248fe0a568adfbf",
+        "bytes": 2575572,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861704.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 27,
+        "path": "research/ke03_source_assets/KYU4491619/page-027.jpg",
+        "sha256": "9861241f6886f150e5e240bad9b40e451499452bc18a37b907d7f168312f5451",
+        "bytes": 2583341,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861705.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 28,
+        "path": "research/ke03_source_assets/KYU4491619/page-028.jpg",
+        "sha256": "8f2990d1d5bf2c6cd96d91ac2e5e31f3cf4972bf5a6433c6925dfe95092c704c",
+        "bytes": 2631677,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861706.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 29,
+        "path": "research/ke03_source_assets/KYU4491619/page-029.jpg",
+        "sha256": "4c262212bba5dff52e71354b11069db4cb38d0fa154df8c4a095c39ec31d8c5f",
+        "bytes": 2659842,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861707.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 30,
+        "path": "research/ke03_source_assets/KYU4491619/page-030.jpg",
+        "sha256": "4b63ccc25c8868e78e256b4b1dd9e9cb7851d66d0402f13c2f9864cf46866433",
+        "bytes": 2718025,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861708.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 31,
+        "path": "research/ke03_source_assets/KYU4491619/page-031.jpg",
+        "sha256": "0f701e6aa30dbd067809e1f7e52da0858377326c4cd61f6328e2692b2db15164",
+        "bytes": 2668168,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861709.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 32,
+        "path": "research/ke03_source_assets/KYU4491619/page-032.jpg",
+        "sha256": "035be5172a718c0f23b0b4ed4feb4375bce8d6e19c7f2969a8862f1afcac0b28",
+        "bytes": 2671650,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861710.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 33,
+        "path": "research/ke03_source_assets/KYU4491619/page-033.jpg",
+        "sha256": "58156f78bfe25084bf48601c16f6d92efd67c5c933e197cfae44899e3da4c264",
+        "bytes": 2651000,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861711.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 34,
+        "path": "research/ke03_source_assets/KYU4491619/page-034.jpg",
+        "sha256": "dc5107f9c50916020d4f0bd8190c35c944e6968841cf4a6634ca50e8b8e5caf2",
+        "bytes": 2572268,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861712.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 35,
+        "path": "research/ke03_source_assets/KYU4491619/page-035.jpg",
+        "sha256": "5c04584998a5fc72912120603cf9329e70aee16671453a5656e6cc95002242c5",
+        "bytes": 2634184,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861713.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page": 70,
+        "path": "research/ke03_source_assets/KYU4491619/page-070.jpg",
+        "sha256": "b18f948ae7d5778e823b99215f759c61ee85dc8a3dee933c888465a75ab557c5",
+        "bytes": 2566745,
+        "source": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861748.tiff/full/max/0/default.jpg"
+      }
+    ],
+    "comparison": "same witness as release; subset index hashes recorded; per-page cross-version equality outside selected checks not independently reexecuted this turn; retain both, do not reupload"
+  },
+  "artifacts": [
+    {
+      "id": 15820432401,
+      "run": 47292283489,
+      "name": "acquisition metadata",
+      "bytes": 909,
+      "sha256": "9b2cf8cf860bcb466a58ed44337c3da1ac2b0ba368e109678f89aaa986e4e798",
+      "expires": "2027-01-03T07:58:56Z",
+      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47292283489/artifacts/15820432401"
+    },
+    {
+      "id": 15821132058,
+      "run": 47294145771,
+      "name": "witness recovery b02",
+      "bytes": 8002936,
+      "sha256": "f8588953a5d36b47924db826a653175f0ad4f2ac74f97c4d25dc9712f443dd7c",
+      "expires": "2027-03-04T08:02:50Z",
+      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47294145771/artifacts/15821132058"
+    },
+    {
+      "id": 15820988200,
+      "run": 47294634140,
+      "name": "CHP UI recovery",
+      "bytes": 590,
+      "sha256": "4d84c1c2968d9494b6063d378e32c912dc8ff61568dbf40e1d30954b5bf220b8",
+      "expires": "2027-01-03T08:07:42Z",
+      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47294634140/artifacts/15820988200"
+    },
+    {
+      "id": 15822380359,
+      "run": 47295230636,
+      "name": "witnesses b04; NLC12210 PDF and Kyushu subset",
+      "bytes": 39523488,
+      "expires": "2027-03-04T08:10:27Z",
+      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47295230636/artifacts/15822380359"
+    },
+    {
+      "id": 15821854917,
+      "run": 47295230636,
+      "name": "CHP factual tokens b04",
+      "bytes": 906,
+      "expires": "2027-01-03T08:16:36Z",
+      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47295230636/artifacts/15821854917"
+    },
+    {
+      "id": 15827637651,
+      "run": 47309528973,
+      "name": "CHP scientific tokens b05",
+      "bytes": 1214,
+      "sha256": "92333be7130234a2ac0f123558b5d7f5bb595fbc357092631b8e78e776d29848",
+      "expires": "2027-01-03T09:46:56Z",
+      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47309528973/artifacts/15827637651"
+    },
+    {
+      "id": 15830132326,
+      "run": 47314333915,
+      "name": "screening thumbnails",
+      "bytes": 14240153,
+      "sha256": "b2f8d99583ef292d948697123a64b6f4da1fe217bdd1e4a9e34235129e35ac85",
+      "expires": null,
+      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47314333915/artifacts/15830132326"
+    },
+    {
+      "id": 15830489524,
+      "run": 47315721591,
+      "name": "original target pages 17–21",
+      "bytes": 10779725,
+      "sha256": "c872bcfbf9c8cbb1e7554be8cc777614aac3bd47086211a74bcf3b407a8ea626",
+      "expires": "2027-03-04T10:25:05Z",
+      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47315721591/artifacts/15830489524"
+    }
+  ],
+  "modern_sources": {
+    "chp": "Official 2025 reader, 12 query records/11 botanical token sets, 6 context rechecks; no whole monograph redistribution, exact title and manual field review pending",
+    "hk": "HK official HKCMMS 6 evidence records, noncommercial attribution conditions, third-party rights separately checked, no PDFs redistributed",
+    "source_index": "unified/source_acquisition.json",
+    "records": [
+      "round3/modern_chp_evidence_batch01.json",
+      "round3/modern_chp_scientific_b05.json",
+      "round3/chp_edition_review_b05.json",
+      "round3/modern_hk_evidence_batch01.json"
+    ]
+  },
+  "unverified": [
+    {
+      "item": "Mac downloads, unpushed commits, uncommitted files, historical temporary environments",
+      "status": "无法核实",
+      "last_known": "earlier sessions / local device; active container /mnt/data empty; git DNS failed",
+      "recovery": "Owner/Work inventory local clones, git status --porcelain, git log @{u}..HEAD, file hashes; don't assume none"
+    },
+    {
+      "item": "Full older conversation transcripts and unsaved reasoning",
+      "status": "无法核实",
+      "recovery": "Available historical summaries plus historical PR comments examined; inaccessible remainder not claimed restored"
+    },
+    {
+      "item": "Additional auxiliary-agent material not registered",
+      "status": "无法核实",
+      "recovery": "Coordinator compare task inventory and any local handoffs; none specifically identified beyond indexed KE02 dependency"
+    }
+  ]
+}
