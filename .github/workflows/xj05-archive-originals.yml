@@ -1,0 +1,22 @@
+name: XJ05 preserve verified public originals
+on:
+  push:
+    branches: [research/xj05-final-asset-archive-20261207]
+    paths:
+      - '.github/workflows/xj05-archive-originals.yml'
+      - 'research/expansion/xj05-mingyi-zazhu/archive_20261207/archive_originals.py'
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch fixed originals and verify exact local hashes
+        run: python3 research/expansion/xj05-mingyi-zazhu/archive_20261207/archive_originals.py
+      - name: Preserve originals as release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create xj05-originals-20261207-v1 archive-originals/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "XJ-05 verified original scans" --notes-file research/expansion/xj05-mingyi-zazhu/archive_20261207/RELEASE_NOTES.md --prerelease
