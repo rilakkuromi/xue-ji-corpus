@@ -1,0 +1,269 @@
+{
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "source_branch": "research/ke01-symptom-semantics",
+  "source_ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+  "baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "hash_method": "SHA-256 of connector base64 decoded bytes; abc self-test passed",
+  "files": [
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/CHECKPOINT.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "a3e06b3ce22cdfa0f14334d37af49a6436f342d6",
+      "bytes": 29198,
+      "sha256": "8df24a0b90673ee33234253f2ea011eda9da44c8d63f2250926ea74483aae612"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/README.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "502506c6918ce0c0011c269326368b1d9bf8ad4b",
+      "bytes": 9530,
+      "sha256": "60158c29179cb34d955a09d81162afb0df1bb31f40b2882d0e8516efb458d19e"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/consolidated_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "c2b1e8d7742dc1ff1f9acf4075ee84b6ef839d8c",
+      "bytes": 471763,
+      "sha256": "31885f3816f3c7a179c512f24ab89c5714582011efa28129a337f2154654bf51",
+      "json_valid": true,
+      "counts": {
+        "mappings": 109,
+        "concepts": 104,
+        "unique_mapping_ids": 109,
+        "admitted": 0
+      },
+      "simplified_dependencies": [
+        {
+          "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+          "git_blob_sha": "3323cda934b60d9bf5bea8d1b688e4cbf183d57c",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+          "git_blob_sha": "ccc2d00f9318ed6a86a4cf3ecd51e2f87a0770e2",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+          "git_blob_sha": "de39147cd1cea4133fd2d2e62b3ac164c3dc5a4d",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V4-P086-1.md",
+          "git_blob_sha": "0ddd39b0cd0f888e46e8cb37cf8136ed7a3dc5ed",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+          "git_blob_sha": "9d2707254ad4d6574ffd6ee4dea26fa6ecc382a4",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P010-1.md",
+          "git_blob_sha": "e40de068435ff835d4d062a241a904a0ef1b1162",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P098-1.md",
+          "git_blob_sha": "5c23be79c1b5baa9fa9d0a49c8ca99079650e8fe",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P020-1.md",
+          "git_blob_sha": "6c92a1a62854a2693a82aa61c9ba4e143b6ed38b",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P122-1.md",
+          "git_blob_sha": "6d467a7e4da900d56a5b31ed7cf4faaa38d1a18e",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md",
+          "git_blob_sha": "92f497cc7b45277631286c571910e3699d1a3976",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md",
+          "git_blob_sha": "1160dabfe6962792614b7aa6796e44246bf2c962",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0061.md",
+          "git_blob_sha": "b20f43ba4912c1a7ce6019aa763acb3024980bda",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P011-1.md",
+          "git_blob_sha": "679ed801cc0086b22823be88f2498811ddf7715a",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P072.md",
+          "git_blob_sha": "08ff83fed644c296b9d25f8f17f8576f72e08d06",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V2-P006-1.md",
+          "git_blob_sha": "f86be3d9fc9f674282855fe2ab59b6aebe220b39",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P022-1.md",
+          "git_blob_sha": "830a7275fe9edaa43f57b345cc3cb82f3e6b8c2d",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P021-1.md",
+          "git_blob_sha": "7811e2f578ff6c0be2bb46c49c0cd00cbc91e747",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V1-P082-1.md",
+          "git_blob_sha": "b20b8ebc35c731d021766b5a649387b887feb818",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md",
+          "git_blob_sha": "238f898d08f2e9f9e0294d08e48eb8f0c28b5b8f",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0234.md",
+          "git_blob_sha": "0db245ed71129e35184e7199e95383de053b4299",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0119.md",
+          "git_blob_sha": "ec2834026b3345991957d5cb87e0cc6a9bf23686",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0546.md",
+          "git_blob_sha": "5b4c946b8a2d6683df7e3f9e11d641f1617cb124",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0185.md",
+          "git_blob_sha": "fd82644a710003cf9d688d654d36ae48e8c0d47f",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0052.md",
+          "git_blob_sha": "14fda22b5a927ded5b6897bd10842e7dff528315",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P075.md",
+          "git_blob_sha": "aca8e76fa7024e71b0babbd09cf6b30e499f3570",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P080.md",
+          "git_blob_sha": "14a9179316fac9bf02ab2e35b805a32a58c9363e",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P081.md",
+          "git_blob_sha": "3aae23afa666186268e9618ad575de2823d912da",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P087.md",
+          "git_blob_sha": "dca2daf4c40d490e6f8a1b29be76ccee98ef028b",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        },
+        {
+          "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P086.md",
+          "git_blob_sha": "be0538c5e56f357d2f608c231373e86096d3352a",
+          "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+          "verification": "pinned CI verified; not independently reread in handoff"
+        }
+      ]
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/context_parser_v0_2.cjs",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "cb50149a32b2e909f704b0610c33c98a92c7e90c",
+      "bytes": 2739,
+      "sha256": "695b7e21534141657fb19ca4caff094ebcdc17afd4e60e432de7a1dee607a9fc"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/context_review_batch01_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "f9b28d05e8980b94488d12a0e2cf2c7b3c5bf67a",
+      "bytes": 31225,
+      "sha256": "fc5c0330294675ee274c37d043221893fdf47280d387935b8091964ba7c69bdb",
+      "json_valid": true
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/context_review_batch02_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "456f4c9bd700919b7c27a625beaaa8be41585c90",
+      "bytes": 41074,
+      "sha256": "5adb8bdb3d486c2bbc23db10afdeefad514f92ff2cd21f535958a309b8d4169f",
+      "json_valid": true
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/context_review_batch03_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "9ad62883f6cb56afdc7f71ec7f445a61ebf51033",
+      "bytes": 77501,
+      "sha256": "095250b90fd2bcec46d451d91d12d21bee0ac6ea0ed5051a951a37fd11c9f1e4",
+      "json_valid": true
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/context_review_batch04_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "1d4f1d1303ba650b018c1ef8d5b74b25c6a7e953",
+      "bytes": 70766,
+      "sha256": "7c5125bb8652231ac06f9bf4f54f981763c88ee4a191ecdc754dd4df8cf31736",
+      "json_valid": true
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/context_smoke_v0_2.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "f594b4c61bb5955fe409151268bc67f2679e98e4",
+      "bytes": 18525,
+      "sha256": "396f766fdefc922850a926b7ec3514893c51bee00167ed894815da7c65535801",
+      "json_valid": true
+    }
+  ]
+}
