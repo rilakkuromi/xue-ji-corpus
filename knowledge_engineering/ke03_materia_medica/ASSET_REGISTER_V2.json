@@ -19,7 +19,7 @@
     "unknown": "无法核实",
     "indexed": "已在主控仓库持久化索引（资产另存）"
   },
-  "scope_note": "Remote PR path inventory, selected file readbacks and prior hashes; not a complete independent byte audit of all files. Git blob SHA1 is NOT SHA256. Null means not computed or unknown.",
+  "scope_note": "33/33 original specialty files actual byte-read at fixed commit; Git object SHA1 recomputed and matched API, SHA256 and size independently calculated. External assets retain prior evidence scope; not a new independent hash of all binary assets.",
   "files": [
     {
       "path": "knowledge_engineering/ke03_materia_medica/CHECKPOINT.md",
@@ -186,20 +186,20 @@
       "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
-      "git_blob_sha1": null,
-      "sha256": null,
-      "bytes": null,
-      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+      "git_blob_sha1": "4d7b155476d6ae3595ea2aa63abf460b9876cd95",
+      "sha256": "63739207f5499981d5ffe535055a2c47190dcb8aca25cb3918ecfc5a18046df1",
+      "bytes": 7249,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/unified/acquisition_run_47294634140.json",
       "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
-      "git_blob_sha1": null,
-      "sha256": null,
-      "bytes": null,
-      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+      "git_blob_sha1": "cd969b879006881bb66e05472acc09e7bc8acb0d",
+      "sha256": "a15c36ac00988f1214a655eeb66d3cf664739e19b373ee538bcf5d971c0a3c28",
+      "bytes": 1197,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/unified/archive_and_context_b06.json",
@@ -207,29 +207,29 @@
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
       "git_blob_sha1": "ce4bed13c1adc9d12b3810ec6a648686e1e4f06a",
-      "sha256": null,
-      "bytes": null,
-      "verification": "registered blob or current readback"
+      "sha256": "03e2357ab122fe5cc9c94e5f6a78d308b3b622523bdbe44767f318cff569e214",
+      "bytes": 11073,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/unified/current_view.py",
       "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
-      "git_blob_sha1": null,
-      "sha256": null,
-      "bytes": null,
-      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+      "git_blob_sha1": "b5ae81b7215abd008095da00527e2d714b8e4ef7",
+      "sha256": "ac1a57a62a6dac9afadceed7e1546d2f3d513ed239da2ae87aab960a01929fcf",
+      "bytes": 5435,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/unified/historical_visual_evidence_b04.json",
       "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
-      "git_blob_sha1": null,
-      "sha256": null,
-      "bytes": null,
-      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+      "git_blob_sha1": "09d663f0c2a97d5519a2dfc6ec365d23509e47c6",
+      "sha256": "588f604043797f9e8e4d65dc87de0b6b33678b84e3adcfb9d29f40dea15df5a6",
+      "bytes": 14275,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/unified/index.json",
@@ -237,49 +237,49 @@
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
       "git_blob_sha1": "a0a5c173a4fa6dbc047e3ed01c7cc2e819fbfb86",
-      "sha256": null,
-      "bytes": null,
-      "verification": "registered blob or current readback"
+      "sha256": "ab94174b951e60127cd56c7038c6edbd707cc59c9be0cc53ba69887a6002df89",
+      "bytes": 56703,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/unified/index.schema.json",
       "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
-      "git_blob_sha1": null,
-      "sha256": null,
-      "bytes": null,
-      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+      "git_blob_sha1": "02049cecefa7991ef6d03125ba05a1248e6b6280",
+      "sha256": "4097e644bc02544cac230749360985f2218f79ff1618503e07a1ad2fedc6314c",
+      "bytes": 17886,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/unified/literal_reindex_v042.json",
       "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
-      "git_blob_sha1": null,
-      "sha256": null,
-      "bytes": null,
-      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+      "git_blob_sha1": "4083fd15a10192409c406b82771871d28334b198",
+      "sha256": "de6cf6a9b229a30b5af0626a6cdae27b71315930bd29592e28f0e7dab991ebe9",
+      "bytes": 394702,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/unified/literal_view.py",
       "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
-      "git_blob_sha1": null,
-      "sha256": null,
-      "bytes": null,
-      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+      "git_blob_sha1": "03a2ad41fd46f229bcca0927fa0df0c3f0034b9e",
+      "sha256": "8eee6db2b5b0de26a9ffe9aa9fef9fecaead2fa017b99a783b51cb10c790000c",
+      "bytes": 8146,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/unified/loader.py",
       "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
-      "git_blob_sha1": null,
-      "sha256": null,
-      "bytes": null,
-      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+      "git_blob_sha1": "5a8436225677ea2324d23b0cae7cdada56616384",
+      "sha256": "7a6758224db10c6ea6cfad203365e7dacff9b71a87fcbd17c32fbb1111ba28a8",
+      "bytes": 7656,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/unified/resume_audit_v044.json",
@@ -287,9 +287,9 @@
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
       "git_blob_sha1": "e2274f1c73dda7994c06c683af4eeaf46314c2e7",
-      "sha256": null,
-      "bytes": null,
-      "verification": "registered blob or current readback"
+      "sha256": "ece544f86ce413df02e453808a5ac3f8d784e726f34736fde484c23e6586e203",
+      "bytes": 4104,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/unified/source_acquisition.json",
@@ -297,19 +297,19 @@
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
       "git_blob_sha1": "98322d6130d3d27cf3ad75495c99e1ee62deebd3",
-      "sha256": null,
-      "bytes": null,
-      "verification": "registered blob or current readback"
+      "sha256": "ea0bc438fad3166eea6d985a736bad90c340bd146e082af8b1e4d4c56457c051",
+      "bytes": 30361,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/unified/view_v043.py",
       "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
-      "git_blob_sha1": null,
-      "sha256": null,
-      "bytes": null,
-      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+      "git_blob_sha1": "58ee263bfb0300d16856bce1caa6ab6b4fbec8a9",
+      "sha256": "69d1edc3e1c9f31418d93e488bddd82e2129eac93b9ed744951fd9369c83bc5b",
+      "bytes": 10783,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/unified/view_v044.py",
@@ -317,39 +317,39 @@
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
       "git_blob_sha1": "ace73a9b159df02e81c372bede4856edb4d60d22",
-      "sha256": null,
-      "bytes": null,
-      "verification": "registered blob or current readback"
+      "sha256": "11d14b54630839959d4e88335113c5f0a638d46dad346eb81fce2f0b6a729a46",
+      "bytes": 9503,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/validate_schema.py",
       "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
-      "git_blob_sha1": null,
-      "sha256": null,
-      "bytes": null,
-      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+      "git_blob_sha1": "46727ab36adc81dbfd0ebbbd109de9e53768d33e",
+      "sha256": "39aa17b2ef09b7abceaf9b06237d957f1c73497baa95611aae887ab48874e280",
+      "bytes": 497,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/verify.cjs",
       "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
-      "git_blob_sha1": null,
-      "sha256": null,
-      "bytes": null,
-      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+      "git_blob_sha1": "1d71a9d74e3abdcf6c6388b3df7b095a26e5e6a0",
+      "sha256": "10b8ec4604e6d452b6ff12a8d5960be4e3d075ebcba574013dae302cb5ed5774",
+      "bytes": 4504,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     },
     {
       "path": "knowledge_engineering/ke03_materia_medica/verify_v2.cjs",
       "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
       "repo": "rilakkuromi/xue-ji-corpus",
       "status": "已保存至主控仓库研究分支，待审核",
-      "git_blob_sha1": null,
-      "sha256": null,
-      "bytes": null,
-      "verification": "PR changed-file list; pinned path, per-file byte verification pending"
+      "git_blob_sha1": "32770d95670bcb2e0b6c8bf7ca70b6cd345bbf8f",
+      "sha256": "82c28b6e6cf56c688b42e35aab2785e9cbfbd49332e24f0596fd5d64bc61908b",
+      "bytes": 7200,
+      "verification": "actual base64 readback at pinned SHA, Git blob SHA1 recomputed and matched, SHA256 computed"
     }
   ],
   "historical_witnesses": [
@@ -847,5 +847,12 @@
       "status": "无法核实",
       "recovery": "Coordinator compare task inventory and any local handoffs; none specifically identified beyond indexed KE02 dependency"
     }
-  ]
+  ],
+  "file_hash_audit": {
+    "verified": 33,
+    "total": 33,
+    "bytes": 4570617,
+    "method": "base64 readback, independent SHA1 and SHA256 implementation checked against abc standard vectors; Git blob framing verified",
+    "sha256_missing": []
+  }
 }
