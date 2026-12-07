@@ -166,6 +166,17 @@
       "asset": "local-only and unpushed",
       "status": "unverified",
       "note": "no claim of zero; desktop audit pending"
+    },
+    {
+      "asset": "three original PDFs and exact temporary ZIP",
+      "status": "saved_primary_branch_pending_review",
+      "to": "rilakkuromi/xue-ji-corpus/research/ke02-v2-asset-preservation",
+      "ref": "85c89411ddbb06650575610f4364ef27fc1ba8b3",
+      "bytes": 81406258,
+      "manifest": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/preservation_manifest.json",
+      "operation": "restore identical historical bytes and persist; no source website or temporary artifact required",
+      "verification_run": 47810266777,
+      "verification_job": 146598543691
     }
   ],
   "validation": {
@@ -195,6 +206,14 @@
         "status": "PASS",
         "files": 6
       }
+    },
+    "original_assets": {
+      "conclusion": "success",
+      "scope": "clean Git checkout, four full-file digests and five ZIP members",
+      "workflow_sha": "0509d32c713cc95d70d0e32208c0646c207a092c",
+      "run": 47810266777,
+      "job": 146598543691,
+      "asset_ref": "85c89411ddbb06650575610f4364ef27fc1ba8b3"
     }
   },
   "prohibitions": [
@@ -205,13 +224,14 @@
     "no unapproved clinical enablement"
   ],
   "control_review": {
-    "status": "ready_for_control_review_with_external_gaps",
+    "status": "known_original_assets_preserved_pending_origin_audit_and_control_registration",
     "entry": "knowledge_engineering/ke02_formula_knowledge/HANDOFF.md",
     "research_snapshot_unchanged": true,
     "external_audit_domains": [
       "desktop and old Work/Codex assets",
       "inaccessible full conversation and auxiliary handoffs"
     ],
-    "main_or_pr_changes": false
+    "main_or_pr_changes": false,
+    "current_specialist_handoff_ref": "ce8f5503f5ccab2661bca8d531f2eaa18daabc18"
   }
 }
