@@ -6,13 +6,11 @@
   "item_index": "manifests/image_manifest.jsonl",
   "source_register": "manifests/source_register.json",
   "repository_prefixes": [
-    "sources/cadal/",
-    "pages/cadal/",
     "sources/kyoto/"
   ],
   "witnesses": {
     "CADAL06040559": {
-      "status": "saved_to_control_repository_branch_pending_review",
+      "status": "persisted_controlled_archive_indexed",
       "files": 156,
       "contents": "155 original-resolution lossless PNG derivatives and unmodified DjVu",
       "rights": "Public Domain Mark as documented on the Commons file page, with attribution and source recorded",
@@ -21,7 +19,9 @@
         "12b",
         "13a",
         "13b"
-      ]
+      ],
+      "public_repository_status": "blocked_pending_documented_rights_review",
+      "public_repository_file_count": 0
     },
     "KYOTO-RB00005117": {
       "status": "persisted_controlled_archive_indexed",
@@ -72,7 +72,8 @@
     "bytes": 24951507,
     "sha256": "aa137b1f9f220c76787af19ac5bb6d310d3f231e3f228bcfbfb311bdd6c7496c",
     "members": 156,
-    "layout": "Extract at the same location as XJ02-SCAN-technical.zip."
+    "layout": "Authorised local staging candidate only. Exact CADAL bytes already included in the registered full research ZIP.",
+    "status": "verified_local_candidate_not_published"
   },
   "technical_archive": {
     "name": "XJ02-SCAN-technical.zip",

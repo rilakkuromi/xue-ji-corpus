@@ -1,20 +1,66 @@
 {
   "date": "2026-12-07",
   "scope": "XJ-02-SCAN",
-  "target": {"repository":"rilakkuromi/xue-ji-corpus","branch":"research/xj02-scan-witnesses","directory":"research/expansion/xj02-scan-witnesses","branch_parent":"3266f7ba3bbf01806b44e01f7cfe415b03f8da2a"},
-  "historical_repository": {"repository":"caic99/xue-ji-corpus","main":"0b6208d000c0ef2823456a970f60b14782183dfa","scope_checks":["main checkpoint path absent","xj02 branch search returned empty","XJ-02 and book-title commit and PR searches returned empty"],"change":"none"},
-  "main_research": {
-    "branch":"research/xj02-pediatrics-minor",
-    "preserved_commits":["b515229efbc63d321895ebf6b95ae8eeb87ebf3e","83e211b8f90e31be6a21aa5d013a7549b7f94529","c281bf68f35d33b758424c758595ffe8fbb6db27"],
-    "relationship_to_control_main_at_audit":"111 commits ahead, none behind; checkpoint not on control main",
-    "matching_pr_search_results":0,
-    "ci":{"83e211b8f90e31be6a21aa5d013a7549b7f94529":{"run":46931605140,"result":"success"},"c281bf68f35d33b758424c758595ffe8fbb6db27":{"run":47073587276,"result":"success"}},
-    "local_corpus_validation":{"records":5361,"duplicate_source_ids":0,"errors":0,"warnings":8},
-    "new_citation_correction":"migration/evidence_digest_corrections.json"
+  "target": {
+    "repository": "rilakkuromi/xue-ji-corpus",
+    "branch": "research/xj02-scan-witnesses",
+    "directory": "research/expansion/xj02-scan-witnesses",
+    "branch_parent": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a"
   },
-  "matched_assets":{"repository_file_count":157,"controlled_only_count":112,"acquisition_manifest_count":269,"whole_image_count":266,"priority_cases":11,"labelled_finger_patterns":13,"sha256_matches_research_references":33,"historical_sha256_field_corrections":1},
-  "prior_local_material":"Mac project XJ-02-SCAN handoff directory from 2026-12-03 and byte-identical original ZIP copies in Downloads. No XJ-02-SCAN Git metadata in local handoff directory.",
-  "controlled_locator_verification":"Found full and priority Library items by their exact names and recorded byte counts. Primary batch03 independently verified full and priority archives after delivery. New Library materialization adapter was unavailable; new browser download was not confirmed. Cross-account retrieval remains pending.",
-  "review_state":"Preserve main and both research lines. Dedicated branch available for controlled handoff and project review. No PR created pending project controller baseline confirmation.",
-  "missing_history":"No unpublished XJ-02-SCAN Git commits or extra work products found on inspected local and remote refs or visible handoff history. Other devices and inaccessible chat history remain unverified."
+  "historical_repository": {
+    "repository": "caic99/xue-ji-corpus",
+    "main": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "scope_checks": [
+      "main checkpoint path absent",
+      "xj02 branch search returned empty",
+      "XJ-02 and book-title commit and PR searches returned empty"
+    ],
+    "change": "none"
+  },
+  "main_research": {
+    "branch": "research/xj02-pediatrics-minor",
+    "preserved_commits": [
+      "b515229efbc63d321895ebf6b95ae8eeb87ebf3e",
+      "83e211b8f90e31be6a21aa5d013a7549b7f94529",
+      "c281bf68f35d33b758424c758595ffe8fbb6db27"
+    ],
+    "relationship_to_control_main_at_audit": "111 commits ahead, none behind; checkpoint not on control main",
+    "matching_pr_search_results": 0,
+    "ci": {
+      "83e211b8f90e31be6a21aa5d013a7549b7f94529": {
+        "run": 46931605140,
+        "result": "success"
+      },
+      "c281bf68f35d33b758424c758595ffe8fbb6db27": {
+        "run": 47073587276,
+        "result": "success"
+      }
+    },
+    "local_corpus_validation": {
+      "records": 5361,
+      "duplicate_source_ids": 0,
+      "errors": 0,
+      "warnings": 8
+    },
+    "new_citation_correction": "migration/evidence_digest_corrections.json"
+  },
+  "matched_assets": {
+    "repository_file_count": 1,
+    "controlled_only_count": 268,
+    "acquisition_manifest_count": 269,
+    "whole_image_count": 266,
+    "priority_cases": 11,
+    "labelled_finger_patterns": 13,
+    "sha256_matches_research_references": 33,
+    "historical_sha256_field_corrections": 1
+  },
+  "prior_local_material": "Mac project XJ-02-SCAN handoff directory from 2026-12-03 and byte-identical original ZIP copies in Downloads. No XJ-02-SCAN Git metadata in local handoff directory.",
+  "controlled_locator_verification": "Found full and priority Library items by their exact names and recorded byte counts. Primary batch03 independently verified full and priority archives after delivery. New Library materialization adapter was unavailable; new browser download was not confirmed. Cross-account retrieval remains pending.",
+  "review_state": "Preserve main and both research lines. Dedicated branch available for controlled handoff and project review. No PR created pending project controller baseline confirmation.",
+  "missing_history": "No unpublished XJ-02-SCAN Git commits or extra work products found on inspected local and remote refs or visible handoff history. Other devices and inaccessible chat history remain unverified.",
+  "cadal_publication": {
+    "result": "blocked_by_automated_review",
+    "reason": "The originating XJ-02-SCAN instructions reserve rights verification to primary research before publication; no documented approval was found. The permissions marker is recorded in the source register. No image archive was committed.",
+    "alternative": "Archive metadata and official IIIF manifest in control branch, exact image bytes in existing controlled research package."
+  }
 }
