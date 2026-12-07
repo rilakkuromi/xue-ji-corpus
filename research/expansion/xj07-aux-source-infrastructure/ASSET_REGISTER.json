@@ -1,0 +1,822 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-07",
+  "git_assets": [
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/HANDOFF.md",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "73a26b1f8ecb0c2e8cdab15f197c4444f1900ad1",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/HANDOFF.md",
+      "status": "primary_research_branch",
+      "bytes": 1640,
+      "sha256": "9f71cdd13a94de10bd2d0df61e4713dca92bd9cdb3ef9d935d12bdc82c052c88"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/HANDOFF_B02.md",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "27fdeac9e1b88dc99a132f91de5f69cdf15ad7a4",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/HANDOFF_B02.md",
+      "status": "primary_research_branch",
+      "bytes": 4537,
+      "sha256": "5c5b923154eb96eca38913790bef31a5970659a63f23cb17d6bb44af5e75c681"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/HANDOFF_NAJ_578375_578376.md",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "469acfeeb222a58397278a95418cd6e829cc5b77",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/HANDOFF_NAJ_578375_578376.md",
+      "status": "primary_research_branch",
+      "bytes": 3304,
+      "sha256": "37c8c43a845329f66eba11ef47d2fac91cf89d9d778463adafa6c3971755b5cb"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/HANDOFF_NAJ_578379.md",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "2cf560f6a96bb8ce1970d52ff2bf52712493a332",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/HANDOFF_NAJ_578379.md",
+      "status": "primary_research_branch",
+      "bytes": 2350,
+      "sha256": "88e0200157465b2c7ab58ae060000b6d59183732b8236d6117de19d2cdd6f2ee"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/REPORT.md",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "9104a3ca15072f4b7c655d37808fd91214b2e0c6",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/REPORT.md",
+      "status": "primary_research_branch",
+      "bytes": 1386,
+      "sha256": "a190cbbc6ca234f4e5d6ee40c37b72682c65afbf05d19b0c295dcd90581850b7"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/REPORT_B03_IIIF.md",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "4e777f3d6472def5b4a2028add79a5e1ca6d2591",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/REPORT_B03_IIIF.md",
+      "status": "primary_research_branch",
+      "bytes": 4189,
+      "sha256": "87038a4e9927a6c2daa1fbae1d4fbe40f32bc32fd68e777ecd44c3b6e3f8e123"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/case_page_mapping.jsonl",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "3097bcce6271b5779a4bd1fbd90483cc65e2cfd9",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/case_page_mapping.jsonl",
+      "status": "primary_research_branch",
+      "bytes": 23514,
+      "sha256": "56b2a4d22fe7967e168a49dfc689507eb2212865ce2f4cd7e93dbfb9752adb06"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/checkpoint.json",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "8e787fa47f7e8721f0a23e73f82bc9375c691e6c",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/checkpoint.json",
+      "status": "primary_research_branch",
+      "bytes": 680,
+      "sha256": "e901e18e801845d0346bfe7b6bad8dcb336f8b208229c2535934f69ad3b67a1b"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/jicheng/WKJY.html",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "805bc86d2153a9ce4c25879ca65ade3476ac3c86",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/jicheng/WKJY.html",
+      "status": "primary_research_branch",
+      "bytes": 122533,
+      "sha256": "6412229d0a0eaf1bed47d521c5786633ff03fdfc401322406b5d09637f358cb0"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/jicheng/WKJYF.html",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "5edbaa8817841c99be226e4325f4e1de403d9148",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/jicheng/WKJYF.html",
+      "status": "primary_research_branch",
+      "bytes": 30529,
+      "sha256": "81082be5d1aec507b8dd6a2c3d1e91ede0e7cc0ea7ed659bcb8a96eec94cd81c"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/jicheng/WKJYI.html",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "4c5396dac7ed5e084c6019236b8bfc2aa4176243",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/jicheng/WKJYI.html",
+      "status": "primary_research_branch",
+      "bytes": 120553,
+      "sha256": "31311d503bb4521cfd57c7fd155102104faaa76733fa2a91575409095a2225e2"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/jicheng/WKXF.html",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "1dc16cffc2d12230f1047c27c77959af817572f6",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/jicheng/WKXF.html",
+      "status": "primary_research_branch",
+      "bytes": 235460,
+      "sha256": "369a6a774584602c680e083813a57b9ca275d6b4a354a9a31e316ccb3d213f6b"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/kanripo/KR3e0070_074.txt",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "4860ebf19c319f249a9b1ae63d5d1ad40a01e9e5",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/kanripo/KR3e0070_074.txt",
+      "status": "primary_research_branch",
+      "bytes": 32632,
+      "sha256": "961a97a71d40a7ab5507c87ddf295569e186467a82439143384821d5c7cea62f"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/kanripo/KR3e0070_075.txt",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/kanripo/KR3e0070_075.txt",
+      "status": "primary_research_branch",
+      "bytes": 34028,
+      "sha256": "007c08f0ac3f5f4101433cbe0479ba9604581d313f446985ac90c35d9e725850"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/kanripo/KR3e0070_076.txt",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "cd24e20a42ae5ccec96ca79798b2d30836c60afb",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/kanripo/KR3e0070_076.txt",
+      "status": "primary_research_branch",
+      "bytes": 43911,
+      "sha256": "303594ae8656360008caa95e8e20fca11a10208f31c99fd434499e13489cd464"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/environment_diagnostics.md",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "de5e3edf4897f78333da575542eb0c47cac47e3f",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/environment_diagnostics.md",
+      "status": "primary_research_branch",
+      "bytes": 1728,
+      "sha256": "34bfc3fc62f3f83f630acd0f03912c2779ce296a25f4346d336337dac65bda51"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/naj_578375_578376_578377_page_index.json",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "9b318b618f9a7b2af0da57498e7a044ed0073b60",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/naj_578375_578376_578377_page_index.json",
+      "status": "primary_research_branch",
+      "bytes": 67628,
+      "sha256": "60e205facd19c8e0c69f23cf2e35f0fbfdb174cc887c52b9a42b139d232bc4ca"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/naj_578379_boundary/p001.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "3bf4ac15ef0a1ff4b7dd1b424e2241e7b090a4fd",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/naj_578379_boundary/p001.jpg",
+      "status": "primary_research_branch",
+      "bytes": 235714,
+      "sha256": "2dcb8d5aedbdc1c4be91f270f560968274b5b62376b3d1f6b85ce176965d1202"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/naj_578379_boundary/p027.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "46251194c5ed784ac53c341ed04108db435065a8",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/naj_578379_boundary/p027.jpg",
+      "status": "primary_research_branch",
+      "bytes": 278724,
+      "sha256": "f3ee41ab4bb36cb1fdcd1df6d252bd253036244399aa097f1c74789987c95cb9"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/naj_578379_page_index.json",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "61a111dd7cbd44c5aa78da4a1433509114934b2f",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/naj_578379_page_index.json",
+      "status": "primary_research_branch",
+      "bytes": 9444,
+      "sha256": "d3ed113077937b5240a36ea79e0a56c4b3226b2586312154448e07809958585f"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/rights_register.csv",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "401bf4cb509dd90e38cf9378e9612e41167f17c1",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/rights_register.csv",
+      "status": "primary_research_branch",
+      "bytes": 3308,
+      "sha256": "98d390e4eafa8336a3ba993f1e433feb0ecd8391a5860b93a9c010d8f824f24f"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/scan_manifest.jsonl",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "0d6eeda7f421b6521968dc2ff1de934a060add79",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/scan_manifest.jsonl",
+      "status": "primary_research_branch",
+      "bytes": 4181,
+      "sha256": "1e15d83dd96bd3353dfd3e88e2c58c0382d0d30ba86a849c083b810fca0b1e5a"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/scan_pages/p009.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "82900766a3e1a192a1294d061f629008c028652e",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/scan_pages/p009.jpg",
+      "status": "primary_research_branch",
+      "bytes": 774286,
+      "sha256": "def056b6c4e7c51cc654d1c5d8ea57aaf95750cf75172a0b3c0bb321d1fa1827"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/scan_pages/p010.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "88af704f6b2d9dad6827a00b2bbb728847e28f8f",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/scan_pages/p010.jpg",
+      "status": "primary_research_branch",
+      "bytes": 772643,
+      "sha256": "0ba8835281f7438493e2b6533c65f305059cdc4cf763b086ea730ea364ef3adf"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/scan_pages/p011.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "2346e960386427bde0d8a75c9accdb4953e964da",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/scan_pages/p011.jpg",
+      "status": "primary_research_branch",
+      "bytes": 758836,
+      "sha256": "4df56c9f145b3717b793e3fcc652922f8cc946e4faa1110484f4b6618d598b65"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/scan_pages/p019.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "9d8ef177d10cf96cf124cac172752638d8f6cdd7",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/scan_pages/p019.jpg",
+      "status": "primary_research_branch",
+      "bytes": 835744,
+      "sha256": "e38a51c32ba11b3284da07176520e0cc8c6c62c1531d031089f216133e61a5a9"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/scan_pages/p020.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "c561eaef32b892c3b87f6c3005f019510bd840b0",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/scan_pages/p020.jpg",
+      "status": "primary_research_branch",
+      "bytes": 802766,
+      "sha256": "ce3cae6aaacc52fedfc3d6d20bcdac1ad602b77024e38725e939684f123a10c7"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/scan_pages/p021.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "1dea73f573de12b9bc41091e31a8e8f656f1e208",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/scan_pages/p021.jpg",
+      "status": "primary_research_branch",
+      "bytes": 845990,
+      "sha256": "597935133b852b9d2ada55b7d4b3c7acf34f927b8518cd07152427dfd0216dc8"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/scan_pages/p022.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "1cc80c6a5473ad6ad46fdd874b28cdd64a77c706",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/scan_pages/p022.jpg",
+      "status": "primary_research_branch",
+      "bytes": 876965,
+      "sha256": "4e5c39eef8215460564e4f1089b60dfc535069ea57947deb83f16db4c0acf8d1"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/scan_pages/p023.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "9f2da1d5ed143515388241f05b40936e221e2d5c",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/scan_pages/p023.jpg",
+      "status": "primary_research_branch",
+      "bytes": 813344,
+      "sha256": "496b519bd8c076abca417f89972f03b5f4ea6b3d54d32e216c1fcf6e7ae6cf6a"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/scan_pages/p024.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "38f263796e2ee1380453e754a627bd8b8f5fea60",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/scan_pages/p024.jpg",
+      "status": "primary_research_branch",
+      "bytes": 856883,
+      "sha256": "3a6443d5f0f18c0dc9c38b0a54b705cfb1288aaabb05a9c4c979c233d1d38a7d"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/scan_pages/p025.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "4819589632c165f75d82598d037641dd56fbdb8e",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/scan_pages/p025.jpg",
+      "status": "primary_research_branch",
+      "bytes": 797414,
+      "sha256": "0c1981bc339db19177b02b315e45ab415cdcacc58197fa6b7b167b412507455d"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/scan_pages/p026.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "7b8e52d15dfe6451596ed75e1385304d615c21b7",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/scan_pages/p026.jpg",
+      "status": "primary_research_branch",
+      "bytes": 760821,
+      "sha256": "ae8b1d311f83d73daa7874102e45ad02c7a1ae51b97cbc8dfc9ddbfcff6e96bc"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/scan_pages/p029.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "c5098b57130aac2c12eb3fb8bde8942d15ff8629",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/scan_pages/p029.jpg",
+      "status": "primary_research_branch",
+      "bytes": 785210,
+      "sha256": "f9cb5f224987cc7c9e5ecfaa3ff1b44346f26eb34b6e1a256c36111eecee7828"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/scan_pages/p037.jpg",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "c2fcfb60321769e5a167537e7fe59dc8fee89f94",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/scan_pages/p037.jpg",
+      "status": "primary_research_branch",
+      "bytes": 748081,
+      "sha256": "1893b16b05f596e562d3ebccf6ccfdbbd97cfe2e7e7d4c14d3f78be2ac8fc1c0"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/source_manifest.jsonl",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "cf14f400401012f0ba57e3797df612f4bbf406c6",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/source_manifest.jsonl",
+      "status": "primary_research_branch",
+      "bytes": 11555,
+      "sha256": "98a37186177cb0564d348aeec917e31697981fe00edeb5f2c106d51403e5e86a"
+    },
+    {
+      "branch_role": "aux",
+      "path": "research/expansion/xj07-aux-source-infrastructure/validation_results.json",
+      "commit": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "git_blob_sha1": "a5eca268455ce90e962d865a2bd329d431fb0cba",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/16995fd76d2c1a631d8077626b756e68658c6114/research/expansion/xj07-aux-source-infrastructure/validation_results.json",
+      "status": "primary_research_branch",
+      "bytes": 2667,
+      "sha256": "56458bd044a198361aa940554db4bbad64601f8b584ddb7de7feac475b6c0034"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/HANDOFF.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "42e97a4fa9f0a9c4452ede38b1ce7e8051256bd8",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/HANDOFF.md",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/REPORT.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "603cc0298aadec7c319fc3abffa85b25480534cf",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/REPORT.md",
+      "status": "primary_research_branch",
+      "bytes": 2728,
+      "sha256": "0e712e31a4c7a693c21f2dee2f7e3d78986d60c3db813ab472c7108eecebb904"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/REPORT_B01_R.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "ae2a646b56e6753795df697da6c90f01d6a47361",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/REPORT_B01_R.md",
+      "status": "primary_research_branch",
+      "bytes": 1454,
+      "sha256": "76efdb75b4a1cb8ed5924d2f481a59ba3156072ba6bc7e7475cbba102a9ab57b"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/REPORT_B02a.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "8d617352a91ef6236f1b465c0fc7a9a983e00888",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/REPORT_B02a.md",
+      "status": "primary_research_branch",
+      "bytes": 1882,
+      "sha256": "88fa17b130bff1c412de39cdc9e1a3f26187883f4681ad847d6bcc46160f4bf4"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/REPORT_B02b.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "8b0e81b092df3fadbe20a39403806f83483179ce",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/REPORT_B02b.md",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/REPORT_B02c.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "286c3ea7e009182bb8a0a458a49a8560d17cf324",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/REPORT_B02c.md",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/REPORT_B03a_NAJ.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "145222cd98d391f012d103fb5912940d9c1735e3",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/REPORT_B03a_NAJ.md",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/RIGHTS_B01_R.md",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "9ad1ded04dd2ae383cc0e941922ba9906a38636e",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/RIGHTS_B01_R.md",
+      "status": "primary_research_branch",
+      "bytes": 792,
+      "sha256": "e3c6ad4354766c4ddca8e5afcaeb0cb560031933aeccd35bd1e273de65afd3d6"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/aux_source_receipt_b02b.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "03f95836bf3c6b54ce3457241050bf6419678769",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/aux_source_receipt_b02b.jsonl",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/bibliography.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "e275786ff5ffc5353f112da089149d056682f41c",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/bibliography.jsonl",
+      "status": "primary_research_branch",
+      "bytes": 2964,
+      "sha256": "991cc78b8335815bdbc90c10ef71f29cdb0df6f98cfe0a5ffa1b2a7f5e76ea0d"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/case_candidates.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "5d2edcc808442f56b342eed65a443c0f6331636f",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/case_candidates.jsonl",
+      "status": "primary_research_branch",
+      "bytes": 29451,
+      "sha256": "ae907d7c52e86e1520ba7325de72d05462e7ef1b71d922c51a9d675a42a5f73e"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/case_line_spans.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "72bb61bb347587252ac9b26310af141096b35480",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/case_line_spans.jsonl",
+      "status": "primary_research_branch",
+      "bytes": 30453,
+      "sha256": "15403a798491055ce2cf5d7588f209a2c155f6c1c45899c0d04fa0ba2094bdbf"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/checkpoint.json",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "ea0a9bdbad92d25c3ae870052b6d406e25098129",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/checkpoint.json",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/cross_work_relations.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "da75b25547899c3747a7dea301b5e04795500283",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/cross_work_relations.jsonl",
+      "status": "primary_research_branch",
+      "bytes": 10765,
+      "sha256": "a515f82856a1731547e1a2ed02080bc263e8727b2e4c1826a0c237748de5a3ae"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/electronic_variants_b02a.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "3c997df692c5829fb1f601da4c182df0090cb1fa",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/electronic_variants_b02a.jsonl",
+      "status": "primary_research_branch",
+      "bytes": 3220,
+      "sha256": "835ef0140637200243e7c27299c343657f12f1151b4a02912ca87350e415d40d"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/naj_wkjyf_case_candidates_b03a.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "4f930daa3ed7b0e65baf3132abf654b6cdd0b3d6",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/naj_wkjyf_case_candidates_b03a.jsonl",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/naj_wkjyf_halfleaf_alignment_b03a.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "667a90918be0109688e828e46f263eceaa2936ca",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/naj_wkjyf_halfleaf_alignment_b03a.jsonl",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/naj_wkjyf_source_b03a.json",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "65519fdf3b607b756ff744166d500fd94a7aa50a",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/naj_wkjyf_source_b03a.json",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/naj_wkjyf_variants_b03a.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "ea8ff52bb67f9ce5e24ef3822b520c6fea7906ea",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/naj_wkjyf_variants_b03a.jsonl",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/ncl_column_transcriptions_b02c.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "58d60fb725f37777fb3b8fab841a0e9defc8d72b",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/ncl_column_transcriptions_b02c.jsonl",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/ncl_wyg_character_diff_b02c.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "61e71ecc16a606092102928657e7f6daa874faa3",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/ncl_wyg_character_diff_b02c.jsonl",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/readings_b02a.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "ffa877a9363a264b04d539147c063f35b13e8e50",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/readings_b02a.jsonl",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/repeat_pair_review_b01r.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "914030a804dbff3486d4fcc91b3bf23951492236",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/repeat_pair_review_b01r.jsonl",
+      "status": "primary_research_branch",
+      "bytes": 5667,
+      "sha256": "36b2e224b93dbc409d253757ecd240ee86c6fe9f76e9615745c23fb181cf0f86"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/repeat_search.cjs",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "6d7b6314cdba66a05ef231a5796d55dd43feacbf",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/repeat_search.cjs",
+      "status": "primary_research_branch",
+      "bytes": 4667,
+      "sha256": "df891db46a07c248eb656036728f721c0fdb7cb7cbfa7f3718ae3066f3c20b10"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/repeat_search_b01r.json",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "bc8bec01f3f796d42bf34e6ebece983aad82b38e",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/repeat_search_b01r.json",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/role_subunits_b02a.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "c018e5eea2300caed9fb0f0cfbcf818515c9e35e",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/role_subunits_b02a.jsonl",
+      "status": "primary_research_branch",
+      "bytes": 2358,
+      "sha256": "3d2b3f6b56fce57cb7bcd1f1af6caee944b0c59584a6fd9c5572fcca3166c5ef"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/scan_collation_b02b.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "77b4843e092a9b3ffdba133e3c8777677fd626ef",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/scan_collation_b02b.jsonl",
+      "status": "primary_research_branch"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/sources.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "2ccadcef3a34e5212d375e74f701a630ff631470",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/sources.jsonl",
+      "status": "primary_research_branch",
+      "bytes": 5456,
+      "sha256": "260a2d0fc0343a2313b3992644d43af8e29d112dbc3e4848bb6f51c2b7647fa7"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/textual_relations_b02a.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "ca25809e389f8cdb280e72f5f433a1618473f7cc",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/textual_relations_b02a.jsonl",
+      "status": "primary_research_branch",
+      "bytes": 1808,
+      "sha256": "de348e6144c884323882eec2a06ff89390411d105b0a0d796590497bec28f8de"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/validate.py",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "27d09e952ebb55d3c953f33b123acd4430d4c724",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/validate.py",
+      "status": "primary_research_branch",
+      "bytes": 900,
+      "sha256": "826b50d601ab5e1cdeb91d6ca3c6a2f215a7f619435d5232832415b4213a90e7"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/validate_readings_b02a.py",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "70cc34f76310f1c75f0b9d18e43439dcc14ae163",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/validate_readings_b02a.py",
+      "status": "primary_research_branch",
+      "bytes": 2417,
+      "sha256": "69163d58668dd8c40709ed5ec110fddf4939675ff02d8f8f68f98010b8252780"
+    },
+    {
+      "branch_role": "main_research",
+      "path": "research/expansion/xj07-surgery-expansion/volume74_leaf_index.jsonl",
+      "commit": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "git_blob_sha1": "5a443db2d4dde3a9ce74e4d27fed546274682cce",
+      "github_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion/volume74_leaf_index.jsonl",
+      "status": "primary_research_branch",
+      "bytes": 9036,
+      "sha256": "334a9260e3f93cf5b3cd195e843e7154d5ada9b1107b9f44a9b7cd25870e609d"
+    }
+  ],
+  "binary_assets": [
+    {
+      "id": "loc-001",
+      "filename": "LOC-WDL-18718-001-XJ07.pdf",
+      "bytes": 4966434,
+      "sha256": "e12f04b190b205ead34931e0c2ac27c173a6204c84e6b3ebce701feaea3d8e0f",
+      "pages": 12,
+      "source": "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/18/71/8_/00/1/wdl_18718_001/wdl_18718_001.pdf",
+      "rights": "馆藏数字件按目录权利说明使用；本轮只公开来源、页坐标与哈希。",
+      "local_workspace_relative_path": "XJ07-handoff/LOC-WDL-18718-001-XJ07.pdf",
+      "state": "local_bytes_and_public_source",
+      "verification": "local_sha256",
+      "controlled_archive_status": "no_confirmed_archive_at_commit",
+      "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。"
+    },
+    {
+      "id": "loc-002",
+      "filename": "LOC-WDL-18718-002-XJ07.pdf",
+      "bytes": 19423221,
+      "sha256": "b4b663a88ffe04e0c315cb5b98302f01e5aeb1da0443b8183b76d007fc047500",
+      "pages": 37,
+      "source": "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/18/71/8_/00/2/wdl_18718_002/wdl_18718_002.pdf",
+      "rights": "馆藏数字件按目录权利说明使用；本轮只公开来源、页坐标与哈希。",
+      "local_workspace_relative_path": "XJ07-handoff/LOC-WDL-18718-002-XJ07.pdf",
+      "state": "local_bytes_and_public_source",
+      "verification": "local_sha256",
+      "controlled_archive_status": "no_confirmed_archive_at_commit",
+      "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。"
+    },
+    {
+      "id": "ncl-chengying",
+      "filename": "NCL-06248-0004-XJ07-Chengying.pdf",
+      "bytes": 29898023,
+      "sha256": "b2e563e12a788e2b96585da566b69b7dc52fff2c32780a00294f31cc03bb370e",
+      "pages": 124,
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7f/NCL-06248-0004_%E5%A4%96%E7%A7%91%E7%B2%BE%E8%A6%81.pdf",
+      "rights": "Wikimedia 条目及原 rights_register.csv 登记了该件依据；再发布前重新核对当前条款。",
+      "local_workspace_relative_path": "XJ07-handoff/NCL-06248-0004-XJ07-Chengying.pdf",
+      "state": "local_bytes_and_public_source",
+      "verification": "local_sha256",
+      "controlled_archive_status": "no_confirmed_archive_at_commit",
+      "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。"
+    },
+    {
+      "id": "naj-578375",
+      "filename": "NAJ-578375-Waike-Xinfa-vol-1-3.pdf",
+      "bytes": 95770812,
+      "sha256": "c211c3928e300443658b6a2e045c1e4c4bf72a79e09775079e265d4b3c534f4b",
+      "pages": 94,
+      "source": "https://www.digital.archives.go.jp/img/en/578375",
+      "rights": "馆方二次利用政策见 https://www.digital.archives.go.jp/secondary-use，保留馆藏出处。",
+      "library_file_id": "libfile_a419add88ca88191a30db1383476f03c",
+      "local_workspace_relative_path": "XJ07-handoff/NAJ-578375-Waike-Xinfa-vol-1-3.pdf",
+      "state": "registered_controlled_copy",
+      "controlled_url": "https://chatgpt.com/library?file_id=libfile_a419add88ca88191a30db1383476f03c&account_id=personal",
+      "verification": "local_sha256",
+      "controlled_readback": "Library metadata and PDF page count verified; remote byte SHA-256 not independently re-run"
+    },
+    {
+      "id": "naj-578376",
+      "filename": "NAJ-578376-Waike-Xinfa-vol-4-7.pdf",
+      "bytes": 100374919,
+      "sha256": "d204dc8b474fc5a844a2766d24d01d3ad81ea5c99fad1f0fbdc8251e1ab929fa",
+      "pages": 101,
+      "source": "https://www.digital.archives.go.jp/img/en/578376",
+      "rights": "馆方二次利用政策见 https://www.digital.archives.go.jp/secondary-use，保留馆藏出处。",
+      "library_file_id": "libfile_940f52a68f048191bfef7a1c82e6a807",
+      "local_workspace_relative_path": "XJ07-handoff/NAJ-578376-Waike-Xinfa-vol-4-7.pdf",
+      "state": "registered_controlled_copy",
+      "controlled_url": "https://chatgpt.com/library?file_id=libfile_940f52a68f048191bfef7a1c82e6a807&account_id=personal",
+      "verification": "local_sha256",
+      "controlled_readback": "Library metadata and PDF page count verified; remote byte SHA-256 not independently re-run"
+    },
+    {
+      "id": "naj-578379",
+      "filename": "NAJ-578379-XJ07-source.pdf",
+      "bytes": 26708288,
+      "sha256": "11c5f5dc630b1095269ced4a970c0dd1422f029a73925a00d6733c3ad91f873d",
+      "pages": 27,
+      "source": "https://www.digital.archives.go.jp/img/en/578379",
+      "rights": "馆方二次利用政策见 https://www.digital.archives.go.jp/secondary-use，保留馆藏出处。",
+      "library_file_id": "libfile_16df372a1d0c819194c7fb9c013e61f2",
+      "library_filename": "578379_３０２－０００１-0036.pdf",
+      "local_workspace_relative_path": "XJ07-handoff/NAJ-578379-XJ07-source.pdf",
+      "state": "registered_controlled_copy",
+      "controlled_url": "https://chatgpt.com/library?file_id=libfile_16df372a1d0c819194c7fb9c013e61f2&account_id=personal",
+      "verification": "local_sha256",
+      "controlled_readback": "Library metadata and PDF page count verified; remote byte SHA-256 not independently re-run"
+    },
+    {
+      "id": "naj-578377-partial",
+      "filename": "NAJ-578377-XJ07-p096-p109.pdf",
+      "bytes": 13754857,
+      "sha256": "4e442f74f0238d9bac8396965e4c6ef672bdb2a3c8401c600729b41583429de4",
+      "pages": 14,
+      "source": "https://www.digital.archives.go.jp/img/en/578377",
+      "rights": "馆方二次利用政策见 https://www.digital.archives.go.jp/secondary-use，保留馆藏出处。",
+      "local_workspace_relative_path": "XJ07-handoff/NAJ-578377-XJ07-p096-p109.pdf",
+      "state": "local_bytes_and_public_source",
+      "verification": "local_sha256",
+      "controlled_archive_status": "no_confirmed_archive_at_commit",
+      "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。"
+    },
+    {
+      "id": "naj-original-segments",
+      "filename": "NAJ-XJ07-Waike-Xinfa-original-segments.zip",
+      "bytes": 196084072,
+      "sha256": "ff355c7885724a6ec97ef46fafa63f26c0afbe136c7b3e6c576d118f1da3e4aa",
+      "pages": 195,
+      "source": "https://www.digital.archives.go.jp/img/en/578375 | https://www.digital.archives.go.jp/img/en/578376",
+      "rights": "馆方二次利用政策见 https://www.digital.archives.go.jp/secondary-use，保留馆藏出处。",
+      "entries": [
+        {
+          "name": "NAJ-578375-p001-p033.pdf",
+          "bytes": 33046854,
+          "sha256": "30d552a5ba7ab92c7d1e93d842e0ef8305826839824261926e878778ae752454"
+        },
+        {
+          "name": "NAJ-578375-p034-p064.pdf",
+          "bytes": 31961456,
+          "sha256": "6f526960800019db255ab3e3a330c72f94879970ec88cf191880798c42ff4599"
+        },
+        {
+          "name": "NAJ-578375-p065-p094.pdf",
+          "bytes": 30732002,
+          "sha256": "0f8d2f0faeca1f443fc2d413c4866534dfb082841b114caafc18f3e5290eefad"
+        },
+        {
+          "name": "NAJ-578376-p001-p034.pdf",
+          "bytes": 34755878,
+          "sha256": "b340dd6c8f733682fa7acecca23ba204f13ac4818c7344ec0a0a5c16b102a553"
+        },
+        {
+          "name": "NAJ-578376-p035-p064.pdf",
+          "bytes": 31484666,
+          "sha256": "99926d017fbcb6355fef8a4fa5284933fd5928ceb94904b70ff71c8216c52b3b"
+        },
+        {
+          "name": "NAJ-578376-p065-p095.pdf",
+          "bytes": 28713360,
+          "sha256": "c75733fa4e9bb7ea2105052352d3a2eff069c89ca33b143dfeb1905597cfc44e"
+        },
+        {
+          "name": "NAJ-578376-p096-p101.pdf",
+          "bytes": 5388966,
+          "sha256": "b8f4171e4dc5467e7f1a918756c8ff1912a0c80961827d56b56577df2df4978f"
+        }
+      ],
+      "local_workspace_relative_path": "XJ07-handoff/NAJ-XJ07-Waike-Xinfa-original-segments.zip",
+      "state": "local_bytes_and_public_source",
+      "verification": "local_sha256",
+      "controlled_archive_status": "no_confirmed_archive_at_commit",
+      "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。"
+    }
+  ],
+  "note": "各登记资产逐条以固定 SHA 查询。主研究路径只用于依赖与来源追踪，其未落地至本机的项目用 Git 对象 SHA 识别。原始二进制保留来源、哈希和本地相对路径；共享账号权限需另行确认。"
+}

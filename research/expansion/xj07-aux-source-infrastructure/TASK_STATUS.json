@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-07",
+  "status_vocabulary": {
+    "primary_main": "已合并至主控仓库",
+    "primary_research_branch": "已保存至主控仓库研究分支，待审核",
+    "historical_upstream_only": "已完成但仍位于历史上游仓库",
+    "committed_unpushed": "已完成但尚未 Push",
+    "not_persisted": "已完成但尚未持久化",
+    "downloaded_unarchived": "已下载但尚未归档",
+    "in_progress": "正在推进",
+    "blocked": "阻塞",
+    "not_started": "待开展",
+    "unverified": "无法核实"
+  },
+  "tasks": [
+    {
+      "id": "A01",
+      "title": "承应本定位、电子底本及整页证据",
+      "status": "primary_research_branch",
+      "next": "保持固定版与归属分歧记录，复用 22 锚和 13 图。"
+    },
+    {
+      "id": "A02",
+      "title": "NAJ《外科经验方》PDF 与对读索引",
+      "status": "primary_research_branch",
+      "next": "主线已接收。第 26 页归属及案例边界由主线裁定。"
+    },
+    {
+      "id": "A03",
+      "title": "NAJ《外科心法》七卷 PDF、范围及原始输出",
+      "status": "primary_research_branch",
+      "next": "主线已接收，原叶连续性可逐叶校核。"
+    },
+    {
+      "id": "A04",
+      "title": "嘉靖 05933 两组图版确证与回读",
+      "status": "primary_research_branch",
+      "next": "用来源权利记录控制共享，核清是否另有中下卷数字对象。"
+    },
+    {
+      "id": "A05",
+      "title": "嘉靖本候选坐标",
+      "status": "in_progress",
+      "next": "12 案首尾初定位、2 案仅止点、8 案待定位。优先补 001/011 的起点，再补 015–022。"
+    },
+    {
+      "id": "A06",
+      "title": "嘉靖校勘及跨版本核对",
+      "status": "not_started",
+      "next": "定位结束后逐字对读；由主线确认校勘和案界。"
+    },
+    {
+      "id": "A07",
+      "title": "NAJ 578377 覆盖",
+      "status": "in_progress",
+      "next": "109 幅中已获 96–109 原始分段。按 IIIF 索引核剩余页及卷界。"
+    },
+    {
+      "id": "A08",
+      "title": "其他馆藏及 ctext 馆藏版次",
+      "status": "blocked",
+      "next": "按 B02/B03 核对早稻田、东京大学、另册等；ctext 禁批量获取，收集馆方直接来源及权限。"
+    },
+    {
+      "id": "A09",
+      "title": "历史 CI 与本轮正式运行",
+      "status": "primary_research_branch",
+      "next": "历史 PR 已转绿。本轮提交记录若无新 Actions，按未执行登记，等总控设定 PR 后重跑。"
+    },
+    {
+      "id": "A10",
+      "title": "主控基线、专项 PR、跨分支共享项",
+      "status": "blocked",
+      "next": "由总控核对共享变更及汇总同仓 PR。保留历史 PR。"
+    },
+    {
+      "id": "A11",
+      "title": "本地旧工作树、未推送提交",
+      "status": "unverified",
+      "next": "可见旧工作树没有本地提交；其他设备、归档执行环境未核实。可见的主研究旧代码/数据已在主线固定版本登记。"
+    },
+    {
+      "id": "A12",
+      "title": "历史会话与中断工件",
+      "status": "unverified",
+      "next": "已把可恢复事实固化；早期已过期请求和截断对话不能全量回读。若收到旧导出，按文件哈希与固定版本去重。"
+    },
+    {
+      "id": "A13",
+      "title": "新接手续访资产的授权与交叉接收",
+      "status": "blocked",
+      "next": "新账号用馆藏恢复或由总控授予受控件访问；嘉靖本本轮固定链接交给 XJ-07 主线。"
+    },
+    {
+      "id": "A14",
+      "title": "旧脚本与渲染重复物归档",
+      "status": "primary_research_branch",
+      "next": "生成器、PDFKit 脚本和 OCR 源码在 reproduction。中间渲染、编译缓存、重复件按来源重建。"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-07",
+  "primary": "rilakkuromi/xue-ji-corpus",
+  "historical": "caic99/xue-ji-corpus",
+  "observations": [
+    {
+      "type": "preserve_already_present",
+      "branch": "research/xj07-aux-source-infrastructure",
+      "prior_head": "16995fd76d2c1a631d8077626b756e68658c6114",
+      "historical_pr": "https://github.com/caic99/xue-ji-corpus/pull/11",
+      "pr_state": "open_draft_unmerged",
+      "head_exact_match": true,
+      "files": 37,
+      "local_matching_blobs": 29,
+      "historical_ci": "https://github.com/caic99/xue-ji-corpus/actions/runs/47297373215"
+    },
+    {
+      "type": "preserve_already_present",
+      "branch": "research/xj07-surgery-expansion",
+      "prior_head": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "historical_pr": "https://github.com/caic99/xue-ji-corpus/pull/10",
+      "pr_state": "open_draft_unmerged",
+      "head_exact_match": true,
+      "files": 32,
+      "local_matching_blobs": 17,
+      "older_local_different": [
+        "HANDOFF.md",
+        "checkpoint.json",
+        "readings_b02a.jsonl"
+      ],
+      "historical_ci": "https://github.com/caic99/xue-ji-corpus/actions/runs/47296768650"
+    },
+    {
+      "type": "baseline_audit",
+      "historical_pr_base": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "primary_main": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+      "aux_ahead_commits": 114,
+      "main_research_ahead_commits": 113,
+      "shared_workflows_and_base_changes_in_scope_for_project_controller": true
+    },
+    {
+      "type": "local_scratch",
+      "tracked_staging_total": 49,
+      "local_commits_found": 0,
+      "archive_generator_and_pdf_utilities": true,
+      "old_readme_and_ci_code": "baseline copies, no unique project contribution observed",
+      "temporary_archives": "derived renders, duplicate output and empty OCR not added"
+    },
+    {
+      "type": "review_and_publication",
+      "history_only_specialty_payload": "none identified among historical PR #10–11 paths",
+      "original_prs_preserved": true,
+      "new_pr": "deferred_pending_primary_base",
+      "main_update": false,
+      "force_update": false
+    },
+    {
+      "type": "validation",
+      "prior_local_source_sha256": "961a97a71d40a7ab5507c87ddf295569e186467a82439143384821d5c7cea62f",
+      "local_candidate_spans": 22,
+      "local_normalized_readings": 22,
+      "new_full_checkout_workflow": "not_executed_locally",
+      "historical_failure_scope": "3fce0e9 readings_b02a.jsonl row 19",
+      "remote_workflow_for_this_commit": "verify_on_GitHub_separately"
+    },
+    {
+      "type": "unknown",
+      "scope": "older conversation turns, unavailable external workspaces, expired approvals",
+      "recovery": "Obtain prior export or recover artifact at last known location if new material appears; verify checksum and compare to fixed commit."
+    }
+  ]
+}
