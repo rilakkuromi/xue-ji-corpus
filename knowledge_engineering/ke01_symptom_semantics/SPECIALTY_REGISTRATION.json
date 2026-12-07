@@ -4,10 +4,10 @@
   "name": "古今症状语义映射",
   "repository": "rilakkuromi/xue-ji-corpus",
   "branch": "research/ke01-handoff-v2",
-  "payload_commit": "9caba9761e9c8d9ad1c086fc86b535a42ce709b6",
+  "payload_commit": "94417877845253c7f5d47c0c8b67ef345a7fc04b",
   "entry": {
     "path": "knowledge_engineering/ke01_symptom_semantics/HANDOFF.md",
-    "ref": "9caba9761e9c8d9ad1c086fc86b535a42ce709b6"
+    "ref": "94417877845253c7f5d47c0c8b67ef345a7fc04b"
   },
   "asset_manifests": [
     "knowledge_engineering/ke01_symptom_semantics/asset_manifest_v2.json",
@@ -19,8 +19,12 @@
   "restore_script": "knowledge_engineering/ke01_symptom_semantics/verify_repository_only_restore.py",
   "expected_acceptance": {
     "branch": "research/ke01-handoff-acceptance-v2",
-    "status": "pending actual CI result",
-    "result_file": "repository_only_acceptance_v2.json"
+    "workflow_commit": "5a6f67839aedb6038ec2665be3d9a75359198dd2",
+    "tested_payload": "805dbceef24334ea7fb3da8709d77c1545bf5ea0",
+    "run_id": 47811062300,
+    "run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811062300",
+    "status": "queued at last check; independent clean checkout not yet confirmed",
+    "result_file": "knowledge_engineering/ke01_symptom_semantics/repository_only_acceptance_v2.json"
   },
   "status": "saved_research_pending_review",
   "handoff_standard": "repository_only; no original account, chat, workstation or external search for previously acquired assets; unfinished research not a handoff blocker",
@@ -34,7 +38,19 @@
   "prior_research_ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
   "source_baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "historical_pr": "https://github.com/caic99/xue-ji-corpus/pull/7",
-  "registration_target": "project-level PROJECT_HANDOFF.md and registry; KE coordination registry on research/ke-control-handoff-v2; update by total control (no shared-main modifications)",
+  "registration_target": "project-level PROJECT_HANDOFF.md and registry; additive inbound registration in KE control branch; no main mutation",
   "research_status": "frozen for transfer; 109 model mapping records / 104 concept IDs, zero admission",
-  "handoff_rule": "read entry and manifests at payload_commit; use final acceptance record when available; verify actual access under receiving identity; no separate per-specialty user prompt"
+  "handoff_rule": "Use fixed payload and acceptance record, not prior conversations. No prior account or device needed for known listed assets. Actual independent runner and receiving identity access must be confirmed; do not search prior account. Project-level control integrates this registration without distributing a specialty prompt.",
+  "asset_recovery": {
+    "status": "all_known_entries_recovered_and_hashed",
+    "direct": 36,
+    "text": 78,
+    "images": 32,
+    "total": 146,
+    "failed": 0,
+    "verified_cases": 29,
+    "actual_bytes_by_reference": 55103123,
+    "result_file": "knowledge_engineering/ke01_symptom_semantics/repository_only_acceptance_v2.json",
+    "result_ref": "8c25cae8246643226aab240e174066cebbcb3065"
+  }
 }
