@@ -1,0 +1,1057 @@
+{
+  "version": "2.0",
+  "specialty": "KE-01",
+  "date": "2026-12-07",
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "handoff_branch": "research/ke01-handoff-v2",
+  "source_research_head": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+  "source_baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "scope": "35 exact specialty files added to frozen baseline + 1 fork-only workflow; shared baseline dependencies indexed separately",
+  "counts": {
+    "remote_assets": 36,
+    "readback_hashed": 36,
+    "specialty_files": 35,
+    "workflow_files": 1,
+    "json_or_jsonl_parsed": 21,
+    "total_bytes": 2674102,
+    "simplified_dependencies": 29,
+    "witness_dependencies": 6
+  },
+  "hash_method": "SHA-256 calculated from base64-decoded remote bytes; abc known-answer self-test passed. Git blob SHA is separately supplied by GitHub. Four shard manifests were re-read and exact path set reconciled against baseline diff.",
+  "license": {
+    "notice_ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+    "notice": "NOTICE.md",
+    "code": "LICENSE-CODE / MIT",
+    "data": "LICENSE-DATA / CC BY-SA 4.0",
+    "underlying_sources": "Seven jicheng.tw CC0 electronic texts; Kanripo KR3e0070 CC BY-SA version unspecified; Wikisource CC BY-SA 4.0. Original scan permissions vary; follow per-image manifest; no new scan publication."
+  },
+  "shards": [
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/handoff_assets_01.json",
+      "ref": "11b8a1a78765fae148d4cf35c21b29d0a54f23e1",
+      "git_blob_sha": "8c3d0153c538378662886da237cd132d9699849a"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/handoff_assets_02.json",
+      "ref": "11b8a1a78765fae148d4cf35c21b29d0a54f23e1",
+      "git_blob_sha": "f0cfd2fc8804784ed1dd8159ac19d1441cf1953b"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/handoff_assets_03.json",
+      "ref": "11b8a1a78765fae148d4cf35c21b29d0a54f23e1",
+      "git_blob_sha": "73050859003b83d1334973aa59b9e119abade4f4"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/handoff_assets_04.json",
+      "ref": "11b8a1a78765fae148d4cf35c21b29d0a54f23e1",
+      "git_blob_sha": "9ff09c18fc4a0bcfa1203d643d126957087cc710"
+    }
+  ],
+  "files": [
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/CHECKPOINT.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "a3e06b3ce22cdfa0f14334d37af49a6436f342d6",
+      "bytes": 29198,
+      "sha256": "8df24a0b90673ee33234253f2ea011eda9da44c8d63f2250926ea74483aae612",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/CHECKPOINT.md",
+      "purpose": "research documentation or state",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/README.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "502506c6918ce0c0011c269326368b1d9bf8ad4b",
+      "bytes": 9530,
+      "sha256": "60158c29179cb34d955a09d81162afb0df1bb31f40b2882d0e8516efb458d19e",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/README.md",
+      "purpose": "research documentation or state",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/consolidated_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "c2b1e8d7742dc1ff1f9acf4075ee84b6ef839d8c",
+      "bytes": 471763,
+      "sha256": "31885f3816f3c7a179c512f24ab89c5714582011efa28129a337f2154654bf51",
+      "json_valid": true,
+      "counts": {
+        "mappings": 109,
+        "concepts": 104,
+        "unique_mapping_ids": 109,
+        "admitted": 0
+      },
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/consolidated_v0_3.json",
+      "purpose": "authoritative mapping data",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/context_parser_v0_2.cjs",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "cb50149a32b2e909f704b0610c33c98a92c7e90c",
+      "bytes": 2739,
+      "sha256": "695b7e21534141657fb19ca4caff094ebcdc17afd4e60e432de7a1dee607a9fc",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/context_parser_v0_2.cjs",
+      "purpose": "experimental parser or fixtures",
+      "license": "MIT code",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/context_review_batch01_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "f9b28d05e8980b94488d12a0e2cf2c7b3c5bf67a",
+      "bytes": 31225,
+      "sha256": "fc5c0330294675ee274c37d043221893fdf47280d387935b8091964ba7c69bdb",
+      "json_valid": true,
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/context_review_batch01_v0_3.json",
+      "purpose": "review overlay",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/context_review_batch02_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "456f4c9bd700919b7c27a625beaaa8be41585c90",
+      "bytes": 41074,
+      "sha256": "5adb8bdb3d486c2bbc23db10afdeefad514f92ff2cd21f535958a309b8d4169f",
+      "json_valid": true,
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/context_review_batch02_v0_3.json",
+      "purpose": "review overlay",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/context_review_batch03_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "9ad62883f6cb56afdc7f71ec7f445a61ebf51033",
+      "bytes": 77501,
+      "sha256": "095250b90fd2bcec46d451d91d12d21bee0ac6ea0ed5051a951a37fd11c9f1e4",
+      "json_valid": true,
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/context_review_batch03_v0_3.json",
+      "purpose": "review overlay",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/context_review_batch04_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "1d4f1d1303ba650b018c1ef8d5b74b25c6a7e953",
+      "bytes": 70766,
+      "sha256": "7c5125bb8652231ac06f9bf4f54f981763c88ee4a191ecdc754dd4df8cf31736",
+      "json_valid": true,
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/context_review_batch04_v0_3.json",
+      "purpose": "review overlay",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/context_smoke_v0_2.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "f594b4c61bb5955fe409151268bc67f2679e98e4",
+      "bytes": 18525,
+      "sha256": "396f766fdefc922850a926b7ec3514893c51bee00167ed894815da7c65535801",
+      "json_valid": true,
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/context_smoke_v0_2.json",
+      "purpose": "experimental parser or fixtures",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/inventory_case_quotes_v0_2.jsonl",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "63073995d41678b06dfcdd4441afa24eff430677",
+      "bytes": 796528,
+      "sha256": "ecac5101417691747185a8643b69c016168a56799024cb9f02d3517ef904375e",
+      "json_valid": true,
+      "records_including_header": 1533,
+      "structure": "array",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/inventory_case_quotes_v0_2.jsonl",
+      "purpose": "candidate inventory",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/missing_field_literal_candidates_v0_3.jsonl",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "93ae800c29ff683ac5f6d8365ae8fc81f6d5dace",
+      "bytes": 331776,
+      "sha256": "b0fd73544002dcf71a69dd4713cf2dde7e6352a43fbb624105295190c2affa17",
+      "json_valid": true,
+      "records_including_header": 245,
+      "structure": "array",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/missing_field_literal_candidates_v0_3.jsonl",
+      "purpose": "candidate inventory",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/nohit_review_batch01_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+      "bytes": 48598,
+      "sha256": "b1d40a9bdd7c2429ae278e48f2206183502f7d7e3a63368b48adca119473f753",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "batch",
+        "baseline",
+        "source_blob",
+        "candidate_blob",
+        "source_revision",
+        "method",
+        "summary",
+        "rows"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/nohit_review_batch01_v0_3.json",
+      "purpose": "review overlay",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/nohit_review_batch02_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+      "bytes": 54683,
+      "sha256": "c17838ca2bf696971767e58e488754ac597e1086224521851b56e2640527a103",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "batch",
+        "baseline",
+        "source_blob",
+        "candidate_blob",
+        "source_revision",
+        "method",
+        "summary",
+        "rows"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/nohit_review_batch02_v0_3.json",
+      "purpose": "review overlay",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/nohit_review_batch03_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "43180748c7302f0ba27d543b91871f57959f3544",
+      "bytes": 74178,
+      "sha256": "a73b6daf4fe9fd9e085b440a04ef86f8c0d8dbecd5335ff551a848fb7af247db",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "batch",
+        "baseline",
+        "source_blob",
+        "candidate_blob",
+        "source_revision",
+        "method",
+        "summary",
+        "rows"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/nohit_review_batch03_v0_3.json",
+      "purpose": "review overlay",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/normalization_proposals_batch01_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "39a88a22743fdd74d4b028b2d1d3592c784065e2",
+      "bytes": 47292,
+      "sha256": "97ca0085218033530bb8b04ad513ba2642934bc305cd4785fc5207dffe100112",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "batch",
+        "baseline",
+        "source_blob",
+        "consolidated_blob",
+        "input_files",
+        "relation_direction",
+        "method",
+        "summary",
+        "rows"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/normalization_proposals_batch01_v0_3.json",
+      "purpose": "normalization draft",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/normalization_proposals_batch02_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "802886278589ed6fcd0f0e28d4ac7bd87933359f",
+      "bytes": 21858,
+      "sha256": "1803edb394d5b089e4c919ffc8c5688f156dc1532585c92937f7c4e2a245b346",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "batch",
+        "baseline",
+        "source_blob",
+        "consolidated_blob",
+        "input_files",
+        "relation_direction",
+        "method",
+        "summary",
+        "rows"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/normalization_proposals_batch02_v0_3.json",
+      "purpose": "normalization draft",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/pilot_batch_02_v0_2.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "e6d38de86988ac33c2c08b7cbeb034148e7b7a1b",
+      "bytes": 103019,
+      "sha256": "44f55b4fa8ddd43c0314c10492e955f5ab160280e84f633ee775063292120033",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "baseline",
+        "source_blob",
+        "description",
+        "cases",
+        "mappings",
+        "unresolved",
+        "resolved_exceptions"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/pilot_batch_02_v0_2.json",
+      "purpose": "historical audit",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/pilot_v0_1.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "044360fe684f92c4bf83cba379e51f41bf07f787",
+      "bytes": 201345,
+      "sha256": "c1903346cabd492cc8db087570174097743208de4db8cd0d7257f97c50463481",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "upstream_commit",
+        "concepts",
+        "ancient_terms",
+        "modern_variants",
+        "mappings",
+        "negative_rules",
+        "cases",
+        "context_contract",
+        "tests",
+        "results"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/pilot_v0_1.json",
+      "purpose": "historical audit",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/raw_evidence_v0_2.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "b5a2e3f02452efeed63bc415907e3906c5b302b1",
+      "bytes": 106183,
+      "sha256": "2992e575c6265ba21e9ad1eae3e322a03d6fc6d924f768db3166d747c1a8b6de",
+      "json_valid": true,
+      "structure": [
+        "baseline",
+        "corpus_blob",
+        "summary",
+        "span_corrections",
+        "evidence"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/raw_evidence_v0_2.json",
+      "purpose": "historical audit",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/registered_witness_check_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "5d54c9a760aa85a82efa20ac89655aeeda829501",
+      "bytes": 40019,
+      "sha256": "d8299769e8766f25ee20d136937a0ea3e086ecdc47c314a75c0780655a53baec",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "baseline",
+        "method",
+        "summary",
+        "rows"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/registered_witness_check_v0_3.json",
+      "purpose": "registered witness evidence",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/schema.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "29de83714c9b6042d7b093bb23f8b620172b7820",
+      "bytes": 5201,
+      "sha256": "aa1fabca1b032b8b42a088a347a41fde4daed534010dd1df7fbd03a6122cd601",
+      "json_valid": true,
+      "structure": [
+        "$schema",
+        "title",
+        "type",
+        "required",
+        "properties"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/schema.json",
+      "purpose": "schema",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/schema_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "5be4d7e4912ce0deef7bbcad1d5c87ab69e7d2c2",
+      "bytes": 5663,
+      "sha256": "1fa20a7f05f589344249447b97131a967b4078b07104a62d2c08879ddb74f6df",
+      "json_valid": true,
+      "structure": [
+        "$schema",
+        "title",
+        "type",
+        "required",
+        "properties",
+        "$defs"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/schema_v0_3.json",
+      "purpose": "schema",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/state.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "6f750abd7b9fb091c29089447ff4688abcbd87bc",
+      "bytes": 17927,
+      "sha256": "be083a934ae945f264ef1bde42b2e06054e21a0d529e7338de412504d20bf41f",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "round",
+        "baseline",
+        "data_commit",
+        "branch",
+        "books_read",
+        "cases_read",
+        "sample_total",
+        "corpus_cases",
+        "development_cases",
+        "holdout_cases",
+        "mappings",
+        "negative_rules",
+        "smoke_tests",
+        "expert_accepted",
+        "default_admitted",
+        "raw_term_spans_verified",
+        "full_inventory_complete",
+        "validation",
+        "next",
+        "pr_status",
+        "pr_url",
+        "concept_ids",
+        "full_case_inventory_complete",
+        "source_records_parsed",
+        "cases_parsed",
+        "legacy_symptom_quotes_nonempty",
+        "legacy_symptom_quotes_missing",
+        "legacy_symptom_quotes_empty",
+        "raw_witness_literals_checked_first_batch",
+        "raw_witness_literals_matched",
+        "case_span_corrections",
+        "context_smoke_tests",
+        "context_smoke_passed",
+        "simplified_term_spans_verified",
+        "mapping_contributing_case_documents",
+        "missing_field_cases_scanned",
+        "missing_field_hit_cases",
+        "missing_field_no_hit_cases",
+        "missing_field_literal_mentions",
+        "missing_field_unique_matched_terms",
+        "raw_witness_literals_checked",
+        "raw_witness_variants",
+        "unified_schema",
+        "authoritative_data",
+        "research_auto_admitted",
+        "clinical_admitted",
+        "continuation",
+        "continuation02",
+        "continuation03",
+        "continuation04",
+        "continuation05",
+        "continuation06",
+        "continuation07",
+        "continuation08",
+        "continuation09"
+      ],
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/state.json",
+      "purpose": "research documentation or state",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "4403af19ebb3f096ad379a9dcfa1952cc768e965",
+      "bytes": 4049,
+      "sha256": "68cf0bce0a6808627728e3905685b4c4f7e49877987e2eb98c97c3a814a99414",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/validate.py",
+      "purpose": "validation",
+      "license": "MIT code",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate_context_batch02.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "0a86d2761c313a8148ba4a13fee65ee4475da1f3",
+      "bytes": 4360,
+      "sha256": "88aa59a8cc37ed3a23e52fbf5fa4d68d65ed7c013f4d477f5e6e212c784770e6",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/validate_context_batch02.py",
+      "purpose": "validation",
+      "license": "MIT code",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate_context_batch03.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "fc05fe39709fdd32a760ddc12860880462af8779",
+      "bytes": 4532,
+      "sha256": "4ade9d8de15e8c1dffd1206ebad5ee681a7179d6303b89153154e2fbde0abcfc",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/validate_context_batch03.py",
+      "purpose": "validation",
+      "license": "MIT code",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate_context_batch04.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "317cd086ab079b923071563b6fe73e93dbffde60",
+      "bytes": 4886,
+      "sha256": "435de7c5b534c4b660443a393591b1c4f900bf3028bb9f60f0ba1610f97cf696",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "source_branch": "research/ke01-symptom-semantics",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/validate_context_batch04.py",
+      "purpose": "validation",
+      "license": "MIT code",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate_continuation02.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "source_branch": "research/ke01-symptom-semantics",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "5c71a3c29f8c39c07c0cfc2f2bda163cb1e9cb27",
+      "bytes": 5382,
+      "sha256": "aa5673eafc42ea4262a66ca2343121da8690d880dd4787c16909d5cfcb40f4ef",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/validate_continuation02.py",
+      "purpose": "validation",
+      "license": "MIT code",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate_nohit02_normalization01.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "source_branch": "research/ke01-symptom-semantics",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "d5f64f50645e5e07b9a9251d6ec2c516d13fd942",
+      "bytes": 8083,
+      "sha256": "65985265e515d6ccda8519c527bedd18a3f44f12e69205418fe1d6159fa6f213",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/validate_nohit02_normalization01.py",
+      "purpose": "validation",
+      "license": "MIT code",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate_nohit_batch01.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "source_branch": "research/ke01-symptom-semantics",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "a6e6e64fe947493ccee6908f8cb29a35a1448a8c",
+      "bytes": 5271,
+      "sha256": "a46aea0e4d1d2a22817287fa81c85e20dea1dbc27b668cadbdd503b6fe77bbcb",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/validate_nohit_batch01.py",
+      "purpose": "validation",
+      "license": "MIT code",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate_nohit_batch03.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "source_branch": "research/ke01-symptom-semantics",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "553abb74e9f96e76c8366bbf01d89b72e9967c26",
+      "bytes": 4294,
+      "sha256": "c77b93125cacad2c5018d4c4ebce56778307579128993dee4e3b12f9212f1d9b",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/validate_nohit_batch03.py",
+      "purpose": "validation",
+      "license": "MIT code",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate_normalization02.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "source_branch": "research/ke01-symptom-semantics",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "32287b775c8e0ddebc44fe31aabb558f14e74b85",
+      "bytes": 3168,
+      "sha256": "d703a8774944cf332b97c376bd4a594636a478f54b6bdb5a5c2fe35944725e84",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/validate_normalization02.py",
+      "purpose": "validation",
+      "license": "MIT code",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate_v0_2.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "source_branch": "research/ke01-symptom-semantics",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "176c06c5a94c55d9a658eeb0090a919bb347acfc",
+      "bytes": 2093,
+      "sha256": "bf8e602ec20c993e4dc3343919dc9ce53b1f93f0c935bd745842fa66819b674d",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/validate_v0_2.py",
+      "purpose": "validation",
+      "license": "MIT code",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate_v0_3.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "source_branch": "research/ke01-symptom-semantics",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "46ff8578b7038adc5c9ef198618eeeb9b5ab7d94",
+      "bytes": 4034,
+      "sha256": "6eb820828aa439defcd75a8169fd9dd782fed67bc94100eb716005d5ad5d8316",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/validate_v0_3.py",
+      "purpose": "validation",
+      "license": "MIT code",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/witness_variant_review_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "source_branch": "research/ke01-symptom-semantics",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "e576970f6ab4beb05d0fc3a04c4291d3cdb6dd84",
+      "bytes": 14735,
+      "sha256": "1e0f8ed7bfa9e361a9290871190e69ff8fd43f69929e4947a7d073da8b70ef84",
+      "json_valid": true,
+      "witness_rows": 11,
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "handoff_location": "research/ke01-handoff-v2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/witness_variant_review_v0_3.json",
+      "purpose": "registered witness evidence",
+      "license": "CC BY-SA 4.0 research data/annotations; NOTICE.md applies",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    },
+    {
+      "path": ".github/workflows/ke01-isolated-validation.yml",
+      "ref": "3c0f16aa5af9656b64bb0223aa332aaf4e384940",
+      "source_branch": "research/ke01-validation-v03",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "47e75133a8fcd98303f6f08a6e3e14bdcad1ee59",
+      "bytes": 2624,
+      "sha256": "7dd0b1dcd9c3e31fb0d886d894335e819a04320f9a2f489cdf7af89915ab2c57",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "handoff_location": "research/ke01-validation-v03",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/3c0f16aa5af9656b64bb0223aa332aaf4e384940/.github/workflows/ke01-isolated-validation.yml",
+      "purpose": "validation",
+      "license": "MIT code",
+      "migration": "already stored in control repository; original history retained; no copy of payload"
+    }
+  ],
+  "dependencies": {
+    "frozen_source": {
+      "path": "outputs/薛己核心医案_结构化样本.md",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "git_blob_sha": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "sha256": null,
+      "status": "shared baseline; exact source blob verified in pinned CI; raw bytes not re-hashed in this handoff"
+    },
+    "simplified": [
+      {
+        "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+        "git_blob_sha": "3323cda934b60d9bf5bea8d1b688e4cbf183d57c",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "git_blob_sha": "ccc2d00f9318ed6a86a4cf3ecd51e2f87a0770e2",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+        "git_blob_sha": "de39147cd1cea4133fd2d2e62b3ac164c3dc5a4d",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V4-P086-1.md",
+        "git_blob_sha": "0ddd39b0cd0f888e46e8cb37cf8136ed7a3dc5ed",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "git_blob_sha": "9d2707254ad4d6574ffd6ee4dea26fa6ecc382a4",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P010-1.md",
+        "git_blob_sha": "e40de068435ff835d4d062a241a904a0ef1b1162",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P098-1.md",
+        "git_blob_sha": "5c23be79c1b5baa9fa9d0a49c8ca99079650e8fe",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P020-1.md",
+        "git_blob_sha": "6c92a1a62854a2693a82aa61c9ba4e143b6ed38b",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P122-1.md",
+        "git_blob_sha": "6d467a7e4da900d56a5b31ed7cf4faaa38d1a18e",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md",
+        "git_blob_sha": "92f497cc7b45277631286c571910e3699d1a3976",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md",
+        "git_blob_sha": "1160dabfe6962792614b7aa6796e44246bf2c962",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0061.md",
+        "git_blob_sha": "b20f43ba4912c1a7ce6019aa763acb3024980bda",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P011-1.md",
+        "git_blob_sha": "679ed801cc0086b22823be88f2498811ddf7715a",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P072.md",
+        "git_blob_sha": "08ff83fed644c296b9d25f8f17f8576f72e08d06",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V2-P006-1.md",
+        "git_blob_sha": "f86be3d9fc9f674282855fe2ab59b6aebe220b39",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P022-1.md",
+        "git_blob_sha": "830a7275fe9edaa43f57b345cc3cb82f3e6b8c2d",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P021-1.md",
+        "git_blob_sha": "7811e2f578ff6c0be2bb46c49c0cd00cbc91e747",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V1-P082-1.md",
+        "git_blob_sha": "b20b8ebc35c731d021766b5a649387b887feb818",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md",
+        "git_blob_sha": "238f898d08f2e9f9e0294d08e48eb8f0c28b5b8f",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0234.md",
+        "git_blob_sha": "0db245ed71129e35184e7199e95383de053b4299",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0119.md",
+        "git_blob_sha": "ec2834026b3345991957d5cb87e0cc6a9bf23686",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0546.md",
+        "git_blob_sha": "5b4c946b8a2d6683df7e3f9e11d641f1617cb124",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0185.md",
+        "git_blob_sha": "fd82644a710003cf9d688d654d36ae48e8c0d47f",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0052.md",
+        "git_blob_sha": "14fda22b5a927ded5b6897bd10842e7dff528315",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P075.md",
+        "git_blob_sha": "aca8e76fa7024e71b0babbd09cf6b30e499f3570",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P080.md",
+        "git_blob_sha": "14a9179316fac9bf02ab2e35b805a32a58c9363e",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P081.md",
+        "git_blob_sha": "3aae23afa666186268e9618ad575de2823d912da",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P087.md",
+        "git_blob_sha": "dca2daf4c40d490e6f8a1b29be76ccee98ef028b",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      },
+      {
+        "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P086.md",
+        "git_blob_sha": "be0538c5e56f357d2f608c231373e86096d3352a",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "verification": "pinned CI verified; not independently reread in handoff"
+      }
+    ],
+    "registered_witnesses": [
+      {
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "ref": "be3391e298527799dccb4812f6e3adba85266937",
+        "expected_git_blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "sha256": null,
+        "status": "shared evidence, inherited from historical transcription comparison and pinned CI; not independent original image validation"
+      },
+      {
+        "path": "research/samples/print_case_kcly_h1_p011_2026-10-28.json",
+        "ref": "be3391e298527799dccb4812f6e3adba85266937",
+        "expected_git_blob": "ed974d2b96641c7b58bd6d2f2a3f46ded8824cba",
+        "sha256": null,
+        "status": "shared evidence, inherited from historical transcription comparison and pinned CI; not independent original image validation"
+      },
+      {
+        "path": "research/samples/print_case_ztly_v1_p034_1_2026-11-24.json",
+        "ref": "be3391e298527799dccb4812f6e3adba85266937",
+        "expected_git_blob": "d124f8761e5ce53e03907ca5c2b9c296711931e0",
+        "sha256": null,
+        "status": "shared evidence, inherited from historical transcription comparison and pinned CI; not independent original image validation"
+      },
+      {
+        "path": "research/samples/djvu_cases_bycy.json",
+        "ref": "be3391e298527799dccb4812f6e3adba85266937",
+        "expected_git_blob": "7e3dc8c07bea692881cff69d40aa2a0f2193e5f1",
+        "sha256": null,
+        "status": "shared evidence, inherited from historical transcription comparison and pinned CI; not independent original image validation"
+      },
+      {
+        "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P081.json",
+        "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "expected_git_blob": "d231a78753fe43f836fa52998655a06f73b9fe7d",
+        "sha256": null,
+        "status": "shared evidence, inherited from historical transcription comparison and pinned CI; not independent original image validation"
+      },
+      {
+        "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P086.json",
+        "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "expected_git_blob": "2e2b4fe4cea38b375d14de6a91b9b2c8c8093146",
+        "sha256": null,
+        "status": "shared evidence, inherited from historical transcription comparison and pinned CI; not independent original image validation"
+      }
+    ],
+    "scan_index": {
+      "path": "research/scan_images/manifest.jsonl",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "status": "shared per-image permissions and index; individual original image bytes not verified this round"
+    },
+    "license_documents": [
+      {
+        "path": "NOTICE.md",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "status": "read via remote API"
+      },
+      {
+        "path": "LICENSE-CODE",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "status": "read via remote API"
+      },
+      {
+        "path": "LICENSE-DATA",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+        "status": "read via remote API"
+      }
+    ],
+    "external_terminology": "References only in README; no newly imported external datasets; obtain license and source version before importing."
+  },
+  "unverified": [
+    {
+      "asset": "prior local-only or temporary session files, unpushed commits, uncommitted content",
+      "status": "无法核实",
+      "last_known_location": "historical ChatGPT/Work environments or user workstation; no concrete KE-01 path identified",
+      "recovery": "inspect old clone git status, git reflog, git log --branches --not --remotes, downloads; compare SHA256 and add only unique permitted assets"
+    },
+    {
+      "asset": "full original PDF/DjVu/page images",
+      "status": "无法核实",
+      "last_known_location": "upstream NOTICE explicitly excludes full source PDF/DjVu; links inherited in corpus and scan manifest",
+      "recovery": "XJ scan agents / total control provide persistent permission-aware assets; no blind publication"
+    }
+  ]
+}
