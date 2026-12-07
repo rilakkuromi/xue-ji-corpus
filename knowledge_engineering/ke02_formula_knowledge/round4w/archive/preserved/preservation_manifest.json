@@ -5,8 +5,17 @@
     {
       "id": "artifact-15831455118",
       "expected_sha256": "948266fbe68c2ead401c567a415f670f2d5d8ed431610244ed8ba71a9a654246",
-      "status": "failed",
-      "error": "HTTPError: HTTP Error 401: Server failed to authenticate the request. Please refer to the information in the www-authenticate header."
+      "status": "verified",
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/ke02-b04w-original.zip",
+      "bytes": 14851744,
+      "sha256": "948266fbe68c2ead401c567a415f670f2d5d8ed431610244ed8ba71a9a654246",
+      "members": [
+        "NCL-06248-0008-p0052.png",
+        "NCL-06248-0009-p0094.png",
+        "NCL-06248-0009-p0107.png",
+        "NCL-06248-0014-p0030.png",
+        "acquisition.json"
+      ]
     },
     {
       "id": "NCL-06248-0009",
@@ -47,8 +56,17 @@
       "source": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
       "expected_sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
       "rights": "public domain as recorded in prior acquisition",
-      "status": "failed",
-      "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+      "status": "verified",
+      "bytes": 26304363,
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "parts": [
+        {
+          "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0008.pdf.part000",
+          "bytes": 26304363,
+          "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c"
+        }
+      ],
+      "restore": "concatenate parts in listed order; verify full SHA-256"
     }
   ]
 }
