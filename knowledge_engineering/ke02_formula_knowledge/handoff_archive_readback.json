@@ -1,0 +1,50 @@
+{
+  "method": "independent GitHub fixed-ref base64 bytes readback; JavaScript SHA-256 and Git blob SHA-1, standard self-tests passed; not Python or CI",
+  "archive": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+  "rows": [
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/NCL-06248-0009-p0094.png",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 3440195,
+      "sha256": "2eafa71b306fc6dc820bf9f4f113404962d96e39877b6ac4860478eefad4c876",
+      "git_blob": "d6f17297fc0139798707f09850e36fe953a28e1a"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/NCL-06248-0009-p0107.png",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 3527754,
+      "sha256": "a187414f645fdd030c616c014a61c93aab9cfcee3aa1e340fa5c86d61a391e58",
+      "git_blob": "e9cc555ed720639bc4eba7b2443a39835fe06d6b"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/NCL-06248-0014-p0030.png",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 4203036,
+      "sha256": "44bc8639386f23bddad3559cc9b37dfc23813e9ff3259f63edcc0d440cf45a87",
+      "git_blob": "fde47c9e8a9ac5d0bf04f02886d75923d7c04fa7"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/NCL-06248-0008-p0052.png",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 3882525,
+      "sha256": "9aa00fdf33918544c958f57d533aa309c59e961ee256aad5cfbe458b253a4ff0",
+      "git_blob": "b703c08df14c9c1752f9efda22de6b4b2661c811"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/acquisition.json",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 2889,
+      "sha256": "556af09a404b650bbb4cede5a72995d365baa3fde596180536c87fd8b0488dbb",
+      "git_blob": "91f02c340c11433958a8e02abce21e47aaab1454"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/archive_manifest.json",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 687,
+      "sha256": "c8c793eb8e469cb8fe39f0d92139f9fb986dfc95c3ef78733cfdc637f1bad27c",
+      "git_blob": "db21446dcf65acc7f2be7d543fc3bc0712628be7"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}
