@@ -61,7 +61,16 @@
     ],
     "local_git": "2026-12-07 git ls-remote actually failed DNS; active /mnt/data empty",
     "ke02_latest_observed": "de91f396c1a96a979204b5d279cb9594870ad19d",
-    "ke02_latest_reconciled": false
+    "ke02_latest_reconciled": false,
+    "migration_asset_byte_audit": {
+      "fixed_commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "files": 33,
+      "bytes": 4570617,
+      "git_blob_sha1_recomputed_and_matched": 33,
+      "sha256_computed": 33,
+      "asset_register_commit": "8a8aae69e1f7393fd1f8e435412f1ddc155452b2",
+      "scope": "original specialty files only; external images/PDFs not independently redownloaded this turn"
+    }
   },
   "tasks": [
     {
