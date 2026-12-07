@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "KE-01",
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/ke01-handoff-v2",
+  "fixed_commit": "d4c786cabd4f539ce4623d5d7b760ef71a3566b5",
+  "registration_path": "knowledge_engineering/ke01_symptom_semantics/SPECIALTY_REGISTRATION.json",
+  "registration_git_blob": "8a4908db1aaa62ec9d8ce54a492c08f939f37bac",
+  "entry_path": "knowledge_engineering/ke01_symptom_semantics/HANDOFF.md",
+  "asset_recovery": {
+    "status": "all_known_entries_recovered_and_hashed",
+    "direct": 36,
+    "text": 78,
+    "images": 32,
+    "total": 146,
+    "failed": 0,
+    "verified_cases": 29,
+    "actual_bytes_by_reference": 55103123,
+    "result_file": "knowledge_engineering/ke01_symptom_semantics/repository_only_acceptance_v2.json",
+    "result_ref": "8c25cae8246643226aab240e174066cebbcb3065"
+  },
+  "clean_checkout": {
+    "branch": "research/ke01-handoff-acceptance-v2",
+    "workflow_commit": "5a6f67839aedb6038ec2665be3d9a75359198dd2",
+    "tested_payload": "805dbceef24334ea7fb3da8709d77c1545bf5ea0",
+    "run_id": 47811062300,
+    "run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811062300",
+    "status": "queued at last check; independent clean checkout not yet confirmed",
+    "result_file": "knowledge_engineering/ke01_symptom_semantics/repository_only_acceptance_v2.json"
+  },
+  "status": "known_asset_bytes_verified; clean_checkout_pending; project registry integration pending",
+  "coordination": "Additive specialist inbound registration for project total control; do not replace shared registry or modify main; consume this entry from PROJECT_HANDOFF.md and central registry."
+}
