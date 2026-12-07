@@ -1,0 +1,28 @@
+name: XJ07 preserve verified public originals
+on:
+  push:
+    branches: [research/xj07-public-originals-archive]
+    paths:
+      - '.github/workflows/xj07-public-originals.yml'
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and verify exact originals
+        run: python3 research/expansion/xj07-aux-source-infrastructure/archive_public_originals.py
+      - name: Create archival prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create xj07-public-originals-20261207-v1 xj07-release-assets/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "XJ-07 verified public originals" --notes-file research/expansion/xj07-aux-source-infrastructure/PUBLIC_ORIGINALS.md --prerelease
+      - name: Download release and verify SHA-256
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download xj07-public-originals-20261207-v1 --repo "$GITHUB_REPOSITORY" --dir "$RUNNER_TEMP/xj07-readback"
+          cd "$RUNNER_TEMP/xj07-readback"
+          sha256sum --strict --check SHA256SUMS
