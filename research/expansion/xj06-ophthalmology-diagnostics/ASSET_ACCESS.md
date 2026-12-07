@@ -6,3 +6,6 @@
 - Exact historical render archive: rendered_witnesses.zip (27039585 bytes, SHA256 fd267307c36e3887de31a1856cee0e213d3467ff6a29ffdc585372c10859cced). All 39 member hashes and sizes in historical_render_manifest.json, locally verified. Actual binary upload still pending; regeneration does not establish identical historical bytes.
 - Five XJ06 source file pages carry Commons PD-scan/PD-old; XJ05 fixed source and rights register corroborate NCL06248-0003 with identical SHA256. Credit institutions, preserve watermarks; do not generalize rights to different scans.
 - 2026-12-07 local Git DNS error; GitHub connector does not offer direct release binary upload. Use network-capable GitHub-authenticated runner or isolated archival workflow. No unrelated local metadata is to be published.
+
+## Actual archival runner
+The isolated branch `research/xj06-github-asset-archive` at 72b62d3506a961c7b129206bcc52f74331c970f7 contains the archival workflow. Actual run: https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811287701. Last observed queued. It verifies source hashes before drafting a release, downloads draft assets and compares bytes before making the release public. Do not claim publication without inspecting the run and the release. Exact historical image package not included in the runner.

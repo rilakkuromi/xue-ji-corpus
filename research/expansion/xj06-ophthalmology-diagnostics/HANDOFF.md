@@ -22,3 +22,5 @@ task_status.jsonl 18条。优先P0接收方获取两ZIP、独立脚本实际执�
 
 ## 7. GitHub-first 资产交接补充
 优先查阅 ASSET_ACCESS.md、public_witness_sources.json、historical_render_manifest.json 和 restore_assets.py。新 Agent 指令仍在 AGENT_PROMPT.md；不需要独立转发文字。旧研究冻结点保持。上一轮CI失败于出版元数据边界，非语料结构；本轮修复专项文本，不修改公共校验器。二进制实际上传、重新下载校验及接收者验收仍待完成。
+
+独立原件归档执行分支 `research/xj06-github-asset-archive`，固定提交 72b62d3506a961c7b129206bcc52f74331c970f7；实际运行 https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811287701，最近观察为 queued。此任务只涵盖六PDF的干净ZIP及校验清单，不包括历史图包实际字节。接续者优先检查实际运行与Release状态；成功才标记原件已发布。

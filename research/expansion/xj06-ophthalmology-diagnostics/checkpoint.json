@@ -144,6 +144,14 @@
     "public_zip_bytes": 257599844,
     "github_release_verified": false,
     "history_render_upload_verified": false,
-    "prompt_in_repo": true
+    "prompt_in_repo": true,
+    "archive_runner": {
+      "branch": "research/xj06-github-asset-archive",
+      "commit": "72b62d3506a961c7b129206bcc52f74331c970f7",
+      "run": 47811287701,
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811287701",
+      "status": "queued at last observation",
+      "scope": "six exact PDF streams, clean ZIP, provenance and checksum; not the historical render ZIP"
+    }
   }
 }
