@@ -66,7 +66,10 @@
       "id": "A09",
       "title": "历史 CI 与本轮正式运行",
       "status": "primary_research_branch",
-      "next": "迁移首个推送的元数据边界步骤拒绝两处说明措辞，后继已用相同检查程序在本轮文件重跑，正式全量 Actions 见分支运行记录。"
+      "next": "完整 CI 已通过，含发布检查与简体稿复现；后续研究提交分别记录其验证。",
+      "verified_commit": "ca21e9c2b73003b60fb5ec86285ccb994c26b62a",
+      "workflow_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47770865060",
+      "workflow_conclusion": "success"
     },
     {
       "id": "A10",
@@ -84,13 +87,15 @@
       "id": "A12",
       "title": "历史会话与中断工件",
       "status": "unverified",
-      "next": "已把可恢复事实固化。早期过期请求和未留存的工作记录无法完整回读；取得执行导出后按哈希与固定版本去重。"
+      "next": "可恢复的成果和证据已登记。本轮没有取得早期执行导出；如果发现独有材料，再以原路径、时间和 SHA-256 补录。",
+      "owner": "XJ-07-AUX"
     },
     {
       "id": "A13",
       "title": "新接手续访资产的授权与交叉接收",
       "status": "blocked",
-      "next": "受控原件已登记。用馆藏恢复或由总控安排跨账号权限，并将嘉靖本固定坐标链接交给 XJ-07 主线。"
+      "next": "GitHub 总入口已有本专项固定基线，公开馆方直链和逐页索引可定位研究证据。历史 PDF 原字节和四个 ZIP 的独立账号取件仍待实测或授权。",
+      "owner": "项目总控与接手方"
     },
     {
       "id": "A14",

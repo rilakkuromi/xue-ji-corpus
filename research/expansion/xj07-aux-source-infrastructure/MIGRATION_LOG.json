@@ -87,6 +87,25 @@
       ],
       "simplified_reading_step": "skipped",
       "remediation": "改为研发记录表述，保留材料缺口与恢复方案；规则未修改。"
+    },
+    {
+      "type": "formal_ci_result",
+      "verified_commit": "ca21e9c2b73003b60fb5ec86285ccb994c26b62a",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47770865060",
+      "run_id": 47770865060,
+      "result": "success",
+      "verified_steps": [
+        "Publication metadata boundary",
+        "Reproduce the simplified reading drafts"
+      ]
+    },
+    {
+      "type": "handoff_access",
+      "coordination_entry": "https://github.com/rilakkuromi/xue-ji-corpus/blob/77267feb20f4e8d8cadf11c74a65d5f97c58224f/research/expansion/xj-coordination-handoff/HANDOFF.md",
+      "coordination_index_has_xj07_aux_baseline": true,
+      "github_binary_release": "not_confirmed_environment_disconnected_before_publish",
+      "research_access": "GitHub evidence indexes and public institution source links",
+      "exact_binary_independent_account": "not_verified"
     }
   ]
 }

@@ -23,7 +23,7 @@
 
 - 对照 [资产台账](ASSET_REGISTER.json) 的固定提交和 Git blob SHA，拉取历史可公开文件。对原始 PDF 和归档包以 SHA-256 校验；数字影像权限独立，完整馆藏 PDF 未加入公开 Git。受控文件的链接能否由新接手账号打开，需要项目总控安排授权。优先用台账的馆藏直链自行取件校验。
 - 运行 `python3 research/expansion/xj07-aux-source-infrastructure/check_handoff.py --raw-dir /path/to/raw`。省略 `--raw-dir` 只核 JSON/JSONL 和 Git 归档；历史发生版本更新时用台账指定的固定提交恢复。
-- 主研究验证复现：在主研究目录按固定版本运行 `python3 validate.py /path/to/KR3e0070_074.txt` 和 `python3 validate_readings_b02a.py /path/to/KR3e0070_074.txt`。本轮在旧本地快照运行这两个程序通过，覆盖 22 案。旧 `3fce0e9` publication 失败见历史记录，更新后的历史 [PR #10 CI](https://github.com/caic99/xue-ji-corpus/actions/runs/47296768650) 和 [PR #11 CI](https://github.com/caic99/xue-ji-corpus/actions/runs/47297373215) 均成功。本次首个迁移提交在元数据边界步骤命中两行说明，已修订措辞。旧失败和新提交的运行结果分别核对。
+- 主研究验证复现：在主研究目录按固定版本运行 `python3 validate.py /path/to/KR3e0070_074.txt` 和 `python3 validate_readings_b02a.py /path/to/KR3e0070_074.txt`。两项程序均已按主研究固定版及四库卷上底本实测，覆盖 22 案。旧 `3fce0e9` publication 失败见历史记录，更新后的历史 [PR #10 CI](https://github.com/caic99/xue-ji-corpus/actions/runs/47296768650) 和 [PR #11 CI](https://github.com/caic99/xue-ji-corpus/actions/runs/47297373215) 均成功。本次首个迁移提交在元数据边界步骤命中两行说明，已修订措辞。研究交付基线 `ca21e9c2b73003b60fb5ec86285ccb994c26b62a` 的完整 [validate-corpus](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47770865060) 已通过，含发布检查与简体稿复现。
 - `reproduction/` 记录旧批次脚本及图像工具。旧生成器只在临时副本使用，避免覆盖已修订交接、权利和验证记录。编译缓存、整本临时渲染和空 OCR 结果可从源文件与工具重建。
 
 ## 研究决策、剩余任务与依赖
@@ -31,7 +31,7 @@
 - 嘉靖本与承应本、四库录文各用独立书影坐标。电子底本的标点、今字与图版不一致时，用原图记录；异文与病例归属待主线确认。嘉靖旧标号 008376、现代善本号 05933、LOC/WDL 标识分别保留。
 - 接续优先级为嘉靖 001、011 开头，继而 015–022 双端和跨半叶复核；再核 LOC 扫描的完整卷界，对照中医笈成嘉靖转录。未完成馆藏的七卷/三卷/一卷补充见证与数字使用权继续按任务表推进。已有定位与 PDF 不重复采集。
 - 全量历史会话及其他设备执行缓存的可用清单无法从本环境核实，已记录在任务台账。任何独有未推送成果都需要用 Git 对象或原件佐证。总控确认主控基线和共享变更后再安排本仓 PR。
-- [独立接续指令](RESUME_PROMPT.md) 可直接复制。
+- 阅读 [独立接续指令](RESUME_PROMPT.md) 即可开始。本专项已登记在 [XJ 协调入口](https://github.com/rilakkuromi/xue-ji-corpus/blob/77267feb20f4e8d8cadf11c74a65d5f97c58224f/research/expansion/xj-coordination-handoff/HANDOFF.md)。
 
 ## 本轮验收口径
 
@@ -42,3 +42,10 @@
 - LOC 001 原字节打包保留，原始 PDF 解包后以台账哈希校验。直览副本为 12 页，文件大小与馆方源件不同。另有 002、承应本 124 页、NAJ 578377 的 14 页及此前三个主线用 PDF。
 - 《外科心法》七段原始 PDF 已保存为三包。每包及包内每段的本地 SHA-256 均已实测，远端档案名称和字节数已回读。远端签发下载后的字节复核受执行环境 DNS 限制，按台账哈希由接手端核验。单一总包只保留本地，用三个正式交接包恢复同一组七段原件。
 - 用 `check_handoff.py --raw-dir` 前把已登记的 PDF 和四个 ZIP 放在同一目录。LOC 001 从专用 ZIP 提取源 PDF，578379 按台账文件名放置。需要其他账号取件时由项目总控协调权限，或者按馆方来源取件。
+
+## 独立环境取件
+
+1. 以本目录的 [资产台账](ASSET_REGISTER.json) 为准。嘉靖本 LOC 001/002 和承应本 NCL-06248-0004 的来源字段是完整 PDF 直链。下载后按台账文件名保存并验 SHA-256。LOC 001 直览副本与馆方 PDF 的字节数不同，应使用馆方直链或受控 ZIP 内的原件。
+2. 日本国立公文书馆原图可按 [578375、578376、578377 的逐页索引](naj_578375_578376_578377_page_index.json) 和 [578379 的逐页索引](naj_578379_page_index.json) 读取。固定的分段和卷端见两个 NAJ 交接文件。馆方重新生成 PDF 或按 IIIF 获取原图时保留其新文件哈希及顺序，不把它登记为已恢复历史 PDF 容器的原字节。
+3. 精确恢复原字节及原归档包时使用台账中的受控副本。独立接手账号和确切取件权限尚须实测。GitHub 独立二进制归档尝试因执行环境断开中止，尚无可提供的公开归档链接。现有 GitHub 页索引和馆方入口可支持继续对读。
+4. 先运行 `python3 research/expansion/xj07-aux-source-infrastructure/check_handoff.py` 检查仓库内证据。在 11 个登记文件齐备后加 `--raw-dir /path/to/raw` 验完整归档。部分原件可依台账逐个验 SHA-256，并保留待补取项目。
