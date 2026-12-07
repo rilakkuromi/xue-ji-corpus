@@ -1,0 +1,240 @@
+{
+  "version": "2.0",
+  "date": "2026-12-07",
+  "project": "KE-03 中药本草知识库",
+  "master_repo": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/ke03-materia-medica",
+  "baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "verified_data_head": "201f5bad177edc3306c458763b1a0a59521dd18e",
+  "audited_head": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+  "current_entry": "unified/view_v044.py",
+  "counts": {
+    "works": 8,
+    "source_records": 5361,
+    "cases": 1532,
+    "baseline_formula_groups": 1242,
+    "inventory_terms": 282,
+    "phase1_target_cards": 100,
+    "current_candidate_cards": 52,
+    "legacy_identity": 39,
+    "legacy_preparation": 24,
+    "legacy_theory": 0,
+    "legacy_safety": 30,
+    "qualified_forms": 8,
+    "literal_terms": 78,
+    "exact_span_candidates": 8331,
+    "ke02_fixed_snapshot_rows": 327,
+    "prior_matches": 322,
+    "new_qualified_form_matches": 5,
+    "unmatched_fixed_snapshot": 0,
+    "identity_resolutions": 0,
+    "kyushu_archive_pages": 70,
+    "chp_query_records": 12,
+    "chp_botanical_token_sets": 11,
+    "chp_context_rechecks": 6,
+    "hk_evidence_records": 6
+  },
+  "validation": {
+    "scope": "actual prior CI runs read back; new migration docs checked separately",
+    "specialty": {
+      "run": 47315721591,
+      "workflow_commit": "a4542a011f23fab8f4b0d544f9b262c77c9ed107",
+      "acceptance_job": 144982121445,
+      "target_page_job": 144982120895,
+      "conclusion": "success",
+      "data_commit": "201f5bad177edc3306c458763b1a0a59521dd18e",
+      "ke02_previous": "425313ccca1d5d89fc728667359ef17ca7bfc2e0",
+      "ke02_current": "50695df952d08122fcc84024b365459098887246",
+      "target_artifact": 15830489524,
+      "original_body_visual_review": false
+    },
+    "last_data_and_resume_ci": {
+      "fork_run": 47333346839,
+      "upstream_run": 47333359824,
+      "commit": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "conclusion": "success"
+    },
+    "legacy_acceptance_runs": [
+      47073845728,
+      47074630071,
+      47292049959
+    ],
+    "local_git": "2026-12-07 git ls-remote actually failed DNS; active /mnt/data empty",
+    "ke02_latest_observed": "de91f396c1a96a979204b5d279cb9594870ad19d",
+    "ke02_latest_reconciled": false
+  },
+  "tasks": [
+    {
+      "id": "B07-1",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "result": "independent v044 Python passed at fixed data SHA",
+      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47315721591"
+    },
+    {
+      "id": "B07-2a",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "result": "full ZIP and five original image hashes validated in target_pages job; temporary artifact reproduced from permanent release"
+    },
+    {
+      "id": "B07-2b",
+      "status": "待开展",
+      "priority": 1,
+      "task": "Visual inspect original pages 17–21; 桂 p17 right, 桂心 p20 left, 牡桂 p21 right are thumbnail locators only. Verify columns, exact original spans; compare older sources; no inferred equivalence.",
+      "depends": [
+        "B07-2a"
+      ]
+    },
+    {
+      "id": "B07-3",
+      "status": "待开展",
+      "priority": 1,
+      "task": "Check CHP official exact title/definition fields, 茯神 entry type, six B06 context records; verify amendments and retain access/rights scope; no bulk copying"
+    },
+    {
+      "id": "B07-4",
+      "status": "待开展",
+      "priority": 2,
+      "task": "Reconcile KE02 newest fixed SHA de91f396c1a96a979204b5d279cb9594870ad19d against frozen 327 rows. Preserve raw role and source span; no auto identity."
+    },
+    {
+      "id": "B07-5",
+      "status": "待开展",
+      "priority": 2,
+      "task": "Provide latest acquisition/view entry pointer without changing pinned index and status blobs; update new views with gates"
+    },
+    {
+      "id": "ASSET-NLC12210",
+      "status": "已下载但尚未归档",
+      "priority": 0,
+      "task": "Preserve 33-page NLC12210 PDF from artifact 15822380359 before 2027-03-04; verify exact SHA256; rights/controlled storage approval required; do not publicly reupload without permission."
+    },
+    {
+      "id": "ASSET-NCL06212",
+      "status": "已下载但尚未归档",
+      "priority": 0,
+      "task": "Recover previously hash-verified 1000-page PDF; check rights and controlled store; record original hash."
+    },
+    {
+      "id": "ASSET-NLC18358",
+      "status": "已下载但尚未归档",
+      "priority": 0,
+      "task": "Recover 53-page volume 2 PDF; not volume 1; rights and durable storage pending."
+    },
+    {
+      "id": "ASSET-CADAL",
+      "status": "已下载但尚未归档",
+      "priority": 0,
+      "task": "Recover previously hash-verified 152-page PDF; rights and durable storage pending."
+    },
+    {
+      "id": "ASSET-NDL",
+      "status": "待开展",
+      "priority": 2,
+      "task": "Obtain actual bytes of NDL2556201, verify volume boundaries and terms"
+    },
+    {
+      "id": "ASSET-HK-CHP",
+      "status": "无法核实",
+      "priority": 1,
+      "task": "Historic HK six PDFs and CHP temporary output bytes outside saved factual records: local existence, size and SHA256 unverified; official records and links persisted, do not bulk redistribute"
+    },
+    {
+      "id": "B08",
+      "status": "待开展",
+      "priority": 3,
+      "task": "Expand from 52 candidate cards toward first-stage 100; resolve unknown names, single characters, cross-line mentions, nesting, formula title vs ingredient, preparation and safety source review; historical materia medica claims and glyph-level scan alignment. No default admission."
+    },
+    {
+      "id": "GATE-EXPERT",
+      "status": "待开展",
+      "priority": 4,
+      "task": "Independent expert review of ancient/modern identities, provenance, processing and safety; only after review consider appropriate research/clinical interfaces; commercial rights separately cleared"
+    },
+    {
+      "id": "LOCAL-AUDIT",
+      "status": "阻塞",
+      "priority": 0,
+      "task": "Mac/old Work/Codex git status, upstream differences, uncommitted files, temporary downloaded assets and historical full conversations. Current container no mounted files and DNS failure; owner or Work must inventory. Unknown, not zero."
+    },
+    {
+      "id": "MASTER-PR",
+      "status": "阻塞",
+      "priority": 1,
+      "task": "Coordinator validate main baseline and shared dependency changes; then new draft PR to master main; retain historical #9 unchanged. Never merge/rebase/force without approval."
+    }
+  ],
+  "policy": {
+    "research_only": true,
+    "clinical_use": false,
+    "default_retrieval": false,
+    "default_reasoning": false,
+    "identity_resolved": false,
+    "automatic_normalization": false,
+    "upstream_main_write": false,
+    "master_main_write": false,
+    "scope_frozen_for_handoff": true
+  },
+  "legacy_files": "status.json, unified/index.json and other pinned blobs remain historical. Use this state for latest handoff; do not overwrite pinned legacy files.",
+  "handoff_completeness": {
+    "method": "10 binary audit categories; count only categories with remote evidence or explicit durable actionable inventory sufficient for handoff, separately note partial evidence; not a research progress percentage",
+    "categories": [
+      {
+        "id": 1,
+        "name": "historical repo/PR/branch",
+        "complete": true
+      },
+      {
+        "id": 2,
+        "name": "master repo/branch/PR inventory",
+        "complete": true
+      },
+      {
+        "id": 3,
+        "name": "unmerged remote outputs",
+        "complete": true
+      },
+      {
+        "id": 4,
+        "name": "unpushed local commits",
+        "complete": false
+      },
+      {
+        "id": 5,
+        "name": "uncommitted local files",
+        "complete": false
+      },
+      {
+        "id": 6,
+        "name": "conversation-only results and decisions",
+        "complete": false
+      },
+      {
+        "id": 7,
+        "name": "downloaded temporary assets",
+        "complete": false
+      },
+      {
+        "id": 8,
+        "name": "auxiliary materials",
+        "complete": false
+      },
+      {
+        "id": 9,
+        "name": "interrupted tasks and CI",
+        "complete": true
+      },
+      {
+        "id": 10,
+        "name": "future tasks and dependencies",
+        "complete": true
+      }
+    ],
+    "score": 50,
+    "scope": "strict category completion, conservative; no assertion of full local/history recovery"
+  },
+  "handoff_refs": {
+    "assets": "ASSET_REGISTER_V2.json",
+    "migration": "MIGRATION_V2.json",
+    "handoff": "HANDOFF.md"
+  }
+}
