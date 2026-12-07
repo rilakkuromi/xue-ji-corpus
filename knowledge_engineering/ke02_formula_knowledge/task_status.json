@@ -1,0 +1,181 @@
+{
+  "schema_version": 2,
+  "specialty": "KE-02",
+  "as_of": "2026-12-07",
+  "scope": "historical research only",
+  "clinical_default": false,
+  "research_snapshot": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+  "status_enum": [
+    "merged_primary",
+    "saved_primary_branch_pending_review",
+    "upstream_only",
+    "completed_unpushed",
+    "completed_not_persisted",
+    "downloaded_unarchived",
+    "in_progress",
+    "blocked",
+    "not_started",
+    "unverified"
+  ],
+  "counts": {
+    "groups": 1242,
+    "formula_group_candidates": 1241,
+    "diagram_groups": 1,
+    "distinct_candidate_labels": 632,
+    "exact_case_name_hits": 1915,
+    "pilot_groups_reviewed": 122,
+    "pilot_names_reviewed": 10,
+    "version_text_candidates_reviewed": 58,
+    "version_candidates": 58,
+    "concept_candidates": 58,
+    "relation_candidates": 48,
+    "reference_candidates": 57,
+    "composition_clause_records": 41,
+    "usage_candidates": 807,
+    "usage_context_reviewed": 81,
+    "usage_pending": 726,
+    "ke03_candidate_links": 327,
+    "ke03_exact_span_only": 257,
+    "ke03_unmatched": 70,
+    "initial_witness_issues": 8,
+    "visual_evidence_obtained": 4,
+    "human_adjudicated": 0
+  },
+  "tasks": [
+    {
+      "id": "B01-B03",
+      "status": "saved_primary_branch_pending_review",
+      "priority": "done",
+      "description": "Inventory, pilot versions/concepts/relations and unified loader; original groups and evidence remain immutable",
+      "depends_on": [],
+      "evidence": "inventory_summary.json; unified/HANDOFF.md"
+    },
+    {
+      "id": "B04a-f",
+      "status": "saved_primary_branch_pending_review",
+      "priority": "done",
+      "description": "58/58 text-scope candidates, not final historical edition or identity resolution",
+      "depends_on": [
+        "B01-B03"
+      ],
+      "evidence": "round4a-f; CHECKPOINT.md"
+    },
+    {
+      "id": "B04-W1",
+      "status": "saved_primary_branch_pending_review",
+      "priority": "done",
+      "description": "Four hash-verified rendered pages durably archived; earlier AI visual reading, not expert approval",
+      "depends_on": [
+        "B04a-f"
+      ],
+      "evidence": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f"
+    },
+    {
+      "id": "B05a-c",
+      "status": "saved_primary_branch_pending_review",
+      "priority": "done",
+      "description": "70 new role reviews plus 11 historical, 81/807; NKZY 59/59; B05c first 20 unresolved NKCZ",
+      "depends_on": [
+        "B01-B03"
+      ],
+      "evidence": "round5a-c"
+    },
+    {
+      "id": "B04-W2",
+      "status": "blocked",
+      "priority": "P1",
+      "description": "Locate Q003 NCL-06248-0014 unknown page; Q004/Q005 UTOKYO-V11-1104 exact volume/leaf; Q008 Waseda ya09-00584-0037 image 0050. Obtain bytes and check publication rights. Keep Q006 numeric ambiguity and all 8 human reviews open.",
+      "depends_on": [
+        "B04-W1"
+      ],
+      "evidence": "round4a/witness_recheck_queue.jsonl; round4w/witness_readings_w1.json"
+    },
+    {
+      "id": "B04-text-caveats",
+      "status": "in_progress",
+      "priority": "P1",
+      "description": "Review later textual caveats: missing digit, discontinuous scope, 黄连/黄芩, 生地黃, 八味歸脾湯 absent ingredients, cross-line dose and parallel base names. No conjectural fixes.",
+      "depends_on": [
+        "B04a-f"
+      ],
+      "evidence": "round4c-f/validation.json; CHECKPOINT.md"
+    },
+    {
+      "id": "B05d+",
+      "status": "in_progress",
+      "priority": "P1",
+      "description": "726 remaining usage candidates; continue NKCZ next 69 initially unresolved, complete case boundaries, exact frozen IDs and source spans; distinguish reported, proposed, quoted, negated, self/other use.",
+      "depends_on": [
+        "B05a-c"
+      ],
+      "evidence": "usage/NKCZ.jsonl; round5c/usage_context_review.json"
+    },
+    {
+      "id": "KE03-delta",
+      "status": "not_started",
+      "priority": "P1",
+      "description": "Compare new KE03 head b463a4dd3764ea633b6cf225e2b58385cc1a2580 against frozen a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f; version new crosswalk separately. 70 unmatched; identity not confirmed.",
+      "depends_on": [
+        "B04a-f"
+      ],
+      "evidence": "round4b-f/ke03_span_candidates.jsonl"
+    },
+    {
+      "id": "B06",
+      "status": "not_started",
+      "priority": "P2",
+      "description": "Expand priority name queue in batches; first ten already covered, verify priority.json count and start rank 11. Review all groups, unnamed/personal prescriptions, abbreviations and cross-line mentions; no identity count inferred.",
+      "depends_on": [
+        "B04a-f",
+        "B05d+"
+      ],
+      "evidence": "priority.json"
+    },
+    {
+      "id": "historical-sources",
+      "status": "not_started",
+      "priority": "P2",
+      "description": "Independent original historical sources, variant/alias/reference evidence; unresolved XJ-LZWKFH-F-V3-P012; official modern documents and draft separately, link-only until rights checked.",
+      "depends_on": [
+        "B04-W2"
+      ],
+      "evidence": "external_sources.json; round4a/unresolved_reference.json"
+    },
+    {
+      "id": "human-review",
+      "status": "not_started",
+      "priority": "P3",
+      "description": "Expert adjudication, independent scan and clinical safety review; research-only until separately authorized.",
+      "depends_on": [
+        "B04-W2",
+        "B05d+",
+        "historical-sources"
+      ],
+      "evidence": "unified/loader.py"
+    },
+    {
+      "id": "base-and-pr",
+      "status": "blocked",
+      "priority": "P0",
+      "description": "Control agent decides base sync and new primary-main PR; preserve original upstream #8, do not modify either main.",
+      "depends_on": [],
+      "evidence": "migration.json"
+    },
+    {
+      "id": "local-audit",
+      "status": "unverified",
+      "priority": "P0",
+      "description": "Desktop git worktrees/unpushed and uncommitted files, historical conversation-only assets, local downloads and temp files not comprehensively accessible. Compare hashes and register missing items before claiming full transfer.",
+      "depends_on": [],
+      "evidence": "assets.json"
+    },
+    {
+      "id": "handoff-byte-audit",
+      "status": "in_progress",
+      "priority": "P0",
+      "description": "Generate per-file size/SHA-256 via isolated actual checkout, verify archive PNG bytes, parse JSON/JSONL, check source blob and run existing validators; record actual run and pinned manifest.",
+      "depends_on": [],
+      "evidence": "assets.json"
+    }
+  ]
+}
