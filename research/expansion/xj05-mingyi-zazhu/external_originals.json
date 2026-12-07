@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-07",
+  "controller": "rilakkuromi/xue-ji-corpus",
+  "scan_ref": "7bb6a16930c8861aebf59d52b29a86a95e18b4b6",
+  "source_inventory_blob": "76e475808589bf744fbfbe3adea3720b8e062be3",
+  "originals": [
+    {
+      "id": "NCL-06248-0003",
+      "name": "NCL-06248-0003.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/NCL-06248-0003_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97.pdf",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0003_明醫雜著.pdf",
+      "pages": 317,
+      "bytes": 78291538,
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
+      "storage": "public_source_indexed_not_repository_binary",
+      "status": "source_indexed"
+    },
+    {
+      "id": "SHA-GJ2300660",
+      "name": "shanghai-mingyi-zazhu.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Shanghai_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97%E5%85%AD%E5%8D%B7.pdf",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:Shanghai_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97%E5%85%AD%E5%8D%B7.pdf",
+      "pages": 304,
+      "bytes": 29472893,
+      "sha256": "2a20d1fbd6c4044dfaf9078b00a74cf06c54946c8dca61128ebf3b23fca6fbb3",
+      "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
+      "storage": "public_source_indexed_not_repository_binary",
+      "status": "source_indexed"
+    },
+    {
+      "id": "Tianyige-330000-1705-0004701",
+      "name": "tianyige-0004701-mingyi-zazhu.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Tianyige-330000-1705-0004701_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97%E5%85%AD%E5%8D%B7_%E6%98%8E%E7%8E%8B%E7%B6%B8%E9%9B%86_%E6%98%8E%E8%96%9B%E5%B7%B2%E6%B3%A8_%E6%98%8E%E5%8D%9C%E5%85%BC%E4%B8%89%E6%A0%A1_%E6%98%8E%E8%90%AC%E6%9B%86%E5%88%BB%E6%9C%AC.pdf",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:Tianyige-330000-1705-0004701_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97%E5%85%AD%E5%8D%B7_%E6%98%8E%E7%8E%8B%E7%B6%B8%E9%9B%86_%E6%98%8E%E8%96%9B%E5%B7%B2%E6%B3%A8_%E6%98%8E%E5%8D%9C%E5%85%BC%E4%B8%89%E6%A0%A1_%E6%98%8E%E8%90%AC%E6%9B%86%E5%88%BB%E6%9C%AC.pdf",
+      "pages": 207,
+      "bytes": 153022867,
+      "sha256": "b11f2b8956c3ec0fea056bec7e3af177b257e325a727e6000264f385eb4bf87c",
+      "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
+      "storage": "public_source_indexed_not_repository_binary",
+      "status": "source_indexed"
+    }
+  ],
+  "local_dependency": "none for CADAL originals, committed evidence and six frozen electronic texts; full external PDF bytes require public source availability or separately authorized backup; no recipient access to private Library assumed"
+}
