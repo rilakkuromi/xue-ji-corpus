@@ -1,0 +1,77 @@
+{
+  "method": "raw base64 readback; SHA256; compare recorded Git blob when present",
+  "results": [
+    {
+      "path": "research/samples/print_case_bycy_v5_l0234_2026-11-04.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "bytes": 18580,
+      "sha256": "d65cbfaf3954b83264e63606f90d17674eaf30c98b1496159c7d69a1df586a26",
+      "git_blob_sha": "2853fa4e96d3ce556acf272c66a7c4f2ee12d536",
+      "expected_blob": null,
+      "match": true
+    },
+    {
+      "path": "research/djvu_reviews/BYCY_CADAL_2026-11-05.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "bytes": 10005,
+      "sha256": "1001150c0c636f1f5da3928fdc27c26fa1ad1dffde0dc80d63e7227fb4702378",
+      "git_blob_sha": "d7b2c5b591971446a92c211d5888ead8458f1152",
+      "expected_blob": null,
+      "match": true
+    },
+    {
+      "path": "research/samples/djvu_cases_bycy.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "bytes": 200014,
+      "sha256": "60f5223fcf1056582beec5b239bc9893424045465e946ce9a443fc8eb3b1c26b",
+      "git_blob_sha": "7e3dc8c07bea692881cff69d40aa2a0f2193e5f1",
+      "expected_blob": "7e3dc8c07bea692881cff69d40aa2a0f2193e5f1",
+      "match": true
+    },
+    {
+      "path": "research/print_case_reviews/BYCY_V5_L0052_2026-11-04.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "bytes": 2168,
+      "sha256": "4ccd4b0602a563fea0768d5d011c4e33dccaefabd1b913ef688ddfd18c3ecf8f",
+      "git_blob_sha": "e8941df421a0f9d8160a892e95725196354902ae",
+      "expected_blob": null,
+      "match": true
+    },
+    {
+      "path": "research/samples/print_case_bycy_v5_l0052_2026-11-04.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "bytes": 40739,
+      "sha256": "d02c5774b4c97edc6b6e7ea870e59bd225db474e41270141ff407346d51b1807",
+      "git_blob_sha": "a5490c9d36c6730d7a1923e0ebb8b5aa421307a3",
+      "expected_blob": null,
+      "match": true
+    },
+    {
+      "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P075.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "bytes": 3345,
+      "sha256": "1dd4e234b7bda5a219a82331ceabd7379066959ada05b212297d7e20859fb33b",
+      "git_blob_sha": "27fa827e7bbb90ca0bd8cbc39d1ea2cef69d7bac",
+      "expected_blob": null,
+      "match": true
+    },
+    {
+      "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P080.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "bytes": 2386,
+      "sha256": "15457fe58f4383a141e7bf7a927c7acb7d0e18df8136a1b85bb2c133d2ffa168",
+      "git_blob_sha": "f9c474d48add7d9466a32ee3fc9e8bd8c49e19f0",
+      "expected_blob": null,
+      "match": true
+    },
+    {
+      "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P081.json",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "bytes": 3608,
+      "sha256": "2b93383756c63be7a973b2abbe5a5c76fb37660df8a88ccb5a55e6e5668e872a",
+      "git_blob_sha": "d231a78753fe43f836fa52998655a06f73b9fe7d",
+      "expected_blob": "d231a78753fe43f836fa52998655a06f73b9fe7d",
+      "match": true
+    }
+  ]
+}
