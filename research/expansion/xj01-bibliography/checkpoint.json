@@ -1,6 +1,6 @@
 {
-  "batch": "006",
-  "previous_commit": "923bd2801cbc9529fdb04f151d1d8afa2de2fe89",
+  "batch": "007-handoff",
+  "previous_commit": "75c306cfc785e795c469df072378d048010fface",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/xj01-bibliography",
   "completed": [
@@ -19,7 +19,8 @@
     "58 primary volume review slots and 5 alternate edition slots registered",
     "private Library three objects copied and all three raw bytes readback verified; 2 complete primary PDFs persisted",
     "26 primary volume start/end pairs visually reviewed: BYCY20 20 and MYZZ 6; BYJL title and colophon partial",
-    "Batch006: recovered NCL-06248-0015 from full XJ02 handoff ZIP; original hash and 54 pages verified; private Library persisted and independently re-materialized with matching hash; body end p53 and opening p3 visually reviewed"
+    "Batch006: recovered NCL-06248-0015 from full XJ02 handoff ZIP; original hash and 54 pages verified; private Library persisted and independently re-materialized with matching hash; body end p53 and opening p3 visually reviewed",
+    "V2: 32 original Git files re-read and SHA256 recorded; 4 NCL PDFs rehashed, FRLF original recovered; six BYJL derivatives secured and rehashed; NAJ seven original segments rehashed as distinct witness. No new visual boundary reviews."
   ],
   "counts": {
     "works": 25,
@@ -28,7 +29,7 @@
     "historical_snapshots": 29,
     "scan_manifest_rows": 193,
     "source_pdfs_confirmed": 4,
-    "complete_priority_witnesses": 3,
+    "complete_priority_witnesses": 4,
     "new_cases": 0,
     "new_expert_reviews": 0,
     "source_pdfs_targeted": 4,
@@ -40,16 +41,17 @@
     "primary_volume_pairs_visually_reviewed": 27,
     "alternate_volume_review_slots": 5,
     "shared_persistent_cache_verified": false,
-    "private_library_objects": 4,
-    "private_library_full_priority_pdfs": 3,
-    "private_library_readback_verified": true
+    "private_library_objects": 6,
+    "private_library_full_priority_pdfs": 4,
+    "private_library_readback_verified": true,
+    "auxiliary_naj_segments_verified": 7
   },
   "pending": [
-    "obtain/persist NCL-06248-0001 original PDF and verify 24 FRLF boundaries",
-    "obtain DXT seven-juan WKXF actual images and NLC 1538 five-juan four PDF bytes",
-    "remaining 31 primary and 5 alternate volume boundary pairs",
-    "verify Work access to same-account Library or authorized mount separately",
-    "institution rights remain research-only; no commercial/public permission"
+    "FRLF 24 boundaries, original retained",
+    "DXT WKXF original and 7 boundaries; separate NAJ witness available",
+    "NLC 1538 5-juan four PDFs and five boundaries",
+    "26 earlier pairs historical PNGs recovery; new account authorization",
+    "CI failures, baseline coordination; SKQS v20-77 and other witnesses"
   ],
   "run": {
     "id": 46919622451,
@@ -66,6 +68,7 @@
     "Local cache client does not by itself provision cross-agent shared storage. No permanent PDF upload; CI files temporary. User declined Work handoff; no authorized durable shared byte store is currently established.",
     "Batch005 supersedes no durable storage statement: private account Library exists and readback verified; universal mounted cache still unverified.",
     "Visual boundary checks are model review, not expert/full collation. No new workflow run observed for batch004 head.",
-    "Batch006 supersedes BYJL partial status; no fresh corpus CI or new external image downloads. Other three private objects not rehashed this batch. Rendering hash is derivative."
+    "Batch006 supersedes BYJL partial status; no fresh corpus CI or new external image downloads. Other three private objects not rehashed this batch. Rendering hash is derivative.",
+    "007 supersedes old missing FRLF state. 27/58 unchanged; no new formal Python catalogue or CI success. Earlier execution records and other devices not completely accessible."
   ]
 }

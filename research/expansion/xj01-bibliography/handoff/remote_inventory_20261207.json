@@ -1,0 +1,599 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-07",
+  "frozen_commit": "75c306cfc785e795c469df072378d048010fface",
+  "tree": "6cf6d9ab72fff166120da8c3e2a38639e9ce5469",
+  "files": [
+    {
+      "path": ".github/workflows/xj01-asset-verify.yml",
+      "bytes": 1251,
+      "git_blob_sha1": "62caf0a49b939f3aa2f8b7d706650c837ccdadc6",
+      "sha256": "e12abd7b8142cb7175a3842df60e87aee35c77a204e05bd3b99982db9e01b219",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/.github/workflows/xj01-asset-verify.yml",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": ".github/workflows/xj01-bibliography-audit.yml",
+      "bytes": 777,
+      "git_blob_sha1": "069fe947eee7dac0072297802b2456bdd21a2e13",
+      "sha256": "17098c21916437da98bee516dbf38a9676799aac1d71214eed78732c3dc16919",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/.github/workflows/xj01-bibliography-audit.yml",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/HANDOFF.md",
+      "bytes": 520,
+      "git_blob_sha1": "ff53a9c20a72dcfe66f31e464c69e94244bca0ea",
+      "sha256": "a820e0b01b86b522506e04374fc33178e4c503a29f5fc9cf35b5a0a514344e06",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/HANDOFF.md",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/HANDOFF_002.md",
+      "bytes": 317,
+      "git_blob_sha1": "28b20fd990cc7b924e2e0ad4254feacdd4a71063",
+      "sha256": "3ef160c3fe240f169a5efdaa1a556710afea5eab6573967cf8a0a355b74a5ce9",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/HANDOFF_002.md",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/REPORT.md",
+      "bytes": 3240,
+      "git_blob_sha1": "29e9f7a18701f47ded2105a59ca533c1c1cd0704",
+      "sha256": "bcdce763b53b4f1bffe61ad2d5778447951a98ba4330d89fb68abbd3c393f644",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/REPORT.md",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/REPORT_002.md",
+      "bytes": 1513,
+      "git_blob_sha1": "f2101f2617ee3e6b82f41d95d9db8f8d7749ce3c",
+      "sha256": "a7003b329d6ea8401522e770c6f7dcc4e0a727d756fa2e123186a49294e14286",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/REPORT_002.md",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/REPORT_003.md",
+      "bytes": 1461,
+      "git_blob_sha1": "caec4371c72040a1321bf5a6d7401d585577e079",
+      "sha256": "65234cf8351bad23e4a4031cef6ccb49bd19e617b3d697c66bebab3f75c46565",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/REPORT_003.md",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/assets/README.md",
+      "bytes": 2280,
+      "git_blob_sha1": "7192f06ad3771d2f0f41a60037b78cef530f7a5e",
+      "sha256": "f91c51d34ba90dc3e629313d745bfa12f81ab945d2f2b85beb4db86c58398e01",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/assets/README.md",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/assets/asset_reuse_005.json",
+      "bytes": 4271,
+      "git_blob_sha1": "f4a3184283b854bf20dc2ecfae35b1ed8fec8cfc",
+      "sha256": "f4df141ee5ea75f1314a8c43710b8271731951a651456a5d443d5659d76e964d",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/assets/asset_reuse_005.json",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/assets/asset_reuse_006.json",
+      "bytes": 4577,
+      "git_blob_sha1": "079348e62cf1af5dffadc5eff2887ed9df2d10a6",
+      "sha256": "7161a47d70e958f31e4247fb34531264e220a0c02fa03209b43b70ccc0a63b32",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/assets/asset_reuse_006.json",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/assets/assets.json",
+      "bytes": 8685,
+      "git_blob_sha1": "3f6675f4b59f0b14a08c4d8c9eaf4475936c8005",
+      "sha256": "9e6a5769a66a2644d265914fc65cb85704ef96ffeca580b8d5c88e53179b04cc",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/assets/assets.json",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/assets/fetch_assets.py",
+      "bytes": 3533,
+      "git_blob_sha1": "ccaf607bd8ae40fd5893af1170c4e37253bbc447",
+      "sha256": "83b3369eef58b9f96c93539ea1fe69f1cc0d610a0fec8ea8af3fe43c2cc2c396",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/assets/fetch_assets.py",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/assets/rights_policies.json",
+      "bytes": 1814,
+      "git_blob_sha1": "7653a064377aed9c14499b84fc5ec9f0eb01efff",
+      "sha256": "6dd9937bd036e91c9cbeb0029b83516734c2b3818f062ca7937faeb3cfb4fcd9",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/assets/rights_policies.json",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/assets/volume_review_queue.jsonl",
+      "bytes": 34241,
+      "git_blob_sha1": "f58582632af16f20ffc79c3a3cef715df80e2c69",
+      "sha256": "2d229d39aed076372a0c24a1dd4ce54fcd4fd697e985751f7f98e5b4d9463787",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/assets/volume_review_queue.jsonl",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/audit_sources.py",
+      "bytes": 5261,
+      "git_blob_sha1": "33e5edbe1ab43e8382b2c16ce3dafbe498a3c33f",
+      "sha256": "545b76f513f6083a9f19bf75c7f9cc129ec26c1f751284192b010e92c71f3f14",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/audit_sources.py",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/baseline_audit_002.json",
+      "bytes": 1859,
+      "git_blob_sha1": "c2089f42f3f756e2b553f212219705c954d92ef5",
+      "sha256": "16fe8b97877cda01ad127d75e5b663a3560a51b2421a9f5eb2664f734a665872",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/baseline_audit_002.json",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/checkpoint.json",
+      "bytes": 4098,
+      "git_blob_sha1": "00fc0677b3bfa420a82346935123c555ac2027ab",
+      "sha256": "c4192321090c9433a7f68efd7030ee8b2da3be5a0d76f45b9427c33058763ed6",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/checkpoint.json",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/checkpoint_002.json",
+      "bytes": 763,
+      "git_blob_sha1": "97236a7ba2ba34ce35a2d321ec7a058f07e0978f",
+      "sha256": "1352ae71290b0d65b9a1c57c0558adc4c4d0a1040c3af326adca9f5611131960",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/checkpoint_002.json",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/edition_contents.csv",
+      "bytes": 12925,
+      "git_blob_sha1": "7672f04bdc1f6181ea2212f3d1296873992f8e2d",
+      "sha256": "5bbdf5e444a3efe6deccdf5b12655876f465c80eb5a0affb71fada1437e6e374",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/edition_contents.csv",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/editions.jsonl",
+      "bytes": 1405,
+      "git_blob_sha1": "ad7827a60837603edd3c2ce002878207193511da",
+      "sha256": "9d24b57ec534caf026132cbba5858fc5609e7b273c5e8df8344010ee579d5f09",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/editions.jsonl",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/naj_302_0001_priority_contents.jsonl",
+      "bytes": 5403,
+      "git_blob_sha1": "ee8e3eac91c86e902c1fa950ea0da387d25403fc",
+      "sha256": "0fc0b75b9af919098a7e0f0e9dc24e9ca1624547c886dd48dbbee0e3dc93de24",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/naj_302_0001_priority_contents.jsonl",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/reports/batch005.md",
+      "bytes": 1090,
+      "git_blob_sha1": "23f72eab6420c9c74c1b682cb5440445fec17b01",
+      "sha256": "9305e119303b5d3cee41ee977133992f1d3fa7c1d7300fd5f59a250f1026849e",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/reports/batch005.md",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/reports/batch006.md",
+      "bytes": 1264,
+      "git_blob_sha1": "f109a6f8c2296265166887d4def30f6e58149674",
+      "sha256": "b392ec43a01c10d5300cdfb5e4d64f1bccdcb44c41badf7d97e204bff5497be1",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/reports/batch006.md",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/reports/continuation_audit_20261203.md",
+      "bytes": 2508,
+      "git_blob_sha1": "e71691da75c7c811f350fb0bbca802c0b8712b66",
+      "sha256": "0c1a87aae9422f4c72b04964a2fa99305cf06e83135a3c79309144f0ce1dbc7e",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/reports/continuation_audit_20261203.md",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/rights_register.csv",
+      "bytes": 4004,
+      "git_blob_sha1": "9695782ad3f02b75258daf6d006e04d3d8e24c63",
+      "sha256": "020798b315ac8768c8398b540a65bf102fdb750fbe31faddd06e2b2d6f688d88",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/rights_register.csv",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/runner_audit_003.json",
+      "bytes": 14405,
+      "git_blob_sha1": "2a0cce81f21e336d31da9617b6bc0342265ae48b",
+      "sha256": "b8fd46c66840948ae873ba8df8bcd80886e41cea89cd919a473a9afece2b2a4a",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/runner_audit_003.json",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/supplementary_witnesses_002.jsonl",
+      "bytes": 1694,
+      "git_blob_sha1": "d07a79e492502eecd075023cdd1d8f20d331af39",
+      "sha256": "65635e34c377c9a110f70f60f1f1ec4e7ec742d33f5ba473c83b58841df26363",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/supplementary_witnesses_002.jsonl",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/title_aliases.jsonl",
+      "bytes": 2983,
+      "git_blob_sha1": "796f86045d04b7ae6ec974c3729d08d1b576471a",
+      "sha256": "c0fed9220377a16778010b265399c6250d4a2a1f14f44519d5b04dd681ba4302",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/title_aliases.jsonl",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/validate.py",
+      "bytes": 1102,
+      "git_blob_sha1": "da04565c18611df4b289f58698be6590d1f38f09",
+      "sha256": "316548ed2292c58caef7940888d6db4ab65be8fd972eef7d1cda315179d22000",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/validate.py",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/validation_002.json",
+      "bytes": 1233,
+      "git_blob_sha1": "6b47ee7f99797e522fd320ef291b72eff832169c",
+      "sha256": "6328f9404ca97a758a0c91ae2b63b2c49a5fd90308f49094f362e37d33ff5928",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/validation_002.json",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/witnesses.jsonl",
+      "bytes": 19058,
+      "git_blob_sha1": "817d431da895f0e7a35a637c2e7354852758765a",
+      "sha256": "4760bbf15cf030c2f34349887b63d13d63eeb3814cf206506efc3a79d6974bbf",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/witnesses.jsonl",
+      "status": "已保存至主控仓库研究分支，待审核"
+    },
+    {
+      "path": "research/expansion/xj01-bibliography/works.jsonl",
+      "bytes": 16798,
+      "git_blob_sha1": "5e0a25740863a1355035df39c61a93a19419a205",
+      "sha256": "bf861cd4eb3375eddc34441c527e3f95b426c9b2738ef89db75f671e00206147",
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography/works.jsonl",
+      "status": "已保存至主控仓库研究分支，待审核"
+    }
+  ],
+  "shared_snapshots": [
+    {
+      "path": "work/source-snapshots/bycy-kr3e0070_005-2026-09-29.txt",
+      "bytes": 66568,
+      "sha256": "b982c9002432898bb4ad7e5c8a145a0147cbc3c5359626b97f2ace05594801ab",
+      "expected_sha256": null,
+      "git_blob_sha1": "21d55525c7bd77a7eb629f8c71b716e824ab9d3b",
+      "git_tree_size": 66568,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/kcly-index-2026-09-29.html",
+      "bytes": 120239,
+      "sha256": "e741ce5f51fe7edcf05491f2156466f63f9cf628d7dd48f08bf21b076568360c",
+      "expected_sha256": null,
+      "git_blob_sha1": "7aedc29b185ce9eba4b5b6bad3ee25cd7d84273e",
+      "git_tree_size": 120239,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/lyjy-index-2026-09-29.html",
+      "bytes": 261891,
+      "sha256": "3413f07a0affcc64554ee651ac20056e241a9be35d55a8a4e2c12ea0a1f114f0",
+      "expected_sha256": null,
+      "git_blob_sha1": "1e849bc96a7933872114e7fe93f526ddd57866c1",
+      "git_tree_size": 261891,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/lzwkfh-index-2026-09-29.html",
+      "bytes": 614215,
+      "sha256": "2692fe24ee59fd9f53d4d399bbc4b63be44764942eb5f527559129039649024b",
+      "expected_sha256": null,
+      "git_blob_sha1": "db7fdf4c040038e1523d17ed04b10b237797e64a",
+      "git_tree_size": 614215,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/nkcz-index-2026-09-29.html",
+      "bytes": 319177,
+      "sha256": "1a5902cbc9451a3e67d11edd4fa00fcd898221031916a1c4556b18da14a3efd9",
+      "expected_sha256": null,
+      "git_blob_sha1": "46f33658356194e29639f89fed4f137dff0d52a5",
+      "git_tree_size": 319177,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/nkzy-2026-09-28.html",
+      "bytes": 294723,
+      "sha256": "e31d056e6da13d4052cf06bb76b0438df80101005f626e9654dfffe1457ec4a3",
+      "expected_sha256": null,
+      "git_blob_sha1": "92fd26977b0288b8cc12fb83ad8648827cc8b9a4",
+      "git_tree_size": 294723,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/MANIFEST.json",
+      "bytes": 1938,
+      "sha256": "a5adb2d4756c3e1dea4e28e1276506f0fb233ab72f20ca1bcdeaf247a1b0617e",
+      "expected_sha256": null,
+      "git_blob_sha1": "58390bcc30441f98fe381ef0fb47e3f5faca270c",
+      "git_tree_size": 1938,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/toc.json",
+      "bytes": 11787,
+      "sha256": "09c4458a7f3bd3c3bc04a1e6f11882e97d3aabc7ae3f7e8f8d1d9055cace7ac6",
+      "expected_sha256": "09c4458a7f3bd3c3bc04a1e6f11882e97d3aabc7ae3f7e8f8d1d9055cace7ac6",
+      "git_blob_sha1": "c1dde50bffe0e2400dfdc9ff2951b9b7f47e5f63",
+      "git_tree_size": 11787,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v01.json",
+      "bytes": 94806,
+      "sha256": "7225a3681d05db5c4f80dbd38a8ad84a426a9b1a3d483329b5ca52b51452565c",
+      "expected_sha256": "7225a3681d05db5c4f80dbd38a8ad84a426a9b1a3d483329b5ca52b51452565c",
+      "git_blob_sha1": "fd87c70878958cdc33887a91daa20cd9cb8968d1",
+      "git_tree_size": 94806,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v02.json",
+      "bytes": 95494,
+      "sha256": "1825d75a0a411971afe6b4c30b4390007a9b72fa7dfc34a6e994f0653c41a978",
+      "expected_sha256": "1825d75a0a411971afe6b4c30b4390007a9b72fa7dfc34a6e994f0653c41a978",
+      "git_blob_sha1": "4c2a7b417dd698c740ad567290471cb69a2b398d",
+      "git_tree_size": 95494,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v03.json",
+      "bytes": 114539,
+      "sha256": "ddf5fcd92fe4c8a7a2265e060ad540946ca1249aa0faefd4fc134f6d0e4cd7ca",
+      "expected_sha256": "ddf5fcd92fe4c8a7a2265e060ad540946ca1249aa0faefd4fc134f6d0e4cd7ca",
+      "git_blob_sha1": "ff6aaa0d827ae9090f15f91fe35e05b3595c13dc",
+      "git_tree_size": 114539,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v04.json",
+      "bytes": 88860,
+      "sha256": "6a23081a5e35122d793f040f0fe39fd5f3e561f7c943f70a1e893bfae7eebc38",
+      "expected_sha256": "6a23081a5e35122d793f040f0fe39fd5f3e561f7c943f70a1e893bfae7eebc38",
+      "git_blob_sha1": "6c4b4f038ef986ca29c659fdc9e819103027039a",
+      "git_tree_size": 88860,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v05.json",
+      "bytes": 126750,
+      "sha256": "80e15242f31e21c17980829b964ad5ec120d6db08440a0c74cf63e97c1457ea3",
+      "expected_sha256": "80e15242f31e21c17980829b964ad5ec120d6db08440a0c74cf63e97c1457ea3",
+      "git_blob_sha1": "4f4a0ee10c1e7ef3e2a421037ac9fab5c45f34f1",
+      "git_tree_size": 126750,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v06.json",
+      "bytes": 90300,
+      "sha256": "7c22fc3997713b854425f333cf8c39f08b086762b1ef917224517730a330d1e0",
+      "expected_sha256": "7c22fc3997713b854425f333cf8c39f08b086762b1ef917224517730a330d1e0",
+      "git_blob_sha1": "222e32d4fed7e6d3c4b1ba0cc77421f81f941d21",
+      "git_tree_size": 90300,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v07.json",
+      "bytes": 46746,
+      "sha256": "8f6d7c17b1abd550bc1b9137fe854d7bb5be5cad414cab2b2bc2acbd27afe78b",
+      "expected_sha256": "8f6d7c17b1abd550bc1b9137fe854d7bb5be5cad414cab2b2bc2acbd27afe78b",
+      "git_blob_sha1": "1b1ef4602ab0bb2e0aa04568daced9932b380ac3",
+      "git_tree_size": 46746,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v08.json",
+      "bytes": 68291,
+      "sha256": "d152b9dd5d53385a630e392b7a0aa75d98e06261bc9acdc435e93cfa5d4d7614",
+      "expected_sha256": "d152b9dd5d53385a630e392b7a0aa75d98e06261bc9acdc435e93cfa5d4d7614",
+      "git_blob_sha1": "9c8ea9560ee041b7c65a631daa67e351dab8186c",
+      "git_tree_size": 68291,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v09.json",
+      "bytes": 87378,
+      "sha256": "e7735ef04937d16f55504d5f778c680c84e03994962834c7c367df34288f0e87",
+      "expected_sha256": "e7735ef04937d16f55504d5f778c680c84e03994962834c7c367df34288f0e87",
+      "git_blob_sha1": "330627315b3d0d5cfe959a5a772774344285053c",
+      "git_tree_size": 87378,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v10.json",
+      "bytes": 81503,
+      "sha256": "169880b4acc3f45349543b8ef5727614f62d0f3e1ae17961a8d8c793db0d954c",
+      "expected_sha256": "169880b4acc3f45349543b8ef5727614f62d0f3e1ae17961a8d8c793db0d954c",
+      "git_blob_sha1": "4deb1f79bd152128780e9337d2b9e9950c85c78c",
+      "git_tree_size": 81503,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v11.json",
+      "bytes": 68918,
+      "sha256": "f33bcec4d04491aecabbc6743fdc372bd1b1570df2d874142296bf510b8e37ab",
+      "expected_sha256": "f33bcec4d04491aecabbc6743fdc372bd1b1570df2d874142296bf510b8e37ab",
+      "git_blob_sha1": "56b46cabd99dba8a9356cc8972299d5409643d78",
+      "git_tree_size": 68918,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v12.json",
+      "bytes": 44888,
+      "sha256": "e88947e831ce0485331ca731dd93b4242209b3baf3092383a167c923bd413660",
+      "expected_sha256": "e88947e831ce0485331ca731dd93b4242209b3baf3092383a167c923bd413660",
+      "git_blob_sha1": "593bf473573ac8e9dba4c5f9616230f515fc32e8",
+      "git_tree_size": 44888,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v13.json",
+      "bytes": 72982,
+      "sha256": "43013e58ca79708363c57fa2f62725bd7a68dc5fb7615bfba80a5074862b6958",
+      "expected_sha256": "43013e58ca79708363c57fa2f62725bd7a68dc5fb7615bfba80a5074862b6958",
+      "git_blob_sha1": "337e0464b7925abbfa8a40b337cfee31f048bba1",
+      "git_tree_size": 72982,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v14.json",
+      "bytes": 92466,
+      "sha256": "4dce7b8181215caeaf1dad63fa37674e5929ab07f3a25a612555fcf529415e49",
+      "expected_sha256": "4dce7b8181215caeaf1dad63fa37674e5929ab07f3a25a612555fcf529415e49",
+      "git_blob_sha1": "7cb743460a4863b41dc1d6a336dae0d5cfe04cea",
+      "git_tree_size": 92466,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v15.json",
+      "bytes": 102135,
+      "sha256": "ba7d548f342899ce06e833febeac1020fbb117544a7d48268676a8007b7d7244",
+      "expected_sha256": "ba7d548f342899ce06e833febeac1020fbb117544a7d48268676a8007b7d7244",
+      "git_blob_sha1": "ce57df59847105460285ebafe11bce877dc29b3b",
+      "git_tree_size": 102135,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v16.json",
+      "bytes": 92600,
+      "sha256": "81b864fa3bfd62e503ae3e5b56f25c957bd2fdaf5d6cde4f9467f01a38a4c3c1",
+      "expected_sha256": "81b864fa3bfd62e503ae3e5b56f25c957bd2fdaf5d6cde4f9467f01a38a4c3c1",
+      "git_blob_sha1": "59066e3f3dcfa1fcb6993b37ce3f6cecd85137d4",
+      "git_tree_size": 92600,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v17.json",
+      "bytes": 72989,
+      "sha256": "51d620adf35ad5c59d6a4910f6bb1d64a42c9d7e0552c81f190796e3387efd80",
+      "expected_sha256": "51d620adf35ad5c59d6a4910f6bb1d64a42c9d7e0552c81f190796e3387efd80",
+      "git_blob_sha1": "4f9dd79dc2bc1151b503e43a0d0ef882065cd794",
+      "git_tree_size": 72989,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v18.json",
+      "bytes": 44984,
+      "sha256": "6a74e2737131be88dfc83745da6266b1360ac3c111dedeadbf09dd58ba4b2403",
+      "expected_sha256": "6a74e2737131be88dfc83745da6266b1360ac3c111dedeadbf09dd58ba4b2403",
+      "git_blob_sha1": "e47b24861b851056f88c477ca0e228cddbf765dd",
+      "git_tree_size": 44984,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wikisource-skqs/v19.json",
+      "bytes": 62371,
+      "sha256": "275400e736804e77d05333803efe2f4b3c185e7f76298c71bb75376c0017ac35",
+      "expected_sha256": "275400e736804e77d05333803efe2f4b3c185e7f76298c71bb75376c0017ac35",
+      "git_blob_sha1": "990f0071675a7aef50896c2f2d27a94329ba4b1b",
+      "git_tree_size": 62371,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/wksy-index-2026-09-29.html",
+      "bytes": 561353,
+      "sha256": "42e0f245fc1344ad6cdbe5294ecf9ace3d47ae7072ef4e78b6444b40fd35ff16",
+      "expected_sha256": null,
+      "git_blob_sha1": "ecdc65f780830d97e175abe3f42d7717399f46e4",
+      "git_tree_size": 561353,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    },
+    {
+      "path": "work/source-snapshots/ztly-index-2026-09-29.html",
+      "bytes": 180058,
+      "sha256": "8bd8a94bbe1df0fd0306fd194c8f7ea650121ddd6caa1a0ab6704eb0b0ffde0d",
+      "expected_sha256": null,
+      "git_blob_sha1": "f21d2de053acd4dc114df0dd4c0913df2c264f92",
+      "git_tree_size": 180058,
+      "commit": "75c306cfc785e795c469df072378d048010fface",
+      "verification": "current Git tree size checked; SHA256 historical runner"
+    }
+  ],
+  "source_manifest": {
+    "sha256": "a9ad3ce52ecf1774d78c0742a102457d87cb8ac8482fa7c3b6f9fca16fe37d68",
+    "rows": 193,
+    "cases": 160,
+    "witnesses": 11,
+    "statuses": {
+      "archived": 191,
+      "rights_unresolved": 2
+    }
+  },
+  "method": "32 files retrieved in 3 batches as UTF-8; SHA256 implementation checked against abc known digest; response bytes and Git blob values matched complete frozen tree. JSON/JSONL parsed. 29 shared snapshot sizes verified in tree; historical SHA256 retained, not new raw-byte hash. New handoff files excluded from frozen inventory."
+}

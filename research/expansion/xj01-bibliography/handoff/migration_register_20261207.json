@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-07",
+  "scope": "XJ-01",
+  "historical_repo": "caic99/xue-ji-corpus",
+  "control_repo": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/xj01-bibliography",
+  "base": "75c306cfc785e795c469df072378d048010fface",
+  "upstream_base": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "control_main_observed": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+  "history": [
+    "886cc26fd59f0914ebdcad69493f7f4682f511fb",
+    "c74f1ee8e84fde7edb6827073a24629ff6ee0405",
+    "b3cbb236c7014141a7d3d31619804153c25c9751",
+    "6804719990b62c3f368c3f517abef79da8f941e7",
+    "7dc65c67e079a2cd7c8ec30e4c8730e0d2ca2d1d",
+    "8b2c4a203508fe176d4406be63ad57e84c35af90",
+    "923bd2801cbc9529fdb04f151d1d8afa2de2fe89",
+    "75c306cfc785e795c469df072378d048010fface"
+  ],
+  "compare": {
+    "historical_main": {
+      "ahead": 8,
+      "behind": 0,
+      "files": 32
+    },
+    "control_main": {
+      "ahead": 114,
+      "behind": 0,
+      "shared_baseline_delta": 106
+    }
+  },
+  "repository_scan": {
+    "visible_control_branches": 57,
+    "visible_historical_branches": 1,
+    "control_prs": 0,
+    "historical_prs": 11,
+    "matching_xj01_prs": 0,
+    "both_main_specialist_dir": "404",
+    "limit": "Visible list and name/title/path filter; unknown arbitrary names or inaccessible refs cannot be excluded."
+  },
+  "migration": "8 original commits and 32 files already present in control branch; no duplicate transfer, no main modification, no PR closure or creation, no force. Historical XJ07 PR10/11 are dependencies, not XJ01.",
+  "local_scan": {
+    "visible_workspace_git_found": false,
+    "network_dns": "getent github.com and upload.wikimedia.org no result",
+    "unpushed": "无法核实 other devices; visible directory no checkout",
+    "uncommitted": "six old PNGs recovered; other device files unknown",
+    "previous_research": "recoverable historical summaries reconciled with evidence; full earlier records unavailable; no additional unique saved commit established",
+    "recover": "administrator supply original worktree git status, unpushed git log and hash inventory"
+  },
+  "coordination": "Project controller must synchronize main baseline and resolve common CI policy; only then approve Draft PR to rilakkuromi/main."
+}

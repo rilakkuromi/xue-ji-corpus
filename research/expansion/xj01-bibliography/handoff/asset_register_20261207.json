@@ -1,0 +1,492 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-07",
+  "scope": "XJ-01",
+  "git_inventory": "handoff/remote_inventory_20261207.json",
+  "rights_policy": "assets/rights_policies.json",
+  "storage": {
+    "folder": "中医大模型/原始影像资产库_研究用途",
+    "access": "Actual same-account materialization verified; independent account needs authorized export and rehash. No public mirror."
+  },
+  "original_pdf_registry": [
+    {
+      "asset_id": "NCL-06248-0001",
+      "work_id": "XJ01-W-FRLF",
+      "edition": "NCL1654",
+      "filename": "NCL-06248-0001_婦人良方.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/NCL-06248-0001_%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9.pdf",
+      "description_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0001_%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9.pdf",
+      "bytes": 172033050,
+      "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+      "sha1": "06b173a88abfab069e4bcd622d3ef29b5a2dded7",
+      "physical_pages": 784,
+      "verification": "full_byte_stream_verified_run_46919622451",
+      "research_cache_allowed": true,
+      "public_redistribution_approved": false,
+      "commercial_use_approved": false,
+      "rights_policy_id": "NCL_TW",
+      "attribution": "臺灣國家圖書館藏，承應三年刊本（館藏著錄）；Wikimedia Commons",
+      "retention": "private_account_library_readback_verified",
+      "library_object": "NCL-06248-0001.pdf",
+      "recovery_source": "XJ04 same source SHA256 rehashed 2026-12-07"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "work_id": "XJ01-W-BYCY20",
+      "edition": "NCL1654",
+      "filename": "NCL-06248-0002_保嬰撮要.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/NCL-06248-0002_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81.pdf",
+      "description_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0002_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81.pdf",
+      "bytes": 214341427,
+      "sha256": "e0cb06c5611088e404db635861dd30faeca79f3c24ce8274733e185d53703b54",
+      "sha1": "daa4deb82558886280d43d58afd0e312bae832a8",
+      "physical_pages": 932,
+      "verification": "full_byte_stream_verified_run_46919622451",
+      "research_cache_allowed": true,
+      "public_redistribution_approved": false,
+      "commercial_use_approved": false,
+      "rights_policy_id": "NCL_TW",
+      "attribution": "臺灣國家圖書館藏，承應三年刊本（館藏著錄）；Wikimedia Commons",
+      "retention": "private_account_library_readback_verified",
+      "library_object": "xj03-research-scans-retry-b02.zip",
+      "library_archive_member": "TW06248-0002.pdf"
+    },
+    {
+      "asset_id": "NCL-06248-0003",
+      "work_id": "XJ01-W-MYZZ",
+      "edition": "NCL1654",
+      "filename": "NCL-06248-0003_明醫雜著.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/NCL-06248-0003_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97.pdf",
+      "description_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0003_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97.pdf",
+      "bytes": 78291538,
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "sha1": "4703ef81467ff8bcbf3deac66fa58f926320c8bc",
+      "physical_pages": 317,
+      "verification": "full_byte_stream_verified_run_46919622451",
+      "research_cache_allowed": true,
+      "public_redistribution_approved": false,
+      "commercial_use_approved": false,
+      "rights_policy_id": "NCL_TW",
+      "attribution": "臺灣國家圖書館藏，承應三年刊本（館藏著錄）；Wikimedia Commons",
+      "retention": "private_account_library_readback_verified",
+      "library_object": "NCL-06248-0003.pdf"
+    },
+    {
+      "asset_id": "NCL-06248-0015",
+      "work_id": "XJ01-W-BYJL",
+      "edition": "NCL1654",
+      "filename": "NCL-06248-0015_保嬰金鏡錄.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/NCL-06248-0015_%E4%BF%9D%E5%AC%B0%E9%87%91%E9%8F%A1%E9%8C%84.pdf",
+      "description_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0015_%E4%BF%9D%E5%AC%B0%E9%87%91%E9%8F%A1%E9%8C%84.pdf",
+      "bytes": 12847463,
+      "sha256": "1d4db9eb451ca25d985b046d9275397533e0c02a7e68a793d4408abeda083657",
+      "sha1": "abd199ae86175112d0bd80e111e25848bceadb51",
+      "physical_pages": 54,
+      "verification": "full_byte_stream_verified_run_46919622451",
+      "research_cache_allowed": true,
+      "public_redistribution_approved": false,
+      "commercial_use_approved": false,
+      "rights_policy_id": "NCL_TW",
+      "attribution": "臺灣國家圖書館藏，承應三年刊本（館藏著錄）；Wikimedia Commons",
+      "retention": "private_account_library_readback_verified",
+      "library_object": "NCL-06248-0015.pdf",
+      "recovery_source": "xj02_scan_handoff.zip:sources/ncl/NCL-06248-0015.pdf"
+    },
+    {
+      "asset_id": "NLC892-411999011191-87985",
+      "work_id": "XJ01-W-WKXF",
+      "edition": "NLC05232-1538-5juan",
+      "filename": "NLC892-411999011191-87985_立齋外科心法_第1冊.pdf",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/NLC892-411999011191-87985_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC1%E5%86%8A.pdf",
+      "description_url": "https://commons.wikimedia.org/wiki/File:NLC892-411999011191-87985_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC1%E5%86%8A.pdf",
+      "bytes": 16467550,
+      "sha1": "467a1cd60b50aae7a3025ddfb4bc7cfb675d6e10",
+      "sha256": null,
+      "physical_pages": 46,
+      "catalogue_volumes": [
+        1,
+        2
+      ],
+      "verification": "commons_file_metadata_verified_not_downloaded",
+      "research_cache_allowed": true,
+      "public_redistribution_approved": false,
+      "commercial_use_approved": false,
+      "rights_policy_id": "NLC_CN",
+      "attribution": "中國國家圖書館藏，善本書號05232，明嘉靖十七年蔡經刊本（目錄著錄）；Wikimedia Commons",
+      "retention": "not_persisted_in_shared_cache"
+    },
+    {
+      "asset_id": "NLC892-411999011191-87471",
+      "work_id": "XJ01-W-WKXF",
+      "edition": "NLC05232-1538-5juan",
+      "filename": "NLC892-411999011191-87471_立齋外科心法_第2冊.pdf",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/NLC892-411999011191-87471_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf",
+      "description_url": "https://commons.wikimedia.org/wiki/File:NLC892-411999011191-87471_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf",
+      "bytes": 8719024,
+      "sha1": "20845ff7d1f48355bd6e129be654b8bc456edc7f",
+      "sha256": null,
+      "physical_pages": 25,
+      "catalogue_volumes": [
+        3
+      ],
+      "verification": "commons_file_metadata_verified_not_downloaded",
+      "research_cache_allowed": true,
+      "public_redistribution_approved": false,
+      "commercial_use_approved": false,
+      "rights_policy_id": "NLC_CN",
+      "attribution": "中國國家圖書館藏，善本書號05232，明嘉靖十七年蔡經刊本（目錄著錄）；Wikimedia Commons",
+      "retention": "not_persisted_in_shared_cache"
+    },
+    {
+      "asset_id": "NLC892-411999011191-87472",
+      "work_id": "XJ01-W-WKXF",
+      "edition": "NLC05232-1538-5juan",
+      "filename": "NLC892-411999011191-87472_立齋外科心法_第3冊.pdf",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/NLC892-411999011191-87472_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC3%E5%86%8A.pdf",
+      "description_url": "https://commons.wikimedia.org/wiki/File:NLC892-411999011191-87472_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC3%E5%86%8A.pdf",
+      "bytes": 6779803,
+      "sha1": "bbb54d3fe98f19b173471eac308ab03c3f530e40",
+      "sha256": null,
+      "physical_pages": 19,
+      "catalogue_volumes": [
+        4
+      ],
+      "verification": "commons_file_metadata_verified_not_downloaded",
+      "research_cache_allowed": true,
+      "public_redistribution_approved": false,
+      "commercial_use_approved": false,
+      "rights_policy_id": "NLC_CN",
+      "attribution": "中國國家圖書館藏，善本書號05232，明嘉靖十七年蔡經刊本（目錄著錄）；Wikimedia Commons",
+      "retention": "not_persisted_in_shared_cache"
+    },
+    {
+      "asset_id": "NLC892-411999011191-87508",
+      "work_id": "XJ01-W-WKXF",
+      "edition": "NLC05232-1538-5juan",
+      "filename": "NLC892-411999011191-87508_立齋外科心法_第4冊.pdf",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/NLC892-411999011191-87508_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC4%E5%86%8A.pdf",
+      "description_url": "https://commons.wikimedia.org/wiki/File:NLC892-411999011191-87508_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC4%E5%86%8A.pdf",
+      "bytes": 8498180,
+      "sha1": "a8eeafdeaedf7606e656533c83c98e6ec6e39a85",
+      "sha256": null,
+      "physical_pages": 24,
+      "catalogue_volumes": [
+        5
+      ],
+      "verification": "commons_file_metadata_verified_not_downloaded",
+      "research_cache_allowed": true,
+      "public_redistribution_approved": false,
+      "commercial_use_approved": false,
+      "rights_policy_id": "NLC_CN",
+      "attribution": "中國國家圖書館藏，善本書號05232，明嘉靖十七年蔡經刊本（目錄著錄）；Wikimedia Commons",
+      "retention": "not_persisted_in_shared_cache"
+    }
+  ],
+  "controlled_objects": [
+    {
+      "filename": "xj03-research-scans-retry-b02.zip",
+      "bytes": 252504843,
+      "sha256": "973e6adb80935577a76f64f1ca71aff79a25c731645b7d038736ca7303ba39a4",
+      "readback_verified": true,
+      "provenance": "XJ03 Actions artifact 15630443507 run 46922044363; copied to private account Library; not dependent on artifact expiration",
+      "members": [
+        {
+          "filename": "TW06248-0002.pdf",
+          "asset_id": "NCL-06248-0002",
+          "bytes": 214341427,
+          "sha256": "e0cb06c5611088e404db635861dd30faeca79f3c24ce8274733e185d53703b54"
+        },
+        {
+          "filename": "CADAL06040582.djvu",
+          "sha256": "2cf3f03ac514314a99ffc06584f97553ffd644a1ce6289117047223cecfa6c07"
+        },
+        {
+          "filename": "CADAL06040584.djvu",
+          "sha256": "0a65376df2bd9b6d3a152bb4c6adee25ee24b362b32483f16b7f017ee1fd08a9"
+        },
+        {
+          "filename": "CADAL06040586.djvu",
+          "sha256": "e3e72fcee7724190051c2fcaae8f7b4d3bb49d4df220d2523041b97de1b3d768"
+        },
+        {
+          "filename": "CN05335-11.pdf",
+          "sha256": "ed041cfc8e86af25b7b94641392ff3ec50e57b7de06e02961326dfb3b5c5feed"
+        }
+      ],
+      "verification_20261207": "object or member bytes actually rehashed; other members of xj03 archive rely on prior receipt"
+    },
+    {
+      "filename": "NCL-06248-0003.pdf",
+      "asset_id": "NCL-06248-0003",
+      "bytes": 78291538,
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "readback_verified": true,
+      "provenance": "Recovered from user-provided archive; matches original pinned source PDF hash",
+      "verification_20261207": "object or member bytes actually rehashed; other members of xj03 archive rely on prior receipt"
+    },
+    {
+      "filename": "xj02_scan_priority.zip",
+      "bytes": 32861103,
+      "sha256": "3c2ba728c5a74088bec4cb96d2358e15f4d89b9a9f0fba11021839009680e4ca",
+      "readback_verified": true,
+      "provenance": "User Library original archive copied; selected NCL and Kyoto page images and CADAL original DjVu; no full NCL-06248-0015 PDF inside",
+      "members": [
+        {
+          "filename": "pages/ncl/p003.png",
+          "sha256": "0832b70e2e5031e294b8417237b552eef0fff2eaa2429e640d4fb0ed27d530af"
+        },
+        {
+          "filename": "pages/ncl/p054.png",
+          "sha256": "51f94f88fc8b55317db69b514c18c056fcb7f2cc4340a4335c4eeda7ff968e07"
+        }
+      ],
+      "verification_20261207": "object or member bytes actually rehashed; other members of xj03 archive rely on prior receipt"
+    },
+    {
+      "filename": "NCL-06248-0015.pdf",
+      "asset_id": "NCL-06248-0015",
+      "bytes": 12847463,
+      "sha256": "1d4db9eb451ca25d985b046d9275397533e0c02a7e68a793d4408abeda083657",
+      "readback_verified": true,
+      "provenance": "xj02_scan_handoff.zip:sources/ncl/NCL-06248-0015.pdf",
+      "verification_20261207": "object or member bytes actually rehashed; other members of xj03 archive rely on prior receipt"
+    },
+    {
+      "filename": "NCL-06248-0001.pdf",
+      "asset_id": "NCL-06248-0001",
+      "bytes": 172033050,
+      "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+      "readback_verified": true,
+      "provenance": "https://github.com/rilakkuromi/xue-ji-corpus/blob/fa2aa92b406d5183182f2da9523cecd4b41e825c/research/expansion/xj04-furen-liangfang/handoff/asset_register_20261207.json",
+      "verification_20261207": "object or member bytes actually rehashed; other members of xj03 archive rely on prior receipt"
+    },
+    {
+      "filename": "xj01-byjl-boundary-evidence-20261207.zip",
+      "bytes": 5282661,
+      "sha256": "faba3c9cc6069383e94eee6275f090df4e89b6b99e695fb4199d214c99dae685",
+      "readback_verified": true,
+      "rights": "controlled research only",
+      "provenance": "Recovered six original Batch006 PNG derivatives",
+      "members": [
+        {
+          "filename": "byjl_01.png",
+          "bytes": 886194,
+          "sha256": "c36e6cc355a98db1706a74bed2bcd3f059757c57f2239ec5674f4babab23ba61"
+        },
+        {
+          "filename": "byjl_02.png",
+          "bytes": 823669,
+          "sha256": "e56f6cafb8d2694d2fcbf89aee698fcf392f588df25356bbd17639b258841fcd"
+        },
+        {
+          "filename": "byjl_03.png",
+          "bytes": 925046,
+          "sha256": "a727e411d8e9286c4fc80b6681ed8f0c2eace547f6f5a369de031f96ede58df0"
+        },
+        {
+          "filename": "byjl_04.png",
+          "bytes": 1011401,
+          "sha256": "f1469e01860535beacd933aec2637c8f8de6a6b2e66892cd67597a85abb5f79b"
+        },
+        {
+          "filename": "byjl_05.png",
+          "bytes": 988954,
+          "sha256": "e1aa40ee5cba0b16365459a893000d5353cb8b8173ba21d6c9e2d420881b8d4c"
+        },
+        {
+          "filename": "byjl_53.png",
+          "bytes": 714694,
+          "sha256": "262b17c8b4649b44e6e964e25c2037ba19b52d673c8675071f9d483ff6baf5d5"
+        }
+      ],
+      "verification_20261207": "object or member bytes actually rehashed; other members of xj03 archive rely on prior receipt"
+    }
+  ],
+  "auxiliary_assets": [
+    {
+      "id": "naj-578375",
+      "filename": "NAJ-578375-Waike-Xinfa-vol-1-3.pdf",
+      "bytes": 95770812,
+      "sha256": "c211c3928e300443658b6a2e045c1e4c4bf72a79e09775079e265d4b3c534f4b",
+      "pages": 94,
+      "entries": null,
+      "source": "https://www.digital.archives.go.jp/img/en/578375",
+      "rights": "馆方二次利用政策见 https://www.digital.archives.go.jp/secondary-use，保留馆藏出处。",
+      "controlled_locator": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ca21e9c2b73003b60fb5ec86285ccb994c26b62a/research/expansion/xj07-aux-source-infrastructure/ASSET_REGISTER.json",
+      "verification": "auxiliary registry; merged/partial PDF not independently rehashed this round"
+    },
+    {
+      "id": "naj-578376",
+      "filename": "NAJ-578376-Waike-Xinfa-vol-4-7.pdf",
+      "bytes": 100374919,
+      "sha256": "d204dc8b474fc5a844a2766d24d01d3ad81ea5c99fad1f0fbdc8251e1ab929fa",
+      "pages": 101,
+      "entries": null,
+      "source": "https://www.digital.archives.go.jp/img/en/578376",
+      "rights": "馆方二次利用政策见 https://www.digital.archives.go.jp/secondary-use，保留馆藏出处。",
+      "controlled_locator": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ca21e9c2b73003b60fb5ec86285ccb994c26b62a/research/expansion/xj07-aux-source-infrastructure/ASSET_REGISTER.json",
+      "verification": "auxiliary registry; merged/partial PDF not independently rehashed this round"
+    },
+    {
+      "id": "naj-578377-partial",
+      "filename": "NAJ-578377-XJ07-p096-p109.pdf",
+      "bytes": 13754857,
+      "sha256": "4e442f74f0238d9bac8396965e4c6ef672bdb2a3c8401c600729b41583429de4",
+      "pages": 14,
+      "entries": null,
+      "source": "https://www.digital.archives.go.jp/img/en/578377",
+      "rights": "馆方二次利用政策见 https://www.digital.archives.go.jp/secondary-use，保留馆藏出处。",
+      "controlled_locator": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ca21e9c2b73003b60fb5ec86285ccb994c26b62a/research/expansion/xj07-aux-source-infrastructure/ASSET_REGISTER.json",
+      "verification": "auxiliary registry; merged/partial PDF not independently rehashed this round"
+    },
+    {
+      "id": "naj-original-part1",
+      "filename": "NAJ-XJ07-original-segments-part1.zip",
+      "bytes": 65008580,
+      "sha256": "133901a90c22068b43df73fcca846f721eeac520883c0f92d6321690c4fa936c",
+      "pages": null,
+      "entries": [
+        {
+          "name": "NAJ-578375-p001-p033.pdf",
+          "bytes": 33046854,
+          "sha256": "30d552a5ba7ab92c7d1e93d842e0ef8305826839824261926e878778ae752454"
+        },
+        {
+          "name": "NAJ-578375-p034-p064.pdf",
+          "bytes": 31961456,
+          "sha256": "6f526960800019db255ab3e3a330c72f94879970ec88cf191880798c42ff4599"
+        }
+      ],
+      "source": "NAJ 578375/578376 馆方分段 PDF；下列各件为原始字节。",
+      "rights": "日本国立公文书馆数字影像二次利用政策，保留馆藏及条目出处。",
+      "controlled_locator": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ca21e9c2b73003b60fb5ec86285ccb994c26b62a/research/expansion/xj07-aux-source-infrastructure/ASSET_REGISTER.json",
+      "verification": "actual readback package and all member hashes + CRC 20261207"
+    },
+    {
+      "id": "naj-original-part2",
+      "filename": "NAJ-XJ07-original-segments-part2.zip",
+      "bytes": 65488150,
+      "sha256": "f712e8c7e189991e1e966b2c3857ae6d9e1698be333ebfa9c0aec0a629e15767",
+      "pages": null,
+      "entries": [
+        {
+          "name": "NAJ-578375-p065-p094.pdf",
+          "bytes": 30732002,
+          "sha256": "0f8d2f0faeca1f443fc2d413c4866534dfb082841b114caafc18f3e5290eefad"
+        },
+        {
+          "name": "NAJ-578376-p001-p034.pdf",
+          "bytes": 34755878,
+          "sha256": "b340dd6c8f733682fa7acecca23ba204f13ac4818c7344ec0a0a5c16b102a553"
+        }
+      ],
+      "source": "NAJ 578375/578376 馆方分段 PDF；下列各件为原始字节。",
+      "rights": "日本国立公文书馆数字影像二次利用政策，保留馆藏及条目出处。",
+      "controlled_locator": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ca21e9c2b73003b60fb5ec86285ccb994c26b62a/research/expansion/xj07-aux-source-infrastructure/ASSET_REGISTER.json",
+      "verification": "actual readback package and all member hashes + CRC 20261207"
+    },
+    {
+      "id": "naj-original-part3",
+      "filename": "NAJ-XJ07-original-segments-part3.zip",
+      "bytes": 65587386,
+      "sha256": "cdcefc8042b28b23dcd84ed22ac67f3b5777bb34a5801c7ce513d2520f19a8bc",
+      "pages": null,
+      "entries": [
+        {
+          "name": "NAJ-578376-p035-p064.pdf",
+          "bytes": 31484666,
+          "sha256": "99926d017fbcb6355fef8a4fa5284933fd5928ceb94904b70ff71c8216c52b3b"
+        },
+        {
+          "name": "NAJ-578376-p065-p095.pdf",
+          "bytes": 28713360,
+          "sha256": "c75733fa4e9bb7ea2105052352d3a2eff069c89ca33b143dfeb1905597cfc44e"
+        },
+        {
+          "name": "NAJ-578376-p096-p101.pdf",
+          "bytes": 5388966,
+          "sha256": "b8f4171e4dc5467e7f1a918756c8ff1912a0c80961827d56b56577df2df4978f"
+        }
+      ],
+      "source": "NAJ 578375/578376 馆方分段 PDF；下列各件为原始字节。",
+      "rights": "日本国立公文书馆数字影像二次利用政策，保留馆藏及条目出处。",
+      "controlled_locator": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ca21e9c2b73003b60fb5ec86285ccb994c26b62a/research/expansion/xj07-aux-source-infrastructure/ASSET_REGISTER.json",
+      "verification": "actual readback package and all member hashes + CRC 20261207"
+    }
+  ],
+  "other_fixed_assets": [
+    {
+      "id": "06040566",
+      "bytes": 3646985,
+      "sha256": "842f0d123a1cecf91fe6429631f63ce2bb7a62e6fffb7446e0ac17e54cd2e096",
+      "ref": "2d76cead33cb70165d48bc100afe2fa289069917",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "path": "research/expansion/xj05-scan-witnesses/originals/06040566.djvu",
+      "verification": "XJ05 prior fixed commit and readback receipt; not independently downloaded in batch005"
+    },
+    {
+      "id": "06040567",
+      "bytes": 6130141,
+      "sha256": "2acf62b37de16a2b2fa76bbd7128b4818de4ada0b14a6902c733dadd5cd0d0e8",
+      "ref": "2d76cead33cb70165d48bc100afe2fa289069917",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "path": "research/expansion/xj05-scan-witnesses/originals/06040567.djvu",
+      "verification": "XJ05 prior fixed commit and readback receipt; not independently downloaded in batch005"
+    },
+    {
+      "id": "06040568",
+      "bytes": 5279779,
+      "sha256": "fd7dcfc438059ae0e3b441911ea5b43350d10fe3aa510b47fe69985eea6a5a72",
+      "ref": "2d76cead33cb70165d48bc100afe2fa289069917",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "path": "research/expansion/xj05-scan-witnesses/originals/06040568.djvu",
+      "verification": "XJ05 prior fixed commit and readback receipt; not independently downloaded in batch005"
+    },
+    {
+      "id": "06040569",
+      "bytes": 3092339,
+      "sha256": "4afe3eb99b401833596245ea7d05dc03c2912634280f229a40ecc0bb96165446",
+      "ref": "2d76cead33cb70165d48bc100afe2fa289069917",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "path": "research/expansion/xj05-scan-witnesses/originals/06040569.djvu",
+      "verification": "XJ05 prior fixed commit and readback receipt; not independently downloaded in batch005"
+    }
+  ],
+  "originals_review": {
+    "NCL4": "4/4 pinned SHA256 verified in Python; 784/317/54 standalone PDF page counts rechecked, 932 pages historically verified from exact 0002 member hash",
+    "NAJ": "3/3 ZIP CRC and SHA256; 7/7 member SHA256 match; distinct witness not DXT",
+    "legacy_derivatives": "Original historical PNGs for 26 earlier boundary pairs and contact sheets not located; source PDF, page numbers, hashes and rendering method retained, recover by re-rendering and compare; 6 BYJL actual PNGs now archived",
+    "input_archives": [
+      {
+        "filename": "xj02_scan_handoff.zip",
+        "bytes": 136953121,
+        "sha256": "259e4bd687b8bde59bf56bc2be933b7cf53ca3277562cf0687d366e385cfcef5",
+        "status": "original Library object and local copy; CRC 291 entries; member sources/ncl/NCL-06248-0015.pdf"
+      },
+      {
+        "filename": "归档.zip",
+        "bytes": 250506016,
+        "sha256": "74d6ac00fcb00c565e77b95511726f5ea96b793d913c0e298e4e348920f41919",
+        "status": "original Library input, CRC 12 entries including macOS metadata; NCL0003 recovered; other titles retained by relevant specialist, no duplicate upload"
+      }
+    ]
+  },
+  "missing": [
+    {
+      "id": "DXT-WKXF",
+      "source": "https://www.wul.waseda.ac.jp/kotenseki/html/ya09/ya09_00584_0034/index.html",
+      "status": "阻塞",
+      "note": "Distinct Waseda target witness, not interchangeable with NAJ 578375/578376"
+    },
+    {
+      "id": "NLC05232-1538-5juan",
+      "status": "阻塞",
+      "note": "4 PDF metadata and SHA1 pins in assets/assets.json; actual bytes pending"
+    },
+    {
+      "id": "other-editions",
+      "status": "待开展",
+      "note": "full DXT 80 fascicles, Tianqi/Chongzhen and other witnesses; refer witnesses.jsonl, supplementary_witnesses_002.jsonl"
+    }
+  ]
+}

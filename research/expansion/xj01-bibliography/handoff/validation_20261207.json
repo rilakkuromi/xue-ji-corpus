@@ -1,0 +1,65 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-07",
+  "frozen_commit": "75c306cfc785e795c469df072378d048010fface",
+  "inventory": {
+    "files_read": 32,
+    "tree_blob_size_matched": 32,
+    "sha256_recomputed": 32,
+    "method": "3 batches connector UTF8 readback and SHA256; verified all Git tree objects and sizes. All JSON/JSONL parse. JS reproduced original validator assertions: unique 25/3/56, edition sums, FK, witness/alias uniqueness/validity, 63 queue 27 completed; all true. 29 shared snapshot tree sizes true. This is not formal Python execution."
+  },
+  "python": {
+    "actual": "SHA256 on 4 NCL original PDFs; 0002 exact ZIP member; 3 standalone PDFs 784/317/54 pages; NAJ 3 packages and 7 members; ZIP CRC; six BYJL derivatives packaged, raw re-materialized and rehashed; 2 old XJ02 and input archive CRC.",
+    "formal_current_validate_py": "not executed: no checkout or DNS; historical validation_002 proves actual older 886cc26 Python, not current head",
+    "old_26_pairs": "not re-rendered this round"
+  },
+  "ci": {
+    "last_historical_success": {
+      "run": 46923539497,
+      "head": "6804719990b62c3f368c3f517abef79da8f941e7",
+      "scope": "validate-corpus",
+      "conclusion": "success"
+    },
+    "isolated_success": {
+      "run": 46919622451,
+      "head": "c74f1ee8e84fde7edb6827073a24629ff6ee0405",
+      "conclusion": "success"
+    },
+    "latest_failures": [
+      {
+        "run": 47072955758,
+        "job": 144136771222,
+        "head": "75c306cfc785e795c469df072378d048010fface",
+        "conclusion": "failure",
+        "step": "Publication metadata boundary",
+        "detail": "164 unit tests OK; research/expansion/xj01-bibliography/assets/rights_policies.json:5 flagged. Official institutional URL path segment home likely matched local-path rule; coordinate fix without deleting source."
+      },
+      {
+        "run": 47072955762,
+        "job": 144136772327,
+        "head": "75c306cfc785e795c469df072378d048010fface",
+        "conclusion": "failure",
+        "step": "Verify pinned source assets and cache reuse",
+        "detail": "exit 1 immediately after command group starting command -v pdfinfo with no stdout; likely pdfinfo missing, not proven. Diagnose/install Poppler before rerun."
+      }
+    ],
+    "handoff_commit": "new CI not verified at preparation"
+  },
+  "limitations": [
+    "No current full corpus Python or formal current validate.py run",
+    "Not all historical device/records accessible",
+    "No new independent volume visual or expert review",
+    "Cross-account access not verified"
+  ],
+  "acceptance": {
+    "criteria_passed_precommit": 9,
+    "criteria_total": 14,
+    "readback_required": "10th item passes only after exact remote readback of new files and change-scope compare",
+    "criteria_pending": [
+      "All historical environments/records recovered",
+      "All target originals and historical derived images preserved",
+      "New-account access",
+      "Fresh formal CI"
+    ]
+  }
+}

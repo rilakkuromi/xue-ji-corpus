@@ -1,0 +1,157 @@
+{
+  "batch": "007-handoff",
+  "scope": "same-account private research only; no public image mirror, no commercial permission; Work mount not established",
+  "library_folder_name": "中医大模型/原始影像资产库_研究用途",
+  "objects": [
+    {
+      "filename": "xj03-research-scans-retry-b02.zip",
+      "bytes": 252504843,
+      "sha256": "973e6adb80935577a76f64f1ca71aff79a25c731645b7d038736ca7303ba39a4",
+      "readback_verified": true,
+      "provenance": "XJ03 Actions artifact 15630443507 run 46922044363; copied to private account Library; not dependent on artifact expiration",
+      "members": [
+        {
+          "filename": "TW06248-0002.pdf",
+          "asset_id": "NCL-06248-0002",
+          "bytes": 214341427,
+          "sha256": "e0cb06c5611088e404db635861dd30faeca79f3c24ce8274733e185d53703b54"
+        },
+        {
+          "filename": "CADAL06040582.djvu",
+          "sha256": "2cf3f03ac514314a99ffc06584f97553ffd644a1ce6289117047223cecfa6c07"
+        },
+        {
+          "filename": "CADAL06040584.djvu",
+          "sha256": "0a65376df2bd9b6d3a152bb4c6adee25ee24b362b32483f16b7f017ee1fd08a9"
+        },
+        {
+          "filename": "CADAL06040586.djvu",
+          "sha256": "e3e72fcee7724190051c2fcaae8f7b4d3bb49d4df220d2523041b97de1b3d768"
+        },
+        {
+          "filename": "CN05335-11.pdf",
+          "sha256": "ed041cfc8e86af25b7b94641392ff3ec50e57b7de06e02961326dfb3b5c5feed"
+        }
+      ]
+    },
+    {
+      "filename": "NCL-06248-0003.pdf",
+      "asset_id": "NCL-06248-0003",
+      "bytes": 78291538,
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "readback_verified": true,
+      "provenance": "Recovered from user-provided archive; matches original pinned source PDF hash"
+    },
+    {
+      "filename": "xj02_scan_priority.zip",
+      "bytes": 32861103,
+      "sha256": "3c2ba728c5a74088bec4cb96d2358e15f4d89b9a9f0fba11021839009680e4ca",
+      "readback_verified": true,
+      "provenance": "User Library original archive copied; selected NCL and Kyoto page images and CADAL original DjVu; no full NCL-06248-0015 PDF inside",
+      "members": [
+        {
+          "filename": "pages/ncl/p003.png",
+          "sha256": "0832b70e2e5031e294b8417237b552eef0fff2eaa2429e640d4fb0ed27d530af"
+        },
+        {
+          "filename": "pages/ncl/p054.png",
+          "sha256": "51f94f88fc8b55317db69b514c18c056fcb7f2cc4340a4335c4eeda7ff968e07"
+        }
+      ]
+    },
+    {
+      "filename": "NCL-06248-0015.pdf",
+      "asset_id": "NCL-06248-0015",
+      "bytes": 12847463,
+      "sha256": "1d4db9eb451ca25d985b046d9275397533e0c02a7e68a793d4408abeda083657",
+      "readback_verified": true,
+      "provenance": "xj02_scan_handoff.zip:sources/ncl/NCL-06248-0015.pdf"
+    },
+    {
+      "filename": "NCL-06248-0001.pdf",
+      "asset_id": "NCL-06248-0001",
+      "bytes": 172033050,
+      "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+      "readback_verified": true,
+      "provenance": "https://github.com/rilakkuromi/xue-ji-corpus/blob/fa2aa92b406d5183182f2da9523cecd4b41e825c/research/expansion/xj04-furen-liangfang/handoff/asset_register_20261207.json"
+    },
+    {
+      "filename": "xj01-byjl-boundary-evidence-20261207.zip",
+      "bytes": 5282661,
+      "sha256": "faba3c9cc6069383e94eee6275f090df4e89b6b99e695fb4199d214c99dae685",
+      "readback_verified": true,
+      "rights": "controlled research only",
+      "provenance": "Recovered six original Batch006 PNG derivatives",
+      "members": [
+        {
+          "filename": "byjl_01.png",
+          "bytes": 886194,
+          "sha256": "c36e6cc355a98db1706a74bed2bcd3f059757c57f2239ec5674f4babab23ba61"
+        },
+        {
+          "filename": "byjl_02.png",
+          "bytes": 823669,
+          "sha256": "e56f6cafb8d2694d2fcbf89aee698fcf392f588df25356bbd17639b258841fcd"
+        },
+        {
+          "filename": "byjl_03.png",
+          "bytes": 925046,
+          "sha256": "a727e411d8e9286c4fc80b6681ed8f0c2eace547f6f5a369de031f96ede58df0"
+        },
+        {
+          "filename": "byjl_04.png",
+          "bytes": 1011401,
+          "sha256": "f1469e01860535beacd933aec2637c8f8de6a6b2e66892cd67597a85abb5f79b"
+        },
+        {
+          "filename": "byjl_05.png",
+          "bytes": 988954,
+          "sha256": "e1aa40ee5cba0b16365459a893000d5353cb8b8173ba21d6c9e2d420881b8d4c"
+        },
+        {
+          "filename": "byjl_53.png",
+          "bytes": 714694,
+          "sha256": "262b17c8b4649b44e6e964e25c2037ba19b52d673c8675071f9d483ff6baf5d5"
+        }
+      ]
+    }
+  ],
+  "fixed_repository_assets": [
+    {
+      "id": "06040566",
+      "bytes": 3646985,
+      "sha256": "842f0d123a1cecf91fe6429631f63ce2bb7a62e6fffb7446e0ac17e54cd2e096",
+      "ref": "2d76cead33cb70165d48bc100afe2fa289069917",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "path": "research/expansion/xj05-scan-witnesses/originals/06040566.djvu",
+      "verification": "XJ05 prior fixed commit and readback receipt; not independently downloaded in batch005"
+    },
+    {
+      "id": "06040567",
+      "bytes": 6130141,
+      "sha256": "2acf62b37de16a2b2fa76bbd7128b4818de4ada0b14a6902c733dadd5cd0d0e8",
+      "ref": "2d76cead33cb70165d48bc100afe2fa289069917",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "path": "research/expansion/xj05-scan-witnesses/originals/06040567.djvu",
+      "verification": "XJ05 prior fixed commit and readback receipt; not independently downloaded in batch005"
+    },
+    {
+      "id": "06040568",
+      "bytes": 5279779,
+      "sha256": "fd7dcfc438059ae0e3b441911ea5b43350d10fe3aa510b47fe69985eea6a5a72",
+      "ref": "2d76cead33cb70165d48bc100afe2fa289069917",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "path": "research/expansion/xj05-scan-witnesses/originals/06040568.djvu",
+      "verification": "XJ05 prior fixed commit and readback receipt; not independently downloaded in batch005"
+    },
+    {
+      "id": "06040569",
+      "bytes": 3092339,
+      "sha256": "4afe3eb99b401833596245ea7d05dc03c2912634280f229a40ecc0bb96165446",
+      "ref": "2d76cead33cb70165d48bc100afe2fa289069917",
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "path": "research/expansion/xj05-scan-witnesses/originals/06040569.djvu",
+      "verification": "XJ05 prior fixed commit and readback receipt; not independently downloaded in batch005"
+    }
+  ]
+}

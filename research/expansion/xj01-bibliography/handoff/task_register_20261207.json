@@ -1,0 +1,173 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-07",
+  "scope": "XJ-01",
+  "status_vocabulary": [
+    "已合并至主控仓库",
+    "已保存至主控仓库研究分支，待审核",
+    "已完成但仍位于历史上游仓库",
+    "已完成但尚未 Push",
+    "已完成但尚未持久化",
+    "已下载但尚未归档",
+    "正在推进",
+    "阻塞",
+    "待开展",
+    "无法核实",
+    "已受控归档"
+  ],
+  "tasks": [
+    {
+      "id": "XJ01-T01",
+      "name": "三套合刊25/3/56，23见证、12异名",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "priority": "P1",
+      "evidence": "works.jsonl; editions.jsonl; edition_contents.csv; witnesses.jsonl; title_aliases.jsonl",
+      "next": "目录级完成，非独立自著或全文校勘"
+    },
+    {
+      "id": "XJ01-T02",
+      "name": "29历史快照、193索引、18 NAJ定位",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "priority": "P1",
+      "evidence": "runner_audit_003.json; baseline_audit_002.json; naj_302_0001_priority_contents.jsonl",
+      "next": "历史哈希、现Git对象；191 archived、2 rights_unresolved"
+    },
+    {
+      "id": "XJ01-T03",
+      "name": "四份承应本原始PDF",
+      "status": "已受控归档",
+      "priority": "P0",
+      "evidence": "handoff/asset_register_20261207.json",
+      "next": "4/4实际哈希匹配，受控授权"
+    },
+    {
+      "id": "XJ01-T04",
+      "name": "58主要版本卷端",
+      "status": "正在推进",
+      "priority": "P0",
+      "evidence": "assets/volume_review_queue.jsonl",
+      "next": "27/58；FRLF24、DXT7待；不得采用NAJ坐标升级DXT"
+    },
+    {
+      "id": "XJ01-T05",
+      "name": "嘉靖五卷本四PDF及5卷",
+      "status": "阻塞",
+      "priority": "P1",
+      "evidence": "assets/assets.json",
+      "next": "先获取原件字节"
+    },
+    {
+      "id": "XJ01-T06",
+      "name": "东溪堂七卷本",
+      "status": "阻塞",
+      "priority": "P0",
+      "evidence": "Waseda ヤ09 00584 0034",
+      "next": "NAJ独立见证不等同目标版"
+    },
+    {
+      "id": "XJ01-T07",
+      "name": "NAJ七卷见证七段",
+      "status": "已受控归档",
+      "priority": "P0",
+      "evidence": "XJ07-AUX ASSET_REGISTER.json",
+      "next": "3包、7成员已取回哈希一致；非XJ01独立目视"
+    },
+    {
+      "id": "XJ01-T08",
+      "name": "BYJL六张派生PNG",
+      "status": "已受控归档",
+      "priority": "P0",
+      "evidence": "xj01-byjl-boundary-evidence-20261207.zip",
+      "next": "包、6成员哈希及CRC回读一致"
+    },
+    {
+      "id": "XJ01-T09",
+      "name": "历史26对派生图",
+      "status": "已完成但尚未持久化",
+      "priority": "P1",
+      "evidence": "assets/volume_review_queue.jsonl",
+      "next": "原图文件未逐个找到；源PDF+页码+PyMuPDF1.26.7方法恢复，比较历史哈希"
+    },
+    {
+      "id": "XJ01-T10",
+      "name": "主控main和PR",
+      "status": "阻塞",
+      "priority": "P0",
+      "evidence": "handoff/migration_register_20261207.json",
+      "next": "总控核实106共享提交差距，未建PR"
+    },
+    {
+      "id": "XJ01-T11",
+      "name": "正式CI与校验",
+      "status": "阻塞",
+      "priority": "P0",
+      "evidence": "handoff/validation_20261207.json",
+      "next": "冻结版两项失败；总控协调发布检查"
+    },
+    {
+      "id": "XJ01-T12",
+      "name": "跨账号受控资产授权",
+      "status": "阻塞",
+      "priority": "P0",
+      "evidence": "handoff/asset_register_20261207.json",
+      "next": "管理员授权导出，接手端实际重新哈希"
+    },
+    {
+      "id": "XJ01-T13",
+      "name": "四库20–77卷及其他版本、待考书",
+      "status": "待开展",
+      "priority": "P2",
+      "evidence": "baseline_audit_002.json; works.jsonl; witnesses.jsonl",
+      "next": "东溪堂80册、天启/崇祯、家居医录、过庭新录等待核线索"
+    },
+    {
+      "id": "XJ01-T14",
+      "name": "其他执行环境未提交/未推送及早期记录",
+      "status": "无法核实",
+      "priority": "P1",
+      "evidence": "handoff/migration_register_20261207.json",
+      "next": "补原环境git status/log/文件清单"
+    },
+    {
+      "id": "XJ01-T15",
+      "name": "全卷细校、版本谱系及专家确认",
+      "status": "待开展",
+      "priority": "P2",
+      "evidence": "works.jsonl; witnesses.jsonl; volume_review_queue.jsonl",
+      "next": "未进入核心语料或专家终审"
+    },
+    {
+      "id": "XJ01-T16",
+      "name": "馆藏使用权及外部发布",
+      "status": "阻塞",
+      "priority": "P1",
+      "evidence": "rights_register.csv; assets/rights_policies.json",
+      "next": "研究限定，不公开传播或商业使用"
+    },
+    {
+      "id": "XJ01-T17",
+      "name": "V2交接文件、机器台账、独立接续",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "priority": "P0",
+      "evidence": "HANDOFF.md; RESUME_PROMPT.md; handoff/",
+      "next": "本轮只固化，不扩大研究"
+    }
+  ],
+  "not_observed": {
+    "已合并至主控仓库": "专项文件未在main",
+    "已完成但仍位于历史上游仓库": "未发现独有专项文件；共享历史由总控",
+    "已完成但尚未 Push": "其他环境无法核实",
+    "已下载但尚未归档": "本轮可见六张PNG已经归档；其它设备未知"
+  },
+  "metrics": {
+    "primary_reviewed": 27,
+    "primary_total": 58,
+    "alternate_reviewed": 0,
+    "alternate_total": 5,
+    "original_target_titles": 4,
+    "target_titles": 5,
+    "independent_naj_witness": "7卷另计",
+    "new_cases": 0,
+    "new_expert_reviews": 0
+  }
+}
