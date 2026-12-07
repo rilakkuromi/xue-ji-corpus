@@ -1,0 +1,699 @@
+{
+  "status": "PASS",
+  "research_snapshot": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+  "archive_snapshot": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+  "handoff_snapshot": "71296d4964090ffd84bf4a41fa4559c4034bca47",
+  "research_files": [
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/CHECKPOINT.md",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 23162,
+      "sha256": "3d14147fb531b5df5d7a65ffc9c5de1d6d135b72a838ebb990f48a39cb13fa75",
+      "git_blob": "3112ac71ad12b982123c7610a6f1687d6c1267ce"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/README.md",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 2219,
+      "sha256": "cc3b36f955fa108a5f8ec6482f2ff708a46ff923ae43142908f4f05e98a2fd06",
+      "git_blob": "c459bff486fed514c4ea5d05b646a2b798591dcf"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/external_sources.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 1555,
+      "sha256": "cc3f801ae8ce2d2db0040f43ef779968787003fa1f8a49b7ee1b8ed1a136bb32",
+      "git_blob": "15fe75079c65ab15eb94241979f3200170f4a149"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/formula_concept.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 6260,
+      "sha256": "0b14a7e8639581aa0f44b0d3066f33c4bbd44d0bd27046a0602dd908dff63d13",
+      "git_blob": "226ec81acd976c2de2d04d1bd09d8ae0b650edda"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/formula_relation.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 14173,
+      "sha256": "c0571fd7266e4d10a4f27acd538c373c29a373d422e269418f4d31a3a9dec882",
+      "git_blob": "c25456714393403300e32fbebcf9f4d3322015c9"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/formula_version.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 64620,
+      "sha256": "0064ce410eb682ec8fe3269444e204545f2773bba0182b8d3556fe7d8a8376ad",
+      "git_blob": "af37ffc506b3a0fa297ca3ada5ad1bea7647e249"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/BYCY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 36172,
+      "sha256": "3774dd11406a8cb2ff882020a149f9c1444f96f3203cf440ea6a01ffa464e39c",
+      "git_blob": "cca9aeae5fbb6ebc4eeac2c3d0abfe91e020ba77"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/KCLY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 26091,
+      "sha256": "af51a02fe2aa0cd16a0566906e1872bdfd7ea45a02485fbcea03bc6553df98f1",
+      "git_blob": "40e96d98e7c8b994569de667dca7344c2028da2e"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/LYJY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 29365,
+      "sha256": "3ed29bb444d4137369cfb05ca9d60367e6f12bbfb09aa2272914181c9eee5aa2",
+      "git_blob": "9fdf82fa1c326d6d9691ec1ecaa63978ad44cdbd"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/LZWKFH.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 113203,
+      "sha256": "1b86f393cfb78a6ac87e50d675422e30e376c726ec2583c8e4ecdcf696f905ae",
+      "git_blob": "b70b30dbdcb02b7957e36511d37311d63b83702e"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/NKCZ.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 34995,
+      "sha256": "fac027d9a19f3a9fdce434cf05ff721aefa44eaf54e938d87b767ae06154d466",
+      "git_blob": "8429e2bdd93432394b6458eea2ffaecaa9d018d6"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/NKZY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 34138,
+      "sha256": "86e0bfaf2bd29ae435963c339928a30144a519d133eb665da070204c3289d5e7",
+      "git_blob": "07ea0dd55fc41024fed2a12683c438146be86cbd"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/WKSY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 45314,
+      "sha256": "88b95d4feaec1358afcdd22c4f19da304e8eaee3e3f8c07026b3e78622804aba",
+      "git_blob": "b78bb7d0fd7367b1848ef091df7d4ec432f50120"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/ZTLY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 23390,
+      "sha256": "804f315e648144a1e58880206101aabdd43888b903733f26d0922160ecf7db65",
+      "git_blob": "16fcda5ebb17c9de8b824046c647798c3aa13113"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory_summary.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 2641,
+      "sha256": "1fe759ee4ae3b5c37e70de94c829ca5326bb2319f24f4b79df803221aa5a6094",
+      "git_blob": "4155f13becb82701f764c24e30d34f2008b2d592"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/priority.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 31881,
+      "sha256": "68e959a8c53838b88b9770beaf57931ef42e393bf4d6dc59292514053173b870",
+      "git_blob": "204acd2cddaed4a376806c0b28fb2c755a27383d"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/README.md",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 774,
+      "sha256": "3f71c64795625265fecf38a9e0f54fc812545d71afc6c54ce4bda1d3a6376a00",
+      "git_blob": "118328b1e5dcf294d5512a8c9a69575bf9a9285f"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/composition_clauses.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 132220,
+      "sha256": "99fadf5e163abe51cfcadd38a1318cea9f620c07346d3321751ef893d0b3fe46",
+      "git_blob": "ef329673c86f4ec8abab4adeef8ee40b56ed241b"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/formula_concept_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 8580,
+      "sha256": "e005cbd9cdaa2a70e90c0a6dcfb9b20e57a5ee16b12163002f394cb7d4ff7351",
+      "git_blob": "c07c6ba2e77c957a6b495b00878f4839b735db72"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/formula_relation_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 39207,
+      "sha256": "9960002693e09d2526f2beda4749a639ecfff67f25ec6cd134de5876194be67c",
+      "git_blob": "406f77f50d1010b448b0ea0f035389ac15e9b335"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/formula_version_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 121783,
+      "sha256": "8892499096bd3d0c302c5bd320f1d4b3b96f608b4bb947810318f96bbaa58b15",
+      "git_blob": "995dcdee4b1ba082fb91ff349f73d64864a31611"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/formula_version_candidates.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 3004,
+      "sha256": "dcbbdd6efa6ed829ed40b91247a16d75254dcf6b3bb211f6ce36d0321b6fd88d",
+      "git_blob": "5fde583cd18c2c84320624ead832235bc3762d8b"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/group_audit.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 85819,
+      "sha256": "ab885eddc4d4b192732f2059676f466bf67ae738f89d8ba04904fc7d05339680",
+      "git_blob": "8f24ae44f9c53e10a153838eb850da6506e99e03"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/reference_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 58854,
+      "sha256": "1631c532a39f6e32a52ac8a6f0e5d8cf35a66fc78bc7fbd12e68a98b867441cb",
+      "git_blob": "49472947313031a484b221eea1894050fc92459b"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/summary.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 769,
+      "sha256": "709a5989579f616e207fe4cc84159bdf322de7fdc2d0ba87e933f6936e002588",
+      "git_blob": "c7f35ccbb35799cdd592199d1d4c6d23ff8c07c0"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/tests.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 416,
+      "sha256": "32d4951d15b7480517e4524eb1c02738cbfc010cfbf783b0f8797cceac0ba021",
+      "git_blob": "dca5fa606c1e45ca6a198b84b2da259bc11f0ace"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/validate_round2.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 2116,
+      "sha256": "e1778da16e95f33ef50f48e1264a4a649641470814668e0115cdefa92957abc6",
+      "git_blob": "ab1fe1cee82fe813bfe43a057c602d8f88a59a41"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/witness_queue.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 13908,
+      "sha256": "8fe3f0b85c5c64c54fb18418df58c2a97072aa8689fb62e1bcd83841a4881a86",
+      "git_blob": "f589d443aaad1efcad31e377adc72fcee9f940ed"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4a/README.md",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 1703,
+      "sha256": "e5752e7bd67eed1799376da812ac45cc46475444ac99997e07fa499732702e25",
+      "git_blob": "95e9c3519d4ada84ae16a7646336d806b7d157ed"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4a/text_scope_review.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 58893,
+      "sha256": "ee0164fe865e67e90ba0292991b8c4f9c95ab38b8644908c77318e7ebb7df35d",
+      "git_blob": "8571d26cf0f7aed317cc4bedf1d92b4086f846ea"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4a/unresolved_reference.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 3606,
+      "sha256": "58776da5452881fc97294c5cd2b3f779d40d902b257772e34836e49749de58f8",
+      "git_blob": "72e8b4746e7fe9d4b1f39a8ca91234bf7eac78ec"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4a/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 844,
+      "sha256": "5450fb309ce30539866c3fbaaffe6624db481f1bf031670cec51be295e21dfdd",
+      "git_blob": "b1d94fc4cc0a21843b3a377654704413b5f7fd1e"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4a/witness_recheck_queue.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 8442,
+      "sha256": "8b527c7b43ffb8951f0ce0af4ce47b5a4c0a63b4fb01e38b7b4ba6a946870d78",
+      "git_blob": "be97f898ab75e0e66689c898259ee7d712e37d92"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4b/README.md",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 1172,
+      "sha256": "5fc868d304c67f2de5405385c834abdd0e24d16a4bc8030d54f38a554b2804db",
+      "git_blob": "ddad5886a641c43580601f36bd902ab3b3e22db5"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4b/ke03_span.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 2654,
+      "sha256": "148c91218499d5f1f8be8e0f56b52f51f24789708a2fdf6da38f3d15893766f4",
+      "git_blob": "f9deee770f85230fb1a88c05de6460d17c7053ee"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4b/ke03_span_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 70347,
+      "sha256": "08582d5423dae428b411f2c74e80bfec72c14ff60375c4564ddd9215ed118c74",
+      "git_blob": "a59fd3fda185a9a46b81bbeb6c824867ccdd29dc"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4b/text_scope.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 5686,
+      "sha256": "5869d9cefb2ebcf97a46bc64e86d12d9d2c619587d476a99ff75fabfc99ff337",
+      "git_blob": "3d39a27b72c6ce003c4c95da61295a231bb8ef09"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4b/text_scope_review.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 49549,
+      "sha256": "8719e73891caad206ec68fe1d7d24923ec17ca9572eca450bf91466be8a07f03",
+      "git_blob": "7adb30a29b5e662abb6239f3b35945a92976c3e1"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4b/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 9436,
+      "sha256": "912ad57352084ea92f292393fffb3d848556876952b2afad159407567c77207b",
+      "git_blob": "36e05695c2322011cc62a9524924e38a2ed01876"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4b/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 811,
+      "sha256": "aba9faaf288e419568b1871712ee111d3f20f61a39fefbd421fcd70dd5bcd45b",
+      "git_blob": "29eee3f3a2534343e69bc6e80867e068a598fa3c"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4c/ke03_span_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 61628,
+      "sha256": "c5333d37bcb362b3b3c0e0aca29fd9e911fab3b094577e66f730d532b09a9451",
+      "git_blob": "d2cc8846604fc1e8055315857715cc3e2a40d7c5"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4c/text_scope_review.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 70759,
+      "sha256": "10849bbdc85644e14d330906d0e5df5d51f6943dc99d45d77d8493b6abadcdf9",
+      "git_blob": "9a80a2abe40f63b347e2c22eac6fffbffb819464"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4c/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 10437,
+      "sha256": "0da45f9d88c5814fd1fe19601975cd343608b384746e9a3bf2fe3fa0b262e1a5",
+      "git_blob": "0cb11080cce2999a9dbd946d13f014f2e4b6d8ac"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4c/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 1184,
+      "sha256": "10ae571c55b7d387df67e602a5a7572e3297a60e70c14f1906054b1b24b9f233",
+      "git_blob": "3ba4b61c6736a5a915ee12dc6da03bdeae45f01a"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4d/ke03_span_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 53663,
+      "sha256": "a804233b9cfcf9149e463dd52ab6c58b7f1da8a49c604045da9407a41fdf889c",
+      "git_blob": "c3426a9dc4e76787f9d9c5f70732cf93f3177b35"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4d/text_scope_review.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 74385,
+      "sha256": "2c9e27de4b6f48051cc18edd8b3c80472b492652b2430ca73c27891d0b07918c",
+      "git_blob": "a72366bea13254b37f6098d53a53ffdf69db5c5c"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4d/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 11589,
+      "sha256": "55b8a264f02ded3e504032025f5b65de8cdd637cc148c05015254457531ce39d",
+      "git_blob": "763e60e9fc56eb92abeccccf2ef5465c881ec5ad"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4d/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 1145,
+      "sha256": "939661b63bcc456dc05416eb1bb4a6ec34faed22fe9c9f0a05a6811d2cc0f275",
+      "git_blob": "09177cc488b8119c2ba5ba121fb12e308f4224d2"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4e/ke03_span_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 44958,
+      "sha256": "428217335ecf14aab984b9749046792b1e3c55f33124d167276531ee409f6ef2",
+      "git_blob": "43134b42a9f6a13ebb5a73eb4df71f786cc9b60d"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4e/text_scope_review.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 58608,
+      "sha256": "3a2cdc5a2866c34bf77105bb4aa5819ce4ff0517e628a5bb5358ea6d2e73292d",
+      "git_blob": "c5ea1a5010c5f112f5b62b09642ce5f155bf613e"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4e/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 12865,
+      "sha256": "28e1935a4bbc361592f33013ffe9053fa480f1d5e4ffff889023c72087c2f609",
+      "git_blob": "f919a2aa31cb01e90fcddc451eb57948bc748ba2"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4e/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 1110,
+      "sha256": "4078f0f80102b740fc95ef4d1f4573780174a581c27806b7e50a7f49271441d5",
+      "git_blob": "0a56740eb475328bf06189b7a91bf29e1f976896"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4f/ke03_span_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 14660,
+      "sha256": "ae506b90192d35457b9e36c9b18a93e04d3ecd38a0933c182b18a47c6475506c",
+      "git_blob": "c1395fcba8347ad68eafe0815fde298f39659603"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4f/text_scope.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 6683,
+      "sha256": "83382aafbfb6d800c2d95684ec50598963c415500fb4ba3c73fa0a5716aeaa58",
+      "git_blob": "ee8f64b36af95bf31dbd0b09570dc0e52be20341"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4f/text_scope_review.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 36725,
+      "sha256": "88b4c7933dc599c0b8dcca9e468c02b027c22ff932abcb463ea97e05a59ae565",
+      "git_blob": "c02958df859f633b391ba89fe941498b1658fdb7"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4f/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 10481,
+      "sha256": "c0ad1aea0da8239381d2d2e9593a7da334e221719a0aa9aee02e2de0c4fba0ab",
+      "git_blob": "593a548f02975ade40b7b217e4149063cfe24110"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4f/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 1173,
+      "sha256": "fe8825130eed95b15ed30290fb825487b763f8b0522ea9beb9c15d087dbe0b56",
+      "git_blob": "4ec801bb0f24896246a978462e3a95b33a58107e"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/witness_readings_w1.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 6267,
+      "sha256": "0afd31ab232a832a8876b9515b3a648e8646ab1245e1137dac2a6bf897eda951",
+      "git_blob": "f9b9e897efe4ab25992b3c17cc5c642f8f8189f6"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round5a/usage_context_review.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 54394,
+      "sha256": "75d30b42517917f3a9d8a06ee97ab8a3c4572ffbba391979782888cc4b568a27",
+      "git_blob": "b2746c972fa5a6d9ef0b5a583cd039db3d63d109"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round5a/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 4452,
+      "sha256": "4bae17ca1d005c0b18bd6fc9caf30f40e4ef8485457f6dda28d474aa7947aece",
+      "git_blob": "995363ad076575e5aa36b8b30c19a315fd49427b"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round5b/usage_context_review.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 54946,
+      "sha256": "dcd34ed617a1cdd784eda9387639584ce9fd6fcb591cf398279dcaec030e2e42",
+      "git_blob": "204cd9ce8fd9939cb1cbe0ff47c626172972eb98"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round5b/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 4942,
+      "sha256": "81fc66afc15892268d08527d7e71d952f6d00b53ed3eea3e05378846d73869fa",
+      "git_blob": "542868bf2f765101d156ed29bfc8a442f375b398"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round5c/usage_context_review.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 44861,
+      "sha256": "ff35d0bea988a824e0a83d54983ca0c0af6f1dd63792c72a790021a65049bf10",
+      "git_blob": "d603aaa442e5455fe8a9d64be04ecfa7d2d7b466"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round5c/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 4452,
+      "sha256": "2e3675419eadadd59b8200e7612181be724ad245c69db55f7dec60c6a8147923",
+      "git_blob": "3ba99830b23d059deaed55bfc4e9b98d914fe485"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/schema/formula_concept.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 2319,
+      "sha256": "3771e03579d065ad356dedd17a2b50a405ed8ef1c1fc641bc19262d9e3ada5cc",
+      "git_blob": "50e0c70944de1e149de76543c34a2afb35346d7f"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/schema/formula_relation.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 1772,
+      "sha256": "cd999aea3da3ba048787e5b18f4e5920ef9492a23fd360c0f3015e7c952ed354",
+      "git_blob": "0374c7c1636c2ebe2c2a71d1da19d0359465088a"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/schema/formula_usage.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 3932,
+      "sha256": "f19d16b8b1ab55e6f395a8f2f4cfb1757767e444b125435fd97305f892140318",
+      "git_blob": "b9c7bd7933dee5da59c7d3964e74ba274c25abfb"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/schema/formula_version.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 5336,
+      "sha256": "1a36c805d38c62b5a68ada9640fdcf7f4abe1c2fd0dd9a9ce9a0b7d9ba2a6459",
+      "git_blob": "4aa807c5e77b572ddfe9629d5bda539ff4f173b5"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/state.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 15741,
+      "sha256": "edaec9bd09a7a581e7b2c18518ac9c5b6d341e407a017350cf3433715f93b055",
+      "git_blob": "86670964642bb5aca4c5f4a8283919982c399d15"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/tests.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 918,
+      "sha256": "7c23bac49a1e362133a4457714d4c9ff0886acef77a4acc6887ccd642b3f0279",
+      "git_blob": "877cc6f9c159625ea1a550627e86e7f8fbfcd1a5"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/HANDOFF.md",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 1860,
+      "sha256": "3af7db4f157c0a7172ad1fbed8cbba86b2431eff58a0b0a467e3d78103417519",
+      "git_blob": "4eaf8457daab66fdae29faf9c0a7a4583074d964"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/group.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 1144,
+      "sha256": "70a3054746babe6fc559023681d3f7a1ef1f1bc6491ccff9b31e057d3ede1730",
+      "git_blob": "1b548b68cc4dc525cfa9d90deae449b2235cc0d4"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/group_index.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 299201,
+      "sha256": "ed5956c5d1bb2ba147f9781366b5c87bd4149fa13e8d6852be7ff292d85c4696",
+      "git_blob": "3a3938c49d93921b6a7b95198338eb6239c175d1"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/loader.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 6952,
+      "sha256": "bae73d45fa3f4cf37e16d3c65f0ec0c3d907adbe62cb5bb492878cbc4f406233",
+      "git_blob": "97f5c384676f91e3e2aab2e354195793167f6df4"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/python_acceptance.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 1290,
+      "sha256": "2de73127dd95fc7bc0fd126f21a1a3fb45c31e9910afec4ecbc0f952e9ff81f6",
+      "git_blob": "0a049edfcb8d77dc2d0d4ba08cba2b5c611f7029"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 1447,
+      "sha256": "fedffd9e451a36cce79e15a5a24f6c4649da02b8630d8ddc217a959b54b07aa9",
+      "git_blob": "805ad3d8f17022d5bf86a639b04c94e51146c7f9"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/version.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 3840,
+      "sha256": "226fc8e79b89047f5e7e213dde6d8141270939523550dbb603988f452f909385",
+      "git_blob": "31a47f09d2beb0d1c640c34e993ddee5a7077fb5"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/BYCY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 20838,
+      "sha256": "5d79d5f806329ecd9bc79e8ddeb0e681e323beaa2785ccab44d8abedcb7c3a1f",
+      "git_blob": "742eb13571443c001b9bae441b37f15d41e42fdf"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/KCLY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 29107,
+      "sha256": "331079025bab084b9506deac4f2db7368c54fe25bd55c99e8763c78fc28a7d05",
+      "git_blob": "8754389de17b3aed629686d481ee2bd65c4d002a"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/LYJY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 142465,
+      "sha256": "ef1c202f64ac4fff2e78bde6dff6e19947221a212144b76afc1ec5bc92e03483",
+      "git_blob": "e32f82a23b61d61d586992a70cc4d6f4642091c9"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/LZWKFH.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 106795,
+      "sha256": "3643871c922c7a1fdbd547cf9faed518e7f275cd53c176eb992e58af0e8cad00",
+      "git_blob": "c8cc52db12542ea560b1729222d33f2208216781"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/NKCZ.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 66606,
+      "sha256": "0346c4f42406738c0f4036ad549437b35d719a32dd1a538e0f3ffd5bcd8db7e0",
+      "git_blob": "af95f5f9c9d07c9c48c8e486d10bf2785432ddc2"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/NKZY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 45588,
+      "sha256": "9ae34aef3f14899a49253b0d332ce8e863f25ac736f68fd6aad07724e8668c55",
+      "git_blob": "588a5f01888938f5a996bb8d83545c93cb663afd"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/WKSY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 164597,
+      "sha256": "8e72e12e330637ac4e51c56381933dd4ddaff1eee06f08e01dd938367e4428b0",
+      "git_blob": "0226c9608588e23c141c974fe07c488a1d92fafa"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/ZTLY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 16707,
+      "sha256": "6bc41f485c33639358b237f28ba77837d14f03c7f10b38a77bb6a7ee112be3dc",
+      "git_blob": "7f0381e3a5034d0e6208c43dc40edd94a16c4d7f"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 5001,
+      "sha256": "9fc170cc8269dfaec82ef5e7ddc61f8a1f9bc5c9545693231b8b94731a971979",
+      "git_blob": "e544b7e1f772264e46404c33f7b73c5a8cf5df6c"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "bytes": 354,
+      "sha256": "c7fa8b7d755ecd5634bd2935e89a7f79c5873bd221a3f77612e8fe975c3119fe",
+      "git_blob": "d248ec041b22bb5ae204c1fa31e0352f7c153ad0"
+    }
+  ],
+  "archive_files": [
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/NCL-06248-0009-p0094.png",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 3440195,
+      "sha256": "2eafa71b306fc6dc820bf9f4f113404962d96e39877b6ac4860478eefad4c876",
+      "git_blob": "d6f17297fc0139798707f09850e36fe953a28e1a"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/NCL-06248-0009-p0107.png",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 3527754,
+      "sha256": "a187414f645fdd030c616c014a61c93aab9cfcee3aa1e340fa5c86d61a391e58",
+      "git_blob": "e9cc555ed720639bc4eba7b2443a39835fe06d6b"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/NCL-06248-0014-p0030.png",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 4203036,
+      "sha256": "44bc8639386f23bddad3559cc9b37dfc23813e9ff3259f63edcc0d440cf45a87",
+      "git_blob": "fde47c9e8a9ac5d0bf04f02886d75923d7c04fa7"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/NCL-06248-0008-p0052.png",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 3882525,
+      "sha256": "9aa00fdf33918544c958f57d533aa309c59e961ee256aad5cfbe458b253a4ff0",
+      "git_blob": "b703c08df14c9c1752f9efda22de6b4b2661c811"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/acquisition.json",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 2889,
+      "sha256": "556af09a404b650bbb4cede5a72995d365baa3fde596180536c87fd8b0488dbb",
+      "git_blob": "91f02c340c11433958a8e02abce21e47aaab1454"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/archive_manifest.json",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 687,
+      "sha256": "c8c793eb8e469cb8fe39f0d92139f9fb986dfc95c3ef78733cfdc637f1bad27c",
+      "git_blob": "db21446dcf65acc7f2be7d543fc3bc0712628be7"
+    }
+  ],
+  "handoff_files": [
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/HANDOFF.md",
+      "ref": "71296d4964090ffd84bf4a41fa4559c4034bca47",
+      "bytes": 8516,
+      "sha256": "1788126087e0ff9823844cde08247e142a8054b8c717b902d985217cfeb3eb3b",
+      "git_blob": "246e15de566a07409d8b7804e1b891a032e3b50b"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/task_status.json",
+      "ref": "71296d4964090ffd84bf4a41fa4559c4034bca47",
+      "bytes": 6577,
+      "sha256": "c999e7a9c7701aee9aa76f71dda5476b467678432f6ceeb4cffd109982449309",
+      "git_blob": "a4b7dc54b369cf2cd5c36a5a3b9b501a0f190746"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/assets.json",
+      "ref": "71296d4964090ffd84bf4a41fa4559c4034bca47",
+      "bytes": 49250,
+      "sha256": "dbc85f600cbb9a945471a590a42e4a88c55cc7963df4e264f6b297f464289e97",
+      "git_blob": "1e6354c31ef6a19a15c4707249922adc03194971"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/migration.json",
+      "ref": "71296d4964090ffd84bf4a41fa4559c4034bca47",
+      "bytes": 5840,
+      "sha256": "45d72a962d4630dff29d960c64082beef17f4da0ec7a574ac3d708f04ddb611d",
+      "git_blob": "2475099c4dd9b765dcbd303af0c4f9e782147c1d"
+    }
+  ],
+  "fixed_corpus": {
+    "path": "outputs/薛己核心医案_结构化样本.md",
+    "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "bytes": 9625810,
+    "sha256": "65b0b26472c54ae394bfd99f92a2d36b750a7cd5704c6adaadd829983b1ffe27",
+    "git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26"
+  },
+  "scope": "actual checkout byte readback, JSON/JSONL parse, four archive PNG exact hashes, prior validators executed; no expert or local desktop audit"
+}
