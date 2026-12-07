@@ -1,0 +1,102 @@
+{
+  "version": "2.0",
+  "date": "2026-12-07",
+  "specialty": "KE-01",
+  "historical_upstream": "caic99/xue-ji-corpus",
+  "control_repo": "rilakkuromi/xue-ji-corpus",
+  "baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "original_head": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+  "original_branch": "research/ke01-symptom-semantics",
+  "handoff_branch": "research/ke01-handoff-v2",
+  "records": [
+    {
+      "id": "M01",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "action": "preserved all 75 commits from existing fork branch by creating new handoff branch at exact existing head; no cherry-pick/copy/rebase",
+      "source": {
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "branch": "research/ke01-symptom-semantics",
+        "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790"
+      },
+      "destination": {
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "branch": "research/ke01-handoff-v2",
+        "initial_ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790"
+      },
+      "file_count": 35,
+      "comparison": "https://github.com/rilakkuromi/xue-ji-corpus/compare/0b6208d000c0ef2823456a970f60b14782183dfa...cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "verification": "base→head ahead 75 behind 0, 35 added files all KE01; exact set reconciled to manifest; 35 raw files SHA256 computed"
+    },
+    {
+      "id": "M02",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "action": "keep separate fork-only validation branch unchanged, index its fixed workflow and CI; no workflow copied to research branch",
+      "source": {
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "branch": "research/ke01-validation-v03",
+        "ref": "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      },
+      "destination": {
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "branch": "research/ke01-validation-v03"
+      },
+      "verification": "workflow bytes SHA256; run 47732836898 completed success; job 146345931144 all steps success"
+    },
+    {
+      "id": "M03",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "action": "preserve historic cross-repository PR, no close/merge/retarget",
+      "url": "https://github.com/caic99/xue-ji-corpus/pull/7",
+      "head_repo": "rilakkuromi/xue-ji-corpus",
+      "head_sha": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "base_repo": "caic99/xue-ji-corpus",
+      "base_sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "pr_state": "open",
+      "draft": true,
+      "merged": false,
+      "mergeable_at_observation": true,
+      "commits": 75,
+      "changed_files": 35,
+      "submitted_reviews_found": 0
+    },
+    {
+      "id": "M04",
+      "status": "阻塞",
+      "action": "defer new control main PR until common baseline verified",
+      "control_main_at_observation": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+      "head_ahead": 181,
+      "head_behind": 0,
+      "shared_baseline_commits": 106,
+      "comparison_returned_files": 300,
+      "non_specialty_files_in_returned_page": 265,
+      "notes": "compare file response capped at 300; not full list. Do not merge branch wholesale. total control reconciles common base first."
+    },
+    {
+      "id": "M05",
+      "status": "无法核实",
+      "action": "look for upstream-only KE01 assets",
+      "observed": "upstream main identical to pinned base; search_branches ke01 no matches; fetch upstream branch no commit; search commits KE-01 no matches; search PR KE01 returns historic cross-fork #7; no confirmed upstream-only asset",
+      "limit": "not proof no hidden/unindexed historical branches or local artifacts exist; no upstream changes"
+    },
+    {
+      "id": "M06",
+      "status": "无法核实",
+      "action": "local/temporary/historical-only recovery",
+      "observed": "current sandbox /mnt/data empty; Git DNS failure; old workspaces/user machine not accessible; prior conversation summaries and repository checkpoints recovered; no concrete additional local-only KE01 asset identified",
+      "recovery": "inspect all old clones, refs, reflogs, status and Downloads; exact byte comparison and permission review"
+    },
+    {
+      "id": "M07",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "action": "archive metadata, task/asset/migration ledgers and independent handoff; no raw image copy",
+      "manifest": {
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "branch": "research/ke01-handoff-v2",
+        "ref": "4c0a4fbfea77f2ccf42c9080fbf9242802d221c8",
+        "path": "knowledge_engineering/ke01_symptom_semantics/asset_manifest_v2.json"
+      },
+      "verification": "36 raw remote assets retrieved and hashed, 21 JSON/JSONL syntax parsed, 35 specialty path set reconciled; final commit readback required"
+    }
+  ],
+  "policy": "No main mutation, force push, whole-repo mirror, history deletion, historical PR closure or default/clinical admission. Existing direct assets already in control repository; no duplicate migration. Dependencies remain pinned and rights indexed."
+}
