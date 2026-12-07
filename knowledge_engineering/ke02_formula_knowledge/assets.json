@@ -1326,7 +1326,10 @@
     "successful_run": 47810036537,
     "job": 146597756695,
     "clean_checkout_workflow_ref": "0509d32c713cc95d70d0e32208c0646c207a092c",
-    "clean_checkout_status": "not_yet_verified",
-    "note": "all known acquired source PDFs and original temporary ZIP now stored in Git; not an exhaustive audit of inaccessible device worktrees"
+    "clean_checkout_status": "success",
+    "note": "all known acquired source PDFs and original temporary ZIP now stored in Git; not an exhaustive audit of inaccessible device worktrees",
+    "clean_checkout_run": 47810266777,
+    "clean_checkout_job": 146598543691,
+    "clean_checkout_scope": "fresh Git checkout only; four full assets and five ZIP members recomputed from bytes; no original site or temporary artifact needed"
   }
 }
