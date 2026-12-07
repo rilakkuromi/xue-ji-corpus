@@ -32,17 +32,22 @@ jobs:
               with p.open("rb") as f:
                   return hashlib.file_digest(f,"sha256").hexdigest()
           def download(url, path, github=False):
+              if github:
+                  subprocess.run(["curl","--fail","--location","--retry","3","--retry-delay","3","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],"--header","Accept: application/vnd.github+json","--output",str(path),url],check=True)
+                  return
               headers={"User-Agent":"KE02 historical research asset preservation (GitHub repository rilakkuromi/xue-ji-corpus)"}
               if github: headers.update({"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
-              for attempt in range(3):
+              for attempt in range(5):
                   try:
                       with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=120) as src, path.open("wb") as dst:
                           shutil.copyfileobj(src,dst)
                       return
                   except Exception:
-                      if attempt==2: raise
-                      time.sleep(2**attempt)
+                      if attempt==4: raise
+                      time.sleep(30*(attempt+1))
           manifest={"schema_version":1,"scope":"previously acquired historical bytes only; no new research","assets":[]}
+          prior_manifest=root/"preservation_manifest.json"
+          prior={x["id"]:x for x in json.loads(prior_manifest.read_text())["assets"]} if prior_manifest.exists() else {}
           with tempfile.TemporaryDirectory() as td:
               tmp=pathlib.Path(td)
               entry={"id":"artifact-15831455118","expected_sha256":expected_zip}
@@ -63,6 +68,11 @@ jobs:
                   entry.update(status="failed",error=type(e).__name__+": "+str(e))
               manifest["assets"].append(entry)
               for identifier,url,expected in sources:
+                  old=prior.get(identifier,{})
+                  if old.get("status")=="verified" and old.get("sha256")==expected:
+                      assert all(digest(pathlib.Path(part["path"]))==part["sha256"] for part in old["parts"])
+                      manifest["assets"].append(old)
+                      continue
                   entry={"id":identifier,"source":url,"expected_sha256":expected,"rights":"public domain as recorded in prior acquisition"}
                   try:
                       p=tmp/(identifier+".pdf")
@@ -94,7 +104,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved
-          git commit -m "archive(ke02): preserve verified acquired bytes and recovery manifest"
+          git diff --cached --quiet || git commit -m "archive(ke02): preserve verified acquired bytes and recovery manifest"
           git push origin HEAD:research/ke02-v2-asset-preservation
           python3 - <<'PY'
           import json
