@@ -1,0 +1,77 @@
+{
+  "method": "raw base64 readback; SHA256; compare recorded Git blob when present",
+  "results": [
+    {
+      "path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P021-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1275,
+      "sha256": "9b3f4f8d6391a453a542fd1efff112f250d80bd77fafce2892ddeb763501e26b",
+      "git_blob_sha": "7811e2f578ff6c0be2bb46c49c0cd00cbc91e747",
+      "expected_blob": "7811e2f578ff6c0be2bb46c49c0cd00cbc91e747",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V1-P082-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1062,
+      "sha256": "5c0a93c2d539d4a7a00c4aff347164488b71451aef95bcb52688f5cdcb98a72e",
+      "git_blob_sha": "b20b8ebc35c731d021766b5a649387b887feb818",
+      "expected_blob": "b20b8ebc35c731d021766b5a649387b887feb818",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1730,
+      "sha256": "07170e9c3f57b32bdf8b151ed164d4e5b762180e0cfef1839577832caeff7880",
+      "git_blob_sha": "238f898d08f2e9f9e0294d08e48eb8f0c28b5b8f",
+      "expected_blob": "238f898d08f2e9f9e0294d08e48eb8f0c28b5b8f",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0234.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1432,
+      "sha256": "82752a23ecd55c4280647f5265f647658a5fb7425c558f9ef44dd235b25fcf7c",
+      "git_blob_sha": "0db245ed71129e35184e7199e95383de053b4299",
+      "expected_blob": "0db245ed71129e35184e7199e95383de053b4299",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0119.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1757,
+      "sha256": "cff53417cad8dc3e1cc898fa30ea58d93881e2bac9e2c917ed6171f3aa4683d8",
+      "git_blob_sha": "ec2834026b3345991957d5cb87e0cc6a9bf23686",
+      "expected_blob": "ec2834026b3345991957d5cb87e0cc6a9bf23686",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0546.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 2246,
+      "sha256": "20cb8afae03cd7096580a29bc4060a3a0de7dce6a59a714571617ce599f6eff9",
+      "git_blob_sha": "5b4c946b8a2d6683df7e3f9e11d641f1617cb124",
+      "expected_blob": "5b4c946b8a2d6683df7e3f9e11d641f1617cb124",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0185.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 3544,
+      "sha256": "ffba91dd1c41037c6a86144a64dc63bc064e44c65ac8eb46d85aa748fcbd270d",
+      "git_blob_sha": "fd82644a710003cf9d688d654d36ae48e8c0d47f",
+      "expected_blob": "fd82644a710003cf9d688d654d36ae48e8c0d47f",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0052.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1922,
+      "sha256": "cc53132f81bcd9d3d2fe8f5c7d9063a61123dc43fb312cfde9102f04cab863f9",
+      "git_blob_sha": "14fda22b5a927ded5b6897bd10842e7dff528315",
+      "expected_blob": "14fda22b5a927ded5b6897bd10842e7dff528315",
+      "match": true
+    }
+  ]
+}
