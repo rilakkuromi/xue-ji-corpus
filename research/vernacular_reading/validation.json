@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "date": "2026-12-07",
+  "anchor": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "checks": [
+    {
+      "name": "Remote branch exact fast-forward",
+      "method": "GitHub update_ref expected_sha, reread",
+      "status": "passed",
+      "old": "7bf2d34fcafc6655a095ae1439af2fb98f9d546c",
+      "new": "0b6208d000c0ef2823456a970f60b14782183dfa"
+    },
+    {
+      "name": "160 JSONL records",
+      "method": "actual GitHub fetch_file parse; fixed manifest and tree compare",
+      "status": "passed",
+      "batches": 15,
+      "records": 160,
+      "unique": 160,
+      "missing": 0,
+      "extra": 0,
+      "source_blob_mismatches": 0,
+      "direct_evidence_missing": 0
+    },
+    {
+      "name": "19 text asset hashes",
+      "method": "actual UTF-8 readback, SHA-256 implementation self-tested on abc",
+      "status": "passed",
+      "files": 19,
+      "bytes": 315065
+    },
+    {
+      "name": "Review status and gates",
+      "status": "passed",
+      "expert_pending": 160,
+      "clinical_use_eligible": 0,
+      "excluded": 3,
+      "reviewed_unchanged": 141,
+      "reviewed_revised": 12,
+      "new_translation": 7
+    },
+    {
+      "name": "Historical CI 155",
+      "status": "passed",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46850126029/job/143352379156"
+    },
+    {
+      "name": "Historical CI 160",
+      "status": "passed",
+      "url": "https://github.com/caic99/xue-ji-corpus/actions/runs/46865525303/job/143405758129"
+    },
+    {
+      "name": "Local full repo Python validator",
+      "status": "not_executed",
+      "reason": "No local clone; DNS resolution failed."
+    },
+    {
+      "name": "Raw image SHA-256 independently verified",
+      "status": "not_executed",
+      "reason": "Shared source archive dependency; no raw file transfer in this specialty"
+    },
+    {
+      "name": "Expert review",
+      "status": "not_executed",
+      "reason": "No verified expert feedback"
+    }
+  ]
+}

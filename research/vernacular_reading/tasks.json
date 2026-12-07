@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-07",
+  "specialty": "XJ-VR",
+  "status_vocabulary": {
+    "merged_main": "已合并至主控main",
+    "saved_research_branch_pending_review": "已保存至主控研究分支待审核",
+    "historical_upstream_only": "历史上游独有",
+    "completed_not_pushed": "已完成尚未push",
+    "completed_not_persisted": "已完成尚未持久化",
+    "downloaded_not_archived": "已下载未归档",
+    "in_progress": "正在推进",
+    "blocked": "阻塞",
+    "not_started": "待开展",
+    "unverified": "无法核实"
+  },
+  "tasks": [
+    {
+      "id": "VR-01",
+      "status": "saved_research_branch_pending_review",
+      "scope": "固定160案白话",
+      "count": 160,
+      "target": 160,
+      "anchor": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "verification": "15批/160案/无重漏/源blob匹配；全为模型待审"
+    },
+    {
+      "id": "VR-02",
+      "status": "saved_research_branch_pending_review",
+      "scope": "153案复审",
+      "count": 153,
+      "revised": 12,
+      "unchanged": 141
+    },
+    {
+      "id": "VR-03",
+      "status": "saved_research_branch_pending_review",
+      "scope": "最后七案补译",
+      "count": 7,
+      "target": 7
+    },
+    {
+      "id": "VR-04",
+      "status": "not_started",
+      "scope": "专家正式审定",
+      "verified_approved": 0,
+      "target": 160,
+      "dependency": "专家授权反馈、XJ-ER交付和逐案待核"
+    },
+    {
+      "id": "VR-05",
+      "status": "blocked",
+      "scope": "主控main纳入及新PR",
+      "dependency": "总控确认共享基线、冲突及PR策略",
+      "note": "不主动合并或开PR"
+    },
+    {
+      "id": "VR-06",
+      "status": "blocked",
+      "scope": "完整本地Git校验",
+      "dependency": "可访问包含固定SHA的仓库",
+      "note": "DNS失败；连接器结构校验已实际执行"
+    },
+    {
+      "id": "VR-07",
+      "status": "unverified",
+      "scope": "原始古籍二进制及馆方授权",
+      "dependency": "书影归档专项/受控存储",
+      "note": "固定索引已登记，不重复下载"
+    },
+    {
+      "id": "VR-08",
+      "status": "unverified",
+      "scope": "个人电脑、旧临时目录、未push、历史对话残件",
+      "dependency": "人工提供或原环境审计"
+    },
+    {
+      "id": "VR-09",
+      "status": "not_started",
+      "scope": "确认并处理历史README链接错误及专家待核",
+      "dependency": "总控/专家确认；保留历史原样"
+    },
+    {
+      "id": "VR-10",
+      "status": "unverified",
+      "scope": "专家真实反馈",
+      "dependency": "XJ-ER受控反馈渠道",
+      "related_commit": "a52b94bbc1aa9678e1a96e735a6efb3423faa017"
+    }
+  ]
+}

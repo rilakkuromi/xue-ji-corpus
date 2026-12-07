@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-07",
+  "specialty": "XJ-VR",
+  "historical_repo": "caic99/xue-ji-corpus",
+  "control_repo": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/vernacular-pilot-24",
+  "historical_pr": {
+    "url": "https://github.com/caic99/xue-ji-corpus/pull/5",
+    "state": "merged",
+    "merged_at": "2026-12-02T10:52:14Z",
+    "head": "7bf2d34fcafc6655a095ae1439af2fb98f9d546c",
+    "integrated_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "untouched": true
+  },
+  "main_snapshots": {
+    "historical": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "control": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+    "control_has_vernacular": false
+  },
+  "migration": [
+    {
+      "from": "7bf2d34fcafc6655a095ae1439af2fb98f9d546c",
+      "to": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "method": "non-force fast-forward existing research branch, expected-head lease",
+      "status": "saved_research_branch_pending_review",
+      "preserved_history": true,
+      "already_present_unchanged_files": 14,
+      "changed_or_new_files": 5,
+      "note": "Original 17 files: 14 byte-identical, 3 changed; 2 new files; 19 total. No duplicate copies.",
+      "main_untouched": true
+    }
+  ],
+  "related": [
+    {
+      "specialty": "XJ-ER",
+      "branch": "research/expert-review-handoff",
+      "commit": "a52b94bbc1aa9678e1a96e735a6efb3423faa017",
+      "status": "saved_research_branch_pending_review",
+      "note": "Separate owner; do not duplicate HTML or alter submitted artifact."
+    },
+    {
+      "specialty": "read-only retrieval smoke test",
+      "branch": "research/case-retrieval-v1",
+      "existing_head": "ca619fd4bb24c5819c159ee4ae9d2f2bbaa9a5f1",
+      "baseline": "0fa5255b6dd00c8305a449b56b598fdf5495f98c",
+      "local_zip": "/mnt/data/xueji_retrieval_v1.zip",
+      "zip_sha256": "6d47febd9e0ab2985017bb6e96944501ba8ea722ad208872b8ecf37d649d4f92",
+      "zip_bytes": 15290,
+      "status": "completed_not_persisted",
+      "note": "Verified local ZIP and scripts, independent migration must preserve original bytes; update this entry or cross-reference receipt once uploaded."
+    }
+  ],
+  "unverified": [
+    {
+      "scope": "desktop and other workspaces",
+      "status": "unverified",
+      "reason": "No filesystem access"
+    },
+    {
+      "scope": "unpublished expert feedback/raw original image bytes",
+      "status": "unverified",
+      "reason": "Separate source owner and access rights"
+    }
+  ]
+}
