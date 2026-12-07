@@ -1,0 +1,104 @@
+name: KE02 preserve acquired source bytes
+on:
+  push:
+    branches: [research/ke02-v2-asset-preservation]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore and verify historical assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, shutil, subprocess, tempfile, time, urllib.request, zipfile
+          root=pathlib.Path("knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved")
+          root.mkdir(parents=True,exist_ok=True)
+          previous=root.parent/"w1"
+          expected_zip="948266fbe68c2ead401c567a415f670f2d5d8ed431610244ed8ba71a9a654246"
+          sources=[
+              ("NCL-06248-0009","https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf","658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d"),
+              ("NCL-06248-0014","https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf","6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b"),
+              ("NCL-06248-0008","https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf","31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c")
+          ]
+          def digest(p):
+              with p.open("rb") as f:
+                  return hashlib.file_digest(f,"sha256").hexdigest()
+          def download(url, path, github=False):
+              headers={"User-Agent":"KE02 historical research asset preservation (GitHub repository rilakkuromi/xue-ji-corpus)"}
+              if github: headers.update({"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for attempt in range(3):
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=120) as src, path.open("wb") as dst:
+                          shutil.copyfileobj(src,dst)
+                      return
+                  except Exception:
+                      if attempt==2: raise
+                      time.sleep(2**attempt)
+          manifest={"schema_version":1,"scope":"previously acquired historical bytes only; no new research","assets":[]}
+          with tempfile.TemporaryDirectory() as td:
+              tmp=pathlib.Path(td)
+              entry={"id":"artifact-15831455118","expected_sha256":expected_zip}
+              try:
+                  p=tmp/"original.zip"
+                  download("https://api.github.com/repos/"+os.environ["REPOSITORY"]+"/actions/artifacts/15831455118/zip",p,True)
+                  assert digest(p)==expected_zip and p.stat().st_size==14851744, "original ZIP digest or size mismatch"
+                  with zipfile.ZipFile(p) as z:
+                      names=sorted(i.filename for i in z.infolist() if not i.is_dir())
+                      assert names==sorted(["NCL-06248-0008-p0052.png","NCL-06248-0009-p0094.png","NCL-06248-0009-p0107.png","NCL-06248-0014-p0030.png","acquisition.json"])
+                      for name in names:
+                          assert hashlib.sha256(z.read(name)).hexdigest()==digest(previous/name),name
+                  dst=root/"ke02-b04w-original.zip"
+                  shutil.copyfile(p,dst)
+                  assert digest(dst)==expected_zip
+                  entry.update(status="verified",path=str(dst),bytes=dst.stat().st_size,sha256=digest(dst),members=names)
+              except Exception as e:
+                  entry.update(status="failed",error=type(e).__name__+": "+str(e))
+              manifest["assets"].append(entry)
+              for identifier,url,expected in sources:
+                  entry={"id":identifier,"source":url,"expected_sha256":expected,"rights":"public domain as recorded in prior acquisition"}
+                  try:
+                      p=tmp/(identifier+".pdf")
+                      download(url,p)
+                      actual=digest(p)
+                      assert actual==expected,"historical SHA-256 mismatch: "+actual
+                      assert p.open("rb").read(5)==b"%PDF-","not PDF"
+                      parts=[]
+                      with p.open("rb") as stream:
+                          n=0
+                          while data:=stream.read(40*1024*1024):
+                              part=root/(identifier+".pdf.part"+str(n).zfill(3))
+                              part.write_bytes(data)
+                              parts.append({"path":str(part),"bytes":len(data),"sha256":digest(part)})
+                              n+=1
+                      combined=hashlib.sha256()
+                      for part in parts:
+                          with pathlib.Path(part["path"]).open("rb") as f:
+                              for block in iter(lambda:f.read(1024*1024),b""):
+                                  combined.update(block)
+                      assert combined.hexdigest()==expected
+                      entry.update(status="verified",bytes=p.stat().st_size,sha256=actual,parts=parts,restore="concatenate parts in listed order; verify full SHA-256")
+                  except Exception as e:
+                      entry.update(status="failed",error=type(e).__name__+": "+str(e))
+                  manifest["assets"].append(entry)
+          (root/"preservation_manifest.json").write_text(json.dumps(manifest,indent=2,ensure_ascii=False)+"\n")
+          print(json.dumps(manifest,indent=2,ensure_ascii=False))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved
+          git commit -m "archive(ke02): preserve verified acquired bytes and recovery manifest"
+          git push origin HEAD:research/ke02-v2-asset-preservation
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          m=json.loads(Path("knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/preservation_manifest.json").read_text())
+          assert all(x["status"]=="verified" for x in m["assets"]), "One or more assets could not be recovered; inspect committed manifest"
+          PY
