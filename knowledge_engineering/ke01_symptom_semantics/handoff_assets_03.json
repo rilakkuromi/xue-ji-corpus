@@ -1,0 +1,172 @@
+{
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "source_branch": "research/ke01-symptom-semantics",
+  "source_ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+  "hash_method": "SHA-256 of connector base64 decoded bytes; abc self-test passed",
+  "files": [
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/raw_evidence_v0_2.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "b5a2e3f02452efeed63bc415907e3906c5b302b1",
+      "bytes": 106183,
+      "sha256": "2992e575c6265ba21e9ad1eae3e322a03d6fc6d924f768db3166d747c1a8b6de",
+      "json_valid": true,
+      "structure": [
+        "baseline",
+        "corpus_blob",
+        "summary",
+        "span_corrections",
+        "evidence"
+      ]
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/registered_witness_check_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "5d54c9a760aa85a82efa20ac89655aeeda829501",
+      "bytes": 40019,
+      "sha256": "d8299769e8766f25ee20d136937a0ea3e086ecdc47c314a75c0780655a53baec",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "baseline",
+        "method",
+        "summary",
+        "rows"
+      ]
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/schema.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "29de83714c9b6042d7b093bb23f8b620172b7820",
+      "bytes": 5201,
+      "sha256": "aa1fabca1b032b8b42a088a347a41fde4daed534010dd1df7fbd03a6122cd601",
+      "json_valid": true,
+      "structure": [
+        "$schema",
+        "title",
+        "type",
+        "required",
+        "properties"
+      ]
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/schema_v0_3.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "5be4d7e4912ce0deef7bbcad1d5c87ab69e7d2c2",
+      "bytes": 5663,
+      "sha256": "1fa20a7f05f589344249447b97131a967b4078b07104a62d2c08879ddb74f6df",
+      "json_valid": true,
+      "structure": [
+        "$schema",
+        "title",
+        "type",
+        "required",
+        "properties",
+        "$defs"
+      ]
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/state.json",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "6f750abd7b9fb091c29089447ff4688abcbd87bc",
+      "bytes": 17927,
+      "sha256": "be083a934ae945f264ef1bde42b2e06054e21a0d529e7338de412504d20bf41f",
+      "json_valid": true,
+      "structure": [
+        "version",
+        "round",
+        "baseline",
+        "data_commit",
+        "branch",
+        "books_read",
+        "cases_read",
+        "sample_total",
+        "corpus_cases",
+        "development_cases",
+        "holdout_cases",
+        "mappings",
+        "negative_rules",
+        "smoke_tests",
+        "expert_accepted",
+        "default_admitted",
+        "raw_term_spans_verified",
+        "full_inventory_complete",
+        "validation",
+        "next",
+        "pr_status",
+        "pr_url",
+        "concept_ids",
+        "full_case_inventory_complete",
+        "source_records_parsed",
+        "cases_parsed",
+        "legacy_symptom_quotes_nonempty",
+        "legacy_symptom_quotes_missing",
+        "legacy_symptom_quotes_empty",
+        "raw_witness_literals_checked_first_batch",
+        "raw_witness_literals_matched",
+        "case_span_corrections",
+        "context_smoke_tests",
+        "context_smoke_passed",
+        "simplified_term_spans_verified",
+        "mapping_contributing_case_documents",
+        "missing_field_cases_scanned",
+        "missing_field_hit_cases",
+        "missing_field_no_hit_cases",
+        "missing_field_literal_mentions",
+        "missing_field_unique_matched_terms",
+        "raw_witness_literals_checked",
+        "raw_witness_variants",
+        "unified_schema",
+        "authoritative_data",
+        "research_auto_admitted",
+        "clinical_admitted",
+        "continuation",
+        "continuation02",
+        "continuation03",
+        "continuation04",
+        "continuation05",
+        "continuation06",
+        "continuation07",
+        "continuation08",
+        "continuation09"
+      ]
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "4403af19ebb3f096ad379a9dcfa1952cc768e965",
+      "bytes": 4049,
+      "sha256": "68cf0bce0a6808627728e3905685b4c4f7e49877987e2eb98c97c3a814a99414"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate_context_batch02.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "0a86d2761c313a8148ba4a13fee65ee4475da1f3",
+      "bytes": 4360,
+      "sha256": "88aa59a8cc37ed3a23e52fbf5fa4d68d65ed7c013f4d477f5e6e212c784770e6"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate_context_batch03.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "fc05fe39709fdd32a760ddc12860880462af8779",
+      "bytes": 4532,
+      "sha256": "4ade9d8de15e8c1dffd1206ebad5ee681a7179d6303b89153154e2fbde0abcfc"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/validate_context_batch04.py",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "git_blob_sha": "317cd086ab079b923071563b6fe73e93dbffde60",
+      "bytes": 4886,
+      "sha256": "435de7c5b534c4b660443a393591b1c4f900bf3028bb9f60f0ba1610f97cf696"
+    }
+  ]
+}
