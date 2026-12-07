@@ -1,0 +1,24 @@
+name: KE01 repository-only handoff acceptance V2
+on:
+  push:
+    branches: [research/ke01-handoff-acceptance-v2]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  repository-only-restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout fixed specialist handoff in clean runner
+        uses: actions/checkout@v4
+        with:
+          ref: 805dbceef24334ea7fb3da8709d77c1545bf5ea0
+          fetch-depth: 0
+          persist-credentials: true
+      - name: Resolve shared archive and validation refs from control repo
+        run: |
+          git fetch --no-tags origin refs/heads/research/scan-image-archive refs/heads/research/ke01-validation-v03
+          test "$(git rev-parse HEAD)" = "805dbceef24334ea7fb3da8709d77c1545bf5ea0"
+      - name: Restore all existing direct assets and shared evidence
+        run: python3 knowledge_engineering/ke01_symptom_semantics/verify_repository_only_restore.py
