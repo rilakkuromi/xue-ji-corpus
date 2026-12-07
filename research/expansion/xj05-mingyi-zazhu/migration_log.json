@@ -1,0 +1,100 @@
+{
+  "schema": "xj05-migration-v2",
+  "date": "2026-12-07",
+  "authoritative_repo": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/xj05-mingyi-zazhu",
+  "research_head": "bb585973684949e23b06fb0941e1d9d9f7494abb",
+  "original_upstream": "caic99/xue-ji-corpus",
+  "original_base": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "main_compare": {
+    "merge_base": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+    "ahead": 132,
+    "behind": 0,
+    "note": "Shared baseline changes present; no merge authorization"
+  },
+  "branch_search": {
+    "fork": [
+      "research/xj05-mingyi-zazhu",
+      "research/xj05-mingyi-zazhu-validation",
+      "research/xj05-scan-witnesses"
+    ],
+    "upstream": [],
+    "upstream_branch_fetch": "422 no commit found",
+    "query": "xj05"
+  },
+  "pr_search": {
+    "query": "is:pr XJ-05",
+    "fork": [],
+    "upstream": [],
+    "limitation": "keyword search, not exhaustive all PR histories"
+  },
+  "records": [
+    {
+      "ref": "bb585973684949e23b06fb0941e1d9d9f7494abb",
+      "state": "already_on_authoritative_research_branch",
+      "action": "retain full Git history; no duplicate migration"
+    },
+    {
+      "ref": "4194353df87cdc67d60c02d3c69278afb9e250e2",
+      "branch": "research/xj05-mingyi-zazhu-validation",
+      "state": "retained"
+    },
+    {
+      "ref": "7bb6a16930c8861aebf59d52b29a86a95e18b4b6",
+      "branch": "research/xj05-scan-witnesses",
+      "state": "retained; dependency indexed, no binary duplication"
+    },
+    {
+      "ref": "a56864a57a04a2d909269ae33f22586396de0671",
+      "state": "new asset inventory commit"
+    }
+  ],
+  "history_blind_spots": [
+    "historical renamed/deleted refs and arbitrary PR title",
+    "old local git working trees, stashes, unpushed commits",
+    "desktop Downloads and expired temporary runtimes",
+    "unretrieved conversation-only material"
+  ],
+  "ci": [
+    {
+      "sha": "bb585973684949e23b06fb0941e1d9d9f7494abb",
+      "runs": [
+        {
+          "id": 47333759314,
+          "name": "validate-corpus",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "sha": "4194353df87cdc67d60c02d3c69278afb9e250e2",
+      "runs": [
+        {
+          "id": 47309533525,
+          "name": "XJ05 isolated validation",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 47309533514,
+          "name": "validate-corpus",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "sha": "a56864a57a04a2d909269ae33f22586396de0671",
+      "runs": [
+        {
+          "id": 47771671478,
+          "name": "validate-corpus",
+          "status": "queued",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "prohibited_actions_confirmed": "No main changes, forced push, mirror, deletions, PR close, or merge performed"
+}
