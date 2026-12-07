@@ -1,0 +1,294 @@
+{
+  "version": "2.0",
+  "date": "2026-12-07",
+  "specialty": "KE-01",
+  "name": "古今症状语义映射",
+  "control_repo": "rilakkuromi/xue-ji-corpus",
+  "source_branch": "research/ke01-symptom-semantics",
+  "handoff_branch": "research/ke01-handoff-v2",
+  "baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "research_head": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+  "asset_manifest_commit": "4c0a4fbfea77f2ccf42c9080fbf9242802d221c8",
+  "status_enum": [
+    "已合并至主控仓库",
+    "已保存至主控仓库研究分支，待审核",
+    "已完成但仍位于历史上游仓库",
+    "已完成但尚未 Push",
+    "已完成但尚未持久化",
+    "已下载但尚未归档",
+    "正在推进",
+    "阻塞",
+    "待开展",
+    "无法核实"
+  ],
+  "status_policy": "Statuses refer to evidence, not unverified guesses. No confirmed assets in upstream-only, unpushed, unpersisted or downloaded-unarchived categories; local-only status unknown, not zero. No auto-admission.",
+  "metrics": {
+    "cases_inventory": {
+      "done": 1532,
+      "total": 1532,
+      "nonempty": 1284,
+      "missing": 244,
+      "empty": 4
+    },
+    "source_records": 5361,
+    "missing_field_cases": {
+      "done": 104,
+      "total": 244,
+      "remaining": 140
+    },
+    "literal_mentions": {
+      "done": 180,
+      "total": 565,
+      "remaining": 385
+    },
+    "nohit_cases": {
+      "done": 54,
+      "total": 54,
+      "remaining": 0
+    },
+    "selected_new_raw_strings": 225,
+    "normalization": {
+      "done": 42,
+      "total": 225,
+      "remaining": 183,
+      "denominator_dynamic": true
+    },
+    "active_mapping_records": {
+      "done": 109,
+      "initial_target": 300,
+      "concept_ids": 104,
+      "expert_accepted": 0,
+      "default_retrieval": 0,
+      "automatic_research": 0,
+      "clinical_use": 0
+    },
+    "sample_simplified_cases": {
+      "done": 34,
+      "total": 160,
+      "contributing_case_documents": 29
+    },
+    "registered_witness": {
+      "reviewed_mappings": 109,
+      "literal_matches": 98,
+      "variants": 11,
+      "independent_image_adjudicated": 0
+    },
+    "synthetic_parser_fixtures": {
+      "passed": 22,
+      "total": 22,
+      "round": "02; no independent gold or expanded lexicon retest"
+    }
+  },
+  "tasks": [
+    {
+      "id": "KE01-T01",
+      "name": "固定语料全案基础字段盘点",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "files": [
+        "inventory_case_quotes_v0_2.jsonl"
+      ],
+      "acceptance": "1532 case rows + one header; not exhaustive symptom annotation"
+    },
+    {
+      "id": "KE01-T02",
+      "name": "v0.3 统一症状映射与源证据",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "files": [
+        "consolidated_v0_3.json",
+        "schema_v0_3.json",
+        "raw_evidence_v0_2.json"
+      ],
+      "acceptance": "109 unique mappings, 104 concept IDs, raw/simplified spans; zero admissions; model draft"
+    },
+    {
+      "id": "KE01-T03",
+      "name": "244案缺失字段字面扫描",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "files": [
+        "missing_field_literal_candidates_v0_3.jsonl"
+      ],
+      "acceptance": "244 case rows + header, 565 occurrences, 190 hit cases, 54 no-hit"
+    },
+    {
+      "id": "KE01-T04",
+      "name": "54案未命中语境复核",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "files": [
+        "context_review_batch01_v0_3.json",
+        "nohit_review_batch01_v0_3.json",
+        "nohit_review_batch02_v0_3.json",
+        "nohit_review_batch03_v0_3.json"
+      ],
+      "acceptance": "2+15+15+22 cases; selected extraction, no-hit does not mean asymptomatic"
+    },
+    {
+      "id": "KE01-T05",
+      "name": "其余字面命中语境复核",
+      "status": "待开展",
+      "priority": "P1",
+      "progress": "104/244 total reviewed, 180/565 original mentions; 140 cases and 385 mentions remain",
+      "next_case": "XJ-LYJY-C-V1-P113",
+      "files": [
+        "context_review_batch01_v0_3.json",
+        "context_review_batch02_v0_3.json",
+        "context_review_batch03_v0_3.json",
+        "context_review_batch04_v0_3.json"
+      ],
+      "depends_on": [
+        "KE01-T03"
+      ],
+      "acceptance": "non-overlapping exact source spans, assertion/phase/subject/disposition, no new mapping admission"
+    },
+    {
+      "id": "KE01-T06",
+      "name": "归一化剩余表达与统一证据索引",
+      "status": "待开展",
+      "priority": "P1",
+      "progress": "42/225 distinct raw strings, 183 remaining; denominator grows",
+      "files": [
+        "normalization_proposals_batch01_v0_3.json",
+        "normalization_proposals_batch02_v0_3.json"
+      ],
+      "depends_on": [
+        "KE01-T04",
+        "KE01-T05"
+      ],
+      "acceptance": "retain all original IDs and provenance; no automatic equivalence or merge; distinct strings not unique clinical concepts"
+    },
+    {
+      "id": "KE01-T07",
+      "name": "登记书影录文差异",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "files": [
+        "registered_witness_check_v0_3.json",
+        "witness_variant_review_v0_3.json"
+      ],
+      "acceptance": "98 literal matches /11 variant rows; 6 registered transcription files; no independent visual collation"
+    },
+    {
+      "id": "KE01-T08",
+      "name": "11处异文独立书影复核和新增候选简体/书影证据",
+      "status": "阻塞",
+      "priority": "P1",
+      "depends_on": [
+        "XJ scan and corpus agents",
+        "permission-aware image assets",
+        "KE01-T06"
+      ],
+      "acceptance": "original image coordinates and independent readings; preserve historical variant not silently overwrite"
+    },
+    {
+      "id": "KE01-T09",
+      "name": "固定研究数据 Python/Schema/语料 CI",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "ci": {
+        "workflow_branch": "research/ke01-validation-v03",
+        "workflow_commit": "3c0f16aa5af9656b64bb0223aa332aaf4e384940",
+        "data_target": "6a73ed3a77ba1fad818021e65887f97ef3a01bd8",
+        "run": 47732836898,
+        "job": 146345931144,
+        "conclusion": "success",
+        "head_delta": "4 commits; CHECKPOINT.md and state.json only"
+      },
+      "acceptance": "all 20 recorded job steps success; no local full checkout"
+    },
+    {
+      "id": "KE01-T10",
+      "name": "独立语境解析和全库盲测",
+      "status": "待开展",
+      "priority": "P2",
+      "depends_on": [
+        "KE01-T05",
+        "KE01-T06"
+      ],
+      "acceptance": "expert independently labeled holdouts separated by near-duplicates and patient; precision recall false expansion exact source evidence; stratify negation/time/subject/book; synthetic fixtures not gold"
+    },
+    {
+      "id": "KE01-T11",
+      "name": "扩展至少300条阶段映射",
+      "status": "待开展",
+      "priority": "P2",
+      "depends_on": [
+        "KE01-T06",
+        "KE01-T08",
+        "KE01-T10"
+      ],
+      "acceptance": "109 existing model mappings unchanged; new candidates only after evidence review, stable IDs, explicit alias/deprecation"
+    },
+    {
+      "id": "KE01-T12",
+      "name": "专家审定与检索准入",
+      "status": "待开展",
+      "priority": "P3",
+      "depends_on": [
+        "KE01-T08",
+        "KE01-T10",
+        "KE01-T11",
+        "total control authorization"
+      ],
+      "acceptance": "reviewer/date/reason/version; retrieval and clinical admission separate; zero now"
+    },
+    {
+      "id": "KE01-T13",
+      "name": "外部术语许可和固定版本",
+      "status": "待开展",
+      "priority": "P2",
+      "acceptance": "WHO/GB/T/HPO/other references only; do not bulk import without license/source; no diagnostic edges"
+    },
+    {
+      "id": "KE01-T14",
+      "name": "本地 Git DNS 和独立新环境恢复",
+      "status": "阻塞",
+      "priority": "P0",
+      "evidence": "2026-12-07 git ls-remote control repo failed Could not resolve host: github.com; current /mnt/data empty; connector and pinned Actions work",
+      "acceptance": "network-capable checkout, run official Python validators and hash all assets, document result"
+    },
+    {
+      "id": "KE01-T15",
+      "name": "历史未提交、未推送、仅对话与本地临时资产审计",
+      "status": "无法核实",
+      "priority": "P0",
+      "evidence": "prior transcript summaries recovered; complete transcripts and workstation/old execution environments not accessible; no concrete missing KE01 file found",
+      "acceptance": "inspect local clones/old session artifacts, recover only unique permissible content, no false negative declaration"
+    },
+    {
+      "id": "KE01-T16",
+      "name": "公共 main 基线核验与主控 PR",
+      "status": "阻塞",
+      "priority": "P0",
+      "depends_on": [
+        "project total control Agent"
+      ],
+      "evidence": "main 3266f7ba3bbf01806b44e01f7cfe415b03f8da2a; research ahead 181, behind 0; baseline diff 75 commits and 35 KE01 files only",
+      "acceptance": "total control reconciles common baseline, then safe specialty-only Draft PR to control main; never close historical PR"
+    },
+    {
+      "id": "KE01-T17",
+      "name": "V2 交接文件固化",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "files": [
+        "HANDOFF.md",
+        "asset_manifest_v2.json",
+        "task_state_v2.json",
+        "migration_log_v2.json"
+      ],
+      "acceptance": "fixed branch and remote readback required; verify final commit in delivery, no claims before readback"
+    }
+  ],
+  "completion_definition": {
+    "known_remote_asset_coverage": "36/36 after direct byte readback and hashes",
+    "handoff_checklist": [
+      "remote research history and PR checked",
+      "36 direct files inventoried/hashed",
+      "history preserved on control handoff branch",
+      "direct asset provenance and licenses documented",
+      "pinned CI checked with job steps",
+      "tasks and decisions recorded",
+      "handoff files and independent prompt persisted/readback (verify after write)",
+      "complete prior transcripts inaccessible",
+      "old local workspace and unpushed/uncommitted inaccessible",
+      "shared source images and independent fresh checkout not fully validated"
+    ],
+    "score_policy": "Equal weight 10 items; target current round 7/10 only after readback; incomplete categories not equivalent to lost files; research progress excluded."
+  }
+}
