@@ -361,7 +361,8 @@
       "acceptance": {
         "run": 47811062300,
         "workflow_ref": "5a6f67839aedb6038ec2665be3d9a75359198dd2",
-        "status": "queued_at_observation"
+        "status": "queued_at_observation",
+        "observed_job": 146601256314
       },
       "known_missing": "No specific unique previously downloaded asset identified; source-side inaccessible-device audit not proven exhaustive.",
       "readback": [
@@ -424,8 +425,10 @@
       "acceptance": {
         "run": 47810266777,
         "job": 146598543691,
-        "status": "success_reported_in_fixed_handoff",
-        "scope": "4 exact binary objects and 5 ZIP members; prior V2 byte acceptance 47771741802"
+        "status": "completed_success_independently_observed",
+        "scope": "4 exact binary objects and 5 ZIP members; prior V2 byte acceptance 47771741802",
+        "observed_job": 146598543691,
+        "verified_step": "Verify preserved assets from Git only"
       },
       "known_missing": "No specifically identified acquired binary left outside archive per fixed handoff; origin-side device/history audit still unverified.",
       "readback": [
@@ -474,7 +477,8 @@
         "workflow_ref": "bcca081f7f73e7c8c6e23a47abe955672250220a",
         "branch": "research/ke03-transfer-assets-v2",
         "status": "queued_at_observation",
-        "scope": "4 prior PDFs and expiring evidence; release readback planned"
+        "scope": "4 prior PDFs and expiring evidence; release readback planned",
+        "observed_job": 146601580267
       },
       "known_missing": "NCL06212, NLC18358, NLC12210, CADAL06048808 and unique expiring evidence: durable recovery not yet confirmed. CADAL redistribution rights unresolved; sender must arrange permitted persistent storage if exact bytes may not be republished.",
       "readback": [
@@ -517,5 +521,10 @@
     }
   },
   "handoff_state": "not_ready_for_final_transfer",
-  "observation_scope": "2026-12-07 evening; prior entries retained as historical provenance, current_handoff_entries supersede them for recovery."
+  "observation_scope": "2026-12-07 evening; prior entries retained as historical provenance, current_handoff_entries supersede them for recovery.",
+  "source_side_access_audit": {
+    "scope": "available conversation/project/library title search; original Mac/old worktrees inaccessible",
+    "result": "no specifically matching KE original PDF or extra file found in accessible title search; not exhaustive",
+    "receiver_action": "none; source-side owner must close known missing material before transfer"
+  }
 }
