@@ -1,0 +1,61 @@
+name: XJ06 exact original witness archive
+on:
+  push:
+    branches: ['research/xj06-github-asset-archive']
+    paths: ['.github/workflows/xj06-witness-release.yml']
+permissions:
+  contents: write
+concurrency:
+  group: xj06-witness-release-v1
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '03e05cd2e96eef5a43f3d5fc0ef4508fc4ae5fe3'
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Recover exact source bytes and verify deterministic ZIP
+        run: |
+          python research/expansion/xj06-ophthalmology-diagnostics/restore_assets.py --out /tmp/xj06-assets
+          cd /tmp/xj06-assets
+          sha256sum -c SHA256SUMS
+      - name: Publish draft and independently download verify before release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GH_REPO" = 'rilakkuromi/xue-ji-corpus'
+          tag=xj06-witnesses-v1
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Existing release; refusing to overwrite"
+            exit 1
+          fi
+          cd /tmp/xj06-assets
+          gh release create "$tag" xj06-original-pdfs-v1.zip PROVENANCE.json SHA256SUMS --target '03e05cd2e96eef5a43f3d5fc0ef4508fc4ae5fe3' --title 'XJ-06 source witnesses v1' --notes 'Six verified original PDF streams (1499 pages), with original institutional credits and SHA-256 provenance. Clean ZIP excludes unrelated filesystem metadata. Historical rendered image archive is not included in this release.' --draft
+          mkdir -p /tmp/xj06-readback
+          gh release download "$tag" --dir /tmp/xj06-readback --pattern xj06-original-pdfs-v1.zip --pattern PROVENANCE.json --pattern SHA256SUMS
+          cmp /tmp/xj06-assets/xj06-original-pdfs-v1.zip /tmp/xj06-readback/xj06-original-pdfs-v1.zip
+          cmp /tmp/xj06-assets/PROVENANCE.json /tmp/xj06-readback/PROVENANCE.json
+          cmp /tmp/xj06-assets/SHA256SUMS /tmp/xj06-readback/SHA256SUMS
+          python - <<'PY'
+          import hashlib, pathlib, zipfile, json
+          root=pathlib.Path('/tmp/xj06-readback')
+          rows=json.loads((root/'PROVENANCE.json').read_text())
+          with zipfile.ZipFile(root/'xj06-original-pdfs-v1.zip') as z:
+              assert z.testzip() is None
+              assert len(rows)==6 and len(z.namelist())==6
+              for row in rows:
+                  b=z.read(row['id']+'.pdf')
+                  assert len(b)==row['bytes'] and hashlib.sha256(b).hexdigest()==row['sha256'],row['id']
+          print('PASS: remote draft ZIP and all six members')
+          PY
+          gh release edit "$tag" --draft=false
+          gh release view "$tag" --json url,isDraft,assets
