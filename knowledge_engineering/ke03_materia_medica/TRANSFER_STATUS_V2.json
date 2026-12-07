@@ -1,0 +1,184 @@
+{
+  "version": "2.1",
+  "date": "2026-12-07",
+  "specialty": "KE-03",
+  "purpose": "device/account/chat-independent preservation only; no research expansion",
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/ke03-materia-medica",
+  "previous_handoff": "74e25b09fb88c6db5ae12d27a3fb366d7b641a79",
+  "historical_pr_records": {
+    "path": "knowledge_engineering/ke03_materia_medica/HISTORICAL_RESEARCH_RECORDS.json",
+    "commit": "928d29886e22da8de464d8ea5a550a98475e7ee2",
+    "comments": 7,
+    "characters": 15338,
+    "readback_verified": true
+  },
+  "archive": {
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-transfer-assets-v2-20261207",
+    "release_id": 472218055,
+    "tag": "ke03-transfer-assets-v2-20261207",
+    "workflow_branch": "research/ke03-transfer-assets-v2",
+    "workflow_commit": "bcca081f7f73e7c8c6e23a47abe955672250220a",
+    "run_id": 47811156518,
+    "job_id": 146601580267,
+    "conclusion": "success",
+    "readback": "workflow independently downloaded all five release files and cmp verified exact bytes; API asset metadata read back; TRANSFER_REPORT.json downloaded from result artifact and local SHA256 matched release metadata",
+    "assets": [
+      {
+        "name": "ke03-transfer-evidence.zip",
+        "bytes": 14250581,
+        "sha256": "f9b47597acf4123e927c85a087c036ee2870eb95077602602b5db8696decac91",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/ke03-transfer-evidence.zip",
+        "id": 845302146
+      },
+      {
+        "name": "ncl06212.pdf",
+        "bytes": 127098513,
+        "sha256": "f1f6fcafee7e040a3614fbf1a45419f68f76ef12a02c37c661bf7b9e1562a6f7",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/ncl06212.pdf",
+        "id": 845302156
+      },
+      {
+        "name": "nlc12210-volume01.pdf",
+        "bytes": 12598608,
+        "sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/nlc12210-volume01.pdf",
+        "id": 845302149
+      },
+      {
+        "name": "nlc18358.pdf",
+        "bytes": 17063759,
+        "sha256": "aeca74739e8d604fb3fed0ef771502fad99555da3adfb1095c2da0800860e281",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/nlc18358.pdf",
+        "id": 845302152
+      },
+      {
+        "name": "TRANSFER_REPORT.json",
+        "bytes": 11099,
+        "sha256": "842893bf7e692d3df813e23c40d28ef7c2d92d2b2e1e36ad430ebac1ee32fd07",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/TRANSFER_REPORT.json",
+        "id": 845302148
+      }
+    ],
+    "three_original_pdf_bytes": 156760880,
+    "three_original_pdf_pages": 1086,
+    "rights": "Commons PD-scan/PDM at the three exact PDF item pages, unchanged originals, holdings attributed"
+  },
+  "raw_metadata": {
+    "path": "knowledge_engineering/ke03_materia_medica/archive/ke03-original-factual-reports.zip",
+    "commit": "f6932d188a6c9b41536e34ef77493e2a58a9be21",
+    "bytes": 5590,
+    "sha256": "afd48c3be5a7a4d04a6b0bb460b70537eb3f8ed14eba266a0a2284372fbede79",
+    "git_blob_sha1": "a0e57d31a28251c64af222d2504382d5166306a3",
+    "verification": "local exact archive hash and Git blob hash; Git create_blob matched local Git blob and remote file readback matched; includes five original ZIPs, including B06 omitted from prior ledger"
+  },
+  "temporary_artifact_audit": {
+    "method": "Actual connector download of nine artifacts to current container, Python ZIP/member SHA256 readback; compared 22 original JPEGs against actual 70-page index whose SHA256 matched permanent archive index; all 22 matched. NLC12210 PDF 33 pages checked by pypdf, hash and size matched.",
+    "count": 9,
+    "artifacts": [
+      {
+        "id": 15820432401,
+        "name": "ke03-acquisition-report-metadata-only.zip",
+        "bytes": 909,
+        "sha256": "9b2cf8cf860bcb466a58ed44337c3da1ac2b0ba368e109678f89aaa986e4e798",
+        "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact"
+      },
+      {
+        "id": 15821854917,
+        "name": "ke03-chp-b04-factual-tokens.zip",
+        "bytes": 906,
+        "sha256": "e864e6e436f078ed05d5ee20dff3f5ebffc0deed6d9827ac8c06c4d7e91c252a",
+        "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact"
+      },
+      {
+        "id": 15830742548,
+        "name": "ke03-chp-definition-context-b06.zip",
+        "bytes": 1245,
+        "sha256": "0f23a9bac60447a8f2ed011cd18c22a8e786343643bf891fcd54e05382c4af5c",
+        "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact"
+      },
+      {
+        "id": 15827637651,
+        "name": "ke03-chp-scientific-b05.zip",
+        "bytes": 1214,
+        "sha256": "92333be7130234a2ac0f123558b5d7f5bb595fbc357092631b8e78e776d29848",
+        "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact"
+      },
+      {
+        "id": 15820988200,
+        "name": "ke03-chp-ui-recovery-b03.zip",
+        "bytes": 590,
+        "sha256": "4d84c1c2968d9494b6063d378e32c912dc8ff61568dbf40e1d30954b5bf220b8",
+        "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact"
+      },
+      {
+        "id": 15830132326,
+        "name": "ke03-kyushu-archive-screening.zip",
+        "bytes": 14240153,
+        "sha256": "b2f8d99583ef292d948697123a64b6f4da1fe217bdd1e4a9e34235129e35ac85",
+        "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact"
+      },
+      {
+        "id": 15830489524,
+        "name": "ke03-kyushu-original-target-p017-021.zip",
+        "bytes": 10779725,
+        "sha256": "c872bcfbf9c8cbb1e7554be8cc777614aac3bd47086211a74bcf3b407a8ea626",
+        "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact"
+      },
+      {
+        "id": 15822380359,
+        "name": "ke03-source-witnesses-b04.zip",
+        "bytes": 39523488,
+        "sha256": "ffb91adb4d22c9c76feb4be038ed336c429bb5d44494957a0740b59c45fd7293",
+        "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact"
+      },
+      {
+        "id": 15821132058,
+        "name": "ke03-witness-recovery-b02.zip",
+        "bytes": 8002936,
+        "sha256": "f8588953a5d36b47924db826a653175f0ad4f2ac74f97c4d25dc9712f443dd7c",
+        "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact"
+      }
+    ],
+    "evidence_scope": "14 derived screening JPEGs and unique raw witness/acquisition/index reports preserved in new evidence ZIP; original 22 JPEGs deduplicated against permanent archive; raw 5 small metadata ZIPs retained in Git."
+  },
+  "external_exact_source": {
+    "id": "KE03-W-CADAL06048808",
+    "title": "本草綱目卷三十四 四库全书影印",
+    "url": "https://archive.org/download/06048808.cn/06048808.cn.pdf",
+    "resolved_url": "https://dn790007.ca.archive.org/0/items/06048808.cn/06048808.cn.pdf",
+    "bytes": 7192716,
+    "pages": 152,
+    "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
+    "verification": "same run retrieved exact original PDF and validated SHA256, size and 152 pages",
+    "storage": "stable public source already accessible and fixed by exact URL, not a new copy in master; no search or original account needed",
+    "rights_status": "IA item metadata no licenseurl; CADAL official copyright terms research access but not blanket republication. No public duplicate of this exact PDF.",
+    "rights_url": "https://cadal.edu.cn/index/copyrightStatement",
+    "alternative_same_catalogue_different_format": {
+      "url": "https://commons.wikimedia.org/wiki/File:CADAL06048808_本草綱目·卷三十四.djvu",
+      "rights": "PD-scan/PDM",
+      "pages": 152,
+      "bytes": 6914796,
+      "sha1": "0e57fe73d76a235d4c2f6d8e632f08281bfd8bff",
+      "note": "alternate public witness format not asserted identical bytes to PDF; only metadata verified"
+    }
+  },
+  "remaining_transfer_blockers": [
+    {
+      "item": "CADAL exact PDF independent controlled copy",
+      "status": "exact public source byte verified and registered; public republication clearance absent; durable independent copy not obtained",
+      "recipient_access": "direct URL with SHA256; no discovery required; coordinator may establish authorized controlled backup before full custody acceptance"
+    },
+    {
+      "item": "Original Mac/old execution environment unknown-only local files or unpushed commits",
+      "status": "not verifiable from current environment; actual /mnt/data initially empty, Git DNS failure; project/library search and historical conversation search did not identify any additional KE03-specific unique saved files; cannot certify absence",
+      "owner": "project-level old-device asset audit, not new research Agent"
+    },
+    {
+      "item": "Project-level root PROJECT_HANDOFF.md",
+      "status": "not found in observed main; coordinator must register single PROJECT_REGISTRATION.json and fixed final SHA; no direct main modifications by KE03"
+    }
+  ],
+  "handoff_ready": "Known remote research and all nine retrieved temporary artifact unique contents preserved or verified duplicate; previously acquired CADAL exact bytes remain externally accessible verified, not independently archived; unknown local absence cannot be certified. Full custody not yet 100%. Research unfinished tasks do not count as transfer blockers.",
+  "research_policy": "No new research, no clinical use, no main changes."
+}
