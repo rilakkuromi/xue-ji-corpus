@@ -1,0 +1,153 @@
+name: KE03 preserve prior assets for independent handoff
+on:
+  push:
+    branches: [research/ke03-transfer-assets-v2]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preserve existing assets and validate exact hashes
+        run: |
+          python -m pip install 'pypdf==5.9.0'
+          cat > transfer-targets.json <<'JSON'
+          [{"id":"KE03-W-NCL06212","title":"經史證類大觀本草","holder":"國家圖書館（臺灣）","url":"https://upload.wikimedia.org/wikipedia/commons/9/93/NCL-06212_1_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original","rights_url":"https://commons.wikimedia.org/wiki/File:NCL-06212_1_經史證類大觀本草.pdf","sha256":"f1f6fcafee7e040a3614fbf1a45419f68f76ef12a02c37c661bf7b9e1562a6f7","bytes":127098513,"pages":1000,"filename":"ncl06212.pdf","public_mirror_pd":true},{"id":"KE03-W-NLC18358","title":"經史證類大觀本草","holder":"中国国家图书馆","url":"https://upload.wikimedia.org/wikipedia/commons/7/76/NLC892-412004000777-148987_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E7%AC%AC1%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original","rights_url":"https://commons.wikimedia.org/wiki/File:NLC892-412004000777-148987_經史證類大觀本草_第1冊.pdf","sha256":"aeca74739e8d604fb3fed0ef771502fad99555da3adfb1095c2da0800860e281","bytes":17063759,"pages":53,"filename":"nlc18358.pdf","public_mirror_pd":true},{"id":"KE03-W-CADAL06048808","title":"本草綱目 卷三十四","holder":"浙江大学图书馆（CADAL影印）","url":"https://archive.org/download/06048808.cn/06048808.cn.pdf","rights_url":"https://archive.org/details/06048808.cn","sha256":"df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc","bytes":7192716,"pages":152,"filename":"cadal06048808.pdf","public_mirror_pd":false},{"id":"KE03-W-NLC12210-V1","title":"經史證類大觀本草 卷一","holder":"中国国家图书馆","url":"https://upload.wikimedia.org/wikipedia/commons/8/82/NLC892-412004000784-402251_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E4%B8%89%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%AE%97%E6%96%87%E6%9B%B8%E9%99%A2%E5%85%83%E5%A4%A7%E5%BE%B7%E5%85%AD%E5%B9%B4%E5%88%BB%E6%9C%AC_%E7%AC%AC2%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original","rights_url":"https://commons.wikimedia.org/wiki/File:NLC892-412004000784-402251_經史證類大觀本草_三十一卷_宗文書院元大德六年刻本_第2冊.pdf","sha256":"ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0","bytes":12598608,"pages":33,"filename":"nlc12210-volume01.pdf","public_mirror_pd":true}]
+          JSON
+          cat > transfer.py <<'PY'
+          import hashlib,json,os,shutil,urllib.request,urllib.parse,zipfile,subprocess
+          from pathlib import Path
+          from pypdf import PdfReader
+          targets=json.loads(Path('transfer-targets.json').read_text())
+          root=Path('durable');root.mkdir()
+          tmp=Path('temporary');tmp.mkdir()
+          def sha(p):
+              with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+          def verify(p,row):
+              assert p.stat().st_size==row['bytes'], 'size mismatch'
+              assert sha(p)==row['sha256'], 'SHA256 mismatch'
+              with p.open('rb') as f: assert f.read(5)==b'%PDF-'
+              assert len(PdfReader(p).pages)==row['pages'], 'page count mismatch'
+          def fetch(url,path,limit):
+              req=urllib.request.Request(url,headers={'User-Agent':'KE03 source preservation/1.0 (https://github.com/rilakkuromi/xue-ji-corpus; public source research)'})
+              n=0
+              with urllib.request.urlopen(req,timeout=90) as r,path.open('wb') as f:
+                  while chunk:=r.read(1024*1024):
+                      n+=len(chunk);assert n<=limit,'size limit exceeded';f.write(chunk)
+                  return r.geturl()
+          def get_artifact(run,name,dest):
+              subprocess.run(['gh','run','download',str(run),'--repo',os.environ['GITHUB_REPOSITORY'],'--name',name,'--dir',str(dest)],check=True,timeout=90)
+          report={'version':'2.0','purpose':'Preserve prior research assets only; no new research','targets':[],'auxiliary_reports':[]}
+          # First use the still-available original 33-page PDF in the old artifact; fall back to the same public bytes if needed.
+          try:get_artifact(47295230636,'ke03-source-witnesses-b04',tmp/'b04')
+          except Exception as e:report['artifact_b04_error']=str(e)[:300]
+          for row in sorted(targets,key=lambda x: 0 if x['id']=='KE03-W-NLC12210-V1' else 1):
+              rec=dict(row)
+              p=tmp/row['filename']
+              try:
+                  if row['id']=='KE03-W-NLC12210-V1':
+                      old=list((tmp/'b04').rglob('nlc12210-volume01.pdf'))
+                      if len(old)==1:
+                          shutil.copyfile(old[0],p);verify(p,row);rec['method']='existing_artifact_15822380359'
+                      else:
+                          rec['resolved_url']=fetch(row['url'],p,row['bytes']+1024);rec['method']='exact_public_source_recovery'
+                  else:
+                      rec['resolved_url']=fetch(row['url'],p,row['bytes']+1024);rec['method']='exact_public_source_recovery'
+                  verify(p,row);rec['byte_validation']='passed'
+                  if row['public_mirror_pd']:
+                      rec['rights_basis']='Item-level Commons PD-scan/PDM, original mechanical scan of public-domain 1302 edition; original holding institution credited, unchanged bytes, no blanket licensing of other assets.'
+                      shutil.copyfile(p,root/p.name);rec['status']='ready_for_release'
+                  else:
+                      # A public download is not by itself permission to redistribute. Check item-level metadata.
+                      rec['rights_basis']='CADAL official terms: public domain access and research use, no blanket re-publication permission; https://cadal.edu.cn/index/copyrightStatement'
+                      try:
+                          mp=tmp/'cadal-ia-metadata.json';fetch('https://archive.org/metadata/06048808.cn',mp,4000000)
+                          m=json.loads(mp.read_text()).get('metadata',{})
+                          rec['ia_rights_metadata']={k:m[k] for k in ('identifier','licenseurl','rights','publicdate','collection') if k in m}
+                          # Permit only explicit item-level Public Domain/CC0 identification, not ambiguous access flags.
+                          license_url=str(m.get('licenseurl','')).lower()
+                          if 'creativecommons.org/publicdomain/mark/1.0' in license_url or 'creativecommons.org/publicdomain/zero/1.0' in license_url:
+                              shutil.copyfile(p,root/p.name);rec['status']='ready_for_release';rec['rights_basis']='Explicit item-level Public Domain Mark or CC0 from Internet Archive metadata; original bytes preserved with source attribution.'
+                          else:rec['status']='external_exact_bytes_verified_no_public_republication_permission'
+                      except Exception as e:rec['status']='external_exact_bytes_verified_rights_unconfirmed';rec['metadata_error']=str(e)[:300]
+              except Exception as e:rec['status']='recovery_failed';rec['error']=str(e)[:350]
+              report['targets'].append(rec)
+          # Preserve existing self-generated factual-token reports and original acquisition/index/thumbnail evidence, without copying whole modern monographs.
+          # The old PDF/IIIF binary artifacts have already been subsumed into exact-byte archives; keep their generated reports, not duplicate page images.
+          sources=[
+          (47292283489,'ke03-acquisition-report-metadata-only','metadata-b01'),
+          (47294145771,'ke03-witness-recovery-b02','witness-b02'),
+          (47294634140,'ke03-chp-ui-recovery-b03','metadata-b03'),
+          (47295230636,'ke03-chp-b04-factual-tokens','metadata-b04'),
+          (47309528973,'ke03-chp-scientific-b05','metadata-b05'),
+          (47314333915,'ke03-kyushu-archive-screening','kyushu-screening'),
+          (47315721591,'ke03-kyushu-original-target-p017-021','kyushu-target-index')
+          ]
+          allowed={'acquisition_report.json','recovery_report.json','report.json','chp_report.json','chp_b04.json','archive_report.json','page_index.json','target_index.json','SOURCE.txt','manifest.json','chp_scientific_b05.json','chp_scientific_report.json','report_b05.json'}
+          aux=root/'auxiliary';aux.mkdir()
+          for run,name,folder in sources:
+              d=tmp/folder
+              out=aux/folder;out.mkdir()
+              try:
+                  get_artifact(run,name,d)
+                  files=[]
+                  for p in d.rglob('*'):
+                      if not p.is_file():continue
+                      # Modern reader reports: only existing small factual metadata JSON, never screenshots or complete text.
+                      modern=folder.startswith('metadata-b0') and folder!='metadata-b01'
+                      if modern:
+                          if p.suffix.lower()!='.json' or p.stat().st_size>40000:continue
+                          doc=json.loads(p.read_text())
+                          def safe(x):
+                              if isinstance(x,dict):return all(k.lower() not in {'full_text','body_text','raw_html','html','monograph_text','page_text'} and safe(v) for k,v in x.items())
+                              if isinstance(x,list):return all(safe(y) for y in x)
+                              if isinstance(x,str):return len(x)<=600
+                              return True
+                          if not safe(doc):continue
+                      elif p.name not in allowed and not (folder=='kyushu-screening' and p.suffix.lower()=='.jpg'):continue
+                      rel=p.relative_to(d);target=out/rel;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(p,target)
+                      files.append({'path':str(rel),'sha256':sha(target),'bytes':target.stat().st_size})
+                  report['auxiliary_reports'].append({'run':run,'artifact':name,'status':'preserved' if files else 'no_eligible_files','files':files})
+              except Exception as e:report['auxiliary_reports'].append({'run':run,'artifact':name,'status':'recovery_failed','error':str(e)[:300]})
+          # B04 witness report from the already downloaded artifact
+          p=list((tmp/'b04').rglob('report.json'))
+          if len(p)==1:
+              q=aux/'witness-b04-report.json';shutil.copyfile(p[0],q);report['auxiliary_reports'].append({'run':47295230636,'artifact':'ke03-source-witnesses-b04','status':'preserved','files':[{'path':q.name,'sha256':sha(q),'bytes':q.stat().st_size}]})
+          with zipfile.ZipFile(root/'ke03-transfer-evidence.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for p in sorted(aux.rglob('*')):
+                  if p.is_file():z.write(p,p.relative_to(aux))
+          shutil.rmtree(aux)
+          report['evidence_zip']={'file':'ke03-transfer-evidence.zip','sha256':sha(root/'ke03-transfer-evidence.zip'),'bytes':(root/'ke03-transfer-evidence.zip').stat().st_size}
+          (root/'TRANSFER_REPORT.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print('KE03_TRANSFER_REPORT_BEGIN');print(json.dumps(report,ensure_ascii=False));print('KE03_TRANSFER_REPORT_END')
+          
+          PY
+          python transfer.py
+      - name: Publish only verified public domain originals and eligible existing evidence
+        run: |
+          tag=ke03-transfer-assets-v2-20261207
+          repo="$GITHUB_REPOSITORY"
+          if gh release view "$tag" --repo "$repo" >/dev/null 2>&1; then
+            echo 'Existing release; refusing overwrite'; exit 1
+          fi
+          gh release create "$tag" durable/* --repo "$repo" --target "$GITHUB_SHA" --title "KE03 handoff: verified prior public-domain witnesses and evidence" --notes "Unchanged previously acquired public-domain scans, holding institutions and original sources recorded in TRANSFER_REPORT.json. Research handoff, not clinical approval. CADAL included only if explicit item-level PD/CC0 metadata permits. No bulk modern monographs." --prerelease
+          mkdir readback
+          gh release download "$tag" --repo "$repo" --dir readback
+          for file in durable/*; do
+            cmp "$file" "readback/$(basename "$file")"
+          done
+          echo KE03_RELEASE_READBACK_BYTE_EQUAL
+          sha256sum durable/*
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ke03-transfer-result-report
+          path: durable/TRANSFER_REPORT.json
+          retention-days: 90
