@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-07",
+  "source_license": "Kanseki Repository organizational CC BY-SA 4.0 statement; per-file license not separately specified; see LICENSE-ATTRIBUTION.md and source_register.json; source bytes unchanged",
+  "all_volumes": [
+    {
+      "volume": 1,
+      "collection_volume": 20,
+      "source_repo": "kanripo/KR3e0070",
+      "source_ref": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+      "source_path": "KR3e0070_020.txt",
+      "source_blob_sha": "9f28d5690cd69452a7d41abe90f213d6fe0fe42f",
+      "destination": "research/expansion/xj05-mingyi-zazhu/source/KR3e0070_020.txt",
+      "destination_blob_sha": "9f28d5690cd69452a7d41abe90f213d6fe0fe42f",
+      "identical": true,
+      "action": "retained existing file"
+    },
+    {
+      "volume": 2,
+      "collection_volume": 21,
+      "source_repo": "kanripo/KR3e0070",
+      "source_ref": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+      "source_path": "KR3e0070_021.txt",
+      "source_blob_sha": "b5378065b80f18e821252d661074895f74f34fdc",
+      "destination": "research/expansion/xj05-mingyi-zazhu/source/KR3e0070_021.txt",
+      "commit": "8b7d8296fd1552d05c9011d0069133c72a9f416e",
+      "destination_blob_sha": "b5378065b80f18e821252d661074895f74f34fdc",
+      "identical": true,
+      "action": "copied and verified"
+    },
+    {
+      "volume": 3,
+      "collection_volume": 22,
+      "source_repo": "kanripo/KR3e0070",
+      "source_ref": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+      "source_path": "KR3e0070_022.txt",
+      "source_blob_sha": "d10846444100f877cd4b18c564eab7adb29aa917",
+      "destination": "research/expansion/xj05-mingyi-zazhu/source/KR3e0070_022.txt",
+      "commit": "2574071160b18ee66f644682113f5a19e3eeebd6",
+      "destination_blob_sha": "d10846444100f877cd4b18c564eab7adb29aa917",
+      "identical": true,
+      "action": "copied and verified"
+    },
+    {
+      "volume": 4,
+      "collection_volume": 23,
+      "source_repo": "kanripo/KR3e0070",
+      "source_ref": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+      "source_path": "KR3e0070_023.txt",
+      "source_blob_sha": "59cf9bffade3f95aba4e1f69e4fac58030c28927",
+      "destination": "research/expansion/xj05-mingyi-zazhu/source/KR3e0070_023.txt",
+      "commit": "f523136fc6009d9dadf097cd3e36b06000261801",
+      "destination_blob_sha": "59cf9bffade3f95aba4e1f69e4fac58030c28927",
+      "identical": true,
+      "action": "copied and verified"
+    },
+    {
+      "volume": 5,
+      "collection_volume": 24,
+      "source_repo": "kanripo/KR3e0070",
+      "source_ref": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+      "source_path": "KR3e0070_024.txt",
+      "source_blob_sha": "61330db0997a64eff46ca2f96d8531e8b3cad722",
+      "destination": "research/expansion/xj05-mingyi-zazhu/source/KR3e0070_024.txt",
+      "commit": "24b6cb06d2a1c47f4db16279125bb7ce71ec1212",
+      "destination_blob_sha": "61330db0997a64eff46ca2f96d8531e8b3cad722",
+      "identical": true,
+      "action": "copied and verified"
+    },
+    {
+      "volume": 6,
+      "collection_volume": 25,
+      "source_repo": "kanripo/KR3e0070",
+      "source_ref": "209c8bf77fe33f1e533689e83a73861403d5eb9e",
+      "source_path": "KR3e0070_025.txt",
+      "source_blob_sha": "d596f58ffe9b5820229b0634078e1873cd574960",
+      "destination": "research/expansion/xj05-mingyi-zazhu/source/KR3e0070_025.txt",
+      "commit": "f358db4799e8c6fe5ca18232f74db0a62942f80f",
+      "destination_blob_sha": "d596f58ffe9b5820229b0634078e1873cd574960",
+      "identical": true,
+      "action": "copied and verified"
+    }
+  ]
+}
