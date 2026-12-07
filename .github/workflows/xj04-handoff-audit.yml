@@ -1,0 +1,83 @@
+name: XJ04 handoff inventory audit
+on:
+  push:
+    branches: [research/xj04-furen-liangfang-validation]
+    paths: [.github/workflows/xj04-handoff-audit.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a4c3f83de6063fe7316b90e343504cf0a34945cc
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run original validators and audit pinned research snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          git rev-parse HEAD
+          cd research/expansion/xj04-furen-liangfang
+          python3 validate_batch01.py
+          python3 batch02/validate_batch02.py
+          python3 batch03/validate_batch03.py
+          python3 - <<'PY'
+          import json, hashlib, subprocess, pathlib, sys
+          P=pathlib.Path('.')
+          ref=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          assert ref=='a4c3f83de6063fe7316b90e343504cf0a34945cc'
+          inventory=[]
+          for f in sorted(P.rglob('*')):
+              if not f.is_file() or '__pycache__' in f.parts: continue
+              path=f.as_posix()
+              blob=subprocess.check_output(['git','hash-object',path],text=True).strip()
+              raw=f.read_bytes()
+              row={'path':path,'bytes':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'git_blob_sha':blob}
+              if f.suffix=='.json':
+                  json.loads(raw);row['syntax_check']='PASS'
+              elif f.suffix=='.jsonl':
+                  rows=[json.loads(line) for line in raw.splitlines() if line.strip()]
+                  row.update(syntax_check='PASS',records=len(rows))
+              inventory.append(row)
+          def readj(p): return json.loads(P.joinpath(p).read_text())
+          def readjl(p): return [json.loads(l) for l in P.joinpath(p).read_text().splitlines() if l.strip()]
+          roster=sum([readjl(p) for p in ['candidate_cases.jsonl','batch02/candidate_cases.jsonl','batch03/candidate_cases.jsonl']],[])
+          audit=readjl('qa01/candidate_evidence_audit.jsonl')
+          ids={r['candidate_id'] for r in roster}
+          assert len(roster)==len(ids)==182
+          assert len(audit)==182 and {r['candidate_id'] for r in audit}==ids and all(r['source_span_check']=='PASS' for r in audit)
+          queue=readj('qa01/scan_leaf_work_queue.json')
+          queueleaves={(v['volume'],l['electronic_leaf']) for f in queue['files'] for v in f['volumes'] for l in v['leaf_to_candidates']}
+          queueids={i for f in queue['files'] for v in f['volumes'] for l in v['leaf_to_candidates'] for i in l['candidate_ids']}
+          assert queueids==ids and len(queueleaves)==152
+          reviewids=[]; mapped=[]; pages={}
+          receipts=['qa01/decoder_and_visual_review_20261204.json']+[f'qa01/visual_review_batch{i:02d}_20261204.json' for i in range(2,10)]
+          for path in receipts:
+              r=readj(path); witness=r.get('source',r.get('witness')); source=witness['id']; v=witness['volume']
+              reviewids += [c['candidate_id'] for c in r['cases']]
+              for p in r.get('pages',witness.get('pages',[]))+r.get('context_pages',[]):
+                  k=f"{source}/p{p['page']:03d}.png"
+                  assert k not in pages or pages[k]==p['sha256']
+                  pages[k]=p['sha256']
+                  if p['queue_credit']: mapped.append((v,p['leaf']))
+          assert len(reviewids)==len(set(reviewids))==107 and set(reviewids)<=ids
+          assert len(mapped)==len(set(mapped))==92 and set(mapped)<=queueleaves
+          canon=''.join(k+'\t'+pages[k]+'\n' for k in sorted(pages))
+          digest=hashlib.sha256(canon.encode()).hexdigest()
+          assert len(pages)==100 and digest=='3605cfc4f1eb88a2d866b5230c6f52f70147797c5df8c089e951ae6e4b51f8b4'
+          assert len(inventory)==73, len(inventory)
+          result={'date':'2026-12-07','ref':ref,'python':sys.version,'files':inventory,'checks':{'file_count':len(inventory),'json_jsonl_syntax_pass':sum(x.get('syntax_check')=='PASS' for x in inventory),'original_validators':'PASS 3/3','roster':182,'audit':182,'reviewed':107,'mapped':92,'queue':152,'page_hash_index_count':100,'canonical_page_hash_index_sha256':digest}}
+          output=pathlib.Path(__import__('os').environ['RUNNER_TEMP'])/'xj04-remote-inventory.json'
+          output.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+          print(json.dumps(result['checks'],ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xj04-handoff-remote-inventory
+          path: ${{ runner.temp }}/xj04-remote-inventory.json
+          if-no-files-found: error
+          retention-days: 7
