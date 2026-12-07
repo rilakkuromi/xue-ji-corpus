@@ -1,0 +1,567 @@
+{
+  "schema": "xj04-migration-register-v2",
+  "date": "2026-12-07",
+  "master_repo": "rilakkuromi/xue-ji-corpus",
+  "historical_upstream": "caic99/xue-ji-corpus",
+  "scope": "research/expansion/xj04-furen-liangfang/",
+  "baseline": {
+    "historical_main": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "master_main_observed": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+    "pre_handoff_research_head": "a4c3f83de6063fe7316b90e343504cf0a34945cc",
+    "frozen_data": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+    "research_branch": "research/xj04-furen-liangfang",
+    "validation_branch": "research/xj04-furen-liangfang-validation",
+    "pre_handoff_validation_head": "2e809a484f1c15c96eb845d817a7f07d8931bf9f",
+    "isolated_audit_commit": "1408230f411c6403b517a7b86a38ca1b4f32c1ba"
+  },
+  "comparisons": [
+    {
+      "base": "caic99:main",
+      "head": "a4c3f83de6063fe7316b90e343504cf0a34945cc",
+      "merge_base": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "ahead": 29,
+      "behind": 0,
+      "files": [
+        {
+          "path": "research/expansion/xj04-furen-liangfang/BATCH01_REPORT.md",
+          "status": "added",
+          "additions": 15,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/HANDOFF.md",
+          "status": "added",
+          "additions": 41,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/BATCH02_REPORT.md",
+          "status": "added",
+          "additions": 7,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/attribution_review_queue.json",
+          "status": "added",
+          "additions": 52,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/candidate_cases.jsonl",
+          "status": "added",
+          "additions": 77,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/cross_references.jsonl",
+          "status": "added",
+          "additions": 17,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/literature_benchmark_2019.md",
+          "status": "added",
+          "additions": 9,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/parallel_candidates.jsonl",
+          "status": "added",
+          "additions": 77,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/priority_parallel_candidates.json",
+          "status": "added",
+          "additions": 467,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/source_addendum.md",
+          "status": "added",
+          "additions": 10,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/summary.json",
+          "status": "added",
+          "additions": 64,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/validate_batch02.py",
+          "status": "added",
+          "additions": 30,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/version_alignment_1_4.json",
+          "status": "added",
+          "additions": 42,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/volume27_lines.jsonl",
+          "status": "added",
+          "additions": 1249,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/volume27_toc.json",
+          "status": "added",
+          "additions": 77,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/volume28_lines.jsonl",
+          "status": "added",
+          "additions": 727,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/volume28_toc.json",
+          "status": "added",
+          "additions": 47,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch02/volume_stats.json",
+          "status": "added",
+          "additions": 43,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch03/BATCH03_REPORT.md",
+          "status": "added",
+          "additions": 3,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch03/attribution_and_version_review.md",
+          "status": "added",
+          "additions": 5,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch03/candidate_cases.jsonl",
+          "status": "added",
+          "additions": 59,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch03/cross_references.jsonl",
+          "status": "added",
+          "additions": 48,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch03/local_only_review.jsonl",
+          "status": "added",
+          "additions": 3,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch03/parallel_candidates_all_batches.jsonl",
+          "status": "added",
+          "additions": 182,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch03/summary.json",
+          "status": "added",
+          "additions": 51,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch03/validate_batch03.py",
+          "status": "added",
+          "additions": 22,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch03/volume29_lines.jsonl",
+          "status": "added",
+          "additions": 529,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch03/volume29_toc.json",
+          "status": "added",
+          "additions": 22,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch03/volume30_lines.jsonl",
+          "status": "added",
+          "additions": 871,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/batch03/volume30_toc.json",
+          "status": "added",
+          "additions": 82,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/candidate_cases.jsonl",
+          "status": "added",
+          "additions": 46,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/checkpoint.json",
+          "status": "added",
+          "additions": 169,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/cross_references.jsonl",
+          "status": "added",
+          "additions": 67,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/parallel_candidates.jsonl",
+          "status": "added",
+          "additions": 46,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/priority_review.json",
+          "status": "added",
+          "additions": 31,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/PYTHON_VALIDATION.md",
+          "status": "added",
+          "additions": 7,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/QA01_REPORT.md",
+          "status": "added",
+          "additions": 9,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/QA01_STATUS.md",
+          "status": "added",
+          "additions": 9,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/audit_summary.json",
+          "status": "added",
+          "additions": 112,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/candidate_evidence_audit.jsonl",
+          "status": "added",
+          "additions": 182,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/check_scan_bytes.py",
+          "status": "added",
+          "additions": 22,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/decoder_and_visual_review_20261204.json",
+          "status": "added",
+          "additions": 307,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/electronic_review_warnings.json",
+          "status": "added",
+          "additions": 727,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/priority_parallel_review.json",
+          "status": "added",
+          "additions": 49,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/python_validation_log.txt",
+          "status": "added",
+          "additions": 11,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/python_validation_proof.json",
+          "status": "added",
+          "additions": 24,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/ranking_replay_result.json",
+          "status": "added",
+          "additions": 68,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/reproduce_batch03.mjs",
+          "status": "added",
+          "additions": 27,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/scan_acquisition_receipt_20261204.json",
+          "status": "added",
+          "additions": 132,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/scan_byte_validation.json",
+          "status": "added",
+          "additions": 57,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/scan_byte_validation_log.txt",
+          "status": "added",
+          "additions": 9,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/scan_leaf_work_queue.json",
+          "status": "added",
+          "additions": 2335,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/source_register.json",
+          "status": "added",
+          "additions": 111,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/visual_review_batch02_20261204.json",
+          "status": "added",
+          "additions": 317,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/visual_review_batch03_20261204.json",
+          "status": "added",
+          "additions": 535,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/visual_review_batch04_20261204.json",
+          "status": "added",
+          "additions": 575,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/visual_review_batch05_20261204.json",
+          "status": "added",
+          "additions": 402,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/visual_review_batch06_20261204.json",
+          "status": "added",
+          "additions": 529,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/visual_review_batch07_20261204.json",
+          "status": "added",
+          "additions": 563,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/visual_review_batch08_20261204.json",
+          "status": "added",
+          "additions": 307,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/qa01/visual_review_batch09_20261204.json",
+          "status": "added",
+          "additions": 499,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/source_register.json",
+          "status": "added",
+          "additions": 91,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/sources/KR3e0070_026.txt",
+          "status": "added",
+          "additions": 960,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/sources/KR3e0070_027.txt",
+          "status": "added",
+          "additions": 1248,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/sources/KR3e0070_028.txt",
+          "status": "added",
+          "additions": 726,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/sources/KR3e0070_029.txt",
+          "status": "added",
+          "additions": 528,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/sources/KR3e0070_030.txt",
+          "status": "added",
+          "additions": 870,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/validate_batch01.py",
+          "status": "added",
+          "additions": 29,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/version_mapping_24.json",
+          "status": "added",
+          "additions": 176,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/volume24_evidence.md",
+          "status": "added",
+          "additions": 34,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/volume26_lines.jsonl",
+          "status": "added",
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/volume26_toc.json",
+          "status": "added",
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "path": "research/expansion/xj04-furen-liangfang/volume_inventory.json",
+          "status": "added",
+          "additions": 0,
+          "deletions": 0
+        }
+      ],
+      "note": "73 specialized paths only; already saved in master research branch. No duplicate transfer."
+    },
+    {
+      "base": "rilakkuromi:main at 3266f7ba",
+      "head": "a4c3f83de6063fe7316b90e343504cf0a34945cc",
+      "merge_base": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+      "ahead": 135,
+      "behind": 0,
+      "returned_files": 300,
+      "specialty_files_returned": 73,
+      "outside_scope_returned": 227,
+      "note": "Compare output capped at 300 files; do not interpret 227 outside-scope returned as total. Shared history requires master review, not direct merge."
+    },
+    {
+      "base": "a4c3f83de6063fe7316b90e343504cf0a34945cc",
+      "head": "2e809a484f1c15c96eb845d817a7f07d8931bf9f",
+      "status": "diverged",
+      "ahead": 3,
+      "behind": 24,
+      "merge_base": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+      "validation_only_delta": [
+        ".github/workflows/xj04-decoder-bootstrap.yml",
+        ".github/workflows/xj04-isolated-qa.yml",
+        "research/expansion/xj04-furen-liangfang/qa01/check_scan_bytes.py"
+      ],
+      "note": "Independent CI branch, do not merge workflow. New handoff audit workflow remains there."
+    }
+  ],
+  "search": {
+    "repos": [
+      "caic99/xue-ji-corpus",
+      "rilakkuromi/xue-ji-corpus"
+    ],
+    "branch_queries": [
+      "xj04",
+      "furen"
+    ],
+    "pr_queries": [
+      "xj04",
+      "婦人良方",
+      "head:research/xj04-furen-liangfang"
+    ],
+    "historical_matches": [],
+    "master_branches": [
+      "research/xj04-furen-liangfang",
+      "research/xj04-furen-liangfang-validation"
+    ],
+    "pr_matches": [],
+    "main_handoff_path": "both mains returned 404",
+    "limits": "Search queries and path checks cannot exclude unrelated names or inaccessible branches; no XJ04 upstream-only materials found within tested scope, not an absolute zero."
+  },
+  "entries": [
+    {
+      "id": "M01",
+      "scope": "73 pre-handoff specialty paths",
+      "status": "saved_research_branch_pending_review",
+      "source_ref": "a4c3f83de6063fe7316b90e343504cf0a34945cc",
+      "destination_repo": "rilakkuromi/xue-ji-corpus",
+      "destination_branch": "research/xj04-furen-liangfang",
+      "action": "retain existing history; no duplicate commit migration"
+    },
+    {
+      "id": "M02",
+      "scope": "isolated validation branch history",
+      "status": "saved_research_branch_pending_review",
+      "source_ref": "2e809a484f1c15c96eb845d817a7f07d8931bf9f",
+      "destination_branch": "research/xj04-furen-liangfang-validation",
+      "action": "retain separate; no merge; additional handoff audit commit 1408230f"
+    },
+    {
+      "id": "M03",
+      "scope": "100 actual CADAL review page images, 2 NCL and 6 auxiliary images",
+      "status": "archived_private_indexed",
+      "destination": "handoff/asset_register_20261207.json",
+      "action": "new 47,860,790-byte evidence ZIP, actual byte readback 108/108; no public image upload"
+    },
+    {
+      "id": "M04",
+      "scope": "four original scans, one NCL PDF, offline decoder",
+      "status": "archived_private_indexed",
+      "destination": "handoff/asset_register_20261207.json",
+      "action": "already retained; re-materialized and rehashed, no duplicate copy"
+    },
+    {
+      "id": "M05",
+      "scope": "main synchronization and shared files",
+      "status": "blocked",
+      "action": "total controller exclusively decides main sync/conflicts and any future draft PR. No changes to main or PRs."
+    },
+    {
+      "id": "M06",
+      "scope": "uncommitted/unpushed files on user's Mac and other agent environments",
+      "status": "unverifiable",
+      "action": "current /mnt/data no .git directory; direct git ls-remote failed DNS; cannot claim no local changes. Request owner/total controller inspect actual local worktree and pending assets."
+    },
+    {
+      "id": "M07",
+      "scope": "history-only decisions/unfinished tasks",
+      "status": "saved_research_branch_pending_review",
+      "action": "new HANDOFF and task register collect known decisions and gaps; previous HANDOFF preserved at pinned ref; cannot inspect inaccessible transcripts verbatim."
+    }
+  ],
+  "safety": "No force push, no main mutation, no PR close/rebase/merge, no deletion or token upload; future default PR base rilakkuromi/main only after controller confirmation."
+}
