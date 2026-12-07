@@ -35,7 +35,7 @@
   ],
   "validation": "batch06 full repo CI success; batch07 in-memory reference/count/offset guards executed; standalone Python not executed",
   "commit_note": "checkpoint is stored in resulting commit; self SHA cannot be embedded",
-  "previous_commit": "c39e66cbb6cabc1192e8140c68a3441b88959f2e",
+  "previous_commit": "932d51b45a50c0e664d6e7519c29151079b4c66d",
   "batch02": {
     "notes_reviewed": 34,
     "notes_with_prior_text_parallel": 34,
@@ -123,5 +123,17 @@
     "expert_reviewed": 0,
     "image_bytes_archived": 0,
     "batch06_ci": "success 46931470371"
+  },
+  "handoff_v2": {
+    "date": "2026-12-07",
+    "research_frozen_at": "932d51b45a50c0e664d6e7519c29151079b4c66d",
+    "controller": "rilakkuromi/xue-ji-corpus",
+    "baseline_pending": true,
+    "archive_count": 2,
+    "pdf_count": 6,
+    "unique_render_count": 39,
+    "task_count": 18,
+    "receiver_access": "pending",
+    "validation": "prior CI 7 success; remote 27 full reads and hash; actual archive Python and Library readback; standalone scripts not run"
   }
 }

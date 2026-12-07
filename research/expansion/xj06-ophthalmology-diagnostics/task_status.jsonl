@@ -1,0 +1,18 @@
+{"id":"T01","title":"双库及历史提交审计","status":"已保存至主控仓库研究分支，待审核","progress":"7 commits /27 files; both main trees and PR checked","evidence":"handoff_verification.json","next":"保留历史"}
+{"id":"T02","title":"原机启微电子索引","status":"已保存至主控仓库研究分支，待审核","progress":"3/3卷，533行，216卷叶标记","evidence":"line_index.jsonl; folio_index.jsonl","next":"不重做"}
+{"id":"T03","title":"按语前代电子溯源","status":"已保存至主控仓库研究分支，待审核","progress":"34/34; YM卷29 33、卷9 1","evidence":"notes.jsonl; note_prior_parallels.jsonl","next":"保持原创排除"}
+{"id":"T04","title":"附录全文初筛","status":"已保存至主控仓库研究分支，待审核","progress":"326行，120高、10中、14弱、41短、141未定位","evidence":"appendix_alignment.jsonl","next":"未匹配≠原创"}
+{"id":"T05","title":"附录后半来源","status":"正在推进","progress":"134行49组，11前代、3跨书、2其他、13引书线索、14未决、6标题","evidence":"appendix_later_groups.jsonl","next":"核实未充分溯源29组"}
+{"id":"T06","title":"按语原始书影对校","status":"正在推进","progress":"8/34已定位，6整段、2漫漶、26待定位","evidence":"note_scan_comparisons.jsonl","next":"P1 26+2，1439本及卷9洗心散"}
+{"id":"T07","title":"眼科治验整案","status":"正在推进","progress":"1/11整段，0亲诊","evidence":"cases.jsonl","next":"P2余10及海藏/婁全善异署"}
+{"id":"T08","title":"金镜录电子索引","status":"已保存至主控仓库研究分支，待审核","progress":"259行、42卷叶","evidence":"shjl_line_index.jsonl; shjl_roles.jsonl","next":"保留责任者分层"}
+{"id":"T09","title":"舌图映射","status":"正在推进","progress":"1559本36/36；嘉靖本5/36；完整对校0/36","evidence":"shjl_diagram_positions.jsonl","next":"P2余31及36对全文"}
+{"id":"T10","title":"金镜录两具名治验正面书影","status":"阻塞","progress":"两个明刊预期位置缺载；正面0/2","evidence":"shjl_cases.jsonl","next":"P1 NCL06248-0016或日藏薛校本"}
+{"id":"T11","title":"原件与衍生资产归档","status":"已保存至主控仓库研究分支，待审核","progress":"6PDF/1499页、39图，两个ZIP已归档且回读","evidence":"asset_manifest.jsonl","next":"P0接收者授权/转交，权利核查"}
+{"id":"T12","title":"馆藏权利核查","status":"正在推进","progress":"书目入口登记，公开再传播未完全确认","evidence":"sources.jsonl","next":"不擅自公开图像"}
+{"id":"T13","title":"八书全量重出排查","status":"待开展","progress":"仅三组跨书方剂关系初筛","evidence":"REPORT_BATCH04.md","next":"P3全量排重、KE02共享"}
+{"id":"T14","title":"专家审核与正式验收","status":"待开展","progress":"0专家，0新增确认亲诊","evidence":"notes.jsonl; cases.jsonl; shjl_cases.jsonl","next":"P4总控审核"}
+{"id":"T15","title":"独立脚本复现","status":"阻塞","progress":"七批CI成功；本地Git DNS失败；Python/JS未实际执行","evidence":"validate.py; align_batch03.js","next":"P0网络环境实际复现"}
+{"id":"T16","title":"未Push、未Commit、旧对话额外资产","status":"无法核实","progress":"可见目录无.git，Mac及其他执行环境不可见","evidence":"migration_log.jsonl","next":"P0原持有人复查"}
+{"id":"T17","title":"主控main基线与PR","status":"待开展","progress":"主控main旧于上游；专项7提交未merge、无PR","evidence":"migration_log.jsonl","next":"仅总控协调"}
+{"id":"T18","title":"协作材料移交","status":"正在推进","progress":"XJ01书目；XJ05明医杂著；KE02方剂；无其他已核实辅助交付","evidence":"asset_manifest.jsonl","next":"总控协调接收"}

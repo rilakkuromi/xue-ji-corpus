@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-07",
+  "base": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "old_head": "932d51b45a50c0e664d6e7519c29151079b4c66d",
+  "main": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+  "main_tree_checks": {
+    "upstream_xj06_paths": 0,
+    "fork_xj06_paths": 0,
+    "truncated": false
+  },
+  "remote_files_read": 27,
+  "remote_file_hashes": 27,
+  "jsonl_checks": {
+    "line_index": 533,
+    "folio_index": 216,
+    "notes": 34,
+    "prior_parallel": 34,
+    "cases": 11,
+    "comparisons": 8,
+    "observations": 25,
+    "appendix_alignment": 326,
+    "unique_alignment": 326,
+    "later_groups": 49,
+    "later_group_line_refs": 134,
+    "shjl_line_index": 259,
+    "shjl_folio_index": 42,
+    "shjl_roles": 6,
+    "diagrams": 36,
+    "shjl_cases": 2,
+    "sources": 30,
+    "scan_intake": 6,
+    "exact_unicode_spans_45": true,
+    "pair_refs": true,
+    "notes_prior_links": true,
+    "all_original_personal_excluded": true,
+    "shjl_case_refs": true
+  },
+  "ci": [
+    {
+      "sha": "6341cb4d30c94117ff9e27f705155cf6000f1c19",
+      "id": 46887683264,
+      "conclusion": "success",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46887683264"
+    },
+    {
+      "sha": "94a9c094fde64bf0d30b134dee785d22544895b3",
+      "id": 46918028186,
+      "conclusion": "success",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46918028186"
+    },
+    {
+      "sha": "70bb26bcfb9dcd1d73ca8debeb3a354b69fdea2b",
+      "id": 46918842588,
+      "conclusion": "success",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46918842588"
+    },
+    {
+      "sha": "7d65d180b4431f3115dfa2b1d4883b118deb7f2a",
+      "id": 46920189817,
+      "conclusion": "success",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46920189817"
+    },
+    {
+      "sha": "65f29595378ae32212848675b7eba8e1febd7742",
+      "id": 46930018340,
+      "conclusion": "success",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46930018340"
+    },
+    {
+      "sha": "c39e66cbb6cabc1192e8140c68a3441b88959f2e",
+      "id": 46931470371,
+      "conclusion": "success",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46931470371"
+    },
+    {
+      "sha": "932d51b45a50c0e664d6e7519c29151079b4c66d",
+      "id": 47073535326,
+      "conclusion": "success",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47073535326"
+    }
+  ],
+  "actual_python_asset_checks": "ZIP CRC; six PDF SHA256/SHA1/size/pages/open; 48 images SHA dedupe39 and PIL verify; both Library ZIP readback hashes; 39 internal render member hashes + sizes",
+  "standalone_validate_py": "not run",
+  "standalone_align_js": "not run",
+  "local_git": "git ls-remote: Could not resolve host github.com",
+  "external_electronic_sha256": "not independently rehashed except historical manifest values",
+  "new_ci": "not yet checked",
+  "receiver_access": "not verified"
+}
