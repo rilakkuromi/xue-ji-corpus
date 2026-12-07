@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "date": "2026-12-07",
   "project": "KE-03 中药本草知识库",
   "master_repo": "rilakkuromi/xue-ji-corpus",
@@ -70,6 +70,17 @@
       "sha256_computed": 33,
       "asset_register_commit": "8a8aae69e1f7393fd1f8e435412f1ddc155452b2",
       "scope": "original specialty files only; external images/PDFs not independently redownloaded this turn"
+    },
+    "transfer_archive": {
+      "run": 47811156518,
+      "conclusion": "success",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-transfer-assets-v2-20261207",
+      "pdfs": 3,
+      "bytes": 156760880,
+      "pages": 1086,
+      "unique_artifacts": 9,
+      "raw_reports_zip": "archive/ke03-original-factual-reports.zip",
+      "local_image_hash_matches": 22
     }
   },
   "tasks": [
@@ -113,27 +124,29 @@
     },
     {
       "id": "ASSET-NLC12210",
-      "status": "已下载但尚未归档",
-      "priority": 0,
-      "task": "Preserve 33-page NLC12210 PDF from artifact 15822380359 before 2027-03-04; verify exact SHA256; rights/controlled storage approval required; do not publicly reupload without permission."
+      "status": "已保存至主控仓库研究分支，待审核",
+      "result": "Permanent Release nlc12210-volume01.pdf, copied existing artifact, exact size/SHA256 and 33 pages checked; independent Release byte readback passed.",
+      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-transfer-assets-v2-20261207"
     },
     {
       "id": "ASSET-NCL06212",
-      "status": "已下载但尚未归档",
-      "priority": 0,
-      "task": "Recover previously hash-verified 1000-page PDF; check rights and controlled store; record original hash."
+      "status": "已保存至主控仓库研究分支，待审核",
+      "result": "Permanent Release ncl06212.pdf, exact same hash/bytes/1000 pages recovered and independently read back.",
+      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-transfer-assets-v2-20261207"
     },
     {
       "id": "ASSET-NLC18358",
-      "status": "已下载但尚未归档",
-      "priority": 0,
-      "task": "Recover 53-page volume 2 PDF; not volume 1; rights and durable storage pending."
+      "status": "已保存至主控仓库研究分支，待审核",
+      "result": "Permanent Release nlc18358.pdf, exact same hash/bytes/53 pages recovered and independently read back.",
+      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-transfer-assets-v2-20261207"
     },
     {
       "id": "ASSET-CADAL",
-      "status": "已下载但尚未归档",
+      "status": "已在主控仓库持久化索引（资产另存）",
       "priority": 0,
-      "task": "Recover previously hash-verified 152-page PDF; rights and durable storage pending."
+      "task": "Transfer owner/coordinator resolves authorized independent custody if required, not recipient research rediscovery.",
+      "result": "Exact public PDF verified in archival job: 7192716 bytes, 152 pages, SHA256 df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc. Direct URL no original account or search required. No independently controlled copy because item-level PDF republication permission not established.",
+      "evidence": "https://archive.org/download/06048808.cn/06048808.cn.pdf"
     },
     {
       "id": "ASSET-NDL",
@@ -143,9 +156,8 @@
     },
     {
       "id": "ASSET-HK-CHP",
-      "status": "无法核实",
-      "priority": 1,
-      "task": "Historic HK six PDFs and CHP temporary output bytes outside saved factual records: local existence, size and SHA256 unverified; official records and links persisted, do not bulk redistribute"
+      "status": "已在主控仓库持久化索引（资产另存）",
+      "result": "Official HK PDF links/pages and CHP source/definition facts are already fixed in records. No claim that full PDFs were stored before; exact raw 5 factual-report artifacts and evidence archive preserved; rights-limited whole modern text not redistributed."
     },
     {
       "id": "B08",
@@ -163,7 +175,7 @@
       "id": "LOCAL-AUDIT",
       "status": "阻塞",
       "priority": 0,
-      "task": "Mac/old Work/Codex git status, upstream differences, uncommitted files, temporary downloaded assets and historical full conversations. Current container no mounted files and DNS failure; owner or Work must inventory. Unknown, not zero."
+      "task": "Project-level old-device asset audit only: local Mac/old Work/Codex inaccessible; current mount initially empty, Git DNS failed; library/history search yielded no additional confirmed unique KE03 files. This is an unresolved transfer limitation, not a new research Agent task."
     },
     {
       "id": "MASTER-PR",
@@ -185,65 +197,23 @@
   },
   "legacy_files": "status.json, unified/index.json and other pinned blobs remain historical. Use this state for latest handoff; do not overwrite pinned legacy files.",
   "handoff_completeness": {
-    "method": "10 binary audit categories; count only categories with remote evidence or explicit durable actionable inventory sufficient for handoff, separately note partial evidence; not a research progress percentage",
-    "categories": [
-      {
-        "id": 1,
-        "name": "historical repo/PR/branch",
-        "complete": true
-      },
-      {
-        "id": 2,
-        "name": "master repo/branch/PR inventory",
-        "complete": true
-      },
-      {
-        "id": 3,
-        "name": "unmerged remote outputs",
-        "complete": true
-      },
-      {
-        "id": 4,
-        "name": "unpushed local commits",
-        "complete": false
-      },
-      {
-        "id": 5,
-        "name": "uncommitted local files",
-        "complete": false
-      },
-      {
-        "id": 6,
-        "name": "conversation-only results and decisions",
-        "complete": false
-      },
-      {
-        "id": 7,
-        "name": "downloaded temporary assets",
-        "complete": false
-      },
-      {
-        "id": 8,
-        "name": "auxiliary materials",
-        "complete": false
-      },
-      {
-        "id": 9,
-        "name": "interrupted tasks and CI",
-        "complete": true
-      },
-      {
-        "id": 10,
-        "name": "future tasks and dependencies",
-        "complete": true
-      }
-    ],
-    "score": 50,
-    "scope": "strict category completion, conservative; no assertion of full local/history recovery"
+    "method": "Strict acceptance is not an average or research completion percentage. Known remote research and all nine identified temporary artifacts unique content durable; previously obtained four PDFs 3 controlled copies + 1 exact public external copy verified and indexed. Unresolved old-device-only unknowns and CADAL independent custody prevent unconditional 100% certification.",
+    "known_remote_files_verified": 33,
+    "known_remote_files_total": 33,
+    "temporary_artifacts_unique_content_preserved": 9,
+    "temporary_artifacts_retrieved": 9,
+    "prior_pdf_controlled": 3,
+    "prior_pdf_total": 4,
+    "prior_pdf_external_verified": 1,
+    "full_custody": "not unconditionally certified",
+    "details": "TRANSFER_STATUS_V2.json"
   },
   "handoff_refs": {
     "assets": "ASSET_REGISTER_V2.json",
     "migration": "MIGRATION_V2.json",
-    "handoff": "HANDOFF.md"
+    "handoff": "HANDOFF.md",
+    "registration": "PROJECT_REGISTRATION.json",
+    "transfer": "TRANSFER_STATUS_V2.json",
+    "history": "HISTORICAL_RESEARCH_RECORDS.json"
   }
 }
