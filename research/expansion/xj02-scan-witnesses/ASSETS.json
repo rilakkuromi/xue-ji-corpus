@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/xj02-scan-witnesses",
+  "path": "research/expansion/xj02-scan-witnesses/",
+  "item_index": "manifests/image_manifest.jsonl",
+  "source_register": "manifests/source_register.json",
+  "repository_prefixes": [
+    "sources/cadal/",
+    "pages/cadal/",
+    "sources/kyoto/"
+  ],
+  "witnesses": {
+    "CADAL06040559": {
+      "status": "saved_to_control_repository_branch_pending_review",
+      "files": 156,
+      "contents": "155 original-resolution lossless PNG derivatives and unmodified DjVu",
+      "rights": "Public Domain Mark as documented on the Commons file page, with attribution and source recorded",
+      "missing_original_leaves": [
+        "12a",
+        "12b",
+        "13a",
+        "13b"
+      ]
+    },
+    "KYOTO-RB00005117": {
+      "status": "persisted_controlled_archive_indexed",
+      "files": 58,
+      "repository_files": 1,
+      "controlled_files": 57,
+      "contents": "Official IIIF manifest and 57 unmodified 2808 x 1872 JPEGs",
+      "rights": "Institutional attribution, source link, disclose derivatives. Item catalog allows reuse, general policy describes 2000 px download, specific menu supplied 2808 px. Keep exact large images in authorized archive pending project review."
+    },
+    "NCL-06248-0015": {
+      "status": "persisted_controlled_archive_indexed",
+      "files": 55,
+      "controlled_files": 55,
+      "contents": "Unmodified 54-page PDF from Commons and 54 full PNG renders retaining the NCL watermark",
+      "rights": "Commons labels scan public domain. Official NCL digitization permission has separate terms. Retain project access-controlled copies and review any public republication separately."
+    }
+  },
+  "packages": {
+    "full": {
+      "name": "xj02_scan_handoff.zip",
+      "bytes": 136953121,
+      "sha256": "259e4bd687b8bde59bf56bc2be933b7cf53ca3277562cf0687d366e385cfcef5",
+      "manifest_members": 269,
+      "status": "persisted_controlled_archive_indexed",
+      "provider_library_file_id": "libfile_5fc8b6a6dc0c8191a94b3322e8201748",
+      "provider_file_id": "file_0000000055c082069e4281b04c8fb122",
+      "provider_version": null
+    },
+    "priority": {
+      "name": "xj02_scan_priority.zip",
+      "bytes": 32861103,
+      "sha256": "3c2ba728c5a74088bec4cb96d2358e15f4d89b9a9f0fba11021839009680e4ca",
+      "manifest_members": 60,
+      "status": "persisted_controlled_archive_indexed",
+      "provider_library_file_id": "libfile_b22e602c63888191baf0a802272b5f4e",
+      "provider_file_id": "file_00000000860482069b9a901b1201640a",
+      "provider_version": null,
+      "same_size_alternate_library_file_id": "libfile_81bf77922dec819188b847e7921d14bb"
+    }
+  },
+  "access": {
+    "controlled": "ChatGPT Library, personal account. The stable IDs are locators only and do not grant access. Owner can attach the exact ZIP to a successor conversation or give a specified recipient viewer access separately. Verify SHA-256 before using either copy.",
+    "independent_recovery": "Original sources and image URLs in the source and image manifests. Direct re-download can restore content if byte hashes agree. Newly rendered PNGs may differ in encoding and must have distinct hashes if so.",
+    "no_secrets": true
+  },
+  "public_cadal_archive": {
+    "name": "CADAL06040559.zip",
+    "bytes": 24951507,
+    "sha256": "aa137b1f9f220c76787af19ac5bb6d310d3f231e3f228bcfbfb311bdd6c7496c",
+    "members": 156,
+    "layout": "Extract at the same location as XJ02-SCAN-technical.zip."
+  },
+  "technical_archive": {
+    "name": "XJ02-SCAN-technical.zip",
+    "includes": "ASSETS.json, manifests, scripts, migration evidence, original Kyoto IIIF manifest, acquisition report"
+  }
+}

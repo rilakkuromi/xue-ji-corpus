@@ -1,0 +1,22 @@
+{
+  "scope": "XJ-02-SCAN",
+  "as_of": "2026-12-07",
+  "status_vocabulary": ["merged_to_control_main", "saved_to_control_repository_branch_pending_review", "completed_historical_upstream_only", "committed_not_pushed", "completed_not_persisted", "downloaded_not_archived", "persisted_controlled_archive_indexed", "in_progress", "blocked", "todo", "unverified"],
+  "entries": [
+    {"id":"ARCHIVE-CADAL","status":"saved_to_control_repository_branch_pending_review","evidence":"ASSETS.json","result":"original plus 155 cached PNGs"},
+    {"id":"ARCHIVE-KYOTO-NCL","status":"persisted_controlled_archive_indexed","evidence":"ASSETS.json","result":"57 Kyoto JPEGs, NCL original and 54 PNGs"},
+    {"id":"PRIORITY-11","status":"saved_to_control_repository_branch_pending_review","evidence":"manifests/priority_page_mapping.json"},
+    {"id":"FIGURE-13","status":"saved_to_control_repository_branch_pending_review","evidence":"manifests/figure_page_mapping.json"},
+    {"id":"PRIMARY-BATCH03-04","status":"saved_to_control_repository_branch_pending_review","branch":"research/xj02-pediatrics-minor","commit":"c281bf68f35d33b758424c758595ffe8fbb6db27","result":"20 Kyoto full-span first reads; 19 CADAL; 24 without a first whole-case read; 0 expert"},
+    {"id":"CORRECT-N14-ON-PRIMARY","status":"todo","dependency":"Primary study owner accepts migration/evidence_digest_corrections.json"},
+    {"id":"SUCCESSOR-CONTROLLED-BUNDLE-READBACK","status":"blocked","dependency":"Account holder supplies viewer access or attaches unchanged ZIP; successor independently verifies bytes"},
+    {"id":"CADAL-12A-13B","status":"blocked","dependency":"Obtain four missing half-leaves from an independent matching Wenyuan Ge SKQS witness"},
+    {"id":"FINE-FIGURE-READ","status":"todo","dependency":"Access complete figures and compare letterforms, fine strokes and margins"},
+    {"id":"PRIMARY-REMAINING-24","status":"in_progress","owner":"XJ-02 main research","dependency":"Complete the first-pass queue and arrange remaining second pass"},
+    {"id":"EDITION-RELATION","status":"unverified","dependency":"Compare Kyoto and NCL copy evidence; distinguish same edition from same impression"},
+    {"id":"EXPERT-REVIEW","status":"todo","owner":"XJ-02 main research","dependency":"Completed evidence-based revision and expert intake"},
+    {"id":"CONTROL-MAIN-INTEGRATION","status":"todo","dependency":"Project controller approves base and reviews benefit of archive PR"},
+    {"id":"INACCESSIBLE-HISTORY","status":"unverified","result":"No additional unpersisted task artifacts were identified in accessible material; unobservable conversations and devices remain out of evidence"}
+  ],
+  "observed_zero_in_accessible_scope": ["merged_to_control_main", "completed_historical_upstream_only", "committed_not_pushed", "completed_not_persisted", "downloaded_not_archived"]
+}

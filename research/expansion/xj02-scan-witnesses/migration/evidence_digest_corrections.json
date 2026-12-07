@@ -1,0 +1,14 @@
+[
+  {
+    "batch": "batch03",
+    "source_git_commit": "83e211b8f90e31be6a21aa5d013a7549b7f94529",
+    "path_in_research_branch": "research/expansion/xj02-pediatrics-minor/batch03/image_evidence_index.jsonl",
+    "key": "N14",
+    "candidate_id": "XJ02-BYJML-C-L0203",
+    "relative_path": "pages/ncl/p014.png",
+    "old_sha256_field": "71e14adb1d78b91eb7613895d95516ff9b39396787adc9d9a5b5bae475500b",
+    "verified_sha256": "71e14adb1d78b91eb7613895d95516ff9b39396787adc9d9a5b5b5bae475500b",
+    "verification": "Independently hashed the complete local PNG and the same member from each of the full and priority original ZIPs. All match the acquisition manifest. Old field has 62 hex characters.",
+    "status": "verified_digest_correction_for_research_owner"
+  }
+]

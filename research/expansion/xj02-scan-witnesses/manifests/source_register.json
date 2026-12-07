@@ -1,0 +1,44 @@
+{
+  "kyoto": {
+    "source_id": "KYOTO-RB00005117",
+    "institution": "京都大学附属図書館 富士川文庫",
+    "catalogue_id": "RB00005117",
+    "shelfmark": "ホ/4",
+    "accession": "186810",
+    "edition": "日本承応三年（1654）刊本",
+    "catalogue_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005117",
+    "rights_url": "https://rmda.kulib.kyoto-u.ac.jp/reuse",
+    "reuse": "馆藏条目标明图像可二次利用。注明《保嬰金鏡録》（京都大学附属図書館所蔵），网页附馆方链接，披露加工。馆方说明通常下载上限 2000 px，实际 Mirador 官方菜单提供 2808×1872 的整页档。本包保留该档。原创尺寸文件应向馆方联系。",
+    "expected_pages": 57,
+    "original_image_files": 57,
+    "original_container_files": 0,
+    "original_metadata_files": 1,
+    "coverage": "官方清单 p1–p57 齐全，含外帙、卷首、正文、图版、刊记及封底。"
+  },
+  "cadal": {
+    "source_id": "CADAL06040559",
+    "institution": "大学数字图书馆国际合作计划（CADAL），经 Wikimedia Commons 提供",
+    "catalogue_id": "06040559",
+    "edition": "文渊阁四库全书本《薛氏醫案》卷六至卷七",
+    "catalogue_url": "https://commons.wikimedia.org/wiki/File:CADAL06040559_薛氏醫案·卷六~卷七.djvu",
+    "rights_url": "https://commons.wikimedia.org/wiki/File:CADAL06040559_薛氏醫案·卷六~卷七.djvu#Licensing",
+    "reuse": "Commons 文件页标记 Public Domain Mark。保留来源链接与原始 DjVu，PNG 标明渲染。",
+    "expected_pages": 155,
+    "original_container_files": 1,
+    "coverage": "文件 155/155，卷六正文 p3–105，p106 卷终，p107 为卷七前置页。卷六 12a–13b 在此数字版本未见，原位置为重出 10a–11b。"
+  },
+  "ncl": {
+    "source_id": "NCL-06248-0015",
+    "institution": "國家圖書館（臺灣）",
+    "catalogue_id": "06248-0015",
+    "shelfmark": "304.35 06248-0015",
+    "edition": "日本承應三年（1654）刊本",
+    "catalogue_url": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?SourceID=0&item=bc2ec7efdaba414ca581641db67435d4fDcyNDc50.jPlsf8Fhk6eST_5XAGew52QmIsBh750USvC4W1buzXQ_",
+    "public_mirror_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0015_保嬰金鏡錄.pdf",
+    "rights_url": "https://rbook.ncl.edu.tw/NCLSearch/Search/Index/9?tab=4",
+    "reuse": "Commons 独立公开备份标 PD-scan，扫描保留国图水印。馆方网页进入影像浏览需拼图验证，另设数位授权机制。保留两个来源及其条款，公开再分发前由负责人复核。此项从公开备份取得，未经馆方影像浏览入口下载。",
+    "expected_pages": 54,
+    "original_container_files": 1,
+    "coverage": "公开 PDF 54/54，从目錄到刊記。p2 为有版框的空白面。公开 PDF 无京都外帙及封底式外观照片，馆方在线版本是否另有这些图像待核。"
+  }
+}
