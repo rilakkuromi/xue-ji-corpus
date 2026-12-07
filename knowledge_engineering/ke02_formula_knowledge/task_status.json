@@ -165,17 +165,42 @@
       "id": "local-audit",
       "status": "unverified",
       "priority": "P0",
-      "description": "Desktop git worktrees/unpushed and uncommitted files, historical conversation-only assets, local downloads and temp files not comprehensively accessible. Compare hashes and register missing items before claiming full transfer.",
+      "description": "Current execution container /mnt/data empty, no Git worktree, DNS resolution unsuccessful. Desktop/old Work/Codex worktrees, downloads, uncommitted/unpushed files inaccessible. Deduplicate source PDFs by recorded hashes; report to project control. This is not a claim of no local assets.",
       "depends_on": [],
-      "evidence": "assets.json"
+      "evidence": "assets.json",
+      "owner": "designated project-wide desktop asset-audit agent"
     },
     {
       "id": "handoff-byte-audit",
-      "status": "in_progress",
-      "priority": "P0",
-      "description": "Generate per-file size/SHA-256 via isolated actual checkout, verify archive PNG bytes, parse JSON/JSONL, check source blob and run existing validators; record actual run and pinned manifest.",
+      "status": "saved_primary_branch_pending_review",
+      "priority": "done",
+      "description": "V2 actual Python checkout/JSONL/Schema and existing validators passed; 87 research files, six archive files, four foundation handoff files and fixed corpus verified. Six archived objects also independently fetched and hashed.",
       "depends_on": [],
-      "evidence": "assets.json"
+      "evidence": "assets.json; fixed handoff_byte_manifest.json at 832350cae3e78c8513398e2aff56c52d6fb8d67a; handoff_archive_readback.json at 169225ccabee70bc42fc6a408685fd32d59f98d7; run 47771741802/job 146469565815"
+    },
+    {
+      "id": "historical-chat-and-auxiliary-audit",
+      "status": "unverified",
+      "priority": "P0",
+      "owner": "project control / historical export and auxiliary-agent coordinator",
+      "description": "Available historical KE02 excerpts were re-searched; known milestones and outstanding gaps corroborated, no specific additional chat-only deliverable or local path identified. Full original conversations and any inaccessible auxiliary-agent assets remain unverified.",
+      "depends_on": [],
+      "evidence": "assets.json missing/history-retrieval-2026-12-07"
     }
-  ]
+  ],
+  "handoff": {
+    "status": "ready_for_control_review_with_two_external_audit_gaps",
+    "coverage": {
+      "completed": 8,
+      "total": 10,
+      "percent": 80,
+      "method": "same ten-domain equal-weight audit as initial V2; byte audit now complete, two domains remain not comprehensively accessible",
+      "remaining": [
+        "desktop/unpushed/uncommitted/download audit",
+        "inaccessible full historical conversations and auxiliary handoffs"
+      ]
+    },
+    "control_entry": "HANDOFF.md",
+    "no_new_research_in_this_round": true
+  }
 }
