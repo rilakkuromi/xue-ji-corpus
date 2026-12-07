@@ -1,0 +1,169 @@
+{
+  "schema": "xj04-task-register-v2",
+  "date": "2026-12-07",
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "pre_handoff_ref": "a4c3f83de6063fe7316b90e343504cf0a34945cc",
+  "frozen_data": "2ea2c772f9d496dc6a20309dbafbd973eba5f3db",
+  "status_vocabulary": {
+    "merged_main": "已合并至主控main",
+    "saved_research_branch_pending_review": "已保存至主控研究分支待审核",
+    "historical_upstream_only": "历史上游独有",
+    "committed_not_pushed": "已commit未push",
+    "completed_not_persisted": "完成未持久化",
+    "downloaded_not_archived": "下载未归档",
+    "in_progress": "正在推进",
+    "blocked": "阻塞",
+    "pending": "待开展",
+    "unverifiable": "无法核实"
+  },
+  "research_metrics": {
+    "volumes_indexed": 23,
+    "volumes_full_text_organized": 5,
+    "volume_total": 23,
+    "candidates": 182,
+    "editorial_candidates": 166,
+    "isolated": 16,
+    "reviewed": 107,
+    "mapped": 92,
+    "target_leaves": 152,
+    "expert": 0,
+    "final_attribution": 0,
+    "all_volume_case_denominator": null
+  },
+  "tasks": [
+    {
+      "id": "XJ04-T01",
+      "name": "23卷电子索引与23/24卷版本初考",
+      "status": "saved_research_branch_pending_review",
+      "progress": "23/23索引，完整逐篇版本对勘未完成",
+      "evidence": "volume_inventory.json; version_mapping_24.json; volume24_evidence.md; batch02/version_alignment_1_4.json",
+      "next": null
+    },
+    {
+      "id": "XJ04-T02",
+      "name": "卷26–30电子转录、逐行初分、候选及隔离",
+      "status": "saved_research_branch_pending_review",
+      "progress": "5/23卷，182条（166编校层候选+16隔离记录），不等于182条薛己亲诊",
+      "evidence": "sources/; candidate_cases.jsonl; batch02/; batch03/; checkpoint.json",
+      "next": null
+    },
+    {
+      "id": "XJ04-T03",
+      "name": "固定八书1532条、女科撮要185条跨书筛查",
+      "status": "saved_research_branch_pending_review",
+      "progress": "182/182排名复现；34条强筛查线索；不得据阈值自动去重",
+      "evidence": "parallel_candidates.jsonl; batch02/parallel_candidates.jsonl; batch03/parallel_candidates_all_batches.jsonl; qa01/priority_parallel_review.json; qa01/ranking_replay_result.json",
+      "next": null
+    },
+    {
+      "id": "XJ04-T04",
+      "name": "原始影像获取与持久化",
+      "status": "saved_research_branch_pending_review",
+      "progress": "4/4 CADAL、1/1 NCL、604/604历史解码，4个必需配套包回读验证",
+      "evidence": "handoff/asset_register_20261207.json; qa01/scan_acquisition_receipt_20261204.json; qa01/decoder_and_visual_review_20261204.json",
+      "next": null
+    },
+    {
+      "id": "XJ04-T05",
+      "name": "全冻结名册完整跨度书影对读及页码映射",
+      "status": "in_progress",
+      "progress": "107/182（58.8%）；92/152（60.5%）；卷26 46/46、27 47/47、28 14/31、29 0/22、30 0/36",
+      "evidence": "qa01/scan_leaf_work_queue.json; qa01/decoder_and_visual_review_20261204.json; qa01/visual_review_batch02–09_20261204.json",
+      "next": "卷28 L0252（14b），17+22+36=75条；按卷端与正文锚点，不推算物理页。"
+    },
+    {
+      "id": "XJ04-T06",
+      "name": "独立校注本、陈自明未校原本及其他医家引文参校",
+      "status": "blocked",
+      "progress": "NCL已持久化；其卷内定位及独立原本对照未完成；责任者最终确认0/182",
+      "evidence": "source_register.json; qa01/electronic_review_warnings.json; batch03/attribution_and_version_review.md",
+      "next": "先定位NCL卷篇，再获取陈自明元刊/其他未校本；许学士、本事方、丹溪引文独立追源。"
+    },
+    {
+      "id": "XJ04-T07",
+      "name": "缺字、异文和逐字校勘",
+      "status": "in_progress",
+      "progress": "&KR0377;瀝、&KR0659;癧、&KR1047;藶均候选，另炙/灸草、痠/痿麻等未裁决",
+      "evidence": "qa01/visual_review_batch02–09_20261204.json",
+      "next": "独立版本、原图字形、字符表联合确认；不批量替换、不覆盖冻结原文。"
+    },
+    {
+      "id": "XJ04-T08",
+      "name": "跨书跨卷平行医案及病程完整性判定",
+      "status": "in_progress",
+      "progress": "卷26 L0645与卷27 L0639双侧图证，另卷29 L0240、内科摘要P056-1未核；全部未合并",
+      "evidence": "qa01/priority_parallel_review.json; qa01/visual_review_batch06_20261204.json",
+      "next": "逐一实际图证、比较版本与病例病程；区分重出文本与同一患者，保留全部版本。"
+    },
+    {
+      "id": "XJ04-T09",
+      "name": "冻结范围查漏与版次缺号",
+      "status": "pending",
+      "progress": "卷29第四篇缺号、卷27 P139 嶺外有婦待筛；卷48补遗14篇映射待逐篇",
+      "evidence": "volume24_evidence.md; batch03/volume29_toc.json; qa01/visual_review_batch08_20261204.json",
+      "next": "不得把候选查漏线索纳入已完成计数；先完成QA门禁。"
+    },
+    {
+      "id": "XJ04-T10",
+      "name": "剩余18卷逐卷组织、书影获取",
+      "status": "blocked",
+      "progress": "目前23卷仅5卷逐行初分，其他卷无全量冻结分母；卷31–32及之后暂停",
+      "evidence": "checkpoint.json; volume_inventory.json; qa01/QA01_STATUS.md",
+      "next": "QA-01通过、总控确认再扩展；原始影像权利和持久化先核。"
+    },
+    {
+      "id": "XJ04-T11",
+      "name": "简体校订、白话译解、专家审核及正式纳入",
+      "status": "pending",
+      "progress": "专家0/182；未形成此专项正式简体/白话/人工审核HTML",
+      "evidence": "BATCH01_REPORT.md; batch03/BATCH03_REPORT.md; qa01/QA01_REPORT.md",
+      "next": "责任者、版本、边界及去重验收后，遵守总控既有专家流程。"
+    },
+    {
+      "id": "XJ04-T12",
+      "name": "主控基线及PR正式接入",
+      "status": "blocked",
+      "progress": "研究分支未合并；旧基线与当前main存在大量共享差异；专项未创建PR",
+      "evidence": "handoff/migration_register_20261207.json",
+      "next": "总控先确认基线与冲突解决，再决定Draft PR，默认目标rilakkuromi/main；禁止自行合并。"
+    },
+    {
+      "id": "XJ04-T13",
+      "name": "遗留CI、网络及本地验证",
+      "status": "in_progress",
+      "progress": "最近研究CI 47333475499成功；冻结三批Python历史实际PASS；独立网络下载CI失败已由原件归档绕开；本轮Git DNS仍失败；独立交接审计新工作流已提交",
+      "evidence": "qa01/PYTHON_VALIDATION.md; qa01/python_validation_log.txt; qa01/scan_byte_validation.json",
+      "next": "读取新审计运行结果，不将旧下载失败视为新研究数据失败；保留原工作流。"
+    },
+    {
+      "id": "XJ04-T14",
+      "name": "跨账户受控资产可用性",
+      "status": "blocked",
+      "progress": "4个配套包均在个人Library可实际回读；新Agent账户访问未测试",
+      "evidence": "handoff/asset_register_20261207.json",
+      "next": "由总控/资产管理员向经授权接收方转移完全相同字节到共享受控存储，复算SHA-256；不公开原图。"
+    },
+    {
+      "id": "XJ04-T15",
+      "name": "旧对话/本机未提交材料全量排查",
+      "status": "unverifiable",
+      "progress": "已恢复当前可见环境中的全部100张CADAL证据图、2张NCL、6份辅助图；旧对话未逐字恢复，用户Mac及其他Agent私人空间不可访问",
+      "evidence": "handoff/asset_register_20261207.json",
+      "next": "向原环境资产管理员核实未提交文件、未push分支及遗漏附件；不把无法核实记为零。"
+    }
+  ],
+  "next_agent_checkpoint": {
+    "file": "batch02/candidate_cases.jsonl",
+    "id": "XJ04-WYG28-L0252",
+    "leaf": "14b",
+    "asset": "CADAL06040572.djvu",
+    "priority": "完成交接权限核验后，继续冻结卷28剩余17条；卷29卷端独立定位；随后卷30；不扩大范围。"
+  },
+  "no_confirmed_items": {
+    "merged_main": "未发现本专项正式文件已合并；非全部项目状态",
+    "historical_upstream_only": "专项路径/分支/PR搜索未发现，查询范围受限",
+    "committed_not_pushed": "当前容器无专项git clone，Mac不可见；无法核实，不宣称不存在",
+    "completed_not_persisted": "已知九批研究收据及实际图像现已固化；旧对话不可穷举",
+    "downloaded_not_archived": "当前已知5原件已归档；其他仅目录/链接不算已下载"
+  }
+}
