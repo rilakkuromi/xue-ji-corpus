@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "date": "2026-12-07",
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/ke01-handoff-v2",
+  "verified_commit": "dbf88c020d0a2f993b6dc27ce85fe0c6886e60ba",
+  "prior_research_head": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+  "readback_files": [
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/handoff_assets_01.json",
+      "ref": "dbf88c020d0a2f993b6dc27ce85fe0c6886e60ba",
+      "git_blob_sha": "8c3d0153c538378662886da237cd132d9699849a",
+      "bytes": 13457,
+      "sha256": "c583801a83fa53c034c30ae0b72dfeb7c1d68a2d063430e8954597aa75ab8e5d"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/handoff_assets_02.json",
+      "ref": "dbf88c020d0a2f993b6dc27ce85fe0c6886e60ba",
+      "git_blob_sha": "f0cfd2fc8804784ed1dd8159ac19d1441cf1953b",
+      "bytes": 5876,
+      "sha256": "ba771c18dc80a7fbf51889adf63a0ac82ab7256dd385169d8b36efeedc7d1f32"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/handoff_assets_03.json",
+      "ref": "dbf88c020d0a2f993b6dc27ce85fe0c6886e60ba",
+      "git_blob_sha": "73050859003b83d1334973aa59b9e119abade4f4",
+      "bytes": 6129,
+      "sha256": "7964361afa86264ce3aea9a327e738e03ef5dbfcf2159a3ee63d10a941eeb53f"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/handoff_assets_04.json",
+      "ref": "dbf88c020d0a2f993b6dc27ce85fe0c6886e60ba",
+      "git_blob_sha": "9ff09c18fc4a0bcfa1203d643d126957087cc710",
+      "bytes": 5748,
+      "sha256": "c4ca5fe2b447186d873f376e95c3b003afda30c15efe508d392657ecb3ebb7cf"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/asset_manifest_v2.json",
+      "ref": "dbf88c020d0a2f993b6dc27ce85fe0c6886e60ba",
+      "git_blob_sha": "c011d9de13b1c5293c4147bc635ff4056016f4c0",
+      "bytes": 54055,
+      "sha256": "d7fc46c46518d7d84768d75df8b245de44283dac7e88cd276dba68c7b1825921"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/task_state_v2.json",
+      "ref": "dbf88c020d0a2f993b6dc27ce85fe0c6886e60ba",
+      "git_blob_sha": "e3b40ff96288a60e30f5e6d5699cf00a44fecfdd",
+      "bytes": 10701,
+      "sha256": "a0d681b4b0affa7349279175ab24ef5546914fd7c6f5109a3af2ff3c748fa14c"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/migration_log_v2.json",
+      "ref": "dbf88c020d0a2f993b6dc27ce85fe0c6886e60ba",
+      "git_blob_sha": "99ad127de094939681524c0c5fb4289666cd6bcb",
+      "bytes": 5071,
+      "sha256": "8228a51ed729a009ad404f387936ef18a8ca29eb2df0df0954440644c42075d4"
+    },
+    {
+      "path": "knowledge_engineering/ke01_symptom_semantics/HANDOFF.md",
+      "ref": "dbf88c020d0a2f993b6dc27ce85fe0c6886e60ba",
+      "git_blob_sha": "79775ad50b3224965a83c812cee5082c0a53a633",
+      "bytes": 17693,
+      "sha256": "48b3c9f2b0801a90545111e598888779ade953feb1c4fbf07690ac1966166c8c"
+    }
+  ],
+  "checks": {
+    "new_files": "8/8 retrieved at fixed commit; 7 JSON parsed; HANDOFF content and independent prompt checked",
+    "hashes": "SHA256 of decoded remote bytes; known-answer abc test passed",
+    "asset_manifest": "36 rows agree with four shards by path/ref/blob/bytes/SHA256; total 2674102 bytes; 35 research files unchanged from prior fixed commit",
+    "diff": "only 8 new handoff metadata files; no existing research payload changed",
+    "task_state": "remaining 140 cases, 385 original mentions, 183 normalization expressions; matches persisted state",
+    "migration": "original head and independent branch preserved; final PR state checked separately",
+    "historical_data_ci": "47732836898 completed success; pinned 6a73ed3a77ba1fad818021e65887f97ef3a01bd8; prior research head validate-corpus 47732978936 success",
+    "new_handoff_python": "not executed locally; DNS failure; readback and structural JS checks do not substitute for Python/CI",
+    "independent_restore": "not run; requires network-capable clean environment"
+  },
+  "handoff_score": {
+    "completed": 7,
+    "total": 10,
+    "percent": 70,
+    "excluded": "old transcript full text; local-only artifacts; shared original images and clean independent restore"
+  },
+  "caveat": "This verification record describes the fixed preceding commit; record itself must be read back from its own final commit."
+}
