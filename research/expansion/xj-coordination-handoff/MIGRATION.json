@@ -90,7 +90,7 @@
   "destination_pr_count": 0,
   "migration_items": [
     {
-      "asset": "原调查与分工仅在对话中的研究结论",
+      "asset": "原调查与分工阶段形成、此前未持久化的研究结论",
       "action": "重建为RESEARCH_BASELINE.md、AGENT_PROTOCOL.md及台账",
       "destination_branch": "research/xj-coordination-handoff-v2"
     },
@@ -110,5 +110,11 @@
   ],
   "main_change": false,
   "pr_created": false,
-  "verification": "待回读本次新文件及检查CI；未执行全库Python。"
+  "verification": "历史固定提交已回读；其CI 47771716357在Publication metadata boundary失败，前6项实质检查通过，简体阅读稿复现跳过。修订文件清理非研究元数据，原校验器不变；最新CI另行记录。",
+  "latest_observed": {
+    "destination_branch_count": 66,
+    "main": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+    "project_entry_in_main": false,
+    "coordination_branch": "research/xj-coordination-handoff-v2"
+  }
 }
