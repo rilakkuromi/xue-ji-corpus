@@ -1,3 +1,9 @@
+# 接收方启动入口（最新补充）
+
+先读 [START_HERE.md](START_HERE.md)。以远端可恢复资产交接为本轮目的，不继续扩充候选。六卷原始电子底本已全部直接入主控仓库，见 [固定底本清单](source/frozen_source_manifest.json)；外部PDF原始源及恢复工具见 [外部资产清单](external_originals.json)、[恢复程序](restore_external_originals.py)。原设备盘点和完整PDF受控归档缺口属于归档方职责，不转嫁给接收方。旧本地路径非接手依赖。历史研究及此前验收记录保留如下。
+
+---
+
 # XJ-05 V2.0 主控迁移交接（2026-12-07）
 
 本节为最新权威入口；下方历史逐批记录原样保留。唯一主控 rilakkuromi/xue-ji-corpus，主研究分支 research/xj05-mingyi-zazhu，冻结研究提交 bb585973684949e23b06fb0941e1d9d9f7494abb；校验分支 4194353df87cdc67d60c02d3c69278afb9e250e2；SCAN独立固定版 7bb6a16930c8861aebf59d52b29a86a95e18b4b6。历史基线 0b6208d000c0ef2823456a970f60b14782183dfa。两仓关键词检索未见XJ-05 PR；上游同名分支未检出。不复制已有主控分支，不修改任何main，公共基线和正式PR由总控确认。
