@@ -1,0 +1,77 @@
+{
+  "method": "raw base64 readback; SHA256; compare recorded Git blob when present",
+  "results": [
+    {
+      "path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P122-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1603,
+      "sha256": "ea50734a9bd5db3b5e81b7f3dc2b0e7b4d96cf68a77c903eebcd9c7385a57e4a",
+      "git_blob_sha": "6d467a7e4da900d56a5b31ed7cf4faaa38d1a18e",
+      "expected_blob": "6d467a7e4da900d56a5b31ed7cf4faaa38d1a18e",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 2102,
+      "sha256": "42b5bee4e93905bd8e3c5064f9d1faac8fdc32005a0adc972bb5a060d389e6ee",
+      "git_blob_sha": "92f497cc7b45277631286c571910e3699d1a3976",
+      "expected_blob": "92f497cc7b45277631286c571910e3699d1a3976",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1162,
+      "sha256": "3707cce37578984a6dfa2275660a10074e7ce8582964a74b3b1254ebbd75a7b6",
+      "git_blob_sha": "1160dabfe6962792614b7aa6796e44246bf2c962",
+      "expected_blob": "1160dabfe6962792614b7aa6796e44246bf2c962",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0061.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1525,
+      "sha256": "0ec614f62d241728221a15d9d0edf828f0be49ce72076ae489ffb2dbf7c002c2",
+      "git_blob_sha": "b20f43ba4912c1a7ce6019aa763acb3024980bda",
+      "expected_blob": "b20f43ba4912c1a7ce6019aa763acb3024980bda",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P011-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1778,
+      "sha256": "82811697e75d946e2ac7db7f7a075c310ce3a9830877c5e6865f0c25d5c641f3",
+      "git_blob_sha": "679ed801cc0086b22823be88f2498811ddf7715a",
+      "expected_blob": "679ed801cc0086b22823be88f2498811ddf7715a",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P072.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1097,
+      "sha256": "e6ae27bd102c6d1017860fbef5c21fc295dd96ae2d467ace998be33f5c5c97e2",
+      "git_blob_sha": "08ff83fed644c296b9d25f8f17f8576f72e08d06",
+      "expected_blob": "08ff83fed644c296b9d25f8f17f8576f72e08d06",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V2-P006-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1122,
+      "sha256": "e50794e4c1791dc13d3902412a5614c6040bcc206e048a2c50ce66d7c3955d91",
+      "git_blob_sha": "f86be3d9fc9f674282855fe2ab59b6aebe220b39",
+      "expected_blob": "f86be3d9fc9f674282855fe2ab59b6aebe220b39",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P022-1.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 2215,
+      "sha256": "7554dbe769b6aa36df51056121eeea5af9681b673b4647494f437b198cce042a",
+      "git_blob_sha": "830a7275fe9edaa43f57b345cc3cb82f3e6b8c2d",
+      "expected_blob": "830a7275fe9edaa43f57b345cc3cb82f3e6b8c2d",
+      "match": true
+    }
+  ]
+}
