@@ -145,9 +145,9 @@
     },
     {
       "id": "XJ04-T15",
-      "name": "旧对话/本机未提交材料全量排查",
+      "name": "旧研究记录/本机未提交材料全量排查",
       "status": "unverifiable",
-      "progress": "已恢复当前可见环境中的全部100张CADAL证据图、2张NCL、6份辅助图；旧对话未逐字恢复，用户Mac及其他Agent私人空间不可访问",
+      "progress": "已恢复当前可见环境中的全部100张CADAL证据图、2张NCL、6份辅助图；旧研究记录未逐字恢复，用户Mac及其他Agent私人空间不可访问",
       "evidence": "handoff/asset_register_20261207.json",
       "next": "向原环境资产管理员核实未提交文件、未push分支及遗漏附件；不把无法核实记为零。"
     }
@@ -163,7 +163,7 @@
     "merged_main": "未发现本专项正式文件已合并；非全部项目状态",
     "historical_upstream_only": "专项路径/分支/PR搜索未发现，查询范围受限",
     "committed_not_pushed": "当前容器无专项git clone，Mac不可见；无法核实，不宣称不存在",
-    "completed_not_persisted": "已知九批研究收据及实际图像现已固化；旧对话不可穷举",
+    "completed_not_persisted": "已知九批研究收据及实际图像现已固化；旧研究记录不可穷举",
     "downloaded_not_archived": "当前已知5原件已归档；其他仅目录/链接不算已下载"
   },
   "handoff_checks": {
