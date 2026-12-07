@@ -37,8 +37,8 @@
       "migration": "already_in_primary_no_copy",
       "fixed_link": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cf0c1ed6228e3a01df8538cecdb51fd4e01a2790/knowledge_engineering/ke01_symptom_semantics/CHECKPOINT.md",
       "validation": "checkpoint readback only; full validation delegated",
-      "bytes": null,
-      "sha256": null
+      "bytes": 29198,
+      "sha256": "8df24a0b90673ee33234253f2ea011eda9da44c8d63f2250926ea74483aae612"
     },
     {
       "id": "KE-02",
@@ -57,8 +57,8 @@
       "migration": "already_in_primary_no_copy",
       "fixed_link": "https://github.com/rilakkuromi/xue-ji-corpus/blob/31e4ed9be5ab46b39bafabcd4ac815c4e87631d5/knowledge_engineering/ke02_formula_knowledge/unified/HANDOFF.md",
       "validation": "checkpoint readback only; full validation delegated",
-      "bytes": null,
-      "sha256": null
+      "bytes": 1860,
+      "sha256": "3af7db4f157c0a7172ad1fbed8cbba86b2431eff58a0b0a467e3d78103417519"
     },
     {
       "id": "KE-03",
@@ -77,8 +77,8 @@
       "migration": "already_in_primary_no_copy",
       "fixed_link": "https://github.com/rilakkuromi/xue-ji-corpus/blob/b463a4dd3764ea633b6cf225e2b58385cc1a2580/knowledge_engineering/ke03_materia_medica/CHECKPOINT.md",
       "validation": "checkpoint readback only; full validation delegated",
-      "bytes": null,
-      "sha256": null
+      "bytes": 4503,
+      "sha256": "7dee34d4d582586fd12b020f5b59796f9f165a0973096336f320491cee6ec884"
     }
   ],
   "auxiliary_branches": [
@@ -228,29 +228,37 @@
       "observed": "branch name exists; head/content not verified"
     }
   ],
-  "branch_query_cursor": "MzI",
+  "branch_query_cursor": "MzQ",
   "branch_enumeration_complete": false,
   "assets": [
     {
       "id": "CTRL-01",
       "path": "knowledge_engineering/ke_control/HANDOFF.md",
-      "commit": "eca1b4ecd07c95174c2aa86f4f4c1afa63f33f00",
+      "commit": "d623a875ad22bcd762290020f8621fa2899fa6a3",
       "status": "saved_research_pending_review",
       "source": "current conversation and verified GitHub metadata",
-      "sha256": null,
-      "bytes": null
+      "sha256": "a840e57d0bcacf7ffc8e9715420ae7178252c5e016c715afe000e2c9a139556a",
+      "bytes": 4909,
+      "blob_sha": "e9cd5d98ed306368211d1c259fc647eadb726b5c",
+      "readback_verified": true
     },
     {
       "id": "CTRL-02",
       "path": "knowledge_engineering/ke_control/SPECIALIST_MANDATES.md",
-      "status": "in_progress",
-      "source": "current conversation; consolidated instructions"
+      "status": "saved_research_pending_review",
+      "source": "current conversation; consolidated instructions",
+      "commit": "d623a875ad22bcd762290020f8621fa2899fa6a3",
+      "blob_sha": "413d528b7b1b8ed934d11d80c36535db64db105f",
+      "bytes": 7085,
+      "sha256": "9fed231313cbb0f5a184370215d7ff68eceee1e568cfb378e813528a2282712a",
+      "readback_verified": true
     },
     {
       "id": "CTRL-03",
       "path": "knowledge_engineering/ke_control/registry.json",
       "status": "saved_research_pending_review",
-      "source": "GitHub queries; self-referential checksum omitted"
+      "source": "GitHub queries; self-referential checksum omitted",
+      "note": "Self hash omitted by design; fixed commit/blob identifies registry. Prior version read back and parsed."
     },
     {
       "id": "CTRL-LOCAL",
@@ -310,5 +318,17 @@
     }
   ],
   "migration_policy": "No duplicate copy; preserve old PR, independent branch, no main write or merge. New PR only after baseline approval.",
-  "validation_limits": "No Python/full corpus run in control turn; no local worktree access; no independent clinical or source evidence review; Git blob SHA is not SHA256."
+  "validation_limits": "No Python/full corpus run in control turn; no local worktree access; no independent clinical or source evidence review; Git blob SHA is not SHA256.",
+  "branch_query_note": "Second page duplicated KE03 witness-recovery and included newly created control branch; pagination completeness not established.",
+  "validation": {
+    "fixed_readback_commit": "d623a875ad22bcd762290020f8621fa2899fa6a3",
+    "documents_checked": 3,
+    "specialist_fixed_blob_matches": 3,
+    "json_parse": "pass",
+    "sha256_selftest": "abc known vector passed",
+    "scope": "UTF-8 content returned by connector; not original source PDF",
+    "python": "not executed",
+    "ci": "not executed",
+    "full_corpus": "not executed"
+  }
 }
