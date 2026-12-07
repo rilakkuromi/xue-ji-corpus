@@ -190,7 +190,7 @@
         "conclusion": "success",
         "head_delta": "4 commits; CHECKPOINT.md and state.json only"
       },
-      "acceptance": "all 20 recorded job steps success; no local full checkout"
+      "acceptance": "All recorded job steps completed success (including setup, exact checkout, upstream and KE01 Python checks, Draft 2020-12 schema, all review/normalization batch checks); no local full checkout"
     },
     {
       "id": "KE01-T10",
