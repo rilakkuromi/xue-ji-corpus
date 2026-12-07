@@ -488,5 +488,95 @@
       "status": "待开展",
       "note": "full DXT 80 fascicles, Tianqi/Chongzhen and other witnesses; refer witnesses.jsonl, supplementary_witnesses_002.jsonl"
     }
-  ]
+  ],
+  "portable_transfer": {
+    "manifest": "handoff/TRANSFER_MANIFEST.json",
+    "receipt": "handoff/independent_transfer_receipt_20261207.json",
+    "packages": [
+      {
+        "filename": "XJ01-transfer-A-NCL-FRLF.zip",
+        "bytes": 172033613,
+        "sha256": "fd4d98e7a1d81f8306c6a6ed816a6a61e10a546c0df236aedee9d38fcc9f12d2",
+        "verified_entries": 1,
+        "status": "pass"
+      },
+      {
+        "filename": "XJ01-transfer-B-XJ03-original.zip",
+        "bytes": 252505480,
+        "sha256": "1b7efac619154d2e354a14890a2a0534155438313f49a289b520adb7d5b816e1",
+        "verified_entries": 1,
+        "status": "pass"
+      },
+      {
+        "filename": "XJ01-transfer-C-NCL-MYZZ-BYJL.zip",
+        "bytes": 189622058,
+        "sha256": "5443fdacfebb3f8d01a0b9e945655cd93126a4c375e2cbc09a4fec7e8d1b1126",
+        "verified_entries": 55,
+        "status": "pass"
+      },
+      {
+        "filename": "XJ01-transfer-D-NAJ-auxiliary.zip",
+        "bytes": 196085515,
+        "sha256": "ec3346e05a65a57e3d47060cb48cca1488e62be14b139d4de8f26f2b72a39d9a",
+        "verified_entries": 3,
+        "status": "pass"
+      },
+      {
+        "filename": "XJ01-transfer-E-XJ02-handoffs.zip",
+        "bytes": 169815160,
+        "sha256": "0f24019140d189418ba6821b2059f7794cbb37ddda8169b8a77b781126d977bf",
+        "verified_entries": 2,
+        "status": "pass"
+      },
+      {
+        "filename": "XJ01-transfer-F-historical-input.zip",
+        "bytes": 250506605,
+        "sha256": "cb3a4cee13d115018794ed76ed56f5bb66d4bec0d4587031cc8d62578690c445",
+        "verified_entries": 1,
+        "status": "pass"
+      }
+    ],
+    "process_archive": {
+      "filename": "XJ01-transfer-process-records.zip",
+      "bytes": 10426,
+      "sha256": "1891854116bd60978a8ac2aaffa7b1c625b591c963d3b8054481bd41e4c5c23d",
+      "readback": "actual outer hash and CRC pass",
+      "members": [
+        {
+          "filename": "build_transfer.py",
+          "bytes": 6863,
+          "sha256": "432399a908cd1aaba58b7f492bc5d2ce2c813458a11a00131aef09288ab6856b"
+        },
+        {
+          "filename": "verify_transfer.py",
+          "bytes": 2417,
+          "sha256": "c109b8245db88dd0b7114ba237ddbb76459c2cd5ec95c3b734777c92191975f4"
+        },
+        {
+          "filename": "RESTORE_RECEIPT.json",
+          "bytes": 1606,
+          "sha256": "275931bfcfa223e21a8ada25454490c7462ed387fb9ddfed31fed7c5d79d63e1"
+        },
+        {
+          "filename": "TRANSFER_MANIFEST.json",
+          "bytes": 14998,
+          "sha256": "57dd1e0ed6dd517681cd3c74277b7a80204d5dfdc892c7fba91971e5ea3ff26d"
+        }
+      ]
+    },
+    "storage": {
+      "current": "personal controlled Library staging folder: 中医大模型/XJ01_独立移交包_20261207",
+      "actual_same_account_readback": true,
+      "independent_account_destination": null,
+      "recipient_access_verified": false,
+      "public_repo_visibility": "public",
+      "publication": "No restricted PDFs or PNGs pushed to public GitHub. Authorized transfer destination must be registered and receiver must read bytes and run verification; staging alone is not acceptance."
+    }
+  },
+  "historical_boundary_restoration": {
+    "count": 52,
+    "status": "byte_identical_to_pinned_historical_sha256",
+    "location": "package C",
+    "unlocated": "other historical contact sheets without pinned bytes, if any"
+  }
 }

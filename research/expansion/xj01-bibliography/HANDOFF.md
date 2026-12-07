@@ -21,7 +21,7 @@
 
 [任务台账](handoff/task_register_20261207.json)、[资产台账](handoff/asset_register_20261207.json)、[迁移台账](handoff/migration_register_20261207.json)、[冻结32文件清单](handoff/remote_inventory_20261207.json)、[验证收据](handoff/validation_20261207.json)。清单保存全部32份旧文件固定路径、Git blob、字节数、SHA256。旧文件更新后用冻结版本恢复，不拿新HANDOFF与旧哈希比较。29份共享历史快照本轮核对Git对象和大小，SHA256为旧runner的实测值，不宣称本轮重新取回全部原件。
 
-四份台湾国图承应本原件全部持久化且实际回读，477513478字节、历史2087页：0001妇人良方784页、0002保婴撮要932页（xj03-research-scans-retry-b02.zip 内TW06248-0002.pdf）、0003明医杂著317页、0015保婴金镜录54页。0001本轮复用[XJ04资产登记](https://github.com/rilakkuromi/xue-ji-corpus/blob/fa2aa92b406d5183182f2da9523cecd4b41e825c/research/expansion/xj04-furen-liangfang/handoff/asset_register_20261207.json)，原SHA256一致；尚未新增24卷目视。四份原件重新计算SHA256均匹配。六张BYJL旧派生图原字节新归档 xj01-byjl-boundary-evidence-20261207.zip，重新取回、CRC、逐图哈希匹配；p3/p53为直接卷端证据。此前26对旧卷端图和接触表未全部找回，原始PDF与逐卷记录保留，按PyMuPDF1.26.7 RGB alpha=false、2400/max(rect.width,rect.height)渲染并对比历史哈希；不得冒称原历史图全部保存。完整XJ02交接包及优先包、旧原件归档包CRC已核，其他专项资料由责任专项接续，不重复复制。
+四份台湾国图承应本原件全部持久化且实际回读，477513478字节、历史2087页：0001妇人良方784页、0002保婴撮要932页（xj03-research-scans-retry-b02.zip 内TW06248-0002.pdf）、0003明医杂著317页、0015保婴金镜录54页。0001本轮复用[XJ04资产登记](https://github.com/rilakkuromi/xue-ji-corpus/blob/fa2aa92b406d5183182f2da9523cecd4b41e825c/research/expansion/xj04-furen-liangfang/handoff/asset_register_20261207.json)，原SHA256一致；尚未新增24卷目视。四份原件重新计算SHA256均匹配。六张BYJL旧派生图原字节新归档 xj01-byjl-boundary-evidence-20261207.zip，重新取回、CRC、逐图哈希匹配；p3/p53为直接卷端证据。此前26对旧卷端图现已按原渲染参数逐张恢复，52/52与原登记SHA256完全一致，已纳入无损移交包C；接触表等其他无固定哈希的历史临时派生件仍无法确认。完整XJ02交接包及优先包、旧原件归档包CRC已核，其他专项资料由责任专项接续，不重复复制。
 
 辅助接收[XJ07-AUX七卷交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/ca21e9c2b73003b60fb5ec86285ccb994c26b62a/research/expansion/xj07-aux-source-infrastructure/HANDOFF_NAJ_578375_578376.md)及[资产登记](https://github.com/rilakkuromi/xue-ji-corpus/blob/ca21e9c2b73003b60fb5ec86285ccb994c26b62a/research/expansion/xj07-aux-source-infrastructure/ASSET_REGISTER.json)：NAJ 302-0001之578375/578376共195幅，3个原始分段ZIP及7个原PDF成员本轮实际读回、CRC与SHA256全匹配。94/101页合并件为辅助已登记，未在本轮独立重算。七卷卷端坐标继承为辅助见证，未由XJ01重新目视，不能把NAJ当东溪堂本或更改原队列状态。四册中国国图嘉靖五卷本仍仅目录、SHA1登记，原字节未取回。
 
@@ -29,7 +29,7 @@
 
 ## 5. 阻塞及下一步
 
-P0：主控基线、授权存储迁移、最新CI；FRLF已取得原件，研究恢复后优先依XJ04映射核24卷；另取DXT七卷原件。P1：嘉靖五卷4PDF、5卷核查；历史26对图恢复；馆藏授权。P2：四库v20–77及东溪堂80册全套、天启/崇祯等刊本、家居医录和过庭新录等待考身份，先核来源、责任、版本，不升级未经核实线索。禁止重复三版目录、29快照、27卷既有工作。原件获取不等于完整逐叶校勘。
+P0：主控基线、授权存储迁移、最新CI；FRLF已取得原件，研究恢复后优先依XJ04映射核24卷；另取DXT七卷原件。P1：嘉靖五卷4PDF、5卷核查；馆藏授权。历史26对图已恢复，不再重做。P2：四库v20–77及东溪堂80册全套、天启/崇祯等刊本、家居医录和过庭新录等待考身份，先核来源、责任、版本，不升级未经核实线索。禁止重复三版目录、29快照、27卷既有工作。原件获取不等于完整逐叶校勘。
 
 最新冻结提交两项CI失败：run47072955758 的164单测OK，Publication metadata boundary命中rights_policies.json第5行；公开馆方URL路径段home疑似与本地路径检测冲突。保留真实出处，由总控协调修复公共规则，不规避。run47072955762在以command -v pdfinfo开头的命令组退出1，可能缺Poppler，未确定，需诊断后复跑。旧成功run仅适用旧提交。本轮原件哈希、CRC为实际Python运行；冻结32文件回读、SHA256和JSONL/目录断言通过，当前原validate.py和全库正式Python未实际运行（无本地checkout，DNS仍失败）。
 
@@ -38,3 +38,11 @@ P0：主控基线、授权存储迁移、最新CI；FRLF已取得原件，研究
 ## 6. 接续与完整度
 
 [RESUME_PROMPT.md](RESUME_PROMPT.md)为独立指令。14项等权：仓库身份、历史提交/PR、冻结清单、研究决策、任务台账、资产台账、迁移台账、独立指令、现存受控原件/派生件校验、交接提交回读，共10项；其后全部历史环境恢复、全部目标原件/历史派生件、独立账号访问、最新正式CI四项未满足。提交前9/14；交接提交实际回读后10/14（71.4%）。不是学术研究完成度。详细验证按收据，后续Git回读单列。
+
+## 7. V2.1 独立移交优先指令（覆盖此前接续顺序）
+
+用户明确：本轮只做无损研发移交，不开展未完成研究。唯一验收标准是新 Agent 无需旧设备、旧账号、旧对话即可从 GitHub 和已登记可访问资产独立恢复。此前71.4%等权计分仅为历史记录，不再用作本轮验收。
+
+[无损移交包清单](handoff/TRANSFER_MANIFEST.json)固定六包、63直接成员、1,230,568,431字节及每项SHA256；[独立恢复测试收据](handoff/independent_transfer_receipt_20261207.json)登记实际同账号重新取回后在新目录的字节恢复验证。52张原历史卷端PNG按原参数恢复，全部与旧队列哈希吻合；六张BYJL原派生图、四份承应本原件、NAJ七原始段、XJ02完整/优先交接包及此前用户原始归档ZIP均在包中。过程程序、清单、实际测试收据另存过程ZIP。无需重找这些已保存字节。
+
+当前六包及过程包已持久化到原账号受控暂存目录，并实际回读；但GitHub为公开仓库，不公开上传受限馆藏原件。接收方可访问的受控存储尚未获得授权及固定定位，不能将原账号暂存或本次字节恢复测试称为跨账号成功。管理员需一次性提供受控共享目录或授权接收路径，交付原包并由独立账号运行verify_transfer.py（从过程包取得，标准库Python 3.11+），仅在接收端实际哈希一致后标记验收。其他旧设备独有文件及无固定哈希的接触表等仍需源端盘点；未发现不等于不存在。未取得的目标版本和待核卷只登记，不能要求接手方重新寻找已下载材料，也不把未开展研究作为交接完成的替代指标。

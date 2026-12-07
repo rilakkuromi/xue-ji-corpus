@@ -48,5 +48,16 @@
     "previous_research": "recoverable historical summaries reconciled with evidence; full earlier records unavailable; no additional unique saved commit established",
     "recover": "administrator supply original worktree git status, unpushed git log and hash inventory"
   },
-  "coordination": "Project controller must synchronize main baseline and resolve common CI policy; only then approve Draft PR to rilakkuromi/main."
+  "coordination": "Project controller must synchronize main baseline and resolve common CI policy; only then approve Draft PR to rilakkuromi/main.",
+  "independent_transfer": {
+    "source_commit": "4707d0b5e0d6a584a83ba365dc6bee5412ec4e44",
+    "manifest": "handoff/TRANSFER_MANIFEST.json",
+    "receipt": "handoff/independent_transfer_receipt_20261207.json",
+    "scope": {
+      "visible_previous_workspace": "All identified relevant previous workspace payloads included: XJ02 full and priority ZIP, legacy source ZIP, BYJL original and six PNG derivatives. Duplicate copies are covered by equal hashes. 52 exact historical boundary bytes restored. Current accessible materials only.",
+      "other_devices": "unverified; no authority or access to original Work/Codex working trees or all historical records",
+      "unlocated": "Historical contact sheets or other transient intermediates without recovered bytes or pinned digest, if any, not certified preserved. Other device unpushed/uncommitted files remain unknown."
+    },
+    "status": "blocked_pending_receiver_access_and_unknown_other_device_assets"
+  }
 }

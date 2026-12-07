@@ -1,6 +1,6 @@
 {
-  "batch": "007-handoff",
-  "previous_commit": "75c306cfc785e795c469df072378d048010fface",
+  "batch": "008-independent-transfer",
+  "previous_commit": "4707d0b5e0d6a584a83ba365dc6bee5412ec4e44",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/xj01-bibliography",
   "completed": [
@@ -20,7 +20,8 @@
     "private Library three objects copied and all three raw bytes readback verified; 2 complete primary PDFs persisted",
     "26 primary volume start/end pairs visually reviewed: BYCY20 20 and MYZZ 6; BYJL title and colophon partial",
     "Batch006: recovered NCL-06248-0015 from full XJ02 handoff ZIP; original hash and 54 pages verified; private Library persisted and independently re-materialized with matching hash; body end p53 and opening p3 visually reviewed",
-    "V2: 32 original Git files re-read and SHA256 recorded; 4 NCL PDFs rehashed, FRLF original recovered; six BYJL derivatives secured and rehashed; NAJ seven original segments rehashed as distinct witness. No new visual boundary reviews."
+    "V2: 32 original Git files re-read and SHA256 recorded; 4 NCL PDFs rehashed, FRLF original recovered; six BYJL derivatives secured and rehashed; NAJ seven original segments rehashed as distinct witness. No new visual boundary reviews.",
+    "V2.1: 52/52 historical boundary PNGs exactly restored; six portable packages (63 direct members, 1230568431 bytes) plus process archive persisted to controlled staging and actually read back; standalone restore verification passed without reading prior source directory."
   ],
   "counts": {
     "works": 25,
@@ -50,7 +51,7 @@
     "FRLF 24 boundaries, original retained",
     "DXT WKXF original and 7 boundaries; separate NAJ witness available",
     "NLC 1538 5-juan four PDFs and five boundaries",
-    "26 earlier pairs historical PNGs recovery; new account authorization",
+    "independent recipient authorization, remaining inaccessible old environments and unlocated contact sheets",
     "CI failures, baseline coordination; SKQS v20-77 and other witnesses"
   ],
   "run": {
@@ -70,5 +71,11 @@
     "Visual boundary checks are model review, not expert/full collation. No new workflow run observed for batch004 head.",
     "Batch006 supersedes BYJL partial status; no fresh corpus CI or new external image downloads. Other three private objects not rehashed this batch. Rendering hash is derivative.",
     "007 supersedes old missing FRLF state. 27/58 unchanged; no new formal Python catalogue or CI success. Earlier execution records and other devices not completely accessible."
-  ]
+  ],
+  "transfer": {
+    "manifest": "handoff/TRANSFER_MANIFEST.json",
+    "receipt": "handoff/independent_transfer_receipt_20261207.json",
+    "acceptance": "blocked_pending_receiver_access_and_other_device_inventory",
+    "new_research": false
+  }
 }

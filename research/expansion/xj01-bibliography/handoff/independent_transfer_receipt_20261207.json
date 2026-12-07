@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "scope": "XJ-01 independent transfer archival acceptance; no new research",
+  "prior_handoff": "4707d0b5e0d6a584a83ba365dc6bee5412ec4e44",
+  "manifest_commit": "f587cd42b8a8eea5f8d89eaef5106a72f2ef8ca1",
+  "manifest_sha256": "57dd1e0ed6dd517681cd3c74277b7a80204d5dfdc892c7fba91971e5ea3ff26d",
+  "archive_test": {
+    "status": "pass",
+    "packages": [
+      {
+        "filename": "XJ01-transfer-A-NCL-FRLF.zip",
+        "bytes": 172033613,
+        "sha256": "fd4d98e7a1d81f8306c6a6ed816a6a61e10a546c0df236aedee9d38fcc9f12d2",
+        "verified_entries": 1,
+        "status": "pass"
+      },
+      {
+        "filename": "XJ01-transfer-B-XJ03-original.zip",
+        "bytes": 252505480,
+        "sha256": "1b7efac619154d2e354a14890a2a0534155438313f49a289b520adb7d5b816e1",
+        "verified_entries": 1,
+        "status": "pass"
+      },
+      {
+        "filename": "XJ01-transfer-C-NCL-MYZZ-BYJL.zip",
+        "bytes": 189622058,
+        "sha256": "5443fdacfebb3f8d01a0b9e945655cd93126a4c375e2cbc09a4fec7e8d1b1126",
+        "verified_entries": 55,
+        "status": "pass"
+      },
+      {
+        "filename": "XJ01-transfer-D-NAJ-auxiliary.zip",
+        "bytes": 196085515,
+        "sha256": "ec3346e05a65a57e3d47060cb48cca1488e62be14b139d4de8f26f2b72a39d9a",
+        "verified_entries": 3,
+        "status": "pass"
+      },
+      {
+        "filename": "XJ01-transfer-E-XJ02-handoffs.zip",
+        "bytes": 169815160,
+        "sha256": "0f24019140d189418ba6821b2059f7794cbb37ddda8169b8a77b781126d977bf",
+        "verified_entries": 2,
+        "status": "pass"
+      },
+      {
+        "filename": "XJ01-transfer-F-historical-input.zip",
+        "bytes": 250506605,
+        "sha256": "cb3a4cee13d115018794ed76ed56f5bb66d4bec0d4587031cc8d62578690c445",
+        "verified_entries": 1,
+        "status": "pass"
+      }
+    ],
+    "total_bytes": 1230568431,
+    "verified_direct_members": 63,
+    "recovered_historical_png": 52,
+    "nested_zip_crc": "pass",
+    "method": "Actual Python 3.11+ verification using only freshly materialized delivery packages and manifest in a new directory; all six outer hashes, member hashes, internal manifests and nested ZIP CRC passed. No source workspace files read in restore test.",
+    "local_receipt_sha256": "275931bfcfa223e21a8ada25454490c7462ed387fb9ddfed31fed7c5d79d63e1"
+  },
+  "original_sources": {
+    "NCL_four_pdf_hashes": "all matched pinned originals",
+    "NAJ_three_zips_and_seven_members": "all matched auxiliary register",
+    "historical_boundary_images": "52/52 SHA256 exactly matched frozen queue; no new visual review"
+  },
+  "process_archive": {
+    "filename": "XJ01-transfer-process-records.zip",
+    "bytes": 10426,
+    "sha256": "1891854116bd60978a8ac2aaffa7b1c625b591c963d3b8054481bd41e4c5c23d",
+    "readback": "actual outer hash and CRC pass",
+    "members": [
+      {
+        "filename": "build_transfer.py",
+        "bytes": 6863,
+        "sha256": "432399a908cd1aaba58b7f492bc5d2ce2c813458a11a00131aef09288ab6856b"
+      },
+      {
+        "filename": "verify_transfer.py",
+        "bytes": 2417,
+        "sha256": "c109b8245db88dd0b7114ba237ddbb76459c2cd5ec95c3b734777c92191975f4"
+      },
+      {
+        "filename": "RESTORE_RECEIPT.json",
+        "bytes": 1606,
+        "sha256": "275931bfcfa223e21a8ada25454490c7462ed387fb9ddfed31fed7c5d79d63e1"
+      },
+      {
+        "filename": "TRANSFER_MANIFEST.json",
+        "bytes": 14998,
+        "sha256": "57dd1e0ed6dd517681cd3c74277b7a80204d5dfdc892c7fba91971e5ea3ff26d"
+      }
+    ]
+  },
+  "storage": {
+    "current": "personal controlled Library staging folder: 中医大模型/XJ01_独立移交包_20261207",
+    "actual_same_account_readback": true,
+    "independent_account_destination": null,
+    "recipient_access_verified": false,
+    "public_repo_visibility": "public",
+    "publication": "No restricted PDFs or PNGs pushed to public GitHub. Authorized transfer destination must be registered and receiver must read bytes and run verification; staging alone is not acceptance."
+  },
+  "local_scope": {
+    "visible_previous_workspace": "All identified relevant previous workspace payloads included: XJ02 full and priority ZIP, legacy source ZIP, BYJL original and six PNG derivatives. Duplicate copies are covered by equal hashes. 52 exact historical boundary bytes restored. Current accessible materials only.",
+    "other_devices": "unverified; no authority or access to original Work/Codex working trees or all historical records",
+    "unlocated": "Historical contact sheets or other transient intermediates without recovered bytes or pinned digest, if any, not certified preserved. Other device unpushed/uncommitted files remain unknown."
+  },
+  "acceptance": {
+    "criterion": "Independent new Agent uses GitHub and registered accessible assets only, without old device/account/conversations.",
+    "status": "blocked_pending_receiver_access_and_unknown_other_device_assets",
+    "portable_restore_test": "passed",
+    "independent_recipient_test": "not executed",
+    "research_tasks": "unchanged; missing never-acquired originals and future research documented, not acceptance prerequisites unless prior acquired evidence exists",
+    "formal_ci": "prior failures remain documented; not a transfer criterion by itself"
+  },
+  "next": "Authorize a receiver-accessible controlled storage location, copy the staged packages without alteration, register its locator in GitHub, run the exact verification script from recipient environment and record result; resolve any other-device evidence inventory before declaring full lossless transfer."
+}

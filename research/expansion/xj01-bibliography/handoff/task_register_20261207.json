@@ -82,11 +82,11 @@
     },
     {
       "id": "XJ01-T09",
-      "name": "历史26对派生图",
-      "status": "已完成但尚未持久化",
+      "name": "历史26对派生图原字节恢复",
+      "status": "已受控归档",
       "priority": "P1",
-      "evidence": "assets/volume_review_queue.jsonl",
-      "next": "原图文件未逐个找到；源PDF+页码+PyMuPDF1.26.7方法恢复，比较历史哈希"
+      "evidence": "handoff/TRANSFER_MANIFEST.json; handoff/independent_transfer_receipt_20261207.json",
+      "next": "52/52历史SHA256完全匹配；包C保存，等待接收方授权回读"
     },
     {
       "id": "XJ01-T10",
@@ -110,7 +110,7 @@
       "status": "阻塞",
       "priority": "P0",
       "evidence": "handoff/asset_register_20261207.json",
-      "next": "管理员授权导出，接手端实际重新哈希"
+      "next": "六个包及过程包已在受控暂存区回读；管理员提供接收方授权位置，实际交付后独立验收"
     },
     {
       "id": "XJ01-T13",
@@ -151,6 +151,14 @@
       "priority": "P0",
       "evidence": "HANDOFF.md; RESUME_PROMPT.md; handoff/",
       "next": "本轮只固化，不扩大研究"
+    },
+    {
+      "id": "XJ01-T18",
+      "name": "独立移交包封装与新目录恢复验证",
+      "status": "已受控归档",
+      "priority": "P0",
+      "evidence": "handoff/TRANSFER_MANIFEST.json; handoff/independent_transfer_receipt_20261207.json",
+      "next": "实际跨账号授权、接收端独立校验；不扩大研究"
     }
   ],
   "not_observed": {
@@ -169,5 +177,13 @@
     "independent_naj_witness": "7卷另计",
     "new_cases": 0,
     "new_expert_reviews": 0
+  },
+  "transfer_acceptance": {
+    "criterion": "Independent new Agent uses GitHub and registered accessible assets only, without old device/account/conversations.",
+    "status": "blocked_pending_receiver_access_and_unknown_other_device_assets",
+    "portable_restore_test": "passed",
+    "independent_recipient_test": "not executed",
+    "research_tasks": "unchanged; missing never-acquired originals and future research documented, not acceptance prerequisites unless prior acquired evidence exists",
+    "formal_ci": "prior failures remain documented; not a transfer criterion by itself"
   }
 }
