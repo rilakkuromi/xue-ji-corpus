@@ -1,0 +1,77 @@
+{
+  "method": "raw base64 readback; SHA256; compare recorded Git blob when present",
+  "results": [
+    {
+      "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P075.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1421,
+      "sha256": "179527776f12a2ac29ddd45d7a2b905928c6f732a804fd2b25b1d48191311678",
+      "git_blob_sha": "aca8e76fa7024e71b0babbd09cf6b30e499f3570",
+      "expected_blob": "aca8e76fa7024e71b0babbd09cf6b30e499f3570",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P080.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1057,
+      "sha256": "eefa2aff851bfccdfb53af6fbdbe11a71ac4ed60e5cd5d8d7b4c39a63ef5bc21",
+      "git_blob_sha": "14a9179316fac9bf02ab2e35b805a32a58c9363e",
+      "expected_blob": "14a9179316fac9bf02ab2e35b805a32a58c9363e",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P081.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1605,
+      "sha256": "f81e3efd2d03be76ce8c3c12c93420a43912ec50d0b2954b5663066bc8b28259",
+      "git_blob_sha": "3aae23afa666186268e9618ad575de2823d912da",
+      "expected_blob": "3aae23afa666186268e9618ad575de2823d912da",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P087.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1413,
+      "sha256": "3284648f955f929f4bae44414b866bc398d19bbc5be3e9f1615e042243f60188",
+      "git_blob_sha": "dca2daf4c40d490e6f8a1b29be76ccee98ef028b",
+      "expected_blob": "dca2daf4c40d490e6f8a1b29be76ccee98ef028b",
+      "match": true
+    },
+    {
+      "path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P086.md",
+      "ref": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+      "bytes": 1745,
+      "sha256": "08dff3f043c529327543d14d797ad9be65b40eab8fd3a1ae5db2d16b6884d5b5",
+      "git_blob_sha": "be0538c5e56f357d2f608c231373e86096d3352a",
+      "expected_blob": "be0538c5e56f357d2f608c231373e86096d3352a",
+      "match": true
+    },
+    {
+      "path": "research/print_case_reviews/BYCY_V5_L0046_2026-11-02.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "bytes": 1458,
+      "sha256": "9800f33828efd666988d76cd50a3072baa07c22f751909ba93fcf19e52a10252",
+      "git_blob_sha": "3bdd765bfe314cdfa152bbfc771bf99cafaa7b25",
+      "expected_blob": null,
+      "match": true
+    },
+    {
+      "path": "research/samples/print_case_bycy_v5_l0046_2026-11-02.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "bytes": 19859,
+      "sha256": "d4d483d49c8ef08e56b72bd0ae1457b12cb4af27191452a763bb10c8a97192c8",
+      "git_blob_sha": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+      "expected_blob": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+      "match": true
+    },
+    {
+      "path": "research/print_case_reviews/KCLY_H1_P012_2026-10-28.json",
+      "ref": "be3391e298527799dccb4812f6e3adba85266937",
+      "bytes": 3034,
+      "sha256": "5a7c23458d1ff1739dfc58b77adef21a31a086518e127fbefb33f0b54eba3e4d",
+      "git_blob_sha": "df8884b718e04c2586b6aba42bf4e96a0beaf6c8",
+      "expected_blob": null,
+      "match": true
+    }
+  ]
+}
