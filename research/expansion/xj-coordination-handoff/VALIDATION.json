@@ -1,0 +1,76 @@
+{
+  "as_of": "2026-12-07",
+  "verified_commit": "f7cdc7e91c996a998c89d3ab4393321bd7897067",
+  "verification": "Remote UTF-8 reread, actual SHA-256 computed from bytes, JSON parse, task IDs, baseline tree diff and main refs. Not full corpus validation.",
+  "files": [
+    {
+      "path": "research/expansion/xj-coordination-handoff/RESEARCH_BASELINE.md",
+      "bytes": 7261,
+      "sha256": "90c393cb2d2a116806649fff464b8fa781cdf1eaccbf82b5cb4c72ba1ff621de",
+      "git_blob_sha": "1e87362fcbcab45a1224dd2a83aae437d29478f4",
+      "json_valid": null
+    },
+    {
+      "path": "research/expansion/xj-coordination-handoff/AGENT_PROTOCOL.md",
+      "bytes": 6664,
+      "sha256": "07a50fea5a7c3954eb206e5b1192d3be8305f89fe6d9be51382fffde1eae524c",
+      "git_blob_sha": "b8d160070243894d61e970b431ee0f0834d8e46e",
+      "json_valid": null
+    },
+    {
+      "path": "research/expansion/xj-coordination-handoff/ASSETS.json",
+      "bytes": 11633,
+      "sha256": "9f6355c12182147c458c3dabf2ef54d541c2a52f352064a90e13134f1302a3ca",
+      "git_blob_sha": "165938c147a6eeec8885f3780d89b5f5ae30ed2a",
+      "json_valid": true
+    },
+    {
+      "path": "research/expansion/xj-coordination-handoff/TASKS.json",
+      "bytes": 4936,
+      "sha256": "3717bc9dfdd8a2952d071a84d37c901754240d7881b96f9d1a1e06bd06147def",
+      "git_blob_sha": "27eddd4f13bf0e7a29c2cb307315d477157810be",
+      "json_valid": true
+    },
+    {
+      "path": "research/expansion/xj-coordination-handoff/MIGRATION.json",
+      "bytes": 3896,
+      "sha256": "afea7a1d03c8eb987ad0cedb239ca3bb2de5f234eadc25709d721ef599d49551",
+      "git_blob_sha": "a3cd4a5e05c0f4ea36276218b142dca914d701d6",
+      "json_valid": true
+    },
+    {
+      "path": "research/expansion/xj-coordination-handoff/HANDOFF.md",
+      "bytes": 3679,
+      "sha256": "3b45be005d045ae3b38ad908f613473b9ae4ed94abe82fea447973f0ef889ea6",
+      "git_blob_sha": "fa52285c822e611290df7da086bf8e10215a2499",
+      "json_valid": null
+    }
+  ],
+  "checks": {
+    "all_six_files_read": true,
+    "all_three_json_parse": true,
+    "thirteen_specialist_pointers": true,
+    "unique_task_ids": true,
+    "eleven_history_prs": true,
+    "only_expected_files_changed": true,
+    "hash_selftest": true,
+    "tree_not_truncated": true,
+    "both_mains_unchanged": true
+  },
+  "changed_paths": [
+    "research/expansion/xj-coordination-handoff/AGENT_PROTOCOL.md",
+    "research/expansion/xj-coordination-handoff/ASSETS.json",
+    "research/expansion/xj-coordination-handoff/HANDOFF.md",
+    "research/expansion/xj-coordination-handoff/MIGRATION.json",
+    "research/expansion/xj-coordination-handoff/RESEARCH_BASELINE.md",
+    "research/expansion/xj-coordination-handoff/TASKS.json"
+  ],
+  "main_shas": [
+    "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a"
+  ],
+  "python_full_corpus": "not_run",
+  "ci": "not_checked_in_this_record",
+  "local_device": "not_accessible",
+  "notes": "This record verifies the six files at the preceding fixed commit. No self-hash. ASSETS own_assets status is precommit snapshot; this record establishes their actual persistence."
+}
