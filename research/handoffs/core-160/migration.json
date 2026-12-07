@@ -1,0 +1,165 @@
+{
+  "specialty": "XJ-CORE-160",
+  "historical_upstream": "caic99/xue-ji-corpus",
+  "historical_main_at_audit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "control_repository": "rilakkuromi/xue-ji-corpus",
+  "control_main_at_audit": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+  "control_branch": "research/core-160-handoff-v2",
+  "control_branch_inherited_snapshot": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "inherited_tree": "dc43c1df8fd319ca0263e31f266216915f7a0461",
+  "baseline_delta": {
+    "control_main_only": 0,
+    "specialty_snapshot_only": 106,
+    "owner": "project control"
+  },
+  "historical_prs": [
+    {
+      "historical_pr": "https://github.com/caic99/xue-ji-corpus/pull/1",
+      "head_repository": "rilakkuromi/xue-ji-corpus",
+      "head_branch": "research/case-retrieval-v1",
+      "head_sha": "ca619fd4bb24c5819c159ee4ae9d2f2bbaa9a5f1",
+      "state": "historically_merged",
+      "historical_acceptance_sha": "163bf59ce4bdb0aab65b8296099d335e98d6bc4f",
+      "control_branch": "research/core-160-handoff-v2",
+      "control_base_sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "path": "research/samples/manifest_160_v1.csv",
+      "reverified": "identical tree after historical rebase"
+    },
+    {
+      "historical_pr": "https://github.com/caic99/xue-ji-corpus/pull/2",
+      "head_repository": "rilakkuromi/xue-ji-corpus",
+      "head_branch": "research/evidence-audit-v2",
+      "head_sha": "5da54f017a1816cba33d4457c188bb083647da49",
+      "state": "historically_merged",
+      "historical_acceptance_sha": "3d07e0af9692c81bcfbc5ab14317cb31987a1771",
+      "control_branch": "research/core-160-handoff-v2",
+      "control_base_sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "path": "research/samples/close_read_160_v1.jsonl",
+      "reverified": "identical tree after historical rebase"
+    },
+    {
+      "historical_pr": "https://github.com/caic99/xue-ji-corpus/pull/3",
+      "head_repository": "rilakkuromi/xue-ji-corpus",
+      "head_branch": "research/simplified-reading",
+      "head_sha": "c3f6a72768a58edc087680ec8859d6631b0fa00e",
+      "state": "historically_merged",
+      "historical_acceptance_sha": "206e36650096c03b636b2b51476cff52172f72bb",
+      "control_branch": "research/core-160-handoff-v2",
+      "control_base_sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "path": "research/reading_batches",
+      "reverified": "Git ancestor"
+    },
+    {
+      "historical_pr": "https://github.com/caic99/xue-ji-corpus/pull/4",
+      "head_repository": "rilakkuromi/xue-ji-corpus",
+      "head_branch": "reading/zh-hans-reviewed-90",
+      "head_sha": "f770aa7409e05c3ab43c6ca2b79b4e50afffa35e",
+      "state": "historically_merged",
+      "historical_acceptance_sha": "f6507fb6d994ba2f8cad65461d4342a8dad6d855",
+      "control_branch": "research/core-160-handoff-v2",
+      "control_base_sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "path": "research/simplified_reading",
+      "reverified": "Git ancestor"
+    },
+    {
+      "historical_pr": "https://github.com/caic99/xue-ji-corpus/pull/5",
+      "head_repository": "rilakkuromi/xue-ji-corpus",
+      "head_branch": "research/vernacular-pilot-24",
+      "head_sha": "7bf2d34fcafc6655a095ae1439af2fb98f9d546c",
+      "state": "historically_merged",
+      "historical_acceptance_sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "control_branch": "research/core-160-handoff-v2",
+      "control_base_sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "path": "research/vernacular_reading",
+      "reverified": "Git ancestor"
+    },
+    {
+      "historical_pr": "https://github.com/caic99/xue-ji-corpus/pull/6",
+      "head_repository": "rilakkuromi/xue-ji-corpus",
+      "head_branch": "research/scan-image-archive",
+      "head_sha": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "state": "historically_merged",
+      "historical_acceptance_sha": "0283c69fa558ab81e2dfdb6e2f8e196201859f99",
+      "control_branch": "research/core-160-handoff-v2",
+      "control_base_sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "path": "research/scan_images",
+      "reverified": "Git ancestor"
+    }
+  ],
+  "parallel_deliveries": [
+    {
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/lyjy-ztly-fixed-samples",
+      "sha": "006361bf7fb4a447a3cf04d7844fb9aa14492a01",
+      "state": "control_branch_pending_review",
+      "historical_upstream_integration": "e192d339d613dec04b487067bab2bd4ebf7ea6e1",
+      "verification": {
+        "changed_files": 54,
+        "byte_identical_at_base": 54
+      }
+    },
+    {
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/lzwkfh-fixed-ten",
+      "sha": "55e7c3d77e6ee7d9614d1ce7c95356d8e24db2ec",
+      "state": "control_branch_pending_review",
+      "historical_upstream_integration": "668cdc7ed7b9f4a37ffb16da1386289df9b9311e",
+      "verification": {
+        "changed_files": 40,
+        "byte_identical_at_base": 40
+      }
+    },
+    {
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/wksy-v3-final-five",
+      "sha": "f6f9af4b3eff102162a236adefc6a248edbb1fa0",
+      "state": "control_branch_pending_review",
+      "historical_upstream_integration": "0fa5255b6dd00c8305a449b56b598fdf5495f98c",
+      "verification": {
+        "changed_files": 19,
+        "byte_identical_at_base": 19
+      }
+    }
+  ],
+  "main_direct_deliveries": {
+    "0283c69": "0283c69fa558ab81e2dfdb6e2f8e196201859f99",
+    "e192d33": "e192d339d613dec04b487067bab2bd4ebf7ea6e1",
+    "4ec7c92": "4ec7c92b2f0f199022bb1903572d816409546298",
+    "eaacf3b": "eaacf3b3e1b61f0de30af7a97506e7069e1b5820",
+    "0b6208d": "0b6208d000c0ef2823456a970f60b14782183dfa"
+  },
+  "local_branch": {
+    "branch": "research/kcly-audit-v3",
+    "tips": [
+      "fe4134e848e88d0d1d8bbe1197496551a8572754",
+      "93f0b2e020e3e5adbf4d05d6cb5c76a45b32bca5"
+    ],
+    "state": "committed_not_pushed",
+    "verification": "git cherry: both patch-equivalent",
+    "retained": "controlled bundle"
+  },
+  "external_dependencies": [
+    {
+      "specialty": "XJ-01",
+      "branch": "research/xj01-bibliography",
+      "sha": "75c306cfc785e795c469df072378d048010fface",
+      "verified_path": "research/expansion/xj01-bibliography/checkpoint.json",
+      "state": "control_branch_pending_review"
+    }
+  ],
+  "historic_failed_checks": [
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "run": 46664892510,
+      "state": "failed",
+      "superseded_by": "https://github.com/caic99/xue-ji-corpus/actions/runs/46810707263"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "run": 46665334575,
+      "state": "failed",
+      "superseded_by": "https://github.com/caic99/xue-ji-corpus/actions/runs/46810707263"
+    }
+  ],
+  "baseline_cutover": "pending_project_control"
+}

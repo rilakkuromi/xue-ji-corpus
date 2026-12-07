@@ -1,0 +1,155 @@
+{
+  "specialty": "XJ-CORE-160",
+  "as_of": "2026-12-07",
+  "states": {
+    "control_main_merged": "已合并至主控仓库",
+    "control_branch_pending_review": "已保存至主控仓库研究分支，待审核",
+    "historical_upstream_only": "已完成但仍位于历史上游仓库",
+    "committed_not_pushed": "已完成但尚未 Push",
+    "completed_not_persisted": "已完成但尚未持久化",
+    "downloaded_not_archived": "已下载但尚未归档",
+    "in_progress": "正在推进",
+    "blocked": "阻塞",
+    "not_started": "待开展",
+    "unable_to_verify": "无法核实",
+    "controlled_local_verified": "受控本机已保存并验证"
+  },
+  "tasks": [
+    {
+      "id": "CORE-RELEASE",
+      "state": "control_branch_pending_review",
+      "priority": "P0",
+      "scope": "160案阶段成果与交接文件",
+      "dependencies": [
+        "CONTROL-BASELINE"
+      ],
+      "next_action": "总控核验承接范围和集成时序"
+    },
+    {
+      "id": "CONTROL-BASELINE",
+      "state": "blocked",
+      "priority": "P0",
+      "scope": "主控共享基线尚未正式切换",
+      "dependencies": [
+        "项目总控"
+      ],
+      "next_action": "核对106提交差异与其他在途分支，明确整合基线"
+    },
+    {
+      "id": "VAULT-ACCESS",
+      "state": "blocked",
+      "priority": "P0",
+      "scope": "受控资料库已在本机固化",
+      "dependencies": [
+        "项目总控、资料保管人"
+      ],
+      "next_action": "指定共享受控位置并用非持有者账号试取一个原件"
+    },
+    {
+      "id": "KCLY-LOCAL-HISTORY",
+      "state": "committed_not_pushed",
+      "priority": "P2",
+      "scope": "本地两提交的内容在历史主线上有等价补丁",
+      "dependencies": [],
+      "next_action": "保留本机受控 bundle，避免重复入库"
+    },
+    {
+      "id": "EXPERT-PACK",
+      "state": "unable_to_verify",
+      "priority": "P0",
+      "scope": "离线审核原件及覆盖范围",
+      "dependencies": [
+        "EXPERT-OFFLINE-HTML"
+      ],
+      "next_action": "取得原件与案号列表，校验版本与覆盖后再补缺"
+    },
+    {
+      "id": "EXPERT-RETURN",
+      "state": "unable_to_verify",
+      "priority": "P0",
+      "scope": "专家回传与审定",
+      "dependencies": [
+        "EXPERT-PACK"
+      ],
+      "next_action": "在受控目录逐条登记专家证据，按案号落实"
+    },
+    {
+      "id": "EXPERT-RECONCILE",
+      "state": "not_started",
+      "priority": "P1",
+      "scope": "51项字词与句读待核、完整专家审定",
+      "dependencies": [
+        "专家反馈、独立文献见证"
+      ],
+      "next_action": "按待核清单逐案处理并保留各版本"
+    },
+    {
+      "id": "RET-10",
+      "state": "unable_to_verify",
+      "priority": "P1",
+      "scope": "离线检索验证试验包",
+      "dependencies": [
+        "原交付文件"
+      ],
+      "next_action": "取得原件、复跑并补登记"
+    },
+    {
+      "id": "RET-EVAL",
+      "state": "not_started",
+      "priority": "P1",
+      "scope": "正式盲测与检索评估",
+      "dependencies": [
+        "RET-10、专家相关性判定"
+      ],
+      "next_action": "扩充模拟负例，控制时序与人物归属；维持正式查询隔离"
+    },
+    {
+      "id": "EVENT-EXTEND",
+      "state": "not_started",
+      "priority": "P2",
+      "scope": "全量事件轴与人物复核",
+      "dependencies": [
+        "八案试点、专家标注规范"
+      ],
+      "next_action": "先验证现有试点，再按批扩展"
+    },
+    {
+      "id": "BIB-EXPANSION",
+      "state": "control_branch_pending_review",
+      "priority": "P1",
+      "scope": "书目扩展的专项交付",
+      "dependencies": [
+        "XJ-01"
+      ],
+      "next_action": "使用 bibliography 分支 Batch006 已核对入口，不重复清查"
+    },
+    {
+      "id": "CORPUS-COMPLETENESS",
+      "state": "not_started",
+      "priority": "P2",
+      "scope": "现有八书的漏收发现与跨书重出",
+      "dependencies": [
+        "XJ-08、XJ-09、XJ-10"
+      ],
+      "next_action": "按总控划分对接，71对候选重出需另行裁定"
+    }
+  ],
+  "handoff_acceptance": {
+    "definition": "按可独立重建的交接项计数，研究进度另计",
+    "complete": [
+      "公开核心源码及数据",
+      "原始历史及迁移映射",
+      "范围决策与复核方法",
+      "未提交及未推送资产定位",
+      "受控资产本机落实",
+      "本地工程验证及历史检查记录",
+      "任务依赖及接续指令",
+      "书目扩展承接位置"
+    ],
+    "partial_or_missing": [
+      "受控库跨设备访问",
+      "专家审核包及回传原件",
+      "离线检索验证包原件"
+    ]
+  }
+}
