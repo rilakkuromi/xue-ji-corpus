@@ -145,3 +145,8 @@ done
 ### V2.1 既有资产实际恢复核验结论
 
 已从主控仓库直接取回并计算146项固定资产的实际字节与SHA-256：36项直接研究资产、78项文本依赖、32项已归档整页/裁图，累计55,103,123字节（按引用项计，非去重仓库容量）。78项文本全部读取成功，其中46项已有预期Git blob全部一致；32项图像全部与历史归档SHA-256一致；29/29个权威映射证据案均有可访问的归档图像。零已知清单内资产回读失败。详细逐项实际哈希和固定来源见 [repository_only_acceptance_v2.json](https://github.com/rilakkuromi/xue-ji-corpus/blob/8c25cae8246643226aab240e174066cebbcb3065/knowledge_engineering/ke01_symptom_semantics/repository_only_acceptance_v2.json)，此前分批回读记录也在本分支。未改变研究数据、未新增研究结论、未修改main。GitHub接口字节恢复已完成；独立干净checkout的专项验收 [47811062300](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811062300) 最后查询仍queued，不冒称通过。项目级入口尚待总控汇入；接收方必须拥有主控仓库读取权限，但不需要原ChatGPT账号、历史对话或原设备。此前完整度百分比不再作为验收判据。
+
+
+### V2.2 独立恢复验收闭环（2026-12-07，优先于此前 queued 状态）
+
+GitHub Actions [47811062300](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811062300) 已回读为 completed/success，job 146601256314。固定 workflow commit `5a6f67839aedb6038ec2665be3d9a75359198dd2`、实际测试 payload `805dbceef24334ea7fb3da8709d77c1545bf5ea0`；干净 checkout、从主控仓库取共享书影及验证 refs、执行 `verify_repository_only_restore.py` 三个必要步骤均 completed/success。此前146项字节及哈希的逐项记录仍见 `repository_only_acceptance_v2.json`（固定 ref `8c25cae8246643226aab240e174066cebbcb3065`）。当前已知已登记资产可独立恢复，未修改研究成果或 main；本次验收不代表专家审定、全项目验证、未知旧设备资产不存在或实际接收方权限已核验。项目总控负责纳入统一 PROJECT_HANDOFF.md 及正式专项注册表；接收方不需另外接收专项 prompt。旧设备未登记资产若实际发现由移交方补归档，不能转嫁接收方。原设备未能在本轮访问，因此不得宣称所有潜在本地资产无损移交已经证实。未完成研究仍仅登记，不继续开展。
