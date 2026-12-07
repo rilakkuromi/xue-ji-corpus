@@ -1,0 +1,129 @@
+{
+  "batch": [
+    "XJ-BYCY-C-V5-L0026",
+    "XJ-BYCY-C-V5-L0028",
+    "XJ-KCLY-C-H1-P009-1",
+    "XJ-KCLY-C-H1-P010-1",
+    "XJ-LYJY-C-V1-P090",
+    "XJ-LYJY-C-V1-P092",
+    "XJ-NKCZ-C-V1-P011-1",
+    "XJ-NKCZ-C-V1-P024-1",
+    "XJ-NKCZ-C-V1-P026-1",
+    "XJ-NKZY-C-V1-P021-1"
+  ],
+  "remaining": [
+    "XJ-NKZY-C-V1-P023-1",
+    "XJ-WKSY-C-V2-P122-1",
+    "XJ-WKSY-C-V2-P126-1",
+    "XJ-ZTLY-C-V1-P039-1"
+  ],
+  "versions": {
+    "scans": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+    "translation": "921cf2922a5ebe668c4bf03b823c18818cb3efc8",
+    "simplified": "668cdc7ed7b9f4a37ffb16da1386289df9b9311e"
+  },
+  "pages": [
+    "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0005.jpg",
+    "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0006.jpg",
+    "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0005.jpg",
+    "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0006.jpg",
+    "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0034.jpg",
+    "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0035.jpg",
+    "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0008.jpg",
+    "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0012.jpg",
+    "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0013.jpg",
+    "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0010.jpg"
+  ],
+  "verified_images": [
+    {
+      "path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0005.jpg",
+      "sha256": "927d0769e7824edc08ccf811c80ac87dc342cef440ab5dcac31fe405090eb6c5",
+      "bytes": 1685527,
+      "size": [
+        3400,
+        2457
+      ]
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0006.jpg",
+      "sha256": "0c37de52e2296d798cc51f7155ac6bf3f101ec89ddd3de110622091b39d06452",
+      "bytes": 1716530,
+      "size": [
+        3400,
+        2457
+      ]
+    },
+    {
+      "path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0005.jpg",
+      "sha256": "062d31856436cdc77cf48812ed41bb7f2377436960b7e2f572cdde3b6745e6cc",
+      "bytes": 1697215,
+      "size": [
+        3400,
+        2434
+      ]
+    },
+    {
+      "path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0006.jpg",
+      "sha256": "ef09489a5ab86d82f01e1834f4b96e576e41228b2164ed207634b66bb570b3d2",
+      "bytes": 1768463,
+      "size": [
+        3400,
+        2457
+      ]
+    },
+    {
+      "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0034.jpg",
+      "sha256": "e05de19f060888f575aca39af53306cb7b07a40b2aaa13bad8f4ae8921d0ebee",
+      "bytes": 1602864,
+      "size": [
+        3400,
+        2457
+      ]
+    },
+    {
+      "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0035.jpg",
+      "sha256": "3a7840fb977c7e6bb32a146e2c0e4c71dcd2c15c8d63945c15f980904e7a916b",
+      "bytes": 2939614,
+      "size": [
+        3400,
+        2195
+      ]
+    },
+    {
+      "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0008.jpg",
+      "sha256": "1dff41b06012837611db801310aecaa8adc4f5358a144e94d5fa2d89013bb498",
+      "bytes": 1645716,
+      "size": [
+        3400,
+        2457
+      ]
+    },
+    {
+      "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0012.jpg",
+      "sha256": "73f43e7bc9a3d7b17d8f1ec6fb08e78050129c194217bb6656caae9bbd970dad",
+      "bytes": 1473650,
+      "size": [
+        3400,
+        2457
+      ]
+    },
+    {
+      "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0013.jpg",
+      "sha256": "0dc1c78aa0183acf7d402f6d417d54f3ed1699dcebd0ce34253c155282783992",
+      "bytes": 1610478,
+      "size": [
+        3400,
+        2457
+      ]
+    },
+    {
+      "path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0010.jpg",
+      "sha256": "235df2c900efbec066c45d410e2cd493d2aba8b4e39c08dbebc7a0cffa88feb3",
+      "bytes": 1726345,
+      "size": [
+        3400,
+        2457
+      ]
+    }
+  ]
+}

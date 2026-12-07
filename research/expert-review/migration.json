@@ -1,0 +1,244 @@
+{
+  "project_id": "XJ-ER",
+  "as_of": "2026-12-07",
+  "primary_repo": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/expert-review-handoff",
+  "branch_base": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+  "historical_repo": "caic99/xue-ji-corpus",
+  "remote_inventory": [
+    [
+      "rilakkuromi",
+      "head",
+      {
+        "sha": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+        "tree": "ec3b2fcd6441335c85a1be096b6cdd9c66a0cb54"
+      }
+    ],
+    [
+      "rilakkuromi",
+      "files",
+      {
+        "truncated": false,
+        "matches": []
+      }
+    ],
+    [
+      "rilakkuromi",
+      "prs",
+      []
+    ],
+    [
+      "rilakkuromi",
+      "921cf2922a5ebe668c4bf03b823c18818cb3efc8",
+      {
+        "status": "behind",
+        "ahead_by": 0,
+        "behind_by": 95,
+        "merge_base": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a"
+      }
+    ],
+    [
+      "rilakkuromi",
+      "668cdc7ed7b9f4a37ffb16da1386289df9b9311e",
+      {
+        "status": "behind",
+        "ahead_by": 0,
+        "behind_by": 79,
+        "merge_base": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a"
+      }
+    ],
+    [
+      "rilakkuromi",
+      "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      {
+        "status": "behind",
+        "ahead_by": 0,
+        "behind_by": 83,
+        "merge_base": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a"
+      }
+    ],
+    [
+      "caic99",
+      "head",
+      {
+        "sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "tree": "dc43c1df8fd319ca0263e31f266216915f7a0461"
+      }
+    ],
+    [
+      "caic99",
+      "files",
+      {
+        "truncated": false,
+        "matches": [
+          "research/scan_images/manifest.jsonl",
+          "research/vernacular_reading/pilot_24_v1.jsonl"
+        ]
+      }
+    ],
+    [
+      "caic99",
+      "prs",
+      [
+        {
+          "number": 6,
+          "title": "归档薛己医案原始书影（153 案）",
+          "state": "closed",
+          "head_sha": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+          "merge_commit_sha": "0283c69fa558ab81e2dfdb6e2f8e196201859f99",
+          "html_url": "https://github.com/caic99/xue-ji-corpus/pull/6",
+          "head_ref": "research/scan-image-archive"
+        },
+        {
+          "number": 5,
+          "title": "白话文译解层：固定160案中的155案译解（模型复审，待专家审定）",
+          "state": "closed",
+          "head_sha": "7bf2d34fcafc6655a095ae1439af2fb98f9d546c",
+          "merge_commit_sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "html_url": "https://github.com/caic99/xue-ji-corpus/pull/5",
+          "head_ref": "research/vernacular-pilot-24"
+        },
+        {
+          "number": 4,
+          "title": "新增薛己八书 90 案逐案校订简体阅读稿",
+          "state": "closed",
+          "head_sha": "f770aa7409e05c3ab43c6ca2b79b4e50afffa35e",
+          "merge_commit_sha": "f6507fb6d994ba2f8cad65461d4342a8dad6d855",
+          "html_url": "https://github.com/caic99/xue-ji-corpus/pull/4",
+          "head_ref": "reading/zh-hans-reviewed-90"
+        },
+        {
+          "number": 3,
+          "title": "research: 八书书影与简体校订（累计 106/160 案）",
+          "state": "closed",
+          "head_sha": "c3f6a72768a58edc087680ec8859d6631b0fa00e",
+          "merge_commit_sha": "206e36650096c03b636b2b51476cff52172f72bb",
+          "html_url": "https://github.com/caic99/xue-ji-corpus/pull/3",
+          "head_ref": "research/simplified-reading"
+        },
+        {
+          "number": 2,
+          "title": "research: 160案证据标注与86案整案书影对照",
+          "state": "closed",
+          "head_sha": "5da54f017a1816cba33d4457c188bb083647da49",
+          "merge_commit_sha": "3d07e0af9692c81bcfbc5ab14317cb31987a1771",
+          "html_url": "https://github.com/caic99/xue-ji-corpus/pull/2",
+          "head_ref": "research/evidence-audit-v2"
+        }
+      ]
+    ],
+    [
+      "caic99",
+      "921cf2922a5ebe668c4bf03b823c18818cb3efc8",
+      {
+        "status": "ahead",
+        "ahead_by": 11,
+        "behind_by": 0,
+        "merge_base": "921cf2922a5ebe668c4bf03b823c18818cb3efc8"
+      }
+    ],
+    [
+      "caic99",
+      "668cdc7ed7b9f4a37ffb16da1386289df9b9311e",
+      {
+        "status": "ahead",
+        "ahead_by": 27,
+        "behind_by": 0,
+        "merge_base": "668cdc7ed7b9f4a37ffb16da1386289df9b9311e"
+      }
+    ],
+    [
+      "caic99",
+      "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      {
+        "status": "ahead",
+        "ahead_by": 23,
+        "behind_by": 0,
+        "merge_base": "7fa20ae6ba4607045548ca291dbe21d65fe6104f"
+      }
+    ]
+  ],
+  "migration_actions": [
+    {
+      "kind": "fixed_git_dependencies",
+      "status": "已在主控仓库固定版本可读",
+      "commits": [
+        "921cf2922a5ebe668c4bf03b823c18818cb3efc8",
+        "668cdc7ed7b9f4a37ffb16da1386289df9b9311e",
+        "7fa20ae6ba4607045548ca291dbe21d65fe6104f"
+      ],
+      "action": "复用提交，不复制数据。主控 main 的公共基线留待总控。"
+    },
+    {
+      "kind": "specialty_assets",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "path": "research/expert-review/",
+      "action": "固化复建源、资产与任务台账及验收记录。"
+    },
+    {
+      "kind": "issued_html",
+      "status": "受控持久化",
+      "action": "复核两份原件的持久化副本，不将大型文件重复提交，主控索引并提供字节等同的复建程序。"
+    },
+    {
+      "kind": "legacy_materials",
+      "status": "已归档历史原型",
+      "action": "据实际回读归档预验和辅助装配材料，历史原型只供追溯，正式译解仍待专家审定。"
+    }
+  ],
+  "validation": {
+    "pinned_jsonl_blobs": true,
+    "delivered_matches_persistent_copies": true,
+    "clean_rebuild_byte_identical": true,
+    "browser": "Chromium 149.0.7827.55 / file URI / offline",
+    "github_actions": "本次交接未执行 GitHub Actions"
+  },
+  "completeness": {
+    "metric": "10项等权交接验收；不以医案全部发布或专家审定为分母",
+    "verified": 8,
+    "total": 10,
+    "percent": 80,
+    "checklist": [
+      {
+        "name": "范围与规范",
+        "verified": true
+      },
+      {
+        "name": "远端路径/分支/PR",
+        "verified": true
+      },
+      {
+        "name": "两批原件与 SHA-256",
+        "verified": true
+      },
+      {
+        "name": "两批案号与 4 案续接",
+        "verified": true
+      },
+      {
+        "name": "固定版本与书影台账",
+        "verified": true
+      },
+      {
+        "name": "可逐字节复建",
+        "verified": true
+      },
+      {
+        "name": "本地离线实测",
+        "verified": true
+      },
+      {
+        "name": "分支固化及接续指令",
+        "verified": true
+      },
+      {
+        "name": "专家实收与反馈台账",
+        "verified": false
+      },
+      {
+        "name": "旧设备和历史残留完整盘点",
+        "verified": false
+      }
+    ]
+  }
+}

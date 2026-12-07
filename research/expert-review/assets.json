@@ -1,0 +1,1012 @@
+{
+  "project_id": "XJ-ER",
+  "as_of": "2026-12-07",
+  "status_vocabulary": [
+    "已合并至主控仓库",
+    "已保存至主控仓库研究分支，待审核",
+    "已完成但仍位于历史上游仓库",
+    "已完成但尚未 Push",
+    "已完成但尚未持久化",
+    "已下载但尚未归档",
+    "正在推进",
+    "阻塞",
+    "待开展",
+    "无法核实",
+    "已在主控仓库固定版本可读",
+    "受控持久化",
+    "已归档历史原型",
+    "已完成技术验收",
+    "无需迁移"
+  ],
+  "controlled_artifacts": [
+    {
+      "name": "lizhai_expert_review_10.html",
+      "description": "第一批正式交付，保持原字节",
+      "status": "受控持久化",
+      "size_bytes": 27368877,
+      "sha256": "66a119f9aa8c0760f883fcdee65bce73c0932058f0826cc8650be7158c8e2ef7",
+      "url": "https://chatgpt.com/library?file_id=libfile_bc92f30b1acc81918932508f5edad31d&account_id=personal",
+      "access": "所有者或经其授权者；前两份 HTML 亦可从主控分支精确重建",
+      "rights": "按审阅用途留存；历史原型不可作为正式专家交付"
+    },
+    {
+      "name": "lizhai_expert_review_batch2_10.html",
+      "description": "第二批正式交付，保持原字节",
+      "status": "受控持久化",
+      "size_bytes": 23861084,
+      "sha256": "1e7f2f07ec6d309a60f8789ab89f235d39eb514832072950f343b9f9a622f90f",
+      "url": "https://chatgpt.com/library?file_id=libfile_c6bf3a15c9c08191a537a4291e27bb93&account_id=personal",
+      "access": "所有者或经其授权者；前两份 HTML 亦可从主控分支精确重建",
+      "rights": "按审阅用途留存；历史原型不可作为正式专家交付"
+    },
+    {
+      "name": "lizhai_expert_review_10_handoff.md",
+      "description": "第一批历史交接",
+      "status": "受控持久化",
+      "size_bytes": 7231,
+      "sha256": "075f643700bb560a4bd15c8825f2699b2337ac3128c3734d38fe7d8a15847fc3",
+      "url": "https://chatgpt.com/library?file_id=libfile_2426a66518d08191ba7a148bb53b5485&account_id=personal",
+      "access": "所有者或经其授权者；前两份 HTML 亦可从主控分支精确重建",
+      "rights": "按审阅用途留存；历史原型不可作为正式专家交付"
+    },
+    {
+      "name": "lizhai_expert_review_24_assembly_handoff.zip",
+      "description": "历史预验装配包",
+      "status": "已归档历史原型",
+      "size_bytes": 34334,
+      "sha256": "8bedfdca351a7daf9ce478427c341314a58cc62779ef7a9f9da62c207c9f25b1",
+      "url": "https://chatgpt.com/library?file_id=libfile_516411a870888191884f7a75ee56efef&account_id=personal",
+      "access": "所有者或经其授权者；前两份 HTML 亦可从主控分支精确重建",
+      "rights": "按审阅用途留存；历史原型不可作为正式专家交付"
+    },
+    {
+      "name": "lizhai_expert_review_24_preflight.html",
+      "description": "参与复建的旧预验模板",
+      "status": "已归档历史原型",
+      "size_bytes": 79744,
+      "sha256": "d0b4939bb204a7e92cc7b740b9ea94e0d395d9145524d094e1649f38766e9739",
+      "url": "https://chatgpt.com/library?file_id=libfile_8a061a5db7bc81919977b03ba1fdecf6&account_id=personal",
+      "access": "所有者或经其授权者；前两份 HTML 亦可从主控分支精确重建",
+      "rights": "按审阅用途留存；历史原型不可作为正式专家交付",
+      "main_repo_path": "research/expert-review/work/old/lizhai_expert_review_24_preflight.html"
+    },
+    {
+      "name": "lizhai_expert_review_24_vernacular_preview.html",
+      "description": "历史译解预览",
+      "status": "已归档历史原型",
+      "size_bytes": 70395,
+      "sha256": "b9e2e0f868174dbfbd433b96ee8fc991fae71db7acf54895e6635997f02b35ef",
+      "url": "https://chatgpt.com/library?file_id=libfile_c1d5cf117d4081918fe347b22b254708&account_id=personal",
+      "access": "所有者或经其授权者；前两份 HTML 亦可从主控分支精确重建",
+      "rights": "按审阅用途留存；历史原型不可作为正式专家交付"
+    },
+    {
+      "name": "lizhai_expert_review_24.html",
+      "description": "历史远程书影预览",
+      "status": "已归档历史原型",
+      "size_bytes": 54702,
+      "sha256": "fb4e72cd84eb68effce8b1da61aec02b793546ae5ac123e5dbc0c35cfc2a8f43",
+      "url": "https://chatgpt.com/library?file_id=libfile_b52ec9da66548191b74b5cb41d767429&account_id=personal",
+      "access": "所有者或经其授权者；前两份 HTML 亦可从主控分支精确重建",
+      "rights": "按审阅用途留存；历史原型不可作为正式专家交付"
+    },
+    {
+      "name": "lizhai_expert_review_pilot_01.html",
+      "description": "单案历史原型",
+      "status": "已归档历史原型",
+      "size_bytes": 20274,
+      "sha256": "6eb2a66014a248be78816a98ceffa5b5e1c94fdba1e3f1087e9c9cb2b9cd71b2",
+      "url": "https://chatgpt.com/library?file_id=libfile_cb9f05b8d984819184c0f1f8779b6fb0&account_id=personal",
+      "access": "所有者或经其授权者；前两份 HTML 亦可从主控分支精确重建",
+      "rights": "按审阅用途留存；历史原型不可作为正式专家交付"
+    },
+    {
+      "name": "lizhai_24_offline_assembler.html",
+      "description": "历史装配器",
+      "status": "已归档历史原型",
+      "size_bytes": 11753,
+      "sha256": "8c7ba31e282104e7d64a2fff24011c3705f9d17824f7929ef232674ecf7c356b",
+      "url": "https://chatgpt.com/library?file_id=libfile_dd60ca7cea088191a50a3803468f6b08&account_id=personal",
+      "access": "所有者或经其授权者；前两份 HTML 亦可从主控分支精确重建",
+      "rights": "按审阅用途留存；历史原型不可作为正式专家交付"
+    },
+    {
+      "name": "embed_lizhai_scans.py",
+      "description": "旧渲染脚本，现行构建使用固定归档图像",
+      "status": "已归档历史原型",
+      "size_bytes": 4484,
+      "sha256": "69e5130f824201eec2385900fbe58c80d5c6e73a8917ca6a76c0dea5a1f91497",
+      "url": "https://chatgpt.com/library?file_id=libfile_274fef2a8a1481919cb2a0d019fef115&account_id=personal",
+      "access": "所有者或经其授权者；前两份 HTML 亦可从主控分支精确重建",
+      "rights": "按审阅用途留存；历史原型不可作为正式专家交付"
+    },
+    {
+      "name": "lizhai_vernacular_pilot_24.jsonl",
+      "description": "以 cmp 验证与固定 Git 输入逐字节相同",
+      "status": "已在主控仓库固定版本可读",
+      "size_bytes": 24429,
+      "sha256": "f6384c1429d4b1af95b18b53422897fcf9c4bb4de82a1ea02e2ab1299effbfa7",
+      "url": "https://chatgpt.com/library?file_id=libfile_2c2e051000a88191bd3a44c1ffe56855&account_id=personal",
+      "access": "所有者或经其授权者；前两份 HTML 亦可从主控分支精确重建",
+      "rights": "按审阅用途留存；历史原型不可作为正式专家交付",
+      "fixed_git_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/921cf2922a5ebe668c4bf03b823c18818cb3efc8/research/vernacular_reading/pilot_24_v1.jsonl"
+    }
+  ],
+  "fixed_inputs": [
+    {
+      "commit": "921cf2922a5ebe668c4bf03b823c18818cb3efc8",
+      "path": "research/vernacular_reading/pilot_24_v1.jsonl",
+      "size_bytes": 24429,
+      "sha256": "f6384c1429d4b1af95b18b53422897fcf9c4bb4de82a1ea02e2ab1299effbfa7"
+    },
+    {
+      "commit": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "path": "research/scan_images/manifest.jsonl",
+      "size_bytes": 444852,
+      "sha256": "d4261f4b327ad8e632a9531d28fd395285175301acdeb4c0a0442695aa6ce432"
+    }
+  ],
+  "case_index": [
+    {
+      "case_id": "XJ-BYCY-C-V5-L0021",
+      "batch": 1,
+      "simplified_path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0021.md",
+      "simplified_git_blob": "1a92320ee6092a0cbf404b283c5ccb418b44dca0",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0021.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0005.jpg",
+          "page": 5,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-KCLY-C-H1-P005-1",
+      "batch": 1,
+      "simplified_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P005-1.md",
+      "simplified_git_blob": "81f528675c513c3ffa28f6a84d28009baa145399",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P005-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0004.jpg",
+          "page": 4,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P078",
+      "batch": 1,
+      "simplified_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P078.md",
+      "simplified_git_blob": "fc743a4b6ad098be168a9b07b7bec64d5f65b4f2",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P078.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0031.jpg",
+          "page": 31,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LZWKFH-C-V3-P069-1",
+      "batch": 1,
+      "simplified_path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V3-P069-1.md",
+      "simplified_git_blob": "51fb947f423a06a15cd3cff3ff6551cc18e6a98e",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V3-P069-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-2-0012.jpg",
+          "page": 12,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKCZ-C-V1-P010-1",
+      "batch": 1,
+      "simplified_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P010-1.md",
+      "simplified_git_blob": "e40de068435ff835d4d062a241a904a0ef1b1162",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P010-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0007.jpg",
+          "page": 7,
+          "order": 1
+        },
+        {
+          "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0008.jpg",
+          "page": 8,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKZY-C-V1-P020-1",
+      "batch": 1,
+      "simplified_path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P020-1.md",
+      "simplified_git_blob": "6c92a1a62854a2693a82aa61c9ba4e143b6ed38b",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P020-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0010.jpg",
+          "page": 10,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-WKSY-C-V2-P097-1",
+      "batch": 1,
+      "simplified_path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P097-1.md",
+      "simplified_git_blob": "43ea1b123fc07d5d8a09e33ac3ea47ab85282c1a",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P097-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0073.jpg",
+          "page": 73,
+          "order": 1
+        },
+        {
+          "path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0074.jpg",
+          "page": 74,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-ZTLY-C-V1-P036-1",
+      "batch": 1,
+      "simplified_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P036-1.md",
+      "simplified_git_blob": "0f691acb996601b50d70d1e695317ada95063a88",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P036-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0017.jpg",
+          "page": 17,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKCZ-C-V1-P022-1",
+      "batch": 1,
+      "simplified_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P022-1.md",
+      "simplified_git_blob": "830a7275fe9edaa43f57b345cc3cb82f3e6b8c2d",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P022-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0011.jpg",
+          "page": 11,
+          "order": 1
+        },
+        {
+          "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0012.jpg",
+          "page": 12,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-ZTLY-C-V1-P034-1",
+      "batch": 1,
+      "simplified_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md",
+      "simplified_git_blob": "238f898d08f2e9f9e0294d08e48eb8f0c28b5b8f",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0016.jpg",
+          "page": 16,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0026",
+      "batch": 2,
+      "simplified_path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0026.md",
+      "simplified_git_blob": "cc4c1f1a4242ec918731d60a070c370e9563923f",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0026.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0005.jpg",
+          "page": 5,
+          "order": 1
+        },
+        {
+          "path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0006.jpg",
+          "page": 6,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0028",
+      "batch": 2,
+      "simplified_path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0028.md",
+      "simplified_git_blob": "65c9a44f83f383b557e1077ef01392eadc4a6eec",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0028.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0006.jpg",
+          "page": 6,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-KCLY-C-H1-P009-1",
+      "batch": 2,
+      "simplified_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P009-1.md",
+      "simplified_git_blob": "2c8c63c071bb1747fd483f0dc7c2c49768660aea",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P009-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0005.jpg",
+          "page": 5,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-KCLY-C-H1-P010-1",
+      "batch": 2,
+      "simplified_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P010-1.md",
+      "simplified_git_blob": "5189c949ec5b529cea241a5cbaf81102a5637d5b",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P010-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0005.jpg",
+          "page": 5,
+          "order": 1
+        },
+        {
+          "path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0006.jpg",
+          "page": 6,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P090",
+      "batch": 2,
+      "simplified_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P090.md",
+      "simplified_git_blob": "1ba5d790d0a77badf01d54a7ac19b2d47cd5282f",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P090.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0034.jpg",
+          "page": 34,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P092",
+      "batch": 2,
+      "simplified_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P092.md",
+      "simplified_git_blob": "889f260f00823afb8dd8415b845be82fc03e7675",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P092.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0035.jpg",
+          "page": 35,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKCZ-C-V1-P011-1",
+      "batch": 2,
+      "simplified_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P011-1.md",
+      "simplified_git_blob": "6eeb53d3187e3fef89b5f826bcd47da00e15d498",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P011-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0008.jpg",
+          "page": 8,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKCZ-C-V1-P024-1",
+      "batch": 2,
+      "simplified_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P024-1.md",
+      "simplified_git_blob": "a53c6c22edb1afc00d9b8cec53250a786ea2bacc",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P024-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0012.jpg",
+          "page": 12,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKCZ-C-V1-P026-1",
+      "batch": 2,
+      "simplified_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P026-1.md",
+      "simplified_git_blob": "e7b3c02c6010dcac065c927ff2aa2fa8bf7cc057",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P026-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0013.jpg",
+          "page": 13,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKZY-C-V1-P021-1",
+      "batch": 2,
+      "simplified_path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P021-1.md",
+      "simplified_git_blob": "7811e2f578ff6c0be2bb46c49c0cd00cbc91e747",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P021-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0010.jpg",
+          "page": 10,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKZY-C-V1-P023-1",
+      "batch": null,
+      "simplified_path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P023-1.md",
+      "simplified_git_blob": "a9e2fa235772f16d693e8705a7b592504ec869fd",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P023-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0011.jpg",
+          "page": 11,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-WKSY-C-V2-P122-1",
+      "batch": null,
+      "simplified_path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P122-1.md",
+      "simplified_git_blob": "6d467a7e4da900d56a5b31ed7cf4faaa38d1a18e",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P122-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0083.jpg",
+          "page": 83,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-WKSY-C-V2-P126-1",
+      "batch": null,
+      "simplified_path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P126-1.md",
+      "simplified_git_blob": "508a24afa142acd4c9cc7a78d2fa6fbe3d117415",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P126-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0084.jpg",
+          "page": 84,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-ZTLY-C-V1-P039-1",
+      "batch": null,
+      "simplified_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P039-1.md",
+      "simplified_git_blob": "625a28c074d04fde87504238a1160b481efb2ee4",
+      "simplified_fixed_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/668cdc7ed7b9f4a37ffb16da1386289df9b9311e/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P039-1.md",
+      "pages": [
+        {
+          "path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0018.jpg",
+          "page": 18,
+          "order": 1
+        }
+      ]
+    }
+  ],
+  "full_page_images": [
+    {
+      "path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0005.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0005.jpg",
+      "sha256": "927d0769e7824edc08ccf811c80ac87dc342cef440ab5dcac31fe405090eb6c5",
+      "size_bytes": 1685527,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0013",
+      "edition": "NCL-06248-0013；承應三年（1654）为继承元数据，本轮未从刊记重验",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/NCL-06248-0013_%E4%BF%9D%E5%AC%B0%E7%B2%B9%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0013_保嬰粹要.pdf",
+      "rights_note": "Commons 的原文件标明 Public domain。",
+      "source_file_sha256": "6ad34811aff376298258f8b5c6ee358ef4259805c7cc575cd1b069000218ab0c"
+    },
+    {
+      "path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0004.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0004.jpg",
+      "sha256": "ceda3aec935ebee760c541eecb46a1e93e3618e10ffcde02d08affa19e2ea0cd",
+      "size_bytes": 1631903,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0014",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0014",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b"
+    },
+    {
+      "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0031.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0031.jpg",
+      "sha256": "363876dc925d362b911699dd80a86c1263c5672969dc8c1a5f8b8c610b342bdd",
+      "size_bytes": 1695717,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0010",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2"
+    },
+    {
+      "path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-2-0012.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-2-0012.jpg",
+      "sha256": "e285fd7bcbf7d7e24cffc51faf2b39ff4feeae8d21e6f36dff40ec4d84fc078c",
+      "size_bytes": 331445,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 2500,
+      "height": 939,
+      "holding_institution": "東京大学総合図書館",
+      "witness_id": "UTOKYO-V11-1104",
+      "edition": "立齋外科發揮 8巻 [2]（1661）",
+      "source_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/002/V11_1104_002_0012.tif/full/2500,/0/default.jpg",
+      "rights_status": "public_domain_institution_terms",
+      "rights_url": "https://www.lib.u-tokyo.ac.jp/ja/library/general/reuse",
+      "rights_note": "目录将图像标为 Public Domain。馆方允许复制、改作及再利用，须标注藏所与改动。",
+      "source_file_sha256": "e285fd7bcbf7d7e24cffc51faf2b39ff4feeae8d21e6f36dff40ec4d84fc078c"
+    },
+    {
+      "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0007.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0007.jpg",
+      "sha256": "a2e89e75b6420b1b503a76b89d395d68c3f1dc7957e7ad8d3fb43307f463c881",
+      "size_bytes": 1986787,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2434,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0009",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0009",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d"
+    },
+    {
+      "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0008.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0008.jpg",
+      "sha256": "1dff41b06012837611db801310aecaa8adc4f5358a144e94d5fa2d89013bb498",
+      "size_bytes": 1645716,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0009",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0009",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d"
+    },
+    {
+      "path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0010.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0010.jpg",
+      "sha256": "235df2c900efbec066c45d410e2cd493d2aba8b4e39c08dbebc7a0cffa88feb3",
+      "size_bytes": 1726345,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0008",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0008",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c"
+    },
+    {
+      "path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0073.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0073.jpg",
+      "sha256": "cdc680e053a5b5d9db6f8ed27f46fe05303728011abe4b1c8e531c8392b4ee1a",
+      "size_bytes": 1656982,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0005",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0005",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80"
+    },
+    {
+      "path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0074.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0074.jpg",
+      "sha256": "b1791c05a62b68ff35dbb697714ecc4ceab5c092b043c4d4dfbd6d987c657409",
+      "size_bytes": 1737082,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2434,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0005",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0005",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80"
+    },
+    {
+      "path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0017.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0017.jpg",
+      "sha256": "aaeed655678ad5e71d296aeb351a07c6bdb20e776d2aeb7f9700cb5e7feb0bb2",
+      "size_bytes": 1685292,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0011",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "9856a213a331da98be8c2d16c4968a804893ad917fdd63229c70ec420045fb28"
+    },
+    {
+      "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0011.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0011.jpg",
+      "sha256": "266b4fe40ae0119e72d9d00304edb0cbfc119b74e044529fa9ea410ba6beef0f",
+      "size_bytes": 1562868,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0009",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0009",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d"
+    },
+    {
+      "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0012.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0012.jpg",
+      "sha256": "73f43e7bc9a3d7b17d8f1ec6fb08e78050129c194217bb6656caae9bbd970dad",
+      "size_bytes": 1473650,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0009",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0009",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d"
+    },
+    {
+      "path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0016.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0016.jpg",
+      "sha256": "3444c0059ac7946cc8a41f24d90463955162d0e3e2aad8418e75aa7d55fc919b",
+      "size_bytes": 1677513,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2434,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0011",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "9856a213a331da98be8c2d16c4968a804893ad917fdd63229c70ec420045fb28"
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0006.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0006.jpg",
+      "sha256": "0c37de52e2296d798cc51f7155ac6bf3f101ec89ddd3de110622091b39d06452",
+      "size_bytes": 1716530,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0013",
+      "edition": "NCL-06248-0013；承應三年（1654）为继承元数据，本轮未从刊记重验",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/NCL-06248-0013_%E4%BF%9D%E5%AC%B0%E7%B2%B9%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0013_保嬰粹要.pdf",
+      "rights_note": "Commons 的原文件标明 Public domain。",
+      "source_file_sha256": "6ad34811aff376298258f8b5c6ee358ef4259805c7cc575cd1b069000218ab0c"
+    },
+    {
+      "path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0005.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0005.jpg",
+      "sha256": "062d31856436cdc77cf48812ed41bb7f2377436960b7e2f572cdde3b6745e6cc",
+      "size_bytes": 1697215,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2434,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0014",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0014",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b"
+    },
+    {
+      "path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0006.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0006.jpg",
+      "sha256": "ef09489a5ab86d82f01e1834f4b96e576e41228b2164ed207634b66bb570b3d2",
+      "size_bytes": 1768463,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0014",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0014",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b"
+    },
+    {
+      "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0034.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0034.jpg",
+      "sha256": "e05de19f060888f575aca39af53306cb7b07a40b2aaa13bad8f4ae8921d0ebee",
+      "size_bytes": 1602864,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0010",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2"
+    },
+    {
+      "path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0035.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0035.jpg",
+      "sha256": "3a7840fb977c7e6bb32a146e2c0e4c71dcd2c15c8d63945c15f980904e7a916b",
+      "size_bytes": 2939614,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2195,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0010",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2"
+    },
+    {
+      "path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0013.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0013.jpg",
+      "sha256": "0dc1c78aa0183acf7d402f6d417d54f3ed1699dcebd0ce34253c155282783992",
+      "size_bytes": 1610478,
+      "verification": "固定版本字节 SHA-256 已核对",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0009",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0009",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d"
+    },
+    {
+      "path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0011.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0011.jpg",
+      "sha256": "129a0ea2c8ef3bcb9291db7a5e2a85c6ec6e61bec2ee85fa7119b6b03a2d463d",
+      "size_bytes": null,
+      "verification": "固定索引登记，未在本轮下载",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0008",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0008",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c"
+    },
+    {
+      "path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0083.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0083.jpg",
+      "sha256": "64485282cd043f208611ec82e7cb7cdd20b694b988bf8b54c35b6213e94256bc",
+      "size_bytes": null,
+      "verification": "固定索引登记，未在本轮下载",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0005",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0005",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80"
+    },
+    {
+      "path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0084.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0084.jpg",
+      "sha256": "c1262eaf9cce03466c5cb5f26d6f7614a9993595316537be095409a69d4d857f",
+      "size_bytes": null,
+      "verification": "固定索引登记，未在本轮下载",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0005",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0005",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80"
+    },
+    {
+      "path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0018.jpg",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7fa20ae6ba4607045548ca291dbe21d65fe6104f/research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0018.jpg",
+      "sha256": "634e60550f21399c1cb56824df56ff0892358539ce246f5f5aeb816b2a3e9f5e",
+      "size_bytes": null,
+      "verification": "固定索引登记，未在本轮下载",
+      "width": 3400,
+      "height": 2457,
+      "holding_institution": "國家圖書館（臺灣）",
+      "witness_id": "NCL-06248-0011",
+      "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "rights_status": "public_domain_commons",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "rights_note": "Commons 的原文件标明 PD-scan / Public Domain Mark。采用该具体文件及有相同哈希的本地副本。",
+      "source_file_sha256": "9856a213a331da98be8c2d16c4968a804893ad917fdd63229c70ec420045fb28"
+    }
+  ],
+  "package_files": [
+    {
+      "path": ".gitignore",
+      "size_bytes": 130,
+      "sha256": "d80ea89f7c19c813e997460652e39422f1fed79aad8c63f0c663662267ac565e"
+    },
+    {
+      "path": "reproduce.py",
+      "size_bytes": 2068,
+      "sha256": "c5dece629225179751b268b481af33e9cdc4351eda12b031dc44436b2e1f8702"
+    },
+    {
+      "path": "HANDOFF.md",
+      "size_bytes": 7966,
+      "sha256": "7fedc9898ceb961b24c25a203a9ad0d657ae600442f8b0173e2c8a6508ca3f5c"
+    },
+    {
+      "path": "work/selection.json",
+      "size_bytes": 1778,
+      "sha256": "9b0b8879b10a4ebded60b5aaa1ef5c5203c0d53052b7c498576e77c5a1ade204"
+    },
+    {
+      "path": "work/verified_checkpoint.json",
+      "size_bytes": 5046,
+      "sha256": "44bac8e47ab4b5d9230bbf7144816a6e779248990f418552d87f311a05c2df6b"
+    },
+    {
+      "path": "work/browser_acceptance.json",
+      "size_bytes": 434,
+      "sha256": "e78e5b6ce1b3427bd519205e95608950d6da2584db0ff61acaa8b8762e379ff9"
+    },
+    {
+      "path": "work/fetch_batch.py",
+      "size_bytes": 4310,
+      "sha256": "c30e371ed21fdfe7553c901541153f95c4b8847a51f6ee72ed167e07981bf406"
+    },
+    {
+      "path": "work/build_batch.py",
+      "size_bytes": 4550,
+      "sha256": "61bf4e449951f322f9627b60e930cbeafafa052a57f4ad754808b63a2633718d"
+    },
+    {
+      "path": "work/review.js",
+      "size_bytes": 6989,
+      "sha256": "d63b5deeb3ff387a0d1d4a0370fcf9e45074efa2cdf0c072a6f987e784f05efa"
+    },
+    {
+      "path": "work/test_batch.py",
+      "size_bytes": 6833,
+      "sha256": "876124018890fa6fd00de95e598884571c3b88b3c4f0c998fe98c89e76c794d8"
+    },
+    {
+      "path": "work/batch2/selection.json",
+      "size_bytes": 1302,
+      "sha256": "1f7052e7b10d869b516af4a9a9f27bb78de624edcd2a5ddf04c118cb2b9047dd"
+    },
+    {
+      "path": "work/batch2/verified_checkpoint.json",
+      "size_bytes": 3819,
+      "sha256": "1ba99d87c25bfa4ce7f37de8d77ef1145881798b870ce65a15f57201b4b2d709"
+    },
+    {
+      "path": "work/batch2/browser_acceptance.json",
+      "size_bytes": 440,
+      "sha256": "2fec6b49980c6b19fbac87d27089900dffc908197f69bdcadafd2ff79996c75d"
+    },
+    {
+      "path": "work/batch2/fetch_batch.py",
+      "size_bytes": 4530,
+      "sha256": "25e37a4be8b717cd0a737a90d1e6decb45e2b560b2184508fc3ae0afa9bc9ed5"
+    },
+    {
+      "path": "work/batch2/build_batch.py",
+      "size_bytes": 4608,
+      "sha256": "a49657ac2aa7bca99ff159ab3f678ffffec4fd7dfe12ee44c77ddc13d24c4825"
+    },
+    {
+      "path": "work/batch2/review.js",
+      "size_bytes": 6998,
+      "sha256": "2c4ce43268dd0de37b80a0e667bd4de5914b75f02cbd6512911be69fffaa9c45"
+    },
+    {
+      "path": "work/batch2/test_batch.py",
+      "size_bytes": 7165,
+      "sha256": "11815ac918b86e778329faaefa1c1f71d75b59d9bb872ad7f1039554a2ade793"
+    },
+    {
+      "path": "work/old/lizhai_expert_review_24_preflight.html",
+      "size_bytes": 79744,
+      "sha256": "d0b4939bb204a7e92cc7b740b9ea94e0d395d9145524d094e1649f38766e9739"
+    },
+    {
+      "path": "work/old/build_lizhai_expert_review_24.py",
+      "size_bytes": 5766,
+      "sha256": "87a254b8a356b81c1d8b209f6a4f552c56e2c12eb80718de39c276f23b7428e3"
+    }
+  ],
+  "excluded_cache": [
+    "Chromium 安装归档与二进制",
+    "测试反馈 JSON",
+    "可从固定 Git 输入按哈希取回的书影、简体稿缓存"
+  ],
+  "unobservable_locations": [
+    "旧 Mac 本机与其他临时工作区",
+    "历史对话未保留的中间附件",
+    "专家回传渠道"
+  ]
+}
