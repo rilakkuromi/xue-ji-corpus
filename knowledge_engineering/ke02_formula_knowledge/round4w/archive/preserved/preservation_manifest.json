@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "scope": "previously acquired historical bytes only; no new research",
+  "assets": [
+    {
+      "id": "artifact-15831455118",
+      "expected_sha256": "948266fbe68c2ead401c567a415f670f2d5d8ed431610244ed8ba71a9a654246",
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 401: Server failed to authenticate the request. Please refer to the information in the www-authenticate header."
+    },
+    {
+      "id": "NCL-06248-0009",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "expected_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "rights": "public domain as recorded in prior acquisition",
+      "status": "verified",
+      "bytes": 28822686,
+      "sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "parts": [
+        {
+          "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0009.pdf.part000",
+          "bytes": 28822686,
+          "sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d"
+        }
+      ],
+      "restore": "concatenate parts in listed order; verify full SHA-256"
+    },
+    {
+      "id": "NCL-06248-0014",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+      "expected_sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+      "rights": "public domain as recorded in prior acquisition",
+      "status": "verified",
+      "bytes": 11427465,
+      "sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+      "parts": [
+        {
+          "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0014.pdf.part000",
+          "bytes": 11427465,
+          "sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b"
+        }
+      ],
+      "restore": "concatenate parts in listed order; verify full SHA-256"
+    },
+    {
+      "id": "NCL-06248-0008",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "expected_sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "rights": "public domain as recorded in prior acquisition",
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 429: Too many requests (f061ab2)"
+    }
+  ]
+}
