@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "specialty_id": "XJ-01",
+  "name": "薛己医籍书目与版本",
+  "repo": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/xj01-bibliography",
+  "research_handoff_commit": "aa53f843a87b82215dae9555b228cd1935837140",
+  "handoff_path": "research/expansion/xj01-bibliography/HANDOFF.md",
+  "manifest_path": "research/expansion/xj01-bibliography/handoff/TRANSFER_MANIFEST.json",
+  "tasks_path": "research/expansion/xj01-bibliography/handoff/task_register_20261207.json",
+  "assets_path": "research/expansion/xj01-bibliography/handoff/asset_register_20261207.json",
+  "migration_path": "research/expansion/xj01-bibliography/handoff/migration_register_20261207.json",
+  "verify_path": "research/expansion/xj01-bibliography/handoff/verify_transfer.py",
+  "upload_path": "research/expansion/xj01-bibliography/handoff/upload_to_github.py",
+  "release_receipt_path": "research/expansion/xj01-bibliography/handoff/GITHUB_ASSET_RELEASE_RECEIPT.json",
+  "release_receipt_status": "not_created",
+  "release_destination_proposal": {
+    "repo": "rilakkuromi/xue-ji-corpus-assets",
+    "tag": "xj01-transfer-20261207",
+    "exists": false,
+    "visibility_required": "private"
+  },
+  "acceptance": "BLOCKED_GITHUB_BINARY_UPLOAD_AND_RECIPIENT_ACCESS",
+  "agent_entry": "Project controller reads this entry, resolves latest specialist branch, validates fixed handoff and any actual release receipt; no separate prompt required. Do not start research to compensate for missing transfer. No receipt means no verified GitHub binary transfer.",
+  "validation": {
+    "package_preflight": "passed actual Python; six original packages + process archive + manifest SHA256",
+    "upload": "not executed; no binary release upload operation in connected GitHub interface; local DNS api.github.com failed and GitHub CLI/auth unavailable",
+    "recipient_access": "not tested",
+    "other_device_scope": "unknown external device data remains explicitly unverified"
+  }
+}
