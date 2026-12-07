@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "KE-CTRL",
+  "name": "基础知识工程总控",
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/ke-control-handoff-v2",
+  "payload_commit": "bf90b708cb08198a5790a4bafbef792cddd06a7f",
+  "entry": {
+    "path": "knowledge_engineering/ke_control/HANDOFF.md",
+    "ref": "bf90b708cb08198a5790a4bafbef792cddd06a7f"
+  },
+  "registry": {
+    "path": "knowledge_engineering/ke_control/registry.json",
+    "ref": "bf90b708cb08198a5790a4bafbef792cddd06a7f"
+  },
+  "mandates": {
+    "path": "knowledge_engineering/ke_control/SPECIALIST_MANDATES.md",
+    "ref": "bf90b708cb08198a5790a4bafbef792cddd06a7f"
+  },
+  "children": [
+    "KE-01",
+    "KE-02",
+    "KE-03"
+  ],
+  "current_entry_selector": "registry.json#current_handoff_entries",
+  "handoff_status": "blocked_pending_asset_and_restore_gates",
+  "no_separate_user_prompts": true,
+  "source_side_remaining": [
+    "KE01 repository-only restore result",
+    "KE03 known original PDF and expiring evidence preservation and rights/access closure",
+    "Origin-side audit of old device/worktrees and unarchived outputs",
+    "Project-wide PROJECT_HANDOFF.md registration and receiving-identity access test"
+  ],
+  "project_coordinator_instruction": "Register this fixed entry in project-level PROJECT_HANDOFF.md and specialist registry; resolve blockers before final transfer. No new research; do not require receiver to find previously acquired materials."
+}
