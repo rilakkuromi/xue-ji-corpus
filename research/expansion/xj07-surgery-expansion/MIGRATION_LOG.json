@@ -53,5 +53,30 @@
     "other devices",
     "unpublished execution artifacts",
     "cross-account controlled file access"
-  ]
+  ],
+  "followup": {
+    "previous_handoff": "8726a062b35e8e730cf0d7088bc0031066bed7b8",
+    "aux_latest": "0066a15d8835abb689f1d8120337cf4f08af7feb",
+    "archive_branch": "research/xj07-public-originals-archive",
+    "archive_commit": "7a1e3044ab31525f19c3c3a50a6782d2956658eb",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj07-public-originals-20261207-v1",
+    "previous_handoff_ci": [
+      {
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "run_id": 47771558861,
+        "result": "failure",
+        "failed_step": "Publication metadata boundary",
+        "location": "HANDOFF.md:19",
+        "simplified_reading": "skipped"
+      },
+      {
+        "repo": "caic99/xue-ji-corpus",
+        "run_id": 47771566118,
+        "result": "failure"
+      }
+    ],
+    "correction": "Removed personal workflow metadata from handoff text without changing research evidence or checker",
+    "actual_asset_checks": "Seven controlled raw files re-read and matched; ZIP CRC and eight contained source PDF hashes match; three public Release metadata digests match source bytes. NAJ combined PDFs and 578379 raw access denied.",
+    "scope": "transfer only; do not expand unfinished research"
+  }
 }

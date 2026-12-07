@@ -109,16 +109,16 @@
       "id": "AUX",
       "title": "辅助资产台账交叉接收",
       "status": "primary_research_branch",
-      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ca21e9c2b73003b60fb5ec86285ccb994c26b62a/research/expansion/xj07-aux-source-infrastructure/HANDOFF.md",
-      "next": "复用固定索引及受控档案，不另建重复资产",
+      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0066a15d8835abb689f1d8120337cf4f08af7feb/research/expansion/xj07-aux-source-infrastructure/HANDOFF.md",
+      "next": "Use fixed AUX register and public-originals archive; no duplicate acquisition.",
       "depends_on": []
     },
     {
       "id": "ACCESS",
       "title": "原件跨Agent读取及核哈希",
       "status": "blocked",
-      "evidence": "先前raw materialization denied、Image unavailable；AUX三包已登记，接手账号未验证",
-      "next": "实际取24–27页，验证图像及哈希，再批量取222页",
+      "evidence": "Three original PDFs on GitHub Release with matching digests; seven controlled files recovered and hashed (four ZIPs, three PDFs); three earlier NAJ PDF attachments deny raw retrieval. Seven original Xinfa segments recovered and hash matched from three ZIPs. Recipient-independent NAJ storage not verified.",
+      "next": "Archive verified NAJ segment ZIPs and partial PDF in permission-compliant recipient-accessible storage, and recover exact 578379 original. Preserve merged derivatives or reproducible source mapping. Verify without old account. No new research.",
       "depends_on": [
         "AUX"
       ]
@@ -135,8 +135,8 @@
       "id": "CI",
       "title": "当前提交全量与专项校验",
       "status": "blocked",
-      "evidence": "历史主线CI 47296768650 success；本轮五项JSONL实读解析通过；正式Python未运行",
-      "next": "从本仓检出后按原规范执行，不降低标准",
+      "evidence": "Previous handoff commit 8726a062b failed publication metadata check, HANDOFF.md line 19; all earlier checks passed; simplified reproduction skipped.",
+      "next": "Recheck corrective commit CI; preserve original rules.",
       "depends_on": []
     },
     {

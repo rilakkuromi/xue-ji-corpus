@@ -374,11 +374,11 @@
     }
   ],
   "external_asset_register": {
-    "commit": "ca21e9c2b73003b60fb5ec86285ccb994c26b62a",
+    "commit": "0066a15d8835abb689f1d8120337cf4f08af7feb",
     "path": "research/expansion/xj07-aux-source-infrastructure/ASSET_REGISTER.json",
-    "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ca21e9c2b73003b60fb5ec86285ccb994c26b62a/research/expansion/xj07-aux-source-infrastructure/ASSET_REGISTER.json",
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0066a15d8835abb689f1d8120337cf4f08af7feb/research/expansion/xj07-aux-source-infrastructure/ASSET_REGISTER.json",
     "binary_asset_count": 11,
-    "note": "Canonical AUX register contains source, rights, size, SHA-256, recovery route and controlled storage. Do not duplicate restricted binaries. Controlled storage authorization and independent download remain outstanding."
+    "note": "Latest AUX register: canonical original-source, rights, size, digest and storage indexes. Account-independent acceptance is separately recorded in HANDOFF_ACCEPTANCE.json."
   },
   "known_project_pdfs": [
     {
@@ -411,5 +411,30 @@
     "Complete historical chat and expired execution artifacts",
     "New-agent permission to controlled storage",
     "Priority page 24–27 images readable by main agent; no confirmed end-to-end delivery"
-  ]
+  ],
+  "binary_transfer_acceptance": "HANDOFF_ACCEPTANCE.json",
+  "github_public_originals": {
+    "commit": "7a1e3044ab31525f19c3c3a50a6782d2956658eb",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj07-public-originals-20261207-v1",
+    "assets": [
+      {
+        "id": "loc-001",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-public-originals-20261207-v1/LOC-WDL-18718-001-XJ07.pdf",
+        "sha256": "e12f04b190b205ead34931e0c2ac27c173a6204c84e6b3ebce701feaea3d8e0f",
+        "bytes": 4966434
+      },
+      {
+        "id": "loc-002",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-public-originals-20261207-v1/LOC-WDL-18718-002-XJ07.pdf",
+        "sha256": "b4b663a88ffe04e0c315cb5b98302f01e5aeb1da0443b8183b76d007fc047500",
+        "bytes": 19423221
+      },
+      {
+        "id": "ncl-chengying",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-public-originals-20261207-v1/NCL-06248-0004-XJ07-Chengying.pdf",
+        "sha256": "b2e563e12a788e2b96585da566b69b7dc52fff2c32780a00294f31cc03bb370e",
+        "bytes": 29898023
+      }
+    ]
+  }
 }
