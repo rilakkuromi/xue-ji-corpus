@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-07",
+  "project": "XJ-05-SCAN",
+  "historical_repository": "caic99/xue-ji-corpus",
+  "controller_repository": "rilakkuromi/xue-ji-corpus",
+  "notes": "旧版证据已在主控分支，无重复搬运。两处 main、历史 PR 及其他专项分支保持原状。",
+  "repository_checks": {
+    "historic_main": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "controller_main": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+    "scan_source_commit": "9e628640caf7fc44de4b3cfed350164c51fd83c6",
+    "scan_source_branch": "research/xj05-scan-witnesses",
+    "controller_main_comparison": {
+      "ahead": 121,
+      "behind": 0,
+      "api_file_limit": 300,
+      "visible_specialty_paths": 83
+    },
+    "handoff_path_missing_on_both_main": true,
+    "historical_branch_search": "xj05: 0 results",
+    "controller_branch_search": [
+      "research/xj05-scan-witnesses",
+      "research/xj05-mingyi-zazhu",
+      "research/xj05-mingyi-zazhu-validation"
+    ],
+    "pr_search": {
+      "repositories": [
+        "caic99/xue-ji-corpus",
+        "rilakkuromi/xue-ji-corpus"
+      ],
+      "queries": [
+        "XJ-05",
+        "明医杂著",
+        "head:research/xj05-scan-witnesses",
+        "head:research/xj05-mingyi-zazhu"
+      ],
+      "matches": 0,
+      "scope": "search results only"
+    }
+  },
+  "migration": [
+    {
+      "id": "scan-evidence",
+      "from": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/xj05-scan-witnesses",
+      "from_commit": "9e628640caf7fc44de4b3cfed350164c51fd83c6",
+      "to": "rilakkuromi/xue-ji-corpus",
+      "to_path": "research/expansion/xj05-scan-witnesses/",
+      "status": "controller_branch_pending_review",
+      "action": "retain_git_history_in_place"
+    },
+    {
+      "id": "historical-only",
+      "from": "caic99/xue-ji-corpus",
+      "from_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "status": "unverified",
+      "action": "no scan-only result found in bounded remote checks; retain historical reference"
+    },
+    {
+      "id": "research-and-validation",
+      "from": "rilakkuromi/xue-ji-corpus",
+      "status": "controller_branch_pending_review",
+      "refs": {
+        "research": "bb585973684949e23b06fb0941e1d9d9f7494abb",
+        "validation": "4194353df87cdc67d60c02d3c69278afb9e250e2"
+      },
+      "action": "link_dependency_only"
+    },
+    {
+      "id": "unpublished-local-commit",
+      "status": "unverified",
+      "action": "active workspace has no root Git checkout; sole detected nested checkout belongs to WKSY, no local XJ-05 Git refs found in scanned scope"
+    },
+    {
+      "id": "local-delivery",
+      "status": "controller_branch_pending_review",
+      "action": "54 local source/delivery entries compared by Git blob SHA-1 against source commit; 52 match and 2 are earlier versions (HANDOFF.md and checkpoint.json)"
+    },
+    {
+      "id": "large-pdf",
+      "status": "source_indexed",
+      "action": "Three exact public original URLs and checksums retained; NCL owner-side copy catalogued; separate two-PDF backup not confirmed after timeout"
+    }
+  ]
+}

@@ -1,0 +1,958 @@
+{
+  "date": "2026-12-07",
+  "snapshot_commit": "9e628640caf7fc44de4b3cfed350164c51fd83c6",
+  "scope": "83 known specialty paths on fixed predecessor commit. Table retains predecessor hashes for superseded paths; current changes are tracked by Git.",
+  "asset_status_vocabulary": {
+    "source_indexed": "原始公开源及校验值已持久登记",
+    "regenerable_cache": "可由所登记原件重建",
+    "unverified": "无法核实",
+    "blocked": "阻塞"
+  },
+  "git_assets": [
+    {
+      "path": "HANDOFF.md",
+      "git_blob_sha1": "38606e677b38986bf7fae7ff30d892f42f33690f",
+      "bytes": 6436,
+      "sha256": "0d1a94fc969ca75342a0377608f0bf844bb80e8bf878bfe9b64ff2a93c79d700",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote blob differs from prior local copy"
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha1": "4bb511df145793ea152766e957071d0264e6bb39",
+      "bytes": 2244,
+      "sha256": "db1d5cbd4bedbd67637e5c8567bf150ff4e57e3415cccd019fe55bff3af741a4",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "cadal_mapping_audit.json",
+      "git_blob_sha1": "fb15d327d83aaf248393e337e67e13dfe01ab8c4",
+      "bytes": 1762,
+      "sha256": "6bab3af23f8905250c5cc4782cfd36b061b3ba089582549df449707e8c58c30f",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "checkpoint.json",
+      "git_blob_sha1": "27e34d2affd5508f3a1bbdf0d00434c2daabee09",
+      "bytes": 1719,
+      "sha256": "064151ffbbf6895e41d46c7dbeeaa96a7762a525dd3335039eb676ea16bf2a64",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote blob differs from prior local copy"
+    },
+    {
+      "path": "delivery_readback.json",
+      "git_blob_sha1": "4b442f37c5874ae05aca4bc62a2855eae842bcae",
+      "bytes": 1657,
+      "sha256": "f6ac7f8d48d3f6e107f2dabc116b1b383b52f1c98cf7433813eaa664118c5d29",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "download_manifest.jsonl",
+      "git_blob_sha1": "f53f9a3ecdc0a29802ecdc24b71c5cb8d98e69ec",
+      "bytes": 1672,
+      "sha256": "0c406844b9d6db1607a1f667d2c2f919062ee5afd88353f33d516cbfc05f2c51",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "early_edition_followup.md",
+      "git_blob_sha1": "17b3733b7bf5621e90fc695bf66b59ca1610152e",
+      "bytes": 2953,
+      "sha256": "de42f4b9f00a105c2b36a9f318a10038f0ed3a8fcf3e3588a29a1e78b1f275f3",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote UTF-8 content and Git blob retrieved"
+    },
+    {
+      "path": "early_witness_access_routes.md",
+      "git_blob_sha1": "c2fac2caef2d6de744203e02a53ece6510377cac",
+      "bytes": 3071,
+      "sha256": "08fc6ca616a0fa503d7a0db5d65169b57d7e83bf7ff64b20a073398bf676d7c0",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote UTF-8 content and Git blob retrieved"
+    },
+    {
+      "path": "early_witness_search.md",
+      "git_blob_sha1": "b7ff3be4be0dae3c7164891620da17b786c08d42",
+      "bytes": 2094,
+      "sha256": "640482b3817c8d01d010b9f91edf2c093d2eddc984e834c2df5e64e878afd380",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "edition_witnesses.json",
+      "git_blob_sha1": "e258a79ab6c6277b2a89f23335bd0174bebae3c3",
+      "bytes": 3784,
+      "sha256": "b6fd89632158a257ec601ed0c4f26427720f4383b208c66d234fb9463978d220",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "file_integrity_report.json",
+      "git_blob_sha1": "25cdb8f3b04861f9470d469b4eab34906697b076",
+      "bytes": 2168,
+      "sha256": "5739701716766b695ed25f9fac6d146e91207fdd1e8585872720e5436c40f817",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "kanripo_page_mapping.jsonl",
+      "git_blob_sha1": "f84b589720b62491c1c57abf3de71207693bdf3d",
+      "bytes": 527226,
+      "sha256": "765d12a7479c0bff1472b9a93f82712284363f7528097c4be7ba53f87864d26d",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "myz001_same_edition_followup.md",
+      "git_blob_sha1": "f39cdb5cf5ba76c6999ed02d402f16f69a19d221",
+      "bytes": 6027,
+      "sha256": "39456671d708d8cdad563205e309ed3d55969c4761a33dbbfc442b5f5433f82e",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote UTF-8 content and Git blob retrieved"
+    },
+    {
+      "path": "ncl_and_mapping_readback.json",
+      "git_blob_sha1": "80156ab38aa6a96f84bee0902248b83739c91610",
+      "bytes": 3679,
+      "sha256": "dc9862db0ee93860bf3dc81f5e23c6a189f05c1e7a397db77d42226aa33d0af0",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "originals/06040566.djvu",
+      "git_blob_sha1": "ccee822055e62b0fdc12e426a24f28289cbf0b4f",
+      "bytes": 3646985,
+      "sha256": "842f0d123a1cecf91fe6429631f63ce2bb7a62e6fffb7446e0ac17e54cd2e096",
+      "source": "CADAL via Commons; source_register.json",
+      "rights": "Commons public-domain mark; see rights_register.json",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "originals/06040567.djvu",
+      "git_blob_sha1": "0b8305bf646ac534d01be603c95d9d180b8d67c3",
+      "bytes": 6130141,
+      "sha256": "2acf62b37de16a2b2fa76bbd7128b4818de4ada0b14a6902c733dadd5cd0d0e8",
+      "source": "CADAL via Commons; source_register.json",
+      "rights": "Commons public-domain mark; see rights_register.json",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "originals/06040568.djvu",
+      "git_blob_sha1": "334db71f18e7b05604be3bbb6530588b51aa1ddd",
+      "bytes": 5279779,
+      "sha256": "fd7dcfc438059ae0e3b441911ea5b43350d10fe3aa510b47fe69985eea6a5a72",
+      "source": "CADAL via Commons; source_register.json",
+      "rights": "Commons public-domain mark; see rights_register.json",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "originals/06040569.djvu",
+      "git_blob_sha1": "2337336e63c0a57df261ae0cc82a4ae3565eaab4",
+      "bytes": 3092339,
+      "sha256": "4afe3eb99b401833596245ea7d05dc03c2912634280f229a40ecc0bb96165446",
+      "source": "CADAL via Commons; source_register.json",
+      "rights": "Commons public-domain mark; see rights_register.json",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "originals_readback.json",
+      "git_blob_sha1": "97001bdc7768cd6d9b423409004303df4aac1a56",
+      "bytes": 1440,
+      "sha256": "1fde387a0650432583c06721fbb2a247a3f007ec2af10c58d3d7ec5b8d57cddd",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "page_manifest.jsonl",
+      "git_blob_sha1": "70bf29ded30fcda1d8c059673a381857d948a152",
+      "bytes": 220409,
+      "sha256": "bae5e50699fca9d312fdb05beb9b8da4bc88760a2253cc16b7b859bee3caf905",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/001.jpg",
+      "git_blob_sha1": "78d8d5e5fa6bfdf379277408ac398a056e0b50e4",
+      "bytes": 797504,
+      "sha256": "03713e26f7c07ed7c943e7070c604fca7a12a2da83a43d3ef72ecf7d87f7ed35",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/002.jpg",
+      "git_blob_sha1": "57ced403c73ed013feb7adafab3b8af050023eed",
+      "bytes": 881247,
+      "sha256": "743da55b0e49d91aa96ce4749db1a1fb92ceb896d787805c3193cab7e8aee489",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/004.jpg",
+      "git_blob_sha1": "fd780e8d80ee19679b6c487d251ca45cdd2d9c80",
+      "bytes": 874845,
+      "sha256": "b0bec6a46f5475293793c5f1dccd6a847ffc3316aaf0c7d4b16cb2a4ed12263c",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/005.jpg",
+      "git_blob_sha1": "b2f033e6eb97fe1de984f210af5124705c666f39",
+      "bytes": 897048,
+      "sha256": "725c472e39f8e526f4f72ad4b92c69746fbdb67645f3ee463e8978edb208924d",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/008.jpg",
+      "git_blob_sha1": "31529576a9eab224aa135c183c1fa80fa18158d0",
+      "bytes": 958311,
+      "sha256": "597bc3e4a19061ec5f6399029b94effd08f41545299379afff2c6727f7acabdc",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/009.jpg",
+      "git_blob_sha1": "a0ad478b1250f01509b820085165424438ee7dce",
+      "bytes": 944021,
+      "sha256": "471bc8d1b5966620cde3bd890a094a4979e021d9116216fb05db5edf602af179",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/010.jpg",
+      "git_blob_sha1": "425e958d6ab425b4c0b23b3f2a91c4ea967a1fea",
+      "bytes": 948322,
+      "sha256": "bbbbbfe678745081beb370a0a5538b7a2d3d40caf3bdd99f7a815f0d884a3532",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/017.jpg",
+      "git_blob_sha1": "6d671fd68cef8652eeefbacc3a07a0fce67d17c0",
+      "bytes": 970338,
+      "sha256": "f052ce70eaed7299944ef94de5ad9580e2ba62329c619f7bc7e12bc3df8c7931",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/018.jpg",
+      "git_blob_sha1": "ab609afd275d510f865b48f431573490ddc63e59",
+      "bytes": 962031,
+      "sha256": "bcd2e68285c1ab8db86dd6832febe7a39d13677e50115be51a03a238d0a4fb77",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/019.jpg",
+      "git_blob_sha1": "027aef1dfed9639888452717d07144454d645b7f",
+      "bytes": 967291,
+      "sha256": "dc3cbc66d4541b4bbac12bec5d8936e0e896c236052080d7cdd7fb7b944473bd",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/046.jpg",
+      "git_blob_sha1": "5d5e19f6f19915ce029cb84a52ea5e4b52f2f9b2",
+      "bytes": 963484,
+      "sha256": "2ee4b80f08b46587f3a5388ebeb9a8db21a905c5c841bd20f56823aa72acf826",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/047.jpg",
+      "git_blob_sha1": "6bb009b35717504f828cfa77f68ffee17df6335b",
+      "bytes": 960868,
+      "sha256": "56cc57b846bb563f827134bd66ae303200ccb5e84f1197541d6447cc1ced70a9",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/048.jpg",
+      "git_blob_sha1": "97cfcbb87518945f68704298530649752423100d",
+      "bytes": 983155,
+      "sha256": "dd6cb226ac2277b2c87d66295e4244d3d8596f4fb3546183cc68aa4a535f920e",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/049.jpg",
+      "git_blob_sha1": "26ba6f26f7635298dda3897871e8a6e4eee051ce",
+      "bytes": 971051,
+      "sha256": "dbd83c0a6f5b44008ae9bf6d376615fdacc5d4eeae250bddbde79f01bec2cb29",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/README.md",
+      "git_blob_sha1": "71231c0cad62238362feb396a78b71db814b6340",
+      "bytes": 2223,
+      "sha256": "d96df4589dfde615117bda72e8f62e4ee0c6a3a15626fad5c4986b853194b81b",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/evidence_pages.jsonl",
+      "git_blob_sha1": "7c9f2247e9453548e6d759279acbbb30567f43c0",
+      "bytes": 6568,
+      "sha256": "003cfafa394d5578fceca671b5d1c293faeae5b34885240f80ff003fbe98c9cc",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/naj-302-0001-0006/parallel_readings.jsonl",
+      "git_blob_sha1": "7fff51e5081672ee8d14356c6009036f10f66fdb",
+      "bytes": 1186,
+      "sha256": "9b199345b7837fa898370ac1627d12f92b02b38f4f3af7ca6254a7311b13513b",
+      "source": "parallel/naj-302-0001-0006",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/ncl-06248-0003/10.png",
+      "git_blob_sha1": "816e60b17994f94c14a9d16cee14ae8e3746fab2",
+      "bytes": 2216899,
+      "sha256": "fc2cc57b50a74450806c18ab2627bc94836c240f2ab58a0e1ce8bbdaf8bc2967",
+      "source": "parallel/ncl-06248-0003",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/ncl-06248-0003/11.png",
+      "git_blob_sha1": "446767ed79ed1ab81be21231f43103046d0d0263",
+      "bytes": 2392834,
+      "sha256": "aa9732353e1be7b189a421e3ad623fb07586ba0644bd207b4081fce3984161bf",
+      "source": "parallel/ncl-06248-0003",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/ncl-06248-0003/12.png",
+      "git_blob_sha1": "886107a2b0671811bf772ebe9f14efa5ab0c5802",
+      "bytes": 2362574,
+      "sha256": "938910e2fa7539e39904eea69821a3cb74b0b6bd03c157483e0aa48b48ce96d8",
+      "source": "parallel/ncl-06248-0003",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/ncl-06248-0003/20.png",
+      "git_blob_sha1": "1bcf524e65b1ddbe56011fa81e167d2995500ada",
+      "bytes": 2120352,
+      "sha256": "0ac62d27ddeefdc123ad6dff42190fd74948df06fd34e3739a572ab63b83a0e8",
+      "source": "parallel/ncl-06248-0003",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/ncl-06248-0003/317.png",
+      "git_blob_sha1": "2bbb471e9278a081c0c9a2f78e8e30c210fd464d",
+      "bytes": 917822,
+      "sha256": "faff61485a577e52a8afa2e40de184731269c8c8ced5cdaf32900d97434fe8be",
+      "source": "parallel/ncl-06248-0003",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/ncl-06248-0003/54.png",
+      "git_blob_sha1": "1f9fc8caddbb15cd343fb3b888f8b48beeff48d8",
+      "bytes": 2372005,
+      "sha256": "622ce7564591fc7463d774256aafcca1e5fae5a1826b6a29679d278d343739e8",
+      "source": "parallel/ncl-06248-0003",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/ncl-06248-0003/55.png",
+      "git_blob_sha1": "65bc1e7ac78e1893c19d50f1e8094caffa5b18d3",
+      "bytes": 2380292,
+      "sha256": "1d1845c8e8c877556f87f2bc86b58482b8c259c484b8d727d04cd84f0ce7f7cb",
+      "source": "parallel/ncl-06248-0003",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/ncl-06248-0003/56.png",
+      "git_blob_sha1": "a1862a72eeb145a836de917ab69433fa73826039",
+      "bytes": 2239347,
+      "sha256": "928720abe929d44bbba186b1db6e0bbcfb853f1abde5e4ba260c64df35720089",
+      "source": "parallel/ncl-06248-0003",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/ncl-06248-0003/57.png",
+      "git_blob_sha1": "50bcafbc91a84a043790f73ce84515b49ea80260",
+      "bytes": 2127274,
+      "sha256": "69ce5a3ff5fd6663ce658421af255885410f08d7f85bbe1af7457620ac791323",
+      "source": "parallel/ncl-06248-0003",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/ncl-06248-0003/58.png",
+      "git_blob_sha1": "6a757e480d9410d16fe82eec60323624f5d26708",
+      "bytes": 1955674,
+      "sha256": "0d5c2cc617cc69cb84e2648aa64381b346f78fad9afe22668fd28e4037e799b2",
+      "source": "parallel/ncl-06248-0003",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/ncl-06248-0003/6.png",
+      "git_blob_sha1": "f4b7b4f901136cf64ab9bb6e411bedf9f5003a1c",
+      "bytes": 2255866,
+      "sha256": "309c1bdf9c03a1c5dde09abaabf02466265099fffaf140f6833853b25c04e2da",
+      "source": "parallel/ncl-06248-0003",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/ncl-06248-0003/evidence_pages.jsonl",
+      "git_blob_sha1": "1ddcf2087ff8d3284d09039b85d36649388aca57",
+      "bytes": 4300,
+      "sha256": "4c35f602598b49f8af1f9ae4fe43354bf30a42e0dd18c7bce519d9816af36056",
+      "source": "parallel/ncl-06248-0003",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/ncl-06248-0003/parallel_readings.jsonl",
+      "git_blob_sha1": "dbf955151ab69d33ce17ca71250e5cc898fa234b",
+      "bytes": 3203,
+      "sha256": "16228ea577b8e72716be9417c6d4be6992e27fbb9400b864a7b411bc03a245c7",
+      "source": "parallel/ncl-06248-0003",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/ncl-06248-0003/source.json",
+      "git_blob_sha1": "f51f2eb4edf4d8bf8c1700f92e4533f34917c6f0",
+      "bytes": 2190,
+      "sha256": "11b479356b763afcd8a568d9d8cdaf21147b544fb6e1e9f2e504222fe001fa6e",
+      "source": "parallel/ncl-06248-0003",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "parallel/shanghai-gj2300660/README.md",
+      "git_blob_sha1": "2fccfa880d2f07c99fa96f7c1a2186cc2f46aeee",
+      "bytes": 1633,
+      "sha256": "4138561d6e23b1b94a35b333ad9237bde34735f0abac959d41dc8203a80446e5",
+      "source": "parallel/shanghai-gj2300660",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote UTF-8 content and Git blob retrieved"
+    },
+    {
+      "path": "parallel/shanghai-gj2300660/fixed_commit_readback.json",
+      "git_blob_sha1": "0eacdd6f099dd6fa4199d731242f511db45b7423",
+      "bytes": 2455,
+      "sha256": "cc84dde7a4eea2112102eae8315b7706cff217cea39f0d6a16ea4d9f35436515",
+      "source": "parallel/shanghai-gj2300660",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote UTF-8 content and Git blob retrieved"
+    },
+    {
+      "path": "parallel/shanghai-gj2300660/pages/p005.png",
+      "git_blob_sha1": "661df6b8f74e3307aad2f3f322591826aa1b9e16",
+      "bytes": 82079,
+      "sha256": "c737b896a18d41409408875ad1923db09d54e5674469adcfd8da14f23f0f3148",
+      "source": "parallel/shanghai-gj2300660",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/shanghai-gj2300660/pages/p006.png",
+      "git_blob_sha1": "b770f2c90b48a9ed9190ab1e2d5c49604df5dd49",
+      "bytes": 39450,
+      "sha256": "fb220eba49b43d504e18122910ee3d11da9bce2b9084846f86b05d68574d4b6a",
+      "source": "parallel/shanghai-gj2300660",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/shanghai-gj2300660/pages/p009.png",
+      "git_blob_sha1": "50ee33eda553eb69ffd204da3650ba4adf15e64d",
+      "bytes": 66076,
+      "sha256": "2a3c4f67051db748b40a2ef6ed3ab686f2f2255287c6a1726b69dc58a8cecc30",
+      "source": "parallel/shanghai-gj2300660",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/shanghai-gj2300660/pages/p013.png",
+      "git_blob_sha1": "eff74942561638f4b4fed323937a4ab24dbd997f",
+      "bytes": 78484,
+      "sha256": "0573c82d1f76a4b990e327eb25b2dc2f47739b854ef3887256e55f179254b2b2",
+      "source": "parallel/shanghai-gj2300660",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/shanghai-gj2300660/pages/p014.png",
+      "git_blob_sha1": "f2c593b3bfd596b6dbd7425d1a6f607b073d973b",
+      "bytes": 87619,
+      "sha256": "24b2abf0110fd763565f986732ef09a9d0168aecc13d4031b60f1897a4ec131e",
+      "source": "parallel/shanghai-gj2300660",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/shanghai-gj2300660/pages/p022.png",
+      "git_blob_sha1": "cc48f9ad7262b744af1192ad83fc8655dfbb9d09",
+      "bytes": 88780,
+      "sha256": "e4a1048342c8327d62b3d0631225cdd1f70b272a9aeaf16546163158e978d1e8",
+      "source": "parallel/shanghai-gj2300660",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/shanghai-gj2300660/pages/p055.png",
+      "git_blob_sha1": "9a9053b47c0696f096fb347d334a30258244366f",
+      "bytes": 82290,
+      "sha256": "186e1cf72904695fe3b675621d95ec148985e0b25b17daed3f5ae0e5f320bbe7",
+      "source": "parallel/shanghai-gj2300660",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/shanghai-gj2300660/pages/p056.png",
+      "git_blob_sha1": "886eef19fc4b6de543a1c036ba4ad96cd47f843c",
+      "bytes": 82525,
+      "sha256": "3bee7412475f2213452f3f9d54d981826482919bce901984e3406893f7347499",
+      "source": "parallel/shanghai-gj2300660",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/shanghai-gj2300660/pages/p057.png",
+      "git_blob_sha1": "7a4c63632dd3b7c8318294eae574d37bcf242dcf",
+      "bytes": 82009,
+      "sha256": "cd62b5797ae87696969e0cf2f36e5f523c0d7d34f9843715a82b48fa73061552",
+      "source": "parallel/shanghai-gj2300660",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/shanghai-gj2300660/pages/p058.png",
+      "git_blob_sha1": "a777aef6c44d51217a773a7327c10adbece7e1a6",
+      "bytes": 74185,
+      "sha256": "6c48513131a45868ba5bc160a8b433b3966ce22c000c87a04210ad2f9305c4c7",
+      "source": "parallel/shanghai-gj2300660",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/shanghai-gj2300660/parallel_readings.jsonl",
+      "git_blob_sha1": "c61fc53467f4da9f7713c9433bafbb511975e076",
+      "bytes": 1961,
+      "sha256": "69315f0dbb22a6b373985283960796e59bcb8a74f14023bc8c0e541383bbcf04",
+      "source": "parallel/shanghai-gj2300660",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote UTF-8 content and Git blob retrieved"
+    },
+    {
+      "path": "parallel/shanghai-gj2300660/source.json",
+      "git_blob_sha1": "43bd5c2b44a501a3f6d37f064946d9f639e4c479",
+      "bytes": 3065,
+      "sha256": "5e8979507750765920a33db814101f84f414c365bd91bf8f156538018a48eddb",
+      "source": "parallel/shanghai-gj2300660",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote UTF-8 content and Git blob retrieved"
+    },
+    {
+      "path": "parallel/tianyige-0004701/README.md",
+      "git_blob_sha1": "40576c61a117b9f6d2d07dbff239d5e28aa491e1",
+      "bytes": 2879,
+      "sha256": "959686a8bc08ece7f13067b2c8afb5e633a777b76d6356f2aabe2897dd1a89e6",
+      "source": "parallel/tianyige-0004701",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote UTF-8 content and Git blob retrieved"
+    },
+    {
+      "path": "parallel/tianyige-0004701/p005.jpg",
+      "git_blob_sha1": "3a4a19891478a9b38926ca45a009899b4e1986db",
+      "bytes": 690974,
+      "sha256": "bd688d5e5d77a8c2193ced1295c460ed937a9dfac8655ca5210e82da1569de5d",
+      "source": "parallel/tianyige-0004701",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/tianyige-0004701/p009.jpg",
+      "git_blob_sha1": "7202597957e7cbcccba376a7d8631c8942d28d1f",
+      "bytes": 698159,
+      "sha256": "e32c06cc0721e78a2467231b008d6bf52233105de16eb0b6e1ea6f7702a4b147",
+      "source": "parallel/tianyige-0004701",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/tianyige-0004701/p020.jpg",
+      "git_blob_sha1": "30a929dfc9a9886e1c543cd658b25498c35aece6",
+      "bytes": 455238,
+      "sha256": "c79ab1375a67fdb32f30345797cfa678c55b6f8c3fe3fb3f5a657f2caa4d59d1",
+      "source": "parallel/tianyige-0004701",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/tianyige-0004701/p054.jpg",
+      "git_blob_sha1": "aab1b65188a2d1b69a7f4bf6d6d518fa57913b16",
+      "bytes": 449341,
+      "sha256": "1e51ed63d2f88e4770aa6831c5b0c28c32a24642c92d25f02554202093ed4608",
+      "source": "parallel/tianyige-0004701",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/tianyige-0004701/p055.jpg",
+      "git_blob_sha1": "2a6b565255a5a415ef2f300c14811e2e39414809",
+      "bytes": 420888,
+      "sha256": "4f7bb8de3afe46486bb778713302606ca4acd36ab4cc213a8e622ea728006c91",
+      "source": "parallel/tianyige-0004701",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/tianyige-0004701/p056.jpg",
+      "git_blob_sha1": "d4daecc6e13371541221fca64a8bf0bf9a8e14c3",
+      "bytes": 403640,
+      "sha256": "879a7599e45b6926f3e34b70543ef01d39fa159b1ee430224701ce3d8b53770c",
+      "source": "parallel/tianyige-0004701",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/tianyige-0004701/p057.jpg",
+      "git_blob_sha1": "87fe5fd7f45be3ded456f35c2eb000f181eaacca",
+      "bytes": 422379,
+      "sha256": "b9749dbc9c6ba92fc9915df6e9133f382f9c25629866a7c609b11bb813f3a262",
+      "source": "parallel/tianyige-0004701",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote response size and Git blob retrieved; SHA-256 from fixed source register"
+    },
+    {
+      "path": "parallel/tianyige-0004701/parallel_readings.jsonl",
+      "git_blob_sha1": "f73f6ac80658d0ce0700108975e8c62d6e3850f6",
+      "bytes": 2174,
+      "sha256": "7fae2c6b129a45dcf0e7882372c6cc93e8f6c0b6909c227d49cc21dbeb7de7d9",
+      "source": "parallel/tianyige-0004701",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote UTF-8 content and Git blob retrieved"
+    },
+    {
+      "path": "parallel/tianyige-0004701/source.json",
+      "git_blob_sha1": "ad39d459930e837c9419c2aab65f8f3b1709b4a5",
+      "bytes": 2590,
+      "sha256": "b7300045908e70026f1fd69a8f2b65f30392195a8f3ef0d9e66cb3ad67e43acd",
+      "source": "parallel/tianyige-0004701",
+      "rights": "see edition source and rights notes",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote UTF-8 content and Git blob retrieved"
+    },
+    {
+      "path": "priority_png.zip",
+      "git_blob_sha1": "970714aca6c5d0db7d5a2e516062800935d0a646",
+      "bytes": 4927927,
+      "sha256": "6c14077a9f2169063173e905a88fef0ff188719df72c1f0d0722c4e96339d346",
+      "source": "lossless derivatives of the four CADAL originals",
+      "rights": "Commons public-domain mark; see rights_register.json",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "priority_scan_evidence.jsonl",
+      "git_blob_sha1": "bdc8e3231b0b535c03baa67306ca94f05538049b",
+      "bytes": 14066,
+      "sha256": "d4ea2bb0310fbdd73f3d645b5547d5bf6d3999d9627e30e34e558cd62cdeb15e",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "qiaoshantang_request_draft.md",
+      "git_blob_sha1": "96bf90d4dea427fe20d951ee7b24fa5d45941c4b",
+      "bytes": 1521,
+      "sha256": "f4326b7a5c667cb82b87b8ce3737545c07f16b764365f2c1c6319b25de73df52",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote UTF-8 content and Git blob retrieved"
+    },
+    {
+      "path": "render_scan_witnesses.py",
+      "git_blob_sha1": "e01a2fac7291e890f9da1198c044377cc34caaf3",
+      "bytes": 2611,
+      "sha256": "7018911e7701c24f53f44db5e0b51833153ecc72dbbceeaa02ef02054aeaa435",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "rights_register.json",
+      "git_blob_sha1": "5413453fc35245cb8df8e305f1e4393be18ff140",
+      "bytes": 3410,
+      "sha256": "798dd24c3978424641544448c5716abd8e9646b41b62197dcd6caaccc6e20d6a",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "song_1551_transcription_leads.jsonl",
+      "git_blob_sha1": "75ce87fcf76595cb41b61fce413fca6942ae5b7d",
+      "bytes": 1697,
+      "sha256": "435d131b3238d50df3b170ba7e91046bded4826c86630eec3aa5b9cf2d4fc9da",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "pinned remote UTF-8 content and Git blob retrieved"
+    },
+    {
+      "path": "source_register.json",
+      "git_blob_sha1": "032315fee0158ff712e54441742ff7c9b23fc8d8",
+      "bytes": 3399,
+      "sha256": "0d9b3221a6a53ddcd17a1dc11f2d8888b9374267e06c66ad73b9d6effc420c2c",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    },
+    {
+      "path": "validate_scan_witnesses.py",
+      "git_blob_sha1": "94f6a4e133e8688cd392a90bec3f2b797ca9187e",
+      "bytes": 6527,
+      "sha256": "23af662fd63ca7fe4c11f730439edbea00de15373fb6fbc3fb1040b8bc88244b",
+      "source": "specialty evidence or engineering record",
+      "rights": "research record; Kanripo excerpts retain source terms",
+      "status": "controller_branch_pending_review",
+      "verification": "local Git blob equals pinned remote Git blob"
+    }
+  ],
+  "external_originals": [
+    {
+      "id": "NCL-06248-0003",
+      "name": "NCL-06248-0003.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/NCL-06248-0003_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97.pdf",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0003_明醫雜著.pdf",
+      "pages": 317,
+      "bytes": 78291538,
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "access": "Public source URL; additional private copy only if the recipient is granted access",
+      "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
+      "library": {
+        "library_file_id": "libfile_304c77a1538081919d0176c80879d233",
+        "file_id": "file_0000000029f082069f2bba8c9dd13ffa",
+        "verified": "catalog name and byte count only; content hash independently verified on local acquisition",
+        "access": "owner receipt is discoverable; downstream permission and independent Library content-hash check pending"
+      },
+      "verification": "Local original has exact known SHA-256 and full Ghostscript decode passed",
+      "status": "source_indexed"
+    },
+    {
+      "id": "SHA-GJ2300660",
+      "name": "shanghai-mingyi-zazhu.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Shanghai_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97%E5%85%AD%E5%8D%B7.pdf",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:Shanghai_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97%E5%85%AD%E5%8D%B7.pdf",
+      "pages": 304,
+      "bytes": 29472893,
+      "sha256": "2a20d1fbd6c4044dfaf9078b00a74cf06c54946c8dca61128ebf3b23fca6fbb3",
+      "access": "Public source URL; additional private copy only if the recipient is granted access",
+      "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
+      "library": null,
+      "verification": "Local original has exact known SHA-256 and full Ghostscript decode passed",
+      "status": "source_indexed",
+      "private_backup": {
+        "status": "not_confirmed",
+        "detail": "Batch upload stopped on large-file transfer timeout; exact-title lookup returned no completed item. Local exact bytes and public source remain registered."
+      }
+    },
+    {
+      "id": "Tianyige-330000-1705-0004701",
+      "name": "tianyige-0004701-mingyi-zazhu.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Tianyige-330000-1705-0004701_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97%E5%85%AD%E5%8D%B7_%E6%98%8E%E7%8E%8B%E7%B6%B8%E9%9B%86_%E6%98%8E%E8%96%9B%E5%B7%B2%E6%B3%A8_%E6%98%8E%E5%8D%9C%E5%85%BC%E4%B8%89%E6%A0%A1_%E6%98%8E%E8%90%AC%E6%9B%86%E5%88%BB%E6%9C%AC.pdf",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:Tianyige-330000-1705-0004701_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97%E5%85%AD%E5%8D%B7_%E6%98%8E%E7%8E%8B%E7%B6%B8%E9%9B%86_%E6%98%8E%E8%96%9B%E5%B7%B2%E6%B3%A8_%E6%98%8E%E5%8D%9C%E5%85%BC%E4%B8%89%E6%A0%A1_%E6%98%8E%E8%90%AC%E6%9B%86%E5%88%BB%E6%9C%AC.pdf",
+      "pages": 207,
+      "bytes": 153022867,
+      "sha256": "b11f2b8956c3ec0fea056bec7e3af177b257e325a727e6000264f385eb4bf87c",
+      "access": "Public source URL; additional private copy only if the recipient is granted access",
+      "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
+      "library": null,
+      "verification": "Local original has exact known SHA-256 and full Ghostscript decode passed",
+      "status": "source_indexed",
+      "private_backup": {
+        "status": "not_confirmed",
+        "detail": "Batch upload stopped on large-file transfer timeout; exact-title lookup returned no completed item. Local exact bytes and public source remain registered."
+      }
+    }
+  ],
+  "generated_assets": [
+    {
+      "id": "cadal-render",
+      "status": "regenerable_cache",
+      "counts": {
+        "full_png": 628,
+        "crops": 4,
+        "preview": 75
+      },
+      "source": "originals and page_manifest.jsonl",
+      "recovery": "GitHub originals + render_scan_witnesses.py; preserve exact ZIP versions; PNG compression may affect hashes"
+    },
+    {
+      "id": "ncl-render",
+      "status": "regenerable_cache",
+      "counts": {
+        "overview": 317,
+        "preview": 80
+      },
+      "source": "NCL-06248-0003 PDF; unchanged eleven evidence PNGs retained on Git"
+    },
+    {
+      "id": "early-pdf-previews-ocr",
+      "status": "regenerable_cache",
+      "counts": {
+        "temporary_image_files_for_shanghai_and_tianyige": 113,
+        "temporary_tianyige_ocr_tsv": 2
+      },
+      "source": "Verified public-source PDFs; OCR and transient preview renders have no independent evidentiary role",
+      "recovery": "render requested PDF page and manually verify; use committed whole-page derivatives when comparing original hashes"
+    }
+  ],
+  "unresolved_assets": [
+    {
+      "id": "song-target",
+      "status": "blocked",
+      "source": "myz001_same_edition_followup.md"
+    },
+    {
+      "id": "qiao-target",
+      "status": "blocked",
+      "source": "qiaoshantang_request_draft.md"
+    },
+    {
+      "id": "NAJ-4245717-LZP",
+      "status": "unverified",
+      "source": "https://www.digital.archives.go.jp/img/4245717",
+      "last_location": "download triggered; no matching completed file found in Downloads",
+      "recovery": "retrieve exact plate from 35 frames under the official item; capture hash and canvas ID"
+    },
+    {
+      "id": "NAJ-backmatter-133-136",
+      "status": "unverified",
+      "source": "https://www.digital.archives.go.jp/img/en/578183#133",
+      "last_location": "historically visually reviewed; not in committed set of 14 first-volume images",
+      "recovery": "obtain 4 original frames and record colophon search"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# XJ-05-SCAN 新执行者接续指令
+
+你独立接续 XJ-05-SCAN《明医杂著》六卷书影，主控仓库 `rilakkuromi/xue-ji-corpus`，专项分支 `research/xj05-scan-witnesses`，工作目录 `research/expansion/xj05-scan-witnesses/`。先从提供本文件链接中的固定提交读取本文件和 HANDOFF.md。原有证据锚定 `9e628640caf7fc44de4b3cfed350164c51fd83c6`。历史上游 `caic99/xue-ji-corpus` 只作溯源。不得改两处 main、强推或合并，不改 XJ-05 主研究候选、归属或冻结正文。
+
+1. 读取 `task_status.json`、`asset_inventory.json`、`migration_log.json`、`verification_receipt.json`，以及四本证据目录中的逐项读法。核对 SHA-256、尺寸、版权和来源。取固定版四件 DjVu 及 ZIP。在本目录运行 `python3 validate_scan_witnesses.py`，依赖 DjVuLibre。若取得承应本完整 PDF，再加 `--parallel-original <file>`。需要定位时运行 `python3 render_scan_witnesses.py --leaf 20 5a --output v20-5a.png`。页位与整案校勘分开记。
+2. 优先取第二部嘉靖三十年宋阳山本卷一便血案起止及下一条所在连续两叶。依 `myz001_same_edition_followup.md` 查龙谷大学、北师大及北京图书馆影印路径，逐叶保留版心、栏线和整图。上海本疑补叶、天一阁本及识典转录的读法按各自来源并存。
+3. 继续从日本国立公文书馆 [《留真谱》卷八](https://www.digital.archives.go.jp/img/4245717) 核相关卷端摹刻。故宫乔山堂藏本需另取卷端及《化痰丸论》。按 `qiaoshantang_request_draft.md` 核馆方流程及阅览权限。馆方申请需要项目方联系人或机构时，交由其授权。若找不到正文，记录缺项，保留含注归属为待核。
+4. 只在本专项分支新增证据。逐项写明馆藏 ID、物理页或画布、半叶、由右起栏号、字节数、SHA-256、权限与局限；图证和转录证据保留各自等级。提交后固定 SHA 回读。将实得图证、缺项和接续位置交 XJ-05 主研究，主控 PR 由总控确认基线后办理。

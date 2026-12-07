@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-07",
+  "validated_predecessor": "9e628640caf7fc44de4b3cfed350164c51fd83c6",
+  "local_runs": {
+    "python_validator": {
+      "exit_code": 0,
+      "originals": 4,
+      "physical_pages": 628,
+      "mapping_rows": 617,
+      "visually_verified": 617,
+      "priority_leaves": 40,
+      "priority_pngs": 44,
+      "ncl_priority_pngs": 11,
+      "local_renders_checked": true,
+      "ncl_original_checked": true
+    },
+    "jsonl": {
+      "files": 11,
+      "rows": 1334,
+      "pass": true,
+      "parallel_issues_per_table": 4
+    },
+    "ghostscript_full_decode": {
+      "exit_code": 0,
+      "pdfs": 3
+    },
+    "publication_checker": {
+      "pass": true,
+      "scope": "isolated specialty staging/index, original repository script, excluding unchanged unrelated repository paths"
+    }
+  },
+  "github": {
+    "predecessor_path_reads": 83,
+    "local_comparisons": 54,
+    "local_blob_matches": 52,
+    "superseded_local_paths": [
+      "HANDOFF.md",
+      "checkpoint.json"
+    ],
+    "parallel_shanghai_and_tianyige_remote_size_and_git_blob_reads": 17,
+    "prior_specialty_ci": {
+      "id": 46919575126,
+      "result": "success, pinned historical research scope only"
+    },
+    "predecessor_global_ci": {
+      "id": 47358828101,
+      "result": "failure",
+      "command": "python3 research/check_publication.py",
+      "paths": [
+        "HANDOFF.md",
+        "parallel/ncl-06248-0003/source.json"
+      ],
+      "cause": "machine-specific paths"
+    },
+    "new_full_repository_ci": "check CI on published commit; no pass claimed here"
+  },
+  "completeness": {
+    "score": "8/10",
+    "checks": [
+      [
+        "两库范围、主分支与独立分支已核",
+        true
+      ],
+      [
+        "固定版专项路径清查与对比完成",
+        true
+      ],
+      [
+        "本地原件、页图及已有覆盖复验",
+        true
+      ],
+      [
+        "机器台账与迁移记录",
+        true
+      ],
+      [
+        "主研究接口、学术边界及接续指令",
+        true
+      ],
+      [
+        "两处 CI 触发项修复及局部原检查器复验",
+        true
+      ],
+      [
+        "新增文件远端固定提交回读（见完成回执）",
+        true
+      ],
+      [
+        "已知缺项、权限及前置依赖可恢复",
+        true
+      ],
+      [
+        "三份完整 PDF 均已核实受控副本及交接访问",
+        false
+      ],
+      [
+        "失效执行环境或不可访问的历史记录已全量核实",
+        false
+      ]
+    ],
+    "definition": "交接可恢复性，等权；第七项以发布后逐文件回读结果兑现。未完成研究本身不纳入评分。"
+  }
+}

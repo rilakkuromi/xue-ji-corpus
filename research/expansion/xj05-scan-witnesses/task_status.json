@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-07",
+  "status_vocabulary": {
+    "merged_controller_main": "已合并至主控仓库",
+    "controller_branch_pending_review": "已保存至主控仓库研究分支，待审核",
+    "historical_upstream_only": "已完成但仍位于历史上游仓库",
+    "committed_unpushed": "已完成但尚未 Push",
+    "done_not_persisted": "已完成但尚未持久化",
+    "downloaded_not_archived": "已下载但尚未归档",
+    "in_progress": "正在推进",
+    "blocked": "阻塞",
+    "planned": "待开展",
+    "unverified": "无法核实"
+  },
+  "tasks": [
+    {
+      "id": "SCAN-CORE",
+      "title": "六卷四库书影和逐页坐标",
+      "status": "controller_branch_pending_review",
+      "next": "四件，628物理页，617映射，40整页及4裁剪；已复验"
+    },
+    {
+      "id": "SCAN-PARALLEL",
+      "title": "四种平行见证及 MYZ-001 至 004",
+      "status": "controller_branch_pending_review",
+      "next": "11张承应本、14张公文书馆前册、10张上图、7张天一阁；主研究已收到天一阁固定版，接收依据为已确认的交接状态"
+    },
+    {
+      "id": "SCAN-SONG",
+      "title": "第二部宋阳山本核疑补叶",
+      "status": "blocked",
+      "next": "P1；先取目标连续两叶。龙谷大学690.9-31-4、北师大名录04596；旧预览接口失败，馆际索图须经机构"
+    },
+    {
+      "id": "SCAN-QIAO",
+      "title": "故宫乔山堂本卷端、《化痰丸论》正文",
+      "status": "blocked",
+      "next": "P1；正文需馆方影像。咨询稿已备，尚未发出"
+    },
+    {
+      "id": "SCAN-LZP",
+      "title": "《留真谱》卷八定位乔山堂相关摹刻",
+      "status": "in_progress",
+      "next": "P1；馆方35帧。先前下载链路中断，已查 Downloads 无可辨认文件；按题名及龍田劉氏等定位，图录限核卷端"
+    },
+    {
+      "id": "SCAN-NAJ",
+      "title": "302-0001精确定年及后册末四帧证据",
+      "status": "planned",
+      "next": "P2；历史记录称已目验末四帧未见刊记；仍须固化帧级证据，待找到独立刊记或版式证据"
+    },
+    {
+      "id": "SCAN-CADAL-IDENT",
+      "title": "具体四库底件及影印批次",
+      "status": "planned",
+      "next": "P2；当前只可称四库影印见证"
+    },
+    {
+      "id": "SCAN-CI",
+      "title": "仓库级 publication boundary 与专项新版本 CI",
+      "status": "in_progress",
+      "next": "旧固定提交在研究发布元数据关失败；原检查器复验及新运行见核验记录"
+    },
+    {
+      "id": "SCAN-HISTORY",
+      "title": "历史环境遗漏资产排查",
+      "status": "unverified",
+      "next": "已核当前项目、Downloads 中可辨认目标文件及可用本机临时缓存；失效环境只能按登记路径恢复。未发现新增本地独有发布成果"
+    },
+    {
+      "id": "SCAN-PDF-BACKUPS",
+      "title": "三件大型 PDF 受控可交接副本",
+      "status": "blocked",
+      "next": "研究使用者可按公开原件链接与哈希取回；天一阁传输超时，两个拟新增副本无成功回执。总控确定共享存放位置及访问权限。"
+    }
+  ]
+}
