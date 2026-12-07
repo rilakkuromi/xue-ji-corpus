@@ -1058,11 +1058,26 @@
       "expected_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
       "actual_sha256_at_acquisition": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
       "physical_pages": 116,
-      "bytes": null,
+      "bytes": 28822686,
       "rights": "public_domain_commons",
-      "status": "downloaded_unarchived",
-      "last_location": "B04-W acquisition runner downloads; deleted by acquisition script after rendering; current copies elsewhere unverified",
-      "recovery": "re-download original, match SHA-256, coordinate controlled persistent storage with source-asset owner"
+      "status": "saved_primary_branch_pending_review",
+      "last_location": "durable Git objects in primary repository",
+      "recovery": "retrieve fixed ref; concatenate parts in listed order; verify full SHA-256; no external acquisition needed",
+      "preservation": {
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "ref": "85c89411ddbb06650575610f4364ef27fc1ba8b3",
+        "branch": "research/ke02-v2-asset-preservation",
+        "parts": [
+          {
+            "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0009.pdf.part000",
+            "bytes": 28822686,
+            "sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d"
+          }
+        ],
+        "manifest_path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/preservation_manifest.json",
+        "verification_run": 47810036537,
+        "sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d"
+      }
     },
     {
       "witness": "NCL-06248-0014",
@@ -1070,11 +1085,26 @@
       "expected_sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
       "actual_sha256_at_acquisition": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
       "physical_pages": 48,
-      "bytes": null,
+      "bytes": 11427465,
       "rights": "public_domain_commons",
-      "status": "downloaded_unarchived",
-      "last_location": "B04-W acquisition runner downloads; deleted by acquisition script after rendering; current copies elsewhere unverified",
-      "recovery": "re-download original, match SHA-256, coordinate controlled persistent storage with source-asset owner"
+      "status": "saved_primary_branch_pending_review",
+      "last_location": "durable Git objects in primary repository",
+      "recovery": "retrieve fixed ref; concatenate parts in listed order; verify full SHA-256; no external acquisition needed",
+      "preservation": {
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "ref": "85c89411ddbb06650575610f4364ef27fc1ba8b3",
+        "branch": "research/ke02-v2-asset-preservation",
+        "parts": [
+          {
+            "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0014.pdf.part000",
+            "bytes": 11427465,
+            "sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b"
+          }
+        ],
+        "manifest_path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/preservation_manifest.json",
+        "verification_run": 47810036537,
+        "sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b"
+      }
     },
     {
       "witness": "NCL-06248-0008",
@@ -1082,11 +1112,26 @@
       "expected_sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
       "actual_sha256_at_acquisition": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
       "physical_pages": 106,
-      "bytes": null,
+      "bytes": 26304363,
       "rights": "public_domain_commons",
-      "status": "downloaded_unarchived",
-      "last_location": "B04-W acquisition runner downloads; deleted by acquisition script after rendering; current copies elsewhere unverified",
-      "recovery": "re-download original, match SHA-256, coordinate controlled persistent storage with source-asset owner"
+      "status": "saved_primary_branch_pending_review",
+      "last_location": "durable Git objects in primary repository",
+      "recovery": "retrieve fixed ref; concatenate parts in listed order; verify full SHA-256; no external acquisition needed",
+      "preservation": {
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "ref": "85c89411ddbb06650575610f4364ef27fc1ba8b3",
+        "branch": "research/ke02-v2-asset-preservation",
+        "parts": [
+          {
+            "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0008.pdf.part000",
+            "bytes": 26304363,
+            "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c"
+          }
+        ],
+        "manifest_path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/preservation_manifest.json",
+        "verification_run": 47810036537,
+        "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c"
+      }
     }
   ],
   "external_sources": [
@@ -1169,8 +1214,16 @@
       "bytes": 14851744,
       "reported_zip_sha256": "948266fbe68c2ead401c567a415f670f2d5d8ed431610244ed8ba71a9a654246",
       "expires_at": "2026-12-18T10:19:57Z",
-      "status": "completed_not_persisted",
-      "note": "ZIP container not archived; four PNG payloads and acquisition metadata archived individually; prior availability verified 12-04, current expiry status not rechecked"
+      "status": "saved_primary_branch_pending_review",
+      "note": "exact original ZIP recovered and independently checked before remote preservation; five payload members match existing archived bytes; original Artifact expiry no longer affects recovery",
+      "preservation": {
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "ref": "85c89411ddbb06650575610f4364ef27fc1ba8b3",
+        "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/ke02-b04w-original.zip",
+        "bytes": 14851744,
+        "sha256": "948266fbe68c2ead401c567a415f670f2d5d8ed431610244ed8ba71a9a654246",
+        "verification_run": 47810036537
+      }
     }
   ],
   "missing": [
@@ -1253,12 +1306,27 @@
   "coordination": {
     "owner": "project control / designated desktop asset-audit agent",
     "scope": "shared original PDFs, desktop worktrees and downloads, inaccessible full historical exports and cross-agent materials",
-    "original_pdf_policy": "deduplicate by expected SHA-256; consult shared asset index before any new copy; KE02 retains source URL, expected hash and exact target pages",
+    "original_pdf_policy": "all three known original PDFs are now preserved at the fixed preservation ref; shared source index should reuse by SHA-256 instead of downloading duplicate bytes",
     "local_current_environment": {
       "mnt_data": "empty",
       "git_worktree": false,
       "github_dns": "getent hosts returned no result",
       "scope": "current container only; no access to desktop/old Work environments"
     }
+  },
+  "preservation": {
+    "status": "all_four_known_previously_acquired_assets_preserved",
+    "repo": "rilakkuromi/xue-ji-corpus",
+    "branch": "research/ke02-v2-asset-preservation",
+    "ref": "85c89411ddbb06650575610f4364ef27fc1ba8b3",
+    "manifest_path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/preservation_manifest.json",
+    "manifest_blob": "b56cbf66d22180ca6af03f2ebe75ad691957b815",
+    "assets": 4,
+    "total_bytes": 81406258,
+    "successful_run": 47810036537,
+    "job": 146597756695,
+    "clean_checkout_workflow_ref": "0509d32c713cc95d70d0e32208c0646c207a092c",
+    "clean_checkout_status": "not_yet_verified",
+    "note": "all known acquired source PDFs and original temporary ZIP now stored in Git; not an exhaustive audit of inaccessible device worktrees"
   }
 }
