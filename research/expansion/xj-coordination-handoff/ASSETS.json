@@ -1,0 +1,222 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "XJ coordination only",
+  "historical_baseline": {
+    "repo": "caic99/xue-ji-corpus",
+    "sha": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "main": true,
+    "main_control_copy": {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/vernacular-pilot-24",
+      "sha": "0b6208d000c0ef2823456a970f60b14782183dfa"
+    },
+    "paths": [
+      "research/CORPUS_SCOPE.md",
+      "NOTICE.md",
+      "work/source-snapshots/",
+      "research/scan_images/manifest.jsonl"
+    ],
+    "status": "已保存至主控仓库研究分支，待审核",
+    "verification": "历史调查读取；本轮远端树和分支SHA核查；未复制共享资产"
+  },
+  "specialist_pointers": [
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/xj01-bibliography",
+      "sha": "75c306cfc785e795c469df072378d048010fface",
+      "dir": "research/expansion/xj01-bibliography",
+      "entry": "research/expansion/xj01-bibliography/HANDOFF.md",
+      "tree_file_count": 30,
+      "verification": "固定提交的文件树存在；未逐件验收或计算二进制SHA-256",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/75c306cfc785e795c469df072378d048010fface/research/expansion/xj01-bibliography",
+      "rights": "以专项资产清单及NOTICE为准，不推定可再发布"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/xj02-pediatrics-minor",
+      "sha": "c281bf68f35d33b758424c758595ffe8fbb6db27",
+      "dir": "research/expansion/xj02-pediatrics-minor",
+      "entry": "research/expansion/xj02-pediatrics-minor/HANDOFF.md",
+      "tree_file_count": 29,
+      "verification": "固定提交的文件树存在；未逐件验收或计算二进制SHA-256",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/c281bf68f35d33b758424c758595ffe8fbb6db27/research/expansion/xj02-pediatrics-minor",
+      "rights": "以专项资产清单及NOTICE为准，不推定可再发布"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/xj02-scan-witnesses",
+      "sha": "58d7e80123915d55b646b210172fb63eec2cb10a",
+      "dir": "research/expansion/xj02-scan-witnesses",
+      "entry": "research/expansion/xj02-scan-witnesses/HANDOFF.md",
+      "tree_file_count": 10,
+      "verification": "固定提交的文件树存在；未逐件验收或计算二进制SHA-256",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/58d7e80123915d55b646b210172fb63eec2cb10a/research/expansion/xj02-scan-witnesses",
+      "rights": "以专项资产清单及NOTICE为准，不推定可再发布"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/xj03-baoying-cuoyao",
+      "sha": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "dir": "research/expansion/xj03-baoying-cuoyao",
+      "entry": "research/expansion/xj03-baoying-cuoyao/HANDOFF.md",
+      "tree_file_count": 58,
+      "verification": "固定提交的文件树存在；未逐件验收或计算二进制SHA-256",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/4a7f6072ec4acd5bae2021164eba470a141219d5/research/expansion/xj03-baoying-cuoyao",
+      "rights": "以专项资产清单及NOTICE为准，不推定可再发布"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/xj03-baoying-cuoyao-validation",
+      "sha": "e7ac18fc8f6163cfaa36728ce851ba6b92b989dd",
+      "dir": "research/expansion/xj03-baoying-cuoyao",
+      "entry": "research/expansion/xj03-baoying-cuoyao/HANDOFF.md",
+      "tree_file_count": 10,
+      "verification": "固定提交的文件树存在；未逐件验收或计算二进制SHA-256",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/e7ac18fc8f6163cfaa36728ce851ba6b92b989dd/research/expansion/xj03-baoying-cuoyao",
+      "rights": "以专项资产清单及NOTICE为准，不推定可再发布"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/xj04-furen-liangfang",
+      "sha": "fa2aa92b406d5183182f2da9523cecd4b41e825c",
+      "dir": "research/expansion/xj04-furen-liangfang",
+      "entry": "research/expansion/xj04-furen-liangfang/HANDOFF.md",
+      "tree_file_count": 77,
+      "verification": "固定提交的文件树存在；未逐件验收或计算二进制SHA-256",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/fa2aa92b406d5183182f2da9523cecd4b41e825c/research/expansion/xj04-furen-liangfang",
+      "rights": "以专项资产清单及NOTICE为准，不推定可再发布"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/xj04-furen-liangfang-validation",
+      "sha": "1408230f411c6403b517a7b86a38ca1b4f32c1ba",
+      "dir": "research/expansion/xj04-furen-liangfang",
+      "entry": "research/expansion/xj04-furen-liangfang/HANDOFF.md",
+      "tree_file_count": 48,
+      "verification": "固定提交的文件树存在；未逐件验收或计算二进制SHA-256",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/1408230f411c6403b517a7b86a38ca1b4f32c1ba/research/expansion/xj04-furen-liangfang",
+      "rights": "以专项资产清单及NOTICE为准，不推定可再发布"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/xj05-mingyi-zazhu",
+      "sha": "bb585973684949e23b06fb0941e1d9d9f7494abb",
+      "dir": "research/expansion/xj05-mingyi-zazhu",
+      "entry": "research/expansion/xj05-mingyi-zazhu/HANDOFF.md",
+      "tree_file_count": 97,
+      "verification": "固定提交的文件树存在；未逐件验收或计算二进制SHA-256",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/bb585973684949e23b06fb0941e1d9d9f7494abb/research/expansion/xj05-mingyi-zazhu",
+      "rights": "以专项资产清单及NOTICE为准，不推定可再发布"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/xj05-mingyi-zazhu-validation",
+      "sha": "4194353df87cdc67d60c02d3c69278afb9e250e2",
+      "dir": "research/expansion/xj05-mingyi-zazhu",
+      "entry": "research/expansion/xj05-mingyi-zazhu/HANDOFF.md",
+      "tree_file_count": 23,
+      "verification": "固定提交的文件树存在；未逐件验收或计算二进制SHA-256",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/4194353df87cdc67d60c02d3c69278afb9e250e2/research/expansion/xj05-mingyi-zazhu",
+      "rights": "以专项资产清单及NOTICE为准，不推定可再发布"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/xj05-scan-witnesses",
+      "sha": "7bb6a16930c8861aebf59d52b29a86a95e18b4b6",
+      "dir": "research/expansion/xj05-scan-witnesses",
+      "entry": "research/expansion/xj05-scan-witnesses/HANDOFF.md",
+      "tree_file_count": 88,
+      "verification": "固定提交的文件树存在；未逐件验收或计算二进制SHA-256",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/7bb6a16930c8861aebf59d52b29a86a95e18b4b6/research/expansion/xj05-scan-witnesses",
+      "rights": "以专项资产清单及NOTICE为准，不推定可再发布"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/xj06-ophthalmology-diagnostics",
+      "sha": "932d51b45a50c0e664d6e7519c29151079b4c66d",
+      "dir": "research/expansion/xj06-ophthalmology-diagnostics",
+      "entry": "research/expansion/xj06-ophthalmology-diagnostics/HANDOFF.md",
+      "tree_file_count": 27,
+      "verification": "固定提交的文件树存在；未逐件验收或计算二进制SHA-256",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/932d51b45a50c0e664d6e7519c29151079b4c66d/research/expansion/xj06-ophthalmology-diagnostics",
+      "rights": "以专项资产清单及NOTICE为准，不推定可再发布"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/xj07-surgery-expansion",
+      "sha": "5c58700aeb9204473bf344d1079eacf4eba6a9ac",
+      "dir": "research/expansion/xj07-surgery-expansion",
+      "entry": "research/expansion/xj07-surgery-expansion/HANDOFF.md",
+      "tree_file_count": 32,
+      "verification": "固定提交的文件树存在；未逐件验收或计算二进制SHA-256",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/5c58700aeb9204473bf344d1079eacf4eba6a9ac/research/expansion/xj07-surgery-expansion",
+      "rights": "以专项资产清单及NOTICE为准，不推定可再发布"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/xj07-aux-source-infrastructure",
+      "sha": "ca21e9c2b73003b60fb5ec86285ccb994c26b62a",
+      "dir": "research/expansion/xj07-aux-source-infrastructure",
+      "entry": "research/expansion/xj07-aux-source-infrastructure/HANDOFF.md",
+      "tree_file_count": 49,
+      "verification": "固定提交的文件树存在；未逐件验收或计算二进制SHA-256",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/ca21e9c2b73003b60fb5ec86285ccb994c26b62a/research/expansion/xj07-aux-source-infrastructure",
+      "rights": "以专项资产清单及NOTICE为准，不推定可再发布"
+    }
+  ],
+  "own_assets": [
+    {
+      "path": "RESEARCH_BASELINE.md",
+      "source": "本对话历史研究结论及可定位证据",
+      "rights": "研究摘要及链接，未复制受限图像",
+      "status": "本轮提交候选"
+    },
+    {
+      "path": "AGENT_PROTOCOL.md",
+      "source": "本对话历史分工与Prompt重建",
+      "status": "本轮提交候选"
+    },
+    {
+      "path": "TASKS.json",
+      "source": "原工作计划及远端核查",
+      "status": "本轮提交候选"
+    },
+    {
+      "path": "MIGRATION.json",
+      "source": "本轮仓库状态",
+      "status": "本轮提交候选"
+    },
+    {
+      "path": "HANDOFF.md",
+      "source": "本轮交接",
+      "status": "本轮提交候选"
+    }
+  ],
+  "unverified": [
+    {
+      "asset": "用户设备Downloads、本地Git未提交/未推送成果及其他临时文件",
+      "status": "无法核实",
+      "last_known_location": "用户本地或其他执行环境；本专项历史对话未报告下载",
+      "recovery": "在有本地访问权限的Work中盘点目录、git status/log、sha256后由所属专项登记；不要认定不存在"
+    },
+    {
+      "asset": "历史网络检索结果的内部引用及部分馆藏影像",
+      "status": "无法核实",
+      "recovery": "按RESEARCH_BASELINE.md稳定目录线索逐件重新定位；XJ-01负责"
+    }
+  ],
+  "hash_policy": "Git blob SHA与文件SHA-256不同；专项二进制的大小、SHA-256见其自有资产登记，不能从树SHA推定。未访问本地/二进制不得虚构hash。交接新文件的SHA-256在回读验证报告单列。"
+}
