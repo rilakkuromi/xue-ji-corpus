@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "observed_date": "2026-12-07",
   "scope": "KE-CTRL only",
   "primary_repo": "rilakkuromi/xue-ji-corpus",
@@ -267,7 +267,7 @@
       "location": null,
       "sha256": null,
       "bytes": null,
-      "recovery": "specialist agents inventory worktrees and downloads; do not infer absence"
+      "recovery": "Origin-side audit only; no identified KE-CTRL unique local asset in accessible files, original device/old workspaces not accessible. Receiver not responsible for rediscovery."
     }
   ],
   "tasks": [
@@ -279,7 +279,7 @@
     {
       "id": "T2",
       "status": "in_progress",
-      "action": "collect current specialist fixed handoffs, SHA256, CI and local asset inventory",
+      "action": "Close origin-side asset preservation and repository-only recovery; register latest fixed specialist handoffs; do not advance research",
       "owner": "KE-01/02/03 and KE-CTRL"
     },
     {
@@ -330,5 +330,192 @@
     "python": "not executed",
     "ci": "not executed",
     "full_corpus": "not executed"
-  }
+  },
+  "handoff_acceptance_rule": {
+    "standard": "repository-only independent recovery, no original device/account/chats/environment",
+    "research_progress_not_gate": true,
+    "source_side_responsibility": "Previously acquired or produced unique assets must be preserved by sender; receiving agent must not be tasked with rediscovery.",
+    "unknown_assets": "Record scope of source-side audit and exact remaining blocker. No claim that inaccessible local materials are absent.",
+    "completion": "All known acquired assets durable and permitted, actual clean recovery verified, project root entry registered, receiving identity access verified."
+  },
+  "current_handoff_entries": [
+    {
+      "id": "KE-01",
+      "branch": "research/ke01-handoff-v2",
+      "ref": "805dbceef24334ea7fb3da8709d77c1545bf5ea0",
+      "root": "knowledge_engineering/ke01_symptom_semantics",
+      "registration": "SPECIALTY_REGISTRATION.json",
+      "files": [
+        "HANDOFF.md",
+        "asset_manifest_v2.json",
+        "dependency_manifest_v2.json",
+        "task_state_v2.json",
+        "migration_log_v2.json",
+        "verify_repository_only_restore.py"
+      ],
+      "known_assets": {
+        "direct": 36,
+        "fixed_text_dependencies": 78,
+        "shared_images": 32
+      },
+      "acceptance": {
+        "run": 47811062300,
+        "workflow_ref": "5a6f67839aedb6038ec2665be3d9a75359198dd2",
+        "status": "queued_at_observation"
+      },
+      "known_missing": "No specific unique previously downloaded asset identified; source-side inaccessible-device audit not proven exhaustive.",
+      "readback": [
+        {
+          "path": "knowledge_engineering/ke01_symptom_semantics/HANDOFF.md",
+          "blob_sha": "4ced034b81b5dc070fe34453cda86bc53daea9a0",
+          "status": "readback_ok"
+        },
+        {
+          "path": "knowledge_engineering/ke01_symptom_semantics/asset_manifest_v2.json",
+          "blob_sha": "c011d9de13b1c5293c4147bc635ff4056016f4c0",
+          "status": "readback_ok"
+        },
+        {
+          "path": "knowledge_engineering/ke01_symptom_semantics/dependency_manifest_v2.json",
+          "blob_sha": "41769f57e0c31ec3609ff2f399bc3d9ecf27bb21",
+          "status": "readback_ok"
+        },
+        {
+          "path": "knowledge_engineering/ke01_symptom_semantics/task_state_v2.json",
+          "blob_sha": "e3b40ff96288a60e30f5e6d5699cf00a44fecfdd",
+          "status": "readback_ok"
+        },
+        {
+          "path": "knowledge_engineering/ke01_symptom_semantics/migration_log_v2.json",
+          "blob_sha": "99ad127de094939681524c0c5fb4289666cd6bcb",
+          "status": "readback_ok"
+        },
+        {
+          "path": "knowledge_engineering/ke01_symptom_semantics/verify_repository_only_restore.py",
+          "blob_sha": "2c9d62c96794b08d7f0b888a0a2505eeac161843",
+          "status": "readback_ok"
+        },
+        {
+          "path": "knowledge_engineering/ke01_symptom_semantics/SPECIALTY_REGISTRATION.json",
+          "blob_sha": "31935b4615d71eb5b88ab4bf9fb991f5a7ad3f37",
+          "status": "readback_ok"
+        }
+      ]
+    },
+    {
+      "id": "KE-02",
+      "branch": "research/ke02-formula-knowledge",
+      "ref": "a8713f4f9490a70d019c0715bf9595232577ddf4",
+      "root": "knowledge_engineering/ke02_formula_knowledge",
+      "files": [
+        "HANDOFF.md",
+        "assets.json",
+        "task_status.json",
+        "migration.json"
+      ],
+      "known_assets": {
+        "original_pdfs": 3,
+        "original_zip": 1,
+        "bytes": 81406258,
+        "archive_branch": "research/ke02-v2-asset-preservation",
+        "archive_ref": "85c89411ddbb06650575610f4364ef27fc1ba8b3",
+        "manifest": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/preservation_manifest.json"
+      },
+      "acceptance": {
+        "run": 47810266777,
+        "job": 146598543691,
+        "status": "success_reported_in_fixed_handoff",
+        "scope": "4 exact binary objects and 5 ZIP members; prior V2 byte acceptance 47771741802"
+      },
+      "known_missing": "No specifically identified acquired binary left outside archive per fixed handoff; origin-side device/history audit still unverified.",
+      "readback": [
+        {
+          "path": "knowledge_engineering/ke02_formula_knowledge/HANDOFF.md",
+          "blob_sha": "6d8263d686105406a2f4a3061349af667d90dfcf",
+          "status": "readback_ok"
+        },
+        {
+          "path": "knowledge_engineering/ke02_formula_knowledge/assets.json",
+          "blob_sha": "6a6b21b0c7699f5ee5abebdfaf62bb01fc566034",
+          "status": "readback_ok"
+        },
+        {
+          "path": "knowledge_engineering/ke02_formula_knowledge/task_status.json",
+          "blob_sha": "5a56e6142e2adae14342aba54356680747694d46",
+          "status": "readback_ok"
+        },
+        {
+          "path": "knowledge_engineering/ke02_formula_knowledge/migration.json",
+          "blob_sha": "0670676f2e29f4f8669a9eb64e7675ef8cf1fe00",
+          "status": "readback_ok"
+        }
+      ]
+    },
+    {
+      "id": "KE-03",
+      "branch": "research/ke03-materia-medica",
+      "ref": "928d29886e22da8de464d8ea5a550a98475e7ee2",
+      "root": "knowledge_engineering/ke03_materia_medica",
+      "files": [
+        "HANDOFF.md",
+        "ASSET_REGISTER_V2.json",
+        "TASK_STATE_V2.json",
+        "MIGRATION_V2.json",
+        "HISTORICAL_RESEARCH_RECORDS.json"
+      ],
+      "known_assets": {
+        "direct_files": 33,
+        "kyushu_original_images": 70,
+        "kyushu_release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-source-kyushu-4491619-v1",
+        "kyushu_zip_bytes": 182716754
+      },
+      "acceptance": {
+        "run": 47811156518,
+        "workflow_ref": "bcca081f7f73e7c8c6e23a47abe955672250220a",
+        "branch": "research/ke03-transfer-assets-v2",
+        "status": "queued_at_observation",
+        "scope": "4 prior PDFs and expiring evidence; release readback planned"
+      },
+      "known_missing": "NCL06212, NLC18358, NLC12210, CADAL06048808 and unique expiring evidence: durable recovery not yet confirmed. CADAL redistribution rights unresolved; sender must arrange permitted persistent storage if exact bytes may not be republished.",
+      "readback": [
+        {
+          "path": "knowledge_engineering/ke03_materia_medica/HANDOFF.md",
+          "blob_sha": "8d3eb610afbd4cff9dfb1dc03c5d4dac1f2f0ef1",
+          "status": "readback_ok"
+        },
+        {
+          "path": "knowledge_engineering/ke03_materia_medica/ASSET_REGISTER_V2.json",
+          "blob_sha": "d904292cfc59ea6c967eadea741b76a387917d06",
+          "status": "readback_ok"
+        },
+        {
+          "path": "knowledge_engineering/ke03_materia_medica/TASK_STATE_V2.json",
+          "blob_sha": "77e14b75e9274e2769b1585a259c1341212bb849",
+          "status": "readback_ok"
+        },
+        {
+          "path": "knowledge_engineering/ke03_materia_medica/MIGRATION_V2.json",
+          "blob_sha": "afc80c8cf8e4f885ad385f7dd5485df87c5464df",
+          "status": "readback_ok"
+        },
+        {
+          "path": "knowledge_engineering/ke03_materia_medica/HISTORICAL_RESEARCH_RECORDS.json",
+          "blob_sha": "095b37e54d95a8599e1c62dadbbc0486dce2ec75",
+          "status": "readback_ok"
+        }
+      ]
+    }
+  ],
+  "project_entry": {
+    "path": "PROJECT_HANDOFF.md",
+    "main_observation": "404; not present at main lookup",
+    "owner": "project-wide coordinator",
+    "action": "Register this KE control fixed entry and all XJ/core entries in single project-level entry. Do not modify main without coordinator approval.",
+    "xj_registry_observed": {
+      "ref": "3f6efb81752e664c3ff1168cfb46a92aa80801ce",
+      "path": "research/expansion/xj-coordination-handoff/SPECIALIST_ENTRY_REGISTER.json"
+    }
+  },
+  "handoff_state": "not_ready_for_final_transfer",
+  "observation_scope": "2026-12-07 evening; prior entries retained as historical provenance, current_handoff_entries supersede them for recovery."
 }
