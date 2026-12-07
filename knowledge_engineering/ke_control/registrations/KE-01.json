@@ -3,9 +3,9 @@
   "id": "KE-01",
   "repository": "rilakkuromi/xue-ji-corpus",
   "branch": "research/ke01-handoff-v2",
-  "fixed_commit": "d4c786cabd4f539ce4623d5d7b760ef71a3566b5",
+  "fixed_commit": "f19475298f555f338883cfc1405213e3d3dff2d6",
   "registration_path": "knowledge_engineering/ke01_symptom_semantics/SPECIALTY_REGISTRATION.json",
-  "registration_git_blob": "8a4908db1aaa62ec9d8ce54a492c08f939f37bac",
+  "registration_git_blob": "f4c4321e95e9b2eabfd5289dc706061e9393e34c",
   "entry_path": "knowledge_engineering/ke01_symptom_semantics/HANDOFF.md",
   "asset_recovery": {
     "status": "all_known_entries_recovered_and_hashed",
@@ -25,9 +25,16 @@
     "tested_payload": "805dbceef24334ea7fb3da8709d77c1545bf5ea0",
     "run_id": 47811062300,
     "run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811062300",
-    "status": "queued at last check; independent clean checkout not yet confirmed",
-    "result_file": "knowledge_engineering/ke01_symptom_semantics/repository_only_acceptance_v2.json"
+    "status": "completed / success; independently restored fixed payload on clean GitHub Actions runner",
+    "result_file": "knowledge_engineering/ke01_symptom_semantics/repository_only_acceptance_v2.json",
+    "job_id": 146601256314,
+    "verified_steps": [
+      "Checkout fixed specialist handoff in clean runner",
+      "Resolve shared archive and validation refs from control repo",
+      "Restore all existing direct assets and shared evidence"
+    ],
+    "observed_date": "2026-12-07"
   },
-  "status": "known_asset_bytes_verified; clean_checkout_pending; project registry integration pending",
+  "status": "known_asset_bytes_verified; clean_checkout_passed; project registry integration and receiving identity access pending",
   "coordination": "Additive specialist inbound registration for project total control; do not replace shared registry or modify main; consume this entry from PROJECT_HANDOFF.md and central registry."
 }
