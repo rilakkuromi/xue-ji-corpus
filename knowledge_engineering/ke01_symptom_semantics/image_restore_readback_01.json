@@ -1,0 +1,77 @@
+{
+  "method": "connector raw base64 readback; SHA256; abc self-test",
+  "results": [
+    {
+      "path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0007.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "bytes": 1696427,
+      "sha256": "b114153313f76406b73662dec8bfc0d706805e1678237a27c5f0e31597f785f4",
+      "expected_sha256": "b114153313f76406b73662dec8bfc0d706805e1678237a27c5f0e31597f785f4",
+      "git_blob_sha": "342fafc88b232f1fa15823cae2bb1ec1bfebe846",
+      "match": true
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0008.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "bytes": 1662171,
+      "sha256": "08c9ddcf5395adfb4bd3916166fea6f79d5678a93c05fcc106f69fd7b6490ea5",
+      "expected_sha256": "08c9ddcf5395adfb4bd3916166fea6f79d5678a93c05fcc106f69fd7b6490ea5",
+      "git_blob_sha": "082fea630d94902cc0cb13d74e8d657d8ce5ec2d",
+      "match": true
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0017.png",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "bytes": 158833,
+      "sha256": "4446fcb4b7b8a837cacd350ac22e348488d66e2ffa197cc1812db30b8fb3b4eb",
+      "expected_sha256": "4446fcb4b7b8a837cacd350ac22e348488d66e2ffa197cc1812db30b8fb3b4eb",
+      "git_blob_sha": "f23ebb4410547d9de3d9f6d41e0d4ccef51ba764",
+      "match": true
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0018.png",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "bytes": 170078,
+      "sha256": "4c5e98634c45c7d410843d96f974925fe932d36e24a4b858944c667d9ac9e95b",
+      "expected_sha256": "4c5e98634c45c7d410843d96f974925fe932d36e24a4b858944c667d9ac9e95b",
+      "git_blob_sha": "cb71a3087de6b8c651d1e595eac5b4572ce897df",
+      "match": true
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0026.png",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "bytes": 180500,
+      "sha256": "69e4ef06316367b8504463227ce942cafa033f7b4b0d3c598ceba5bcf786c882",
+      "expected_sha256": "69e4ef06316367b8504463227ce942cafa033f7b4b0d3c598ceba5bcf786c882",
+      "git_blob_sha": "2a71a43fe9221ac9ff944d84e122928db5c1f068",
+      "match": true
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0027.png",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "bytes": 142748,
+      "sha256": "9e3d28257baea463982c91151cf64100b3c6057ca07e1aec7a13ead107c29662",
+      "expected_sha256": "9e3d28257baea463982c91151cf64100b3c6057ca07e1aec7a13ead107c29662",
+      "git_blob_sha": "3c0c61ef3b82998a98b008e97d291bcc775dc5b4",
+      "match": true
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0018.jpg",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "bytes": 1642321,
+      "sha256": "15e2d235fcb858dc08632f088a874846163d2842f57764490a61899b9bc4f565",
+      "expected_sha256": "15e2d235fcb858dc08632f088a874846163d2842f57764490a61899b9bc4f565",
+      "git_blob_sha": "4ff204dd0c892b2673452e99eac91a4362d1533b",
+      "match": true
+    },
+    {
+      "path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0071.png",
+      "ref": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "bytes": 144743,
+      "sha256": "f395a5222953378947e6612e99198f78a561b26121adac87d9365dec21391b96",
+      "expected_sha256": "f395a5222953378947e6612e99198f78a561b26121adac87d9365dec21391b96",
+      "git_blob_sha": "d70fbbf455485909554e5ae712b18594f6a2c521",
+      "match": true
+    }
+  ]
+}
