@@ -1,0 +1,1014 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-07",
+  "repo": "rilakkuromi/xue-ji-corpus",
+  "research_snapshot": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+  "archive_snapshot": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+  "status_enum": [
+    "merged_primary",
+    "saved_primary_branch_pending_review",
+    "upstream_only",
+    "completed_unpushed",
+    "completed_not_persisted",
+    "downloaded_unarchived",
+    "in_progress",
+    "blocked",
+    "not_started",
+    "unverified"
+  ],
+  "scope": "87 PR paths listed by GitHub, six archived assets, nine acceptance branch heads, original sources and known gaps; not an exhaustive desktop search",
+  "file_manifest_status": "paths enumerated from PR; per-file byte sizes/SHA-256 pending checkout audit; do not treat Git blob SHA as SHA-256",
+  "research_files": [
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/CHECKPOINT.md",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/README.md",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/external_sources.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/formula_concept.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/formula_relation.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/formula_version.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/BYCY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/KCLY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/LYJY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/LZWKFH.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/NKCZ.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/NKZY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/WKSY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory/ZTLY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/inventory_summary.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/priority.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/README.md",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/composition_clauses.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/formula_concept_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/formula_relation_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/formula_version_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/formula_version_candidates.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/group_audit.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/reference_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/summary.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/tests.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/validate_round2.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round2/witness_queue.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4a/README.md",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4a/text_scope_review.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4a/unresolved_reference.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4a/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4a/witness_recheck_queue.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4b/README.md",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4b/ke03_span.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4b/ke03_span_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4b/text_scope.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4b/text_scope_review.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4b/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4b/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4c/ke03_span_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4c/text_scope_review.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4c/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4c/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4d/ke03_span_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4d/text_scope_review.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4d/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4d/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4e/ke03_span_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4e/text_scope_review.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4e/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4e/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4f/ke03_span_candidates.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4f/text_scope.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4f/text_scope_review.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4f/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4f/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/witness_readings_w1.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round5a/usage_context_review.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round5a/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round5b/usage_context_review.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round5b/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round5c/usage_context_review.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round5c/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/schema/formula_concept.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/schema/formula_relation.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/schema/formula_usage.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/schema/formula_version.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/state.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/tests.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/HANDOFF.md",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/group.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/group_index.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/loader.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/python_acceptance.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/unified/version.schema.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/BYCY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/KCLY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/LYJY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/LZWKFH.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/NKCZ.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/NKZY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/WKSY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/usage/ZTLY.jsonl",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/validate.py",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/validation.json",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "bytes": null,
+      "sha256": null,
+      "rights": "KE02 derived research CC BY-SA 4.0 / code MIT; source-specific rights per NOTICE; external links only",
+      "origin": "KE02 research commits, historical PR caic99#8"
+    }
+  ],
+  "archive_files": [
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/NCL-06248-0009-p0094.png",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 3440195,
+      "sha256": "2eafa71b306fc6dc820bf9f4f113404962d96e39877b6ac4860478eefad4c876",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "witness": "NCL-06248-0009",
+      "source_pdf_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "rights": "public_domain_commons",
+      "status": "saved_primary_branch_pending_review",
+      "verification": "prior archive workflow verified bytes; independent checkout recheck pending"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/NCL-06248-0009-p0107.png",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 3527754,
+      "sha256": "a187414f645fdd030c616c014a61c93aab9cfcee3aa1e340fa5c86d61a391e58",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "witness": "NCL-06248-0009",
+      "source_pdf_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "rights": "public_domain_commons",
+      "status": "saved_primary_branch_pending_review",
+      "verification": "prior archive workflow verified bytes; independent checkout recheck pending"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/NCL-06248-0014-p0030.png",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 4203036,
+      "sha256": "44bc8639386f23bddad3559cc9b37dfc23813e9ff3259f63edcc0d440cf45a87",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+      "witness": "NCL-06248-0014",
+      "source_pdf_sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+      "rights": "public_domain_commons",
+      "status": "saved_primary_branch_pending_review",
+      "verification": "prior archive workflow verified bytes; independent checkout recheck pending"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/NCL-06248-0008-p0052.png",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": 3882525,
+      "sha256": "9aa00fdf33918544c958f57d533aa309c59e961ee256aad5cfbe458b253a4ff0",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "witness": "NCL-06248-0008",
+      "source_pdf_sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "rights": "public_domain_commons",
+      "status": "saved_primary_branch_pending_review",
+      "verification": "prior archive workflow verified bytes; independent checkout recheck pending"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/acquisition.json",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": null,
+      "sha256": null,
+      "status": "saved_primary_branch_pending_review",
+      "rights": "source metadata"
+    },
+    {
+      "path": "knowledge_engineering/ke02_formula_knowledge/round4w/archive/w1/archive_manifest.json",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "bytes": null,
+      "sha256": null,
+      "status": "saved_primary_branch_pending_review",
+      "rights": "source metadata"
+    }
+  ],
+  "source_pdfs": [
+    {
+      "witness": "NCL-06248-0009",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "expected_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "actual_sha256_at_acquisition": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "physical_pages": 116,
+      "bytes": null,
+      "rights": "public_domain_commons",
+      "status": "downloaded_unarchived",
+      "last_location": "B04-W acquisition runner downloads; deleted by acquisition script after rendering; current copies elsewhere unverified",
+      "recovery": "re-download original, match SHA-256, coordinate controlled persistent storage with source-asset owner"
+    },
+    {
+      "witness": "NCL-06248-0014",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+      "expected_sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+      "actual_sha256_at_acquisition": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+      "physical_pages": 48,
+      "bytes": null,
+      "rights": "public_domain_commons",
+      "status": "downloaded_unarchived",
+      "last_location": "B04-W acquisition runner downloads; deleted by acquisition script after rendering; current copies elsewhere unverified",
+      "recovery": "re-download original, match SHA-256, coordinate controlled persistent storage with source-asset owner"
+    },
+    {
+      "witness": "NCL-06248-0008",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "expected_sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "actual_sha256_at_acquisition": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "physical_pages": 106,
+      "bytes": null,
+      "rights": "public_domain_commons",
+      "status": "downloaded_unarchived",
+      "last_location": "B04-W acquisition runner downloads; deleted by acquisition script after rendering; current copies elsewhere unverified",
+      "recovery": "re-download original, match SHA-256, coordinate controlled persistent storage with source-asset owner"
+    }
+  ],
+  "external_sources": [
+    {
+      "title": "古代经典名方目录（第一批）",
+      "year": 2018,
+      "status": "published",
+      "url": "https://mpa.yn.gov.cn/zfxxgk/zcwj/qtwj/gjwj/201804/t20180418_1224045.html",
+      "license": "official notice; attachments/third party transcription rights not audited; link only",
+      "asset_status": "link_only_not_imported"
+    },
+    {
+      "title": "古代经典名方目录（第二批）",
+      "year": 2023,
+      "status": "published",
+      "url": "https://www.cpi.ac.cn/tggg/qtggtg/202309/t20230906_388725.html",
+      "license": "link only; no imported data",
+      "asset_status": "link_only_not_imported"
+    },
+    {
+      "title": "古代经典名方关键信息表（旋覆代赭汤等43首方剂）",
+      "year": 2025,
+      "status": "published",
+      "url": "https://www.cpi.ac.cn/tggg/qtggtg/202502/t20250225_426092.html",
+      "license": "link only; modern reference isolated",
+      "asset_status": "link_only_not_imported"
+    },
+    {
+      "title": "古代经典名方关键信息表（茵陈蒿汤等88首方剂）（征求意见稿）",
+      "year": 2026,
+      "status": "consultation_draft_final_not_verified",
+      "url": "https://www.cpi.ac.cn/tggg/qtggtg/202610/t20261026_431250.html",
+      "license": "link only; no final status assumed",
+      "asset_status": "link_only_not_imported"
+    },
+    {
+      "title": "中医笈成",
+      "status": "upstream_provenance_CC0_as_stated_in_NOTICE",
+      "url": "https://jicheng.tw/tcm/copyright.html",
+      "asset_status": "link_only_not_imported"
+    },
+    {
+      "title": "Kanripo",
+      "status": "upstream_CC_BY_SA_version_unspecified",
+      "url": "https://www.kanripo.org/",
+      "asset_status": "link_only_not_imported"
+    },
+    {
+      "title": "Wikisource 四库本",
+      "status": "upstream_CC_BY_SA_4.0",
+      "url": "https://zh.wikisource.org/wiki/薛氏醫案_(四庫全書本)",
+      "asset_status": "link_only_not_imported"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "outputs/薛己核心医案_结构化样本.md",
+      "ref": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "status": "saved_primary_branch_pending_review",
+      "note": "fixed historical corpus reachable in fork; not proof same as current main"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "ref": "a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f",
+      "purpose": "KE03 frozen crosswalk",
+      "status": "saved_primary_branch_pending_review"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "ref": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "purpose": "KE03 new head, dependency only, not integrated",
+      "status": "saved_primary_branch_pending_review"
+    }
+  ],
+  "temporary": [
+    {
+      "name": "ke02-b04w-ncl-pages",
+      "artifact_id": 15831455118,
+      "bytes": 14851744,
+      "reported_zip_sha256": "948266fbe68c2ead401c567a415f670f2d5d8ed431610244ed8ba71a9a654246",
+      "expires_at": "2026-12-18T10:19:57Z",
+      "status": "completed_not_persisted",
+      "note": "ZIP container not archived; four PNG payloads and acquisition metadata archived individually; prior availability verified 12-04, current expiry status not rechecked"
+    }
+  ],
+  "missing": [
+    {
+      "id": "Q003-Q005-Q008",
+      "status": "blocked",
+      "last_location": "round4a/witness_recheck_queue.jsonl",
+      "recovery": "exact locators and original bytes, rights review"
+    },
+    {
+      "id": "local-worktrees-unpushed",
+      "status": "unverified",
+      "last_location": "prior Chat/Work execution environments and user's desktop; no direct access confirmed",
+      "recovery": "authorized desktop git status --short, git log --branches --not --remotes, inventory Downloads and worktrees; compare byte hashes; do not publish secrets"
+    },
+    {
+      "id": "historical-chat-only",
+      "status": "unverified",
+      "last_location": "KE02 and continuation conversations; available excerpts and CHECKPOINT recovered, full verbatim transcripts not available",
+      "recovery": "export/retrieve older conversations if needed; reconcile against fixed file manifest"
+    }
+  ]
+}
