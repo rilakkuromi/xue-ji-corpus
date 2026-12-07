@@ -1,0 +1,178 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-07",
+  "primary": "rilakkuromi/xue-ji-corpus",
+  "legacy": "caic99/xue-ji-corpus",
+  "research_branch": "research/ke02-formula-knowledge",
+  "research_snapshot": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+  "primary_main_observed": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+  "legacy_main_observed": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "legacy_pr": {
+    "url": "https://github.com/caic99/xue-ji-corpus/pull/8",
+    "head_repo": "rilakkuromi/xue-ji-corpus",
+    "head": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+    "changed_files": 87,
+    "open": true,
+    "draft": true,
+    "merged": false,
+    "mergeable": true,
+    "action": "preserve; no duplicate migration"
+  },
+  "primary_pr_search": {
+    "query": "KE-02",
+    "matches": 0,
+    "action": "defer new PR until control confirms base"
+  },
+  "comparison": {
+    "primary_main_to_research": {
+      "status": "ahead",
+      "ahead": 154,
+      "behind": 0,
+      "files_returned": 300,
+      "limit": "compare output capped; no full integration proof"
+    },
+    "legacy_specialty_branches": [],
+    "primary_specialty_branches": [
+      {
+        "branch": "research/ke02-formula-knowledge",
+        "sha": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+        "kind": "research"
+      },
+      {
+        "branch": "research/ke02-b04w-acquisition",
+        "sha": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+        "kind": "archive"
+      },
+      {
+        "branch": "research/ke02-python-acceptance",
+        "sha": "e9cfd32d08b596b0c2f67b8f4d8ceacc7d80e364",
+        "run": 46920661429,
+        "job": 143600857124,
+        "scope": "B03",
+        "kind": "acceptance",
+        "result": "success documented in checkpoint"
+      },
+      {
+        "branch": "research/ke02-b04b-acceptance",
+        "sha": "0a0098b0331027e1ccbca3375be23132a31fdd36",
+        "run": 46924361899,
+        "job": 143614789874,
+        "scope": "B04a-b",
+        "kind": "acceptance",
+        "result": "success documented in checkpoint"
+      },
+      {
+        "branch": "research/ke02-b04c-acceptance",
+        "sha": "c372ce3cc9c240daf0ccaaceb9bed3f620333460",
+        "run": 47075491260,
+        "job": 144145518123,
+        "scope": "B04c",
+        "kind": "acceptance",
+        "result": "success documented in checkpoint"
+      },
+      {
+        "branch": "research/ke02-b04d-acceptance",
+        "sha": "354044139d830f5acefdb27eeaf382ba961c582a",
+        "run": 47291897567,
+        "job": 144902038739,
+        "scope": "B04d",
+        "kind": "acceptance",
+        "result": "success documented in checkpoint"
+      },
+      {
+        "branch": "research/ke02-b04e-acceptance",
+        "sha": "d5088d147b9083bf3a8899b6937c47f544de324f",
+        "run": 47294306814,
+        "job": 144909983573,
+        "scope": "B04e",
+        "kind": "acceptance",
+        "result": "success documented in checkpoint"
+      },
+      {
+        "branch": "research/ke02-b04f-acceptance",
+        "sha": "993665b5401439fe090a4d1a7309fba34f99325c",
+        "run": 47296495868,
+        "job": 144917229786,
+        "scope": "B04f",
+        "kind": "acceptance",
+        "result": "success documented in checkpoint"
+      },
+      {
+        "branch": "research/ke02-b05a-acceptance",
+        "sha": "758e1f460b262c7f1b5ab1e42845e38acc4e9c02",
+        "run": 47312716775,
+        "job": 144971860221,
+        "scope": "B05a",
+        "kind": "acceptance",
+        "result": "success documented in checkpoint"
+      },
+      {
+        "branch": "research/ke02-b05b-acceptance",
+        "sha": "2c5133e034755f141bdd8dc6a204fb3230b8f687",
+        "run": 47313128187,
+        "job": 144973275424,
+        "scope": "B05b",
+        "kind": "acceptance",
+        "result": "success documented in checkpoint"
+      },
+      {
+        "branch": "research/ke02-b05c-acceptance",
+        "sha": "133636d88c861706b286dd51019fd406b5484694",
+        "run": 47315940970,
+        "job": 144982877599,
+        "scope": "B05c",
+        "kind": "acceptance",
+        "result": "success documented in checkpoint"
+      }
+    ]
+  },
+  "main_state_probe": {
+    "primary_state_json": "404",
+    "legacy_state_json": "404",
+    "note": "path probe only, not exhaustive all-ref inventory"
+  },
+  "migration_records": [
+    {
+      "asset": "87 research paths",
+      "from": "historical upstream PR #8 head in fork",
+      "to": "rilakkuromi/xue-ji-corpus/research/ke02-formula-knowledge",
+      "ref": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+      "status": "saved_primary_branch_pending_review",
+      "operation": "already present; no duplicate copy"
+    },
+    {
+      "asset": "4 PNG + 2 manifests",
+      "to": "rilakkuromi/xue-ji-corpus/research/ke02-b04w-acquisition",
+      "ref": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+      "status": "saved_primary_branch_pending_review",
+      "operation": "retain branch, index from research"
+    },
+    {
+      "asset": "upstream-only specialty assets",
+      "status": "unverified",
+      "note": "no KE02-named upstream branch found, PR #8 head is fork, no state.json on either main; cannot prove absence under arbitrary branch names"
+    },
+    {
+      "asset": "local-only and unpushed",
+      "status": "unverified",
+      "note": "no claim of zero; desktop audit pending"
+    }
+  ],
+  "validation": {
+    "research_snapshot": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+    "fork_full_run": 47333374857,
+    "upstream_full_run": 47333387123,
+    "conclusion": "success",
+    "publication_boundary_previous_failure": 47075491240,
+    "repaired_run": 47291520883,
+    "archive_run": 47333225042,
+    "archive_job": 145041938978
+  },
+  "prohibitions": [
+    "no main writes",
+    "no force push",
+    "no branch/PR deletion",
+    "no original research data overwrite",
+    "no unapproved clinical enablement"
+  ]
+}
