@@ -19,7 +19,7 @@
     "unknown": "无法核实",
     "indexed": "已在主控仓库持久化索引（资产另存）"
   },
-  "scope_note": "33/33 original specialty files actual byte-read at fixed commit; Git object SHA1 recomputed and matched API, SHA256 and size independently calculated. External assets retain prior evidence scope; not a new independent hash of all binary assets.",
+  "scope_note": "33/33 original specialty files actual byte-read at fixed commit; Git object SHA1 recomputed and matched API, SHA256 and size independently calculated. External assets retain prior evidence scope; not a new independent hash of all binary assets. 2026-12-07 transfer update: all nine identified Actions artifacts actual downloaded and hashed, unique contents persisted; three prior PDF originals archived, CADAL exact external URL revalidated. No research expansion.",
   "files": [
     {
       "path": "knowledge_engineering/ke03_materia_medica/CHECKPOINT.md",
@@ -360,13 +360,21 @@
       "edition": "元大德六年（1302）宗文書院刊本，31卷22冊，館方定年；楊守敬南宋本說有異議",
       "source": "https://upload.wikimedia.org/wikipedia/commons/9/93/NCL-06212_1_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mirror": "https://commons.wikimedia.org/wiki/File:NCL-06212_1_經史證類大觀本草.pdf",
-      "rights": "Commons PD-scan/PDM; original institution terms separately review",
+      "rights": "Exact Commons PD-scan/PDM file; original holding institution attribution retained; unchanged PDF.",
       "sha256": "f1f6fcafee7e040a3614fbf1a45419f68f76ef12a02c37c661bf7b9e1562a6f7",
       "bytes": 127098513,
       "pages": 1000,
-      "status": "已下载但尚未归档",
-      "storage": null,
-      "recovery": "Use registered source URL to recover exact bytes; no public redistribution until rights reviewed",
+      "status": "已在主控仓库持久化索引（资产另存）",
+      "storage": {
+        "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-transfer-assets-v2-20261207",
+        "asset": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/ncl06212.pdf",
+        "asset_id": 845302156,
+        "bytes": 127098513,
+        "sha256": "f1f6fcafee7e040a3614fbf1a45419f68f76ef12a02c37c661bf7b9e1562a6f7",
+        "verified_run": 47811156518,
+        "readback_byte_equal": true
+      },
+      "recovery": "Direct permanent Release download, verify SHA256; no original account/artifact dependency.",
       "evidence_register_status": "pdf_bytes_verified_not_visually_reviewed",
       "acquisition_run": 47294145771,
       "visual_scope": "not visually verified"
@@ -378,13 +386,21 @@
       "edition": "元大德六年宗文书院刊本；善本18358，存17卷（2、13–24、28–31）",
       "source": "https://upload.wikimedia.org/wikipedia/commons/7/76/NLC892-412004000777-148987_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E7%AC%AC1%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mirror": "https://commons.wikimedia.org/wiki/File:NLC892-412004000777-148987_經史證類大觀本草_第1冊.pdf",
-      "rights": "Commons PD-scan, 水印保留；馆方条件待核",
+      "rights": "Exact Commons PD-scan/PDM file; original holding institution attribution retained; unchanged PDF.",
       "sha256": "aeca74739e8d604fb3fed0ef771502fad99555da3adfb1095c2da0800860e281",
       "bytes": 17063759,
       "pages": 53,
-      "status": "已下载但尚未归档",
-      "storage": null,
-      "recovery": "Use registered source URL to recover exact bytes; no public redistribution until rights reviewed",
+      "status": "已在主控仓库持久化索引（资产另存）",
+      "storage": {
+        "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-transfer-assets-v2-20261207",
+        "asset": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/nlc18358.pdf",
+        "asset_id": 845302152,
+        "bytes": 17063759,
+        "sha256": "aeca74739e8d604fb3fed0ef771502fad99555da3adfb1095c2da0800860e281",
+        "verified_run": 47811156518,
+        "readback_byte_equal": true
+      },
+      "recovery": "Direct permanent Release download, verify SHA256; no original account/artifact dependency.",
       "evidence_register_status": "pdf_bytes_verified_not_visually_reviewed",
       "acquisition_run": 47294145771,
       "visual_scope": "not visually verified"
@@ -423,16 +439,31 @@
       "edition": "四库全书本影印，非明代原刻",
       "source": "https://archive.org/download/06048808.cn/06048808.cn.pdf",
       "mirror": "https://archive.org/details/06048808.cn",
-      "rights": "影印来源明确，具体再分发条款待核",
+      "rights": "IA item metadata no licenseurl; CADAL official copyright terms research access but not blanket republication. No public duplicate of this exact PDF.",
       "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
       "bytes": 7192716,
       "pages": 152,
-      "status": "已下载但尚未归档",
-      "storage": null,
-      "recovery": "Use registered source URL to recover exact bytes; no public redistribution until rights reviewed",
+      "status": "已在主控仓库持久化索引（资产另存）",
+      "storage": {
+        "type": "verified_public_external_exact_file_not_controlled_duplicate",
+        "url": "https://archive.org/download/06048808.cn/06048808.cn.pdf",
+        "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
+        "bytes": 7192716,
+        "verified_run": 47811156518,
+        "pages": 152
+      },
+      "recovery": "Direct registered public download, verify SHA256; independently controlled duplicate pending publication permission.",
       "evidence_register_status": "pdf_retrieved_hash_reproduced_no_text_layer_hits",
       "acquisition_run": 47292283489,
-      "visual_scope": "not visually verified"
+      "visual_scope": "not visually verified",
+      "alternate": {
+        "url": "https://commons.wikimedia.org/wiki/File:CADAL06048808_本草綱目·卷三十四.djvu",
+        "rights": "PD-scan/PDM",
+        "pages": 152,
+        "bytes": 6914796,
+        "sha1": "0e57fe73d76a235d4c2f6d8e632f08281bfd8bff",
+        "note": "alternate public witness format not asserted identical bytes to PDF; only metadata verified"
+      }
     },
     {
       "id": "KE03-W-NDL2556201",
@@ -459,17 +490,21 @@
       "edition": "元大德六年宗文书院刊本，善本12210，32册影像序列的第2册",
       "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/NLC892-412004000784-402251_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E4%B8%89%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%AE%97%E6%96%87%E6%9B%B8%E9%99%A2%E5%85%83%E5%A4%A7%E5%BE%B7%E5%85%AD%E5%B9%B4%E5%88%BB%E6%9C%AC_%E7%AC%AC2%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mirror": "https://commons.wikimedia.org/wiki/File:NLC892-412004000784-402251_經史證類大觀本草_三十一卷_宗文書院元大德六年刻本_第2冊.pdf",
-      "rights": "Commons PD-scan/PDM; item-specific original institution terms pending",
+      "rights": "Exact Commons PD-scan/PDM file; original holding institution attribution retained; unchanged PDF.",
       "sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
       "bytes": 12598608,
       "pages": 33,
-      "status": "已下载但尚未归档",
+      "status": "已在主控仓库持久化索引（资产另存）",
       "storage": {
-        "artifact_id": 15822380359,
-        "expires": "2027-03-04T08:10:27Z",
-        "run_id": 47295230636
+        "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-transfer-assets-v2-20261207",
+        "asset": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/nlc12210-volume01.pdf",
+        "asset_id": 845302149,
+        "bytes": 12598608,
+        "sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
+        "verified_run": 47811156518,
+        "readback_byte_equal": true
       },
-      "recovery": "Recover temporary artifact before expiry; verify PDF SHA256; obtain permission or controlled persistent storage",
+      "recovery": "Direct permanent Release download, verify SHA256; no original account/artifact dependency.",
       "evidence_register_status": "volume_one_pdf_archived_temporary_artifact_visual_anchors_verified",
       "acquisition_run": 47294145771,
       "visual_scope": "4 short anchors at PDF pages 25/27; not whole volume"
@@ -742,81 +777,84 @@
   "artifacts": [
     {
       "id": 15820432401,
-      "run": 47292283489,
-      "name": "acquisition metadata",
+      "name": "ke03-acquisition-report-metadata-only.zip",
       "bytes": 909,
       "sha256": "9b2cf8cf860bcb466a58ed44337c3da1ac2b0ba368e109678f89aaa986e4e798",
-      "expires": "2027-01-03T07:58:56Z",
-      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47292283489/artifacts/15820432401"
-    },
-    {
-      "id": 15821132058,
-      "run": 47294145771,
-      "name": "witness recovery b02",
-      "bytes": 8002936,
-      "sha256": "f8588953a5d36b47924db826a653175f0ad4f2ac74f97c4d25dc9712f443dd7c",
-      "expires": "2027-03-04T08:02:50Z",
-      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47294145771/artifacts/15821132058"
-    },
-    {
-      "id": 15820988200,
-      "run": 47294634140,
-      "name": "CHP UI recovery",
-      "bytes": 590,
-      "sha256": "4d84c1c2968d9494b6063d378e32c912dc8ff61568dbf40e1d30954b5bf220b8",
-      "expires": "2027-01-03T08:07:42Z",
-      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47294634140/artifacts/15820988200"
-    },
-    {
-      "id": 15822380359,
-      "run": 47295230636,
-      "name": "witnesses b04; NLC12210 PDF and Kyushu subset",
-      "bytes": 39523488,
-      "expires": "2027-03-04T08:10:27Z",
-      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47295230636/artifacts/15822380359"
+      "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact",
+      "status": "unique content durable in indexed Release or Git; original images verified identical to permanent archive; original ZIP expiry not a recipient dependency",
+      "original_artifact_only_for_history": true
     },
     {
       "id": 15821854917,
-      "run": 47295230636,
-      "name": "CHP factual tokens b04",
+      "name": "ke03-chp-b04-factual-tokens.zip",
       "bytes": 906,
-      "expires": "2027-01-03T08:16:36Z",
-      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47295230636/artifacts/15821854917"
+      "sha256": "e864e6e436f078ed05d5ee20dff3f5ebffc0deed6d9827ac8c06c4d7e91c252a",
+      "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact",
+      "status": "unique content durable in indexed Release or Git; original images verified identical to permanent archive; original ZIP expiry not a recipient dependency",
+      "original_artifact_only_for_history": true
+    },
+    {
+      "id": 15830742548,
+      "name": "ke03-chp-definition-context-b06.zip",
+      "bytes": 1245,
+      "sha256": "0f23a9bac60447a8f2ed011cd18c22a8e786343643bf891fcd54e05382c4af5c",
+      "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact",
+      "status": "unique content durable in indexed Release or Git; original images verified identical to permanent archive; original ZIP expiry not a recipient dependency",
+      "original_artifact_only_for_history": true
     },
     {
       "id": 15827637651,
-      "run": 47309528973,
-      "name": "CHP scientific tokens b05",
+      "name": "ke03-chp-scientific-b05.zip",
       "bytes": 1214,
       "sha256": "92333be7130234a2ac0f123558b5d7f5bb595fbc357092631b8e78e776d29848",
-      "expires": "2027-01-03T09:46:56Z",
-      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47309528973/artifacts/15827637651"
+      "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact",
+      "status": "unique content durable in indexed Release or Git; original images verified identical to permanent archive; original ZIP expiry not a recipient dependency",
+      "original_artifact_only_for_history": true
+    },
+    {
+      "id": 15820988200,
+      "name": "ke03-chp-ui-recovery-b03.zip",
+      "bytes": 590,
+      "sha256": "4d84c1c2968d9494b6063d378e32c912dc8ff61568dbf40e1d30954b5bf220b8",
+      "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact",
+      "status": "unique content durable in indexed Release or Git; original images verified identical to permanent archive; original ZIP expiry not a recipient dependency",
+      "original_artifact_only_for_history": true
     },
     {
       "id": 15830132326,
-      "run": 47314333915,
-      "name": "screening thumbnails",
+      "name": "ke03-kyushu-archive-screening.zip",
       "bytes": 14240153,
       "sha256": "b2f8d99583ef292d948697123a64b6f4da1fe217bdd1e4a9e34235129e35ac85",
-      "expires": null,
-      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47314333915/artifacts/15830132326"
+      "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact",
+      "status": "unique content durable in indexed Release or Git; original images verified identical to permanent archive; original ZIP expiry not a recipient dependency",
+      "original_artifact_only_for_history": true
     },
     {
       "id": 15830489524,
-      "run": 47315721591,
-      "name": "original target pages 17–21",
+      "name": "ke03-kyushu-original-target-p017-021.zip",
       "bytes": 10779725,
       "sha256": "c872bcfbf9c8cbb1e7554be8cc777614aac3bd47086211a74bcf3b407a8ea626",
-      "expires": "2027-03-04T10:25:05Z",
-      "status": "temporary artifact; API metadata verified (screening metadata from prior audit); no new download this turn",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47315721591/artifacts/15830489524"
+      "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact",
+      "status": "unique content durable in indexed Release or Git; original images verified identical to permanent archive; original ZIP expiry not a recipient dependency",
+      "original_artifact_only_for_history": true
+    },
+    {
+      "id": 15822380359,
+      "name": "ke03-source-witnesses-b04.zip",
+      "bytes": 39523488,
+      "sha256": "ffb91adb4d22c9c76feb4be038ed336c429bb5d44494957a0740b59c45fd7293",
+      "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact",
+      "status": "unique content durable in indexed Release or Git; original images verified identical to permanent archive; original ZIP expiry not a recipient dependency",
+      "original_artifact_only_for_history": true
+    },
+    {
+      "id": 15821132058,
+      "name": "ke03-witness-recovery-b02.zip",
+      "bytes": 8002936,
+      "sha256": "f8588953a5d36b47924db826a653175f0ad4f2ac74f97c4d25dc9712f443dd7c",
+      "unique_content": "preserved in original factual reports ZIP, new evidence Release ZIP, or verified original PDF/JPEG archive; no recipient dependency on expiring artifact",
+      "status": "unique content durable in indexed Release or Git; original images verified identical to permanent archive; original ZIP expiry not a recipient dependency",
+      "original_artifact_only_for_history": true
     }
   ],
   "modern_sources": {
@@ -832,20 +870,10 @@
   },
   "unverified": [
     {
-      "item": "Mac downloads, unpushed commits, uncommitted files, historical temporary environments",
+      "item": "Original Mac/old execution environment unknown-only local files or unpushed commits",
       "status": "无法核实",
-      "last_known": "earlier sessions / local device; active container /mnt/data empty; git DNS failed",
-      "recovery": "Owner/Work inventory local clones, git status --porcelain, git log @{u}..HEAD, file hashes; don't assume none"
-    },
-    {
-      "item": "Full older conversation transcripts and unsaved reasoning",
-      "status": "无法核实",
-      "recovery": "Available historical summaries plus historical PR comments examined; inaccessible remainder not claimed restored"
-    },
-    {
-      "item": "Additional auxiliary-agent material not registered",
-      "status": "无法核实",
-      "recovery": "Coordinator compare task inventory and any local handoffs; none specifically identified beyond indexed KE02 dependency"
+      "last_known": "not verifiable from current environment; actual /mnt/data initially empty, Git DNS failure; project/library search and historical conversation search did not identify any additional KE03-specific unique saved files; cannot certify absence",
+      "recovery": "project-level old-device asset audit, not new research Agent"
     }
   ],
   "file_hash_audit": {
@@ -854,5 +882,94 @@
     "bytes": 4570617,
     "method": "base64 readback, independent SHA1 and SHA256 implementation checked against abc standard vectors; Git blob framing verified",
     "sha256_missing": []
+  },
+  "version": "2.1",
+  "transfer_status_path": "TRANSFER_STATUS_V2.json",
+  "transfer_archive": {
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-transfer-assets-v2-20261207",
+    "release_id": 472218055,
+    "tag": "ke03-transfer-assets-v2-20261207",
+    "workflow_branch": "research/ke03-transfer-assets-v2",
+    "workflow_commit": "bcca081f7f73e7c8c6e23a47abe955672250220a",
+    "run_id": 47811156518,
+    "job_id": 146601580267,
+    "conclusion": "success",
+    "readback": "workflow independently downloaded all five release files and cmp verified exact bytes; API asset metadata read back; TRANSFER_REPORT.json downloaded from result artifact and local SHA256 matched release metadata",
+    "assets": [
+      {
+        "name": "ke03-transfer-evidence.zip",
+        "bytes": 14250581,
+        "sha256": "f9b47597acf4123e927c85a087c036ee2870eb95077602602b5db8696decac91",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/ke03-transfer-evidence.zip",
+        "id": 845302146
+      },
+      {
+        "name": "ncl06212.pdf",
+        "bytes": 127098513,
+        "sha256": "f1f6fcafee7e040a3614fbf1a45419f68f76ef12a02c37c661bf7b9e1562a6f7",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/ncl06212.pdf",
+        "id": 845302156
+      },
+      {
+        "name": "nlc12210-volume01.pdf",
+        "bytes": 12598608,
+        "sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/nlc12210-volume01.pdf",
+        "id": 845302149
+      },
+      {
+        "name": "nlc18358.pdf",
+        "bytes": 17063759,
+        "sha256": "aeca74739e8d604fb3fed0ef771502fad99555da3adfb1095c2da0800860e281",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/nlc18358.pdf",
+        "id": 845302152
+      },
+      {
+        "name": "TRANSFER_REPORT.json",
+        "bytes": 11099,
+        "sha256": "842893bf7e692d3df813e23c40d28ef7c2d92d2b2e1e36ad430ebac1ee32fd07",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/TRANSFER_REPORT.json",
+        "id": 845302148
+      }
+    ],
+    "three_original_pdf_bytes": 156760880,
+    "three_original_pdf_pages": 1086,
+    "rights": "Commons PD-scan/PDM at the three exact PDF item pages, unchanged originals, holdings attributed"
+  },
+  "raw_factual_report_archive": {
+    "path": "knowledge_engineering/ke03_materia_medica/archive/ke03-original-factual-reports.zip",
+    "commit": "f6932d188a6c9b41536e34ef77493e2a58a9be21",
+    "bytes": 5590,
+    "sha256": "afd48c3be5a7a4d04a6b0bb460b70537eb3f8ed14eba266a0a2284372fbede79",
+    "git_blob_sha1": "a0e57d31a28251c64af222d2504382d5166306a3",
+    "verification": "local exact archive hash and Git blob hash; Git create_blob matched local Git blob and remote file readback matched; includes five original ZIPs, including B06 omitted from prior ledger"
+  },
+  "historical_research_records": {
+    "path": "knowledge_engineering/ke03_materia_medica/HISTORICAL_RESEARCH_RECORDS.json",
+    "commit": "928d29886e22da8de464d8ea5a550a98475e7ee2",
+    "comments": 7,
+    "characters": 15338,
+    "readback_verified": true
+  },
+  "external_exact_source": {
+    "id": "KE03-W-CADAL06048808",
+    "title": "本草綱目卷三十四 四库全书影印",
+    "url": "https://archive.org/download/06048808.cn/06048808.cn.pdf",
+    "resolved_url": "https://dn790007.ca.archive.org/0/items/06048808.cn/06048808.cn.pdf",
+    "bytes": 7192716,
+    "pages": 152,
+    "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
+    "verification": "same run retrieved exact original PDF and validated SHA256, size and 152 pages",
+    "storage": "stable public source already accessible and fixed by exact URL, not a new copy in master; no search or original account needed",
+    "rights_status": "IA item metadata no licenseurl; CADAL official copyright terms research access but not blanket republication. No public duplicate of this exact PDF.",
+    "rights_url": "https://cadal.edu.cn/index/copyrightStatement",
+    "alternative_same_catalogue_different_format": {
+      "url": "https://commons.wikimedia.org/wiki/File:CADAL06048808_本草綱目·卷三十四.djvu",
+      "rights": "PD-scan/PDM",
+      "pages": 152,
+      "bytes": 6914796,
+      "sha1": "0e57fe73d76a235d4c2f6d8e632f08281bfd8bff",
+      "note": "alternate public witness format not asserted identical bytes to PDF; only metadata verified"
+    }
   }
 }
