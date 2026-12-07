@@ -1,0 +1,215 @@
+{
+  "version": "2.0",
+  "date": "2026-12-07",
+  "master_repo": "rilakkuromi/xue-ji-corpus",
+  "historical_repo": "caic99/xue-ji-corpus",
+  "historical_main": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "master_main_observed": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+  "corpus_baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "audited_research_head": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+  "branch_comparison": {
+    "ahead": 142,
+    "behind": 0,
+    "scope": "API comparison vs observed fork main; 33 KE03 paths; returned diff capped at 300 files; not a merge authorization"
+  },
+  "historical_pr": {
+    "url": "https://github.com/caic99/xue-ji-corpus/pull/9",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "mergeable_at_audit": true,
+    "head_repo": "rilakkuromi/xue-ji-corpus",
+    "head_branch": "research/ke03-materia-medica",
+    "base_repo": "caic99/xue-ji-corpus",
+    "base": "main",
+    "commits_at_audit": 36,
+    "changed_files_at_audit": 33,
+    "review_count": 0,
+    "comment_count": 7,
+    "comments": [
+      "https://github.com/caic99/xue-ji-corpus/pull/9#issuecomment-7373381379",
+      "https://github.com/caic99/xue-ji-corpus/pull/9#issuecomment-7373501050",
+      "https://github.com/caic99/xue-ji-corpus/pull/9#issuecomment-7376457087",
+      "https://github.com/caic99/xue-ji-corpus/pull/9#issuecomment-7405149471",
+      "https://github.com/caic99/xue-ji-corpus/pull/9#issuecomment-7405633237",
+      "https://github.com/caic99/xue-ji-corpus/pull/9#issuecomment-7405934668",
+      "https://github.com/caic99/xue-ji-corpus/pull/9#issuecomment-7408708100"
+    ],
+    "action": "retain unmodified; no close or retarget"
+  },
+  "master_pr": {
+    "status": "not found by KE-03 PR search; new PR deferred pending coordinator baseline approval"
+  },
+  "branch_inventory": [
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-acceptance-current-v042",
+      "sha": "1ce7c4f7ff40f740cd5996936c41540bad75b10c",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-acceptance-v03-b01",
+      "sha": "1f2eaec437267f16326ecbbc1ad5a15776235b27",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-acceptance-v04",
+      "sha": "81874444769d73ef28286cfc8ba6edbcbafae880",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-acceptance-v021",
+      "sha": "f05d8c07d3e102d0d9fab590d5f0241172c77426",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-acceptance-v031-hk",
+      "sha": "ea6c9fb513ac8036f18c9841cebcf298480f26b6",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-acceptance-v042",
+      "sha": "5152225dbbaaef61c048eb8affcbaf33499f8dba",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-acceptance-v043",
+      "sha": "a870b6423596d8d4d9fecc8781530db2a3fd1f27",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-acceptance-v044",
+      "sha": "a4542a011f23fab8f4b0d544f9b262c77c9ed107",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-chp-b05",
+      "sha": "97068fb6f4ef785b406436984f12be28eafa9d23",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-chp-definition-context-b06",
+      "sha": "f8ef11fa0033dc4d13563e78ab0e0adae5386de1",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-chp-scientific-b05",
+      "sha": "e84eafc84406612d66d0a1b812c9f9ba1bc39c32",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-chp-ui-recovery-b03",
+      "sha": "5534af93478ad506ac3d73ebcb63cab3804c7711",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-kyushu-archive-b05",
+      "sha": "34a9b50aa3310a6969bc67d42918a93077ac6859",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-kyushu-durable-archive",
+      "sha": "9144fae224056f2631b6c86c482bd7b72c008fc9",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-materia-medica",
+      "sha": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "primary"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-public-witness-fetch",
+      "sha": "a610b6c5e1d1a84cc46540ee9cc72673207551f3",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-source-assets-kyushu",
+      "sha": "492f41a0344625a6da6a2d0356f890478ab0704f",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "source subset"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-source-evidence-b04",
+      "sha": "baf42120bad40f6b20ef632fa19c985e77c14351",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-witness-recovery-b02",
+      "sha": "2709709f140ae58f23caac68bbfdf9a6a81de0d1",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "migration": "already in master; no copy; preserve history",
+      "kind": "isolated workflow"
+    }
+  ],
+  "historical_branch_search": {
+    "query": "ke03",
+    "results": [],
+    "scope": "API name search; no matching branch, not exhaustive proof of absence of unlabelled history"
+  },
+  "migration_summary": {
+    "known_upstream_only_specialty_paths": 0,
+    "duplicate_copies_created": 0,
+    "main_writes": 0,
+    "pr_closures": 0,
+    "old_commits_preserved": true,
+    "asset_register_commit": "50f6b316ed64ffaad3f3b341dbc599e7d55d0a8a"
+  },
+  "unknowns": [
+    "unlabelled historical branches and local-only commits/files cannot be excluded",
+    "API comparison is not global baseline reconciliation",
+    "No new master PR before coordinator clearance"
+  ]
+}
