@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "date": "2026-12-07",
   "master_repo": "rilakkuromi/xue-ji-corpus",
   "historical_repo": "caic99/xue-ji-corpus",
@@ -192,6 +192,14 @@
       "status": "已保存至主控仓库研究分支，待审核",
       "migration": "already in master; no copy; preserve history",
       "kind": "isolated workflow"
+    },
+    {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "branch": "research/ke03-transfer-assets-v2",
+      "sha": "bcca081f7f73e7c8c6e23a47abe955672250220a",
+      "status": "已保存至主控仓库研究分支，待审核",
+      "kind": "isolated archive workflow",
+      "migration": "new transfer workflow, release readback success run 47811156518"
     }
   ],
   "historical_branch_search": {
@@ -211,5 +219,11 @@
     "unlabelled historical branches and local-only commits/files cannot be excluded",
     "API comparison is not global baseline reconciliation",
     "No new master PR before coordinator clearance"
-  ]
+  ],
+  "transfer_release": {
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-transfer-assets-v2-20261207",
+    "status": "verified durable original PDFs and prior evidence"
+  },
+  "historical_records_path": "knowledge_engineering/ke03_materia_medica/HISTORICAL_RESEARCH_RECORDS.json",
+  "project_registration_path": "knowledge_engineering/ke03_materia_medica/PROJECT_REGISTRATION.json"
 }
