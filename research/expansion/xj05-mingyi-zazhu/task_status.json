@@ -93,5 +93,18 @@
     "阻塞",
     "待开展",
     "无法核实"
-  ]
+  ],
+  "handoff_addendum": {
+    "date": "2026-12-07",
+    "ref": "e8e7d0d11650155efa59a407a37e10ca8e105f17",
+    "entry": "START_HERE.md",
+    "frozen_source_manifest": "source/frozen_source_manifest.json",
+    "archive_owner_responsibility": [
+      "3 full parallel-witness PDFs not proven in recipient-readable persistent storage; indexed exact public URLs and hashes",
+      "old device/workspace files inaccessible"
+    ],
+    "recipient_prerequisite": "GitHub access, not old device or history; pending research tasks are not handover acceptance gates",
+    "source_snapshots": "6/6 direct GitHub copies; each matched original Git blob and text",
+    "external_original_recovery": "restore_external_originals.py; not executed against remote PDFs in this environment"
+  }
 }
