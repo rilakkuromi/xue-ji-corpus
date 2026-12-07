@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-07",
+  "checks": [
+    {
+      "name": "local SHA256 and git blob",
+      "status": "passed",
+      "bytes": 15290,
+      "sha256": "6d47febd9e0ab2985017bb6e96944501ba8ea722ad208872b8ecf37d649d4f92",
+      "git_blob": "309ab01279633190837d6a1b8851a7cf191ac603"
+    },
+    {
+      "name": "python3 -m py_compile run.py",
+      "status": "passed"
+    },
+    {
+      "name": "python3 run.py",
+      "status": "passed",
+      "rejected": 10
+    },
+    {
+      "name": "python3 run.py --historical-research",
+      "status": "passed",
+      "candidate_counts": [
+        2,
+        3,
+        1,
+        1,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "cmp results.md results_rerun.md",
+      "status": "passed"
+    },
+    {
+      "name": "original Git source --repo",
+      "status": "not_executed",
+      "reason": "DNS/no local clone"
+    },
+    {
+      "name": "expert gold standard",
+      "status": "not_executed"
+    }
+  ]
+}

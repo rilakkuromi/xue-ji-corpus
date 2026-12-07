@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-07",
+  "tasks": [
+    {
+      "id": "RT-01",
+      "status": "saved_research_branch_pending_review",
+      "scope": "exact original ZIP containing all 4 deliverables",
+      "source_pin": "0fa5255b6dd00c8305a449b56b598fdf5495f98c"
+    },
+    {
+      "id": "RT-02",
+      "status": "saved_research_branch_pending_review",
+      "scope": "offline rerun of original scripts",
+      "checks": [
+        "py_compile succeeded",
+        "default mode executed",
+        "historical mode executed",
+        "results.md byte-identical via cmp"
+      ]
+    },
+    {
+      "id": "RT-03",
+      "status": "blocked",
+      "scope": "--repo full source verification",
+      "reason": "local GitHub DNS failure; no Git clone"
+    },
+    {
+      "id": "RT-04",
+      "status": "not_started",
+      "scope": "independent blind evaluation on expert-approved source",
+      "dependency": "expert temporal role adjudication and retrieval gate review"
+    },
+    {
+      "id": "RT-05",
+      "status": "blocked",
+      "scope": "new main PR",
+      "dependency": "central baseline coordination; no clinical enablement"
+    }
+  ]
+}

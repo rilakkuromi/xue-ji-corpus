@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-07",
+  "historical_repo": "caic99/xue-ji-corpus",
+  "control_repo": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/case-retrieval-v1",
+  "previous_head": "ca619fd4bb24c5819c159ee4ae9d2f2bbaa9a5f1",
+  "fixed_source": "0fa5255b6dd00c8305a449b56b598fdf5495f98c",
+  "previous_local_path": "/mnt/data/xueji_retrieval_v1.zip",
+  "archived_path": "research/retrieval_smoke_v1/xueji_retrieval_v1.zip",
+  "git_blob": "309ab01279633190837d6a1b8851a7cf191ac603",
+  "status": "saved_research_branch_pending_review",
+  "note": "Exact binary hash verified against original. No source change, no new research, no historical PR change or main sync. The archive contains only prior generated script, 10 fictional tests, results, analysis and cited short source excerpts.",
+  "related_vernacular_commit": "16d7f8c1b1d1c4834b80009035c4ba19b536d604"
+}

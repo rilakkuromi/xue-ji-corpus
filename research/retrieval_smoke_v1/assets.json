@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-07",
+  "specialty": "XJ-RT-smoke-v1",
+  "control_repo": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/case-retrieval-v1",
+  "source_pin": "0fa5255b6dd00c8305a449b56b598fdf5495f98c",
+  "assets": [
+    {
+      "path": "research/retrieval_smoke_v1/xueji_retrieval_v1.zip",
+      "bytes": 15290,
+      "sha256": "6d47febd9e0ab2985017bb6e96944501ba8ea722ad208872b8ecf37d649d4f92",
+      "git_blob": "309ab01279633190837d6a1b8851a7cf191ac603",
+      "status": "saved_research_branch_pending_review",
+      "source": "Original generated local file, exact bytes; archived without rewriting. Model-created code and fictitious tests; excerpts retain original source attribution and license. No personal clinical records.",
+      "members": [
+        {
+          "name": "run.py",
+          "bytes": 11808,
+          "sha256": "13a0e783fe9969dead418f4270527f790d2237f300cda1e777617895865600ed",
+          "path": "xueji_retrieval_v1/run.py"
+        },
+        {
+          "name": "tests.json",
+          "bytes": 4135,
+          "sha256": "478e6234c6302b7e341c5a42038bbcdfe72eb9a67efcafbc1a714c12a1053fa8",
+          "path": "xueji_retrieval_v1/tests.json"
+        },
+        {
+          "name": "results.md",
+          "bytes": 22027,
+          "sha256": "8b10b1a0cbf88dda5e258e85b12464e504b4310218a632f99cb1b9d4169ab205",
+          "path": "xueji_retrieval_v1/results.md"
+        },
+        {
+          "name": "analysis.md",
+          "bytes": 4405,
+          "sha256": "a58dc802ba64c4904bb65ed0f99a43a96d4f2798323d61c3fd2a387c46a27a67",
+          "path": "xueji_retrieval_v1/analysis.md"
+        }
+      ]
+    }
+  ]
+}
