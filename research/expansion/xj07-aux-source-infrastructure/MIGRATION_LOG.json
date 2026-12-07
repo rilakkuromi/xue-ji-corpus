@@ -68,6 +68,25 @@
       "type": "unknown",
       "scope": "older conversation turns, unavailable external workspaces, expired approvals",
       "recovery": "Obtain prior export or recover artifact at last known location if new material appears; verify checksum and compare to fixed commit."
+    },
+    {
+      "type": "controlled_archive",
+      "registered_pdfs": 7,
+      "registered_zips": 4,
+      "note": "001 直览件大小不同，原字节使用单独 ZIP；七段外科心法原件由三包保存。各 ZIP 远端名称和大小核实，本地内容通过完整校验；远端取回因 DNS 未验证字节。",
+      "remote_recipient_access": "unverified"
+    },
+    {
+      "type": "push_ci_failure_and_remediation",
+      "commit": "502fe5419252e1659f24bac35f26d72962b2a9f2",
+      "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47733671096",
+      "failed_step": "Publication metadata boundary",
+      "locations": [
+        "HANDOFF.md:38",
+        "TASK_STATUS.json:87"
+      ],
+      "simplified_reading_step": "skipped",
+      "remediation": "改为研发记录表述，保留材料缺口与恢复方案；规则未修改。"
     }
   ]
 }

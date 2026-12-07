@@ -673,10 +673,18 @@
       "source": "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/18/71/8_/00/1/wdl_18718_001/wdl_18718_001.pdf",
       "rights": "馆藏数字件按目录权利说明使用；本轮只公开来源、页坐标与哈希。",
       "local_workspace_relative_path": "XJ07-handoff/LOC-WDL-18718-001-XJ07.pdf",
-      "state": "local_bytes_and_public_source",
+      "state": "canonical_copy_in_registered_zip",
       "verification": "local_sha256",
-      "controlled_archive_status": "no_confirmed_archive_at_commit",
-      "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。"
+      "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。",
+      "controlled_preview": {
+        "library_file_id": "libfile_1d43a98abb148191a22e29232b18c6d5",
+        "library_backing_file_id": "file_00000000bd3482069be6f8ab16705da2",
+        "controlled_url": "https://chatgpt.com/library?file_id=libfile_1d43a98abb148191a22e29232b18c6d5&account_id=personal",
+        "controlled_size_bytes": 4991472,
+        "pages": 12,
+        "note": "展示版字节数与下载源不同。校验原件时使用 ZIP 中的 PDF 或馆方直链。"
+      },
+      "canonical_archive": "loc-001-original-zip"
     },
     {
       "id": "loc-002",
@@ -687,10 +695,14 @@
       "source": "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/18/71/8_/00/2/wdl_18718_002/wdl_18718_002.pdf",
       "rights": "馆藏数字件按目录权利说明使用；本轮只公开来源、页坐标与哈希。",
       "local_workspace_relative_path": "XJ07-handoff/LOC-WDL-18718-002-XJ07.pdf",
-      "state": "local_bytes_and_public_source",
+      "state": "registered_controlled_copy",
       "verification": "local_sha256",
-      "controlled_archive_status": "no_confirmed_archive_at_commit",
-      "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。"
+      "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。",
+      "library_file_id": "libfile_9a64c87164f481918b5efc6f3a611030",
+      "library_backing_file_id": "file_000000008d288206906c48c93d8fc471",
+      "controlled_url": "https://chatgpt.com/library?file_id=libfile_9a64c87164f481918b5efc6f3a611030&account_id=personal",
+      "controlled_size_bytes": 19423221,
+      "controlled_readback": "远端已回读名称、字节数和页数；本轮未重算远端副本 SHA-256。"
     },
     {
       "id": "ncl-chengying",
@@ -701,10 +713,14 @@
       "source": "https://upload.wikimedia.org/wikipedia/commons/7/7f/NCL-06248-0004_%E5%A4%96%E7%A7%91%E7%B2%BE%E8%A6%81.pdf",
       "rights": "Wikimedia 条目及原 rights_register.csv 登记了该件依据；再发布前重新核对当前条款。",
       "local_workspace_relative_path": "XJ07-handoff/NCL-06248-0004-XJ07-Chengying.pdf",
-      "state": "local_bytes_and_public_source",
+      "state": "registered_controlled_copy",
       "verification": "local_sha256",
-      "controlled_archive_status": "no_confirmed_archive_at_commit",
-      "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。"
+      "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。",
+      "library_file_id": "libfile_c0e68beda7a8819194e2910643835c8c",
+      "library_backing_file_id": "file_00000000abb88206a9b489e672bdbf3b",
+      "controlled_url": "https://chatgpt.com/library?file_id=libfile_c0e68beda7a8819194e2910643835c8c&account_id=personal",
+      "controlled_size_bytes": 29898023,
+      "controlled_readback": "远端已回读名称、字节数和页数；本轮未重算远端副本 SHA-256。"
     },
     {
       "id": "naj-578375",
@@ -761,19 +777,42 @@
       "source": "https://www.digital.archives.go.jp/img/en/578377",
       "rights": "馆方二次利用政策见 https://www.digital.archives.go.jp/secondary-use，保留馆藏出处。",
       "local_workspace_relative_path": "XJ07-handoff/NAJ-578377-XJ07-p096-p109.pdf",
-      "state": "local_bytes_and_public_source",
+      "state": "registered_controlled_copy",
       "verification": "local_sha256",
-      "controlled_archive_status": "no_confirmed_archive_at_commit",
-      "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。"
+      "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。",
+      "library_file_id": "libfile_30f393f6a9488191a09e7a910257f74b",
+      "library_backing_file_id": "file_000000006f48820694ea0a70dc6c20f6",
+      "controlled_url": "https://chatgpt.com/library?file_id=libfile_30f393f6a9488191a09e7a910257f74b&account_id=personal",
+      "controlled_size_bytes": 13754857,
+      "controlled_readback": "远端已回读名称、字节数和页数；本轮未重算远端副本 SHA-256。"
     },
     {
-      "id": "naj-original-segments",
-      "filename": "NAJ-XJ07-Waike-Xinfa-original-segments.zip",
-      "bytes": 196084072,
-      "sha256": "ff355c7885724a6ec97ef46fafa63f26c0afbe136c7b3e6c576d118f1da3e4aa",
-      "pages": 195,
-      "source": "https://www.digital.archives.go.jp/img/en/578375 | https://www.digital.archives.go.jp/img/en/578376",
-      "rights": "馆方二次利用政策见 https://www.digital.archives.go.jp/secondary-use，保留馆藏出处。",
+      "id": "loc-001-original-zip",
+      "filename": "LOC-WDL-18718-001-XJ07-original.zip",
+      "bytes": 4966584,
+      "sha256": "d3d6c1e69a9f9cd62d6bb250f0822a2f67237a1f6151690387bb938e58829b5d",
+      "entries": [
+        {
+          "name": "LOC-WDL-18718-001-XJ07.pdf",
+          "bytes": 4966434,
+          "sha256": "e12f04b190b205ead34931e0c2ac27c173a6204c84e6b3ebce701feaea3d8e0f"
+        }
+      ],
+      "library_file_id": "libfile_53b5cd1a2bbc8191af1148453d534b6d",
+      "library_backing_file_id": "file_00000000a1b482118ecb8e4cc868d88f",
+      "controlled_url": "https://chatgpt.com/library?file_id=libfile_53b5cd1a2bbc8191af1148453d534b6d&account_id=personal",
+      "controlled_size_bytes": 4966584,
+      "state": "registered_controlled_copy",
+      "rights": "馆藏数字件按目录权利说明使用。",
+      "source": "LOC/WDL 18718-001 馆方 PDF，保留原件字节。",
+      "local_workspace_relative_path": "XJ07-handoff/LOC-WDL-18718-001-XJ07-original.zip",
+      "verification": "本地 SHA-256、ZIP CRC、逐项字节数及逐项 SHA-256；远端名称和字节数已回读。通过下载重算远端哈希受 DNS 阻塞。"
+    },
+    {
+      "id": "naj-original-part1",
+      "filename": "NAJ-XJ07-original-segments-part1.zip",
+      "bytes": 65008580,
+      "sha256": "133901a90c22068b43df73fcca846f721eeac520883c0f92d6321690c4fa936c",
       "entries": [
         {
           "name": "NAJ-578375-p001-p033.pdf",
@@ -784,7 +823,24 @@
           "name": "NAJ-578375-p034-p064.pdf",
           "bytes": 31961456,
           "sha256": "6f526960800019db255ab3e3a330c72f94879970ec88cf191880798c42ff4599"
-        },
+        }
+      ],
+      "library_file_id": "libfile_9b638701262481918275933fe982ded0",
+      "library_backing_file_id": "file_00000000302c8206a700687a3e9dde70",
+      "controlled_url": "https://chatgpt.com/library?file_id=libfile_9b638701262481918275933fe982ded0&account_id=personal",
+      "controlled_size_bytes": 65008580,
+      "state": "registered_controlled_copy",
+      "rights": "日本国立公文书馆数字影像二次利用政策，保留馆藏及条目出处。",
+      "source": "NAJ 578375/578376 馆方分段 PDF；下列各件为原始字节。",
+      "local_workspace_relative_path": "XJ07-handoff/NAJ-XJ07-original-segments-part1.zip",
+      "verification": "本地 SHA-256、ZIP CRC、逐项字节数及逐项 SHA-256；远端名称和字节数已回读。通过下载重算远端哈希受 DNS 阻塞。"
+    },
+    {
+      "id": "naj-original-part2",
+      "filename": "NAJ-XJ07-original-segments-part2.zip",
+      "bytes": 65488150,
+      "sha256": "f712e8c7e189991e1e966b2c3857ae6d9e1698be333ebfa9c0aec0a629e15767",
+      "entries": [
         {
           "name": "NAJ-578375-p065-p094.pdf",
           "bytes": 30732002,
@@ -794,7 +850,24 @@
           "name": "NAJ-578376-p001-p034.pdf",
           "bytes": 34755878,
           "sha256": "b340dd6c8f733682fa7acecca23ba204f13ac4818c7344ec0a0a5c16b102a553"
-        },
+        }
+      ],
+      "library_file_id": "libfile_7b65ea7fff7c8191a66d949acc59ede8",
+      "library_backing_file_id": "file_0000000086d88206a717ec339bbb1629",
+      "controlled_url": "https://chatgpt.com/library?file_id=libfile_7b65ea7fff7c8191a66d949acc59ede8&account_id=personal",
+      "controlled_size_bytes": 65488150,
+      "state": "registered_controlled_copy",
+      "rights": "日本国立公文书馆数字影像二次利用政策，保留馆藏及条目出处。",
+      "source": "NAJ 578375/578376 馆方分段 PDF；下列各件为原始字节。",
+      "local_workspace_relative_path": "XJ07-handoff/NAJ-XJ07-original-segments-part2.zip",
+      "verification": "本地 SHA-256、ZIP CRC、逐项字节数及逐项 SHA-256；远端名称和字节数已回读。通过下载重算远端哈希受 DNS 阻塞。"
+    },
+    {
+      "id": "naj-original-part3",
+      "filename": "NAJ-XJ07-original-segments-part3.zip",
+      "bytes": 65587386,
+      "sha256": "cdcefc8042b28b23dcd84ed22ac67f3b5777bb34a5801c7ce513d2520f19a8bc",
+      "entries": [
         {
           "name": "NAJ-578376-p035-p064.pdf",
           "bytes": 31484666,
@@ -811,12 +884,86 @@
           "sha256": "b8f4171e4dc5467e7f1a918756c8ff1912a0c80961827d56b56577df2df4978f"
         }
       ],
-      "local_workspace_relative_path": "XJ07-handoff/NAJ-XJ07-Waike-Xinfa-original-segments.zip",
-      "state": "local_bytes_and_public_source",
-      "verification": "local_sha256",
-      "controlled_archive_status": "no_confirmed_archive_at_commit",
-      "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。"
+      "library_file_id": "libfile_b8e92bded750819187a5837e02a7e56c",
+      "library_backing_file_id": "file_00000000205c8206b879679bb165c55c",
+      "controlled_url": "https://chatgpt.com/library?file_id=libfile_b8e92bded750819187a5837e02a7e56c&account_id=personal",
+      "controlled_size_bytes": 65587386,
+      "state": "registered_controlled_copy",
+      "rights": "日本国立公文书馆数字影像二次利用政策，保留馆藏及条目出处。",
+      "source": "NAJ 578375/578376 馆方分段 PDF；下列各件为原始字节。",
+      "local_workspace_relative_path": "XJ07-handoff/NAJ-XJ07-original-segments-part3.zip",
+      "verification": "本地 SHA-256、ZIP CRC、逐项字节数及逐项 SHA-256；远端名称和字节数已回读。通过下载重算远端哈希受 DNS 阻塞。"
     }
   ],
-  "note": "各登记资产逐条以固定 SHA 查询。主研究路径只用于依赖与来源追踪，其未落地至本机的项目用 Git 对象 SHA 识别。原始二进制保留来源、哈希和本地相对路径；共享账号权限需另行确认。"
+  "note": "各登记资产逐条以固定 SHA 查询。主研究路径只用于依赖与来源追踪，其未落地至本机的项目用 Git 对象 SHA 识别。原始二进制保留来源、哈希和本地相对路径；共享账号权限需另行确认。",
+  "local_packaging": {
+    "id": "naj-original-segments",
+    "filename": "NAJ-XJ07-Waike-Xinfa-original-segments.zip",
+    "bytes": 196084072,
+    "sha256": "ff355c7885724a6ec97ef46fafa63f26c0afbe136c7b3e6c576d118f1da3e4aa",
+    "pages": 195,
+    "source": "https://www.digital.archives.go.jp/img/en/578375 | https://www.digital.archives.go.jp/img/en/578376",
+    "rights": "馆方二次利用政策见 https://www.digital.archives.go.jp/secondary-use，保留馆藏出处。",
+    "entries": [
+      {
+        "name": "NAJ-578375-p001-p033.pdf",
+        "bytes": 33046854,
+        "sha256": "30d552a5ba7ab92c7d1e93d842e0ef8305826839824261926e878778ae752454"
+      },
+      {
+        "name": "NAJ-578375-p034-p064.pdf",
+        "bytes": 31961456,
+        "sha256": "6f526960800019db255ab3e3a330c72f94879970ec88cf191880798c42ff4599"
+      },
+      {
+        "name": "NAJ-578375-p065-p094.pdf",
+        "bytes": 30732002,
+        "sha256": "0f8d2f0faeca1f443fc2d413c4866534dfb082841b114caafc18f3e5290eefad"
+      },
+      {
+        "name": "NAJ-578376-p001-p034.pdf",
+        "bytes": 34755878,
+        "sha256": "b340dd6c8f733682fa7acecca23ba204f13ac4818c7344ec0a0a5c16b102a553"
+      },
+      {
+        "name": "NAJ-578376-p035-p064.pdf",
+        "bytes": 31484666,
+        "sha256": "99926d017fbcb6355fef8a4fa5284933fd5928ceb94904b70ff71c8216c52b3b"
+      },
+      {
+        "name": "NAJ-578376-p065-p095.pdf",
+        "bytes": 28713360,
+        "sha256": "c75733fa4e9bb7ea2105052352d3a2eff069c89ca33b143dfeb1905597cfc44e"
+      },
+      {
+        "name": "NAJ-578376-p096-p101.pdf",
+        "bytes": 5388966,
+        "sha256": "b8f4171e4dc5467e7f1a918756c8ff1912a0c80961827d56b56577df2df4978f"
+      }
+    ],
+    "local_workspace_relative_path": "XJ07-handoff/NAJ-XJ07-Waike-Xinfa-original-segments.zip",
+    "state": "replaced_by_three_registered_archives",
+    "verification": "local_sha256",
+    "controlled_archive_status": "whole_package_upload_timed_out",
+    "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。",
+    "replacement_ids": [
+      "naj-original-part1",
+      "naj-original-part2",
+      "naj-original-part3"
+    ]
+  },
+  "local_deduplication": [
+    {
+      "filename": "NCL-06248-0004_外科精要 (1).pdf",
+      "comparison": "与同名无后缀原件 SHA-256 一致",
+      "canonical_id": "ncl-chengying"
+    },
+    {
+      "filename": "578376_３０２－０００１-0031 (1).pdf",
+      "bytes": 32700016,
+      "sha256": "cb1bb5c3301bfab05ce65e9ab22215d14d521ff4b974a7d12e77cdfa1d35ab8c",
+      "comparison": "32 页以同一 PDFKit 渲染器在 900 像素宽运行，PNG 逐页与 578376 合并件 1–32 页同哈希。PDF 运行容器不同，另存本地 Downloads；未作为独立书影重复归档。",
+      "canonical_id": "naj-578376"
+    }
+  ]
 }

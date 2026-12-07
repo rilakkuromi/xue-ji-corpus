@@ -23,7 +23,7 @@
 
 - 对照 [资产台账](ASSET_REGISTER.json) 的固定提交和 Git blob SHA，拉取历史可公开文件。对原始 PDF 和归档包以 SHA-256 校验；数字影像权限独立，完整馆藏 PDF 未加入公开 Git。受控文件的链接能否由新接手账号打开，需要项目总控安排授权。优先用台账的馆藏直链自行取件校验。
 - 运行 `python3 research/expansion/xj07-aux-source-infrastructure/check_handoff.py --raw-dir /path/to/raw`。省略 `--raw-dir` 只核 JSON/JSONL 和 Git 归档；历史发生版本更新时用台账指定的固定提交恢复。
-- 主研究验证复现：在主研究目录按固定版本运行 `python3 validate.py /path/to/KR3e0070_074.txt` 和 `python3 validate_readings_b02a.py /path/to/KR3e0070_074.txt`。本轮在旧本地快照运行这两个程序通过，覆盖 22 案。旧 `3fce0e9` publication 失败见历史记录，更新后的历史 [PR #10 CI](https://github.com/caic99/xue-ji-corpus/actions/runs/47296768650) 和 [PR #11 CI](https://github.com/caic99/xue-ji-corpus/actions/runs/47297373215) 均成功。本次迁移提交的远端运行单独核验。
+- 主研究验证复现：在主研究目录按固定版本运行 `python3 validate.py /path/to/KR3e0070_074.txt` 和 `python3 validate_readings_b02a.py /path/to/KR3e0070_074.txt`。本轮在旧本地快照运行这两个程序通过，覆盖 22 案。旧 `3fce0e9` publication 失败见历史记录，更新后的历史 [PR #10 CI](https://github.com/caic99/xue-ji-corpus/actions/runs/47296768650) 和 [PR #11 CI](https://github.com/caic99/xue-ji-corpus/actions/runs/47297373215) 均成功。本次首个迁移提交在元数据边界步骤命中两行说明，已修订措辞。旧失败和新提交的运行结果分别核对。
 - `reproduction/` 记录旧批次脚本及图像工具。旧生成器只在临时副本使用，避免覆盖已修订交接、权利和验证记录。编译缓存、整本临时渲染和空 OCR 结果可从源文件与工具重建。
 
 ## 研究决策、剩余任务与依赖
@@ -35,4 +35,10 @@
 
 ## 本轮验收口径
 
-交接完整度以 13 项等权检查为分母。专项分支/版本、历史 PR 对应、可见本地盘点、脚本固化、证据来源索引、标准化交接、三项机器台账、实跑本地校验、新提交逐文件回读共九项；全部原始件受控归档、独立接手账号访问、新提交正式 CI 和完整旧对话恢复各单独计分。候选案仍在定位的进度另列。本机 Git 直连复测仍无法解析 GitHub 域名，采用 GitHub 接口完成分支写入和回读。
+交接完整度以 13 项等权检查为分母。专项分支/版本、历史 PR 对应、可见本地盘点、脚本固化、证据来源索引、标准化交接、三项机器台账、实跑本地校验、新提交逐文件回读共九项；全部原始件受控归档、独立接手账号访问、新提交正式 CI 和完整早期工作记录恢复各单独计分。候选案仍在定位的进度另列。本机 Git 直连复测仍无法解析 GitHub 域名，采用 GitHub 接口完成分支写入和回读。
+
+## 原件存放与取回
+
+- LOC 001 原字节打包保留，原始 PDF 解包后以台账哈希校验。直览副本为 12 页，文件大小与馆方源件不同。另有 002、承应本 124 页、NAJ 578377 的 14 页及此前三个主线用 PDF。
+- 《外科心法》七段原始 PDF 已保存为三包。每包及包内每段的本地 SHA-256 均已实测，远端档案名称和字节数已回读。远端签发下载后的字节复核受执行环境 DNS 限制，按台账哈希由接手端核验。单一总包只保留本地，用三个正式交接包恢复同一组七段原件。
+- 用 `check_handoff.py --raw-dir` 前把已登记的 PDF 和四个 ZIP 放在同一目录。LOC 001 从专用 ZIP 提取源 PDF，578379 按台账文件名放置。需要其他账号取件时由项目总控协调权限，或者按馆方来源取件。
