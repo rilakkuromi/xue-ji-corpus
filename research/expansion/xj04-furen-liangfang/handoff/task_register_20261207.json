@@ -131,9 +131,9 @@
       "id": "XJ04-T13",
       "name": "遗留CI、网络及本地验证",
       "status": "in_progress",
-      "progress": "最近研究CI 47333475499成功；冻结三批Python历史实际PASS；独立网络下载CI失败已由原件归档绕开；本轮Git DNS仍失败；独立交接审计新工作流已提交",
-      "evidence": "qa01/PYTHON_VALIDATION.md; qa01/python_validation_log.txt; qa01/scan_byte_validation.json",
-      "next": "读取新审计运行结果，不将旧下载失败视为新研究数据失败；保留原工作流。"
+      "progress": "研究基线CI 47333475499成功；独立交接审计47733376133成功，73文件逐一SHA256、50 JSON/JSONL、原三批Python重新执行3/3通过。旧孤立下载任务47733376135仍失败；本地Git DNS仍失败。",
+      "evidence": "qa01/PYTHON_VALIDATION.md; qa01/python_validation_log.txt; qa01/scan_byte_validation.json; handoff/remote_inventory_20261207.json",
+      "next": "确认最新交接分支CI，保留历史失败记录；本地Git可用时重跑原全库校验和独立Node排名复现，未实际执行的不得计通过。"
     },
     {
       "id": "XJ04-T14",
@@ -165,5 +165,13 @@
     "committed_not_pushed": "当前容器无专项git clone，Mac不可见；无法核实，不宣称不存在",
     "completed_not_persisted": "已知九批研究收据及实际图像现已固化；旧对话不可穷举",
     "downloaded_not_archived": "当前已知5原件已归档；其他仅目录/链接不算已下载"
+  },
+  "handoff_checks": {
+    "known_repo_files": "73/73 audited",
+    "known_required_asset_packages": "4/4 readback",
+    "review_page_files": "100/100 receipt hash match",
+    "task_entries": "15/15 status documented",
+    "cross_account_asset_access": "not tested",
+    "inaccessible_local_or_transcript_inventory": "unverifiable"
   }
 }
