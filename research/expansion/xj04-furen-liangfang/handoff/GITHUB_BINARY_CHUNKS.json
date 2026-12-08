@@ -1,0 +1,305 @@
+{
+  "schema": "xj04-exact-binary-transfer-plan-v1",
+  "asset": "xj04-visual-evidence-20261207.zip",
+  "bytes": 47860790,
+  "sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08",
+  "chunk_bytes": 2097152,
+  "chunk_count": 23,
+  "groups": [
+    {
+      "name": "XJ04-evidence-g000.b64.txt",
+      "lines": 3415,
+      "bytes": 13984435,
+      "sha256": "3a2213dc863f26efe74d73e61ac6273c5958282002c5afa366bd7e848a8ba866"
+    },
+    {
+      "name": "XJ04-evidence-g001.b64.txt",
+      "lines": 3415,
+      "bytes": 13984435,
+      "sha256": "a3ee7a440143c995c585b79ad46d19a7b08b49a9388d9c56871d9ec84989fafb"
+    },
+    {
+      "name": "XJ04-evidence-g002.b64.txt",
+      "lines": 3415,
+      "bytes": 13984435,
+      "sha256": "bc76d1f52838ec302391dae4f6c602cf682522ae4317eab62a1466b935d38e3a"
+    },
+    {
+      "name": "XJ04-evidence-g003.b64.txt",
+      "lines": 3415,
+      "bytes": 13984435,
+      "sha256": "9808e242941b1c083df7723f44a26b259cade0aa79b1d8e4dac2842dcca5cdb1"
+    },
+    {
+      "name": "XJ04-evidence-g004.b64.txt",
+      "lines": 1928,
+      "bytes": 7892264,
+      "sha256": "3fc501029142792011295b34275bd030aa7c0aba6b8a2762bd147c772848497d"
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "path": "xj04/evidence/parts/0000.bin",
+      "bytes": 2097152,
+      "sha256": "985ea88fa4c97f5844e4e2fed4716bc2fc89777166bf20cc0c96903d3ce395ee",
+      "git_blob_sha1": "5cc6e11ad69354b66758ebd2c4b11a77067f6113",
+      "group": "XJ04-evidence-g000.b64.txt",
+      "start_line": 1,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 1,
+      "path": "xj04/evidence/parts/0001.bin",
+      "bytes": 2097152,
+      "sha256": "27c4f80a236567eeb094b7d0beb2228dd65e6c584fc6b65f2e2128a2e30591f6",
+      "git_blob_sha1": "d9503919c1e79479d45476ca6e73b7897a614a4c",
+      "group": "XJ04-evidence-g000.b64.txt",
+      "start_line": 684,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 2,
+      "path": "xj04/evidence/parts/0002.bin",
+      "bytes": 2097152,
+      "sha256": "ee53622547ed7f85852180b4d8ece991e83fe39187747a8b2c385b5c5aa9d9b6",
+      "git_blob_sha1": "6d01d71be9e641bd95b51ea7a9b3166564561ec2",
+      "group": "XJ04-evidence-g000.b64.txt",
+      "start_line": 1367,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 3,
+      "path": "xj04/evidence/parts/0003.bin",
+      "bytes": 2097152,
+      "sha256": "a5fd8bf95e2906842881d8ce1e0a4e1428226d13383492a43f251d06548b6564",
+      "git_blob_sha1": "bb9157316185820e1a3048d6dff148e58b5b1eec",
+      "group": "XJ04-evidence-g000.b64.txt",
+      "start_line": 2050,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 4,
+      "path": "xj04/evidence/parts/0004.bin",
+      "bytes": 2097152,
+      "sha256": "39b3303c448b2bc0dcd5333d7785599ee0bb2eef10d4fdede1a1ed5f130d8171",
+      "git_blob_sha1": "9e051ce272c73f34cc02647fe8e75f6af00de2ac",
+      "group": "XJ04-evidence-g000.b64.txt",
+      "start_line": 2733,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 5,
+      "path": "xj04/evidence/parts/0005.bin",
+      "bytes": 2097152,
+      "sha256": "ea66a1b78cf901d0fc74206ff3aa26a1f12198e9cd062624d4f1eadc40786775",
+      "git_blob_sha1": "5d5f70884fce29ca4bc99eb668f06d1cd543593f",
+      "group": "XJ04-evidence-g001.b64.txt",
+      "start_line": 1,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 6,
+      "path": "xj04/evidence/parts/0006.bin",
+      "bytes": 2097152,
+      "sha256": "7ac09cda5361f246c5680b79b509a9b737395823fdf56b60267436812b195a13",
+      "git_blob_sha1": "76c5305e1f219e52ca8ec7a20ac33a215ae96d09",
+      "group": "XJ04-evidence-g001.b64.txt",
+      "start_line": 684,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 7,
+      "path": "xj04/evidence/parts/0007.bin",
+      "bytes": 2097152,
+      "sha256": "81d8ff64135f0e0857e1429f445bcaac202e0fc693175e43ea0628f918a44b70",
+      "git_blob_sha1": "827de772f0383d4ccc11d70db550eac74b422279",
+      "group": "XJ04-evidence-g001.b64.txt",
+      "start_line": 1367,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 8,
+      "path": "xj04/evidence/parts/0008.bin",
+      "bytes": 2097152,
+      "sha256": "97dcb16844ffbfe9c41372eadfbe28a4cbaa9ad13390bb97081df178fba0cf97",
+      "git_blob_sha1": "19e8fadb1ff7d636aa119760b2c41d68af1c666f",
+      "group": "XJ04-evidence-g001.b64.txt",
+      "start_line": 2050,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 9,
+      "path": "xj04/evidence/parts/0009.bin",
+      "bytes": 2097152,
+      "sha256": "3a558e47c0ba7b05ebc7c09e7a0f8f89fa555770da2135f0c0423a6ef03d031b",
+      "git_blob_sha1": "75894ada820fd7c37f80882eb5dc07e466918c1a",
+      "group": "XJ04-evidence-g001.b64.txt",
+      "start_line": 2733,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 10,
+      "path": "xj04/evidence/parts/0010.bin",
+      "bytes": 2097152,
+      "sha256": "0f99965a82538dcf5b3c7b4d6c6474d0ad670c41b7b79ce84e84526eeee0ae3c",
+      "git_blob_sha1": "a2bc3cacbfe4235ed73d37fdc7d34945b5515ab2",
+      "group": "XJ04-evidence-g002.b64.txt",
+      "start_line": 1,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 11,
+      "path": "xj04/evidence/parts/0011.bin",
+      "bytes": 2097152,
+      "sha256": "4f3f542a14fbec86393d92f1d689b2618bd86d9260e65bf0f2fcefc94fc11b26",
+      "git_blob_sha1": "89d0bba7841f262d607d39406b6df3dce21c29a7",
+      "group": "XJ04-evidence-g002.b64.txt",
+      "start_line": 684,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 12,
+      "path": "xj04/evidence/parts/0012.bin",
+      "bytes": 2097152,
+      "sha256": "53464d02d5d6715e9125d2f2d63f619655587c687c46b78d944bc5df46778f2b",
+      "git_blob_sha1": "0d4d772e6bcdd04cdaa57f480ea7762e545a52ff",
+      "group": "XJ04-evidence-g002.b64.txt",
+      "start_line": 1367,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 13,
+      "path": "xj04/evidence/parts/0013.bin",
+      "bytes": 2097152,
+      "sha256": "186a25d8ce866882f6cd23b8d0fa21617bc18072d64363b3b7dd7a9e28295b5c",
+      "git_blob_sha1": "42031a457b4fa3cf96529d243a492d6ad4286693",
+      "group": "XJ04-evidence-g002.b64.txt",
+      "start_line": 2050,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 14,
+      "path": "xj04/evidence/parts/0014.bin",
+      "bytes": 2097152,
+      "sha256": "b61f5e4483bedb4e5f48ed182cc58c470f48350f101a008863cded2b1a4074e6",
+      "git_blob_sha1": "0ca6476d430a5024d6f97cb27ac614630aca3b46",
+      "group": "XJ04-evidence-g002.b64.txt",
+      "start_line": 2733,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 15,
+      "path": "xj04/evidence/parts/0015.bin",
+      "bytes": 2097152,
+      "sha256": "1cd9b0b1bd4e773496135bcc7eaa83408ada2ea25448d4f23aab9240903f5d0c",
+      "git_blob_sha1": "7e6e59da0e5d7bea5d813204274d667550f22e9e",
+      "group": "XJ04-evidence-g003.b64.txt",
+      "start_line": 1,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 16,
+      "path": "xj04/evidence/parts/0016.bin",
+      "bytes": 2097152,
+      "sha256": "29b0cc4c1aba8970859ae18f3fa6e88819ef3b89783d3cf10bb079e8a7cf6d7b",
+      "git_blob_sha1": "4f6922a4a8609dd590fc4ab238fec60045e48a86",
+      "group": "XJ04-evidence-g003.b64.txt",
+      "start_line": 684,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 17,
+      "path": "xj04/evidence/parts/0017.bin",
+      "bytes": 2097152,
+      "sha256": "f00662df61baf767748adb51c4ead529f87ddbb3d5a05bc8d56d7417dcba9eba",
+      "git_blob_sha1": "18750e5eed16314dc802e91b71d9673d9ba27480",
+      "group": "XJ04-evidence-g003.b64.txt",
+      "start_line": 1367,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 18,
+      "path": "xj04/evidence/parts/0018.bin",
+      "bytes": 2097152,
+      "sha256": "213ed71dfb06e91ffd022617b419b5158b5951c4d2158b72731ed4dbab2c6d4a",
+      "git_blob_sha1": "c4b7acc257d8b54911e10fbdd9aa48099e8e319b",
+      "group": "XJ04-evidence-g003.b64.txt",
+      "start_line": 2050,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 19,
+      "path": "xj04/evidence/parts/0019.bin",
+      "bytes": 2097152,
+      "sha256": "089f370ada131e6794d4da3a05c9d76b35ae6eb75b3273367e7b1aaf5438a989",
+      "git_blob_sha1": "8041cdbafa0899563ed132c52bb7ff81aa8adb1f",
+      "group": "XJ04-evidence-g003.b64.txt",
+      "start_line": 2733,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 20,
+      "path": "xj04/evidence/parts/0020.bin",
+      "bytes": 2097152,
+      "sha256": "0b1a810b63034245b272a2aa07823c6bee3f393236b05256dc280f5595c90c22",
+      "git_blob_sha1": "33185261ffa11d063b55e3b09759d54ef75e28a8",
+      "group": "XJ04-evidence-g004.b64.txt",
+      "start_line": 1,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 21,
+      "path": "xj04/evidence/parts/0021.bin",
+      "bytes": 2097152,
+      "sha256": "62b353b2d67531b9a95a08c307784675e117fc5c42897f217bc667f8f16b6bcd",
+      "git_blob_sha1": "22f99f46d4f348615440cf8c661bf3d162ca486c",
+      "group": "XJ04-evidence-g004.b64.txt",
+      "start_line": 684,
+      "lines": 683,
+      "base64_chars": 2796204
+    },
+    {
+      "index": 22,
+      "path": "xj04/evidence/parts/0022.bin",
+      "bytes": 1723446,
+      "sha256": "9ac57b1487ab1945098962a388db4e226685ba0850ba8771a4f6161b4d6e62fb",
+      "git_blob_sha1": "cb89f5fec8f258c4c088e01d24721d634735cd2b",
+      "group": "XJ04-evidence-g004.b64.txt",
+      "start_line": 1367,
+      "lines": 562,
+      "base64_chars": 2297928
+    }
+  ],
+  "status": "local_preflight_exact_reassembly_pass; remote_upload_pending_private_destination",
+  "destination_proposed": "rilakkuromi/xue-ji-corpus-assets",
+  "restriction": "Do not commit these chunks or unencrypted source archive to a public repository. Base64 is not encryption.",
+  "transfer_bridge_test": {
+    "first_chunk_bytes": 2097152,
+    "sha256": "985ea88fa4c97f5844e4e2fed4716bc2fc89777166bf20cc0c96903d3ce395ee",
+    "actual_read_from_staging": true,
+    "remote_github_blob_uploaded": false,
+    "reason": "No project-specific private repository currently available; prevent public propagation of restricted derivatives."
+  }
+}
