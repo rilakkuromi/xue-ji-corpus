@@ -4,8 +4,8 @@
   "repository": "rilakkuromi/xue-ji-corpus",
   "scope": "research/expansion/xj04-furen-liangfang/",
   "pre_handoff_ref": "a4c3f83de6063fe7316b90e343504cf0a34945cc",
-  "asset_count_required": 4,
-  "asset_count_readback_verified": 4,
+  "asset_count_required": 5,
+  "asset_count_readback_verified": 5,
   "assets": [
     {
       "asset_id": "XJ04-CADAL-ARCHIVE",
@@ -17,7 +17,7 @@
       "library_file_id": "libfile_7c97b1e1b16c8191ae4a80a6948e9fc3",
       "status": "archived_readback_verified",
       "rights": "research only; Commons PD Old/PDM labels not blanket authorization; underlying provider/public redistribution not cleared",
-      "access": "owner-authorized Library export or transfer of identical bytes to approved shared research storage",
+      "access": "One authorized Space-level access grant; see controlled transfer manifest. Prior private Library is backup only.",
       "members": [
         {
           "id": "06040570",
@@ -97,7 +97,14 @@
           "source_page": "https://commons.wikimedia.org/wiki/File:CADAL06040573_薛氏醫案·卷三十~卷三十一.djvu",
           "source": "CADAL via Wikimedia Commons"
         }
-      ]
+      ],
+      "controlled_destination": {
+        "type": "shared_space",
+        "page_url": "https://chatgpt.com/space/page_eede8136058c819181dbc2ea3cae3f3e",
+        "manifest": "handoff/CONTROLLED_ASSET_TRANSFER_20261208.json",
+        "parts": 2,
+        "status": "uploaded_destination_digest_match"
+      }
     },
     {
       "asset_id": "XJ04-NCL-ANNOTATED",
@@ -114,8 +121,15 @@
       "catalog": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=850c9de99d334e26acd98796b262d26ffDcyNDY10.ve6CfT1HKEIzlYoNqS7C09dzx5bRyS53mVpAxsDft0k_&page=",
       "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/NCL-06248-0001_%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%99.pdf",
       "rights": "provider terms/public redistribution not cleared; private research only",
-      "access": "owner-authorized export",
-      "note": "Independent witness, not WYG page mapping; only p1,p3 title/content anchors reviewed"
+      "access": "One authorized Space-level access grant; see controlled transfer manifest. Prior private Library is backup only.",
+      "note": "Independent witness, not WYG page mapping; only p1,p3 title/content anchors reviewed",
+      "controlled_destination": {
+        "type": "shared_space",
+        "page_url": "https://chatgpt.com/space/page_eede8136058c819181dbc2ea3cae3f3e",
+        "manifest": "handoff/CONTROLLED_ASSET_TRANSFER_20261208.json",
+        "parts": 17,
+        "status": "uploaded_destination_digest_match"
+      }
     },
     {
       "asset_id": "XJ04-DECODER",
@@ -128,7 +142,15 @@
       "status": "archived_readback_verified",
       "source": "Debian trixie official APT packages, DjVuLibre 3.5.28-2.2 amd64; validation commit 2e809a484f1c15c96eb845d817a7f07d8931bf9f, workflow 47291395500, artifact 15819483694",
       "rights": "software package licenses apply; preserve Debian notices, no public binary upload this round",
-      "note": "SHA256SUMS 3/3 verified; extracted binaries actually report all 604 pages; Linux amd64 compatible environment only"
+      "note": "SHA256SUMS 3/3 verified; extracted binaries actually report all 604 pages; Linux amd64 compatible environment only",
+      "controlled_destination": {
+        "type": "shared_space",
+        "page_url": "https://chatgpt.com/space/page_eede8136058c819181dbc2ea3cae3f3e",
+        "manifest": "handoff/CONTROLLED_ASSET_TRANSFER_20261208.json",
+        "parts": 1,
+        "status": "uploaded_destination_digest_match"
+      },
+      "access": "One authorized Space-level access grant; see controlled transfer manifest. Prior private Library is backup only."
     },
     {
       "asset_id": "XJ04-VISUAL-EVIDENCE-20261207",
@@ -140,7 +162,7 @@
       "library_file_id": "libfile_4491bf089ba08191b1ef939bd1253302",
       "status": "archived_readback_verified",
       "rights": "same restrictions as underlying images; private research use only",
-      "access": "owner-authorized export; archive contains actual previous review PNG bytes, not regenerated",
+      "access": "One authorized Space-level access grant; see controlled transfer manifest. Prior private Library is backup only.",
       "cadal_pages": 100,
       "queue_target_pages": 92,
       "context_pages": 8,
@@ -149,7 +171,14 @@
       "archive_members": 109,
       "manifest_sha256": "23329670a3353506453546b1bd08b73003d4a7fbcfbe01a4e6f9d08dfc507102",
       "canonical_cadal_page_index_sha256": "3605cfc4f1eb88a2d866b5230c6f52f70147797c5df8c089e951ae6e4b51f8b4",
-      "validation": "Python CRC + member hash 108/108 on actual Library readback; all 100 CADAL page hashes independently match nine pinned remote receipts by SHA256 of sorted path<TAB>sha256<LF> records; all 108 images decoded with Pillow; NCL p1,p3 match original receipt."
+      "validation": "Python CRC + member hash 108/108 on actual Library readback; all 100 CADAL page hashes independently match nine pinned remote receipts by SHA256 of sorted path<TAB>sha256<LF> records; all 108 images decoded with Pillow; NCL p1,p3 match original receipt.",
+      "controlled_destination": {
+        "type": "shared_space",
+        "page_url": "https://chatgpt.com/space/page_eede8136058c819181dbc2ea3cae3f3e",
+        "manifest": "handoff/CONTROLLED_ASSET_TRANSFER_20261208.json",
+        "parts": 5,
+        "status": "uploaded_destination_digest_match"
+      }
     },
     {
       "asset_id": "XJ04-ORIGINAL-USER-UPLOAD",
@@ -159,6 +188,22 @@
       "status": "content_redundant_original_conversation_upload",
       "storage": "historical upload; independently verified locally; identical payload normalized into XJ04-CADAL-ARCHIVE and XJ04-NCL-ANNOTATED",
       "note": "ZIP CRC pass, five actual member SHA256 all identical to retained payloads; filenames encoding normalized, no content changes. Original ZIP wrapper not required for scientific recovery; no new redundant copy necessary."
+    },
+    {
+      "asset_id": "XJ04-CI-AUDIT-ORIGINAL",
+      "filename": "xj04-handoff-remote-inventory.zip",
+      "bytes": 6255,
+      "sha256": "366b4018d7c95bb22a99a574561b4c09d5d3cd7a6c1fccb3f2c7aad10d1c646d",
+      "storage": "controlled_space_and_private_backup",
+      "status": "uploaded_destination_digest_match",
+      "source": "Original GitHub Actions artifact 16022716615, workflow run 47733376133; exact archived ZIP, not reconstructed",
+      "controlled_destination": {
+        "type": "shared_space",
+        "page_url": "https://chatgpt.com/space/page_eede8136058c819181dbc2ea3cae3f3e",
+        "manifest": "handoff/CONTROLLED_ASSET_TRANSFER_20261208.json",
+        "parts": 1,
+        "status": "uploaded_destination_digest_match"
+      }
     }
   ],
   "electronic_sources": [
@@ -296,7 +341,7 @@
     "status": "python_audit_success; downloaded runner artifact; 73 files, 2,725,304 bytes; 50 JSON/JSONL syntax passes; three original validators rerun pass"
   },
   "derived_records": "qa01/decoder_and_visual_review_20261204.json and visual_review_batch02–09; page-level SHA256 in individual receipts",
-  "access_warning": "Private Library path is an index, not a cross-account grant. New agent must obtain owner-authorized export or approved shared private storage; do not put credentials or private signed URLs in GitHub. No new agent access was tested.",
+  "access_warning": "Controlled shared Space now contains actual 26 byte parts of all five assets; project GitHub manifest is authoritative locator. Personal Library paths are backups only. Recipient access grant and actual independent retrieval remain mandatory; no public redistribution or secret upload.",
   "supersedes_status_only": [
     "qa01/source_register.json",
     "qa01/scan_byte_validation.json",
@@ -304,5 +349,22 @@
     "qa01/QA01_STATUS.md"
   ],
   "unverified_local": "Cannot inspect user's Mac, downloads or other agents' private environments. Current container actual archive and evidence bytes verified. Other external witnesses are research dependencies, not proven lost files.",
-  "recovery_note": "Original user upload CRC and 5 payloads matched all five archived originals, so no need to copy redundant wrapper. Prior low-resolution smoke TIFF and historic cover/title views not separately persisted; original files and rendering method available, no claim of byte-exact recovery of unregistered historical derivatives. NCL actual two page PNGs and current 100 CADAL pages plus 6 auxiliary images preserved byte-for-byte."
+  "recovery_note": "Original user upload CRC and 5 payloads matched all five archived originals, so no need to copy redundant wrapper. Prior low-resolution smoke TIFF and historic cover/title views not separately persisted; original files and rendering method available, no claim of byte-exact recovery of unregistered historical derivatives. NCL actual two page PNGs and current 100 CADAL pages plus 6 auxiliary images preserved byte-for-byte.",
+  "controlled_transfer": {
+    "date": "2026-12-08",
+    "manifest": "handoff/CONTROLLED_ASSET_TRANSFER_20261208.json",
+    "part_count": 26,
+    "bytes": 237028989,
+    "destination_part_sha256_match": 26,
+    "local_restore_whole_asset_match": 5,
+    "space_grant": "not yet granted to named recipient; no recipient identity supplied",
+    "independent_remote_download": "not completed: current Project Files cannot resolve the Space attachment reference",
+    "github_release_workflow": {
+      "branch": "research/xj04-transfer-release-20261208",
+      "commit": "739f37b6385f317b203b44dad99dbff6f71d98e6",
+      "run_id": 47970191771,
+      "status": "queued",
+      "scope": "controlled draft only; no release upload claimed"
+    }
+  }
 }
