@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "audit_id": "KE03-LOCAL-MAC-20261208",
+  "date": "2026-12-08",
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/ke03-materia-medica",
+  "baseline_commit": "971263b0bd3a7482c331d304d735da6aad4be241",
+  "verified_payload_commit": "08c4cc1fbf0b9fbeda3c34ff385bf8b4ec7515bb",
+  "verified_payload_tree": "fcc68c326f47d2c37df97ab4a5031e4555e23561",
+  "status": "pass",
+  "readback_method": "Actual GitHub fetch_file encoding=utf-8 for all eight files at verified_payload_commit; exact returned UTF-8 content compared with reviewed local bytes; API Git blob SHA1 matched independently recomputed local Git object SHA1. SHA256 values describe those identical byte sequences.",
+  "files": [
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/HANDOFF.md",
+      "bytes": 18585,
+      "sha256": "a5e6a039f96c9aa5b64ea20e6223a15e1bb0cb9c0a07cb43045a3db96b662ef3",
+      "git_blob_sha1": "fba8158f211eca61e536605b8ac53b5419d6e903",
+      "utf8_bytes_equal": true,
+      "git_blob_matches": true
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json",
+      "bytes": 10290,
+      "sha256": "047c58ef6203063930d054e5e1fdc75ed85f7c525fcbd7532cf794e82b025142",
+      "git_blob_sha1": "10e400b80fda36ba16b330834270d5a287593306",
+      "utf8_bytes_equal": true,
+      "git_blob_matches": true
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/TASK_STATE_V2.json",
+      "bytes": 18617,
+      "sha256": "c3d5fee6378a036f1a9fab12d259095044bf95f7401b528e10ff1fc9cdfc0c6e",
+      "git_blob_sha1": "0e38efab233ec3d853b44235ba022d595736c565",
+      "utf8_bytes_equal": true,
+      "git_blob_matches": true
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/TRANSFER_STATUS_V2.json",
+      "bytes": 14732,
+      "sha256": "6ced07a0b3a4aa2807d14c162153a051befb6e93f43c20686932b19f708a4176",
+      "git_blob_sha1": "9a1bcd1499af5a5ce50a11cdfca140205f5d1ac8",
+      "utf8_bytes_equal": true,
+      "git_blob_matches": true
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/ASSET_REGISTER_V2.json",
+      "bytes": 58142,
+      "sha256": "26bfaf8c86d9d90f4b6cb94076fe0c7b12966fab95592f59cc127e7e7b1701e2",
+      "git_blob_sha1": "7327cd52ba6a8f341deab60c158f136dde8ce1df",
+      "utf8_bytes_equal": true,
+      "git_blob_matches": true
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/PROJECT_REGISTRATION.json",
+      "bytes": 7422,
+      "sha256": "b2d585b54541924a6454dd555051d02aec0359a9784a86d7833fb5a58cfe45b9",
+      "git_blob_sha1": "da0f3afa2e4d3145d033f3a2303bbc53769ecf51",
+      "utf8_bytes_equal": true,
+      "git_blob_matches": true
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/MIGRATION_V2.json",
+      "bytes": 12645,
+      "sha256": "b4724c15dd32ae2d8eeeb4f51b1c2163bd1c76e5eeec3510343deb0b04d1c07b",
+      "git_blob_sha1": "744ab73f7c77ebb701149c640b3769d070df2fe9",
+      "utf8_bytes_equal": true,
+      "git_blob_matches": true
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/archive/LOCAL_MAC_AUDIT_EVIDENCE_20261208.json",
+      "bytes": 73016,
+      "sha256": "2c2295b239ce3c95fbcf99ce7293024c5ffd3c304362385e969ea6738f1f773c",
+      "git_blob_sha1": "601482977a5ff7745cbbf72c657c96ec40adfdc8",
+      "utf8_bytes_equal": true,
+      "git_blob_matches": true
+    }
+  ],
+  "changed_paths_verified": [
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/ASSET_REGISTER_V2.json",
+      "status": "modified"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/HANDOFF.md",
+      "status": "modified"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json",
+      "status": "modified"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/MIGRATION_V2.json",
+      "status": "modified"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/PROJECT_REGISTRATION.json",
+      "status": "modified"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/TASK_STATE_V2.json",
+      "status": "modified"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/TRANSFER_STATUS_V2.json",
+      "status": "modified"
+    },
+    {
+      "path": "knowledge_engineering/ke03_materia_medica/archive/LOCAL_MAC_AUDIT_EVIDENCE_20261208.json",
+      "status": "added"
+    }
+  ],
+  "comparison": {
+    "ahead_by": 1,
+    "behind_by": 0,
+    "only_specialty_handoff_and_audit_metadata": true
+  },
+  "main_check": {
+    "before": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+    "after_payload": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+    "unchanged": true
+  },
+  "local_checks": {
+    "json_parse": "pass",
+    "original_research_counts_tasks_policy_asset_entries_and_dependency_pins": "unchanged",
+    "credential_pattern_scan": "no hits",
+    "original_four_worktree_status_branch_stash_outputs": "unchanged before publication"
+  },
+  "scope_result": {
+    "git_worktrees_checked": 4,
+    "project_candidate_files_sha256_computed": 81,
+    "candidate_bytes": 207215640,
+    "download_zip_member_directories_checked": 29,
+    "local_ke03_remote_tracking_refs_checked": 19,
+    "new_ke03_unique_assets_identified": 0,
+    "known_ke03_recovery_tasks_for_recipient": 0,
+    "universal_device_completeness_claim": false
+  },
+  "coordinator_registration": {
+    "ready": true,
+    "entrypoint": "knowledge_engineering/ke03_materia_medica/PROJECT_REGISTRATION.json",
+    "fixed_commit_rule": "Pin the final commit containing this receipt. The eight verified payload blobs remain identical to verified_payload_commit; adding this receipt does not change them. A file cannot truthfully embed its own future containing commit SHA.",
+    "main_project_handoff_observation": "2026-12-08 contents request on main/PROJECT_HANDOFF.md returned 404; coordinator-managed registry integration remains outstanding; no main edits by KE03."
+  },
+  "constraints": {
+    "no_new_research": true,
+    "no_main_write": true,
+    "no_force_push": true,
+    "no_branch_deletion": true,
+    "no_historical_pr_close": true,
+    "no_duplicate_completed_asset_audits": true,
+    "no_secret_or_unrelated_personal_file_upload": true
+  },
+  "model_preference": {
+    "requested": "GPT-6.2 Sol Light",
+    "active_model_verified": false,
+    "model_switch_performed": false,
+    "reason": "No switch tool exposed; native Codex app access denied. No assertion about active model."
+  }
+}
