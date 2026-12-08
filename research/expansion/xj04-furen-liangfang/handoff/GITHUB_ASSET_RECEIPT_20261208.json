@@ -84,7 +84,19 @@
         "connector_first_chunk_read": "2097152 bytes; SHA256 985ea88fa4c97f5844e4e2fed4716bc2fc89777166bf20cc0c96903d3ce395ee",
         "remote_chunk_count": 0,
         "private_upload_program": "handoff/upload_private_asset.py",
-        "status": "ready for destination creation/authorization; all transfer payloads retained in controlled staging, not a final dependency"
+        "status": "ready for destination creation/authorization; all transfer payloads retained in controlled staging, not a final dependency",
+        "continuation_actual_restore": {
+          "date": "2026-12-08",
+          "groups_materialized": 5,
+          "group_sha256_matches": 5,
+          "zip_bytes": 47860790,
+          "zip_sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08",
+          "zip_crc": "PASS",
+          "image_members_verified": 108,
+          "remote_chunks": 0,
+          "private_repo_lookup": "404 under active connection; absent or inaccessible",
+          "status": "exact source recovered; private destination creation/authorization and actual upload remain sender tasks"
+        }
       }
     }
   ],
@@ -140,7 +152,9 @@
     "read_only_run": 47974927885,
     "read_only_conclusion": "failure: release not found (draft tag lookup under contents:read)",
     "authorized_retry_run": 47975409836,
-    "authorized_retry_status": "queued at observation",
-    "note": "Creation workflow authenticated byte-identical readback passed. New runner with read-only permission cannot find draft; no claim of general collaborator access. Prefer private asset repository published-within-private for final endpoint."
+    "authorized_retry_status": "completed success; job 147171458638; recovered all four archived files under --allow-partial; ZIP internal hashes passed; NOT_FINAL missing historical image ZIP; no recipient-account proof",
+    "note": "Creation workflow authenticated byte-identical readback passed. New runner with read-only permission cannot find draft; no claim of general collaborator access. Prefer private asset repository published-within-private for final endpoint.",
+    "authorized_retry_commit": "6ca5ee7ad21cedb49c86f416a73b7f8d0c04c2cb",
+    "job_id": 147171458638
   }
 }
