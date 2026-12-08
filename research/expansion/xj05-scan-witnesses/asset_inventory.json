@@ -849,16 +849,11 @@
       "pages": 317,
       "bytes": 78291538,
       "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
-      "access": "Public source URL; additional private copy only if the recipient is granted access",
+      "access": "GitHub repository/release authorization; no owner-private storage required",
       "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
-      "library": {
-        "library_file_id": "libfile_304c77a1538081919d0176c80879d233",
-        "file_id": "file_0000000029f082069f2bba8c9dd13ffa",
-        "verified": "catalog name and byte count only; content hash independently verified on local acquisition",
-        "access": "owner receipt is discoverable; downstream permission and independent Library content-hash check pending"
-      },
-      "verification": "Local original has exact known SHA-256 and full Ghostscript decode passed",
-      "status": "source_indexed"
+      "verification": "fresh runner retrieved GitHub release assets; PDF header, exact size and SHA-256 matched all 3 fixed originals",
+      "status": "github_release_download_hash_verified",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/NCL-06248-0003.pdf"
     },
     {
       "id": "SHA-GJ2300660",
@@ -868,15 +863,11 @@
       "pages": 304,
       "bytes": 29472893,
       "sha256": "2a20d1fbd6c4044dfaf9078b00a74cf06c54946c8dca61128ebf3b23fca6fbb3",
-      "access": "Public source URL; additional private copy only if the recipient is granted access",
+      "access": "GitHub repository/release authorization; no owner-private storage required",
       "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
-      "library": null,
-      "verification": "Local original has exact known SHA-256 and full Ghostscript decode passed",
-      "status": "source_indexed",
-      "private_backup": {
-        "status": "not_confirmed",
-        "detail": "Batch upload stopped on large-file transfer timeout; exact-title lookup returned no completed item. Local exact bytes and public source remain registered."
-      }
+      "verification": "fresh runner retrieved GitHub release assets; PDF header, exact size and SHA-256 matched all 3 fixed originals",
+      "status": "github_release_download_hash_verified",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/shanghai-mingyi-zazhu.pdf"
     },
     {
       "id": "Tianyige-330000-1705-0004701",
@@ -886,15 +877,11 @@
       "pages": 207,
       "bytes": 153022867,
       "sha256": "b11f2b8956c3ec0fea056bec7e3af177b257e325a727e6000264f385eb4bf87c",
-      "access": "Public source URL; additional private copy only if the recipient is granted access",
+      "access": "GitHub repository/release authorization; no owner-private storage required",
       "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
-      "library": null,
-      "verification": "Local original has exact known SHA-256 and full Ghostscript decode passed",
-      "status": "source_indexed",
-      "private_backup": {
-        "status": "not_confirmed",
-        "detail": "Batch upload stopped on large-file transfer timeout; exact-title lookup returned no completed item. Local exact bytes and public source remain registered."
-      }
+      "verification": "fresh runner retrieved GitHub release assets; PDF header, exact size and SHA-256 matched all 3 fixed originals",
+      "status": "github_release_download_hash_verified",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/tianyige-0004701-mingyi-zazhu.pdf"
     }
   ],
   "generated_assets": [
@@ -954,5 +941,26 @@
       "last_location": "historically visually reviewed; not in committed set of 14 first-volume images",
       "recovery": "obtain 4 original frames and record colophon search"
     }
-  ]
+  ],
+  "v21": {
+    "date": "2026-12-08",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1",
+    "receipt": {
+      "archive_commit": "90e762c6f4546593e0b7d4af050b420a707589c9",
+      "archive_run": 47809604663,
+      "independent_readback_commit": "2489a6ff436f0264e00eea0e98bd56715c8c6e29",
+      "independent_readback_run": 47973266338,
+      "job_id": 147164356695,
+      "status": "success",
+      "completed_utc": "2026-12-08T02:48:55Z",
+      "asset_count": 3,
+      "bytes": 260787298,
+      "verification": "fresh runner retrieved GitHub release assets; PDF header, exact size and SHA-256 matched all 3 fixed originals",
+      "v21_full_recovery_run": 47975100052,
+      "v21_full_recovery_status": "in_progress at submission"
+    },
+    "legacy_inventory_scope": "83 known specialty paths on fixed predecessor commit. Table retains predecessor hashes for superseded paths; current changes are tracked by Git.",
+    "acceptance": "known originals recovered; final old workspace completeness and receiver account access unverified",
+    "cache_policy": "Only pure deterministic render/preview caches may be regenerated. Original historical rendered bytes not asserted identical after regeneration; OCR/annotations with independent research value must be retained. No newly found local assets accessible in this round."
+  }
 }
