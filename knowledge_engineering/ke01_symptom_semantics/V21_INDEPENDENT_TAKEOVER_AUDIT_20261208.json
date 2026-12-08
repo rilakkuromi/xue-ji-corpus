@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "specialty": "KE-01",
+  "standard": "V2.1",
+  "audited_ref": "04bbd47204ce424cfab2796da88b52c9e9d68c74",
+  "storage_checks": {
+    "direct": 36,
+    "text": 78,
+    "images": 32,
+    "text_paths_match_acceptance": true,
+    "image_paths_match_acceptance": true,
+    "direct_repositories": [
+      "rilakkuromi/xue-ji-corpus"
+    ],
+    "dependency_repositories": [
+      "rilakkuromi/xue-ji-corpus"
+    ],
+    "prior_actual_recovery": {
+      "direct": 36,
+      "text": 78,
+      "images": 32,
+      "total": 146,
+      "known_asset_readback_failures": 0,
+      "verified_cases": 29,
+      "verified_text_expected_blobs": 46,
+      "total_bytes": 55103123
+    },
+    "archive_files_in_146": []
+  },
+  "prior_clean_restore": {
+    "run_id": 47811062300,
+    "job_id": 146601256314,
+    "conclusion": "success",
+    "tested_payload": "805dbceef24334ea7fb3da8709d77c1545bf5ea0",
+    "scope": "prior fixed 146-entry payload; not new run, not recipient identity"
+  },
+  "separate_general_ci": {
+    "run_id": 47811062114,
+    "conclusion": "failure",
+    "jobs": [
+      {
+        "name": "validate",
+        "conclusion": "failure",
+        "steps": [
+          "Publication metadata boundary"
+        ]
+      }
+    ],
+    "scope": "separate validate-corpus, not specialist restoration; do not claim global CI pass"
+  },
+  "shared_downloads": [
+    {
+      "name": "12.明清名医全书大成%2B%2B薛立斋医学全书.pdf",
+      "bytes": 40994245,
+      "sha256": "1431844869450c6db29188c144406b8458629671f5b0ab943a22c1a129988ce8",
+      "legacy_local_location": "<HOME>/Downloads/12.明清名医全书大成%2B%2B薛立斋医学全书.pdf",
+      "disposition": "durable_copy_unconfirmed",
+      "rights": "Existing source-specific rights apply; no new redistribution or permission change."
+    },
+    {
+      "name": "SSID-12152230_薛立齊醫案全集_婦人良方_卷1-3.pdf",
+      "bytes": 43538042,
+      "sha256": "23703d99e0279f6133badda00804934fadba20bc5e91852b6cd3b2216158a05e",
+      "legacy_local_location": "<HOME>/Downloads/SSID-12152230_薛立齊醫案全集_婦人良方_卷1-3.pdf",
+      "disposition": "durable_copy_unconfirmed",
+      "rights": "Existing source-specific rights apply; no new redistribution or permission change."
+    },
+    {
+      "name": "CADAL06040568_薛氏醫案·卷二十三~卷二十四.djvu",
+      "bytes": 5279779,
+      "sha256": "fd7dcfc438059ae0e3b441911ea5b43350d10fe3aa510b47fe69985eea6a5a72",
+      "legacy_local_location": "<HOME>/Downloads/CADAL06040568_薛氏醫案·卷二十三~卷二十四.djvu",
+      "disposition": "fixed_git_original_directory_and_prior_byte_readback_verified",
+      "original": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7bb6a16930c8861aebf59d52b29a86a95e18b4b6/research/expansion/xj05-scan-witnesses/originals/06040568.djvu",
+      "prior_readback": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7bb6a16930c8861aebf59d52b29a86a95e18b4b6/research/expansion/xj05-scan-witnesses/originals_readback.json",
+      "rights": "Existing source-specific rights apply; no new redistribution or permission change."
+    },
+    {
+      "name": "CADAL06040569_薛氏醫案·卷二十五.djvu",
+      "bytes": 3092339,
+      "sha256": "4afe3eb99b401833596245ea7d05dc03c2912634280f229a40ecc0bb96165446",
+      "legacy_local_location": "<HOME>/Downloads/CADAL06040569_薛氏醫案·卷二十五.djvu",
+      "disposition": "fixed_git_original_directory_and_prior_byte_readback_verified",
+      "original": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7bb6a16930c8861aebf59d52b29a86a95e18b4b6/research/expansion/xj05-scan-witnesses/originals/06040569.djvu",
+      "prior_readback": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7bb6a16930c8861aebf59d52b29a86a95e18b4b6/research/expansion/xj05-scan-witnesses/originals_readback.json",
+      "rights": "Existing source-specific rights apply; no new redistribution or permission change."
+    },
+    {
+      "name": "CADAL06040571_薛氏醫案·卷二十七.djvu",
+      "bytes": 3940469,
+      "sha256": "15f7558f1e54adcf2f8df4484c6d93458d393036b26c4ea3e4672049d0fdf38f",
+      "legacy_local_location": "<HOME>/Downloads/CADAL06040571_薛氏醫案·卷二十七.djvu",
+      "disposition": "draft_release_uploaded_recipient_access_unverified",
+      "release": {
+        "release_id": 473165886,
+        "tag": "xj04-transfer-20261208-v1",
+        "draft": true,
+        "published_at": null,
+        "id": 848419323,
+        "name": "CADAL06040571.djvu",
+        "state": "uploaded",
+        "size": 3940469,
+        "digest": "sha256:15f7558f1e54adcf2f8df4484c6d93458d393036b26c4ea3e4672049d0fdf38f",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/CADAL06040571.djvu"
+      },
+      "rights": "Existing source-specific rights apply; no new redistribution or permission change."
+    },
+    {
+      "name": "CADAL06040566_薛氏醫案·卷二十.djvu",
+      "bytes": 3646985,
+      "sha256": "842f0d123a1cecf91fe6429631f63ce2bb7a62e6fffb7446e0ac17e54cd2e096",
+      "legacy_local_location": "<HOME>/Downloads/CADAL06040566_薛氏醫案·卷二十.djvu",
+      "disposition": "fixed_git_original_directory_and_prior_byte_readback_verified",
+      "original": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7bb6a16930c8861aebf59d52b29a86a95e18b4b6/research/expansion/xj05-scan-witnesses/originals/06040566.djvu",
+      "prior_readback": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7bb6a16930c8861aebf59d52b29a86a95e18b4b6/research/expansion/xj05-scan-witnesses/originals_readback.json",
+      "rights": "Existing source-specific rights apply; no new redistribution or permission change."
+    },
+    {
+      "name": "CADAL06040567_薛氏醫案·卷二十一~卷二十二.djvu",
+      "bytes": 6130141,
+      "sha256": "2acf62b37de16a2b2fa76bbd7128b4818de4ada0b14a6902c733dadd5cd0d0e8",
+      "legacy_local_location": "<HOME>/Downloads/CADAL06040567_薛氏醫案·卷二十一~卷二十二.djvu",
+      "disposition": "fixed_git_original_directory_and_prior_byte_readback_verified",
+      "original": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7bb6a16930c8861aebf59d52b29a86a95e18b4b6/research/expansion/xj05-scan-witnesses/originals/06040567.djvu",
+      "prior_readback": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7bb6a16930c8861aebf59d52b29a86a95e18b4b6/research/expansion/xj05-scan-witnesses/originals_readback.json",
+      "rights": "Existing source-specific rights apply; no new redistribution or permission change."
+    },
+    {
+      "name": "Tianyige-330000-1705-0004701_明醫雜著六卷_明王綸集_明薛已注_明卜兼三校_明萬曆刻本.pdf",
+      "bytes": 153022867,
+      "sha256": "b11f2b8956c3ec0fea056bec7e3af177b257e325a727e6000264f385eb4bf87c",
+      "legacy_local_location": "<HOME>/Downloads/Tianyige-330000-1705-0004701_明醫雜著六卷_明王綸集_明薛已注_明卜兼三校_明萬曆刻本.pdf",
+      "disposition": "published_release_metadata_match_binary_not_reread_this_round",
+      "release": {
+        "release_id": 472194569,
+        "tag": "xj05-originals-20261207-v1",
+        "draft": false,
+        "published_at": "2026-12-07T11:24:18Z",
+        "id": 845229359,
+        "name": "tianyige-0004701-mingyi-zazhu.pdf",
+        "state": "uploaded",
+        "size": 153022867,
+        "digest": "sha256:b11f2b8956c3ec0fea056bec7e3af177b257e325a727e6000264f385eb4bf87c",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/tianyige-0004701-mingyi-zazhu.pdf"
+      },
+      "rights": "Existing source-specific rights apply; no new redistribution or permission change."
+    },
+    {
+      "name": "CADAL06040572_薛氏醫案·卷二十八~卷二十九.djvu",
+      "bytes": 3992031,
+      "sha256": "f60a6423424d66466c9feeb0523c6cef089790779db5d5fc2945547343142185",
+      "legacy_local_location": "<HOME>/Downloads/CADAL06040572_薛氏醫案·卷二十八~卷二十九.djvu",
+      "disposition": "draft_release_uploaded_recipient_access_unverified",
+      "release": {
+        "release_id": 473165886,
+        "tag": "xj04-transfer-20261208-v1",
+        "draft": true,
+        "published_at": null,
+        "id": 848419425,
+        "name": "CADAL06040572.djvu",
+        "state": "uploaded",
+        "size": 3992031,
+        "digest": "sha256:f60a6423424d66466c9feeb0523c6cef089790779db5d5fc2945547343142185",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/CADAL06040572.djvu"
+      },
+      "rights": "Existing source-specific rights apply; no new redistribution or permission change."
+    },
+    {
+      "name": "CADAL06040570_薛氏醫案·卷二十六.djvu",
+      "bytes": 2821023,
+      "sha256": "1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+      "legacy_local_location": "<HOME>/Downloads/CADAL06040570_薛氏醫案·卷二十六.djvu",
+      "disposition": "draft_release_uploaded_recipient_access_unverified",
+      "release": {
+        "release_id": 473165886,
+        "tag": "xj04-transfer-20261208-v1",
+        "draft": true,
+        "published_at": null,
+        "id": 848419193,
+        "name": "CADAL06040570.djvu",
+        "state": "uploaded",
+        "size": 2821023,
+        "digest": "sha256:1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/CADAL06040570.djvu"
+      },
+      "rights": "Existing source-specific rights apply; no new redistribution or permission change."
+    },
+    {
+      "name": "CADAL06040573_薛氏醫案·卷三十~卷三十一.djvu",
+      "bytes": 5408454,
+      "sha256": "d681775c0314b523a46cd0737262d2d3d78da18abd820b2d7601afd14fc1972d",
+      "legacy_local_location": "<HOME>/Downloads/CADAL06040573_薛氏醫案·卷三十~卷三十一.djvu",
+      "disposition": "draft_release_uploaded_recipient_access_unverified",
+      "release": {
+        "release_id": 473165886,
+        "tag": "xj04-transfer-20261208-v1",
+        "draft": true,
+        "published_at": null,
+        "id": 848419487,
+        "name": "CADAL06040573.djvu",
+        "state": "uploaded",
+        "size": 5408454,
+        "digest": "sha256:d681775c0314b523a46cd0737262d2d3d78da18abd820b2d7601afd14fc1972d",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/CADAL06040573.djvu"
+      },
+      "rights": "Existing source-specific rights apply; no new redistribution or permission change."
+    },
+    {
+      "name": "CADAL06040559_薛氏醫案·卷六~卷七.djvu",
+      "bytes": 4626877,
+      "sha256": "a927629c0c67bc0d3c73b5495dd24a07f035d4717c806d055e1f699ab226e551",
+      "legacy_local_location": "<HOME>/Downloads/CADAL06040559_薛氏醫案·卷六~卷七.djvu",
+      "disposition": "durable_copy_unconfirmed",
+      "rights": "Existing source-specific rights apply; no new redistribution or permission change."
+    }
+  ],
+  "limitations": [
+    "No local Work access in this round; no new binary upload or re-download/re-hash of all 146 entries or release assets.",
+    "Release digest metadata is not a fresh binary readback, decompression, page-count or recipient account test.",
+    "No known direct KE-01 asset relies on ChatGPT private storage; shared 06040559 historic account-scoped locator is not acceptable as transfer storage.",
+    "Draft release and three unconfirmed shared originals remain pending; project-level PROJECT_HANDOFF.md on main returned 404; receiving identity unknown.",
+    "19 stale local Git pointers and inaccessible historical environments retained as residual risks; four other-specialty local commit candidates remain in previous audit."
+  ],
+  "final_status": "known_KE01_payload_recoverable; strict_project_independent_takeover_not_certified",
+  "responsibility": "Project total control coordinates lawful shared storage and actual receiving identity access; KE-01 frozen, no new research. No manual prompt transfer."
+}
