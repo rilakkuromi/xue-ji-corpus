@@ -47,5 +47,9 @@
 
 1. 以本目录的 [资产台账](ASSET_REGISTER.json) 为准。嘉靖本 LOC 001/002 和承应本 NCL-06248-0004 的来源字段是完整 PDF 直链。下载后按台账文件名保存并验 SHA-256。LOC 001 直览副本与馆方 PDF 的字节数不同，应使用馆方直链或受控 ZIP 内的原件。
 2. 日本国立公文书馆原图可按 [578375、578376、578377 的逐页索引](naj_578375_578376_578377_page_index.json) 和 [578379 的逐页索引](naj_578379_page_index.json) 读取。固定的分段和卷端见两个 NAJ 交接文件。馆方重新生成 PDF 或按 IIIF 获取原图时保留其新文件哈希及顺序，不把它登记为已恢复历史 PDF 容器的原字节。
-3. 精确恢复原字节及原归档包时使用台账中的受控副本。独立接手账号和确切取件权限尚须实测。GitHub 独立二进制归档尝试因执行环境断开中止，尚无可提供的公开归档链接。现有 GitHub 页索引和馆方入口可支持继续对读。
+3. 精确恢复原字节及原归档包时使用台账中的受控副本。独立接手账号和确切取件权限尚须实测。日本馆藏七个 PDF/ZIP 的 GitHub 归档仍待完成。GitHub 页索引和馆方入口可支持继续对读。
 4. 先运行 `python3 research/expansion/xj07-aux-source-infrastructure/check_handoff.py` 检查仓库内证据。在 11 个登记文件齐备后加 `--raw-dir /path/to/raw` 验完整归档。部分原件可依台账逐个验 SHA-256，并保留待补取项目。
+
+## 已验收的 GitHub 原件归档
+
+[GitHub Release](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj07-public-originals-20261207-v1) 提供嘉靖本 LOC 001/002 及承应本完整原始 PDF。三份文件均由 GitHub runner 从来源下载，与先前登记的字节数和 SHA-256 一致，发布后从 Release 再下载核验。LOC 001 可直接从这个 Release 获取原始 PDF，其 ZIP 是备用封装。日本馆藏三包原始分卷、两份合并阅读件、578377 局部 PDF 与 578379 原件仍须办理独立归档及原字节验收。[归档校验](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47810898159) · [此前交接文件完整 CI](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47780505824)

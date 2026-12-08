@@ -673,7 +673,7 @@
       "source": "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/18/71/8_/00/1/wdl_18718_001/wdl_18718_001.pdf",
       "rights": "馆藏数字件按目录权利说明使用；本轮只公开来源、页坐标与哈希。",
       "local_workspace_relative_path": "XJ07-handoff/LOC-WDL-18718-001-XJ07.pdf",
-      "state": "canonical_copy_in_registered_zip",
+      "state": "github_release_verified",
       "verification": "local_sha256",
       "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。",
       "controlled_preview": {
@@ -684,7 +684,12 @@
         "pages": 12,
         "note": "展示版字节数与下载源不同。校验原件时使用 ZIP 中的 PDF 或馆方直链。"
       },
-      "canonical_archive": "loc-001-original-zip"
+      "canonical_archive": "loc-001-original-zip",
+      "github_release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-public-originals-20261207-v1/LOC-WDL-18718-001-XJ07.pdf",
+      "github_verification": {
+        "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47810898159",
+        "release_download_sha256": "matched"
+      }
     },
     {
       "id": "loc-002",
@@ -695,14 +700,19 @@
       "source": "https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/18/71/8_/00/2/wdl_18718_002/wdl_18718_002.pdf",
       "rights": "馆藏数字件按目录权利说明使用；本轮只公开来源、页坐标与哈希。",
       "local_workspace_relative_path": "XJ07-handoff/LOC-WDL-18718-002-XJ07.pdf",
-      "state": "registered_controlled_copy",
+      "state": "github_release_verified",
       "verification": "local_sha256",
       "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。",
       "library_file_id": "libfile_9a64c87164f481918b5efc6f3a611030",
       "library_backing_file_id": "file_000000008d288206906c48c93d8fc471",
       "controlled_url": "https://chatgpt.com/library?file_id=libfile_9a64c87164f481918b5efc6f3a611030&account_id=personal",
       "controlled_size_bytes": 19423221,
-      "controlled_readback": "远端已回读名称、字节数和页数；本轮未重算远端副本 SHA-256。"
+      "controlled_readback": "远端已回读名称、字节数和页数；本轮未重算远端副本 SHA-256。",
+      "github_release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-public-originals-20261207-v1/LOC-WDL-18718-002-XJ07.pdf",
+      "github_verification": {
+        "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47810898159",
+        "release_download_sha256": "matched"
+      }
     },
     {
       "id": "ncl-chengying",
@@ -713,14 +723,19 @@
       "source": "https://upload.wikimedia.org/wikipedia/commons/7/7f/NCL-06248-0004_%E5%A4%96%E7%A7%91%E7%B2%BE%E8%A6%81.pdf",
       "rights": "Wikimedia 条目及原 rights_register.csv 登记了该件依据；再发布前重新核对当前条款。",
       "local_workspace_relative_path": "XJ07-handoff/NCL-06248-0004-XJ07-Chengying.pdf",
-      "state": "registered_controlled_copy",
+      "state": "github_release_verified",
       "verification": "local_sha256",
       "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。",
       "library_file_id": "libfile_c0e68beda7a8819194e2910643835c8c",
       "library_backing_file_id": "file_00000000abb88206a9b489e672bdbf3b",
       "controlled_url": "https://chatgpt.com/library?file_id=libfile_c0e68beda7a8819194e2910643835c8c&account_id=personal",
       "controlled_size_bytes": 29898023,
-      "controlled_readback": "远端已回读名称、字节数和页数；本轮未重算远端副本 SHA-256。"
+      "controlled_readback": "远端已回读名称、字节数和页数；本轮未重算远端副本 SHA-256。",
+      "github_release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-public-originals-20261207-v1/NCL-06248-0004-XJ07-Chengying.pdf",
+      "github_verification": {
+        "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47810898159",
+        "release_download_sha256": "matched"
+      }
     },
     {
       "id": "naj-578375",
@@ -965,5 +980,10 @@
       "comparison": "32 页以同一 PDFKit 渲染器在 900 像素宽运行，PNG 逐页与 578376 合并件 1–32 页同哈希。PDF 运行容器不同，另存本地 Downloads；未作为独立书影重复归档。",
       "canonical_id": "naj-578376"
     }
-  ]
+  ],
+  "public_release": {
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj07-public-originals-20261207-v1",
+    "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47810898159",
+    "archive_commit": "7a1e3044ab31525f19c3c3a50a6782d2956658eb"
+  }
 }

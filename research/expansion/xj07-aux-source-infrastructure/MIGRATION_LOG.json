@@ -106,6 +106,18 @@
       "github_binary_release": "not_confirmed_environment_disconnected_before_publish",
       "research_access": "GitHub evidence indexes and public institution source links",
       "exact_binary_independent_account": "not_verified"
+    },
+    {
+      "type": "release_readback",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj07-public-originals-20261207-v1",
+      "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47810898159",
+      "verified_asset_ids": [
+        "loc-001",
+        "loc-002",
+        "ncl-chengying"
+      ],
+      "release_download_sha256": "matched",
+      "handoff_docs_ci": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47780505824"
     }
   ]
 }
