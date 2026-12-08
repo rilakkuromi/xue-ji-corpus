@@ -31,7 +31,7 @@
       "id": "T05",
       "title": "SCAN接收与原件获取",
       "status": "正在推进",
-      "next": "SCAN固定7bb6a169；四件CADAL DjVu已归档；三份平行见证PDF已上传GitHub Release，独立回读作业47973266338；P0待研究，不是归档前置条件。"
+      "next": "三份原始PDF远端恢复、哈希及页数均通过；完整恢复run 47975100052。后续取证为研究任务。"
     },
     {
       "id": "T06",
@@ -67,7 +67,7 @@
       "id": "T11",
       "title": "旧运行环境、未push/未commit及仅历史交流资产",
       "status": "无法核实",
-      "next": "本地容器/mnt/data无文件，无桌面Downloads；历史历史交流检索为摘要，须原设备git status、branch -vv、git log --branches --not --remotes、stash list和下载盘点"
+      "next": "原设备和失效环境无法穷尽清查；旧记录范围已核对。NAJ末四帧历史原图哈希缺失，同画布恢复作业47975390498。移交方职责。"
     },
     {
       "id": "T12",
@@ -100,12 +100,13 @@
     "entry": "START_HERE.md",
     "frozen_source_manifest": "source/frozen_source_manifest.json",
     "archive_owner_responsibility": [
-      "原环境历史孤立文件与未推送成果不可从当前容器枚举",
-      "独立远端Release下载核验结果需据真实运行回执登记"
+      "Original Mac and inaccessible expired execution environments cannot be exhaustively inspected here; prior SCAN bounded inventory did not establish absence of unknown isolated results.",
+      "NAJ 0007 four prior-viewed frames, official same-canvas recovery initiated; historic byte hash absent.",
+      "Actual independent recipient GitHub account not available in this session; grant read access to controller repository and releases, test with that account."
     ],
     "recipient_prerequisite": "GitHub access, not old device or history; pending research tasks are not handover acceptance gates",
     "source_snapshots": "6/6 direct GitHub copies; each matched original Git blob and text",
-    "external_original_recovery": "GitHub Release direct downloads; public source fallback, original sizes and hashes recorded",
+    "external_original_recovery": "GitHub Release; all three independently retrieved and checked for size, SHA-256 and actual pages",
     "release": {
       "tag": "xj05-originals-20261207-v1",
       "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1",
@@ -113,7 +114,79 @@
       "archive_run": 47809604663,
       "archive_status": "success",
       "readback_run": 47973266338,
-      "readback_status": "pending at record time"
+      "readback_status": "success"
     }
+  },
+  "v21": {
+    "schema": "xj05-handoff-v2.1",
+    "date": "2026-12-08",
+    "specialist": "XJ-05",
+    "scope": "XJ-05 mainline and SCAN",
+    "repository": "rilakkuromi/xue-ji-corpus",
+    "mainline_research_ref": "76f119b77c8ab2e0d018c0b095c2025e9c0d948c",
+    "scan_handoff_ref": "3132155f245652ec0b03b8d4ea45196c2cf35405",
+    "scan_handoff_path": "research/expansion/xj05-scan-witnesses/HANDOFF.md",
+    "original_release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1",
+    "pdf_archive_run": 47809604663,
+    "pdf_independent_readback": {
+      "run": 47973266338,
+      "job": 147164356695,
+      "status": "success"
+    },
+    "full_recovery": {
+      "run": 47975100052,
+      "job": 147170455179,
+      "workflow_commit": "dc2e3c989fa582cc97d3ff4162ab25a33b4e13f9",
+      "status": "success",
+      "completed_utc": "2026-12-08T02:59:15Z",
+      "checked_refs": {
+        "mainline": "76f119b77c8ab2e0d018c0b095c2025e9c0d948c",
+        "scan": "7bb6a16930c8861aebf59d52b29a86a95e18b4b6"
+      },
+      "pdfs": 3,
+      "pdf_pages": 828,
+      "pdf_bytes": 260787298,
+      "djvu_originals": 4,
+      "djvu_pages": 628,
+      "mapping_rows": 617,
+      "priority_zip_images": 44,
+      "ncl_images": 11,
+      "other_parallel_images": 31,
+      "electronic_volumes": 6,
+      "candidate_ids": 143,
+      "all_specialty_json_jsonl": "parsed",
+      "old_workstation_used": false
+    },
+    "naj_backmatter": {
+      "workflow_commit": "2d40e0d3c9b51495e919f57ef114fe085ce456ef",
+      "run": 47975390498,
+      "status": "queued at record time",
+      "scope": "official item 578183 canvases 133–136 previously viewed; original historical bytes/hash unconfirmed; do not claim historic equivalence"
+    },
+    "original_account_private_storage_required": false,
+    "temporary_actions_artifacts_used_as_final_storage": false,
+    "receiver_account_access": "not_tested",
+    "status": "known_persisted_research_and_originals_recoverable; strict_complete_transfer_not_accepted",
+    "unresolved": [
+      {
+        "id": "old_workspace",
+        "status": "unverified",
+        "responsibility": "archive owner/controller",
+        "detail": "Original Mac and inaccessible expired execution environments cannot be exhaustively inspected here; prior SCAN bounded inventory did not establish absence of unknown isolated results."
+      },
+      {
+        "id": "historical_naj",
+        "status": "unverified_historical_bytes",
+        "detail": "NAJ 0007 four prior-viewed frames, official same-canvas recovery initiated; historic byte hash absent."
+      },
+      {
+        "id": "recipient_access",
+        "status": "not_tested",
+        "responsibility": "controller",
+        "detail": "Actual independent recipient GitHub account not available in this session; grant read access to controller repository and releases, test with that account."
+      }
+    ],
+    "cache_policy": "Transient previews and deterministic renders may be regenerated; historical original rendered bytes are not asserted identical. Do not discard any recoverable independent research evidence. Unrecovered prior device assets not claimed absent.",
+    "research_backlog": "Not an acceptance gate; no new case research performed."
   }
 }
