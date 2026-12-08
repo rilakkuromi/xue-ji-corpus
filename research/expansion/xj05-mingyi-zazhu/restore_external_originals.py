@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recover permitted public-source PDF originals using the pinned manifest.
+"""Recover verified GitHub Release PDF originals using the pinned manifest.
 No previous workspace, ChatGPT Library, or account-specific path is required.
 Only runs on explicit invocation; downloaded PDFs remain outside Git by default.
 """
@@ -39,7 +39,7 @@ def main():
         if dest.exists():
             raise SystemExit("Existing file differs; move it before recovery: " + str(dest))
         temp = dest.with_suffix(dest.suffix + ".part")
-        req = urllib.request.Request(row["source_url"], headers={"User-Agent": "XJ05ResearchHandoff/1.0 (manual research source recovery)"})
+        req = urllib.request.Request(row["release_url"], headers={"User-Agent": "XJ05ResearchHandoff/1.0 (manual research source recovery)"})
         with urllib.request.urlopen(req, timeout=90) as response, temp.open("wb") as out:
             for chunk in iter(lambda: response.read(1024 * 1024), b""):
                 out.write(chunk)
