@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "specialty_id": "KE-03",
   "title": "中药本草知识库",
   "master_repository": "rilakkuromi/xue-ji-corpus",
@@ -12,7 +12,8 @@
     "migration": "knowledge_engineering/ke03_materia_medica/MIGRATION_V2.json",
     "history": "knowledge_engineering/ke03_materia_medica/HISTORICAL_RESEARCH_RECORDS.json",
     "registration": "knowledge_engineering/ke03_materia_medica/PROJECT_REGISTRATION.json",
-    "transfer_status": "knowledge_engineering/ke03_materia_medica/TRANSFER_STATUS_V2.json"
+    "transfer_status": "knowledge_engineering/ke03_materia_medica/TRANSFER_STATUS_V2.json",
+    "local_asset_audit": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json"
   },
   "prior_handoff_commit": "74e25b09fb88c6db5ae12d27a3fb366d7b641a79",
   "history_commit": "928d29886e22da8de464d8ea5a550a98475e7ee2",
@@ -47,6 +48,16 @@
       "sha256": "afd48c3be5a7a4d04a6b0bb460b70537eb3f8ed14eba266a0a2284372fbede79",
       "bytes": 5590,
       "status": "verified Git blob"
+    },
+    {
+      "id": "KE03-W-CADAL06048808",
+      "location": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-cadal06048808-v1/cadal06048808-original.pdf",
+      "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
+      "bytes": 7192716,
+      "pages": 152,
+      "status": "verified permanent master Release",
+      "manifest": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-cadal06048808-v1/CADAL_PRESERVATION_REPORT.json",
+      "run_id": 47968782214
     }
   ],
   "transfer_workflow": {
@@ -58,9 +69,9 @@
   },
   "handoff_acceptance": {
     "standard": "No recipient dependence on old conversations, original device, original personal account or expiring run artifacts. All prior formed work preserved in master or stable indexed accessible storage. Research backlog not a delivery condition.",
-    "state": "All known remote research and nine prior temporary artifacts unique contents are durable. Three of four prior PDF originals controlled; remaining CADAL PDF exact public file verified/indexed, no independent republication permission. Old-device-only unknowns not certified. Coordinator integrates registration without separate prompts.",
+    "state": "All known remote research and previously acquired assets preserved: 4/4 original PDFs in permanent master Releases, 9/9 historic temporary artifacts unique content durable, 10/10 current-runtime ZIPs hash/CRC verified. Old-device-only scope unverified because no old Mac access; project-level registry integration required.",
     "project_entrypoint": "PROJECT_HANDOFF.md (coordinator-managed; not found in main at time of check; do not overwrite or create shared main files independently)",
-    "coordinator_action": "Add this single registration file to PROJECT_HANDOFF.md / central registry at fixed final SHA. Resolve residual custody/old-device audit centrally, do not assign to recipient research Agent."
+    "coordinator_action": "Register this entry at final fixed SHA in PROJECT_HANDOFF.md/central registry; coordinate actual old-device access audit centrally; no separate prompt or recipient rediscovery."
   },
   "policy": {
     "research_only": true,
@@ -70,11 +81,10 @@
     "no_main_write": true,
     "no_new_research_this_round": true
   },
-  "external_exact_source": {
-    "location": "https://archive.org/download/06048808.cn/06048808.cn.pdf",
-    "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
-    "bytes": 7192716,
-    "pages": 152,
-    "status": "verified exact public source, no independently controlled copy; see transfer status"
+  "cadal_preservation_workflow": {
+    "branch": "research/ke03-cadal-preservation-v22",
+    "commit": "e312c9eddbaad5c4714ef1efb31cfb5a89df038c",
+    "run": 47968782214,
+    "conclusion": "success"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "date": "2026-12-07",
   "project": "KE-03 中药本草知识库",
   "master_repo": "rilakkuromi/xue-ji-corpus",
@@ -81,6 +81,57 @@
       "unique_artifacts": 9,
       "raw_reports_zip": "archive/ke03-original-factual-reports.zip",
       "local_image_hash_matches": 22
+    },
+    "cadal_preservation": {
+      "id": "KE03-W-CADAL06048808",
+      "title": "本草綱目卷三十四 四库全书影印",
+      "pages": 152,
+      "bytes": 7192716,
+      "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
+      "source": "https://archive.org/download/06048808.cn/06048808.cn.pdf",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-cadal06048808-v1",
+      "asset": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-cadal06048808-v1/cadal06048808-original.pdf",
+      "asset_id": 848319216,
+      "report": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-cadal06048808-v1/CADAL_PRESERVATION_REPORT.json",
+      "report_sha256": "d28c2b4b991cce363621ed8ad2c5ad424806c381f74e1994704841810796ba23",
+      "source_note": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-cadal06048808-v1/SOURCE.txt",
+      "source_note_sha256": "0d908c0fcacb1e5378468777041a7dc4e4ebd37d2ac096f5c1c7354a227bef2b",
+      "workflow_commit": "e312c9eddbaad5c4714ef1efb31cfb5a89df038c",
+      "workflow_branch": "research/ke03-cadal-preservation-v22",
+      "run_id": 47968782214,
+      "job_id": 147149232689,
+      "conclusion": "success",
+      "release_readback_byte_equal": true,
+      "first_attempt": {
+        "run_id": 47968579700,
+        "conclusion": "failure",
+        "reason": "151/152 low-resolution page correspondence checks passed, p51 correlation .79314 below .80; release not published"
+      },
+      "correspondence": {
+        "pages_checked": 152,
+        "first_pass": 151,
+        "refined_page": 51,
+        "refined_correlation": 0.97713,
+        "refined_mean_absolute_difference": 0.0178,
+        "unresolved_pages": 0,
+        "commons_comparator_sha1": "0e57fe73d76a235d4c2f6d8e632f08281bfd8bff",
+        "commons_comparator_sha256": "5f8fd99b591a8411731417bb01882a63af9f596d12b8137b13afbff68fdabb63",
+        "commons_rights_record": "https://commons.wikimedia.org/w/index.php?title=File:CADAL06048808_本草綱目·卷三十四.djvu&oldid=1104159361",
+        "method": "algorithmic same-scan page correspondence, not byte equivalence between formats and not textual proofreading"
+      },
+      "rights": "Public-domain mechanical scan comparator of same specific catalogue number with all pages corresponding; original PDF from public Internet Archive, retained unchanged. CADAL website research-use rules are not blanket republication permission; no express separate CADAL PDF permission asserted. User directed preservation. Master repository is public; not a confidential transmission.",
+      "rights_url": "https://cadal.edu.cn/index/copyrightStatement"
+    },
+    "local_asset_audit": {
+      "path": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json",
+      "commit": "4c48eded0905b79ef0871fcdff9bc4f6c599dc5e",
+      "files_scanned": 10,
+      "bytes": 72554633,
+      "sha256_matches": 10,
+      "zip_crc_pass": 10,
+      "additional_unique_identified": 0,
+      "old_device_status": "blocked: old Mac and historical worktrees not mounted, desktop Work handoff not accepted",
+      "scope": "current visible Linux execution environment and accessible historical records only; not a full original-device audit"
     }
   },
   "tasks": [
@@ -143,10 +194,8 @@
     {
       "id": "ASSET-CADAL",
       "status": "已在主控仓库持久化索引（资产另存）",
-      "priority": 0,
-      "task": "Transfer owner/coordinator resolves authorized independent custody if required, not recipient research rediscovery.",
-      "result": "Exact public PDF verified in archival job: 7192716 bytes, 152 pages, SHA256 df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc. Direct URL no original account or search required. No independently controlled copy because item-level PDF republication permission not established.",
-      "evidence": "https://archive.org/download/06048808.cn/06048808.cn.pdf"
+      "result": "Original 152-page PDF (7192716 bytes) persisted unchanged in master Release; SHA256 matches prior file; release redownload/cmp success; all 152 page correspondence checks pass after p51 refinement.",
+      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-cadal06048808-v1/cadal06048808-original.pdf"
     },
     {
       "id": "ASSET-NDL",
@@ -175,7 +224,8 @@
       "id": "LOCAL-AUDIT",
       "status": "阻塞",
       "priority": 0,
-      "task": "Project-level old-device asset audit only: local Mac/old Work/Codex inaccessible; current mount initially empty, Git DNS failed; library/history search yielded no additional confirmed unique KE03 files. This is an unresolved transfer limitation, not a new research Agent task."
+      "task": "Source-side original Mac and historical local worktrees still inaccessible. Current visible 10 ZIP files all hash-match and CRC pass; 0 new unique assets in checked scope. See LOCAL_ASSET_AUDIT_V22.json. Original-device access required to complete exhaustive audit, not recipient research.",
+      "evidence": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json"
     },
     {
       "id": "MASTER-PR",
@@ -197,16 +247,20 @@
   },
   "legacy_files": "status.json, unified/index.json and other pinned blobs remain historical. Use this state for latest handoff; do not overwrite pinned legacy files.",
   "handoff_completeness": {
-    "method": "Strict acceptance is not an average or research completion percentage. Known remote research and all nine identified temporary artifacts unique content durable; previously obtained four PDFs 3 controlled copies + 1 exact public external copy verified and indexed. Unresolved old-device-only unknowns and CADAL independent custody prevent unconditional 100% certification.",
+    "method": "Strict known asset preservation vs. inaccessible old-device scope, not research completion. All four previously acquired PDF originals now in master permanent Releases. All known nine historical temporary artifacts unique contents durable. Current runtime 10 ZIPs audited; old device unavailable.",
     "known_remote_files_verified": 33,
     "known_remote_files_total": 33,
     "temporary_artifacts_unique_content_preserved": 9,
     "temporary_artifacts_retrieved": 9,
-    "prior_pdf_controlled": 3,
+    "prior_pdf_controlled": 4,
     "prior_pdf_total": 4,
-    "prior_pdf_external_verified": 1,
-    "full_custody": "not unconditionally certified",
-    "details": "TRANSFER_STATUS_V2.json"
+    "prior_pdf_external_verified": 0,
+    "full_custody": "known assets preserved; original-device audit not certified",
+    "details": "TRANSFER_STATUS_V2.json",
+    "prior_pdf_controlled_bytes": 163953596,
+    "prior_pdf_controlled_pages": 1238,
+    "local_visible_files_verified": 10,
+    "local_visible_files_total": 10
   },
   "handoff_refs": {
     "assets": "ASSET_REGISTER_V2.json",
@@ -214,6 +268,7 @@
     "handoff": "HANDOFF.md",
     "registration": "PROJECT_REGISTRATION.json",
     "transfer": "TRANSFER_STATUS_V2.json",
-    "history": "HISTORICAL_RESEARCH_RECORDS.json"
+    "history": "HISTORICAL_RESEARCH_RECORDS.json",
+    "local_audit": "LOCAL_ASSET_AUDIT_V22.json"
   }
 }

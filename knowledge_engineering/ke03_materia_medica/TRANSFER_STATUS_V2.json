@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "date": "2026-12-07",
   "specialty": "KE-03",
   "purpose": "device/account/chat-independent preservation only; no research expansion",
@@ -142,43 +142,76 @@
     ],
     "evidence_scope": "14 derived screening JPEGs and unique raw witness/acquisition/index reports preserved in new evidence ZIP; original 22 JPEGs deduplicated against permanent archive; raw 5 small metadata ZIPs retained in Git."
   },
-  "external_exact_source": {
-    "id": "KE03-W-CADAL06048808",
-    "title": "本草綱目卷三十四 四库全书影印",
-    "url": "https://archive.org/download/06048808.cn/06048808.cn.pdf",
-    "resolved_url": "https://dn790007.ca.archive.org/0/items/06048808.cn/06048808.cn.pdf",
-    "bytes": 7192716,
-    "pages": 152,
-    "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
-    "verification": "same run retrieved exact original PDF and validated SHA256, size and 152 pages",
-    "storage": "stable public source already accessible and fixed by exact URL, not a new copy in master; no search or original account needed",
-    "rights_status": "IA item metadata no licenseurl; CADAL official copyright terms research access but not blanket republication. No public duplicate of this exact PDF.",
-    "rights_url": "https://cadal.edu.cn/index/copyrightStatement",
-    "alternative_same_catalogue_different_format": {
-      "url": "https://commons.wikimedia.org/wiki/File:CADAL06048808_本草綱目·卷三十四.djvu",
-      "rights": "PD-scan/PDM",
-      "pages": 152,
-      "bytes": 6914796,
-      "sha1": "0e57fe73d76a235d4c2f6d8e632f08281bfd8bff",
-      "note": "alternate public witness format not asserted identical bytes to PDF; only metadata verified"
-    }
-  },
   "remaining_transfer_blockers": [
     {
-      "item": "CADAL exact PDF independent controlled copy",
-      "status": "exact public source byte verified and registered; public republication clearance absent; durable independent copy not obtained",
-      "recipient_access": "direct URL with SHA256; no discovery required; coordinator may establish authorized controlled backup before full custody acceptance"
-    },
-    {
       "item": "Original Mac/old execution environment unknown-only local files or unpushed commits",
-      "status": "not verifiable from current environment; actual /mnt/data initially empty, Git DNS failure; project/library search and historical conversation search did not identify any additional KE03-specific unique saved files; cannot certify absence",
-      "owner": "project-level old-device asset audit, not new research Agent"
+      "status": "blocked: old Mac and historical worktrees not mounted, desktop Work handoff not accepted",
+      "owner": "project-level old-device asset audit, not new research Agent",
+      "evidence": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json",
+      "verified_scope": "10/10 currently accessible ZIPs matched and CRC passed; 0 identified new files"
     },
     {
       "item": "Project-level root PROJECT_HANDOFF.md",
       "status": "not found in observed main; coordinator must register single PROJECT_REGISTRATION.json and fixed final SHA; no direct main modifications by KE03"
     }
   ],
-  "handoff_ready": "Known remote research and all nine retrieved temporary artifact unique contents preserved or verified duplicate; previously acquired CADAL exact bytes remain externally accessible verified, not independently archived; unknown local absence cannot be certified. Full custody not yet 100%. Research unfinished tasks do not count as transfer blockers.",
-  "research_policy": "No new research, no clinical use, no main changes."
+  "handoff_ready": "All known remote research, prior temporary artifact unique content, and all four previously acquired PDF originals durably preserved in master. No known PDF custody gap remains. Current-runtime audit closed; actual old-device-only scope remains inaccessible, and central registration remains coordinator-managed. No new research required for transfer.",
+  "research_policy": "No new research, no clinical use, no main changes.",
+  "cadal_permanent_archive": {
+    "id": "KE03-W-CADAL06048808",
+    "title": "本草綱目卷三十四 四库全书影印",
+    "pages": 152,
+    "bytes": 7192716,
+    "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
+    "source": "https://archive.org/download/06048808.cn/06048808.cn.pdf",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-cadal06048808-v1",
+    "asset": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-cadal06048808-v1/cadal06048808-original.pdf",
+    "asset_id": 848319216,
+    "report": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-cadal06048808-v1/CADAL_PRESERVATION_REPORT.json",
+    "report_sha256": "d28c2b4b991cce363621ed8ad2c5ad424806c381f74e1994704841810796ba23",
+    "source_note": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-cadal06048808-v1/SOURCE.txt",
+    "source_note_sha256": "0d908c0fcacb1e5378468777041a7dc4e4ebd37d2ac096f5c1c7354a227bef2b",
+    "workflow_commit": "e312c9eddbaad5c4714ef1efb31cfb5a89df038c",
+    "workflow_branch": "research/ke03-cadal-preservation-v22",
+    "run_id": 47968782214,
+    "job_id": 147149232689,
+    "conclusion": "success",
+    "release_readback_byte_equal": true,
+    "first_attempt": {
+      "run_id": 47968579700,
+      "conclusion": "failure",
+      "reason": "151/152 low-resolution page correspondence checks passed, p51 correlation .79314 below .80; release not published"
+    },
+    "correspondence": {
+      "pages_checked": 152,
+      "first_pass": 151,
+      "refined_page": 51,
+      "refined_correlation": 0.97713,
+      "refined_mean_absolute_difference": 0.0178,
+      "unresolved_pages": 0,
+      "commons_comparator_sha1": "0e57fe73d76a235d4c2f6d8e632f08281bfd8bff",
+      "commons_comparator_sha256": "5f8fd99b591a8411731417bb01882a63af9f596d12b8137b13afbff68fdabb63",
+      "commons_rights_record": "https://commons.wikimedia.org/w/index.php?title=File:CADAL06048808_本草綱目·卷三十四.djvu&oldid=1104159361",
+      "method": "algorithmic same-scan page correspondence, not byte equivalence between formats and not textual proofreading"
+    },
+    "rights": "Public-domain mechanical scan comparator of same specific catalogue number with all pages corresponding; original PDF from public Internet Archive, retained unchanged. CADAL website research-use rules are not blanket republication permission; no express separate CADAL PDF permission asserted. User directed preservation. Master repository is public; not a confidential transmission.",
+    "rights_url": "https://cadal.edu.cn/index/copyrightStatement"
+  },
+  "local_asset_audit": {
+    "path": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json",
+    "commit": "4c48eded0905b79ef0871fcdff9bc4f6c599dc5e",
+    "files_scanned": 10,
+    "bytes": 72554633,
+    "sha256_matches": 10,
+    "zip_crc_pass": 10,
+    "additional_unique_identified": 0,
+    "old_device_status": "blocked: old Mac and historical worktrees not mounted, desktop Work handoff not accepted",
+    "scope": "current visible Linux execution environment and accessible historical records only; not a full original-device audit"
+  },
+  "known_previous_pdfs": {
+    "permanently_archived": 4,
+    "total": 4,
+    "bytes": 163953596,
+    "pages": 1238
+  }
 }
