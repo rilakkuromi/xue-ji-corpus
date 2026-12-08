@@ -1,0 +1,124 @@
+{
+  "version": "2.2",
+  "date": "2026-12-08",
+  "scope": "KE-03 source-side audit; actual visible runtime only; do not equate with old Mac",
+  "prior_handoff_sha": "b7084b5cde9edb2f54de896376c981100945874a",
+  "actual_runtime": {
+    "platform": "Linux container",
+    "pwd": "/",
+    "mount": "overlay (not Mac device mount)",
+    "checked_roots": {
+      "/mnt/data": "exists, 10 ZIP files",
+      "/Users": "absent",
+      "/Volumes": "absent",
+      "/home/oai/Downloads": "absent",
+      "/workspace": "absent",
+      "/workspaces": "absent"
+    },
+    "worktree_search": {
+      "roots": [
+        "/home/oai",
+        "/mnt/data",
+        "/workspace",
+        "/workspaces"
+      ],
+      "maxdepth": 4,
+      "results": [],
+      "interpretation": "no .git directory found within searched accessible roots; no access to historical Mac worktrees, cannot run git status/log/stash on them"
+    },
+    "git_remote_test": "git ls-remote https://github.com/rilakkuromi/xue-ji-corpus.git HEAD failed: Could not resolve host: github.com",
+    "verification_method": "Actual os directory listing, findmnt, find .git, Python SHA256/file size/ZipFile.testzip for all ten actual local ZIPs",
+    "files": [
+      {
+        "name": "ke03-acquisition-report-metadata-only.zip",
+        "bytes": 909,
+        "sha256": "9b2cf8cf860bcb466a58ed44337c3da1ac2b0ba368e109678f89aaa986e4e798",
+        "zip_crc_test": "pass",
+        "disposition": "matches prior verified temporary asset; unique eligible contents already durably saved"
+      },
+      {
+        "name": "ke03-chp-b04-factual-tokens.zip",
+        "bytes": 906,
+        "sha256": "e864e6e436f078ed05d5ee20dff3f5ebffc0deed6d9827ac8c06c4d7e91c252a",
+        "zip_crc_test": "pass",
+        "disposition": "matches prior verified temporary asset; unique eligible contents already durably saved"
+      },
+      {
+        "name": "ke03-chp-definition-context-b06.zip",
+        "bytes": 1245,
+        "sha256": "0f23a9bac60447a8f2ed011cd18c22a8e786343643bf891fcd54e05382c4af5c",
+        "zip_crc_test": "pass",
+        "disposition": "matches prior verified temporary asset; unique eligible contents already durably saved"
+      },
+      {
+        "name": "ke03-chp-scientific-b05.zip",
+        "bytes": 1214,
+        "sha256": "92333be7130234a2ac0f123558b5d7f5bb595fbc357092631b8e78e776d29848",
+        "zip_crc_test": "pass",
+        "disposition": "matches prior verified temporary asset; unique eligible contents already durably saved"
+      },
+      {
+        "name": "ke03-chp-ui-recovery-b03.zip",
+        "bytes": 590,
+        "sha256": "4d84c1c2968d9494b6063d378e32c912dc8ff61568dbf40e1d30954b5bf220b8",
+        "zip_crc_test": "pass",
+        "disposition": "matches prior verified temporary asset; unique eligible contents already durably saved"
+      },
+      {
+        "name": "ke03-kyushu-archive-screening.zip",
+        "bytes": 14240153,
+        "sha256": "b2f8d99583ef292d948697123a64b6f4da1fe217bdd1e4a9e34235129e35ac85",
+        "zip_crc_test": "pass",
+        "disposition": "matches prior verified temporary asset; unique eligible contents already durably saved"
+      },
+      {
+        "name": "ke03-kyushu-original-target-p017-021.zip",
+        "bytes": 10779725,
+        "sha256": "c872bcfbf9c8cbb1e7554be8cc777614aac3bd47086211a74bcf3b407a8ea626",
+        "zip_crc_test": "pass",
+        "disposition": "matches prior verified temporary asset; unique eligible contents already durably saved"
+      },
+      {
+        "name": "ke03-source-witnesses-b04.zip",
+        "bytes": 39523488,
+        "sha256": "ffb91adb4d22c9c76feb4be038ed336c429bb5d44494957a0740b59c45fd7293",
+        "zip_crc_test": "pass",
+        "disposition": "matches prior verified temporary asset; unique eligible contents already durably saved"
+      },
+      {
+        "name": "ke03-witness-recovery-b02.zip",
+        "bytes": 8002936,
+        "sha256": "f8588953a5d36b47924db826a653175f0ad4f2ac74f97c4d25dc9712f443dd7c",
+        "zip_crc_test": "pass",
+        "disposition": "matches prior verified temporary asset; unique eligible contents already durably saved"
+      },
+      {
+        "name": "ke03-transfer-result-report.zip",
+        "bytes": 3467,
+        "sha256": "d799f630d7b673a15526cd7982a87baa80911d0ec0179f35d3100d015a928d6a",
+        "zip_crc_test": "pass",
+        "disposition": "transfer report itself already persisted in permanent Release; no unique research content"
+      }
+    ],
+    "files_scanned": 10,
+    "bytes": 72554633,
+    "hash_match": 10,
+    "unregistered_unique_files_in_checked_runtime": 0
+  },
+  "historical_search": {
+    "scope": "KE03 original/continuation dialogues, project files and HO-02 source-side audit results",
+    "result": "No specific additional local-only KE03 file, worktree or unpushed commit located; remote-only method because earlier local Git DNS failure; no actual old Mac HO-02 audit completion evidence found. This does not establish absence.",
+    "other_specialties": "Do not classify XJ-02/XJ-05/KE-02 assets as KE-03."
+  },
+  "old_mac": {
+    "status": "blocked_unavailable",
+    "required": "Actual read-only file access to originating Mac Downloads, relevant historical Work/Codex workspace directories and local repository worktrees. Need scope evidence, git status --porcelain, git branch -vv, git log --branches --not --remotes, git stash list and content hashes of relevant unique assets; verify then persist any discovered files without secrets or unrelated user data.",
+    "handoff": "Desktop Work handoff offered but not accepted in this turn. No old device access granted. A source-side audit must be completed in a connected local session, not delegated to recipient. No duplicate asset upload or false completion claim."
+  },
+  "policy": {
+    "no_new_research": true,
+    "no_main_changes": true,
+    "no_personal_or_unrelated_files_uploaded": true
+  },
+  "result": "All 10 files actually visible at initial scan matched known archive/report hashes; 0 additional identified unique files in scanned scope. Old-device-only items remain unknown."
+}
