@@ -141,8 +141,25 @@
     "naj_backmatter_recovery": {
       "workflow_commit": "2d40e0d3c9b51495e919f57ef114fe085ce456ef",
       "run": 47975390498,
-      "status": "queued at record time",
-      "note": "Recover official canvases 133–136 from same item 578183, no historical-byte identity claim"
+      "archive_job": 147171397546,
+      "archive_status": "success",
+      "readback_job": 147172099746,
+      "readback_status": "queued at record time",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-naj-backmatter-20261208-v1",
+      "scope": "Official item 578183 canvases 133–136, four 3000×1935 JPEGs; previously viewed positions restored, historical byte identity not established; all four decoded",
+      "rights": "https://www.digital.archives.go.jp/secondary-use?lang=en",
+      "bytes": [
+        903645,
+        916773,
+        841456,
+        725224
+      ],
+      "sha256": [
+        "05e4d1280f85429c585ab294174af99e880d02ffd6fea44568b4c9cefc5beb45",
+        "8107cfbf23474d831837d41ef02a0f5f18c3a28e374d1c2316a0988822919951",
+        "5490a76c967f888d1a395908405be7726d777fcfdcf70fb357c86df6267e4c5c",
+        "cdb0303ebee10111c1c5db8659efaac4419e06fdf1a30db603b33e25472bfcdc"
+      ]
     }
   }
 }
