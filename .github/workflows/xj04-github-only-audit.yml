@@ -4,7 +4,9 @@ on:
     branches: [research/xj04-transfer-release-20261208]
     paths: ['.github/workflows/xj04-github-only-audit.yml']
 permissions:
-  contents: read
+  # Draft Releases require an authorized write-capable repository identity.
+  # No release creation/edit or repository writes occur in this audit.
+  contents: write
 jobs:
   restore:
     runs-on: ubuntu-latest
