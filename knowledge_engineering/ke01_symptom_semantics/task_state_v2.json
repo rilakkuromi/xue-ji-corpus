@@ -309,6 +309,15 @@
     "owner": "project total control",
     "recipient_identity_test": "pending",
     "project_entry": "main PROJECT_HANDOFF.md not found at audit",
-    "next": "Complete lawful durable storage/access for shared originals; verify recipient identity read access and central registry; don't expand research."
+    "next": "Complete lawful durable storage/access for shared originals; verify recipient identity read access and central registry; don't expand research.",
+    "followup": {
+      "path": "knowledge_engineering/ke01_symptom_semantics/V21_FOLLOWUP_20261208.json",
+      "ref": "2b02d9845e1236e9ab63962928b4c5af833208ec",
+      "shared_xj04": "four originals restored and hashed on authorized write-token runner; draft recipient access pending; separate visual ZIP absent",
+      "xj02": "owner-scoped archive confirmed; migrate lawful bytes under project control",
+      "other_commit_candidates": "all four remote commit queries returned 422; none intersect known KE01 payload",
+      "publication_boundary": "three documents normalized; equivalent regex scan no findings in changed paths; full CI pending",
+      "global_ci_run": 47977893055
+    }
   }
 }
