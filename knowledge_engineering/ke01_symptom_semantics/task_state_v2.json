@@ -238,17 +238,17 @@
     {
       "id": "KE01-T14",
       "name": "本地 Git DNS 和独立新环境恢复",
-      "status": "阻塞",
+      "status": "已保存至主控仓库研究分支，待审核",
       "priority": "P0",
-      "evidence": "2026-12-07 git ls-remote control repo failed Could not resolve host: github.com; current /mnt/data empty; connector and pinned Actions work",
+      "evidence": "Prior actual bytes 146/146 and clean CI 47811062300 success; V2.1 reconciled fixed lists; recipient-specific access separate, local DNS not retested.",
       "acceptance": "network-capable checkout, run official Python validators and hash all assets, document result"
     },
     {
       "id": "KE01-T15",
       "name": "历史未提交、未推送、仅对话与本地临时资产审计",
-      "status": "无法核实",
+      "status": "已保存至主控仓库研究分支，待审核",
       "priority": "P0",
-      "evidence": "prior transcript summaries recovered; complete transcripts and workstation/old execution environments not accessible; no concrete missing KE01 file found",
+      "evidence": "Bounded local audit 2026-12-08 completed, no unique KE-01 unarchived assets identified; 19 stale pointers and inaccessible legacy environments are not certified absent; see V21 audit and LEGACY_LOCAL_AUDIT_20261208.md.",
       "acceptance": "inspect local clones/old session artifacts, recover only unique permissible content, no false negative declaration"
     },
     {
@@ -289,6 +289,26 @@
       "old local workspace and unpushed/uncommitted inaccessible",
       "shared source images and independent fresh checkout not fully validated"
     ],
-    "score_policy": "Equal weight 10 items; target current round 7/10 only after readback; incomplete categories not equivalent to lost files; research progress excluded."
+    "score_policy": "Superseded by transfer_acceptance_v21; no numerical whole-transfer score. Historical research state preserved."
+  },
+  "transfer_acceptance_v21": {
+    "date": "2026-12-08",
+    "status": "not_fully_accepted",
+    "audit_path": "knowledge_engineering/ke01_symptom_semantics/V21_INDEPENDENT_TAKEOVER_AUDIT_20261208.json",
+    "audit_ref": "7f9ad23c7b57c166b560882120979863faead2a4",
+    "known_146_recovery": "prior successful actual recovery and clean CI; reconciled manifests in V2.1",
+    "workstation_audit": "bounded audit complete; no unique KE-01 unarchived assets; 19 stale pointers and inaccessible environments remain",
+    "shared_downloads": {
+      "unique": 12,
+      "git_originals_with_prior_readback": 4,
+      "published_release_metadata_match": 1,
+      "draft_release_metadata_match": 4,
+      "durable_copy_unconfirmed": 3
+    },
+    "global_ci": "47811062114 failed Publication metadata boundary; project control investigates separately",
+    "owner": "project total control",
+    "recipient_identity_test": "pending",
+    "project_entry": "main PROJECT_HANDOFF.md not found at audit",
+    "next": "Complete lawful durable storage/access for shared originals; verify recipient identity read access and central registry; don't expand research."
   }
 }
