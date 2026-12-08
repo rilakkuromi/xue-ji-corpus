@@ -1,3 +1,9 @@
+# V2.1 最新证据归档补充
+
+日本国立公文书馆302-0001后册（578183）第133–136帧已从同一官方画布恢复，4张3000×1935 JPEG均解码成功并发布 [Release](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-naj-backmatter-20261208-v1)；独立远端重新下载ZIP与逐图哈希复验仍未返回。[实际作业](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975390498)。旧图无可比历史SHA256，不能宣称历史图像逐字节一致。SCAN最新固定交接 a07ee62ca2646705d006c573107bea58fcd42934。正式验收状态以 [V21_ACCEPTANCE.json](V21_ACCEPTANCE.json) 为准。
+
+---
+
 # XJ-05 V2.1 独立接管验收（2026-12-08）
 
 [START_HERE.md](START_HERE.md) · [V21_ACCEPTANCE.json](V21_ACCEPTANCE.json) · [原件 Release](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1) · [独立恢复实测日志](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975100052)。三份PDF/828页/260787298字节、四件DjVu/628物理页、617映射、44张ZIP图及11+31张平行见证证据图、六卷固定电子底本、143候选和状态ID及全部专项JSON/JSONL解析均通过独立恢复作业。SCAN最新固定交接 3132155f245652ec0b03b8d4ea45196c2cf35405。原账号Library、Space、短期Actions Artifacts均不是已知资产的必要来源。接收者只需要实际GitHub访问权限；接收者账号尚未实际授权测试。
