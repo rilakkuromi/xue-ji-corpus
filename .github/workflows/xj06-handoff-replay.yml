@@ -1,0 +1,52 @@
+name: XJ06 independent handoff replay
+on:
+  push:
+    branches: ['research/xj06-handoff-reproduction-v1']
+    paths: ['.github/workflows/xj06-handoff-replay.yml']
+permissions:
+  contents: write
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Recover pinned text sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/xj06-replay
+          curl --fail --location --retry 3 'https://raw.githubusercontent.com/kanripo/KR3e0068/f406683d1915251cfb986595f8860c96d7b1e772/KR3e0068_009.txt' -o /tmp/xj06-replay/YM009.txt
+          curl --fail --location --retry 3 'https://raw.githubusercontent.com/kanripo/KR3e0068/f406683d1915251cfb986595f8860c96d7b1e772/KR3e0068_029.txt' -o /tmp/xj06-replay/YM029.txt
+          test "$(git hash-object /tmp/xj06-replay/YM009.txt)" = '210b7ef51e74bf9601ef63bc336ab6244931859b'
+          test "$(git hash-object /tmp/xj06-replay/YM029.txt)" = 'f13c10993b2a072b5681787110dfc4a05706f0f5'
+          test "$(git hash-object work/source-snapshots/wikisource-skqs/v09.json)" = '330627315b3d0d5cfe959a5a772774344285053c'
+          sha256sum work/source-snapshots/wikisource-skqs/v09.json /tmp/xj06-replay/YM009.txt /tmp/xj06-replay/YM029.txt
+      - name: Execute original Python validator and Node replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          python --version
+          node --version
+          python research/expansion/xj06-ophthalmology-diagnostics/validate.py
+          node research/expansion/xj06-ophthalmology-diagnostics/align_batch03.js "$GITHUB_WORKSPACE" /tmp/xj06-replay/YM009.txt /tmp/xj06-replay/YM029.txt > /tmp/xj06-replay/replay.jsonl
+          python research/expansion/xj06-ophthalmology-diagnostics/verify_replay.py --root "$GITHUB_WORKSPACE" --replay /tmp/xj06-replay/replay.jsonl --ym9 /tmp/xj06-replay/YM009.txt --ym29 /tmp/xj06-replay/YM029.txt --receipt research/expansion/xj06-ophthalmology-diagnostics/replay_receipt.json
+          cat research/expansion/xj06-ophthalmology-diagnostics/replay_receipt.json
+      - name: Preserve verified receipt on isolated branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = 'research/xj06-handoff-reproduction-v1'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/expansion/xj06-ophthalmology-diagnostics/replay_receipt.json
+          git commit -m 'XJ06 persist actual Python and Node replay verification'
+          git push origin HEAD:refs/heads/research/xj06-handoff-reproduction-v1
