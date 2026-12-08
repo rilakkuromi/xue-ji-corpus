@@ -131,25 +131,25 @@
       "id": "XJ04-T13",
       "name": "遗留CI、网络及本地验证",
       "status": "in_progress",
-      "progress": "研究基线CI 47333475499成功；独立交接审计47733376133成功，73文件逐一SHA256、50 JSON/JSONL、原三批Python重新执行3/3通过。旧孤立下载任务47733376135仍失败；本地Git DNS仍失败。",
+      "progress": "Publication metadata findings corrected; actual validate-corpus run 47812672440 success at 2bd4a539; new transfer manifest and script committed; independent transfer run 47970191771 queued at last check. Historical download failure retained.",
       "evidence": "qa01/PYTHON_VALIDATION.md; qa01/python_validation_log.txt; qa01/scan_byte_validation.json; handoff/remote_inventory_20261207.json",
-      "next": "确认最新交接分支CI，保留历史失败记录；本地Git可用时重跑原全库校验和独立Node排名复现，未实际执行的不得计通过。"
+      "next": "Read latest CI on final transfer commit; no new research or Node replay required for handoff unless total controller requests."
     },
     {
       "id": "XJ04-T14",
       "name": "跨账户受控资产可用性",
       "status": "blocked",
-      "progress": "4个配套包均在个人Library可实际回读；新Agent账户访问未测试",
-      "evidence": "handoff/asset_register_20261207.json",
-      "next": "由总控/资产管理员向经授权接收方转移完全相同字节到共享受控存储，复算SHA-256；不公开原图。"
+      "progress": "All five exact assets (237028989 bytes) actually uploaded to dedicated controlled Space in 26 parts, all destination SHA256 and sizes match, all page links read back; local reassembly 5/5 PASS. Recipient grant and independent raw download not tested; no recipient identity supplied.",
+      "evidence": "handoff/asset_register_20261207.json; handoff/CONTROLLED_ASSET_TRANSFER_20261208.json; handoff/restore_controlled_assets.py",
+      "next": "Grant authorized recipient access at Space level, verify actual retrieval and reassembly using handoff/restore_controlled_assets.py and verify_transfer.py. No private Library dependency intended."
     },
     {
       "id": "XJ04-T15",
       "name": "旧研究记录/本机未提交材料全量排查",
       "status": "unverifiable",
-      "progress": "已恢复当前可见环境中的全部100张CADAL证据图、2张NCL、6份辅助图；旧研究记录未逐字恢复，用户Mac及其他Agent私人空间不可访问",
+      "progress": "Current accessible specialty environment actual scan: 31 historical files, 31 matched archived bytes; no unmatched files and no visible .git working tree. Original device and other inaccessible environments remain unverified.",
       "evidence": "handoff/asset_register_20261207.json",
-      "next": "向原环境资产管理员核实未提交文件、未push分支及遗漏附件；不把无法核实记为零。"
+      "next": "Original-device owner or existing Work executor inspects actual repository branches/status and relevant Downloads/Work directories; persist any unmatched materials, not a recipient task."
     }
   ],
   "next_agent_checkpoint": {
@@ -168,10 +168,11 @@
   },
   "handoff_checks": {
     "known_repo_files": "73/73 audited",
-    "known_required_asset_packages": "4/4 readback",
+    "known_required_asset_packages": "5/5 local SHA256 and member verification; 26/26 controlled destination digest match",
     "review_page_files": "100/100 receipt hash match",
     "task_entries": "15/15 status documented",
-    "cross_account_asset_access": "not tested",
-    "inaccessible_local_or_transcript_inventory": "unverifiable"
+    "cross_account_asset_access": "Space uploaded and indexed; recipient grant and independent download pending",
+    "inaccessible_local_or_transcript_inventory": "31/31 current visible files matched; original device unavailable",
+    "local_reassembly": "5/5 exact SHA256 match"
   }
 }
