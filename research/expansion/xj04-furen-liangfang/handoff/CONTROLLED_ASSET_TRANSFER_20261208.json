@@ -1,0 +1,243 @@
+{
+  "schema": "xj04-controlled-asset-transfer-v1",
+  "date": "2026-12-08",
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "space_name": "薛己研发资产库（受控交接）",
+  "space_url": "https://chatgpt.com/space/page_6b176a8089788191956c792f7f91436b",
+  "asset_page_url": "https://chatgpt.com/space/page_eede8136058c819181dbc2ea3cae3f3e",
+  "asset_page_id": "page_eede8136058c819181dbc2ea3cae3f3e",
+  "storage": "dedicated Drive-backed shared Space; not personal Library paths",
+  "permissions": "restricted research team; owner grants recipient access to whole Space; never publish unapproved images. No recipient identity/grant observed as of this receipt.",
+  "part_count": 26,
+  "asset_count": 5,
+  "total_bytes": 237028989,
+  "assets": [
+    {
+      "name": "xj04-cadal-originals.zip",
+      "bytes": 16162447,
+      "sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60",
+      "parts": [
+        {
+          "name": "cadal.part-000.bin",
+          "reference": "library-file:fde1_bGliZmlsZV85c1Bqd0szeGRNTFQzYVdHQ0Z2Q1R3_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "884acca10650866a6f8fe687953441f6ff6a79a51585d90d3bfa66f5ca82b5da",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "cadal.part-001.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9jQ1ROMWhXcTY0X0FrX2RHNEc2aWF3_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 5676687,
+          "sha256": "a0393a5cc41e5fd812b413047bcf8d32b655a4ff5c0e1109836bbe974210c812",
+          "destination_hash_verified": true
+        }
+      ]
+    },
+    {
+      "name": "NCL-06248-0001.pdf",
+      "bytes": 172033050,
+      "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+      "parts": [
+        {
+          "name": "ncl.part-000.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9qdGI5UkFqSk90b1lLTVNQOVIyZU13_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "a337ebd354bb13a6b895809a28d95a1b3b13cbae529d145257fcc93504b57f99",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-001.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9mS0Q1OWFocmVyaGFZSHAxaDR3bDB3_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "c15a400722cd0dce7790ed6e897de9b53f47a01056ba01ceb41fcfd55e1b92ea",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-002.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9KNlE3WjZmRTZVM1RJdENHQkdUTjVB_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "539fc4bd0e492d95deb1f476f266f5edd7e990a79471a26d721edae25a7671db",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-003.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9FU3dpT0Z1ZFV6Tm13RmhzMmVBWkt3_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "2f96a1a5687c08cc9310106982846724a792a32f7d16929777b770431d078af3",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-004.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9pM0RLbm8yYVVzR0tvbUNGV3VQeFJR_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "2407dee954eb1d03ebc260d9700d01635f634e5c7313c3a0e6c09f57f3077852",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-005.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9Nc0JwVjVmb3ZLdVUtVzZaamxMSmJ3_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "c05921e786f16e5ad5a661812c692a1dcd1f53318c3557a23af4f6a5e0fafe72",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-006.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9ma0NaMlVmMk9abWpjZ0VpMVdobGJn_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "e5da5c17094929fd0ef5db9b9fe3c35e18bd63bd034a503bf4d33f812baeaa9d",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-007.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9UaHowR2dPcUdaMktVTHN4ODVTVzBR_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "1f6c80e08ef7e1f063ea1ff4c5c7fa299ace156412ff061190c6b2e1fe4779ae",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-008.bin",
+          "reference": "library-file:fde1_bGliZmlsZV80aUpmR1ZrdmdEZ0RoeWNtek0ydjd3_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "adba438a88377226338fd554fb0e4a0e83da86688a5e45c9674d73c566736120",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-009.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9Rd3BjVEF2eTBsOWpCaTBFdHNNQkh3_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "2c650e2abecba34be92bd00139066c6a322772e61bbbc5d40fe56613ebb350cd",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-010.bin",
+          "reference": "library-file:fde1_bGliZmlsZV85NkptM0hWNGRFdzhLc0FQbDRKeVp3_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "3efbf07c4d7255f9cc8c8188c52bcd5d1096ba576db33f41cf92a7f5cfc7011a",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-011.bin",
+          "reference": "library-file:fde1_bGliZmlsZV85MjRrQW9pa09mZzdYT1IzUXRhT0pn_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "3325251703cb658e9df9b712e2924e6088e1c1a42d641927c3074592092d506a",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-012.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9GNk1wMXRob1ByenZybjFFY0RRYy1B_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "b302a7f2e74ff9896d694e058e50000d2ea66fc089059bfb7a219642d8925320",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-013.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9ISF91YkR0M3lvX044TEp3eEtKcDJn_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "8f6889f14c8598142d949ce267af658aa9d5eeb6ee44640b38d7262c66960a33",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-014.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9tR0UtN2hNVFJnNXNlT2kxdTVxRkdB_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "48db2dffe97b5b980b06c8d564496be23f02b0e7975d5b5592990e22cb874312",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-015.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9OcnNjZkRiUVNlZEZsWVJ2Yk9yVUZn_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "3944d4023cfaff5eb8d47b6437195ef36c021a9050a6482a996f0a2790f16bb1",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "ncl.part-016.bin",
+          "reference": "library-file:fde1_bGliZmlsZV82SHZQUFNKa2RTdUkwUnY2OWFEdXJn_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 4260890,
+          "sha256": "8cfe1ce22f9ebbee9a24720d2863bdacb8310179ee17d5f8345480caf7b1f888",
+          "destination_hash_verified": true
+        }
+      ]
+    },
+    {
+      "name": "xj04-debian-trixie-decoder.zip",
+      "bytes": 966447,
+      "sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409",
+      "parts": [
+        {
+          "name": "xj04-debian-trixie-decoder.zip",
+          "reference": "library-file:fde1_bGliZmlsZV9INmpIdFMxa0NJaVd6OHVublI0M0Nn_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 966447,
+          "sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409",
+          "destination_hash_verified": true
+        }
+      ]
+    },
+    {
+      "name": "xj04-visual-evidence-20261207.zip",
+      "bytes": 47860790,
+      "sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08",
+      "parts": [
+        {
+          "name": "evidence.part-000.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9VVUppSi16ZldZeG1jeUNvcjlaMmJR_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "e9dd5032800ed6342911f119d0dde88b786ecfcdc629deb3c4333fbfe2565616",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "evidence.part-001.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9qOFJHNERZcE05eUtzMzU3WWtXWVR3_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "06f33c02bf9192db65bedfd18e12357d6f15c90bc611912e56680f029e95580d",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "evidence.part-002.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9scFI2c3YzNHRHOTRGMk16b2p0Vkdn_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "2c433e2a34ce95b01ed8f39d8c3b0e07b145d5f2044c45ae93a8e1f1082db9c1",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "evidence.part-003.bin",
+          "reference": "library-file:fde1_bGliZmlsZV9CM1A3TXIzSUkzSDUxVmRPdzVlWVFB_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 10485760,
+          "sha256": "dea5a903fd338787fb1d637af8cac6ee6ed8c2a63088225fa57594ff96415d48",
+          "destination_hash_verified": true
+        },
+        {
+          "name": "evidence.part-004.bin",
+          "reference": "library-file:fde1_bGliZmlsZV82Ti1DZklNQldycDBqc1BNWVc5OFln_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 5917750,
+          "sha256": "04ce82bf8b0899120860fd4b45abf9a0f61558c6dec32d5aa47037bde408afb9",
+          "destination_hash_verified": true
+        }
+      ]
+    },
+    {
+      "name": "xj04-handoff-remote-inventory.zip",
+      "bytes": 6255,
+      "sha256": "366b4018d7c95bb22a99a574561b4c09d5d3cd7a6c1fccb3f2c7aad10d1c646d",
+      "parts": [
+        {
+          "name": "xj04-handoff-remote-inventory.zip",
+          "reference": "library-file:fde1_bGliZmlsZV9iV3IyQmpFeG43WU96bXhHYW5wUGZB_FileDrive_ab3440e77e4081918918817602eeed83",
+          "bytes": 6255,
+          "sha256": "366b4018d7c95bb22a99a574561b4c09d5d3cd7a6c1fccb3f2c7aad10d1c646d",
+          "destination_hash_verified": true
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "actual_uploaded_parts": 26,
+    "destination_byte_size_sha256_match": 26,
+    "page_links_read_back": 26,
+    "whole_asset_local_sha256_match": 5,
+    "remote_raw_download": "not completed: files.materialize cannot see this Space file reference from current Project; upload receipts contain destination digest, metadata inspected; do not claim a separate whole-file remote download",
+    "recipient_access": "not granted or tested; requires authorized recipient identity and one Space-level grant"
+  },
+  "restore": "Read this manifest and linked asset page; download all exact attachments using authorized account. Match by SHA256 (download filenames can be suffixed); python3 restore_controlled_assets.py --input-dir <download-dir> --output-dir <asset-dir>. Then run verify_transfer.py against assembled files. No historic context or original source re-search required.",
+  "rights": "Separate controlled asset storage for CADAL/NCL and derivatives; no blanket permission for public redistribution. GitHub holds only metadata and recovery scripts."
+}
