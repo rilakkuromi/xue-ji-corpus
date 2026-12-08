@@ -31,7 +31,7 @@
       "id": "T05",
       "title": "SCAN接收与原件获取",
       "status": "正在推进",
-      "next": "SCAN固定7bb6a169...；4件CADAL DjVu已归档；3份PDF受控备份及接手权限未完全确认；P0单页图须逐项比对，非默认已交付"
+      "next": "SCAN固定7bb6a169；四件CADAL DjVu已归档；三份平行见证PDF已上传GitHub Release，独立回读作业47973266338；P0待研究，不是归档前置条件。"
     },
     {
       "id": "T06",
@@ -65,9 +65,9 @@
     },
     {
       "id": "T11",
-      "title": "旧运行环境、未push/未commit及仅对话资产",
+      "title": "旧运行环境、未push/未commit及仅历史交流资产",
       "status": "无法核实",
-      "next": "本地容器/mnt/data无文件，无桌面Downloads；历史对话检索为摘要，须原设备git status、branch -vv、git log --branches --not --remotes、stash list和下载盘点"
+      "next": "本地容器/mnt/data无文件，无桌面Downloads；历史历史交流检索为摘要，须原设备git status、branch -vv、git log --branches --not --remotes、stash list和下载盘点"
     },
     {
       "id": "T12",
@@ -100,11 +100,20 @@
     "entry": "START_HERE.md",
     "frozen_source_manifest": "source/frozen_source_manifest.json",
     "archive_owner_responsibility": [
-      "3 full parallel-witness PDFs not proven in recipient-readable persistent storage; indexed exact public URLs and hashes",
-      "old device/workspace files inaccessible"
+      "原环境历史孤立文件与未推送成果不可从当前容器枚举",
+      "独立远端Release下载核验结果需据真实运行回执登记"
     ],
     "recipient_prerequisite": "GitHub access, not old device or history; pending research tasks are not handover acceptance gates",
     "source_snapshots": "6/6 direct GitHub copies; each matched original Git blob and text",
-    "external_original_recovery": "restore_external_originals.py; not executed against remote PDFs in this environment"
+    "external_original_recovery": "GitHub Release direct downloads; public source fallback, original sizes and hashes recorded",
+    "release": {
+      "tag": "xj05-originals-20261207-v1",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1",
+      "archive_commit": "90e762c6f4546593e0b7d4af050b420a707589c9",
+      "archive_run": 47809604663,
+      "archive_status": "success",
+      "readback_run": 47973266338,
+      "readback_status": "pending at record time"
+    }
   }
 }
