@@ -1,3 +1,9 @@
+# XJ-05-SCAN V2.1 资产交接纠偏（2026-12-08）
+
+三份完整PDF已由 [GitHub Release](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1) 实际持久保存；独立远端重新下载后大小与SHA-256三份全部匹配（[run 47973266338](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47973266338)，2026-12-08 10:48 UTC+8）。当前 [asset_inventory.json](asset_inventory.json)、[task_status.json](task_status.json)、[verification_receipt.json](verification_receipt.json) 取代旧归档状态；原账号私人备份不是恢复依赖。四件CADAL DjVu、固定ZIP及四种见证已提交证据页从Git分支读取。独立全量恢复作业 [47975100052](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975100052) 另记实际运行结论；原接收账号权限未测试。旧设备未穷尽清查、NAJ后册末四帧历史原图未固化；纯渲染缓存可重建但不保证旧派生字节相同。已知未取得宋阳山同刊、乔山堂等为后续研究任务，不是已下载资产。下方为历史记录，旧状态保留仅供溯源。
+
+---
+
 # XJ-05-SCAN｜《明医杂著》六卷书影交接
 
 更新日期为 2026-12-07。主控仓库为 `rilakkuromi/xue-ji-corpus`，独立分支为 `research/xj05-scan-witnesses`。历史上游 `caic99/xue-ji-corpus` 的研究基线为 `0b6208d000c0ef2823456a970f60b14782183dfa`。既有实物与书影证据从 `9e628640caf7fc44de4b3cfed350164c51fd83c6` 接续。本次交接文件所在的固定提交以发布回执为准。
