@@ -1,3 +1,11 @@
+# XJ-05 V2.1 独立接管验收（2026-12-08）
+
+[START_HERE.md](START_HERE.md) · [V21_ACCEPTANCE.json](V21_ACCEPTANCE.json) · [原件 Release](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1) · [独立恢复实测日志](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975100052)。三份PDF/828页/260787298字节、四件DjVu/628物理页、617映射、44张ZIP图及11+31张平行见证证据图、六卷固定电子底本、143候选和状态ID及全部专项JSON/JSONL解析均通过独立恢复作业。SCAN最新固定交接 3132155f245652ec0b03b8d4ea45196c2cf35405。原账号Library、Space、短期Actions Artifacts均不是已知资产的必要来源。接收者只需要实际GitHub访问权限；接收者账号尚未实际授权测试。
+
+严格全量验收未通过：历史工作站/失效环境不能穷尽，NAJ后册133–136历史字节尚未确认（同画布恢复作业47975390498，禁止冒称历史字节一致）。既有研究待办不计入交接缺口。以下为历史逐批记录，旧状态由本节与V21台账覆盖。未修改main、未开展新医案研究。
+
+---
+
 # 2026-12-08 归档补充：已知三份原件已进入 GitHub Release
 
 [统一启动入口](START_HERE.md) · [原始PDF Release](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1) · [原件归档清单](external_originals.json)。归档固定提交 90e762c6f4546593e0b7d4af050b420a707589c9，作业47809604663成功，来源PDF按既有大小和SHA256匹配后上传。独立下载核验固定提交 2489a6ff436f0264e00eea0e98bd56715c8c6e29、作业47973266338，实际状态以后续回执为准。以下历史记录中PDF尚未归档等描述为旧批次，不代表本轮现状。原工作环境的遗留资产仍不可全面清查；不能据此声称已穷尽历史孤立成果。
