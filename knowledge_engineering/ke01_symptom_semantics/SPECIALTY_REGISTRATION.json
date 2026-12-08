@@ -4,10 +4,10 @@
   "name": "古今症状语义映射",
   "repository": "rilakkuromi/xue-ji-corpus",
   "branch": "research/ke01-handoff-v2",
-  "payload_commit": "8be943880a466621aebb56ee1729f7c44b4ffc93",
+  "payload_commit": "bd7c5d90136350181ce49b702a16d99daafbf39d",
   "entry": {
     "path": "knowledge_engineering/ke01_symptom_semantics/HANDOFF.md",
-    "ref": "8be943880a466621aebb56ee1729f7c44b4ffc93"
+    "ref": "bd7c5d90136350181ce49b702a16d99daafbf39d"
   },
   "asset_manifests": [
     "knowledge_engineering/ke01_symptom_semantics/asset_manifest_v2.json",
@@ -33,7 +33,7 @@
     ],
     "observed_date": "2026-12-07"
   },
-  "status": "known_assets_verified_and_clean_restore_passed; bounded_workstation_audit_completed_no_unique_KE01_assets; shared_materials_and_project_entry_receiving_access_pending; research_frozen",
+  "status": "strict_V21_not_fully_accepted; known_146_payload_restore_passed; shared_assets_and_recipient_access_pending",
   "handoff_standard": "repository_only; no original account, chat, workstation or external search for previously acquired assets; unfinished research not a handoff blocker",
   "known_dependency_counts": {
     "direct_assets": 36,
@@ -76,5 +76,19 @@
     "shared_discoveries": "knowledge_engineering/ke01_symptom_semantics/legacy_shared_discoveries_20261208.json",
     "unresolved_shared_unique_downloads": 7,
     "limitations_preserved": true
+  },
+  "transfer_acceptance_v21": {
+    "path": "knowledge_engineering/ke01_symptom_semantics/V21_INDEPENDENT_TAKEOVER_AUDIT_20261208.json",
+    "ref": "7f9ad23c7b57c166b560882120979863faead2a4",
+    "known_payload": "146/146 prior actual recovery; independent clean run success",
+    "shared_status": {
+      "git_originals": 4,
+      "published_release_metadata_match": 1,
+      "draft_release_uploaded_access_unverified": 4,
+      "durable_copy_unconfirmed": 3
+    },
+    "project_entry_and_recipient_access": "pending",
+    "global_ci": "47811062114 publication metadata boundary failure",
+    "research_frozen": true
   }
 }
