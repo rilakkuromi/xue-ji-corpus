@@ -1,12 +1,12 @@
 {
-  "schema": "xj04-transfer-acceptance-v1",
+  "schema": "xj04-transfer-acceptance-v2.1",
   "date": "2026-12-08",
   "scope": "handoff only; research unchanged 107/182",
   "checks": [
     {
       "id": 1,
       "name": "Controlled assets",
-      "status": "bytes_uploaded_and_verified_access_gate_open",
+      "status": "github_only_partial_4_of_5",
       "assets": 5,
       "parts": 26,
       "bytes": 237028989,
@@ -14,9 +14,11 @@
       "page_links_readback": 26,
       "local_reassembly_exact_assets": 5,
       "internal_validation": "4 ZIP CRC PASS; four CADAL members, 108 visual evidence files, decoder three package hashes; NCL 784 pages",
-      "manifest": "handoff/CONTROLLED_ASSET_TRANSFER_20261208.json",
-      "restore_program": "handoff/restore_controlled_assets.py",
-      "remaining": "Recipient grant and independent raw retrieval. Current Project file materialization rejected Space reference; cannot claim actual separate destination raw download. Space sharing checked, no grants observed."
+      "manifest": "handoff/GITHUB_ASSET_RECEIPT_20261208.json",
+      "restore_program": "handoff/recover_github_assets.py",
+      "remaining": "47,860,790-byte historical visual evidence ZIP not yet uploaded to GitHub. Draft Release access with read-only runner failed. Dedicated private repo absent. Space is redundant backup, not final access endpoint.",
+      "github_packages": 4,
+      "github_bytes": 189168199
     },
     {
       "id": 2,
@@ -50,12 +52,14 @@
     "branch": "research/xj04-transfer-release-20261208",
     "commit": "739f37b6385f317b203b44dad99dbff6f71d98e6",
     "run": 47970191771,
-    "status": "queued",
+    "status": "completed success; three exact complete packages, four constituent original scans; NCL original URL 404; shared XJ01 published PDF hash identical",
     "first_attempt_invalid_workflow_run": 47970043657,
     "first_attempt_resolution": "job-level runner.temp moved into GITHUB_ENV",
     "public_release": false,
-    "limits": "Public repository and registered source rights warnings; controlled draft only. Actual uploaded assets not confirmed."
+    "limits": "Public repository and registered source rights warnings; controlled draft only. Actual uploaded assets not confirmed.",
+    "independent_readonly_audit": 47974927885,
+    "authorized_retry": 47975409836
   },
-  "global_acceptance": "NOT_FINAL: controlled bytes are persisted but independent recipient retrieval and inaccessible original device audit remain unresolved",
+  "global_acceptance": "NOT_FINAL: 4/5 actual GitHub assets; missing historical evidence ZIP and draft independent access; inaccessible original device audit remains. No final Space dependency accepted.",
   "no_main_change": true
 }
