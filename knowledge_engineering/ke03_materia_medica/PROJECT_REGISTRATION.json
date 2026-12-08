@@ -13,7 +13,9 @@
     "history": "knowledge_engineering/ke03_materia_medica/HISTORICAL_RESEARCH_RECORDS.json",
     "registration": "knowledge_engineering/ke03_materia_medica/PROJECT_REGISTRATION.json",
     "transfer_status": "knowledge_engineering/ke03_materia_medica/TRANSFER_STATUS_V2.json",
-    "local_asset_audit": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json"
+    "local_asset_audit": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json",
+    "source_side_audit_evidence": "knowledge_engineering/ke03_materia_medica/archive/LOCAL_MAC_AUDIT_EVIDENCE_20261208.json",
+    "source_side_readback_receipt": "knowledge_engineering/ke03_materia_medica/archive/LOCAL_MAC_AUDIT_READBACK_20261208.json"
   },
   "prior_handoff_commit": "74e25b09fb88c6db5ae12d27a3fb366d7b641a79",
   "history_commit": "928d29886e22da8de464d8ea5a550a98475e7ee2",
@@ -69,9 +71,11 @@
   },
   "handoff_acceptance": {
     "standard": "No recipient dependence on old conversations, original device, original personal account or expiring run artifacts. All prior formed work preserved in master or stable indexed accessible storage. Research backlog not a delivery condition.",
-    "state": "All known remote research and previously acquired assets preserved: 4/4 original PDFs in permanent master Releases, 9/9 historic temporary artifacts unique content durable, 10/10 current-runtime ZIPs hash/CRC verified. Old-device-only scope unverified because no old Mac access; project-level registry integration required.",
+    "state": "All known remote research and prior assets preserved; 4/4 PDF originals, 9/9 artifact unique contents and prior 10/10 Linux ZIP checks retained. Actual Mac audit completed in stated scope; 4 Git worktrees and 81 candidate files checked, no new KE03-only asset identified. Coordinator may register final containing commit; no known recipient recovery task.",
     "project_entrypoint": "PROJECT_HANDOFF.md (coordinator-managed; not found in main at time of check; do not overwrite or create shared main files independently)",
-    "coordinator_action": "Register this entry at final fixed SHA in PROJECT_HANDOFF.md/central registry; coordinate actual old-device access audit centrally; no separate prompt or recipient rediscovery."
+    "coordinator_action": "Automatically register this specialty branch, the final containing commit, HANDOFF.md, this JSON and source-side readback receipt in the project-level registry. main PROJECT_HANDOFF.md still returned 404 on 2026-12-08; integration belongs to coordinator. Do not request historical chats, original account, local asset rediscovery, or separate prompts.",
+    "source_side_scope_complete": true,
+    "universal_device_exhaustiveness_claim": false
   },
   "policy": {
     "research_only": true,
@@ -86,5 +90,33 @@
     "commit": "e312c9eddbaad5c4714ef1efb31cfb5a89df038c",
     "run": 47968782214,
     "conclusion": "success"
+  },
+  "source_side_audit": {
+    "audit_id": "KE03-LOCAL-MAC-20261208",
+    "path": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json",
+    "evidence_path": "knowledge_engineering/ke03_materia_medica/archive/LOCAL_MAC_AUDIT_EVIDENCE_20261208.json",
+    "evidence_sha256": "2c2295b239ce3c95fbcf99ce7293024c5ffd3c304362385e969ea6738f1f773c",
+    "evidence_bytes": 73016,
+    "readback_receipt_path": "knowledge_engineering/ke03_materia_medica/archive/LOCAL_MAC_AUDIT_READBACK_20261208.json",
+    "baseline_commit": "971263b0bd3a7482c331d304d735da6aad4be241",
+    "fixed_snapshot_rule": "Coordinator pins the containing final commit; the later readback receipt records the exact payload commit. No self-referential commit SHA is fabricated.",
+    "status": "completed_in_accessible_project_scope",
+    "git_worktrees_checked": 4,
+    "file_names_examined": 18137,
+    "project_candidates_byte_hashed": 81,
+    "candidate_bytes": 207215640,
+    "download_zip_member_directories_checked": 29,
+    "local_ke03_refs_checked": 19,
+    "local_ke03_ref_exact_registered_matches": 18,
+    "local_ke03_old_primary_already_contained": 1,
+    "new_ke03_unique_assets_identified": 0,
+    "known_ke03_asset_recovery_tasks_for_recipient": 0,
+    "old_device_status": "actual Mac Downloads, historical Codex project directory and four local project Git worktrees accessed and checked",
+    "scope": "Actual source-side accessible Mac roots; no whole-device/backup/deleted-file completeness claim",
+    "model_preference": {
+      "requested": "GPT-6.2 Sol Light",
+      "active_model_verified": false,
+      "reason": "No model-switch tool exposed; native Codex app access explicitly denied by computer-use tool. No claim of model switch."
+    }
   }
 }

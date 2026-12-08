@@ -1,0 +1,1208 @@
+{
+  "schema_version": "1.0",
+  "audit_id": "KE03-LOCAL-MAC-20261208",
+  "checked_at_asia_shanghai": "2026-12-08T10:23:49.943875+08:00",
+  "baseline_commit": "971263b0bd3a7482c331d304d735da6aad4be241",
+  "purpose": "Original Mac source-side custody audit only; no new research",
+  "authorization": "Current user request authorizes project-scoped read-only local inspection and archival to rilakkuromi/xue-ji-corpus specialty branch; no repeat permission needed for this scope",
+  "runtime": {
+    "system": "Darwin",
+    "release": "25.5.0",
+    "machine": "arm64",
+    "mounted_volume_observation": "/Volumes/Macintosh HD only; no separate old-device or backup volume mounted"
+  },
+  "discovery": {
+    "roots": [
+      "$SOURCE_HOME/Downloads",
+      "$SOURCE_HOME/Documents/Codex",
+      "$SOURCE_HOME/Documents/ChatGPT/中医大模型",
+      "$SOURCE_HOME/.codex/.chatgpt-projects",
+      "$SOURCE_HOME/.codex/tmp"
+    ],
+    "file_names_examined": {
+      "$SOURCE_HOME/Downloads": 674,
+      "$SOURCE_HOME/Documents/Codex": 12775,
+      "$SOURCE_HOME/Documents/ChatGPT/中医大模型": 3741,
+      "$SOURCE_HOME/.codex/.chatgpt-projects": 924,
+      "$SOURCE_HOME/.codex/tmp": 23
+    },
+    "total_file_names_examined": 18137,
+    "method": "Recursive filename/path discovery, no symlink traversal, then exact-byte SHA256 of project-related candidates; conventional handoff entrypoint contents checked for KE03. ZIP member names checked without extracting unrelated payloads.",
+    "filename_pattern": "ke[-_]?03|materia.medica|本草|cadal|06048808|ncl06212|nlc18358|nlc12210|kyushu|4491619|xue.ji.corpus",
+    "errors": [],
+    "excluded": [
+      ".git object traversal during filesystem discovery (Git inspected separately)",
+      "dependency/runtime/cache directories and compiled bytecode",
+      "unrelated private data directories",
+      "this audit staging directory",
+      "symlink targets"
+    ]
+  },
+  "alternate_roots": [
+    {
+      "root": "$SOURCE_HOME/Desktop",
+      "exists": true,
+      "project_matches": [],
+      "git_roots": [],
+      "errors": [],
+      "maxdepth": 5
+    },
+    {
+      "root": "$SOURCE_HOME/Projects",
+      "exists": false,
+      "project_matches": [],
+      "git_roots": [],
+      "errors": [],
+      "maxdepth": 5
+    },
+    {
+      "root": "$SOURCE_HOME/Developer",
+      "exists": false,
+      "project_matches": [],
+      "git_roots": [],
+      "errors": [],
+      "maxdepth": 5
+    },
+    {
+      "root": "$SOURCE_HOME/repos",
+      "exists": false,
+      "project_matches": [],
+      "git_roots": [],
+      "errors": [],
+      "maxdepth": 5
+    },
+    {
+      "root": "$SOURCE_HOME/Library/Application Support/Codex",
+      "exists": true,
+      "project_matches": [],
+      "git_roots": [],
+      "errors": [],
+      "maxdepth": 5
+    }
+  ],
+  "download_zip_member_name_check": {
+    "archives_checked": 29,
+    "relevant_or_errors": []
+  },
+  "entrypoint_discovery": [
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-12-08/referenced-chatgpt-conversation-this-is-an/work/baseline/HANDOFF.md",
+      "bytes": 22897,
+      "ke03_primary": false
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-12-08/referenced-chatgpt-conversation-this-is-an/work/delivery/HANDOFF.md",
+      "bytes": 24396,
+      "ke03_primary": false
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-12-07/referenced-chatgpt-conversation-this-is-an/work/baseline/HANDOFF.md",
+      "bytes": 18346,
+      "ke03_primary": false
+    }
+  ],
+  "git_reports": [
+    {
+      "root": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/xue-ji-corpus",
+      "commands": {
+        "git rev-parse --show-toplevel": {
+          "exit": 0,
+          "stdout": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/xue-ji-corpus\n",
+          "stderr": ""
+        },
+        "git rev-parse HEAD": {
+          "exit": 0,
+          "stdout": "0b6208d000c0ef2823456a970f60b14782183dfa\n",
+          "stderr": ""
+        },
+        "git status --porcelain": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "git branch -vv": {
+          "exit": 0,
+          "stdout": "* main                        0b6208d [upstream/main] Integrate reviewed vernacular readings for all 160 cases\n  research/case-retrieval-v1  ca619fd [origin/research/case-retrieval-v1] research: add reproducible 160-case evidence annotations and review checks\n  research/evidence-audit-v2  5da54f0 [origin/research/evidence-audit-v2] research: verify Nu Ke Cuo Yao cases P033 P037 and P038\n  research/kcly-audit-v3      93f0b2e research: review KCLY cases and add independent features with scan spot provenance\n  research/simplified-reading c3f6a72 [origin/research/simplified-reading] research: align LZWKFH P090 with a shorter IIIF witness and add simplified reading\n",
+          "stderr": ""
+        },
+        "git log --branches --not --remotes --format=%H %s": {
+          "exit": 0,
+          "stdout": "93f0b2e020e3e5adbf4d05d6cb5c76a45b32bca5 research: review KCLY cases and add independent features with scan spot provenance\n",
+          "stderr": ""
+        },
+        "git stash list": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "git for-each-ref --format=%(refname) %(objectname)": {
+          "exit": 0,
+          "stdout": "refs/heads/main 0b6208d000c0ef2823456a970f60b14782183dfa\nrefs/heads/research/case-retrieval-v1 ca619fd4bb24c5819c159ee4ae9d2f2bbaa9a5f1\nrefs/heads/research/evidence-audit-v2 5da54f017a1816cba33d4457c188bb083647da49\nrefs/heads/research/kcly-audit-v3 93f0b2e020e3e5adbf4d05d6cb5c76a45b32bca5\nrefs/heads/research/simplified-reading c3f6a72768a58edc087680ec8859d6631b0fa00e\nrefs/remotes/origin/HEAD 3266f7ba3bbf01806b44e01f7cfe415b03f8da2a\nrefs/remotes/origin/main 3266f7ba3bbf01806b44e01f7cfe415b03f8da2a\nrefs/remotes/origin/research/case-retrieval-v1 ca619fd4bb24c5819c159ee4ae9d2f2bbaa9a5f1\nrefs/remotes/origin/research/evidence-audit-v2 5da54f017a1816cba33d4457c188bb083647da49\nrefs/remotes/origin/research/simplified-reading c3f6a72768a58edc087680ec8859d6631b0fa00e\nrefs/remotes/upstream/main 0b6208d000c0ef2823456a970f60b14782183dfa\n",
+          "stderr": ""
+        },
+        "git worktree list --porcelain": {
+          "exit": 0,
+          "stdout": "worktree $SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/xue-ji-corpus\nHEAD 0b6208d000c0ef2823456a970f60b14782183dfa\nbranch refs/heads/main\n\n",
+          "stderr": ""
+        },
+        "git ls-files --others --exclude-standard": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "git ls-files --others --ignored --exclude-standard": {
+          "exit": 0,
+          "stdout": "research/__pycache__/build_close_read_160.cpython-315.pyc\nresearch/__pycache__/build_event_pilot.cpython-315.pyc\nresearch/__pycache__/build_extended_kcly.cpython-315.pyc\nresearch/__pycache__/build_role_pilot.cpython-315.pyc\nresearch/__pycache__/check_cross_annotation_consistency.cpython-315.pyc\nresearch/__pycache__/check_djvu_case.cpython-315.pyc\nresearch/__pycache__/check_iiif_case.cpython-315.pyc\nresearch/__pycache__/check_print_case.cpython-315.pyc\nresearch/__pycache__/check_sample_snapshots.cpython-315.pyc\nresearch/__pycache__/check_scan_spots.cpython-315.pyc\nresearch/__pycache__/check_witness_bibliography.cpython-315.pyc\nresearch/__pycache__/check_witness_catalog.cpython-315.pyc\nresearch/__pycache__/reproduce_sample.cpython-315.pyc\nresearch/__pycache__/test_close_read_160.cpython-315.pyc\nwork/__pycache__/audit_corpus.cpython-315.pyc\nwork/__pycache__/rebuild_book_from_cc0.cpython-315.pyc\nwork/__pycache__/reconcile_book.cpython-315.pyc\nwork/__pycache__/reconcile_bycy.cpython-315.pyc\n",
+          "stderr": ""
+        },
+        "git log --all --format=%H %s -- knowledge_engineering/ke03_materia_medica": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "commands": {
+        "git rev-parse --show-toplevel": {
+          "exit": 0,
+          "stdout": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr\n",
+          "stderr": ""
+        },
+        "git rev-parse HEAD": {
+          "exit": 0,
+          "stdout": "17eac35c462f816a1b9a5f0c51cdb26477428a16\n",
+          "stderr": ""
+        },
+        "git status --porcelain": {
+          "exit": 0,
+          "stdout": "?? research/vernacular_reading/recovered_sources/\n",
+          "stderr": ""
+        },
+        "git branch -vv": {
+          "exit": 0,
+          "stdout": "* research/vernacular-pilot-24 17eac35 [origin/research/vernacular-pilot-24] Record exact retrieval archive migration in vernacular handoff\n",
+          "stderr": ""
+        },
+        "git log --branches --not --remotes --format=%H %s": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "git stash list": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "git for-each-ref --format=%(refname) %(objectname)": {
+          "exit": 0,
+          "stdout": "refs/heads/research/vernacular-pilot-24 17eac35c462f816a1b9a5f0c51cdb26477428a16\nrefs/remotes/origin/main 3266f7ba3bbf01806b44e01f7cfe415b03f8da2a\nrefs/remotes/origin/reading/zh-hans-reviewed-90 f770aa7409e05c3ab43c6ca2b79b4e50afffa35e\nrefs/remotes/origin/research/case-retrieval-v1 3116f6185bba741c0a7ff7f7a5d7041731370d23\nrefs/remotes/origin/research/core-160-handoff-v2 ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3\nrefs/remotes/origin/research/evidence-audit-v2 5da54f017a1816cba33d4457c188bb083647da49\nrefs/remotes/origin/research/expert-review-handoff a52b94bbc1aa9678e1a96e735a6efb3423faa017\nrefs/remotes/origin/research/ke-control-handoff-v2 696aedb011156d658d1822aaa50eaa558d96ef77\nrefs/remotes/origin/research/ke01-handoff-v2 ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae\nrefs/remotes/origin/research/ke01-symptom-semantics cf0c1ed6228e3a01df8538cecdb51fd4e01a2790\nrefs/remotes/origin/research/ke01-validation-v03 3c0f16aa5af9656b64bb0223aa332aaf4e384940\nrefs/remotes/origin/research/ke02-b04b-acceptance 0a0098b0331027e1ccbca3375be23132a31fdd36\nrefs/remotes/origin/research/ke02-b04c-acceptance c372ce3cc9c240daf0ccaaceb9bed3f620333460\nrefs/remotes/origin/research/ke02-b04d-acceptance 354044139d830f5acefdb27eeaf382ba961c582a\nrefs/remotes/origin/research/ke02-b04e-acceptance d5088d147b9083bf3a8899b6937c47f544de324f\nrefs/remotes/origin/research/ke02-b04f-acceptance 993665b5401439fe090a4d1a7309fba34f99325c\nrefs/remotes/origin/research/ke02-b04w-acquisition 60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f\nrefs/remotes/origin/research/ke02-b05a-acceptance 758e1f460b262c7f1b5ab1e42845e38acc4e9c02\nrefs/remotes/origin/research/ke02-b05b-acceptance 2c5133e034755f141bdd8dc6a204fb3230b8f687\nrefs/remotes/origin/research/ke02-b05c-acceptance 133636d88c861706b286dd51019fd406b5484694\nrefs/remotes/origin/research/ke02-formula-knowledge a8713f4f9490a70d019c0715bf9595232577ddf4\nrefs/remotes/origin/research/ke02-python-acceptance e9cfd32d08b596b0c2f67b8f4d8ceacc7d80e364\nrefs/remotes/origin/research/ke02-v2-asset-preservation 0509d32c713cc95d70d0e32208c0646c207a092c\nrefs/remotes/origin/research/ke02-v2-handoff-acceptance 832350cae3e78c8513398e2aff56c52d6fb8d67a\nrefs/remotes/origin/research/ke03-acceptance-current-v042 1ce7c4f7ff40f740cd5996936c41540bad75b10c\nrefs/remotes/origin/research/ke03-acceptance-v021 f05d8c07d3e102d0d9fab590d5f0241172c77426\nrefs/remotes/origin/research/ke03-acceptance-v03-b01 1f2eaec437267f16326ecbbc1ad5a15776235b27\nrefs/remotes/origin/research/ke03-acceptance-v031-hk ea6c9fb513ac8036f18c9841cebcf298480f26b6\nrefs/remotes/origin/research/ke03-acceptance-v04 81874444769d73ef28286cfc8ba6edbcbafae880\nrefs/remotes/origin/research/ke03-acceptance-v042 5152225dbbaaef61c048eb8affcbaf33499f8dba\nrefs/remotes/origin/research/ke03-acceptance-v043 a870b6423596d8d4d9fecc8781530db2a3fd1f27\nrefs/remotes/origin/research/ke03-acceptance-v044 a4542a011f23fab8f4b0d544f9b262c77c9ed107\nrefs/remotes/origin/research/ke03-chp-b05 97068fb6f4ef785b406436984f12be28eafa9d23\nrefs/remotes/origin/research/ke03-chp-definition-context-b06 f8ef11fa0033dc4d13563e78ab0e0adae5386de1\nrefs/remotes/origin/research/ke03-chp-scientific-b05 e84eafc84406612d66d0a1b812c9f9ba1bc39c32\nrefs/remotes/origin/research/ke03-chp-ui-recovery-b03 5534af93478ad506ac3d73ebcb63cab3804c7711\nrefs/remotes/origin/research/ke03-kyushu-archive-b05 34a9b50aa3310a6969bc67d42918a93077ac6859\nrefs/remotes/origin/research/ke03-kyushu-durable-archive 9144fae224056f2631b6c86c482bd7b72c008fc9\nrefs/remotes/origin/research/ke03-materia-medica 74e25b09fb88c6db5ae12d27a3fb366d7b641a79\nrefs/remotes/origin/research/ke03-public-witness-fetch a610b6c5e1d1a84cc46540ee9cc72673207551f3\nrefs/remotes/origin/research/ke03-source-assets-kyushu 492f41a0344625a6da6a2d0356f890478ab0704f\nrefs/remotes/origin/research/ke03-source-evidence-b04 baf42120bad40f6b20ef632fa19c985e77c14351\nrefs/remotes/origin/research/ke03-witness-recovery-b02 2709709f140ae58f23caac68bbfdf9a6a81de0d1\nrefs/remotes/origin/research/lyjy-ztly-fixed-samples 006361bf7fb4a447a3cf04d7844fb9aa14492a01\nrefs/remotes/origin/research/lzwkfh-fixed-ten 55e7c3d77e6ee7d9614d1ce7c95356d8e24db2ec\nrefs/remotes/origin/research/scan-image-archive 7fa20ae6ba4607045548ca291dbe21d65fe6104f\nrefs/remotes/origin/research/simplified-reading c3f6a72768a58edc087680ec8859d6631b0fa00e\nrefs/remotes/origin/research/vernacular-pilot-24 17eac35c462f816a1b9a5f0c51cdb26477428a16\nrefs/remotes/origin/research/wksy-v3-final-five f6f9af4b3eff102162a236adefc6a248edbb1fa0\nrefs/remotes/origin/research/xj-coordination-handoff-v2 77267feb20f4e8d8cadf11c74a65d5f97c58224f\nrefs/remotes/origin/research/xj01-bibliography 4707d0b5e0d6a584a83ba365dc6bee5412ec4e44\nrefs/remotes/origin/research/xj02-pediatrics-minor c281bf68f35d33b758424c758595ffe8fbb6db27\nrefs/remotes/origin/research/xj02-scan-witnesses 08cec29857f147bcff8aa2c1758b99314b9aeeae\nrefs/remotes/origin/research/xj03-baoying-cuoyao 4a7f6072ec4acd5bae2021164eba470a141219d5\nrefs/remotes/origin/research/xj03-baoying-cuoyao-validation e7ac18fc8f6163cfaa36728ce851ba6b92b989dd\nrefs/remotes/origin/research/xj04-furen-liangfang fa2aa92b406d5183182f2da9523cecd4b41e825c\nrefs/remotes/origin/research/xj04-furen-liangfang-validation 1408230f411c6403b517a7b86a38ca1b4f32c1ba\nrefs/remotes/origin/research/xj05-final-asset-archive-20261207 90e762c6f4546593e0b7d4af050b420a707589c9\nrefs/remotes/origin/research/xj05-mingyi-zazhu f5d2af6538a9f187efd4ad6ce28681ac5ba31a54\nrefs/remotes/origin/research/xj05-mingyi-zazhu-validation 4194353df87cdc67d60c02d3c69278afb9e250e2\nrefs/remotes/origin/research/xj05-scan-witnesses 7bb6a16930c8861aebf59d52b29a86a95e18b4b6\nrefs/remotes/origin/research/xj06-ophthalmology-diagnostics b0ea734711af380460c7eb07daaceef426d2b0bd\nrefs/remotes/origin/research/xj07-aux-source-infrastructure 0066a15d8835abb689f1d8120337cf4f08af7feb\nrefs/remotes/origin/research/xj07-surgery-expansion 8726a062b35e8e730cf0d7088bc0031066bed7b8\n",
+          "stderr": ""
+        },
+        "git worktree list --porcelain": {
+          "exit": 0,
+          "stdout": "worktree $SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr\nHEAD 17eac35c462f816a1b9a5f0c51cdb26477428a16\nbranch refs/heads/research/vernacular-pilot-24\n\n",
+          "stderr": ""
+        },
+        "git ls-files --others --exclude-standard": {
+          "exit": 0,
+          "stdout": "research/vernacular_reading/recovered_sources/CADAL06040558.djvu\nresearch/vernacular_reading/recovered_sources/NCL-06248-0005.pdf\nresearch/vernacular_reading/recovered_sources/NCL-06248-0010.pdf\nresearch/vernacular_reading/recovered_sources/NCL-06248-0011.pdf\nresearch/vernacular_reading/recovered_sources/NCL-06248-0013.pdf\nresearch/vernacular_reading/recovered_sources/lizhai_expert_review_10.html\nresearch/vernacular_reading/recovered_sources/lizhai_expert_review_batch2_10.html\n",
+          "stderr": ""
+        },
+        "git ls-files --others --ignored --exclude-standard": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "git log --all --format=%H %s -- knowledge_engineering/ke03_materia_medica": {
+          "exit": 0,
+          "stdout": "74e25b09fb88c6db5ae12d27a3fb366d7b641a79 KE03: update handoff with verified SHA256 inventory\n90d8cadc7480d88d5d00efcea4b2bd4bcba8437e KE03: record completed 33-file byte-level asset audit\n8a8aae69e1f7393fd1f8e435412f1ddc155452b2 KE03: complete byte-level SHA256 and Git object verification of all pinned research files\n9b1cd27f4605da5c0b56e244e9c660eed52ce441 KE03: independently hash and verify first 16 pinned asset paths\n254bc4dd5391f93bca53e3bd5975d3c3ad6b9813 KE03: create independent V2 handoff and continuation prompt\n8fa4610956c5fb4b4adf56e3e35a326fbe84e573 KE03: freeze verified task state, acceptance evidence and outstanding asset obligations\n0a8d85fb56e37834ed61f1d901bf99875d347933 KE03: record two-repository migration and all 19 preserved branch heads\n50f6b316ed64ffaad3f3b341dbc599e7d55d0a8a KE03: inventory pinned research files, original witnesses and temporary assets\nb463a4dd3764ea633b6cf225e2b58385cc1a2580 KE03: append verified continuation checkpoint for B07\nbd7f71c9823b42a9c91619c79b0996c7bdb72eb1 KE03: reconcile v0.4.4 handoff, evidence checks and acceptance queue\n201f5bad177edc3306c458763b1a0a59521dd18e KE03: expose verified archive locator and CHP context/errata through v044 research view\n7f53ae8c79300f974a513cb6b07f5dcd28baf4ad KE03: reconcile verified durable release and official context review with source register\nb3ad2ceedd79b04c31815825dd6294831354a6bc KE03: persist verified durable Kyushu release, thumbnail locators and actual CHP B06 context findings\n65786c69c9134a46f3d79920bc5cc0f0c8725e5f KE03: unified v044 form overlay with independent exact-span and crosswalk boundary checks\nfa1ade543d9ae31bad5e348d285b260f4b7dbfb8 KE03: register four source-preserving qualified forms and five unresolved KE02 span links without identity merge\n60c907d47288978c8f307dd8b88a8be6a9c3fe2a KE03: review published 2025 CHP errata and flag Fushen entry-type conflict using official catalogue\nf34b3661af9d0ecacdcd194cc4e255679fe36d0e KE03: reconcile B05 official scientific-token evidence and durable public archive task\nb70596109dd984d5b5b5f4879447fd79c46525d7 KE03: integrate 52 cards, full literal overlay, 327 crosswalk rows and CHP B05 tokens with independent validator\n75308139f5e2190c04cdb9b06c8db445c5282991 KE03: persist 12 official CHP source queries and 11 botanical-name token sets\n3c998bbd3ab2f9006816dd833efde2cdf1cde4c8 KE03 v0.4.3: five historical name candidates, complete delta and latest KE02 crosswalk\n78e020f231de595e0d3c7cb06c63b41b2662bc4a KE03: integrate current literal index, CHP facts and original-image anchors in one research interface\n4a9613866e28b640b3160b36be42fed3cf5a2405 KE03: validate evolving acquisition register without rewriting frozen v04 index\nfee89c510850fdc3ba251cee6de916b153fba8eb KE03: reconcile completed source jobs, temporary archives and four original-image anchors\naf570bb9009fd8f0437e201af4ec14a9f4cfd6d2 KE03: archive verified original witness metadata and four NLC volume-one visual anchors\n8f1c3a47530fa634c3d1847b958aa26e6fc54146 KE03: integrate official CHP entry evidence and remaining field review into source register\nf2b540a83b29ddd72c681e56c443dccd52d72245 KE03: preserve seven official CHP 2025 definition-token evidence records and access provenance\n93e4ad06e5543d3b1f7c93477c8242d8aa6b74c1 KE03: independently rescan and expose complete research-only literal overlay\n81c8d92ce76c9ce408b12d7747b200bcfc7b99c2 KE03: rescan 47-card lexicon plus qualified forms and refresh 307 KE02 crosswalk rows\nbcf5be08a787300f877a6c431846668121fc4a68 KE03: record official CHP access recovery and original Kyushu directory visual verification\n6400e2e753587ca6b8048f8395b91e44008d996f KE03: persist successful official CHP monograph UI access on supported runner\n7174a0c78cddf89fa9b907421cde1bb53bba0a6e KE03: reconcile verified PDFs and Kyushu archived image samples in acquisition register\n045b1f3b20892e64d9a16184ac175e2c812740f9 KE03: persist recovered primary witness PDF hashes, IIIF image artifact and browser failure\n16219c2fa90bf7fa9b7bc0f114e6f68863131bef KE03: reconcile acquisition register with measured retrieval and alternative volume-one witness\n05ca550f18dd31a6bc23688b17c88e43fb39ccb8 KE03: persist actual public source retrieval report and verified hashes\nc14c73a8e5cbfd72dc0a96296258b030738dd8a7 KE03: explicit research-only loader and independent coverage validator\n579ea0e4bd7f1fad285c31e65cb0d1cea4b90896 KE03: strict unified research index schema\n6a5d5ddf0cdbb4ae46f9b2b7356f6575439eb6b7 KE03: persist official pharmacopoeia access status and historical witness acquisition register\n7e84931eb1f1abb65a3002055822d9e1b0bca5e0 KE03 v0.4: unified reference index across candidate and modern evidence layers\n1a5690fa34488cb0a7f03847f730792b4abee222 KE03: strict schema for modern evidence sidecar and nonclinical boundaries\nde9f99b4083309ed39bc4f53cd811ac79c7dca4a KE03 v0.3.1: add six official HK monograph source-page evidence records\ne42a48fc502e0a863e9ec79c13228fa2a7c62b1a KE03 v0.3 candidate batch: 7 drug names, 4 qualified forms, 21 KE02 crosswalk candidates\na2669b01d5b1bebaa62aa3b96e63f6e792b19b3f KE03: correct book-boundary parsing and recompute all inventory counts\nf9a20a6da16c3037053bf3e61e313e6e14c99da0 KE03: verify HK research rights, expand high-risk herb evidence and link source spans\nf5035c413331113e5030bc1dfb96b517c7cf318c KE03: add reproducible eight-book herb inventory and 27 candidate cards\n",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/rt",
+      "commands": {
+        "git rev-parse --show-toplevel": {
+          "exit": 0,
+          "stdout": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/rt\n",
+          "stderr": ""
+        },
+        "git rev-parse HEAD": {
+          "exit": 0,
+          "stdout": "3116f6185bba741c0a7ff7f7a5d7041731370d23\n",
+          "stderr": ""
+        },
+        "git status --porcelain": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "git branch -vv": {
+          "exit": 0,
+          "stdout": "* research/case-retrieval-v1 3116f61 [origin/research/case-retrieval-v1] Preserve original read-only retrieval smoke-test archive and handoff\n",
+          "stderr": ""
+        },
+        "git log --branches --not --remotes --format=%H %s": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "git stash list": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "git for-each-ref --format=%(refname) %(objectname)": {
+          "exit": 0,
+          "stdout": "refs/heads/research/case-retrieval-v1 3116f6185bba741c0a7ff7f7a5d7041731370d23\nrefs/remotes/origin/research/case-retrieval-v1 3116f6185bba741c0a7ff7f7a5d7041731370d23\n",
+          "stderr": ""
+        },
+        "git worktree list --porcelain": {
+          "exit": 0,
+          "stdout": "worktree $SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/rt\nHEAD 3116f6185bba741c0a7ff7f7a5d7041731370d23\nbranch refs/heads/research/case-retrieval-v1\n\n",
+          "stderr": ""
+        },
+        "git ls-files --others --exclude-standard": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "git ls-files --others --ignored --exclude-standard": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "git log --all --format=%H %s -- knowledge_engineering/ke03_materia_medica": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/wksy-final-work",
+      "commands": {
+        "git rev-parse --show-toplevel": {
+          "exit": 0,
+          "stdout": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/wksy-final-work\n",
+          "stderr": ""
+        },
+        "git rev-parse HEAD": {
+          "exit": 0,
+          "stdout": "cfde3ebece3df4b0f93247bfa323d80addfe4c73\n",
+          "stderr": ""
+        },
+        "git status --porcelain": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "git branch -vv": {
+          "exit": 0,
+          "stdout": "  main                        bdb8874 [origin/main] research: collate WKSY V2 P012 and V3 P039 and add simplified readings\n* research/wksy-v3-final-five cfde3eb Collate WKSY volume 3 cases P083 and P149\n",
+          "stderr": ""
+        },
+        "git log --branches --not --remotes --format=%H %s": {
+          "exit": 0,
+          "stdout": "cfde3ebece3df4b0f93247bfa323d80addfe4c73 Collate WKSY volume 3 cases P083 and P149\n1ad67f4eaec01fc5d7ca82dde4bdc643d95597b3 Collate WKSY volume 3 cases P026, P053 and P063\n",
+          "stderr": ""
+        },
+        "git stash list": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "git for-each-ref --format=%(refname) %(objectname)": {
+          "exit": 0,
+          "stdout": "refs/heads/main bdb8874ff88a14f8ce5c42454388122e2ec46a9f\nrefs/heads/research/wksy-v3-final-five cfde3ebece3df4b0f93247bfa323d80addfe4c73\nrefs/remotes/origin/HEAD bdb8874ff88a14f8ce5c42454388122e2ec46a9f\nrefs/remotes/origin/main bdb8874ff88a14f8ce5c42454388122e2ec46a9f\n",
+          "stderr": ""
+        },
+        "git worktree list --porcelain": {
+          "exit": 0,
+          "stdout": "worktree $SOURCE_HOME/Documents/ChatGPT/中医大模型/wksy-final-work\nHEAD cfde3ebece3df4b0f93247bfa323d80addfe4c73\nbranch refs/heads/research/wksy-v3-final-five\n\n",
+          "stderr": ""
+        },
+        "git ls-files --others --exclude-standard": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "git ls-files --others --ignored --exclude-standard": {
+          "exit": 0,
+          "stdout": "research/__pycache__/build_close_read_160.cpython-315.pyc\nresearch/__pycache__/check_print_case.cpython-315.pyc\nresearch/__pycache__/check_scan_spots.cpython-315.pyc\nresearch/__pycache__/export_simplified_reading.cpython-315.pyc\nresearch/__pycache__/reproduce_sample.cpython-315.pyc\nresearch/__pycache__/test_simplified_reading.cpython-315.pyc\nwork/__pycache__/audit_corpus.cpython-315.pyc\nwork/__pycache__/rebuild_book_from_cc0.cpython-315.pyc\n",
+          "stderr": ""
+        },
+        "git log --all --format=%H %s -- knowledge_engineering/ke03_materia_medica": {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        }
+      }
+    }
+  ],
+  "reflog_audit": [
+    {
+      "root": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/xue-ji-corpus",
+      "command": "git reflog --all --format=%H %gs",
+      "exit": 0,
+      "entries_examined": 454,
+      "ke03_hits": [],
+      "stderr": ""
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "command": "git reflog --all --format=%H %gs",
+      "exit": 0,
+      "entries_examined": 65,
+      "ke03_hits": [],
+      "stderr": ""
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/rt",
+      "command": "git reflog --all --format=%H %gs",
+      "exit": 0,
+      "entries_examined": 2,
+      "ke03_hits": [],
+      "stderr": ""
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/wksy-final-work",
+      "command": "git reflog --all --format=%H %gs",
+      "exit": 0,
+      "entries_examined": 9,
+      "ke03_hits": [],
+      "stderr": ""
+    }
+  ],
+  "local_ke03_refs": [
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-acceptance-current-v042",
+      "sha": "1ce7c4f7ff40f740cd5996936c41540bad75b10c",
+      "registered_sha": "1ce7c4f7ff40f740cd5996936c41540bad75b10c",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-acceptance-v021",
+      "sha": "f05d8c07d3e102d0d9fab590d5f0241172c77426",
+      "registered_sha": "f05d8c07d3e102d0d9fab590d5f0241172c77426",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-acceptance-v03-b01",
+      "sha": "1f2eaec437267f16326ecbbc1ad5a15776235b27",
+      "registered_sha": "1f2eaec437267f16326ecbbc1ad5a15776235b27",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-acceptance-v031-hk",
+      "sha": "ea6c9fb513ac8036f18c9841cebcf298480f26b6",
+      "registered_sha": "ea6c9fb513ac8036f18c9841cebcf298480f26b6",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-acceptance-v04",
+      "sha": "81874444769d73ef28286cfc8ba6edbcbafae880",
+      "registered_sha": "81874444769d73ef28286cfc8ba6edbcbafae880",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-acceptance-v042",
+      "sha": "5152225dbbaaef61c048eb8affcbaf33499f8dba",
+      "registered_sha": "5152225dbbaaef61c048eb8affcbaf33499f8dba",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-acceptance-v043",
+      "sha": "a870b6423596d8d4d9fecc8781530db2a3fd1f27",
+      "registered_sha": "a870b6423596d8d4d9fecc8781530db2a3fd1f27",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-acceptance-v044",
+      "sha": "a4542a011f23fab8f4b0d544f9b262c77c9ed107",
+      "registered_sha": "a4542a011f23fab8f4b0d544f9b262c77c9ed107",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-chp-b05",
+      "sha": "97068fb6f4ef785b406436984f12be28eafa9d23",
+      "registered_sha": "97068fb6f4ef785b406436984f12be28eafa9d23",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-chp-definition-context-b06",
+      "sha": "f8ef11fa0033dc4d13563e78ab0e0adae5386de1",
+      "registered_sha": "f8ef11fa0033dc4d13563e78ab0e0adae5386de1",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-chp-scientific-b05",
+      "sha": "e84eafc84406612d66d0a1b812c9f9ba1bc39c32",
+      "registered_sha": "e84eafc84406612d66d0a1b812c9f9ba1bc39c32",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-chp-ui-recovery-b03",
+      "sha": "5534af93478ad506ac3d73ebcb63cab3804c7711",
+      "registered_sha": "5534af93478ad506ac3d73ebcb63cab3804c7711",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-kyushu-archive-b05",
+      "sha": "34a9b50aa3310a6969bc67d42918a93077ac6859",
+      "registered_sha": "34a9b50aa3310a6969bc67d42918a93077ac6859",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-kyushu-durable-archive",
+      "sha": "9144fae224056f2631b6c86c482bd7b72c008fc9",
+      "registered_sha": "9144fae224056f2631b6c86c482bd7b72c008fc9",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-materia-medica",
+      "sha": "74e25b09fb88c6db5ae12d27a3fb366d7b641a79",
+      "registered_sha": "b463a4dd3764ea633b6cf225e2b58385cc1a2580",
+      "same": false,
+      "disposition": "older primary handoff already ancestor of fixed 971263b0; no local-only commit claim"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-public-witness-fetch",
+      "sha": "a610b6c5e1d1a84cc46540ee9cc72673207551f3",
+      "registered_sha": "a610b6c5e1d1a84cc46540ee9cc72673207551f3",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-source-assets-kyushu",
+      "sha": "492f41a0344625a6da6a2d0356f890478ab0704f",
+      "registered_sha": "492f41a0344625a6da6a2d0356f890478ab0704f",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-source-evidence-b04",
+      "sha": "baf42120bad40f6b20ef632fa19c985e77c14351",
+      "registered_sha": "baf42120bad40f6b20ef632fa19c985e77c14351",
+      "same": true,
+      "disposition": "registered snapshot match"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "ref": "refs/remotes/origin/research/ke03-witness-recovery-b02",
+      "sha": "2709709f140ae58f23caac68bbfdf9a6a81de0d1",
+      "registered_sha": "2709709f140ae58f23caac68bbfdf9a6a81de0d1",
+      "same": true,
+      "disposition": "registered snapshot match"
+    }
+  ],
+  "primary_ancestry_remote_check": {
+    "base": "74e25b09fb88c6db5ae12d27a3fb366d7b641a79",
+    "head": "971263b0bd3a7482c331d304d735da6aad4be241",
+    "status": "ahead",
+    "ahead_by": 11,
+    "behind_by": 0,
+    "merge_base": "74e25b09fb88c6db5ae12d27a3fb366d7b641a79"
+  },
+  "other_specialty_local_only_observations": [
+    {
+      "root": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/xue-ji-corpus",
+      "sha": "93f0b2e020e3e5adbf4d05d6cb5c76a45b32bca5",
+      "subject": "research: review KCLY cases and add independent features with scan spot provenance",
+      "changed_paths": [
+        ".github/workflows/validate.yml",
+        "research/EXTENDED_AND_SPOT_SCHEMA_V0_3.md",
+        "research/OPEN_TASKS_160.md",
+        "research/REVIEW_GUIDE.md",
+        "research/build_close_read_160.py",
+        "research/build_extended_kcly.py",
+        "research/check_scan_spots.py",
+        "research/review_inputs/BYCY_second_pass.json",
+        "research/review_inputs/KCLY.tsv",
+        "research/review_inputs/KCLY_extended.tsv",
+        "research/review_inputs/KCLY_second_pass.json",
+        "research/run_research_checks.py",
+        "research/samples/CLOSE_READ_160_V1.md",
+        "research/samples/EXTENDED_KCLY_20_V1.md",
+        "research/samples/SELF_REVIEW_KCLY_2026-10-27.md",
+        "research/samples/SOURCE_EVIDENCE_REVIEW_QUEUE.md",
+        "research/samples/close_read_160_summary.json",
+        "research/samples/close_read_160_v1.jsonl",
+        "research/samples/extended_kcly_20_summary.json",
+        "research/samples/extended_kcly_20_v1.jsonl",
+        "research/samples/snapshot_evidence_check_160.json",
+        "research/scan_reviews/KCLY_target_spots_2026-10-27.json",
+        "research/test_close_read_160.py",
+        "research/validation/2026-10-27-kcly-local.json",
+        "research/validation/2026-10-27-kcly-scan-artifact.json"
+      ],
+      "classification": "other specialty, no KE03 paths; excluded from KE03 archival scope",
+      "master_commit_api_check": "422 No commit found for this exact SHA; no claim it was pushed; no other-specialty changes made"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/wksy-final-work",
+      "sha": "cfde3ebece3df4b0f93247bfa323d80addfe4c73",
+      "subject": "Collate WKSY volume 3 cases P083 and P149",
+      "changed_paths": [
+        "research/print_case_reviews/WKSY_V3_P083_1_2026-12-01.json",
+        "research/print_case_reviews/WKSY_V3_P149_1_2026-12-01.json",
+        "research/samples/SELF_REVIEW_WKSY_V3_P083_P149_2026-12-01.md",
+        "research/samples/print_case_wksy_v3_p083_1_2026-12-01.json",
+        "research/samples/print_case_wksy_v3_p149_1_2026-12-01.json",
+        "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V3-P083-1.md",
+        "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V3-P149-1.md",
+        "research/validation/2026-12-01-wksy-v3-p083_p149-local.json"
+      ],
+      "classification": "other specialty, no KE03 paths; excluded from KE03 archival scope",
+      "master_commit_api_check": "422 No commit found for this exact SHA; no claim it was pushed; no other-specialty changes made"
+    },
+    {
+      "root": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/wksy-final-work",
+      "sha": "1ad67f4eaec01fc5d7ca82dde4bdc643d95597b3",
+      "subject": "Collate WKSY volume 3 cases P026, P053 and P063",
+      "changed_paths": [
+        "research/print_case_reviews/WKSY_V3_P026_1_2026-12-01.json",
+        "research/print_case_reviews/WKSY_V3_P053_1_2026-12-01.json",
+        "research/print_case_reviews/WKSY_V3_P063_1_2026-12-01.json",
+        "research/samples/SELF_REVIEW_WKSY_V3_P026_P053_P063_2026-12-01.md",
+        "research/samples/print_case_wksy_v3_p026_1_2026-12-01.json",
+        "research/samples/print_case_wksy_v3_p053_1_2026-12-01.json",
+        "research/samples/print_case_wksy_v3_p063_1_2026-12-01.json",
+        "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V3-P026-1.md",
+        "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V3-P053-1.md",
+        "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V3-P063-1.md",
+        "research/validation/2026-12-01-wksy-v3-p026_p053_p063-local.json"
+      ],
+      "classification": "other specialty, no KE03 paths; excluded from KE03 archival scope",
+      "master_commit_api_check": "422 No commit found for this exact SHA; no claim it was pushed; no other-specialty changes made"
+    }
+  ],
+  "candidate_byte_hashes": [
+    {
+      "path": "$SOURCE_HOME/Downloads/CADAL06040568_薛氏醫案·卷二十三~卷二十四.djvu",
+      "bytes": 5279779,
+      "sha256": "fd7dcfc438059ae0e3b441911ea5b43350d10fe3aa510b47fe69985eea6a5a72",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Downloads/CADAL06040569_薛氏醫案·卷二十五.djvu",
+      "bytes": 3092339,
+      "sha256": "4afe3eb99b401833596245ea7d05dc03c2912634280f229a40ecc0bb96165446",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Downloads/CADAL06040571_薛氏醫案·卷二十七.djvu",
+      "bytes": 3940469,
+      "sha256": "15f7558f1e54adcf2f8df4484c6d93458d393036b26c4ea3e4672049d0fdf38f",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Downloads/CADAL06040566_薛氏醫案·卷二十.djvu",
+      "bytes": 3646985,
+      "sha256": "842f0d123a1cecf91fe6429631f63ce2bb7a62e6fffb7446e0ac17e54cd2e096",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Downloads/CADAL06040572_薛氏醫案·卷二十八~卷二十九.djvu",
+      "bytes": 3992031,
+      "sha256": "f60a6423424d66466c9feeb0523c6cef089790779db5d5fc2945547343142185",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Downloads/CADAL06040570_薛氏醫案·卷二十六.djvu",
+      "bytes": 2821023,
+      "sha256": "1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Downloads/CADAL06040573_薛氏醫案·卷三十~卷三十一.djvu",
+      "bytes": 5408454,
+      "sha256": "d681775c0314b523a46cd0737262d2d3d78da18abd820b2d7601afd14fc1972d",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Downloads/CADAL06040559_薛氏醫案·卷六~卷七.djvu",
+      "bytes": 4626877,
+      "sha256": "a927629c0c67bc0d3c73b5495dd24a07f035d4717c806d055e1f699ab226e551",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Downloads/CADAL06040567_薛氏醫案·卷二十一~卷二十二.djvu",
+      "bytes": 6130141,
+      "sha256": "2acf62b37de16a2b2fa76bbd7128b4818de4ada0b14a6902c733dadd5cd0d0e8",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-70.tif",
+      "bytes": 158580,
+      "sha256": "5e0253f4545abe0b27a552af73d205be9a0171fd9a0d54fe4a02b924901de339",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-locate-71.tif",
+      "bytes": 166138,
+      "sha256": "caecbf961458ef5e41dfd9d5a3da4da2d386051cf628173bfcff6781d679758b",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-case-27.png",
+      "bytes": 198043,
+      "sha256": "c84538a63ae2cd8582d81a9ff1c74a21c77320d17f598970c93e105ac4191dd7",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-case-26.png",
+      "bytes": 255085,
+      "sha256": "8eee99f151d64968261997f3618c719a7199bbff4a4dc0b6e0c94f5a5b773733",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-locate-72.tif",
+      "bytes": 174406,
+      "sha256": "548443cb51208101249fa22942857fd6c44db9661cc288d05a702e2029c1e8b4",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-case-18.png",
+      "bytes": 235486,
+      "sha256": "0f14ce9564efc6c9c21ae529aa73b5e39eb1775269f31657d3478587ade0be33",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-case-68.tif",
+      "bytes": 304560,
+      "sha256": "dbbe0f1be34e418692822e3f008f9b7029a76b524a35c3c8a0460975325f18ee",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-locate-17.png",
+      "bytes": 157587,
+      "sha256": "3907b6ad03d615238bcdd40a15b2a535923e13b3476f2691712d62b17b0d4737",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-case-26.tif",
+      "bytes": 333814,
+      "sha256": "2d73b1a9064484dcff81024ff9b1cbcccd2c3ad485fdec246a21051d41b599b6",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-case-27.tif",
+      "bytes": 277588,
+      "sha256": "5d044e272d0d049de04b489ff36c8953ac9af552962a0088f02da6a1be9157b0",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-locate-71.png",
+      "bytes": 141345,
+      "sha256": "3c16dd20f856a0782fefad072e4157f98cf6053fc1338365e5cd42a86bf0eee6",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-locate-17.tif",
+      "bytes": 188118,
+      "sha256": "074fa98d8402acdcf6fe03601d950f7fb3bbabacf8da3959d8ff0918818558a6",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-case-68.png",
+      "bytes": 216306,
+      "sha256": "e251f99dfcc2b3a5b8a891eaaa4d565d243e92c0820acb0e1e13954f5ba0186f",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-case-18.tif",
+      "bytes": 312750,
+      "sha256": "915e73fe5bc85f0bba5858e51290f3c4c5ab8411d3cd1c94ca107d588fdeabb0",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-locate-72.png",
+      "bytes": 149444,
+      "sha256": "e5df8447a2db78c0f89d7028d735f45e72299c3044d2247e91452f94f32b9c2b",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-70.png",
+      "bytes": 146411,
+      "sha256": "ba1132f85cf69207e6da01ca11d548e0ff1db556c1e6777ec4579fa4dd802760",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-3.tif",
+      "bytes": 205852,
+      "sha256": "f4e46e37babd1e54e4e48320c0934691e19c10a341fc9f36bc0b79dbb36625bc",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-69-full.tif",
+      "bytes": 38634,
+      "sha256": "8d0db74ff2dcbd7317a677d34123f84f72419b0666b086313a92abf3471f2d6d",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-68-full.tif",
+      "bytes": 41446,
+      "sha256": "67ce952f25fda767b4bad00de23cadd5ce2f132fec1b6db54a962e6871656312",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-68.png",
+      "bytes": 151136,
+      "sha256": "bce6b499c49efcbc8066a422ebc9943bb9fb4ce2e223146e8ac8ebd180ef0ac3",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-35.tif",
+      "bytes": 160366,
+      "sha256": "cc5e46f40d1a2a251d2eb21d960f2ff0d880a72976b081114e1237edf47715d2",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-locate-27.tif",
+      "bytes": 171202,
+      "sha256": "76218d8aa19c639456308105410fa9ea9ea275b73376673a3eaa5b3cea359d19",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-case-71.png",
+      "bytes": 201962,
+      "sha256": "9bc4ab9888051d6c39078ab2499c0df8408eebb260e028f70ce61a06897db336",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-locate-26.tif",
+      "bytes": 206142,
+      "sha256": "1d7ee580942515c6aafa5f88c883d9165e0a398f8697d9fc7bbc2be83f74b04c",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-locate-68.png",
+      "bytes": 152384,
+      "sha256": "e8caccd57931a188fa7f20d32e2d0d8136060aa7d4800a500bc4d0814bad733b",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-locate-18.tif",
+      "bytes": 192920,
+      "sha256": "d66e0c44ce45690a2883137a71c8d933530cbd4162e27dc56f7cbe96d1981d83",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-case-72.png",
+      "bytes": 217764,
+      "sha256": "c419349dce33fd4bae729004443e7571ca84ac9724f0503fe6353b4946b96a4b",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-case-17.tif",
+      "bytes": 304342,
+      "sha256": "44546e3466a3124bf46a958d3c2a04aceedf2a237d94f7bb0d2fdb2421926842",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-locate-26.png",
+      "bytes": 175525,
+      "sha256": "2f2c345554c572606c305aa0f6d70517d34d454cfb5c23207584df4c187cd4c9",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-case-71.tif",
+      "bytes": 276944,
+      "sha256": "92cd4b854c665a2c9e714dbcd166f5412b05200a8be40db75f47155384beaea9",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-locate-27.png",
+      "bytes": 139741,
+      "sha256": "90a4932587561069c25f6ba7ed4816fb5ce019e00e6ccb87575f986173293666",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-35.png",
+      "bytes": 145607,
+      "sha256": "1df370da42a675441c92473a34d39ce12828e762666bea60d47a76b03ba83c08",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-case-17.png",
+      "bytes": 224871,
+      "sha256": "ed9dd4b5e2f5c84d3dbdcaaed0807c1171bbe8e1badef51348df69d1b9d05a2a",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-case-72.tif",
+      "bytes": 290104,
+      "sha256": "9dfe75f768de796de9a6d7fa6ba343ba12f6786ccf5d12fa19f8d166596b28ba",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-locate-18.png",
+      "bytes": 163824,
+      "sha256": "e4f1d404de3d7545714c4f9982b13a962dbacf80fa362d354cb548b1ad64258f",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-locate-68.tif",
+      "bytes": 184256,
+      "sha256": "39556b0e0efb071fbff6da37e812ea3ed53ffc5e5ec14b8d70e6ed4ec0a46cb4",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-06040558.djvu",
+      "bytes": 4020710,
+      "sha256": "616279ce69c2518e4abfce5b5a556361e2c1dbda416b76a635cb51af4ef92138",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-68-full.png",
+      "bytes": 138879,
+      "sha256": "07d6d1da032b35d459927b87fb20d97b8fbc8c4082a21e41fd180c162a9337f9",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-69-full.png",
+      "bytes": 130508,
+      "sha256": "42c4fc2c28ec1c093c42865227fb283cb04f89dfc37754cf50a75af1f7dc10c0",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-3.png",
+      "bytes": 191568,
+      "sha256": "0666c12edc1773d205324d42a17dcab111dd6bc52cf778b1b883b8e623fab255",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/scan-audit/cadal-68.tif",
+      "bytes": 170278,
+      "sha256": "ae9e2f2b52fb386c94272338867e04a0500bf565ef7354a9c618288d0b019e94",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/xue-ji-corpus/research/djvu_reviews/BYCY_CADAL_2026-11-05.json",
+      "bytes": 10005,
+      "sha256": "1001150c0c636f1f5da3928fdc27c26fa1ad1dffde0dc80d63e7227fb4702378",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/xue-ji-corpus/research/samples/SELF_REVIEW_BYCY_CADAL_LONG_2026-11-05.md",
+      "bytes": 3334,
+      "sha256": "34ec8f8f83ab692f0de68a942e9ea049a8511dd3a345f183c7f38032034a1e0a",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/xue-ji-corpus/research/samples/SELF_REVIEW_BYCY_CADAL_P68_P71_2026-11-05.md",
+      "bytes": 2752,
+      "sha256": "5686adbade65fc1a699200d5f3cbad36a1e6347cf24f86a3415ea992121ba26c",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/xue-ji-corpus/research/samples/SELF_REVIEW_BYCY_CADAL_P72_2026-11-05.md",
+      "bytes": 1919,
+      "sha256": "49b7a72771c77b47b56572ad84691b0456228e56e300d94ef702db9fec7c7d8d",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/xue-ji-corpus/research/samples/BYCY_CADAL_BOUNDARY_INDEX_2026-11-05.md",
+      "bytes": 1547,
+      "sha256": "8372eff1693dc53e3a51f4d5ba2e02eb0f91062701817ad863ea4d3adb1f9fb5",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr/research/vernacular_reading/recovered_sources/CADAL06040558.djvu",
+      "bytes": 4020710,
+      "sha256": "616279ce69c2518e4abfce5b5a556361e2c1dbda416b76a635cb51af4ef92138",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr/research/djvu_reviews/BYCY_CADAL_2026-11-05.json",
+      "bytes": 10005,
+      "sha256": "1001150c0c636f1f5da3928fdc27c26fa1ad1dffde0dc80d63e7227fb4702378",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr/research/samples/SELF_REVIEW_BYCY_CADAL_LONG_2026-11-05.md",
+      "bytes": 3334,
+      "sha256": "34ec8f8f83ab692f0de68a942e9ea049a8511dd3a345f183c7f38032034a1e0a",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr/research/samples/SELF_REVIEW_BYCY_CADAL_P68_P71_2026-11-05.md",
+      "bytes": 2752,
+      "sha256": "5686adbade65fc1a699200d5f3cbad36a1e6347cf24f86a3415ea992121ba26c",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr/research/samples/SELF_REVIEW_BYCY_CADAL_P72_2026-11-05.md",
+      "bytes": 1919,
+      "sha256": "49b7a72771c77b47b56572ad84691b0456228e56e300d94ef702db9fec7c7d8d",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr/research/samples/BYCY_CADAL_BOUNDARY_INDEX_2026-11-05.md",
+      "bytes": 1547,
+      "sha256": "8372eff1693dc53e3a51f4d5ba2e02eb0f91062701817ad863ea4d3adb1f9fb5",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/wksy-final-work/research/djvu_reviews/BYCY_CADAL_2026-11-05.json",
+      "bytes": 10005,
+      "sha256": "1001150c0c636f1f5da3928fdc27c26fa1ad1dffde0dc80d63e7227fb4702378",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/wksy-final-work/research/samples/SELF_REVIEW_BYCY_CADAL_LONG_2026-11-05.md",
+      "bytes": 3334,
+      "sha256": "34ec8f8f83ab692f0de68a942e9ea049a8511dd3a345f183c7f38032034a1e0a",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/wksy-final-work/research/samples/SELF_REVIEW_BYCY_CADAL_P68_P71_2026-11-05.md",
+      "bytes": 2752,
+      "sha256": "5686adbade65fc1a699200d5f3cbad36a1e6347cf24f86a3415ea992121ba26c",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/wksy-final-work/research/samples/SELF_REVIEW_BYCY_CADAL_P72_2026-11-05.md",
+      "bytes": 1919,
+      "sha256": "49b7a72771c77b47b56572ad84691b0456228e56e300d94ef702db9fec7c7d8d",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/wksy-final-work/research/samples/BYCY_CADAL_BOUNDARY_INDEX_2026-11-05.md",
+      "bytes": 1547,
+      "sha256": "8372eff1693dc53e3a51f4d5ba2e02eb0f91062701817ad863ea4d3adb1f9fb5",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj02-scan-handoff-20261202/scripts/render_cadal.py",
+      "bytes": 1080,
+      "sha256": "eff2a52c0c8ae88b74a7fd202b9ffc945e8b70dc580e6713ab209658926309d2",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj02-scan-handoff-20261202/sources/cadal/CADAL06040559.djvu",
+      "bytes": 4626877,
+      "sha256": "a927629c0c67bc0d3c73b5495dd24a07f035d4717c806d055e1f699ab226e551",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj05-final-archive-20261207/payloads/cadal-exact-derivatives.zip",
+      "bytes": 73927798,
+      "sha256": "5fb9725142f8534f42f05883d9839869b25e38f8fdcac578e152f71d3073a69a",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj05-final-archive-20261207/payloads-small/cadal-exact-derivatives-08.zip",
+      "bytes": 7184559,
+      "sha256": "63ed9a49c1c0ebed7071cb1746e1675be565e2a09edd875359913639a16194c7",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj05-final-archive-20261207/payloads-small/cadal-exact-derivatives-09.zip",
+      "bytes": 7111504,
+      "sha256": "1bb063698c1bccbae2bd060795635892a1d408ece53d6f38ea5c174592a88d90",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj05-final-archive-20261207/payloads-small/cadal-exact-derivatives-01.zip",
+      "bytes": 7169667,
+      "sha256": "0e9e868aa59a1d847ed1a1e636763e28bb43699fc2ea0c2052f4088e804cebe8",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj05-final-archive-20261207/payloads-small/cadal-exact-derivatives-02.zip",
+      "bytes": 7086998,
+      "sha256": "95322f8f5393e99742356622e1d738e616a1eb428251c0a215c9ddaf98197a9c",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj05-final-archive-20261207/payloads-small/cadal-exact-derivatives-03.zip",
+      "bytes": 7085814,
+      "sha256": "8b011e809a719f64df84afc6dadb07f53bdf8692ff07bd71ee36b6845bcbee9b",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj05-final-archive-20261207/payloads-small/cadal-exact-derivatives-07.zip",
+      "bytes": 7152288,
+      "sha256": "bcc4d71cf1970deae8a55220db241b8f451073e915bc988a59c93002898e65e5",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj05-final-archive-20261207/payloads-small/cadal-exact-derivatives-06.zip",
+      "bytes": 7187933,
+      "sha256": "e67c8d74e89a673abafa66b878ab35fb2bc06de5b318a930fa2221b6a51b5c0f",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj05-final-archive-20261207/payloads-small/cadal-exact-derivatives-10.zip",
+      "bytes": 7123639,
+      "sha256": "d6ca24fcd47aa152aed0f84446c86c3ebda2f0a7a4489bde3d58dd71fbad0444",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj05-final-archive-20261207/payloads-small/cadal-exact-derivatives-04.zip",
+      "bytes": 7195638,
+      "sha256": "c11f221964bc247d0347684d5c3e064f013df226e5a0af09c60f96edacffc385",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj05-final-archive-20261207/payloads-small/cadal-exact-derivatives-05.zip",
+      "bytes": 7065088,
+      "sha256": "1807ff35cc995728b2eb64a86ebd9ad476719bdf631cfbafbc9e4e56ba92ad85",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj05-final-archive-20261207/payloads-small/cadal-exact-derivatives-11.zip",
+      "bytes": 2564890,
+      "sha256": "ee436839924980a0ed7505ab332b1abdda8b912a11136fc5147dd2a669e19269",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    },
+    {
+      "path": "$SOURCE_HOME/Documents/ChatGPT/中医大模型/xj05-scan-witnesses-local/delivery/cadal_mapping_audit.json",
+      "bytes": 1762,
+      "sha256": "6bab3af23f8905250c5cc4782cfd36b061b3ba089582549df449707e8c58c30f",
+      "ke03_ledger_matches": [],
+      "classification": "other_specialty_scan_or_delivery; no KE03 identifier or witness catalogue match"
+    }
+  ],
+  "candidate_summary": {
+    "files": 81,
+    "bytes": 207215640,
+    "matches_to_ke03_ledger_hashes": 0,
+    "disposition": "All 81 are identifiable Xue Ji case/scan/other-specialty delivery assets, not KE03 materia-medica witness catalogue items. No-match hashes are NOT treated as proof of duplication. No unrelated assets copied to KE03."
+  },
+  "limitations": [
+    "Scoped source-side audit of this accessible Mac, not proof that no files exist anywhere",
+    "No deleted-file recovery, Time Machine/backup/cloud/offline-volume audit",
+    "Filename and conventional-entrypoint discovery cannot exclude arbitrarily renamed KE03 content outside identified project directories",
+    "Codex app data discovery limited to depth 5; browser caches, logs, credential stores and unrelated personal content excluded",
+    "No hardware serial/device identity comparison was requested or collected"
+  ],
+  "result": {
+    "status": "completed_in_accessible_project_scope",
+    "ke03_uncommitted_files_identified": 0,
+    "ke03_unpushed_commits_identified": 0,
+    "ke03_stashes_identified": 0,
+    "new_ke03_unique_assets_identified": 0,
+    "new_binary_assets_uploaded": 0,
+    "known_ke03_recovery_tasks_left_to_recipient": 0,
+    "inaccessible_required_known_directories": [],
+    "original_mac_and_old_worktree_unavailable_blocker": "resolved for the actual inspected roots; historical Linux-only result retained as prior evidence"
+  }
+}

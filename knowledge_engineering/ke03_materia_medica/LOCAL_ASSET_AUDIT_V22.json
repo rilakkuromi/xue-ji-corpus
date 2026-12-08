@@ -1,9 +1,94 @@
 {
   "version": "2.2",
   "date": "2026-12-08",
-  "scope": "KE-03 source-side audit; actual visible runtime only; do not equate with old Mac",
-  "prior_handoff_sha": "b7084b5cde9edb2f54de896376c981100945874a",
+  "scope": "KE03 source-side Mac audit completed within documented accessible roots; prior Linux audit retained separately",
+  "prior_handoff_sha": "971263b0bd3a7482c331d304d735da6aad4be241",
   "actual_runtime": {
+    "system": "Darwin",
+    "release": "25.5.0",
+    "machine": "arm64",
+    "mounted_volume_observation": "/Volumes/Macintosh HD only; no separate old-device or backup volume mounted",
+    "checked_roots": [
+      "$SOURCE_HOME/Downloads",
+      "$SOURCE_HOME/Documents/Codex",
+      "$SOURCE_HOME/Documents/ChatGPT/中医大模型",
+      "$SOURCE_HOME/.codex/.chatgpt-projects",
+      "$SOURCE_HOME/.codex/tmp"
+    ],
+    "filesystem_errors": []
+  },
+  "historical_search": {
+    "scope": "KE03 original/continuation dialogues, project files and HO-02 source-side audit results",
+    "result": "No specific additional local-only KE03 file, worktree or unpushed commit located; remote-only method because earlier local Git DNS failure; no actual old Mac HO-02 audit completion evidence found. This does not establish absence.",
+    "other_specialties": "Do not classify XJ-02/XJ-05/KE-02 assets as KE-03.",
+    "time_scope": "Prior remote/container search retained as historical evidence; superseded for actual Mac access by current audit."
+  },
+  "old_mac": {
+    "audit_id": "KE03-LOCAL-MAC-20261208",
+    "path": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json",
+    "evidence_path": "knowledge_engineering/ke03_materia_medica/archive/LOCAL_MAC_AUDIT_EVIDENCE_20261208.json",
+    "evidence_sha256": "2c2295b239ce3c95fbcf99ce7293024c5ffd3c304362385e969ea6738f1f773c",
+    "evidence_bytes": 73016,
+    "readback_receipt_path": "knowledge_engineering/ke03_materia_medica/archive/LOCAL_MAC_AUDIT_READBACK_20261208.json",
+    "baseline_commit": "971263b0bd3a7482c331d304d735da6aad4be241",
+    "fixed_snapshot_rule": "Coordinator pins the containing final commit; the later readback receipt records the exact payload commit. No self-referential commit SHA is fabricated.",
+    "status": "completed_in_accessible_project_scope",
+    "git_worktrees_checked": 4,
+    "file_names_examined": 18137,
+    "project_candidates_byte_hashed": 81,
+    "candidate_bytes": 207215640,
+    "download_zip_member_directories_checked": 29,
+    "local_ke03_refs_checked": 19,
+    "local_ke03_ref_exact_registered_matches": 18,
+    "local_ke03_old_primary_already_contained": 1,
+    "new_ke03_unique_assets_identified": 0,
+    "known_ke03_asset_recovery_tasks_for_recipient": 0,
+    "old_device_status": "actual Mac Downloads, historical Codex project directory and four local project Git worktrees accessed and checked",
+    "scope": "Actual source-side accessible Mac roots; no whole-device/backup/deleted-file completeness claim",
+    "model_preference": {
+      "requested": "GPT-6.2 Sol Light",
+      "active_model_verified": false,
+      "reason": "No model-switch tool exposed; native Codex app access explicitly denied by computer-use tool. No claim of model switch."
+    },
+    "checked_roots": [
+      "$SOURCE_HOME/Downloads",
+      "$SOURCE_HOME/Documents/Codex",
+      "$SOURCE_HOME/Documents/ChatGPT/中医大模型",
+      "$SOURCE_HOME/.codex/.chatgpt-projects",
+      "$SOURCE_HOME/.codex/tmp"
+    ],
+    "limitations": [
+      "Scoped source-side audit of this accessible Mac, not proof that no files exist anywhere",
+      "No deleted-file recovery, Time Machine/backup/cloud/offline-volume audit",
+      "Filename and conventional-entrypoint discovery cannot exclude arbitrarily renamed KE03 content outside identified project directories",
+      "Codex app data discovery limited to depth 5; browser caches, logs, credential stores and unrelated personal content excluded",
+      "No hardware serial/device identity comparison was requested or collected"
+    ],
+    "findings": {
+      "status": "completed_in_accessible_project_scope",
+      "ke03_uncommitted_files_identified": 0,
+      "ke03_unpushed_commits_identified": 0,
+      "ke03_stashes_identified": 0,
+      "new_ke03_unique_assets_identified": 0,
+      "new_binary_assets_uploaded": 0,
+      "known_ke03_recovery_tasks_left_to_recipient": 0,
+      "inaccessible_required_known_directories": [],
+      "original_mac_and_old_worktree_unavailable_blocker": "resolved for the actual inspected roots; historical Linux-only result retained as prior evidence"
+    },
+    "authorization": "Current user request authorizes project-scoped read-only local inspection and archival to rilakkuromi/xue-ji-corpus specialty branch; no repeat permission needed for this scope"
+  },
+  "policy": {
+    "no_new_research": true,
+    "no_main_changes": true,
+    "no_personal_or_unrelated_files_uploaded": true
+  },
+  "result": "Actual Mac scoped audit completed; 4 Git worktrees, 81 project candidate files hashed, no KE03-only uncommitted/unpushed/stashed/download asset identified. Known KE03 assets already durable; no duplicate binary upload. Prior Linux unavailability no longer describes the inspected Mac scope. Limits are explicit.",
+  "previous_old_mac_assessment": {
+    "status": "blocked_unavailable",
+    "required": "Actual read-only file access to originating Mac Downloads, relevant historical Work/Codex workspace directories and local repository worktrees. Need scope evidence, git status --porcelain, git branch -vv, git log --branches --not --remotes, git stash list and content hashes of relevant unique assets; verify then persist any discovered files without secrets or unrelated user data.",
+    "handoff": "Desktop Work handoff offered but not accepted in this turn. No old device access granted. A source-side audit must be completed in a connected local session, not delegated to recipient. No duplicate asset upload or false completion claim."
+  },
+  "prior_linux_runtime": {
     "platform": "Linux container",
     "pwd": "/",
     "mount": "overlay (not Mac device mount)",
@@ -103,22 +188,7 @@
     "files_scanned": 10,
     "bytes": 72554633,
     "hash_match": 10,
-    "unregistered_unique_files_in_checked_runtime": 0
-  },
-  "historical_search": {
-    "scope": "KE03 original/continuation dialogues, project files and HO-02 source-side audit results",
-    "result": "No specific additional local-only KE03 file, worktree or unpushed commit located; remote-only method because earlier local Git DNS failure; no actual old Mac HO-02 audit completion evidence found. This does not establish absence.",
-    "other_specialties": "Do not classify XJ-02/XJ-05/KE-02 assets as KE-03."
-  },
-  "old_mac": {
-    "status": "blocked_unavailable",
-    "required": "Actual read-only file access to originating Mac Downloads, relevant historical Work/Codex workspace directories and local repository worktrees. Need scope evidence, git status --porcelain, git branch -vv, git log --branches --not --remotes, git stash list and content hashes of relevant unique assets; verify then persist any discovered files without secrets or unrelated user data.",
-    "handoff": "Desktop Work handoff offered but not accepted in this turn. No old device access granted. A source-side audit must be completed in a connected local session, not delegated to recipient. No duplicate asset upload or false completion claim."
-  },
-  "policy": {
-    "no_new_research": true,
-    "no_main_changes": true,
-    "no_personal_or_unrelated_files_uploaded": true
-  },
-  "result": "All 10 files actually visible at initial scan matched known archive/report hashes; 0 additional identified unique files in scanned scope. Old-device-only items remain unknown."
+    "unregistered_unique_files_in_checked_runtime": 0,
+    "historical_scope_note": "Prior Linux container evidence, not current runtime. Ten ZIP checks not repeated."
+  }
 }

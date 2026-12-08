@@ -1,6 +1,6 @@
 {
   "version": "2.2",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "specialty": "KE-03",
   "purpose": "device/account/chat-independent preservation only; no research expansion",
   "repository": "rilakkuromi/xue-ji-corpus",
@@ -144,18 +144,11 @@
   },
   "remaining_transfer_blockers": [
     {
-      "item": "Original Mac/old execution environment unknown-only local files or unpushed commits",
-      "status": "blocked: old Mac and historical worktrees not mounted, desktop Work handoff not accepted",
-      "owner": "project-level old-device asset audit, not new research Agent",
-      "evidence": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json",
-      "verified_scope": "10/10 currently accessible ZIPs matched and CRC passed; 0 identified new files"
-    },
-    {
       "item": "Project-level root PROJECT_HANDOFF.md",
-      "status": "not found in observed main; coordinator must register single PROJECT_REGISTRATION.json and fixed final SHA; no direct main modifications by KE03"
+      "status": "2026-12-08 GitHub contents GET on main returned 404. Coordinator records this registration and final fixed SHA; KE03 does not modify main."
     }
   ],
-  "handoff_ready": "All known remote research, prior temporary artifact unique content, and all four previously acquired PDF originals durably preserved in master. No known PDF custody gap remains. Current-runtime audit closed; actual old-device-only scope remains inaccessible, and central registration remains coordinator-managed. No new research required for transfer.",
+  "handoff_ready": "All known KE03 research and acquired assets durable; actual source-side Mac scoped audit complete, zero new KE03 unique assets identified, no known recipient asset-restoration task. Project-level registry integration remains coordinator-managed; no main changes. Readback receipt records actual payload verification.",
   "research_policy": "No new research, no clinical use, no main changes.",
   "cadal_permanent_archive": {
     "id": "KE03-W-CADAL06048808",
@@ -198,6 +191,40 @@
     "rights_url": "https://cadal.edu.cn/index/copyrightStatement"
   },
   "local_asset_audit": {
+    "audit_id": "KE03-LOCAL-MAC-20261208",
+    "path": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json",
+    "evidence_path": "knowledge_engineering/ke03_materia_medica/archive/LOCAL_MAC_AUDIT_EVIDENCE_20261208.json",
+    "evidence_sha256": "2c2295b239ce3c95fbcf99ce7293024c5ffd3c304362385e969ea6738f1f773c",
+    "evidence_bytes": 73016,
+    "readback_receipt_path": "knowledge_engineering/ke03_materia_medica/archive/LOCAL_MAC_AUDIT_READBACK_20261208.json",
+    "baseline_commit": "971263b0bd3a7482c331d304d735da6aad4be241",
+    "fixed_snapshot_rule": "Coordinator pins the containing final commit; the later readback receipt records the exact payload commit. No self-referential commit SHA is fabricated.",
+    "status": "completed_in_accessible_project_scope",
+    "git_worktrees_checked": 4,
+    "file_names_examined": 18137,
+    "project_candidates_byte_hashed": 81,
+    "candidate_bytes": 207215640,
+    "download_zip_member_directories_checked": 29,
+    "local_ke03_refs_checked": 19,
+    "local_ke03_ref_exact_registered_matches": 18,
+    "local_ke03_old_primary_already_contained": 1,
+    "new_ke03_unique_assets_identified": 0,
+    "known_ke03_asset_recovery_tasks_for_recipient": 0,
+    "old_device_status": "actual Mac Downloads, historical Codex project directory and four local project Git worktrees accessed and checked",
+    "scope": "Actual source-side accessible Mac roots; no whole-device/backup/deleted-file completeness claim",
+    "model_preference": {
+      "requested": "GPT-6.2 Sol Light",
+      "active_model_verified": false,
+      "reason": "No model-switch tool exposed; native Codex app access explicitly denied by computer-use tool. No claim of model switch."
+    }
+  },
+  "known_previous_pdfs": {
+    "permanently_archived": 4,
+    "total": 4,
+    "bytes": 163953596,
+    "pages": 1238
+  },
+  "prior_linux_local_asset_audit": {
     "path": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json",
     "commit": "4c48eded0905b79ef0871fcdff9bc4f6c599dc5e",
     "files_scanned": 10,
@@ -208,10 +235,21 @@
     "old_device_status": "blocked: old Mac and historical worktrees not mounted, desktop Work handoff not accepted",
     "scope": "current visible Linux execution environment and accessible historical records only; not a full original-device audit"
   },
-  "known_previous_pdfs": {
-    "permanently_archived": 4,
-    "total": 4,
-    "bytes": 163953596,
-    "pages": 1238
-  }
+  "resolved_transfer_blockers": [
+    {
+      "item": "Original Mac/old execution environment unknown-only local files or unpushed commits",
+      "status": "blocked: old Mac and historical worktrees not mounted, desktop Work handoff not accepted",
+      "owner": "project-level old-device asset audit, not new research Agent",
+      "evidence": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json",
+      "verified_scope": "10/10 currently accessible ZIPs matched and CRC passed; 0 identified new files",
+      "resolution": "Resolved by actual Mac scoped read-only audit; see evidence. No new KE03 asset found. Prior unavailable statement is historical only."
+    }
+  ],
+  "source_side_audit_limitations": [
+    "Scoped source-side audit of this accessible Mac, not proof that no files exist anywhere",
+    "No deleted-file recovery, Time Machine/backup/cloud/offline-volume audit",
+    "Filename and conventional-entrypoint discovery cannot exclude arbitrarily renamed KE03 content outside identified project directories",
+    "Codex app data discovery limited to depth 5; browser caches, logs, credential stores and unrelated personal content excluded",
+    "No hardware serial/device identity comparison was requested or collected"
+  ]
 }

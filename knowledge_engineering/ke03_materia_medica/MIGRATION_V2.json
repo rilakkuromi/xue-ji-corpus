@@ -1,6 +1,6 @@
 {
   "version": "2.2",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "master_repo": "rilakkuromi/xue-ji-corpus",
   "historical_repo": "caic99/xue-ji-corpus",
   "historical_main": "0b6208d000c0ef2823456a970f60b14782183dfa",
@@ -224,7 +224,7 @@
     "asset_register_commit": "50f6b316ed64ffaad3f3b341dbc599e7d55d0a8a"
   },
   "unknowns": [
-    "unlabelled historical branches and local-only commits/files cannot be excluded",
+    "Actual Mac source-side audit completed in registered roots. Unlabelled files outside discovery scope, deleted files and offline backups remain outside the completeness claim; no known KE03 recovery gap found.",
     "API comparison is not global baseline reconciliation",
     "No new master PR before coordinator clearance"
   ],
@@ -240,6 +240,34 @@
     "status": "success"
   },
   "local_asset_audit": {
+    "audit_id": "KE03-LOCAL-MAC-20261208",
+    "path": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json",
+    "evidence_path": "knowledge_engineering/ke03_materia_medica/archive/LOCAL_MAC_AUDIT_EVIDENCE_20261208.json",
+    "evidence_sha256": "2c2295b239ce3c95fbcf99ce7293024c5ffd3c304362385e969ea6738f1f773c",
+    "evidence_bytes": 73016,
+    "readback_receipt_path": "knowledge_engineering/ke03_materia_medica/archive/LOCAL_MAC_AUDIT_READBACK_20261208.json",
+    "baseline_commit": "971263b0bd3a7482c331d304d735da6aad4be241",
+    "fixed_snapshot_rule": "Coordinator pins the containing final commit; the later readback receipt records the exact payload commit. No self-referential commit SHA is fabricated.",
+    "status": "completed_in_accessible_project_scope",
+    "git_worktrees_checked": 4,
+    "file_names_examined": 18137,
+    "project_candidates_byte_hashed": 81,
+    "candidate_bytes": 207215640,
+    "download_zip_member_directories_checked": 29,
+    "local_ke03_refs_checked": 19,
+    "local_ke03_ref_exact_registered_matches": 18,
+    "local_ke03_old_primary_already_contained": 1,
+    "new_ke03_unique_assets_identified": 0,
+    "known_ke03_asset_recovery_tasks_for_recipient": 0,
+    "old_device_status": "actual Mac Downloads, historical Codex project directory and four local project Git worktrees accessed and checked",
+    "scope": "Actual source-side accessible Mac roots; no whole-device/backup/deleted-file completeness claim",
+    "model_preference": {
+      "requested": "GPT-6.2 Sol Light",
+      "active_model_verified": false,
+      "reason": "No model-switch tool exposed; native Codex app access explicitly denied by computer-use tool. No claim of model switch."
+    }
+  },
+  "prior_linux_local_asset_audit": {
     "path": "knowledge_engineering/ke03_materia_medica/LOCAL_ASSET_AUDIT_V22.json",
     "commit": "4c48eded0905b79ef0871fcdff9bc4f6c599dc5e",
     "files_scanned": 10,
