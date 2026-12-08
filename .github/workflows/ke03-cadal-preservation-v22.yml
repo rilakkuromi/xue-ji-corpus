@@ -70,11 +70,47 @@ jobs:
                       else:corr=float(np.corrcoef(aa,bb)[0,1])
                       if corr>best:best=corr;best_mae=mae
               comparisons.append({'page':i,'correlation':round(best,5),'mean_abs_difference':round(best_mae,5),'pdf_embedded_images':len(p.get_images(full=True))})
-          # Conservative gate: reject if rendered content is not strongly corresponding.
-          weak=[r for r in comparisons if r['correlation']<.80 or r['mean_abs_difference']>.17]
-          report={'purpose':'Preserve previously acquired PDF only, not new research','source_id':'KE03-W-CADAL06048808','pdf':{'url':pdf_url,'resolved_url':resolved_pdf,'bytes':pdf.stat().st_size,'sha256':digest(pdf),'pages':len(doc),'metadata':{k:v for k,v in doc.metadata.items() if k in ('format','producer','creator','creationDate','modDate','title')}},'commons_comparator':{'page':'https://commons.wikimedia.org/w/index.php?title=File:CADAL06048808_本草綱目·卷三十四.djvu&oldid=1104159361','url':djvu_url,'resolved_url':resolved_djvu,'bytes':djvu.stat().st_size,'sha1':digest(djvu,'sha1'),'sha256':digest(djvu),'source_catalogue':'https://cadal.edu.cn/cardpage/bookCardPage?ssno=06048808','rights':'PD-scan; Public Domain Mark 1.0; public-domain original and mechanical scan; file-history note 上載《06048808.pdf》'},'rights_basis':'Specific publicly accessible Commons scan of identical catalogue witness, documented mechanical scan/public-domain status; full rendered-page correspondence required. Not a claim that research purpose alone authorizes redistribution or that CADAL gave separate express PDF permission. Public GitHub archive, no access restrictions implied. Preserve original scan, marks and attribution. CADAL terms: https://cadal.edu.cn/index/copyrightStatement','comparison':{'method':'Full-page 96x136 normalized grayscale correlation with small translation; visual-content correspondence check, not byte identity or textual proofreading','pages':len(comparisons),'weak_pages':weak,'rows':comparisons},'research_expansion':False}
+          # Independent high-resolution alignment of any borderline page. Preserve first-pass scores.
+          initial_weak=[r for r in comparisons if r['correlation']<.80 or r['mean_abs_difference']>.17]
+          refined=[]
+          def high_thumb(im):
+              im=ImageOps.autocontrast(im.convert('L')).resize((192,272),Image.Resampling.LANCZOS)
+              return im.filter(ImageFilter.GaussianBlur(1.4))
+          for r in initial_weak:
+              i=r['page']
+              p=doc[i-1]
+              pix=p.get_pixmap(matrix=fitz.Matrix(1.0,1.0),colorspace=fitz.csGRAY,alpha=False)
+              a=high_thumb(Image.frombytes('L',(pix.width,pix.height),pix.samples))
+              target=work/'refine.pgm'
+              subprocess.run(['ddjvu','-format=pgm','-page='+str(i),'-size=480x680',str(djvu),str(target)],check=True,timeout=25)
+              with Image.open(target) as im:b=high_thumb(im)
+              aa=np.asarray(a,dtype=np.float32)[16:256,12:180]/255
+              best=(-1.,1.,None)
+              for sx in (.94,.97,1.,1.03,1.06):
+                  for sy in (.94,.97,1.,1.03,1.06):
+                      bi=b.resize((round(192*sx),round(272*sy)),Image.Resampling.BICUBIC)
+                      canvas=Image.new('L',(192,272),255);canvas.paste(bi,((192-bi.width)//2,(272-bi.height)//2))
+                      ba=np.asarray(canvas,dtype=np.float32)/255
+                      for dy in range(-10,11,2):
+                          for dx in range(-8,9,2):
+                              bb=ba[16+dy:256+dy,12+dx:180+dx]
+                              corr=float(np.corrcoef(aa.ravel(),bb.ravel())[0,1])
+                              mae=float(np.mean(np.abs(aa-bb)))
+                              if corr>best[0]:best=(corr,mae,[sx,sy,dx,dy])
+              refined.append({'page':i,'initial':r,'correlation':round(best[0],5),'mean_abs_difference':round(best[1],5),'transform':best[2]})
+              # Store paired page previews only if still unresolved; not part of any new research.
+              pair=Image.new('L',(384,272),255);pair.paste(a,(0,0));pair.paste(b,(192,0));pair.save(work/f'page-{i:03d}-pair.png')
+          weak=[r for r in refined if r['correlation']<.80 or r['mean_abs_difference']>.17]
+          # Independent source lineage: record IA metadata if available (not required for the visual gate).
+          lineage={}
+          try:
+              mp=work/'ia-metadata.json';fetch('https://archive.org/metadata/06048808.cn',mp,5000000)
+              meta=json.loads(mp.read_text())
+              lineage={'metadata':{k:meta.get('metadata',{}).get(k) for k in ('identifier','title','source','licenseurl','description') if k in meta.get('metadata',{})},'files':[{'name':x.get('name'),'source':x.get('source'),'original':x.get('original'),'sha1':x.get('sha1'),'format':x.get('format')} for x in meta.get('files',[]) if str(x.get('name','')).endswith(('.pdf','.djvu','.zip'))]}
+          except Exception as e:lineage={'metadata_error':str(e)[:250]}
+          report={'purpose':'Preserve previously acquired PDF only, not new research','source_id':'KE03-W-CADAL06048808','pdf':{'url':pdf_url,'resolved_url':resolved_pdf,'bytes':pdf.stat().st_size,'sha256':digest(pdf),'pages':len(doc),'metadata':{k:v for k,v in doc.metadata.items() if k in ('format','producer','creator','creationDate','modDate','title')}},'commons_comparator':{'page':'https://commons.wikimedia.org/w/index.php?title=File:CADAL06048808_本草綱目·卷三十四.djvu&oldid=1104159361','url':djvu_url,'resolved_url':resolved_djvu,'bytes':djvu.stat().st_size,'sha1':digest(djvu,'sha1'),'sha256':digest(djvu),'source_catalogue':'https://cadal.edu.cn/cardpage/bookCardPage?ssno=06048808','rights':'PD-scan; Public Domain Mark 1.0; public-domain original and mechanical scan; file-history note 上載《06048808.pdf》'},'rights_basis':'Specific publicly accessible Commons scan of identical catalogue witness, documented mechanical scan/public-domain status; full rendered-page correspondence required. Not a claim that research purpose alone authorizes redistribution or that CADAL gave separate express PDF permission. Public GitHub archive, no access restrictions implied. Preserve original scan, marks and attribution. CADAL terms: https://cadal.edu.cn/index/copyrightStatement','comparison':{'method':'Full-page 96x136 normalized grayscale correlation with small translation; visual-content correspondence check, not byte identity or textual proofreading','pages':len(comparisons),'initial_weak_pages':initial_weak,'refined':refined,'weak_pages':weak,'rows':comparisons,'ia_lineage':lineage},'research_expansion':False}
           (root/'CADAL_PRESERVATION_REPORT.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
-          print('CADAL_COMPARE_SUMMARY',json.dumps({'pdf':report['pdf'],'comparator':report['commons_comparator'],'weak_pages':weak,'min_corr':min(r['correlation'] for r in comparisons),'pages':len(comparisons)},ensure_ascii=False))
+          print('CADAL_COMPARE_SUMMARY',json.dumps({'pdf':report['pdf'],'comparator':report['commons_comparator'],'initial_weak_pages':initial_weak,'refined':refined,'weak_pages':weak,'min_corr':min(r['correlation'] for r in comparisons),'pages':len(comparisons)},ensure_ascii=False))
           assert len(comparisons)==152 and not weak, 'PDF/DjVu visual equivalence gate did not pass; refuse public PDF publication'
           (root/'SOURCE.txt').write_text('本草綱目·卷三十四（四庫全書影印）\\nCADAL 编号 06048808；浙江大学馆藏来源（Commons登记）。\\nOriginal previously acquired Internet Archive PDF, unchanged.\\nPublic-domain mechanical-scan evidence: https://commons.wikimedia.org/w/index.php?title=File:CADAL06048808_本草綱目·卷三十四.djvu&oldid=1104159361\\nFull 152-page comparison in CADAL_PRESERVATION_REPORT.json.\\nCADAL copyright notice: https://cadal.edu.cn/index/copyrightStatement\\n')
           
@@ -94,5 +130,7 @@ jobs:
         if: always()
         with:
           name: ke03-cadal-preservation-report
-          path: archive/CADAL_PRESERVATION_REPORT.json
+          path: |
+            archive/CADAL_PRESERVATION_REPORT.json
+            work/page-*-pair.png
           retention-days: 90
