@@ -1,3 +1,6 @@
+# V2.1 接收说明
+完整三份PDF从 [GitHub Release](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1) 取得；独立复验及完整恢复 [run 47975100052](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975100052) 已通过。原账号私人存储、旧设备不是运行前置条件。未穷尽的历史环境归档属于移交方职责，不是接收方的补归档任务。以下为研究接续说明，未完成研究不影响已知资产恢复。
+
 # XJ-05-SCAN 新执行者接续指令
 
 你独立接续 XJ-05-SCAN《明医杂著》六卷书影，主控仓库 `rilakkuromi/xue-ji-corpus`，专项分支 `research/xj05-scan-witnesses`，工作目录 `research/expansion/xj05-scan-witnesses/`。先从提供本文件链接中的固定提交读取本文件和 HANDOFF.md。原有证据锚定 `9e628640caf7fc44de4b3cfed350164c51fd83c6`。历史上游 `caic99/xue-ji-corpus` 只作溯源。不得改两处 main、强推或合并，不改 XJ-05 主研究候选、归属或冻结正文。
