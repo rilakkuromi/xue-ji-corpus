@@ -1,3 +1,6 @@
+# V2.1 最新状态
+由总控直接读取 START_HERE.md 与 V21_ACCEPTANCE.json，不需要任何历史交流。三份PDF、四件DjVu、ZIP及固定证据、六卷电子底本、143候选和状态独立恢复已通过（run 47975100052）。SCAN最新交接固定 3132155f245652ec0b03b8d4ea45196c2cf35405。未穷尽的历史工作站资产由归档方清查，不列为接收者的研究任务。
+
 # 最新接收入口
 优先读 START_HERE.md。三份PDF以 https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1 为直接取得入口，external_originals.json 为校验清单；归档方负责原环境盘点，不将该义务转嫁给接收方。
 
