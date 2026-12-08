@@ -44,11 +44,22 @@
     },
     {
       "branch": "research/xj04-furen-liangfang",
-      "sha": "fa2aa92b406d5183182f2da9523cecd4b41e825c",
+      "sha": "459c1913a44ce679779237aadee4ecf2e831f82d",
       "path": "research/expansion/xj04-furen-liangfang/HANDOFF.md",
-      "blob_sha": "a83399a0b11eccd640fbe2553e74595afd7bf8ec",
-      "status": "entry_read",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/fa2aa92b406d5183182f2da9523cecd4b41e825c/research/expansion/xj04-furen-liangfang/HANDOFF.md"
+      "blob_sha": "4e160b03d9eeb011db817136ec431c5fe6d92617",
+      "status": "controlled_assets_uploaded_recipient_access_pending",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/459c1913a44ce679779237aadee4ecf2e831f82d/research/expansion/xj04-furen-liangfang/HANDOFF.md",
+      "asset_manifest_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/459c1913a44ce679779237aadee4ecf2e831f82d/research/expansion/xj04-furen-liangfang/handoff/CONTROLLED_ASSET_TRANSFER_20261208.json",
+      "acceptance_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/459c1913a44ce679779237aadee4ecf2e831f82d/research/expansion/xj04-furen-liangfang/handoff/TRANSFER_ACCEPTANCE_20261208.json",
+      "asset_status": {
+        "package_count": 5,
+        "part_count": 26,
+        "bytes": 237028989,
+        "destination_hashes_matched": 26,
+        "recipient_access": "not_granted_or_tested",
+        "original_device_inventory": "current_visible_31_matched_original_device_unverified"
+      },
+      "observed_date": "2026-12-08"
     },
     {
       "branch": "research/xj04-furen-liangfang-validation",
