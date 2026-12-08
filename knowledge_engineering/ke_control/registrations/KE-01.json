@@ -3,9 +3,9 @@
   "id": "KE-01",
   "repository": "rilakkuromi/xue-ji-corpus",
   "branch": "research/ke01-handoff-v2",
-  "fixed_commit": "04bbd47204ce424cfab2796da88b52c9e9d68c74",
+  "fixed_commit": "5c232ff10d6d5206a66332e5dd0d7e9a62c19578",
   "registration_path": "knowledge_engineering/ke01_symptom_semantics/SPECIALTY_REGISTRATION.json",
-  "registration_git_blob": "8536ed2ac98d367d22307ac2d6e8ffbf6f5935ea",
+  "registration_git_blob": "d386863fd414fa7797e29051a343e3bf882e138e",
   "entry_path": "knowledge_engineering/ke01_symptom_semantics/HANDOFF.md",
   "asset_recovery": {
     "status": "all_known_entries_recovered_and_hashed",
@@ -35,9 +35,9 @@
     ],
     "observed_date": "2026-12-07"
   },
-  "status": "known_asset_bytes_verified; prior_clean_checkout_passed; bounded_workstation_audit_complete_no_unique_KE01_assets; shared_materials_project_registry_and_receiving_access_pending",
+  "status": "strict_V21_not_fully_accepted; known_146_payload_restore_passed; shared_assets_and_recipient_access_pending",
   "coordination": "Additive specialist inbound registration for project total control; do not replace shared registry or modify main; consume this entry from PROJECT_HANDOFF.md and central registry.",
-  "previous_fixed_commit": "f19475298f555f338883cfc1405213e3d3dff2d6",
+  "previous_fixed_commit": "04bbd47204ce424cfab2796da88b52c9e9d68c74",
   "legacy_local_audit": {
     "path": "knowledge_engineering/ke01_symptom_semantics/legacy_local_audit_20261208.json",
     "bytes": 16525,
@@ -62,6 +62,34 @@
     "existing_registry_matches_instances": 6,
     "shared_unique_contents_without_confirmed_lawful_recipient_storage": 7,
     "other_local_commit_candidates": 4,
-    "instruction": "Project-level total control owns shared source rights, lawful durable recipient storage, unified entry and receiving identity permissions. No manual specialty prompt forwarding. No new KE-01 payload asset identified; do not certify these shared assets as transferred."
+    "instruction": "Coordinate lawful durable shared storage; 4 uploaded draft Release assets remain access-unverified, 3 originals lack confirmed durable copy; verify recipient account, project entry and general CI. No manual prompt forwarding.",
+    "latest_v21_audit": {
+      "path": "knowledge_engineering/ke01_symptom_semantics/V21_INDEPENDENT_TAKEOVER_AUDIT_20261208.json",
+      "ref": "7f9ad23c7b57c166b560882120979863faead2a4",
+      "known_payload": "146/146 prior actual recovery; independent clean run success",
+      "shared_status": {
+        "git_originals": 4,
+        "published_release_metadata_match": 1,
+        "draft_release_uploaded_access_unverified": 4,
+        "durable_copy_unconfirmed": 3
+      },
+      "project_entry_and_recipient_access": "pending",
+      "global_ci": "47811062114 publication metadata boundary failure",
+      "research_frozen": true
+    }
+  },
+  "transfer_acceptance_v21": {
+    "path": "knowledge_engineering/ke01_symptom_semantics/V21_INDEPENDENT_TAKEOVER_AUDIT_20261208.json",
+    "ref": "7f9ad23c7b57c166b560882120979863faead2a4",
+    "known_payload": "146/146 prior actual recovery; independent clean run success",
+    "shared_status": {
+      "git_originals": 4,
+      "published_release_metadata_match": 1,
+      "draft_release_uploaded_access_unverified": 4,
+      "durable_copy_unconfirmed": 3
+    },
+    "project_entry_and_recipient_access": "pending",
+    "global_ci": "47811062114 publication metadata boundary failure",
+    "research_frozen": true
   }
 }
