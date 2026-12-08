@@ -3,9 +3,9 @@
   "id": "KE-01",
   "repository": "rilakkuromi/xue-ji-corpus",
   "branch": "research/ke01-handoff-v2",
-  "fixed_commit": "5c232ff10d6d5206a66332e5dd0d7e9a62c19578",
+  "fixed_commit": "1b1aafbc5e60fe767e1016bbb715c193be3913b3",
   "registration_path": "knowledge_engineering/ke01_symptom_semantics/SPECIALTY_REGISTRATION.json",
-  "registration_git_blob": "d386863fd414fa7797e29051a343e3bf882e138e",
+  "registration_git_blob": "36b696df7b7a5f3c26a28bbd472b00fb310a2bb1",
   "entry_path": "knowledge_engineering/ke01_symptom_semantics/HANDOFF.md",
   "asset_recovery": {
     "status": "all_known_entries_recovered_and_hashed",
@@ -35,9 +35,9 @@
     ],
     "observed_date": "2026-12-07"
   },
-  "status": "strict_V21_not_fully_accepted; known_146_payload_restore_passed; shared_assets_and_recipient_access_pending",
+  "status": "strict_V21_not_fully_accepted; known_146_payload_restore_passed; shared_assets_and_recipient_access_pending; publication_metadata_remediated_full_CI_pending",
   "coordination": "Additive specialist inbound registration for project total control; do not replace shared registry or modify main; consume this entry from PROJECT_HANDOFF.md and central registry.",
-  "previous_fixed_commit": "04bbd47204ce424cfab2796da88b52c9e9d68c74",
+  "previous_fixed_commit": "5c232ff10d6d5206a66332e5dd0d7e9a62c19578",
   "legacy_local_audit": {
     "path": "knowledge_engineering/ke01_symptom_semantics/legacy_local_audit_20261208.json",
     "bytes": 16525,
@@ -62,7 +62,7 @@
     "existing_registry_matches_instances": 6,
     "shared_unique_contents_without_confirmed_lawful_recipient_storage": 7,
     "other_local_commit_candidates": 4,
-    "instruction": "Coordinate lawful durable shared storage; 4 uploaded draft Release assets remain access-unverified, 3 originals lack confirmed durable copy; verify recipient account, project entry and general CI. No manual prompt forwarding.",
+    "instruction": "Four Draft Release originals integrity verified by XJ04 Actions; recipient authorization still pending. Three other shared originals still require verified lawful storage (including owner-scoped XJ02 original). Resolve project-level entry and identity. Publication boundary wording fixed; full CI pending. No manual prompt forwarding.",
     "latest_v21_audit": {
       "path": "knowledge_engineering/ke01_symptom_semantics/V21_INDEPENDENT_TAKEOVER_AUDIT_20261208.json",
       "ref": "7f9ad23c7b57c166b560882120979863faead2a4",
@@ -75,7 +75,16 @@
       },
       "project_entry_and_recipient_access": "pending",
       "global_ci": "47811062114 publication metadata boundary failure",
-      "research_frozen": true
+      "research_frozen": true,
+      "followup": {
+        "path": "knowledge_engineering/ke01_symptom_semantics/V21_FOLLOWUP_20261208.json",
+        "ref": "2b02d9845e1236e9ab63962928b4c5af833208ec",
+        "xj04_originals": "4/4 recovered and hashed by authorized write-token runner; draft recipient access unverified",
+        "xj02": "owner-scoped Library original confirmed; independent durable archive pending",
+        "other_pdfs": "two originals still unconfirmed",
+        "publication_boundary": "corrected three KE01 handoff docs; equivalent regex scan passed; whole CI pending",
+        "global_ci_run": 47977893055
+      }
     }
   },
   "transfer_acceptance_v21": {
@@ -90,6 +99,15 @@
     },
     "project_entry_and_recipient_access": "pending",
     "global_ci": "47811062114 publication metadata boundary failure",
-    "research_frozen": true
+    "research_frozen": true,
+    "followup": {
+      "path": "knowledge_engineering/ke01_symptom_semantics/V21_FOLLOWUP_20261208.json",
+      "ref": "2b02d9845e1236e9ab63962928b4c5af833208ec",
+      "xj04_originals": "4/4 recovered and hashed by authorized write-token runner; draft recipient access unverified",
+      "xj02": "owner-scoped Library original confirmed; independent durable archive pending",
+      "other_pdfs": "two originals still unconfirmed",
+      "publication_boundary": "corrected three KE01 handoff docs; equivalent regex scan passed; whole CI pending",
+      "global_ci_run": 47977893055
+    }
   }
 }
