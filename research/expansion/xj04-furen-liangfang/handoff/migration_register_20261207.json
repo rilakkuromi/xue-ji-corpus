@@ -561,6 +561,21 @@
       "scope": "history-only decisions/unfinished tasks",
       "status": "saved_research_branch_pending_review",
       "action": "new HANDOFF and task register collect known decisions and gaps; previous HANDOFF preserved at pinned ref; cannot inspect inaccessible transcripts verbatim."
+    },
+    {
+      "id": "M08",
+      "scope": "five actual asset packages, including original CI ZIP and all 108 historic images",
+      "status": "controlled_destination_uploaded_digest_verified",
+      "destination": "handoff/CONTROLLED_ASSET_TRANSFER_20261208.json",
+      "action": "26 actual byte parts uploaded and linked in dedicated controlled Space, 237028989 bytes, all server destination hash receipts matched; 5/5 local restoration PASS; recipient grant and independent raw read pending."
+    },
+    {
+      "id": "M09",
+      "scope": "GitHub Release transfer attempt",
+      "status": "in_progress",
+      "destination": "research/xj04-transfer-release-20261208",
+      "source_ref": "739f37b6385f317b203b44dad99dbff6f71d98e6",
+      "action": "CI 47970191771 queued at last observation; staging only as draft, no public publication authorization or success claimed."
     }
   ],
   "safety": "No force push, no main mutation, no PR close/rebase/merge, no deletion or token upload; future default PR base rilakkuromi/main only after controller confirmation."
