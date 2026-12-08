@@ -1,0 +1,41 @@
+name: XJ01 independent GitHub-only restore and process archive
+on:
+  push:
+    branches: ['research/xj01-github-asset-archive']
+    paths: ['.github/workflows/xj01-github-only-restore.yml']
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: '4a2e3ce9e693d917be784f9d15788effd7e2b3e0'
+          path: process-source
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify GitHub-only A B C and F payload recovery and exact process archive
+        run: python research/expansion/xj01-bibliography/handoff/verify_github_only.py /tmp/xj01-independent process-source/research/expansion/xj01-bibliography/handoff/historical_process
+      - name: Publish exact process record after readback
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GH_REPO" = 'rilakkuromi/xue-ji-corpus'
+          tag=xj01-process-records-20261208-v1
+          if gh release view "$tag" >/dev/null 2>&1; then echo 'Existing release, refuse overwrite'; exit 1; fi
+          cd /tmp/xj01-independent
+          gh release create "$tag" XJ01-transfer-process-records.zip GITHUB_ONLY_RESTORE_REPORT.json --target "$GITHUB_SHA" --title 'XJ-01 historical process records and GitHub-only restore test' --notes 'Exact original process archive reconstructed from Git; independent fresh runner verified A/B/C and all six F research PDF payloads. D/E and non-research wrapper metadata not included.' --draft
+          gh release download "$tag" --dir /tmp/xj01-process-readback --pattern '*'
+          for f in XJ01-transfer-process-records.zip GITHUB_ONLY_RESTORE_REPORT.json; do cmp "$f" "/tmp/xj01-process-readback/$f"; done
+          gh release edit "$tag" --draft=false
+          gh release view "$tag" --json url,isDraft,assets
