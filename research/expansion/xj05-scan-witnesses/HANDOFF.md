@@ -1,3 +1,9 @@
+# V2.1 独立恢复实测结果
+
+[run 47975100052](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975100052) 已成功：从主控仓库固定版本独立检出主线及SCAN、重新下载Release，实测3份PDF/828页及SHA256，4件DjVu/628页，617映射，ZIP完整解压及44图、11张承应本证据图、31张其他平行见证图、六卷电子底本、143条候选及状态ID、全部专项JSON/JSONL解析通过。未验证原设备未知遗留、接收方独立账号实际授权。NAJ后册133–136帧历史原图未确认，已启动同一馆藏画布恢复作业 [47975390498](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975390498)，没有原始历史哈希，不能宣称旧图逐字节恢复。此项不属于新的学术研究。
+
+---
+
 # XJ-05-SCAN V2.1 资产交接纠偏（2026-12-08）
 
 三份完整PDF已由 [GitHub Release](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1) 实际持久保存；独立远端重新下载后大小与SHA-256三份全部匹配（[run 47973266338](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47973266338)，2026-12-08 10:48 UTC+8）。当前 [asset_inventory.json](asset_inventory.json)、[task_status.json](task_status.json)、[verification_receipt.json](verification_receipt.json) 取代旧归档状态；原账号私人备份不是恢复依赖。四件CADAL DjVu、固定ZIP及四种见证已提交证据页从Git分支读取。独立全量恢复作业 [47975100052](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975100052) 另记实际运行结论；原接收账号权限未测试。旧设备未穷尽清查、NAJ后册末四帧历史原图未固化；纯渲染缓存可重建但不保证旧派生字节相同。已知未取得宋阳山同刊、乔山堂等为后续研究任务，不是已下载资产。下方为历史记录，旧状态保留仅供溯源。
