@@ -1133,5 +1133,17 @@
       "state": "无法核实",
       "note": "prior Chat/Work/Codex local files, downloads, unpushed commits, and unsaved conclusions; inaccessible desktop/old runtime"
     }
-  ]
+  ],
+  "archive_addendum": {
+    "date": "2026-12-08",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1",
+    "archive_commit": "90e762c6f4546593e0b7d4af050b420a707589c9",
+    "archive_run": 47809604663,
+    "archive_result": "success",
+    "independent_redownload_run": 47973266338,
+    "independent_redownload_result": "queued",
+    "manifest": "external_originals.json",
+    "electronic_source_manifest": "source/frozen_source_manifest.json",
+    "local_scope": "Original workstation directories were not mounted; no newly found isolated assets. SCAN original files and known evidence are indexed; generated previews are reproducible from archived originals."
+  }
 }
