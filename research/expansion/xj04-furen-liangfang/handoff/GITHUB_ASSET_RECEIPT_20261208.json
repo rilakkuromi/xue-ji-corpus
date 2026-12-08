@@ -1,0 +1,129 @@
+{
+  "schema": "xj04-github-asset-receipt-v2.1",
+  "date": "2026-12-08",
+  "scope": "GitHub-only handoff, no new research",
+  "repo": "rilakkuromi/xue-ji-corpus",
+  "assets": [
+    {
+      "name": "xj04-cadal-originals.zip",
+      "bytes": 16162447,
+      "sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "release_tag": "xj04-transfer-20261208-v1",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/untagged-aabc0b635a2698086e83",
+      "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419560",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/xj04-cadal-originals.zip",
+      "draft": true,
+      "validated": "uploaded and authenticated download byte-identical in workflow 47970191771",
+      "access": "authorized collaborator with draft Release access; independent recipient permission not tested"
+    },
+    {
+      "name": "xj04-debian-trixie-decoder.zip",
+      "bytes": 966447,
+      "sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "release_tag": "xj04-transfer-20261208-v1",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/untagged-aabc0b635a2698086e83",
+      "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419711",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/xj04-debian-trixie-decoder.zip",
+      "draft": true,
+      "validated": "uploaded and authenticated download byte-identical in workflow 47970191771",
+      "access": "authorized collaborator with draft Release access; independent recipient permission not tested"
+    },
+    {
+      "name": "xj04-handoff-remote-inventory.zip",
+      "bytes": 6255,
+      "sha256": "366b4018d7c95bb22a99a574561b4c09d5d3cd7a6c1fccb3f2c7aad10d1c646d",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "release_tag": "xj04-transfer-20261208-v1",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/untagged-aabc0b635a2698086e83",
+      "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419819",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/xj04-handoff-remote-inventory.zip",
+      "draft": true,
+      "validated": "uploaded and authenticated download byte-identical in workflow 47970191771",
+      "access": "authorized collaborator with draft Release access; independent recipient permission not tested"
+    },
+    {
+      "name": "NCL-06248-0001.pdf",
+      "bytes": 172033050,
+      "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "release_tag": "xj01-exact-originals-20261208-v1",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj01-exact-originals-20261208-v1",
+      "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848292309",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-originals-20261208-v1/NCL-06248-0001.pdf",
+      "draft": false,
+      "validated": "XJ01 run 47967681341 exact original upload and download SHA256; additional independent run 47969048432 verifies exact same PDF inside transfer A archive",
+      "access": "published shared original; use existing asset, no duplicate upload",
+      "secondary_archive": {
+        "tag": "xj01-exact-transfer-abc-20261208-v1",
+        "name": "XJ01-transfer-A-NCL-FRLF.zip",
+        "bytes": 172033613,
+        "sha256": "fd4d98e7a1d81f8306c6a6ed816a6a61e10a546c0df236aedee9d38fcc9f12d2",
+        "member": "originals/NCL-06248-0001.pdf"
+      }
+    }
+  ],
+  "asset_count_verified_remote": 4,
+  "total_verified_bytes": 189168199,
+  "required_asset_count": 5,
+  "missing": [
+    {
+      "name": "xj04-visual-evidence-20261207.zip",
+      "bytes": 47860790,
+      "sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08",
+      "archive_contents": "108 original historical images plus manifest",
+      "status": "exact bytes retained in existing backup; not in GitHub yet",
+      "blocker": "dedicated private GitHub asset repository absent; no authorized local binary upload endpoint; do not publish restricted historical derivatives in public Git history",
+      "recommended_destination": "rilakkuromi/xue-ji-corpus-assets (proposed, not created)"
+    }
+  ],
+  "extra_draft_assets": [
+    {
+      "name": "CADAL06040570.djvu",
+      "bytes": 2821023,
+      "sha256": "1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+      "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419193"
+    },
+    {
+      "name": "CADAL06040571.djvu",
+      "bytes": 3940469,
+      "sha256": "15f7558f1e54adcf2f8df4484c6d93458d393036b26c4ea3e4672049d0fdf38f",
+      "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419323"
+    },
+    {
+      "name": "CADAL06040572.djvu",
+      "bytes": 3992031,
+      "sha256": "f60a6423424d66466c9feeb0523c6cef089790779db5d5fc2945547343142185",
+      "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419425"
+    },
+    {
+      "name": "CADAL06040573.djvu",
+      "bytes": 5408454,
+      "sha256": "d681775c0314b523a46cd0737262d2d3d78da18abd820b2d7601afd14fc1972d",
+      "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419487"
+    },
+    {
+      "name": "SHA256SUMS",
+      "bytes": 628,
+      "sha256": "532498a4bce5279c75e3df86e705471220bc8ce6af6bdbd83dab3290ff4dc8d3",
+      "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419980"
+    },
+    {
+      "name": "TRANSFER_PROVENANCE.json",
+      "bytes": 3115,
+      "sha256": "95859a5fc93f3a847f8948915075e07679cabae883809a0cfd9a7a58b65088b0",
+      "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419902"
+    }
+  ],
+  "evidence": {
+    "xj04_transfer_run": 47970191771,
+    "xj04_job": 147154027028,
+    "anonymous_lookup": 404,
+    "xj01_originals_run": 47967681341,
+    "xj01_originals_job": 147145490771,
+    "xj01_independent_run": 47969048432,
+    "source_file_failure": "NCL Commons URL returned 404 in XJ04 runner; no reliance on this URL, reuse exact existing XJ01 GitHub asset"
+  },
+  "note": "Actual existing release receipts; no cross-account download test yet. Draft retention/authorization checked as of run. Draft not a public release. Space only redundant backup, not final endpoint."
+}
