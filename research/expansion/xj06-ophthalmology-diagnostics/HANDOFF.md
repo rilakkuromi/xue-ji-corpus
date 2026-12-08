@@ -33,3 +33,6 @@ Both releases are published, actual draft download byte comparison and member ch
 - Recipient checks both downloads against the listed SHA256 and the member manifests. No private account, prior execution environment or manual asset transfer is required for these known assets.
 
 项目级协调入口 research/xj-coordination-handoff-v2 的 SPECIALIST_ENTRY_REGISTER.json 已存在XJ06条目但仍固定于旧03e05cd；总控需将条目更新至本轮最终有效HEAD。专项不越权修改总控分支或main。
+
+## 8. 独立脚本复现阶段（2026-12-08）
+原始 align_batch03.js 在独立JavaScript环境中运行，326/326记录的计算字段、824/824候选位置及固定来源元数据、326/326锚点一致；见 REPLAY_PRELIMINARY_RECEIPT.json。原生Python和Node验收在独立分支 research/xj06-handoff-reproduction-v1 固定提交 fe1b3053ea0b8c31f0ce3b6900d76f08dffb340c，实际运行 https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47970406800，最后观察为 queued。成功后须读取该分支的 replay_receipt.json 并确认退出状态。未将中间JS结果表述为原生命令行验证。未知历史本地残留清查在独立脚本验收后进行。无新增研究。

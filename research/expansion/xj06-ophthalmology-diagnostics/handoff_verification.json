@@ -80,8 +80,8 @@
     }
   ],
   "actual_python_asset_checks": "ZIP CRC; six PDF SHA256/SHA1/size/pages/open; 48 images SHA dedupe39 and PIL verify; both Library ZIP readback hashes; 39 internal render member hashes + sizes",
-  "standalone_validate_py": "not run",
-  "standalone_align_js": "not run",
+  "standalone_validate_py": "native Python queued, not yet verified",
+  "standalone_align_js": "algorithm independently replayed in JavaScript isolate; 326/326 rows; native Node queued, not yet verified",
   "local_git": "git ls-remote: Could not resolve host github.com",
   "external_electronic_sha256": "not independently rehashed except historical manifest values",
   "new_ci": "success at 307fe40fd1dc974dbf574fa02807dd6f96642a6f",
@@ -196,5 +196,17 @@
     "path": "research/expansion/xj06-ophthalmology-diagnostics/archive/rendered-witnesses-v1/",
     "chunks": 26,
     "workflow_run": 47817100118
+  },
+  "replay_preliminary_receipt": "REPLAY_PRELIMINARY_RECEIPT.json",
+  "native_replay_runner": {
+    "status": "queued, not yet executed/verified",
+    "branch": "research/xj06-handoff-reproduction-v1",
+    "commit": "fe1b3053ea0b8c31f0ce3b6900d76f08dffb340c",
+    "workflow_path": ".github/workflows/xj06-handoff-replay.yml",
+    "run_id": 47970406800,
+    "run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47970406800",
+    "expected_receipt": "research/expansion/xj06-ophthalmology-diagnostics/replay_receipt.json",
+    "command_scope": "original validate.py, original align_batch03.js, new verify_replay.py checking projection and exact spans; receipt persisted on isolated branch only after success",
+    "local_git": "DNS failure; exit 128"
   }
 }

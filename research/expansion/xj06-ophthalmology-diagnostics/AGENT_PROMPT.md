@@ -3,3 +3,5 @@
 目标：考证倪维德《原机启微》原二卷及薛氏附录（四库卷7–9），敖氏原12图、杜本增24图、萧璜鸣署名及薛氏校订系统。区分原撰、编纂、转引、他医治验、疑似增补、重复候选。禁止题署=逐段作者、按语=薛己原创、舌图=患者、他医治验=薛亲诊、未匹配=原创。所有候选隔离，非现代临床指导。
 先读 ASSET_ACCESS.md 与 asset_manifest.jsonl，直接从两个已发布的 GitHub Releases 下载六PDF原件包与精确历史39图包，复算ZIP及成员SHA256。备用恢复程序及固定分块提交均在仓库；不需原账号授权或人工转交。运行 python research/expansion/xj06-ophthalmology-diagnostics/validate.py，按仓库workflow运行正式校验；node research/expansion/xj06-ophthalmology-diagnostics/align_batch03.js <repo_root> <固定YM009.txt> <固定YM029.txt> 复现并核对候选，记录真实日志和差异，不用结构检查冒充正式校验。
 P0 验证公开档案及CI，检查独立脚本实际复现状态；未知历史残留以台账为准，不重做已固化研究。P1 完成26处未定位按语、2处漫漶（1439 NCL06003）、卷9洗心散；获取NCL06248-0016或日藏薛校本正面核实两金镜录病例。P2 余10眼科治验、第二见证31图位置、36图全文对校。P3 后段29组未充分溯源、八书全量重出、KE02共享三组方剂关系。P4 专家审核、总控验收。PDF页1-based、左右按显示，YM p32L/33L与33R/34R重复；列范围近似；严格字形仍待核。两相关明刊在预期位置缺载不能证明整书无载；不把舌图作为病例。每轮更新checkpoint/HANDOFF、非强制提交、远端回读；四行交接完成/保存/验证/下一步。
+
+独立复现入口及已知结果见 REPLAY_PRELIMINARY_RECEIPT.json；先核验隔离验收运行 https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47970406800 与 research/xj06-handoff-reproduction-v1 上最终收据，避免重复运行已验证部分。算法投影、来源元数据的初步独立复现已通过；原生命令行最后观察为排队，不视为通过。
