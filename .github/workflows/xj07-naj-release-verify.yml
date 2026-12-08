@@ -1,0 +1,26 @@
+name: XJ07 NAJ release byte verification
+on:
+  push:
+    branches: [research/xj07-naj-release-verification]
+    paths:
+      - '.github/workflows/xj07-naj-release-verify.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download public release without credentials
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/naj-archive"
+          cp research/expansion/xj07-aux-source-infrastructure/NAJ_RELEASE_SHA256SUMS "$RUNNER_TEMP/naj-archive/"
+          cd "$RUNNER_TEMP/naj-archive"
+          while read -r digest filename; do
+            curl --fail --location --retry 3 --max-time 120 --silent --show-error \
+              "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/$filename" \
+              --output "$filename"
+          done < NAJ_RELEASE_SHA256SUMS
+          sha256sum --strict --check NAJ_RELEASE_SHA256SUMS
