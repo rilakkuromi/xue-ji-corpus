@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "scope": "XJ coordination",
   "specialist_entries": [
     {
@@ -76,11 +76,16 @@
     },
     {
       "branch": "research/xj05-mingyi-zazhu",
-      "sha": "f5d2af6538a9f187efd4ad6ce28681ac5ba31a54",
+      "sha": "3633ed3a3fd2c340ded9f297fe239e39c8fa947e",
       "path": "research/expansion/xj05-mingyi-zazhu/HANDOFF.md",
-      "blob_sha": "b069fba538d29116e132db377f0bc6d637dc4ed8",
-      "status": "entry_read",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/f5d2af6538a9f187efd4ad6ce28681ac5ba31a54/research/expansion/xj05-mingyi-zazhu/HANDOFF.md"
+      "blob_sha": "f22a32a97e6dc0254052eb79dcfff16878f8103d",
+      "status": "v21_known_assets_recovered_strict_acceptance_pending",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/3633ed3a3fd2c340ded9f297fe239e39c8fa947e/research/expansion/xj05-mingyi-zazhu/HANDOFF.md",
+      "acceptance_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/3633ed3a3fd2c340ded9f297fe239e39c8fa947e/research/expansion/xj05-mingyi-zazhu/V21_ACCEPTANCE.json",
+      "full_recovery_run": 47975100052,
+      "originals_release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1",
+      "naj_recovery_run": 47975390498,
+      "remaining": "unknown prior device assets, historical NAJ byte identity, independent recipient account access; NAJ ZIP readback pending"
     },
     {
       "branch": "research/xj05-mingyi-zazhu-validation",
@@ -92,11 +97,16 @@
     },
     {
       "branch": "research/xj05-scan-witnesses",
-      "sha": "7bb6a16930c8861aebf59d52b29a86a95e18b4b6",
+      "sha": "a07ee62ca2646705d006c573107bea58fcd42934",
       "path": "research/expansion/xj05-scan-witnesses/HANDOFF.md",
-      "blob_sha": "a547e0477735453dd86b6e06212ca30d8921b250",
-      "status": "entry_read",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7bb6a16930c8861aebf59d52b29a86a95e18b4b6/research/expansion/xj05-scan-witnesses/HANDOFF.md"
+      "blob_sha": "3e1f68682dc0c22603d97f343c863ee2bcb83ee2",
+      "status": "v21_known_assets_recovered_strict_acceptance_pending",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/a07ee62ca2646705d006c573107bea58fcd42934/research/expansion/xj05-scan-witnesses/HANDOFF.md",
+      "acceptance_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/3633ed3a3fd2c340ded9f297fe239e39c8fa947e/research/expansion/xj05-mingyi-zazhu/V21_ACCEPTANCE.json",
+      "full_recovery_run": 47975100052,
+      "originals_release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1",
+      "naj_recovery_run": 47975390498,
+      "remaining": "unknown prior device assets, historical NAJ byte identity, independent recipient account access; NAJ ZIP readback pending"
     },
     {
       "branch": "research/xj06-ophthalmology-diagnostics",
@@ -127,8 +137,8 @@
     },
     {
       "branch": "research/xj05-final-asset-archive-20261207",
-      "sha": "90e762c6f4546593e0b7d4af050b420a707589c9",
-      "status": "tree_read",
+      "sha": "2d40e0d3c9b51495e919f57ef114fe085ce456ef",
+      "status": "original_release_recovery_passed_naj_readback_pending",
       "entries": [
         {
           "path": "research/expansion/xj05-mingyi-zazhu/HANDOFF.md",
@@ -147,7 +157,10 @@
         }
       ],
       "truncated": false,
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/90e762c6f4546593e0b7d4af050b420a707589c9"
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/tree/2d40e0d3c9b51495e919f57ef114fe085ce456ef",
+      "full_recovery_run": 47975100052,
+      "naj_recovery_run": 47975390498,
+      "acceptance_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/3633ed3a3fd2c340ded9f297fe239e39c8fa947e/research/expansion/xj05-mingyi-zazhu/V21_ACCEPTANCE.json"
     },
     {
       "branch": "research/xj07-public-originals-archive",
