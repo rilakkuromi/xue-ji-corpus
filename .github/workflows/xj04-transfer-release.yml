@@ -16,12 +16,13 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
-      XJ04_OUT: ${{ runner.temp }}/xj04-transfer
     steps:
       - uses: actions/checkout@v4
         with:
           ref: b8b53bfc9df60979fda9c3181f0d631f159fa068
           persist-credentials: false
+      - name: Set transfer directory
+        run: echo "XJ04_OUT=$RUNNER_TEMP/xj04-transfer" >> "$GITHUB_ENV"
       - name: Recover registered assets and validate exact bytes
         run: python3 research/expansion/xj04-furen-liangfang/handoff/stage_release_assets.py
       - name: Archive verified streams in controlled draft and download independently
