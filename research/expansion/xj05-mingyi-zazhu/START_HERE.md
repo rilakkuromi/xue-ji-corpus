@@ -1,3 +1,11 @@
+# V2.1 最新证据归档补充
+
+日本国立公文书馆302-0001后册（578183）第133–136帧已从同一官方画布恢复，4张3000×1935 JPEG均解码成功并发布 [Release](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-naj-backmatter-20261208-v1)；远端重新下载ZIP与逐图哈希复验仍未返回。[实际作业](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975390498)。旧图无可比历史SHA256，因此不能宣称历史图像逐字节一致。来源与权限逐项见Release manifest。
+
+SCAN 最新固定交接 a07ee62ca2646705d006c573107bea58fcd42934。正式验收状态以 [V21_ACCEPTANCE.json](V21_ACCEPTANCE.json) 为准。
+
+---
+
 # XJ-05｜接收方唯一启动入口（2026-12-07）
 本交接目标是脱离原设备、原账号和原有历史交流。只需获准访问主控仓库 rilakkuromi/xue-ji-corpus。本轮不新增临床候选，不要求接收方先访问旧设备。历史研究点 bb585973684949e23b06fb0941e1d9d9f7494abb；此目录最终发布提交由总控登记。
 
