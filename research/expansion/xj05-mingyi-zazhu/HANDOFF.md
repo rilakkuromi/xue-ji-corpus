@@ -1,3 +1,9 @@
+# 2026-12-08 归档补充：已知三份原件已进入 GitHub Release
+
+[统一启动入口](START_HERE.md) · [原始PDF Release](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1) · [原件归档清单](external_originals.json)。归档固定提交 90e762c6f4546593e0b7d4af050b420a707589c9，作业47809604663成功，来源PDF按既有大小和SHA256匹配后上传。独立下载核验固定提交 2489a6ff436f0264e00eea0e98bd56715c8c6e29、作业47973266338，实际状态以后续回执为准。以下历史记录中PDF尚未归档等描述为旧批次，不代表本轮现状。原工作环境的遗留资产仍不可全面清查；不能据此声称已穷尽历史孤立成果。
+
+---
+
 # 接收方启动入口（最新补充）
 
 先读 [START_HERE.md](START_HERE.md)。以远端可恢复资产交接为本轮目的，不继续扩充候选。六卷原始电子底本已全部直接入主控仓库，见 [固定底本清单](source/frozen_source_manifest.json)；外部PDF原始源及恢复工具见 [外部资产清单](external_originals.json)、[恢复程序](restore_external_originals.py)。原设备盘点和完整PDF受控归档缺口属于归档方职责，不转嫁给接收方。旧本地路径非接手依赖。历史研究及此前验收记录保留如下。
@@ -13,10 +19,10 @@
 - [资产清单](asset_inventory.json)：路径、固定ref、15份实测哈希、其他待核和外部依赖。
 - [任务状态](task_status.json)：研究优先级和依赖。
 - [迁移记录](migration_log.json)：两仓检索范围、实际迁移及CI查询。
-- [独立接续Prompt](NEXT_AGENT.md)：不依赖旧聊天。
+- [独立接续Prompt](NEXT_AGENT.md)：不依赖旧历史交流。
 - [研究检查点](checkpoint.json)：旧字段为批次历史，当前累计以 current_aggregate_scan 和 cumulative_candidates 为准。
 
-下一步优先核实P0书影交付25叶及全部87叶（81候选，限前两卷）；另补卷三44候选书影队列、MYZ-005、C046与完整案块补筛变化；卷四从KR3e0070_023.txt卷端开始。保留原文占位符、案界、归属和异文，不强行归薛己或合并重出。旧环境不可访问，当前容器无挂载成果且git DNS失败：未push、未commit、stash、Downloads、旧对话孤立资产均无法核实，不能认定为零。最新全库CI以迁移记录所列实际回读为准；最新专项Python尚未独立执行。总控负责共享基线和正式PR，原设备使用git status、branch -vv、git log --branches --not --remotes、stash list及下载文件哈希补盘点。交接验收按12项等权：研究背景、冻结点、当前名册、状态/任务、迁移记录、依赖索引、独立prompt、交接持久化/回读（须最终确认）八项；剩余四项为全树逐字节库存、旧环境全量清查、最新专项Python/全库校验、受控PDF接手权限；不以研究完成度替代交接完整度。
+下一步优先核实P0书影交付25叶及全部87叶（81候选，限前两卷）；另补卷三44候选书影队列、MYZ-005、C046与完整案块补筛变化；卷四从KR3e0070_023.txt卷端开始。保留原文占位符、案界、归属和异文，不强行归薛己或合并重出。旧环境不可访问，当前容器无挂载成果且git DNS失败：未push、未commit、stash、Downloads、旧历史交流孤立资产均无法核实，不能认定为零。最新全库CI以迁移记录所列实际回读为准；最新专项Python尚未独立执行。总控负责共享基线和正式PR，原设备使用git status、branch -vv、git log --branches --not --remotes、stash list及下载文件哈希补盘点。交接验收按12项等权：研究背景、冻结点、当前名册、状态/任务、迁移记录、依赖索引、独立prompt、交接持久化/回读（须最终确认）八项；剩余四项为全树逐字节库存、旧环境全量清查、最新专项Python/全库校验、受控PDF接手权限；不以研究完成度替代交接完整度。
 
 ---
 
