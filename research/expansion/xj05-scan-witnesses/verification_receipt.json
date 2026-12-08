@@ -114,10 +114,35 @@
       "bytes": 260787298,
       "verification": "fresh runner retrieved GitHub release assets; PDF header, exact size and SHA-256 matched all 3 fixed originals",
       "v21_full_recovery_run": 47975100052,
-      "v21_full_recovery_status": "in_progress at submission"
+      "v21_full_recovery_status": "success"
     },
     "verified_pdf_bytes": true,
     "receiver_account_access": "not tested",
-    "archive_completeness": "known originals verified; other historical scope unverified"
+    "archive_completeness": "known originals verified; other historical scope unverified",
+    "full_recovery": {
+      "run": 47975100052,
+      "job": 147170455179,
+      "workflow_commit": "dc2e3c989fa582cc97d3ff4162ab25a33b4e13f9",
+      "status": "success",
+      "finished_utc": "2026-12-08T02:59:15Z",
+      "pdfs": 3,
+      "pdf_pages": 828,
+      "djvu_originals": 4,
+      "djvu_pages": 628,
+      "verified_mappings": 617,
+      "priority_zip_images": 44,
+      "ncl_images": 11,
+      "other_parallel_images": 31,
+      "electronic_volumes": 6,
+      "candidate_ids": 143,
+      "all_specialty_json_jsonl": "parsed",
+      "scope": "fresh checkout of mainline 76f119b and scan 7bb6a169, all checks in recovery workflow passed; no old devices or owner private storage"
+    },
+    "naj_backmatter_recovery": {
+      "workflow_commit": "2d40e0d3c9b51495e919f57ef114fe085ce456ef",
+      "run": 47975390498,
+      "status": "queued at record time",
+      "note": "Recover official canvases 133–136 from same item 578183, no historical-byte identity claim"
+    }
   }
 }
