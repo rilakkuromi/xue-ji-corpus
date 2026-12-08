@@ -406,13 +406,14 @@
     {
       "id": "KE-02",
       "branch": "research/ke02-formula-knowledge",
-      "ref": "a8713f4f9490a70d019c0715bf9595232577ddf4",
+      "ref": "7e044bd9948f99db40f0d1efb59e8174757304bc",
       "root": "knowledge_engineering/ke02_formula_knowledge",
       "files": [
         "HANDOFF.md",
         "assets.json",
         "task_status.json",
-        "migration.json"
+        "migration.json",
+        "desktop_handoff_audit.json"
       ],
       "known_assets": {
         "original_pdfs": 3,
@@ -430,29 +431,45 @@
         "observed_job": 146598543691,
         "verified_step": "Verify preserved assets from Git only"
       },
-      "known_missing": "No specifically identified acquired binary left outside archive per fixed handoff; origin-side device/history audit still unverified.",
+      "known_missing": "No additional verified KE-02 payload in the bounded desktop audit. Unavailable original worktrees, records and auxiliary environments remain an origin-side responsibility.",
       "readback": [
         {
           "path": "knowledge_engineering/ke02_formula_knowledge/HANDOFF.md",
-          "blob_sha": "6d8263d686105406a2f4a3061349af667d90dfcf",
+          "blob_sha": "f11e821bfd3615a1b44d148b99931c16ddcda81d",
           "status": "readback_ok"
         },
         {
           "path": "knowledge_engineering/ke02_formula_knowledge/assets.json",
-          "blob_sha": "6a6b21b0c7699f5ee5abebdfaf62bb01fc566034",
+          "blob_sha": "b3bd1d1a07351326ea832d0cb4ac418452c0ce71",
           "status": "readback_ok"
         },
         {
           "path": "knowledge_engineering/ke02_formula_knowledge/task_status.json",
-          "blob_sha": "5a56e6142e2adae14342aba54356680747694d46",
+          "blob_sha": "8449ecdae8336cec3a6b7f3d1efff638a7980d82",
           "status": "readback_ok"
         },
         {
           "path": "knowledge_engineering/ke02_formula_knowledge/migration.json",
-          "blob_sha": "0670676f2e29f4f8669a9eb64e7675ef8cf1fe00",
+          "blob_sha": "89f3b3ee00f58eac60163a9349dd47162cada4ca",
+          "status": "readback_ok"
+        },
+        {
+          "path": "knowledge_engineering/ke02_formula_knowledge/desktop_handoff_audit.json",
+          "blob_sha": "f36a1cda948af391cc0d56e2f22941d6b3785a3e",
           "status": "readback_ok"
         }
-      ]
+      ],
+      "previous_ref": "a8713f4f9490a70d019c0715bf9595232577ddf4",
+      "desktop_audit": {
+        "path": "knowledge_engineering/ke02_formula_knowledge/desktop_handoff_audit.json",
+        "ref": "7e044bd9948f99db40f0d1efb59e8174757304bc",
+        "verified_pdf_copies": 6
+      },
+      "current_full_ci": {
+        "run": 47971179794,
+        "ref": "7e044bd9948f99db40f0d1efb59e8174757304bc",
+        "status": "queued_at_observation"
+      }
     },
     {
       "id": "KE-03",
