@@ -1,5 +1,19 @@
 # XJ-04｜《妇人良方》与妇科医案——研发资产及工程交接 V2.0
 
+## 2026-12-08 V2.1 GitHub独立接管纠偏（本节优先于全部较早状态）
+
+**最终交付不得依赖私人Library、Space、原设备、原有研究记录或任何临时执行环境。** 接收方使用自己的GitHub身份获取主控仓库及项目私有资产仓库的权限。旧受控空间和个人Library均降为发送方冗余备份；不要求接收方获得其访问权限。
+
+实际GitHub归档：四份完整资产共189,168,199字节，已真实保存并通过上传端或独立远端回读：
+- 三份完整包 xj04-cadal-originals.zip、xj04-debian-trixie-decoder.zip、xj04-handoff-remote-inventory.zip 位于[受控Release草稿](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/untagged-aabc0b635a2698086e83)，run 47970191771 实际上传及再次下载逐字节相同，另保存四份CADAL独立DjVu。匿名查询404。只读新runner在47974927885查询草稿失败（release not found），授权重试47975409836尚排队，不能声称普通读取者可访问；最终优先项目私有仓库正式Release。
+- XJ04的 NCL-06248-0001.pdf 与XJ01原件完全同一SHA256 33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c、172033050字节、784页。直接复用[已发布的共享原件](https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-originals-20261208-v1/NCL-06248-0001.pdf)；XJ01 run 47967681341 实际原件回读通过，47969048432在另一runner重新下载包含同哈希PDF的A包通过。XJ04原Commons下载404不影响此已归档原件。不要重复上传或重新寻找。
+- 剩余唯一未入GitHub的整包 xj04-visual-evidence-20261207.zip（47,860,790字节、108张历史实际证据图、整包SHA256 46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08）。原字节完好，实际CRC、108/108图像哈希通过；本地分成23个2MiB以内分块，重组逐字节一致。已用文件读取接口实际恢复首块2097152字节并验证SHA256 985ea88fa4c97f5844e4e2fed4716bc2fc89777166bf20cc0c96903d3ce395ee；五个传输文本组临时保存，最终不能依赖此暂存。当前专用私有仓库 rilakkuromi/xue-ji-corpus-assets 尚未创建；不向公开Git历史写入未确认公开再分发许可的衍生图，不将base64误作加密。由发送方在总控协调私有仓库创建和授权后完成实际上传、回读及验收。不得要求接收方重新收集或生成原图。
+
+必读入口：[实际GitHub资产收据](handoff/GITHUB_ASSET_RECEIPT_20261208.json)（含真实Release URL、API资产ID、大小、SHA256和验证运行）；[精确分块清单](handoff/GITHUB_BINARY_CHUNKS.json)；[GitHub恢复程序](handoff/recover_github_assets.py)；[私有Release上传程序](handoff/upload_private_asset.py)；[验收记录](handoff/TRANSFER_ACCEPTANCE_20261208.json)。恢复程序不需要原账号资料；现阶段仅可用 --allow-partial 审计四份已归档文件，未齐五份时正常模式明确拒绝最终通过。全量完成后运行 verify_transfer.py 校验五包及其内部文件。主控登记真实接入位置并以实际接收方身份检验授权访问。
+
+已知可访问历史文件31/31与现存归档匹配，原设备和其他不可访问环境仍待发送方最终清查。专项研究状态仍107/182（58.8%），无新增学术研究。本轮不改main、不合并PR。严格移交尚未通过；此状态优先于旧Space迁移、旧百分比或旧任务台账文字。
+
+
 ## 2026-12-08 最新移交验收（优先于下方历史状态）
 
 - 已知全部5份实际资产（237,028,989字节，含100张CADAL、2张NCL及6张辅助历史图像）已分为26个实际字节分块，上传到专用受控共享空间。26/26目标端大小、SHA-256匹配，26/26入口回读。空间：[受控资产页](https://chatgpt.com/space/page_eede8136058c819181dbc2ea3cae3f3e)。个人Library仅为备份，不作为接管入口。
