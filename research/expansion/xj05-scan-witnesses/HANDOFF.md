@@ -1,3 +1,9 @@
+# 后册历史证据恢复补充
+
+日本国立公文书馆302-0001后册（578183）第133–136帧已从同一官方画布恢复，4张3000×1935 JPEG均解码成功并发布 [Release](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-naj-backmatter-20261208-v1)；远端重新下载ZIP与逐图哈希复验仍未返回。[实际作业](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975390498)。旧图无可比历史SHA256，因此不能宣称历史图像逐字节一致。来源与权限逐项见Release manifest。
+
+---
+
 # V2.1 独立恢复实测结果
 
 [run 47975100052](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975100052) 已成功：从主控仓库固定版本独立检出主线及SCAN、重新下载Release，实测3份PDF/828页及SHA256，4件DjVu/628页，617映射，ZIP完整解压及44图、11张承应本证据图、31张其他平行见证图、六卷电子底本、143条候选及状态ID、全部专项JSON/JSONL解析通过。未验证原设备未知遗留、接收方独立账号实际授权。NAJ后册133–136帧历史原图未确认，已启动同一馆藏画布恢复作业 [47975390498](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975390498)，没有原始历史哈希，不能宣称旧图逐字节恢复。此项不属于新的学术研究。
