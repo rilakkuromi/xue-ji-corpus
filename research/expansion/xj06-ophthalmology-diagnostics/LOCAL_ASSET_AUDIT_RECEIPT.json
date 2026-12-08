@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-08",
+  "scope": "All 53 files in currently mounted research workspace including two available historical snapshots; relevant local directory search for XJ06 and Git worktrees; no original workstation filesystem access.",
+  "method": "Python 3.13 SHA256 of every regular mounted file; check both archive CRCs; compare six PDF streams between legacy and clean ZIP; validate 39 historical image members against internal manifest; match all visible loose image copies to exact archived bytes; match local ZIP copies to recorded hashes.",
+  "all_visible_files": 53,
+  "image_copies": 48,
+  "unique_visible_images": 39,
+  "image_archive_members": 39,
+  "visible_images_missing_in_archive": 0,
+  "archived_images_not_loose_in_current_mount": 0,
+  "zip_copies": 5,
+  "unknown_files": [],
+  "old_to_clean_pdf_matches": 6,
+  "pdf_sha256": {
+    "NCL-05998": "e2575bdda2032d3c11ee4eb74570fffea4670949e32edf80abd1ff93d308191c",
+    "NCL-06003": "5eced7e3be53d3152062d125b3f6ea3850723f165dea5d9295b3e7133dcc4746",
+    "NCL-06248-0003": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492ebebb6b243fda923d",
+    "NCL-06248-0007": "21ced64f64c77413fe2dc065dc96b0b522e8ffe36c52923cdfae135e8c95f028",
+    "NLC892-1240-204834": "f3a3ebf6abb6d372023b89d9b44f23b90cf49e5eb13d5f0dea99faac568dd4c3",
+    "NLC892-CBM1393-371808": "5069a0e833aee7f67ad2deda3a693acb93b47f35608b737bff34216121479d7f"
+  },
+  "archive_hashes": {
+    "ARCH-PUBLIC-RAW-V1": "d09cb6a4328bc62d64eb9fe819efef105d0567a7e1ab20f241e0f5361e84be83",
+    "ARCH-RAW": "74d6ac00fcb00c565e77b95511726f5ea96b793d913c0e298e4e348920f41919",
+    "ARCH-RENDER": "fd267307c36e3887de31a1856cee0e213d3467ff6a29ffdc585372c10859cced"
+  },
+  "git_dirs": 0,
+  "original_mac_filesystem_mounted": false,
+  "known_asset_gap": 0,
+  "unobservable_scope": "Original workstation Downloads, Work directories and unmounted expired sessions; absence of additional material cannot be established; no specific missing previously acquired research asset identified. Original device audit requires actual access and remains separate from GitHub-only reproducibility.",
+  "exclusion": "Legacy ZIP wrapper contains non-research OS metadata, intentionally not published; all six PDF byte streams preserved."
+}

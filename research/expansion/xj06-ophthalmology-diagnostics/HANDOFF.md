@@ -14,11 +14,11 @@
 REPORT*.md保留历史；line_index/folio_index、shjl_line_index/shjl_folio_index/shjl_roles定位与分层；notes/note_prior_parallels/note_scan_comparisons/cases/shjl_cases/shjl_diagram_positions证据；appendix_alignment/appendix_later_groups/alignment_summary比对；sources/scan_intake/scan_observations来源；validate.py/align_batch03.js校验复现；checkpoint状态。旧HANDOFF固定于旧HEAD。asset_manifest.jsonl记录27旧文件及SHA256、外部固定底本、原件/ZIP、缺项。新交接文件自身以此次提交固定，不递归自哈希。
 六份PDF原始字节、39张历史书影实际归档至主控仓库两个公开Release；均经独立GitHub runner下载回读、CRC及成员SHA256验证。直接访问 ASSET_ACCESS.md；历史图ZIP另有26个Git分块恢复备份。旧包装的非研发附属元数据不迁移，PDF字节无损。固定电子底本详见资产表。
 ## 4. 待办及缺口
-task_status.jsonl 18条。优先P0独立脚本复现及未知执行环境残留核查；两ZIP已公开归档；P1 26+2按语、卷9洗心散、金镜录正面见证；P2 10眼科治验、第二本31图及36全文对校；P3 后半29组未充分溯源、八书全量排重；P4权利、专家及最终验收。NCL-06248-0016缺失、149798未收到。当前可见挂载目录无.git，Mac Downloads/其他临时环境不可读，无法证明不存在未push/未commit或历史执行环境额外资产。Git ls-remote DNS失败，专项Python和JS未运行；七批CI真实通过，但不是书影或专项脚本验证。已通过公开Release及独立runner回读确认无需原账号权限。此次仅交接，不扩大研究范围。
+task_status.jsonl 18条。P0独立脚本复现与可访问历史资产核查均通过；两ZIP已公开归档；P1 26+2按语、卷9洗心散、金镜录正面见证；P2 10眼科治验、第二本31图及36全文对校；P3 后半29组未充分溯源、八书全量排重；P4权利、专家及最终验收。NCL-06248-0016缺失、149798未收到。原生Python/Node独立验收通过，见 replay_receipt.json。可访问历史目录53文件全量哈希核查，全部为已归档资产的副本，未见.git；原设备未挂载范围仍无法核实，见 LOCAL_ASSET_AUDIT_RECEIPT.json。已通过公开Release及独立runner回读确认无需原账号权限。此次仅交接，不扩大研究范围。
 ## 5. 知识继承
 稳定ID、零基半开Unicode原文跨度，PDF页1-based、左右显示；责任者异署、重复候选、版本异文单列。未匹配≠原创，题署≠逐段作者，舌图≠患者，他医治验≠亲诊；不将古籍内容作为现代治疗。分项进度，不虚构总分母。不改main、不删分支、不强推、不关闭旧PR。
 ## 6. 接续指令与交接完整度
-先读本文件、task_status.jsonl、asset_manifest.jsonl、migration_log.jsonl、handoff_verification.json、checkpoint.json、AGENT_PROMPT.md。完整独立指令在 AGENT_PROMPT.md。原10项门槛现9项通过：接收资产门槛以独立runner公开Release回读满足；剩余未知本地残留和独立研究脚本复现合并门槛待核。已知有效资产已完整公开归档；未取得的未来研究见证及未完成研究不计交接缺口。最终交接提交由远端记录确定。
+先读本文件、task_status.jsonl、asset_manifest.jsonl、migration_log.jsonl、handoff_verification.json、checkpoint.json、AGENT_PROMPT.md。完整独立指令在 AGENT_PROMPT.md。原10项门槛9项完整通过，第10项部分通过：独立原生脚本及可访问历史资产核查通过；仅原设备未挂载范围无法核实。已知有效资产无缺口，可独立接续；不得将不可访问范围表述为已清查。已知有效资产已完整公开归档；未取得的未来研究见证及未完成研究不计交接缺口。最终交接提交由远端记录确定。
 
 ## 7. 已完成资产发布验收（2026-12-08）
 Both releases are published, actual draft download byte comparison and member checks succeeded, and current GitHub API digest matches.
@@ -34,5 +34,5 @@ Both releases are published, actual draft download byte comparison and member ch
 
 项目级协调入口 research/xj-coordination-handoff-v2 的 SPECIALIST_ENTRY_REGISTER.json 已存在XJ06条目但仍固定于旧03e05cd；总控需将条目更新至本轮最终有效HEAD。专项不越权修改总控分支或main。
 
-## 8. 独立脚本复现阶段（2026-12-08）
-原始 align_batch03.js 在独立JavaScript环境中运行，326/326记录的计算字段、824/824候选位置及固定来源元数据、326/326锚点一致；见 REPLAY_PRELIMINARY_RECEIPT.json。原生Python和Node验收在独立分支 research/xj06-handoff-reproduction-v1 固定提交 fe1b3053ea0b8c31f0ce3b6900d76f08dffb340c，实际运行 https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47970406800，最后观察为 queued。成功后须读取该分支的 replay_receipt.json 并确认退出状态。未将中间JS结果表述为原生命令行验证。未知历史本地残留清查在独立脚本验收后进行。无新增研究。
+## 8. 独立脚本复现及历史资产验收（2026-12-08）
+GitHub Actions 47970406800 实际成功，Python 3.11.18 和 Node 22.23.5 原生运行退出码均0，326/326历史对齐计算投影、45/45精确原文跨度一致；三份固定输入Git blob及SHA256已核实；另有824/824候选来源位置元数据独立核验。固定收据提交 be952317e63b3ee9f1604e22fec68ea45aeef6e3，验收收据和验收程序已承接至本专项。历史可访问资产53文件全部匹配既有归档，48图副本、39唯一图、5压缩包副本，原件6/6字节一致；无新增待上传文件。原设备未挂载，不声称穷尽不可见文件。详见 LOCAL_ASSET_AUDIT_RECEIPT.json。既有研究成果无需重复；无新增文献研究。

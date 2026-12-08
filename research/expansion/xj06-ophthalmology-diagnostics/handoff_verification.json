@@ -80,8 +80,8 @@
     }
   ],
   "actual_python_asset_checks": "ZIP CRC; six PDF SHA256/SHA1/size/pages/open; 48 images SHA dedupe39 and PIL verify; both Library ZIP readback hashes; 39 internal render member hashes + sizes",
-  "standalone_validate_py": "native Python queued, not yet verified",
-  "standalone_align_js": "algorithm independently replayed in JavaScript isolate; 326/326 rows; native Node queued, not yet verified",
+  "standalone_validate_py": "passed: actual Python 3.11.18, exit 0",
+  "standalone_align_js": "passed: actual Node.js v22.23.5, exit 0; 326/326 historical calculation projections; 824/824 metadata verified separately",
   "local_git": "git ls-remote: Could not resolve host github.com",
   "external_electronic_sha256": "not independently rehashed except historical manifest values",
   "new_ci": "success at 307fe40fd1dc974dbf574fa02807dd6f96642a6f",
@@ -199,14 +199,22 @@
   },
   "replay_preliminary_receipt": "REPLAY_PRELIMINARY_RECEIPT.json",
   "native_replay_runner": {
-    "status": "queued, not yet executed/verified",
+    "status": "completed success",
     "branch": "research/xj06-handoff-reproduction-v1",
-    "commit": "fe1b3053ea0b8c31f0ce3b6900d76f08dffb340c",
-    "workflow_path": ".github/workflows/xj06-handoff-replay.yml",
+    "receipt_commit": "be952317e63b3ee9f1604e22fec68ea45aeef6e3",
     "run_id": 47970406800,
-    "run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47970406800",
-    "expected_receipt": "research/expansion/xj06-ophthalmology-diagnostics/replay_receipt.json",
-    "command_scope": "original validate.py, original align_batch03.js, new verify_replay.py checking projection and exact spans; receipt persisted on isolated branch only after success",
-    "local_git": "DNS failure; exit 128"
+    "receipt": "replay_receipt.json",
+    "scope": "ordered candidate volume, rounded similarity, normalized offsets, edit distance; source URLs and folio/line metadata are frozen supplemental fields not emitted by the historical replay script; no new research or full image verification"
+  },
+  "local_asset_audit": {
+    "receipt": "LOCAL_ASSET_AUDIT_RECEIPT.json",
+    "status": "all accessible files reconciled; original device not accessible",
+    "files": 53,
+    "missing_known_assets": 0
+  },
+  "prior_handoff_ci": {
+    "commit": "1038b71b2fa33ca79cb0bebd32896e14fb0bc7ae",
+    "run": 47968614729,
+    "conclusion": "success"
   }
 }

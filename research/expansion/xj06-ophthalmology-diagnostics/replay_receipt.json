@@ -1,0 +1,57 @@
+{
+  "research_commit": "1038b71b2fa33ca79cb0bebd32896e14fb0bc7ae",
+  "frozen_research_commit": "932d51b45a50c0e664d6e7519c29151079b4c66d",
+  "inputs": {
+    "W9": {
+      "bytes": 87378,
+      "sha256": "e7735ef04937d16f55504d5f778c680c84e03994962834c7c367df34288f0e87",
+      "git_blob_sha": "330627315b3d0d5cfe959a5a772774344285053c"
+    },
+    "YM9": {
+      "bytes": 45153,
+      "sha256": "63df02fe9a337fd287db2c9ffbce0e25faa82125b098716d6dcebba91401d998",
+      "git_blob_sha": "210b7ef51e74bf9601ef63bc336ab6244931859b"
+    },
+    "YM29": {
+      "bytes": 28279,
+      "sha256": "e7559da74a43e2a5c4413d71c5f8c87e0a98ee4996fdc9b26d3e340f7e537246",
+      "git_blob_sha": "f13c10993b2a072b5681787110dfc4a05706f0f5"
+    }
+  },
+  "python_validator_exit": 0,
+  "node_replay_exit": 0,
+  "rows": 326,
+  "exact_projection_rows": 326,
+  "differences": [],
+  "status_counts": {
+    "short_phrase_context_required": 41,
+    "high_similarity_candidate": 120,
+    "not_located_in_tested_volumes": 141,
+    "weak_similarity_candidate": 14,
+    "moderate_similarity_candidate": 10
+  },
+  "unicode_span_checks": 45,
+  "scripts": {
+    "validate.py": {
+      "bytes": 1708,
+      "sha256": "a5cbc97373a9045479a43c77d9fa256b5a318080925a4e56f106f501238d3d51",
+      "git_blob_sha": "b4d1db5aab29bf894529e59d442a2f91d9087059"
+    },
+    "align_batch03.js": {
+      "bytes": 3597,
+      "sha256": "e00476bbd0022a8c55683a017c352eeac8c7600e1efff2bf92cb52a4a37df47c",
+      "git_blob_sha": "c67d30208b24bf543381ea83676922ee41a72685"
+    }
+  },
+  "frozen_result": {
+    "bytes": 367982,
+    "sha256": "bd193a0a8c57209d64f66275617a0acecdcebbe7726c2dbef06272730ea5533e",
+    "git_blob_sha": "ae2181e8967823051352c8bea722b1f946ad0321"
+  },
+  "replay_result": {
+    "bytes": 102992,
+    "sha256": "54eb15d7228e9b62afaa375bdcd4a8029f07fb28657c6a6ef7c0932917d06b0a",
+    "git_blob_sha": "852a964248a42a69550484f0634af35f88e2d27e"
+  },
+  "scope": "ordered candidate volume, rounded similarity, normalized offsets, edit distance; source URLs and folio/line metadata are frozen supplemental fields not emitted by the historical replay script; no new research or full image verification"
+}

@@ -230,52 +230,19 @@
     }
   },
   "handoff_replay": {
-    "phase": "script reproduction before local residue inventory",
-    "preliminary": {
-      "date": "2026-12-08",
-      "scope": "handoff reproduction only; no new research",
-      "research_commit": "1038b71b2fa33ca79cb0bebd32896e14fb0bc7ae",
-      "algorithm": "exact original align_batch03.js fetched from fixed commit and executed unchanged in a JavaScript isolate with readFileSync supplied by fixed remote inputs; no Node runtime claimed",
-      "input_git_blobs": {
-        "W9": "330627315b3d0d5cfe959a5a772774344285053c",
-        "YM9": "210b7ef51e74bf9601ef63bc336ab6244931859b",
-        "YM29": "f13c10993b2a072b5681787110dfc4a05706f0f5"
-      },
-      "rows": 326,
-      "matching_rows": 326,
-      "matching_fields": [
-        "source_ref",
-        "wikitext_line",
-        "normalized_length",
-        "status",
-        "ambiguity",
-        "ordered_candidates(volume, similarity rounded to four decimals, normalized start/end, edit distance)"
-      ],
-      "candidate_count": 824,
-      "matching_location_metadata": 824,
-      "matching_anchors": 326,
-      "differences": [],
-      "status_counts": {
-        "short_phrase_context_required": 41,
-        "high_similarity_candidate": 120,
-        "not_located_in_tested_volumes": 141,
-        "weak_similarity_candidate": 14,
-        "moderate_similarity_candidate": 10
-      },
-      "metadata_method": "using original script's normalized corpus position map, compared each candidate start/end physical source line, folio markers and fixed source URL; anchor from frozen line index",
-      "native_execution": {
-        "status": "queued, not yet executed/verified",
-        "branch": "research/xj06-handoff-reproduction-v1",
-        "commit": "fe1b3053ea0b8c31f0ce3b6900d76f08dffb340c",
-        "workflow_path": ".github/workflows/xj06-handoff-replay.yml",
-        "run_id": 47970406800,
-        "run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47970406800",
-        "expected_receipt": "research/expansion/xj06-ophthalmology-diagnostics/replay_receipt.json",
-        "command_scope": "original validate.py, original align_batch03.js, new verify_replay.py checking projection and exact spans; receipt persisted on isolated branch only after success",
-        "local_git": "DNS failure; exit 128"
-      },
-      "unknown_local_assets": "not investigated in this phase"
-    },
-    "completed": false
+    "completed": true,
+    "receipt_commit": "be952317e63b3ee9f1604e22fec68ea45aeef6e3",
+    "run_id": 47970406800,
+    "receipt": "replay_receipt.json",
+    "python_exit": 0,
+    "node_exit": 0,
+    "rows": 326,
+    "spans": 45
+  },
+  "handoff_local_audit": {
+    "receipt": "LOCAL_ASSET_AUDIT_RECEIPT.json",
+    "visible_files": 53,
+    "unarchived_known_assets": 0,
+    "unmounted_original_device": "unknown"
   }
 }
