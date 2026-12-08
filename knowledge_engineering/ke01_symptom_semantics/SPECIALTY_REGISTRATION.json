@@ -4,10 +4,10 @@
   "name": "古今症状语义映射",
   "repository": "rilakkuromi/xue-ji-corpus",
   "branch": "research/ke01-handoff-v2",
-  "payload_commit": "94417877845253c7f5d47c0c8b67ef345a7fc04b",
+  "payload_commit": "8be943880a466621aebb56ee1729f7c44b4ffc93",
   "entry": {
     "path": "knowledge_engineering/ke01_symptom_semantics/HANDOFF.md",
-    "ref": "94417877845253c7f5d47c0c8b67ef345a7fc04b"
+    "ref": "8be943880a466621aebb56ee1729f7c44b4ffc93"
   },
   "asset_manifests": [
     "knowledge_engineering/ke01_symptom_semantics/asset_manifest_v2.json",
@@ -33,7 +33,7 @@
     ],
     "observed_date": "2026-12-07"
   },
-  "status": "known_assets_verified_and_clean_restore_passed; research_frozen_pending_review; project_entry_and_receiving_identity_access_pending",
+  "status": "known_assets_verified_and_clean_restore_passed; bounded_workstation_audit_completed_no_unique_KE01_assets; shared_materials_and_project_entry_receiving_access_pending; research_frozen",
   "handoff_standard": "repository_only; no original account, chat, workstation or external search for previously acquired assets; unfinished research not a handoff blocker",
   "known_dependency_counts": {
     "direct_assets": 36,
@@ -47,7 +47,7 @@
   "historical_pr": "https://github.com/caic99/xue-ji-corpus/pull/7",
   "registration_target": "project-level PROJECT_HANDOFF.md and registry; additive inbound registration in KE control branch; no main mutation",
   "research_status": "frozen for transfer; 109 model mapping records / 104 concept IDs, zero admission",
-  "handoff_rule": "Use fixed payload, acceptance record and successful clean-run evidence, not prior conversations. No original account or device needed for known listed assets. Receiving identity access and project-level entry remain to be confirmed; do not search prior account. Unknown legacy local assets are not certified absent. Project-level control integrates this registration without distributing a specialty prompt.",
+  "handoff_rule": "Use fixed payload, acceptance record and successful clean-run evidence, not prior conversations. No original account or device needed for known listed assets. Receiving identity access and project-level entry remain to be confirmed; do not search prior account. Unknown legacy local assets are not certified absent. Project-level control integrates this registration without distributing a specialty prompt. On 2026-12-08 the listed accessible workstation and Git locations were actually audited. See legacy_local_audit for scope, hashes and inaccessible historical environments; no global absence claim. Shared non-KE materials with unverified durable receiving copies are registered for project control.",
   "asset_recovery": {
     "status": "all_known_entries_recovered_and_hashed",
     "direct": 36,
@@ -59,5 +59,22 @@
     "actual_bytes_by_reference": 55103123,
     "result_file": "knowledge_engineering/ke01_symptom_semantics/repository_only_acceptance_v2.json",
     "result_ref": "8c25cae8246643226aab240e174066cebbcb3065"
+  },
+  "previous_fixed_handoff": "f19475298f555f338883cfc1405213e3d3dff2d6",
+  "legacy_local_audit": {
+    "path": "knowledge_engineering/ke01_symptom_semantics/legacy_local_audit_20261208.json",
+    "bytes": 16525,
+    "sha256": "34bc97d0eff169be780fa8694897860a6912cac1ddef260805d4299bd9a2d763",
+    "ref": "8be943880a466621aebb56ee1729f7c44b4ffc93",
+    "date": "2026-12-08",
+    "status": "bounded_audit_complete_no_unique_unarchived_KE01_asset_identified",
+    "new_research_assets": 0,
+    "git_locations_related": 30,
+    "git_locations_readable": 11,
+    "stale_git_pointers": 19,
+    "ke01_unreachable_commit_trees_resolved": 92,
+    "shared_discoveries": "knowledge_engineering/ke01_symptom_semantics/legacy_shared_discoveries_20261208.json",
+    "unresolved_shared_unique_downloads": 7,
+    "limitations_preserved": true
   }
 }
