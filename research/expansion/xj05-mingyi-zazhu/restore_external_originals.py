@@ -7,7 +7,8 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
-import urllib.request
+import subprocess
+from tempfile import TemporaryDirectory
 
 def digest(path):
     h = hashlib.sha256()
@@ -39,10 +40,12 @@ def main():
         if dest.exists():
             raise SystemExit("Existing file differs; move it before recovery: " + str(dest))
         temp = dest.with_suffix(dest.suffix + ".part")
-        req = urllib.request.Request(row["release_url"], headers={"User-Agent": "XJ05ResearchHandoff/1.0 (manual research source recovery)"})
-        with urllib.request.urlopen(req, timeout=90) as response, temp.open("wb") as out:
-            for chunk in iter(lambda: response.read(1024 * 1024), b""):
-                out.write(chunk)
+        # Use the receiving account's own GitHub authorization, not owner credentials.
+        # gh is already used by the independent recovery workflow.
+        with TemporaryDirectory() as work:
+            subprocess.run(["gh", "release", "download", "xj05-originals-20261207-v1", "--repo", "rilakkuromi/xue-ji-corpus", "--pattern", row["name"], "--dir", work], check=True)
+            import shutil
+            shutil.copyfile(Path(work) / row["name"], temp)
         if not verify(temp, row):
             raise SystemExit("Source size/hash mismatch; preserve .part for investigation: " + str(temp))
         temp.replace(dest)
