@@ -160,3 +160,8 @@ GitHub Actions [47811062300](https://github.com/rilakkuromi/xue-ji-corpus/action
 完整实际范围、方法、逐仓库证据、SHA-256、共享材料处置和不可访问项见 [原设备排查记录](LEGACY_LOCAL_AUDIT_20261208.md)、[机器清单](legacy_local_audit_20261208.json)、[Git 证据](legacy_git_audit_20261208.json)、[共享发现](legacy_shared_discoveries_20261208.json)，其哈希已登记 asset_manifest_v2.json。92个含 KE-01 目录的不可达提交均归入既有交接/验证历史；无新增独有 KE 本地内容。
 
 本项排查执行在登记的可访问范围内完成，不声称所有历史环境无遗漏。旧远程容器未挂载、19个旧 Git 指针失效、系统拒绝目录及部分克隆缺失 blob 等均保留限制。7种共享下载内容尚未由本轮确认接收方可访问合法持久副本，另有非 KE 的共享历史提交登记给总控；不将它们冒称新 KE 资产或归档成功。项目级统一入口、共享受控存储与接收账号权限仍由项目总控处理，不需用户分发专项 Prompt。原始 f194752 固定交付、研究状态与所有学术决策保持可追溯。
+
+
+## V2.1 严格独立接管复验（2026-12-08，覆盖旧完成判定）
+
+专项146项已知资产的固定 Git 字节恢复及历史独立干净 checkout 成功，非项目整体接管验收。新审计实际读取资产、依赖、恢复清单并核对文本和书影 ref/path 集合，查询19个 Releases 及原始 Git 文件目录。详见 `V21_INDEPENDENT_TAKEOVER_AUDIT_20261208.json`（固定 ref `7f9ad23c7b57c166b560882120979863faead2a4`），以及更新的 `task_state_v2.json`。未重新运行全部字节恢复、未重新下载大型 Release、未解压/重组/核页数，不把元数据匹配冒充本轮原字节验收。146项无压缩包或完整原始卷册，无必要个人 Library、Space、Actions Artifacts 存储依赖；共享原始材料另行验收。CADAL06040566–69 已确认真实 Git 文件及既往逐项回读；天一阁 PDF 已发布 Release 且元数据匹配；CADAL06040570–73 已上传但 Release 473165886 仍为 draft，接收方读取未核实；CADAL06040559 和两个 PDF 仍无已确认合法持久副本。原有共享 06040559 Library 线索不作为合格最终存储。共享材料和其他专项本地提交由总控协调；不得擅自发布受限资料。项目级入口在 main 读取404，接收方身份未提供；不得判定全部移交通过。独立专项恢复 run 47811062300 成功；同一 workflow commit 触发的另一 validate-corpus run 47811062114 在 Publication metadata boundary 失败，需总控区分并核查，非专项恢复失败。Work 排查范围和限制仍有效，19个失效指针及旧远程环境未证实无遗漏。接收方无需人工专项 Prompt 或旧历史。未修改 main 或研究成果。
