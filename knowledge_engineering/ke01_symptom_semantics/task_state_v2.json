@@ -245,7 +245,7 @@
     },
     {
       "id": "KE01-T15",
-      "name": "历史未提交、未推送、仅对话与本地临时资产审计",
+      "name": "历史未提交、未推送、仅存旧执行记录与本地临时资产审计",
       "status": "已保存至主控仓库研究分支，待审核",
       "priority": "P0",
       "evidence": "Bounded local audit 2026-12-08 completed, no unique KE-01 unarchived assets identified; 19 stale pointers and inaccessible legacy environments are not certified absent; see V21 audit and LEGACY_LOCAL_AUDIT_20261208.md.",
