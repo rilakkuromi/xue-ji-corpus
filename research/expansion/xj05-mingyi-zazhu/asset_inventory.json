@@ -1153,7 +1153,7 @@
     "scope": "XJ-05 mainline and SCAN",
     "repository": "rilakkuromi/xue-ji-corpus",
     "mainline_research_ref": "76f119b77c8ab2e0d018c0b095c2025e9c0d948c",
-    "scan_handoff_ref": "3132155f245652ec0b03b8d4ea45196c2cf35405",
+    "scan_handoff_ref": "a07ee62ca2646705d006c573107bea58fcd42934",
     "scan_handoff_path": "research/expansion/xj05-scan-witnesses/HANDOFF.md",
     "original_release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1",
     "pdf_archive_run": 47809604663,
@@ -1189,8 +1189,25 @@
     "naj_backmatter": {
       "workflow_commit": "2d40e0d3c9b51495e919f57ef114fe085ce456ef",
       "run": 47975390498,
-      "status": "queued at record time",
-      "scope": "official item 578183 canvases 133–136 previously viewed; original historical bytes/hash unconfirmed; do not claim historic equivalence"
+      "archive_job": 147171397546,
+      "archive_status": "success",
+      "readback_job": 147172099746,
+      "readback_status": "queued at record time",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-naj-backmatter-20261208-v1",
+      "scope": "Official item 578183 canvases 133–136, four 3000×1935 JPEGs; previously viewed positions restored, historical byte identity not established; all four decoded",
+      "rights": "https://www.digital.archives.go.jp/secondary-use?lang=en",
+      "bytes": [
+        903645,
+        916773,
+        841456,
+        725224
+      ],
+      "sha256": [
+        "05e4d1280f85429c585ab294174af99e880d02ffd6fea44568b4c9cefc5beb45",
+        "8107cfbf23474d831837d41ef02a0f5f18c3a28e374d1c2316a0988822919951",
+        "5490a76c967f888d1a395908405be7726d777fcfdcf70fb357c86df6267e4c5c",
+        "cdb0303ebee10111c1c5db8659efaac4419e06fdf1a30db603b33e25472bfcdc"
+      ]
     },
     "original_account_private_storage_required": false,
     "temporary_actions_artifacts_used_as_final_storage": false,
@@ -1206,7 +1223,7 @@
       {
         "id": "historical_naj",
         "status": "unverified_historical_bytes",
-        "detail": "NAJ 0007 four prior-viewed frames, official same-canvas recovery initiated; historic byte hash absent."
+        "detail": "同馆藏末四帧已重新获取、解码并上传；远端重新下载ZIP与逐图哈希复验仍未返回。旧图无历史哈希，原历史字节身份未证实。"
       },
       {
         "id": "recipient_access",
