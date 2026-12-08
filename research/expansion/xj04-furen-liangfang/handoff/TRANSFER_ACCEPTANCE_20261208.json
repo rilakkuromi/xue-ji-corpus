@@ -1,0 +1,61 @@
+{
+  "schema": "xj04-transfer-acceptance-v1",
+  "date": "2026-12-08",
+  "scope": "handoff only; research unchanged 107/182",
+  "checks": [
+    {
+      "id": 1,
+      "name": "Controlled assets",
+      "status": "bytes_uploaded_and_verified_access_gate_open",
+      "assets": 5,
+      "parts": 26,
+      "bytes": 237028989,
+      "actual_destination_sha256_matches": 26,
+      "page_links_readback": 26,
+      "local_reassembly_exact_assets": 5,
+      "internal_validation": "4 ZIP CRC PASS; four CADAL members, 108 visual evidence files, decoder three package hashes; NCL 784 pages",
+      "manifest": "handoff/CONTROLLED_ASSET_TRANSFER_20261208.json",
+      "restore_program": "handoff/restore_controlled_assets.py",
+      "remaining": "Recipient grant and independent raw retrieval. Current Project file materialization rejected Space reference; cannot claim actual separate destination raw download. Space sharing checked, no grants observed."
+    },
+    {
+      "id": 2,
+      "name": "Historical device inventory",
+      "status": "partial",
+      "visible_scope": "Current accessible specialty paths only; 31 actual files compared to archive and member hashes",
+      "matched": 31,
+      "unmatched": 0,
+      "remaining": "Original device and other unavailable execution environments not inspected, no claim of full device clearance."
+    },
+    {
+      "id": 3,
+      "name": "Engineering verification",
+      "status": "prior_failure_resolved_new_commits_pending_ci",
+      "passing_run": 47812672440,
+      "passing_commit": "2bd4a5398e143e6376a1e55403b2313fc0362e31",
+      "local_restore_script_blob": "68d943dfded95b91d50ff52ec9f4dbab117c1e67",
+      "source_sha": "f8fd1242d120cca8eb2d1d6fbff66412919e8cb3",
+      "new_runs": "Inspect actual current head CI; do not treat queued as passed."
+    },
+    {
+      "id": 4,
+      "name": "Project registration",
+      "status": "specialist_entry_ready",
+      "registry_branch": "research/xj-coordination-handoff-v2",
+      "registry_path": "research/expansion/xj-coordination-handoff/SPECIALIST_ENTRY_REGISTER.json",
+      "remaining": "Update XJ04 fixed entry without altering other entries; project root integration reserved for total controller."
+    }
+  ],
+  "github_release": {
+    "branch": "research/xj04-transfer-release-20261208",
+    "commit": "739f37b6385f317b203b44dad99dbff6f71d98e6",
+    "run": 47970191771,
+    "status": "queued",
+    "first_attempt_invalid_workflow_run": 47970043657,
+    "first_attempt_resolution": "job-level runner.temp moved into GITHUB_ENV",
+    "public_release": false,
+    "limits": "Public repository and registered source rights warnings; controlled draft only. Actual uploaded assets not confirmed."
+  },
+  "global_acceptance": "NOT_FINAL: controlled bytes are persisted but independent recipient retrieval and inaccessible original device audit remain unresolved",
+  "no_main_change": true
+}
