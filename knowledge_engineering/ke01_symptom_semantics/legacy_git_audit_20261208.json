@@ -1,0 +1,1233 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "scope": "KE-01 existing asset recovery only",
+  "locations": [
+    {
+      "location": "<HOME>/Documents/Codex/2026-10-26/referenced-chatgpt-conversation-this-is-an-2/work/xue-ji-corpus",
+      "git_readable": true,
+      "status": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "branches": {
+        "exit_code": 0,
+        "record_count": 11,
+        "output_sha256": "f897a50a6281cc73b05d8b29a77ad49767df35f3393bd552544d4a20f1cbdda1"
+      },
+      "refs": {
+        "exit_code": 0,
+        "record_count": 11,
+        "output_sha256": "9d2d26dd267a582a58a209c54a00c13b448125ca12903f4c4768fff0ff645c50"
+      },
+      "reflog": {
+        "exit_code": 0,
+        "record_count": 454,
+        "output_sha256": "7f64e4c3f385f6148b71e25844487156acb296fce55948e5313b098f85693d54"
+      },
+      "local_not_remote": {
+        "exit_code": 0,
+        "record_count": 1,
+        "output_sha256": "cda87df6d991832c1486adfd6e9cdf8cf27049ec44548ccb3d6968f03626df27"
+      },
+      "ke_log": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fsck": {
+        "exit_code": 0,
+        "record_count": 183,
+        "output_sha256": "6b1459aae51afb631b2ab515a140035eb1425f199e50def00a92f89c5b4c12b7"
+      },
+      "initial_ke_object_walk": {
+        "exit_code": 0,
+        "limitation": null
+      },
+      "physical_objects": 2644,
+      "physical_blobs_scanned": 1640,
+      "ke_content_blob_hits": 0,
+      "unreachable_commits_inspected": 80,
+      "unreachable_ke_trees": 0,
+      "ke_tree_walk_exit_code": 0
+    },
+    {
+      "location": "<HOME>/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/vr",
+      "git_readable": true,
+      "status": {
+        "exit_code": 0,
+        "record_count": 7,
+        "output_sha256": "59234c2699ec509889a565f3ec029f3c01a6dadba32c6751cb24187317ed961d"
+      },
+      "branches": {
+        "exit_code": 0,
+        "record_count": 64,
+        "output_sha256": "f85592b8b3647b458be7ae306adce05c29f308e18461c11c9dd8b24dc7e7520a"
+      },
+      "refs": {
+        "exit_code": 0,
+        "record_count": 64,
+        "output_sha256": "a8df914afe641786a4bb0cf5023f361530441b2cb85e27207cc458cccc3a2ea8"
+      },
+      "reflog": {
+        "exit_code": 0,
+        "record_count": 65,
+        "output_sha256": "c45033fe43140c00f3f52b60161a12d112c2e50418a9f4c79282b6132db4c28b"
+      },
+      "local_not_remote": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "ke_log": {
+        "exit_code": 0,
+        "record_count": 85,
+        "output_sha256": "6f2630b8234dae753ebb5bcae3cf260a0f545c692ace5eafbcf8187f245d230e"
+      },
+      "fsck": {
+        "exit_code": 0,
+        "record_count": 2916,
+        "output_sha256": "9a7bc26b896303f2b8c6af11f5bedb30bce62b62fdf1ff6c1a230cf22c1e9b4a"
+      },
+      "initial_ke_object_walk": {
+        "exit_code": 128,
+        "limitation": "promisor blob unavailable / local GitHub DNS failed"
+      },
+      "physical_objects": 4133,
+      "physical_blobs_scanned": 1091,
+      "ke_content_blob_hits": 0,
+      "unreachable_commits_inspected": 564,
+      "unreachable_ke_trees": 92,
+      "ke_tree_walk_exit_code": 0
+    },
+    {
+      "location": "<HOME>/Documents/ChatGPT/中医大模型/xj-vr-rt-handoff-20261207/rt",
+      "git_readable": true,
+      "status": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "branches": {
+        "exit_code": 0,
+        "record_count": 2,
+        "output_sha256": "4e32f604d228a2188080f7eccc977487e02970a2e315d2716afe288b4f12801e"
+      },
+      "refs": {
+        "exit_code": 0,
+        "record_count": 2,
+        "output_sha256": "d4d95801aabdce79ba1e26f5328bc65e0aef533ff3db70d96d295358b29596f1"
+      },
+      "reflog": {
+        "exit_code": 0,
+        "record_count": 2,
+        "output_sha256": "f5377af183132b0bac68f797a532b521f867697f2623459a07dcbe3fb64e1146"
+      },
+      "local_not_remote": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "ke_log": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fsck": {
+        "exit_code": 0,
+        "record_count": 656,
+        "output_sha256": "57346191c8b28fbf7310fc59d85f2fbd1bce07ab9d58dc51e4c26ccc4966b2fb"
+      },
+      "initial_ke_object_walk": {
+        "exit_code": 0,
+        "limitation": null
+      },
+      "physical_objects": 793,
+      "physical_blobs_scanned": 138,
+      "ke_content_blob_hits": 0,
+      "unreachable_commits_inspected": 91,
+      "unreachable_ke_trees": 0,
+      "ke_tree_walk_exit_code": 0
+    },
+    {
+      "location": "<HOME>/Documents/ChatGPT/中医大模型/wksy-final-work",
+      "git_readable": true,
+      "status": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "branches": {
+        "exit_code": 0,
+        "record_count": 4,
+        "output_sha256": "7229e8e50f57c6136522a0d13c8aa69de93ea6b2bca5d1ab297be47e53b5fd0c"
+      },
+      "refs": {
+        "exit_code": 0,
+        "record_count": 4,
+        "output_sha256": "cac0df599c910a7eebd802fdfa6f68fda1d5b6cf3b8274537d3fdbd5aa58571e"
+      },
+      "reflog": {
+        "exit_code": 0,
+        "record_count": 9,
+        "output_sha256": "454e4ea1d77c520830291d81a1535139a7b505d879dd7e09a6036157118596c3"
+      },
+      "local_not_remote": {
+        "exit_code": 0,
+        "record_count": 2,
+        "output_sha256": "0c881e57c4eb16490bab31008ce2e0c4fbe14b35a9bcf382e3e2891ad9175e99"
+      },
+      "ke_log": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fsck": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "initial_ke_object_walk": {
+        "exit_code": 0,
+        "limitation": null
+      },
+      "physical_objects": 785,
+      "physical_blobs_scanned": 734,
+      "ke_content_blob_hits": 0,
+      "unreachable_commits_inspected": 0,
+      "unreachable_ke_trees": 0,
+      "ke_tree_walk_exit_code": 0
+    },
+    {
+      "location": "/private/tmp/xj07-pubscan.YHPVFX",
+      "git_readable": true,
+      "status": {
+        "exit_code": 0,
+        "record_count": 50,
+        "output_sha256": "8f494865b862734c428f9160322f8e9d325653c15d27593e304c30b11c590fac"
+      },
+      "branches": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "refs": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reflog": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "local_not_remote": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "ke_log": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fsck": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "initial_ke_object_walk": {
+        "exit_code": 0,
+        "limitation": null
+      },
+      "physical_objects": 49,
+      "physical_blobs_scanned": 49,
+      "ke_content_blob_hits": 0,
+      "unreachable_commits_inspected": 0,
+      "unreachable_ke_trees": 0,
+      "ke_tree_walk_exit_code": 0
+    },
+    {
+      "location": "/private/tmp/xueji-nkcz.hRrPpq/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xj07-aux-20261203",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xj02-migration.20261207",
+      "git_readable": true,
+      "status": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "branches": {
+        "exit_code": 0,
+        "record_count": 1,
+        "output_sha256": "350a9dc557fdad5348fba48ba12aba955c864f68422c070a58a1bb66bec504be"
+      },
+      "refs": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reflog": {
+        "exit_code": 0,
+        "record_count": 1,
+        "output_sha256": "bda28fbde18c4d3f3fe010716005d7709cb57f26098911e8898496b1c2eba1b2"
+      },
+      "local_not_remote": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "ke_log": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fsck": {
+        "exit_code": 0,
+        "record_count": 7,
+        "output_sha256": "c51d644aa5368afe3f17f87807fdcd0a8bcbc501bcbc4905fb5350ccb96469c5"
+      },
+      "initial_ke_object_walk": {
+        "exit_code": 0,
+        "limitation": null
+      },
+      "physical_objects": 1189,
+      "physical_blobs_scanned": 1113,
+      "ke_content_blob_hits": 0,
+      "unreachable_commits_inspected": 1,
+      "unreachable_ke_trees": 0,
+      "ke_tree_walk_exit_code": 0
+    },
+    {
+      "location": "/private/tmp/xj02-remote.llswug",
+      "git_readable": true,
+      "status": {
+        "exit_code": 0,
+        "record_count": 23,
+        "output_sha256": "23dff9540705e4bd4a228abab13c164867929a51e19a06d36ea15fa0b23aebcf"
+      },
+      "branches": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "refs": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reflog": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "local_not_remote": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "ke_log": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fsck": {
+        "exit_code": 0,
+        "record_count": 1,
+        "output_sha256": "7780b9b6977b003e6e63218969db8107f84ea0b694ca475d25a6a1dd65f6fe93"
+      },
+      "initial_ke_object_walk": {
+        "exit_code": 0,
+        "limitation": null
+      },
+      "physical_objects": 110,
+      "physical_blobs_scanned": 92,
+      "ke_content_blob_hits": 0,
+      "unreachable_commits_inspected": 0,
+      "unreachable_ke_trees": 0,
+      "ke_tree_walk_exit_code": 0
+    },
+    {
+      "location": "/private/tmp/xueji-integrate24.vfbpv5/repo-wksy",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xueji-integrate24.vfbpv5/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xueji-kcly-final.Jkuk0u/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xueji-nkcz-third.j6MbrJ/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xueji-next.DaohzV/repo-w",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xueji-next.DaohzV/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xueji-wksy-next.tUVrR5/repo-b",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xueji-wksy-next.tUVrR5/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xjcore-handoff.y3Lxok/repo",
+      "git_readable": true,
+      "status": {
+        "exit_code": 0,
+        "record_count": 7,
+        "output_sha256": "b1f7afabdebbfc19aad52da7585b87464080328453566fc255b022788753a44d"
+      },
+      "branches": {
+        "exit_code": 0,
+        "record_count": 7,
+        "output_sha256": "827988cb7dfff96d6b3f82fcf5ea14c529750d49a1d5d4c9b7c61f889aa3917c"
+      },
+      "refs": {
+        "exit_code": 0,
+        "record_count": 8,
+        "output_sha256": "e0951d0715462508b0720ddcdbc77a8c6be143c55496a27d3b1d09716710ef77"
+      },
+      "reflog": {
+        "exit_code": 0,
+        "record_count": 3,
+        "output_sha256": "31b4002b1d97e5be1e2b017a688935db6d4fd9387153d8ef8f3ce077b634af42"
+      },
+      "local_not_remote": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "ke_log": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fsck": {
+        "exit_code": 0,
+        "record_count": 183,
+        "output_sha256": "6b1459aae51afb631b2ab515a140035eb1425f199e50def00a92f89c5b4c12b7"
+      },
+      "initial_ke_object_walk": {
+        "exit_code": 0,
+        "limitation": null
+      },
+      "physical_objects": 2661,
+      "physical_blobs_scanned": 1648,
+      "ke_content_blob_hits": 0,
+      "unreachable_commits_inspected": 80,
+      "unreachable_ke_trees": 0,
+      "ke_tree_walk_exit_code": 0
+    },
+    {
+      "location": "/private/tmp/xueji-simplified.OGHDfC/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xj05-v2-audit.2CX4XE",
+      "git_readable": true,
+      "status": {
+        "exit_code": 0,
+        "record_count": 74,
+        "output_sha256": "46610f7b33c268c66cc48d1b36affe87fec237ec327ccedc9efbf77c2edd3fb0"
+      },
+      "branches": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "refs": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reflog": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "local_not_remote": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "ke_log": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fsck": {
+        "exit_code": 0,
+        "record_count": 4,
+        "output_sha256": "6047d81159fb2ce01bb3113fcc6334386557cda89246d189536ecaaf90f16376"
+      },
+      "initial_ke_object_walk": {
+        "exit_code": 0,
+        "limitation": null
+      },
+      "physical_objects": 78,
+      "physical_blobs_scanned": 78,
+      "ke_content_blob_hits": 0,
+      "unreachable_commits_inspected": 0,
+      "unreachable_ke_trees": 0,
+      "ke_tree_walk_exit_code": 0
+    },
+    {
+      "location": "/private/tmp/xueji-nkzy-batch.KpcLxb/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xj05-v2-audit.d6589U/discarded-staging/tmp/xj05-v2-audit.d6589U/research/expansion/xj05-scan-witnesses/originals: File exists\n/tmp/xj05-v2-audit.d6589U",
+      "git_readable": true,
+      "status": {
+        "exit_code": 0,
+        "record_count": 20,
+        "output_sha256": "62f86ec18ab6c320d93c654c6e1694ee8cf4775ac19337ad38325cd7250ee30c"
+      },
+      "branches": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "refs": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reflog": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "local_not_remote": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "ke_log": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fsck": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "initial_ke_object_walk": {
+        "exit_code": 0,
+        "limitation": null
+      },
+      "physical_objects": 20,
+      "physical_blobs_scanned": 20,
+      "ke_content_blob_hits": 0,
+      "unreachable_commits_inspected": 0,
+      "unreachable_ke_trees": 0,
+      "ke_tree_walk_exit_code": 0
+    },
+    {
+      "location": "/private/tmp/xj02-archive-git-20261207",
+      "git_readable": true,
+      "status": {
+        "exit_code": 0,
+        "record_count": 260,
+        "output_sha256": "c41bf434ffbc94150b2d48714931fee09189c65f44451f46700e13370e054e7e"
+      },
+      "branches": {
+        "exit_code": 0,
+        "record_count": 2,
+        "output_sha256": "bf54df781059211fa82845ae5087137d1dcec65ec60a8a0f0fa082f0e2cc08ae"
+      },
+      "refs": {
+        "exit_code": 0,
+        "record_count": 2,
+        "output_sha256": "9d5d6b89d24b3fb9499889e81c9147cd8442df6ea009fa15e3d1bfe0858e9957"
+      },
+      "reflog": {
+        "exit_code": 0,
+        "record_count": 2,
+        "output_sha256": "4ab63d036114938f05ba839344978aff6bb036e48a44457f5b8b51d6577a6f39"
+      },
+      "local_not_remote": {
+        "exit_code": 0,
+        "record_count": 1,
+        "output_sha256": "2200263b49baf328fbcd6016014448ca9923e26c783c5025dcf6b107f6cfc696"
+      },
+      "ke_log": {
+        "exit_code": 0,
+        "record_count": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "fsck": {
+        "exit_code": 0,
+        "record_count": 1,
+        "output_sha256": "babf23ebf359ea9ef5c42fbfef91cea493d902b3f4d72d12f7b4ac995d39fbd2"
+      },
+      "initial_ke_object_walk": {
+        "exit_code": 0,
+        "limitation": null
+      },
+      "physical_objects": 284,
+      "physical_blobs_scanned": 259,
+      "ke_content_blob_hits": 0,
+      "unreachable_commits_inspected": 0,
+      "unreachable_ke_trees": 0,
+      "ke_tree_walk_exit_code": 0
+    },
+    {
+      "location": "/private/tmp/xueji-nextcase.a06kxA/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xueji-kcly-close.EsiNW5/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xueji-p090.UmTcgF/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xueji-main-sync.Hv5A7F/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xueji-next.krwODG/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xueji-delivery-audit.DsH5KI/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    },
+    {
+      "location": "/private/tmp/xueji-vernacular-160.shvvNs/repo",
+      "git_readable": false,
+      "limitation": "stale .git worktree pointer; Git metadata unavailable; remaining ordinary files included in filesystem scan"
+    }
+  ],
+  "ke_unreachable_commit_ancestry": [
+    {
+      "commit": "4200e10e443212d31644b622eea3ca72f6a61d89",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "2141a3d45bac5cc47e0e13c76d7069bc063f9fc4",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "3101b86d106b92d5b6633001d6617941b3f7a63e",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "26c3f57d6f51aa1736bf38695c96fa3c63ae12ce",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "e38387d8228322da4ca0bb9a35c8a525597a1155",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "dfc51191178b3895ab161d8e158546500dfba62d",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "04c7a292a76fb89473a6c5c3e27651b4d31fdf25",
+      "preserved_ancestor_of": [
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "45c782582da646d5cd36261f071ab52b705c3782",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "8d8731b5a4cfe211a988e1a89b90283a1dc8a917",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "3408a93011086a0853c7b99552f0dfce69302070",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "2d0ab164d2757338d108ac5d60970bd7a77d16cd",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "4c0a4fbfea77f2ccf42c9080fbf9242802d221c8",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "c60a0ace27ec39af64df9057d870d7c012040ac9",
+      "preserved_ancestor_of": [
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "e48a67e7499029e61ac71bac70fcfade9fc19700",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "490b98c64822cc1d218f5efb3bd558f887240206",
+      "preserved_ancestor_of": [
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "8c0b2d021e1a3a046e1bb444b570a90d0d9001c0",
+      "preserved_ancestor_of": [
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "ce8c40151bf24e02fbed6f1b1505fadd8d43b7cd",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "decca026a32727180b110e4855bc45f3931c82ee",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "1d4db6322c66e1180ed0980c7ae59cfd542c07c4",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "294df30394f69609f309792ea2346f6e21fdaf27",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "6b8def242be26622af0b9b674585d92a3980adf5",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "924fca3bd9dc9ba326f1778c0cdd0a3abb9d5a52",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "980f56d594bb532b31b9a61bcceedf1c3d4b63b3",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "9c4f862469fac7db93ed5b567366f8182d58238d",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "1850ca081a7cf855d17727cc658033164970751d",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "73d0b4f7d4742ce4196c07f5d91f11c6ccbec53d",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "a650a299ec1f95c36abda5a04023805fdb758d9b",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "4d135c773434dbbb5c84b9b10313ba48e60c69f9",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "77531d479c3d68ff5c70500e5f179bf294ff3dd6",
+      "preserved_ancestor_of": [
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "34973a4cc5104eae7c25de20fc8234c731f1b02e",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "5b9700685c8c20dc429bc61b3a380fe2d47164fe",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "fe97bd21e61f10f6db3047466f5dbd19141d1523",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "96d8088736971f5182796bdef879731d91026bf1",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "0d59e55f3ed732ca6b65dd8393d635a3f25a7800",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "5999b2fb5f64146396828b2e8424bc936b97f19d",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "d959004e8c7bbc699213f0212da7e536a31128ac",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "965a3d1201ce91ea522140e74d33f4692b496235",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "621b688d2c684192fadd7862a7305b711ab57b62",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "b61b42721e9ea5e310fe43bb0984f888cbb0c5d4",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "cf1b87e3f6f9a915777dc191a3de5449cddd7316",
+      "preserved_ancestor_of": [
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "6a5c08257d1bc45e7e70630636780c9c33424a9c",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "a95c6ec8a77a61e6fd295024d5e5d9f7037251f9",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "02dd031d309c99bdec30431bb714f4f1e20de91a",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "689d7e7b35bbfcb5e768290efec63b0fa6e67736",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "25de288151fa0455c67c24f1e128fd5f0ad397e8",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "291e7c9ce91c988d400093b6720345eb779738b1",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "b89eee0c8f39972d031174bb7c4d783530f5409f",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "71e0d75597a83e0f4873b29a75faca51488a3949",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "4c2179fa2ccbbd16fc88123c8ea4c6c70953054f",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "4be214eed0d406bdf5a2923997c9b3e327d9a8c1",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "aca29979701e8c96e0dcf50be7865c3ee75670e8",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "86e397a4ebe0a01900d3a317ee49b7b0d7866d92",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "b8e31b057511b9bd0ec8203fbbc6a950e153f72f",
+      "preserved_ancestor_of": [
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "7fa4efceeb7d9b9fbcfdfd51de34b697e97cacaf",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "3f25ce25a4bd51c953f7e1a49a3c5a03916b355a",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "71e5e67590db20cebaf8cd39fb553cf041b60dce",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "83a51b95618c898d2838a75a41e6901fc29be768",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "d0e50dcb37af8ed334a0cb3ac2fee22a50b8a10b",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "06269a75cb685b008af1feab4f01b9de2e69a385",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "06669a701325a6af51a24791f3c5cd7b10f6a06c",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "0b27e39acbdef73979c19dff919a56e609fc5d28",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "76e7b0385a1fc60008d77aff68fa32f2e67839e3",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "86a891a2ae8f15b57aa7655e6b97c025a11db795",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "52292ebcd0a4dd1f6e90b7b6b4c70203824add2a",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "766dd5cf3b06fc613554eea62dbb7234eaad03fe",
+      "preserved_ancestor_of": [
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "9d6d2aaebeaf1cb9d9dac5b6a120044f27cf196e",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "b96dfce9fe9706cb506444f207083de86aab616c",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "016e4e8f0090196187198c2bfdfb77d1c3c377a3",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "6e2e81c879e6b7d4eb811d5d670e38a79dee3678",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "d1ef7b8d398de1316ecc40bf526379ba557a40ac",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "a070a97056b94bbb71f44e454f49be43e46704b2",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "b770100c9ac8803b30527bffb44543f724fe5b4d",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "6a73ed3a77ba1fad818021e65887f97ef3a01bd8",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "e635cf8156b29f48a435deabca214a48a0c936eb",
+      "preserved_ancestor_of": [
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "157726fecd6bc36f345caa068b69a5e457f69250",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "1e3732fc22f4a1f0fa33a4b9ae69c948d2c76e99",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "3c37416da7f164e4f3d668aa01ada1d69810c4a8",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "b53743db608eb59fd69d5ad4898f9dee6ddb763f",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "11b8a1a78765fae148d4cf35c21b29d0a54f23e1",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "5c3878783b4022413b231b872ba40b848588f7e1",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "7d38201ff1d6937f27d0da405cb1c922e220ecc4",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "80b8322aaeb993b3e1613b7d824ada09aac6e627",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "94383fa96cbf8b5d8b7d52d91289338d2a1e26e8",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "dbf88c020d0a2f993b6dc27ce85fe0c6886e60ba",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "93398cff2dcd6fa0091460043a20b33fe0c6994f",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "f9790a7d2842ea68cd41250ec93ae41b6674f661",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "627c8d472c753e95fcb5a633ec45f1c4fb8b0ccb",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "a77cef460df4efc06f63ac382b4c8b887ee4db81",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+        "3c0f16aa5af9656b64bb0223aa332aaf4e384940"
+      ]
+    },
+    {
+      "commit": "f1bded265fff2576c0b89889df9fb05d8f13a10c",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "56fe9a7021b948e7c931d50c0908784cde6998d3",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "5abe6a9b926924f3c26e52b3ffb7888c1664d455",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    },
+    {
+      "commit": "8f7ee3e39f05b91ee204575b41ab79f5de96aeed",
+      "preserved_ancestor_of": [
+        "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae"
+      ]
+    }
+  ],
+  "remote_ancestry_confirmation": {
+    "base": "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+    "head": "f19475298f555f338883cfc1405213e3d3dff2d6",
+    "merge_base": "ea15c7c1ace4a497b50005f7b9f371fe1a8c02ae",
+    "ahead": 24,
+    "behind": 0,
+    "verified_via": "GitHub compare API"
+  },
+  "validation_branch_confirmed": {
+    "branch": "research/ke01-validation-v03",
+    "head": "3c0f16aa5af9656b64bb0223aa332aaf4e384940",
+    "verified_via": "GitHub branches API"
+  },
+  "interpretation": "92 unreachable KE trees: 83 commits are ancestors of the local prior handoff head, 9 are ancestors of preserved validation head. No unique KE blob was materialized locally. A partial clone is not a full byte copy; absent promisor blobs are not evidence of new local-only assets."
+}

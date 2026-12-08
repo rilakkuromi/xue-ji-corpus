@@ -150,3 +150,13 @@ done
 ### V2.2 独立恢复验收闭环（2026-12-07，优先于此前 queued 状态）
 
 GitHub Actions [47811062300](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811062300) 已回读为 completed/success，job 146601256314。固定 workflow commit `5a6f67839aedb6038ec2665be3d9a75359198dd2`、实际测试 payload `805dbceef24334ea7fb3da8709d77c1545bf5ea0`；干净 checkout、从主控仓库取共享书影及验证 refs、执行 `verify_repository_only_restore.py` 三个必要步骤均 completed/success。此前146项字节及哈希的逐项记录仍见 `repository_only_acceptance_v2.json`（固定 ref `8c25cae8246643226aab240e174066cebbcb3065`）。当前已知已登记资产可独立恢复，未修改研究成果或 main；本次验收不代表专家审定、全项目验证、未知旧设备资产不存在或实际接收方权限已核验。项目总控负责纳入统一 PROJECT_HANDOFF.md 及正式专项注册表；接收方不需另外接收专项 prompt。旧设备未登记资产若实际发现由移交方补归档，不能转嫁接收方。原设备未能在本轮访问，因此不得宣称所有潜在本地资产无损移交已经证实。未完成研究仍仅登记，不继续开展。
+
+
+
+## V2.3 原设备专项排查补充（2026-12-08，优先于旧版“原设备完全未查”状态）
+
+已实际排查本机 Downloads、历史工作目录、可访问 Work/临时目录及本地 Git status、未推送候选、分支、reflog 和不可达对象。可访问范围内未发现独有、有效且未归档的 KE-01 研发资产；新增研究资产为0，已知146项和既有 CI #47811062300 结果不变。
+
+完整实际范围、方法、逐仓库证据、SHA-256、共享材料处置和不可访问项见 [原设备排查记录](LEGACY_LOCAL_AUDIT_20261208.md)、[机器清单](legacy_local_audit_20261208.json)、[Git 证据](legacy_git_audit_20261208.json)、[共享发现](legacy_shared_discoveries_20261208.json)，其哈希已登记 asset_manifest_v2.json。92个含 KE-01 目录的不可达提交均归入既有交接/验证历史；无新增独有 KE 本地内容。
+
+本项排查执行在登记的可访问范围内完成，不声称所有历史环境无遗漏。旧远程容器未挂载、19个旧 Git 指针失效、系统拒绝目录及部分克隆缺失 blob 等均保留限制。7种共享下载内容尚未由本轮确认接收方可访问合法持久副本，另有非 KE 的共享历史提交登记给总控；不将它们冒称新 KE 资产或归档成功。项目级统一入口、共享受控存储与接收账号权限仍由项目总控处理，不需用户分发专项 Prompt。原始 f194752 固定交付、研究状态与所有学术决策保持可追溯。

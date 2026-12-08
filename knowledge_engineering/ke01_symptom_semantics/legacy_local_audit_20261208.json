@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "id": "KE01-LEGACY-LOCAL-AUDIT-20261208",
+  "specialty": "KE-01",
+  "observed_at": "2026-12-08T10:09:35.547962+08:00",
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "frozen_specialty_baseline": "f19475298f555f338883cfc1405213e3d3dff2d6",
+  "frozen_control_baseline": "0a8c22796534b8a2bed03c39ef5d67f92dda8216",
+  "result": "bounded_audit_complete_no_unique_unarchived_KE01_asset_identified",
+  "new_KE01_research_assets": 0,
+  "research_bytes_modified": 0,
+  "known_asset_count_unchanged": 146,
+  "prior_CI_preserved": {
+    "run_id": 47811062300,
+    "status": "previously passed; not rerun or represented as testing this audit metadata"
+  },
+  "filesystem_scan": {
+    "root_file_counts": {
+      "<HOME>/Downloads": 674,
+      "<HOME>/Desktop": 1339,
+      "<HOME>/Documents": 114728,
+      "<HOME>/WorkBuddy": 0,
+      "<HOME>/.workbuddy": 6133,
+      "<HOME>/.codex/.chatgpt-projects": 867,
+      "<HOME>/.codex/tmp": 14,
+      "<HOME>/.codex/.tmp": 5,
+      "<HOME>/.codex/project-chatgpt-provisioning": 4,
+      "/private/tmp": 4651,
+      "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T": 31887
+    },
+    "file_instances_enumerated": 160302,
+    "method": "Recursive no-symlink walk; URL-decode filenames; KE-01/ke01_symptom_semantics/古今症状 and distinctive asset filename searches; generic text content scan <=8 MB; strict second-pass validation of generic-name and loose KE1 false positives. Current audit directory excluded from content matches. No unique KE-01 standalone file identified.",
+    "excluded_directories": [
+      ".git internal raw files",
+      "node_modules",
+      ".venv",
+      "__pycache__",
+      "plugins",
+      "browser",
+      "Cache",
+      "Code Cache",
+      "GPUCache",
+      "credential filenames and configuration stores",
+      "files over 8 MB in generic text content scan"
+    ],
+    "archive_files": 129,
+    "archive_member_names_inspected": 123,
+    "unsupported_archives_filename_only": 6,
+    "project_named_archives_content_checked": 54,
+    "project_archive_text_members_read": 3602,
+    "nested_archive_boundary": "Nested containers were not recursively expanded; unrelated W09/W10 archive names were not treated as KE research. No exhaustive claim for opaque archives.",
+    "access_errors": [
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.avconferenced/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.appleaccountd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.replayd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.securityuploadd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.syncdefaultsd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.systempreferences.SpotlightIndexExtension/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.transparencyd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.jetpackassetd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.bookdatastored/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.progressd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.photolibraryd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.iconservicesagent/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.trustd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.triald/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.ap.promotedcontentd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.fskit.fskit_agent/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.SafariLaunchAgent/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.dataaccess/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.desktopservices.ArchiveService/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/dev.dukou.Dukou.ShareClipboard/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.photoanalysisd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.appstoreagent/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.imtransferservices.IMTransferAgent/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.ManagedSettingsAgent/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.parsec-fbf/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/gamed/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.tipsd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.fileproviderd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.StoreKit.UIService/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.AMSUIPaymentViewService/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.sirittsd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.WorkflowKit.BackgroundShortcutRunner/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.Notes/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.passd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/dev.dukou.Dukou.ShareCodex/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.StreamingUnzipService/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.chrono/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.calaccessd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.remindd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/duetexpertd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.studentd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.parsecd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/icdd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.identityservicesd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.sharingd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.bluetoothuserd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.bird/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.storekit/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/betaenrollmentagent/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.appstorecomponentsd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/homed/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.usernotificationsd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.corespeechd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.quicklook.ThumbnailsAgent/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.liguangming.Shadowrocket.PacketTunnel/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.pluginkit/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.AUHelperService/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.donotdisturbd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.tccd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/itunescloudd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.AvatarUI.AvatarPickerMemojiPicker/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.imagent/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.weatherd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.familycircled/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.imdpersistence.IMDPersistenceAgent/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.CloudDocs.iCloudDriveFileProvider/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.amsengagementd/TemporaryItems",
+        "errno": 1
+      },
+      {
+        "location": "/private/var/folders/r0/9nd4c9256cj1nllkmndrk0lm0000gn/T/com.apple.icloud.searchpartyuseragent/TemporaryItems",
+        "errno": 1
+      }
+    ],
+    "extra_roots": [
+      {
+        "root": "<HOME>/Library/Application Support/Codex/artifact-sessions",
+        "files": 1,
+        "ke_path_hits": [],
+        "ke_text_hits": [],
+        "errors": []
+      },
+      {
+        "root": "<HOME>/Library/Application Support/OpenAI/Codex",
+        "files": 1,
+        "ke_path_hits": [],
+        "ke_text_hits": [],
+        "errors": []
+      },
+      {
+        "root": "<HOME>/.codex/cache",
+        "files": 5,
+        "ke_path_hits": [],
+        "ke_text_hits": [],
+        "errors": []
+      },
+      {
+        "root": "<HOME>/.Trash",
+        "files": 0,
+        "ke_path_hits": [],
+        "ke_text_hits": [],
+        "errors": [
+          {
+            "path": "<HOME>/.Trash",
+            "errno": 1
+          }
+        ]
+      }
+    ]
+  },
+  "git": {
+    "candidate_locations": 34,
+    "related_locations": 30,
+    "readable_related_repositories_or_staging_object_stores": 11,
+    "stale_related_git_pointers": 19,
+    "unrelated_repository_locations": 4,
+    "physical_object_instances_enumerated": 12746,
+    "physical_blob_instances_read": 6862,
+    "unreachable_commit_instances_tree_inspected": 816,
+    "unreachable_KE01_commit_trees": 92,
+    "commands": [
+      "git status --porcelain=v1 --untracked-files=all",
+      "git branch -avv --no-abbrev",
+      "git for-each-ref",
+      "git reflog --all",
+      "git log --branches --not --remotes",
+      "git fsck --full --no-reflogs --unreachable",
+      "git cat-file --batch-all-objects / --batch",
+      "git ls-tree -r <unreachable-commit> -- knowledge_engineering/ke01_symptom_semantics",
+      "git merge-base --is-ancestor <commit> <preserved-head>"
+    ],
+    "detail": {
+      "path": "knowledge_engineering/ke01_symptom_semantics/legacy_git_audit_20261208.json",
+      "bytes": 39765,
+      "sha256": "45845df340bed9cc22ac670ae9282e91d86700adb430a7c5b0413f052a591f14"
+    }
+  },
+  "shared_discoveries": {
+    "path": "knowledge_engineering/ke01_symptom_semantics/legacy_shared_discoveries_20261208.json",
+    "bytes": 14905,
+    "sha256": "440811349622294160bf55e92249dfcd1e3b01f78d9ea004a8e86ab17aae0c16"
+  },
+  "limitations": [
+    "No mounted /mnt/data, /workspace or /workspaces; historical remote ChatGPT/Work execution containers are not attached or queryable in this session.",
+    "Local git ls-remote failed: Could not resolve host github.com. GitHub connector read/write works. No claim that local networking is repaired.",
+    "One partial clone lacks KE-01 promisor blob bytes; metadata/ancestry and physical local objects inspected instead. Missing remote-only blobs are not new local-only assets.",
+    "19 stale Git pointers and OS-denied temporary directories/.Trash cannot be certified. Existing ordinary files in reachable directories were scanned.",
+    "Browser/auth databases, credential stores, historical chat log bodies, skipped dependencies, files above generic scan threshold and opaque/nested containers are outside exhaustive content coverage.",
+    "Shared materials with unconfirmed lawful recipient storage remain project-level attention items, not added to the KE-01 known-assets acceptance count."
+  ],
+  "closure": "The requested on-device inspection has been performed within the recorded accessible scope. No unique effective unarchived KE-01 research asset was identified. This closes the execution of this bounded audit, not the absence of all possible assets in every historical environment or project-level receiving access."
+}

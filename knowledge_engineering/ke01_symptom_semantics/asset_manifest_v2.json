@@ -1053,5 +1053,42 @@
       "last_known_location": "upstream NOTICE explicitly excludes full source PDF/DjVu; links inherited in corpus and scan manifest",
       "recovery": "XJ scan agents / total control provide persistent permission-aware assets; no blind publication"
     }
-  ]
+  ],
+  "legacy_local_audit_20261208": {
+    "status": "bounded_audit_complete_no_unique_unarchived_KE01_asset_identified",
+    "frozen_known_asset_count": 146,
+    "new_research_assets": 0,
+    "supplemental_handoff_records": [
+      {
+        "path": "knowledge_engineering/ke01_symptom_semantics/legacy_local_audit_20261208.json",
+        "bytes": 16525,
+        "sha256": "34bc97d0eff169be780fa8694897860a6912cac1ddef260805d4299bd9a2d763"
+      },
+      {
+        "path": "knowledge_engineering/ke01_symptom_semantics/legacy_git_audit_20261208.json",
+        "bytes": 39765,
+        "sha256": "45845df340bed9cc22ac670ae9282e91d86700adb430a7c5b0413f052a591f14"
+      },
+      {
+        "path": "knowledge_engineering/ke01_symptom_semantics/legacy_shared_discoveries_20261208.json",
+        "bytes": 14905,
+        "sha256": "440811349622294160bf55e92249dfcd1e3b01f78d9ea004a8e86ab17aae0c16"
+      },
+      {
+        "path": "knowledge_engineering/ke01_symptom_semantics/LEGACY_LOCAL_AUDIT_20261208.md",
+        "bytes": 3692,
+        "sha256": "fe439cd1d55500a4f818f6716bfbed7529417360d20903ba8d960c97bcee24ca"
+      }
+    ],
+    "license": "CC BY-SA 4.0 original handoff documentation; no source-file content copied",
+    "scope_limitations": [
+      "No mounted /mnt/data, /workspace or /workspaces; historical remote ChatGPT/Work execution containers are not attached or queryable in this session.",
+      "Local git ls-remote failed: Could not resolve host github.com. GitHub connector read/write works. No claim that local networking is repaired.",
+      "One partial clone lacks KE-01 promisor blob bytes; metadata/ancestry and physical local objects inspected instead. Missing remote-only blobs are not new local-only assets.",
+      "19 stale Git pointers and OS-denied temporary directories/.Trash cannot be certified. Existing ordinary files in reachable directories were scanned.",
+      "Browser/auth databases, credential stores, historical chat log bodies, skipped dependencies, files above generic scan threshold and opaque/nested containers are outside exhaustive content coverage.",
+      "Shared materials with unconfirmed lawful recipient storage remain project-level attention items, not added to the KE-01 known-assets acceptance count."
+    ],
+    "unverified_entry_update": "This bounded on-device audit supersedes the old blanket inability-to-inspect statement for the listed accessible locations only. Unmounted historical environments and project-level shared recipient storage remain unverified."
+  }
 }
