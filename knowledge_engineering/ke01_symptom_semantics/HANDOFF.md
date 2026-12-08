@@ -165,3 +165,10 @@ GitHub Actions [47811062300](https://github.com/rilakkuromi/xue-ji-corpus/action
 ## V2.1 严格独立接管复验（2026-12-08，覆盖旧完成判定）
 
 专项146项已知资产的固定 Git 字节恢复及历史独立干净 checkout 成功，非项目整体接管验收。新审计实际读取资产、依赖、恢复清单并核对文本和书影 ref/path 集合，查询19个 Releases 及原始 Git 文件目录。详见 `V21_INDEPENDENT_TAKEOVER_AUDIT_20261208.json`（固定 ref `7f9ad23c7b57c166b560882120979863faead2a4`），以及更新的 `task_state_v2.json`。未重新运行全部字节恢复、未重新下载大型 Release、未解压/重组/核页数，不把元数据匹配冒充本轮原字节验收。146项无压缩包或完整原始卷册，无必要个人 Library、Space、Actions Artifacts 存储依赖；共享原始材料另行验收。CADAL06040566–69 已确认真实 Git 文件及既往逐项回读；天一阁 PDF 已发布 Release 且元数据匹配；CADAL06040570–73 已上传但 Release 473165886 仍为 draft，接收方读取未核实；CADAL06040559 和两个 PDF 仍无已确认合法持久副本。原有共享 06040559 Library 线索不作为合格最终存储。共享材料和其他专项本地提交由总控协调；不得擅自发布受限资料。项目级入口在 main 读取404，接收方身份未提供；不得判定全部移交通过。独立专项恢复 run 47811062300 成功；同一 workflow commit 触发的另一 validate-corpus run 47811062114 在 Publication metadata boundary 失败，需总控区分并核查，非专项恢复失败。Work 排查范围和限制仍有效，19个失效指针及旧远程环境未证实无遗漏。接收方无需人工专项 Prompt 或旧历史。未修改 main 或研究成果。
+
+
+### V2.1 复验续办（2026-12-08）
+
+详见 `V21_FOLLOWUP_20261208.json`（固定 ref `2b02d9845e1236e9ab63962928b4c5af833208ec`）。XJ04 run 47975409836/job 147171458638 实际完成四份 DjVu 及相关 ZIP 成员 SHA-256 验证；该 workflow 使用 contents:write 的授权身份，Draft Release 473165886 的接收方读取仍待核验；历史 visual ZIP 缺失，不等同于 XJ04 全验收。XJ02 固定 ref 08cec298 的 ASSETS 证实 CADAL06040559 的原字节在账号限定 Library 归档包中，公开候选未发布，须由总控迁移合法受控副本。其余两份 PDF 无直接 Release digest 匹配，尚不能排除其他仓库或 ZIP 成员。四个其他专项提交在主控 commit 接口均返回422，未影响已知 KE01 146项；由归属专项继续查证。
+
+全库 run 47811062114 的164项单元测试通过，最后发布元数据检查失败；当前工作树三份交接文档仅做中性工程表述规范化，不改研究数据、历史版本或检查规则。在修正固定 ref `7afa4509dcf68edc46d19a6a03d2eb7ccdae58b3` 逐项远端读取并用等价正则检查相对原研究头的33个新增或变更路径，无匹配。全量原 Python 校验尚未获新运行成功结果（run 47977893055 初查 queued）。本轮不认定全库 CI 已通过；项目级共享资产、接收身份及统一入口仍待验收。
