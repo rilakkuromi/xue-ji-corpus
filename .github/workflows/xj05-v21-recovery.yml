@@ -1,0 +1,83 @@
+name: XJ05 V2.1 independent recovery
+on:
+  push:
+    branches: [research/xj05-final-asset-archive-20261207]
+    paths: ['.github/workflows/xj05-v21-recovery.yml']
+permissions:
+  contents: read
+jobs:
+  recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 76f119b77c8ab2e0d018c0b095c2025e9c0d948c
+          path: mainline
+      - uses: actions/checkout@v4
+        with:
+          ref: 7bb6a16930c8861aebf59d52b29a86a95e18b4b6
+          path: scan
+      - name: Install public decoding dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y djvulibre-bin poppler-utils
+      - name: Recover PDF originals exclusively from GitHub Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download xj05-originals-20261207-v1 --repo "$GITHUB_REPOSITORY" --dir recovered
+      - name: Verify PDF sizes, hashes and page counts
+        run: |
+          python3 - <<'PY'
+          import pathlib,json,hashlib,subprocess,re
+          root=pathlib.Path('recovered')
+          manifest=json.loads((root/'originals_manifest.json').read_text())
+          for a in manifest['assets']:
+              p=root/a['name']
+              with p.open('rb') as f: h=hashlib.file_digest(f,'sha256').hexdigest()
+              assert p.stat().st_size==a['bytes'] and h==a['sha256'],p
+              info=subprocess.check_output(['pdfinfo',str(p)],text=True)
+              pages=int(re.search(r'^Pages:\s+(\d+)',info,re.M).group(1))
+              assert pages==a['pages'],(p,pages)
+              print('PASS PDF',a['name'],pages,p.stat().st_size,h)
+          PY
+      - name: Run existing SCAN validator from fresh checkout
+        run: python3 scan/research/expansion/xj05-scan-witnesses/validate_scan_witnesses.py --parallel-original recovered/NCL-06248-0003.pdf
+      - name: Verify committed parallel witnesses and text and structured records
+        run: |
+          python3 - <<'PY'
+          import pathlib,json,hashlib,subprocess
+          sc=pathlib.Path('scan/research/expansion/xj05-scan-witnesses')
+          mn=pathlib.Path('mainline/research/expansion/xj05-mingyi-zazhu')
+          def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+          def rows(p): return [json.loads(s) for s in p.read_text().splitlines() if s.strip()]
+          n=0
+          for d,field in [('shanghai-gj2300660','priority_pages'),('tianyige-0004701','derivatives')]:
+              root=sc/'parallel'/d
+              for a in json.loads((root/'source.json').read_text())[field]:
+                  p=root/a['path']
+                  assert digest(p)==a['sha256'],p
+                  if 'bytes' in a: assert p.stat().st_size==a['bytes'],p
+                  n+=1
+          for a in rows(sc/'parallel/naj-302-0001-0006/evidence_pages.jsonl'):
+              p=sc/a['path']
+              assert digest(p)==a['sha256'] and p.stat().st_size==a['bytes'],p
+              n+=1
+          assert n==31,n
+          print('PASS parallel evidence images',n)
+          for a in json.loads((mn/'source/frozen_source_manifest.json').read_text())['all_volumes']:
+              p=mn/'source'/a['source_path']
+              b=p.read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==a['source_blob_sha'],p
+          print('PASS frozen electronic source volumes 6')
+          cases=[mn/'v01_case_candidates.jsonl',*sorted(mn.glob('v02_s*_cases.jsonl')),*sorted(mn.glob('v03_*_cases.jsonl'))]
+          overlays=[mn/'scan_review_status.jsonl',*sorted(mn.glob('v03_*_scan_review_status.jsonl'))]
+          ids=[a['candidate_id'] for p in cases for a in rows(p)]
+          ov=[a['candidate_id'] for p in overlays for a in rows(p)]
+          assert len(ids)==len(set(ids))==len(ov)==len(set(ov))==143
+          assert set(ids)==set(ov)
+          for root in (sc,mn):
+              for p in root.rglob('*.jsonl'): rows(p)
+              for p in root.rglob('*.json'): json.loads(p.read_text())
+          print('PASS all specialty JSON/JSONL parse, 143 candidate/state IDs match')
+          PY
