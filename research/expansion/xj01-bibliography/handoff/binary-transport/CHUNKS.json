@@ -1,0 +1,4126 @@
+{
+  "chunk_size": 2097152,
+  "line_length": 4096,
+  "packages": [
+    {
+      "code": "D",
+      "filename": "XJ01-transfer-D-NAJ-auxiliary.zip",
+      "bytes": 196085515,
+      "sha256": "ec3346e05a65a57e3d47060cb48cca1488e62be14b139d4de8f26f2b72a39d9a",
+      "chunks": [
+        {
+          "index": 0,
+          "path": "parts/D/0000.bin",
+          "bytes": 2097152,
+          "sha256": "d09d27604e3c4005c1fb24b92f277ce7d48b938b57d941fdd5263336f6df5d6b",
+          "git_blob_sha1": "5b45eb7aeb055a5e23c671287926e3711d27136d",
+          "group": "XJ01-D-g000.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 1,
+          "path": "parts/D/0001.bin",
+          "bytes": 2097152,
+          "sha256": "0476c0da25cfca4e9a4154ab035f4bbae36413888ccaa2bcceecc6ecc9e000c9",
+          "git_blob_sha1": "ba8a1cf7bd8f077e31d6de9543251a937cda414b",
+          "group": "XJ01-D-g000.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 2,
+          "path": "parts/D/0002.bin",
+          "bytes": 2097152,
+          "sha256": "066239b039b54062a2c5013e896d26e97dd284d40ec6bdcb8a8ad9258e43dffb",
+          "git_blob_sha1": "c78d64cb879ecfc4760eaabdd0e22fdd5335a16c",
+          "group": "XJ01-D-g000.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 3,
+          "path": "parts/D/0003.bin",
+          "bytes": 2097152,
+          "sha256": "7b706a52c686a3a6c84d033651525c430afd683b6f2f8cabdeeb07a8c90cc377",
+          "git_blob_sha1": "baf36edaee798584ee99a369b3f240c8acbb356a",
+          "group": "XJ01-D-g000.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 4,
+          "path": "parts/D/0004.bin",
+          "bytes": 2097152,
+          "sha256": "38599751a03069a839f1ce151f8a92fd6c60a88fe91299ae7abdf359755f39e8",
+          "git_blob_sha1": "dc581275091f9eaaf11f25c73612654c7aa2c996",
+          "group": "XJ01-D-g000.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 5,
+          "path": "parts/D/0005.bin",
+          "bytes": 2097152,
+          "sha256": "a6b49f480b3ceb921c4fa3fbcdef9f52f43d5b01c63e0618667730c6d603955a",
+          "git_blob_sha1": "f7509c5821111b4bac48548ab0ba5a068cc240df",
+          "group": "XJ01-D-g001.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 6,
+          "path": "parts/D/0006.bin",
+          "bytes": 2097152,
+          "sha256": "21af7fc0ed9db986601c9e1c0602434f748f2b78cd46988187a9b8bcc9fc7f54",
+          "git_blob_sha1": "8689afbf11b295515f69f374c12809e10e27290b",
+          "group": "XJ01-D-g001.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 7,
+          "path": "parts/D/0007.bin",
+          "bytes": 2097152,
+          "sha256": "d73e1dc6ebdd2325bfe831418e02c2579268800425bd84b4ce24384a65d22054",
+          "git_blob_sha1": "2c4cf7d98b16b23698e3da1abadddf3dc503ae3f",
+          "group": "XJ01-D-g001.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 8,
+          "path": "parts/D/0008.bin",
+          "bytes": 2097152,
+          "sha256": "01149eba2af54b1329696365f8808b5c58f980f28652447b36447c684bc34973",
+          "git_blob_sha1": "72f0f9fec915832bc314a186eb691fc3d8aa39a8",
+          "group": "XJ01-D-g001.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 9,
+          "path": "parts/D/0009.bin",
+          "bytes": 2097152,
+          "sha256": "d3ad443e9758fa44040a3964ef78b0897a60c764fac8c91e0e25b81910920ddf",
+          "git_blob_sha1": "249d3c55b62200407ab993d0085b9dde81d45502",
+          "group": "XJ01-D-g001.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 10,
+          "path": "parts/D/0010.bin",
+          "bytes": 2097152,
+          "sha256": "ac91f4c87a05170c23ff4f4b882fabe783e9a25c79824727776fd9ae8508576a",
+          "git_blob_sha1": "12cb5c6e13d7f5a0a1eae0d96d586a1f510a04c9",
+          "group": "XJ01-D-g002.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 11,
+          "path": "parts/D/0011.bin",
+          "bytes": 2097152,
+          "sha256": "d466e8ddeb8e0fe38cacd93c406bd21262e787fa6748e290209a842b4096c25b",
+          "git_blob_sha1": "2b128ee52371cdde6c6c42662d97e274840c92fa",
+          "group": "XJ01-D-g002.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 12,
+          "path": "parts/D/0012.bin",
+          "bytes": 2097152,
+          "sha256": "ff40dc74eca56cc4e709b3ef748462092bfe334ffba3d0af46c926408f6bd6e7",
+          "git_blob_sha1": "6b67fcee336905a705809468394a07746c9c5471",
+          "group": "XJ01-D-g002.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 13,
+          "path": "parts/D/0013.bin",
+          "bytes": 2097152,
+          "sha256": "91403563c51276a0796434763089f5e6afe4f2cd20b6decfdf49fa400fb899df",
+          "git_blob_sha1": "cbb22b7909d1978be58c03248447d822441cc17b",
+          "group": "XJ01-D-g002.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 14,
+          "path": "parts/D/0014.bin",
+          "bytes": 2097152,
+          "sha256": "187f29e1477abbf4fae5523f3dcaec4c968e08b808c970f6fc76d0b4026308a2",
+          "git_blob_sha1": "0f4882e26413d869ff6c99e964f0a7cfb08a5795",
+          "group": "XJ01-D-g002.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 15,
+          "path": "parts/D/0015.bin",
+          "bytes": 2097152,
+          "sha256": "1a316a701f2ee3e6183aa105ba7d40bd7157870bfd1591b9236941ddb3ad7347",
+          "git_blob_sha1": "1602b98d699e9ea3b1c79ef69365fc6de185281f",
+          "group": "XJ01-D-g003.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 16,
+          "path": "parts/D/0016.bin",
+          "bytes": 2097152,
+          "sha256": "25ad10b79891ad74650af3a9d84395c175841b70da3ba833acb480695b47babe",
+          "git_blob_sha1": "97edae19d7bf79020b18bdceb61ca08848bd610e",
+          "group": "XJ01-D-g003.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 17,
+          "path": "parts/D/0017.bin",
+          "bytes": 2097152,
+          "sha256": "97615ac2312778409ab25cbe609d7eeca64e6106cbc327f1107ec830daf7582d",
+          "git_blob_sha1": "6f0e73e345154aa36f9fbaf20b2dccd5a2e6212c",
+          "group": "XJ01-D-g003.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 18,
+          "path": "parts/D/0018.bin",
+          "bytes": 2097152,
+          "sha256": "f22daaa442a797581718972a20ce8d3bde9ee9f5be82414ddaec628ce3234177",
+          "git_blob_sha1": "4e11209f03dcd01c25d38311c0e3902413930c8d",
+          "group": "XJ01-D-g003.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 19,
+          "path": "parts/D/0019.bin",
+          "bytes": 2097152,
+          "sha256": "6fb5329cb1eacb8d6df735f36f53c92a641df1ace96a2faad32870c7f99dfefc",
+          "git_blob_sha1": "8322ac54af33ac33949d7184392f51786f57cf15",
+          "group": "XJ01-D-g003.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 20,
+          "path": "parts/D/0020.bin",
+          "bytes": 2097152,
+          "sha256": "5085ec34cf93eec09fd4a707103177852a0d0f9be2612820fed496d4c7b4b2e8",
+          "git_blob_sha1": "80b8abc01300f07c13e29adefe8525a81ddbc24e",
+          "group": "XJ01-D-g004.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 21,
+          "path": "parts/D/0021.bin",
+          "bytes": 2097152,
+          "sha256": "aea42f8debe6a6953a9f06165617509fc5a50815f534d409327090bc8a50a2c9",
+          "git_blob_sha1": "b41f987e28ecf4b381131bbf3ec64f3da60ae726",
+          "group": "XJ01-D-g004.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 22,
+          "path": "parts/D/0022.bin",
+          "bytes": 2097152,
+          "sha256": "d65abe85f1a2cbe28f0c9d18b550fe4b6d6d355265531f7efb64c7f0dd8f0b7c",
+          "git_blob_sha1": "0b3587dca664c4ac3d5492260ad7cdae93a62205",
+          "group": "XJ01-D-g004.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 23,
+          "path": "parts/D/0023.bin",
+          "bytes": 2097152,
+          "sha256": "d9df2397829ab2ad3a05b8b61a381f57fd66e77b1f34bf8e9a3e2f9fc36f0d40",
+          "git_blob_sha1": "2a059c65c9dd1d3fedb8e13cd2ce0951fb6ca552",
+          "group": "XJ01-D-g004.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 24,
+          "path": "parts/D/0024.bin",
+          "bytes": 2097152,
+          "sha256": "120e02080dd5ddf5c45dd4925e7f9d5c8ff01ea6d7c7461946bf30de5c4e931b",
+          "git_blob_sha1": "e98179e2cc9f9044fece3a5146642bf27fd16882",
+          "group": "XJ01-D-g004.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 25,
+          "path": "parts/D/0025.bin",
+          "bytes": 2097152,
+          "sha256": "7c9520f60dd0c497a725f8df719304d5d0da1e5b6f06a274a64f20f4db03254d",
+          "git_blob_sha1": "45795ba2843e074c183b2ff362fa8f247c7a611c",
+          "group": "XJ01-D-g005.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 26,
+          "path": "parts/D/0026.bin",
+          "bytes": 2097152,
+          "sha256": "8588ab6c99171100b76cdf703b1a5da162435c3afbd07f12fcdefc5106087bd2",
+          "git_blob_sha1": "bd7955568c5728f2b3650e766641c0bb119dbedf",
+          "group": "XJ01-D-g005.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 27,
+          "path": "parts/D/0027.bin",
+          "bytes": 2097152,
+          "sha256": "991f935ffbff423ab3d4478a80f26b96120fee0ad7a13009c4626042f3b39135",
+          "git_blob_sha1": "612f5115609a0284e46bd5dde6fc92e020c62ef2",
+          "group": "XJ01-D-g005.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 28,
+          "path": "parts/D/0028.bin",
+          "bytes": 2097152,
+          "sha256": "8f0559cde037f3ef711b4a4664feb097a0be32e9674ff3ae5be7527cdec067c9",
+          "git_blob_sha1": "faaf9aee97ed340496a3858f6ca0e809608881b1",
+          "group": "XJ01-D-g005.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 29,
+          "path": "parts/D/0029.bin",
+          "bytes": 2097152,
+          "sha256": "b538296effb8de6cfae39722e7f920066743910b3f98d2614bd965fe77d1e931",
+          "git_blob_sha1": "7cbe4560cd325a7d4d2e7af974d70a5e1b10104a",
+          "group": "XJ01-D-g005.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 30,
+          "path": "parts/D/0030.bin",
+          "bytes": 2097152,
+          "sha256": "514692f7ddd0b53b3d84aaad918945f5e579dd26089309c29fe29c73e7d1ae34",
+          "git_blob_sha1": "e2f9c72190aee988b1bcc00ac6f3de5c120635f7",
+          "group": "XJ01-D-g006.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 31,
+          "path": "parts/D/0031.bin",
+          "bytes": 2097152,
+          "sha256": "76f8f4d75146bcc2e247f6c4dcdf3ad29416f0494bc2e0394f58fc42f94fa1c0",
+          "git_blob_sha1": "131a723a16d43f35592475dd908a7c5309055336",
+          "group": "XJ01-D-g006.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 32,
+          "path": "parts/D/0032.bin",
+          "bytes": 2097152,
+          "sha256": "ff939e907ce3dd975c9b9912f2332d35022b1cfc3f08e27f1e3a62469b0e9d98",
+          "git_blob_sha1": "720a9ce7d113e780b9f0c1bd33f3f9a36528f7ae",
+          "group": "XJ01-D-g006.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 33,
+          "path": "parts/D/0033.bin",
+          "bytes": 2097152,
+          "sha256": "61c90b18412a40f6673d3662b59f79672b56706fc366b6b8b34c87f4719bb30a",
+          "git_blob_sha1": "dbdd0168d99337f4dbb283e1cab6c28ce88a85c8",
+          "group": "XJ01-D-g006.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 34,
+          "path": "parts/D/0034.bin",
+          "bytes": 2097152,
+          "sha256": "c65250adf68fe03461af3cd794c6322eebd573408e5a3a562d2d7181dabe98c9",
+          "git_blob_sha1": "b705d2e5c016ebc5aeff8d5cf13366bdb45158f6",
+          "group": "XJ01-D-g006.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 35,
+          "path": "parts/D/0035.bin",
+          "bytes": 2097152,
+          "sha256": "48a98b024ae13f5a53150d10e9d7dbfac0ca5c879063014d2d9c3805218467ad",
+          "git_blob_sha1": "913fc5227b94eb57e4dd4f03ec3e3a9a6be1f026",
+          "group": "XJ01-D-g007.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 36,
+          "path": "parts/D/0036.bin",
+          "bytes": 2097152,
+          "sha256": "6114a0443d67d40e0fb2c3204ae124255488f44341e2086bfc20bd563faa5624",
+          "git_blob_sha1": "eae609a34968656d4123f7459a29d4ad3ef00890",
+          "group": "XJ01-D-g007.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 37,
+          "path": "parts/D/0037.bin",
+          "bytes": 2097152,
+          "sha256": "3427a0b06701829d681cbbd9188f3a5ab456530f214d59f199db22737e64b136",
+          "git_blob_sha1": "2f90d46f9984e9d0f94215be9e54c27e24afe8e0",
+          "group": "XJ01-D-g007.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 38,
+          "path": "parts/D/0038.bin",
+          "bytes": 2097152,
+          "sha256": "05195d8c13697fc4a12a9e4f436c0e6df5fb9217605e46da4254309f39eb786f",
+          "git_blob_sha1": "2bc6cbd6a76dac61858f49996d408acc92c411b4",
+          "group": "XJ01-D-g007.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 39,
+          "path": "parts/D/0039.bin",
+          "bytes": 2097152,
+          "sha256": "9ffcf26ccce7f690612ad983da3a7d0ac81a59a3fb5e7a1280219bc1a1ef033d",
+          "git_blob_sha1": "93d790a160dbabaa5a28ab7b1f6ee7a930a277f2",
+          "group": "XJ01-D-g007.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 40,
+          "path": "parts/D/0040.bin",
+          "bytes": 2097152,
+          "sha256": "373c894eea9e2ec07cde4da7ec8102ffac3d2c4d7ee8796c2b12c86e03ef48c7",
+          "git_blob_sha1": "7fb66bfc6ecf43a4a9dd88c73341bcead6701c57",
+          "group": "XJ01-D-g008.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 41,
+          "path": "parts/D/0041.bin",
+          "bytes": 2097152,
+          "sha256": "5d4a56501580a9ed942b27ec1b30d7bb2724586d91690d6da7ac0bd11796afda",
+          "git_blob_sha1": "c7f6b18fe294c7e2432083b0a29050af03768eff",
+          "group": "XJ01-D-g008.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 42,
+          "path": "parts/D/0042.bin",
+          "bytes": 2097152,
+          "sha256": "1031bd8215b7d41621c534dd3b2937c5835ce94d6ffeb6eed19a22d85dc1bb31",
+          "git_blob_sha1": "dff8da6b61f90752274c8cbd773a54a80c903553",
+          "group": "XJ01-D-g008.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 43,
+          "path": "parts/D/0043.bin",
+          "bytes": 2097152,
+          "sha256": "ae32b526b7d25556a0caf783cb6c29315e61657952b33266dd63bfd15e7a55e8",
+          "git_blob_sha1": "d6d233141daca244781cad4979537cd73debaaab",
+          "group": "XJ01-D-g008.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 44,
+          "path": "parts/D/0044.bin",
+          "bytes": 2097152,
+          "sha256": "0b05c874da1dd984cfdcc26844a58831767edd3949862103de949fe692e42b1d",
+          "git_blob_sha1": "35d2d3a2dad227dea364a7c4c4d2cbcec05905f2",
+          "group": "XJ01-D-g008.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 45,
+          "path": "parts/D/0045.bin",
+          "bytes": 2097152,
+          "sha256": "071f8dd40422ac6fa8c79f946d1026638388ac996833267d12fb69c391196b2d",
+          "git_blob_sha1": "3dd187ae31df2316336da31e67fbc9a0464dce0b",
+          "group": "XJ01-D-g009.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 46,
+          "path": "parts/D/0046.bin",
+          "bytes": 2097152,
+          "sha256": "5cfa9c3a66c90c559c8731af9756f22560746b741d771e49119e4d4e7a0382a0",
+          "git_blob_sha1": "8a4772c6cd82ad7bfd9fffceeb856441c0e9bf6e",
+          "group": "XJ01-D-g009.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 47,
+          "path": "parts/D/0047.bin",
+          "bytes": 2097152,
+          "sha256": "438cda2cbe5683d164b96dcb959719c085965567eb831640e5df20a48f3d9183",
+          "git_blob_sha1": "6c779904a7a9ca82c202d2afe1118bc5f01be50f",
+          "group": "XJ01-D-g009.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 48,
+          "path": "parts/D/0048.bin",
+          "bytes": 2097152,
+          "sha256": "c5889ced03afc1df88b4004ef45b44e2023a298882a2f0d6f1405f44f3a23ee4",
+          "git_blob_sha1": "302fc40aeb589da77f7e4a703b0887cdf54d919f",
+          "group": "XJ01-D-g009.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 49,
+          "path": "parts/D/0049.bin",
+          "bytes": 2097152,
+          "sha256": "8c4b52f3f5c671d30e2af555b12dfee27780e4857db2717f751bc76059c2d3e3",
+          "git_blob_sha1": "208991536083bc33692e833ccb8e4a41fe5f7f29",
+          "group": "XJ01-D-g009.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 50,
+          "path": "parts/D/0050.bin",
+          "bytes": 2097152,
+          "sha256": "16200690add67b8f5badc3fae812fac3c10472dea828fac7a62cd8b0955cb0f9",
+          "git_blob_sha1": "3b60c58dfaea61acf8778284a8837ce4bc8456e8",
+          "group": "XJ01-D-g010.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 51,
+          "path": "parts/D/0051.bin",
+          "bytes": 2097152,
+          "sha256": "aca2ca938dcca8d5a76a8d0bf635897f4d82395ef89a7b11a0e146d175d2eae8",
+          "git_blob_sha1": "64fa85979f2eaa30b42c606de56ac88bea95cf96",
+          "group": "XJ01-D-g010.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 52,
+          "path": "parts/D/0052.bin",
+          "bytes": 2097152,
+          "sha256": "b1095bebfcbbb1bd8d7e6338730f03a7800a04f2b3bee4bd7e52778284fe7b00",
+          "git_blob_sha1": "b4721e1fe5b19fe49f8590f94e6bb853954f1980",
+          "group": "XJ01-D-g010.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 53,
+          "path": "parts/D/0053.bin",
+          "bytes": 2097152,
+          "sha256": "8e962d086a9f8fdf48f258e6226426ca20c72a16227a5c00d821149b84bda34f",
+          "git_blob_sha1": "8b99b93961540fe58f10478e0e128d75e1e11567",
+          "group": "XJ01-D-g010.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 54,
+          "path": "parts/D/0054.bin",
+          "bytes": 2097152,
+          "sha256": "05460c3b1067512f5a6004418f519f205890d88a9e8e4f7d77ae988d33c98f4a",
+          "git_blob_sha1": "981b4514588b1ac2f7737c66e0527c16f8706568",
+          "group": "XJ01-D-g010.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 55,
+          "path": "parts/D/0055.bin",
+          "bytes": 2097152,
+          "sha256": "e0832bd562d4e0d6482c57021abcddd44b5b8b7ec2de590ab3dc3e932568c244",
+          "git_blob_sha1": "5457b20cbca4a9f4ce2a050eec85918031644dab",
+          "group": "XJ01-D-g011.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 56,
+          "path": "parts/D/0056.bin",
+          "bytes": 2097152,
+          "sha256": "59fd2d27cdd8f9523defd68a73aba22626594156acbc63a5cd6a63364e663d3a",
+          "git_blob_sha1": "673adcd7c8175daf5477ca4dcd265f19bdee4ae7",
+          "group": "XJ01-D-g011.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 57,
+          "path": "parts/D/0057.bin",
+          "bytes": 2097152,
+          "sha256": "57cf0d12b926c339cdc212a2c4f3807130599adf190500a2759184101868fbbc",
+          "git_blob_sha1": "4667667eb117a5a0bf2126a60030cc5d5f32e962",
+          "group": "XJ01-D-g011.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 58,
+          "path": "parts/D/0058.bin",
+          "bytes": 2097152,
+          "sha256": "9fb2a5e69de09758c4b2ac71879d4883cdd0e5888c66858217f82910e49b33b7",
+          "git_blob_sha1": "affdefe8936015fcb2984277eed559feb0ef35fe",
+          "group": "XJ01-D-g011.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 59,
+          "path": "parts/D/0059.bin",
+          "bytes": 2097152,
+          "sha256": "479e71827613c1fd2a4d2fee808a9595d477afc38e33c3fd80a7a781efeac7e0",
+          "git_blob_sha1": "0df4899a32ba88dada2e83b0e089fa26eba72e07",
+          "group": "XJ01-D-g011.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 60,
+          "path": "parts/D/0060.bin",
+          "bytes": 2097152,
+          "sha256": "95ef175c98320cb7d8083e6f43a55bfadf094e7c56118ec8bec456a91eb0e912",
+          "git_blob_sha1": "6baa93712ee20105cad8f4853dd4f2a2017be8cb",
+          "group": "XJ01-D-g012.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 61,
+          "path": "parts/D/0061.bin",
+          "bytes": 2097152,
+          "sha256": "b7a930a2294d6f238b40395355039cd1a27b7fec0fa7b809f5f83fc2858f3342",
+          "git_blob_sha1": "53e788126b389115ff861f5793a65f347acbea13",
+          "group": "XJ01-D-g012.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 62,
+          "path": "parts/D/0062.bin",
+          "bytes": 2097152,
+          "sha256": "e0d57c5191e9f91a7b611cdefcfe93af959add6166bdec5cdcc25cb92d736b1a",
+          "git_blob_sha1": "1d2d7b4fbe11838efce7f717ff8b27ce9426bba4",
+          "group": "XJ01-D-g012.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 63,
+          "path": "parts/D/0063.bin",
+          "bytes": 2097152,
+          "sha256": "0213168696beabc286024dec5ec831619806850c6d2b190b4af6278da0d0b803",
+          "git_blob_sha1": "85a8e2557e87f9e54bbc0a7e3b4e9dfe05144045",
+          "group": "XJ01-D-g012.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 64,
+          "path": "parts/D/0064.bin",
+          "bytes": 2097152,
+          "sha256": "624356fd90c5d02bca240371455a8296f815089b60e0e7633649bcc0c4a77e0a",
+          "git_blob_sha1": "d1b5ac1aab2f5440b5af65046f8abcb735384805",
+          "group": "XJ01-D-g012.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 65,
+          "path": "parts/D/0065.bin",
+          "bytes": 2097152,
+          "sha256": "5585d700b83839eae8ab6de7aa34661e02045a85f20f7cbe0d74bef40d4f510d",
+          "git_blob_sha1": "88c228be0350a2388043e7282ef66f1dbdf4d245",
+          "group": "XJ01-D-g013.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 66,
+          "path": "parts/D/0066.bin",
+          "bytes": 2097152,
+          "sha256": "20911e540802fdaabbf26e83ca1a76f2b16ea6fc0f02b949d74cf6dffce81ddf",
+          "git_blob_sha1": "ce7c6086ad2b22e9b1ec687bb02f6c4ef379ecec",
+          "group": "XJ01-D-g013.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 67,
+          "path": "parts/D/0067.bin",
+          "bytes": 2097152,
+          "sha256": "e1f2353f8832676161107e9e29a31c22e9073d0d3085bd16543d234af6868db5",
+          "git_blob_sha1": "fa0bb7b5c2d15ac618144d834a1559e4946202e5",
+          "group": "XJ01-D-g013.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 68,
+          "path": "parts/D/0068.bin",
+          "bytes": 2097152,
+          "sha256": "099bbe0749ad9fe509d72109570a63043bd0740b2aad89703b12d7424d5423de",
+          "git_blob_sha1": "498fd2a03809b4578bcb94019f5d2414d1011ba1",
+          "group": "XJ01-D-g013.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 69,
+          "path": "parts/D/0069.bin",
+          "bytes": 2097152,
+          "sha256": "45dc79a331c78a5a78346732122fb7473973ff49e8652314ef92eaca8b630f7d",
+          "git_blob_sha1": "4ad0d22da5d063395399c0ccfe013f71d6e1b9b5",
+          "group": "XJ01-D-g013.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 70,
+          "path": "parts/D/0070.bin",
+          "bytes": 2097152,
+          "sha256": "6d72c0b1b8780c87625a4738c8024a75adf305a19d0098dfd81822d526a0fa18",
+          "git_blob_sha1": "b7195b62a4fb5da6170f94bcd2e199008b81db4c",
+          "group": "XJ01-D-g014.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 71,
+          "path": "parts/D/0071.bin",
+          "bytes": 2097152,
+          "sha256": "1f9cb33dc737f90b2fecd23e9fb2880d3cf39e858444801b206bd61266761d8d",
+          "git_blob_sha1": "ddfd316b2940c5b86cbf5146549fda8e2635d099",
+          "group": "XJ01-D-g014.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 72,
+          "path": "parts/D/0072.bin",
+          "bytes": 2097152,
+          "sha256": "2bc1cc05e918ae5575eab47a074ee4276c08de27724ceacfa1ac23320614366f",
+          "git_blob_sha1": "69d5ac35536c8357ab8b8e5c0e04ecb8a8eb3c00",
+          "group": "XJ01-D-g014.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 73,
+          "path": "parts/D/0073.bin",
+          "bytes": 2097152,
+          "sha256": "dd9b3522d79244b0fb61ed7bd5d200c17ff09a7fed17d591e7e5dfff015f440c",
+          "git_blob_sha1": "e698beb59e8fba3d2aa2cf0d82bdae696fa901ae",
+          "group": "XJ01-D-g014.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 74,
+          "path": "parts/D/0074.bin",
+          "bytes": 2097152,
+          "sha256": "6480e5d346dbffda87667e48d93b01175b551407efbc4dd642af9c0da0f5dc41",
+          "git_blob_sha1": "91684293e1625ca9273d53c44069e5437f3b61cc",
+          "group": "XJ01-D-g014.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 75,
+          "path": "parts/D/0075.bin",
+          "bytes": 2097152,
+          "sha256": "54cd2be2095905bbb79f5b3b137cc32df56eb55687e0ed575e5458768d61afb6",
+          "git_blob_sha1": "6f73110f70cf850325d02eda9deaf6b5e4f82bf0",
+          "group": "XJ01-D-g015.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 76,
+          "path": "parts/D/0076.bin",
+          "bytes": 2097152,
+          "sha256": "04e1c84a9f4c9fe6dd06fb017d58dfbe801a0c565bcca4e0d42f22cf83299a13",
+          "git_blob_sha1": "f4ed780eeae7f74b43c19e195164490b97f344bc",
+          "group": "XJ01-D-g015.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 77,
+          "path": "parts/D/0077.bin",
+          "bytes": 2097152,
+          "sha256": "834d5eaf21b184974d383723ad45eced5adeb92c2ebb37f9870b1693dc8ae73f",
+          "git_blob_sha1": "97de09e74796a5a453678ac67c188d9a4453517c",
+          "group": "XJ01-D-g015.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 78,
+          "path": "parts/D/0078.bin",
+          "bytes": 2097152,
+          "sha256": "31c9ddf8977a038785c171189fc7ad0cdf96b833d999b691e247d5d1f5e035e0",
+          "git_blob_sha1": "3844ed67a5c9c2cb418b136b9a9298e0b2308d29",
+          "group": "XJ01-D-g015.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 79,
+          "path": "parts/D/0079.bin",
+          "bytes": 2097152,
+          "sha256": "b6f06876d1b2e3069b508b1d444dff7686826fe25909d657a5482b605d016de5",
+          "git_blob_sha1": "b838145d19de1629ca9fccd535f87150203b672f",
+          "group": "XJ01-D-g015.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 80,
+          "path": "parts/D/0080.bin",
+          "bytes": 2097152,
+          "sha256": "cde187ae3613414deaaddfdac896fee4c8fc28e82f7178b9785f7f47e7aaa27c",
+          "git_blob_sha1": "62dfe113eee61750c9ad22d3651905c5d77617fc",
+          "group": "XJ01-D-g016.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 81,
+          "path": "parts/D/0081.bin",
+          "bytes": 2097152,
+          "sha256": "77b1fe8e16adb61a5c5a1db04918481c7970bc5cc2e7510e4bbf4b64adc10f0a",
+          "git_blob_sha1": "db4674b81af8685da430a56e4174665f96c8df1c",
+          "group": "XJ01-D-g016.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 82,
+          "path": "parts/D/0082.bin",
+          "bytes": 2097152,
+          "sha256": "e41f83415240068ab59cd397f40dfc7bb432c856dcf83135dfecaf5196474929",
+          "git_blob_sha1": "5e1f529c18619d75046d9e0002e6647eab9147c7",
+          "group": "XJ01-D-g016.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 83,
+          "path": "parts/D/0083.bin",
+          "bytes": 2097152,
+          "sha256": "2cc8fca4c848cc828ada07f2e5f5dfbad413b76e364a44fc6cf14624b8f58e08",
+          "git_blob_sha1": "723ca13d5cacb773274269cf4482b6be2612b8be",
+          "group": "XJ01-D-g016.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 84,
+          "path": "parts/D/0084.bin",
+          "bytes": 2097152,
+          "sha256": "b0753efcd2c7b2c9787ef777f57f95560509c8a22a212a58deeaba70ba16f5a2",
+          "git_blob_sha1": "fd6fdf362318dfb5a6876f27cb4795518b08b815",
+          "group": "XJ01-D-g016.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 85,
+          "path": "parts/D/0085.bin",
+          "bytes": 2097152,
+          "sha256": "612ee465489450b46bbdbb9ac23e0cf1157cecd9c100cb5c6d84a1ec95a012a6",
+          "git_blob_sha1": "34007e8643e1be71fad243af15c2ec31d1fc7978",
+          "group": "XJ01-D-g017.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 86,
+          "path": "parts/D/0086.bin",
+          "bytes": 2097152,
+          "sha256": "87c7ae0ad3a5abf964b311fc00ba44b07d89ed801713c3f12b47885088867eed",
+          "git_blob_sha1": "b633ad863f82efd9f1c7765e2bf4adf2c8643ca9",
+          "group": "XJ01-D-g017.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 87,
+          "path": "parts/D/0087.bin",
+          "bytes": 2097152,
+          "sha256": "0d27e24b0f0b9dc91cc8b89cd23a803a644d1afa3bfaa0e02c42c67119c53718",
+          "git_blob_sha1": "921c858a5a81f11083caeeb2d864ab5e8f0e23ae",
+          "group": "XJ01-D-g017.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 88,
+          "path": "parts/D/0088.bin",
+          "bytes": 2097152,
+          "sha256": "250247fcc112e8d890254f90449737ca9a89cd5f25e44655935de664e6d239e4",
+          "git_blob_sha1": "d960e0236e44004498a470d7f88c12b1b043fa4e",
+          "group": "XJ01-D-g017.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 89,
+          "path": "parts/D/0089.bin",
+          "bytes": 2097152,
+          "sha256": "74b95a1f460268db41a60d09cd5ffa9c3e24dc7403973073156c14c23f163862",
+          "git_blob_sha1": "bd53c7c781c2b66f3c065523223e1c74c573d858",
+          "group": "XJ01-D-g017.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 90,
+          "path": "parts/D/0090.bin",
+          "bytes": 2097152,
+          "sha256": "913b68273aff93ae1aeb9592643320783b5c082e02d152923650d80634c06f66",
+          "git_blob_sha1": "12f2dbf6baf3409d1dbacfcd796cdcc87c9c36a4",
+          "group": "XJ01-D-g018.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 91,
+          "path": "parts/D/0091.bin",
+          "bytes": 2097152,
+          "sha256": "693407919babbe411d2615cb9b54bca2aeec96b704459e612b6a5ada955b76c0",
+          "git_blob_sha1": "97dcecff86857f6f05ed1edbf41121377fd74aa1",
+          "group": "XJ01-D-g018.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 92,
+          "path": "parts/D/0092.bin",
+          "bytes": 2097152,
+          "sha256": "b28e2a53478a6b95952880404c2b8d3d7c8ac6038f8008a4d58019ce2982d8a2",
+          "git_blob_sha1": "60bd79fda8cf10c3640bc372590ecea0dfda9179",
+          "group": "XJ01-D-g018.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 93,
+          "path": "parts/D/0093.bin",
+          "bytes": 1050379,
+          "sha256": "09320377f9747d41fe6eb624abe28b73092df7f89b7a98619746d6df691e8f92",
+          "git_blob_sha1": "be82e25a4add732745a87f13331fac7d7f170bff",
+          "group": "XJ01-D-g018.b64.txt",
+          "start_line": 2050,
+          "lines": 342,
+          "base64_chars": 1400508
+        }
+      ]
+    },
+    {
+      "code": "E",
+      "filename": "XJ01-transfer-E-XJ02-handoffs.zip",
+      "bytes": 169815160,
+      "sha256": "0f24019140d189418ba6821b2059f7794cbb37ddda8169b8a77b781126d977bf",
+      "chunks": [
+        {
+          "index": 0,
+          "path": "parts/E/0000.bin",
+          "bytes": 2097152,
+          "sha256": "86825ed19412008c96d576bad5363055454c0da9b357588f8736793d67d4d1fb",
+          "git_blob_sha1": "9cb7719a4307329b322e0aeab23846016032d717",
+          "group": "XJ01-E-g000.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 1,
+          "path": "parts/E/0001.bin",
+          "bytes": 2097152,
+          "sha256": "7284128712a1aeca33944c058afc7137b454a735e0e5db084a76a8f07daf0c77",
+          "git_blob_sha1": "366f04bc990e025e5a3f775fa4a8e64555447394",
+          "group": "XJ01-E-g000.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 2,
+          "path": "parts/E/0002.bin",
+          "bytes": 2097152,
+          "sha256": "64837e6022cbf15e52b81386df5d804a9483621b085283a94ead50aed6890f51",
+          "git_blob_sha1": "33dd9dc0fe036aad960274467247b79f9068c333",
+          "group": "XJ01-E-g000.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 3,
+          "path": "parts/E/0003.bin",
+          "bytes": 2097152,
+          "sha256": "27fa121fd71ef6c960e5df080aaa67b58d6135658dcc31b289791a1907bc3745",
+          "git_blob_sha1": "037a813d13216efec2e395f7a37a07ec400773da",
+          "group": "XJ01-E-g000.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 4,
+          "path": "parts/E/0004.bin",
+          "bytes": 2097152,
+          "sha256": "0a2497534cafcc5e0be744189507e4b557f3209827573061f1dfef16c1007832",
+          "git_blob_sha1": "73bc6b9620e94e371f4189876ea3492dc87b6588",
+          "group": "XJ01-E-g000.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 5,
+          "path": "parts/E/0005.bin",
+          "bytes": 2097152,
+          "sha256": "7a68d96c7b0b5dcd8b6e2db78c94afe7653d9d6662f0c01d3d3e33b3bd6afb87",
+          "git_blob_sha1": "75388c39304141b7fd27161447b52254bb6a66ff",
+          "group": "XJ01-E-g001.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 6,
+          "path": "parts/E/0006.bin",
+          "bytes": 2097152,
+          "sha256": "e1eabc26d1a525d588544302fc34507418c68c1f25a36f4a7ab6ca9314a280b9",
+          "git_blob_sha1": "f6197a78debccd8c0121a5a153fbc20e2f7d8c4b",
+          "group": "XJ01-E-g001.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 7,
+          "path": "parts/E/0007.bin",
+          "bytes": 2097152,
+          "sha256": "2296345bee58b6bfbae46e337c506d53db74f676f3484a5f85e3e97613cbc033",
+          "git_blob_sha1": "16e8b8037318d6ee3d98c174bfacee02b74b2a7d",
+          "group": "XJ01-E-g001.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 8,
+          "path": "parts/E/0008.bin",
+          "bytes": 2097152,
+          "sha256": "a1ad5ae1dc35226a86649eedace86ccfb9519e3bdc71d3058d0a09d2d0e4b0fc",
+          "git_blob_sha1": "635ee99ea01209150710e1fbc80aa1cbe6ca1282",
+          "group": "XJ01-E-g001.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 9,
+          "path": "parts/E/0009.bin",
+          "bytes": 2097152,
+          "sha256": "f30bd322b1a8f5ed5bab762a8ecef2b8c693559491ec95c7f87a4f5a377e69c0",
+          "git_blob_sha1": "caf927c687dc80a89a4713976bd9ed563bc057f0",
+          "group": "XJ01-E-g001.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 10,
+          "path": "parts/E/0010.bin",
+          "bytes": 2097152,
+          "sha256": "e0d02cd9d9227004eaad98ccd98cc21985f4c9f01c84a49c7a7b3931ca58f3b8",
+          "git_blob_sha1": "00c4cc08c28888c84a09b77268cf54d42e251465",
+          "group": "XJ01-E-g002.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 11,
+          "path": "parts/E/0011.bin",
+          "bytes": 2097152,
+          "sha256": "f8396959c88bffd2a07d2c87364139c83f1597d9cee0630fd45d0cf5162ae2da",
+          "git_blob_sha1": "007f7d786f153c791581414e45e09ce004296e73",
+          "group": "XJ01-E-g002.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 12,
+          "path": "parts/E/0012.bin",
+          "bytes": 2097152,
+          "sha256": "b523679f188766a5e67f3ab0afacace03d81f974dab95f3affcce82e6b70c917",
+          "git_blob_sha1": "2fb027f0015f6edb49d0b72fa3dbb7a25d2c1b7b",
+          "group": "XJ01-E-g002.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 13,
+          "path": "parts/E/0013.bin",
+          "bytes": 2097152,
+          "sha256": "c8ffb2633b5cfbb7f363852517d26e04cb9afa6dadbe5838030780d1004c83b9",
+          "git_blob_sha1": "0e7bbe87c71fd13c1e32097b7fddf2430026fb3f",
+          "group": "XJ01-E-g002.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 14,
+          "path": "parts/E/0014.bin",
+          "bytes": 2097152,
+          "sha256": "5fe5759f426d64139918ad2496aa158e49a7d996f7ac2b360c0c455b0b322600",
+          "git_blob_sha1": "82bfa8d4dfc28a2b5052b4be9b865d0dea02c1ad",
+          "group": "XJ01-E-g002.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 15,
+          "path": "parts/E/0015.bin",
+          "bytes": 2097152,
+          "sha256": "44269c64d8428bb0f5dd81b48da33dbc097a6dc53e235523847fc7e416d5474b",
+          "git_blob_sha1": "7ea80c10ad4b8b76710f50af681346f381fb3a06",
+          "group": "XJ01-E-g003.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 16,
+          "path": "parts/E/0016.bin",
+          "bytes": 2097152,
+          "sha256": "101035eae4fbbf4e133bce97e0aab3f64bcf5e3b5b55fd013edec3408dc2b095",
+          "git_blob_sha1": "97bcabc8044a69b7555aed27e96ae30f88ff00f8",
+          "group": "XJ01-E-g003.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 17,
+          "path": "parts/E/0017.bin",
+          "bytes": 2097152,
+          "sha256": "123340bc52da7e27bca31ddbab78a9dd42fc831576ef032289f19241d5651364",
+          "git_blob_sha1": "03a6f9eee48f8a75d0ab5039f586bbfda9ee7a7b",
+          "group": "XJ01-E-g003.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 18,
+          "path": "parts/E/0018.bin",
+          "bytes": 2097152,
+          "sha256": "f0ddfd88ee4442f240f1dba0908f4ee94458a1b831a0e5a134ffab44f8a11d74",
+          "git_blob_sha1": "921a52707b679f96674461ff9a00c0fed7cb0310",
+          "group": "XJ01-E-g003.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 19,
+          "path": "parts/E/0019.bin",
+          "bytes": 2097152,
+          "sha256": "91b4837f8c875c2e546b206b41c96a36ec1ff47e119bf2fa33da960041af86c2",
+          "git_blob_sha1": "c6ff4fd881cf0861fd027b5168f051f541dc0ed6",
+          "group": "XJ01-E-g003.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 20,
+          "path": "parts/E/0020.bin",
+          "bytes": 2097152,
+          "sha256": "8ca03c25fc31cba71c95ded5bfa06bd3b63b19de7a16d246b547e180a30bbb0c",
+          "git_blob_sha1": "84a2d1c702a9d73fad9b8960824a5a10494b1dcf",
+          "group": "XJ01-E-g004.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 21,
+          "path": "parts/E/0021.bin",
+          "bytes": 2097152,
+          "sha256": "0ffdee7763a98c769208b8abbabee2cf97a6d9db4c37b8f149be6547f1c85513",
+          "git_blob_sha1": "3d9c6fe2716677ef4e4ad187affccdfbd7305e29",
+          "group": "XJ01-E-g004.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 22,
+          "path": "parts/E/0022.bin",
+          "bytes": 2097152,
+          "sha256": "3ff67569940e53be45b4c392bd6c100010b5121eb27b1a63d69aca486d5acf1b",
+          "git_blob_sha1": "283099d0313c92271f0817a84aed6af8483ed68a",
+          "group": "XJ01-E-g004.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 23,
+          "path": "parts/E/0023.bin",
+          "bytes": 2097152,
+          "sha256": "666fc0fdc1aaf4697175a7f4149d740f829e2158fd1020d04cc520ba752cd820",
+          "git_blob_sha1": "593c354372c2c7963975ac4ad1a893b51dd112f4",
+          "group": "XJ01-E-g004.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 24,
+          "path": "parts/E/0024.bin",
+          "bytes": 2097152,
+          "sha256": "2e70b995c06e2ed09e677d2599d9d8edcc2c5f98bd5e0ac4657c94632d2c08b0",
+          "git_blob_sha1": "3d552dfb5e9b10015e00038ef931861366f6e0de",
+          "group": "XJ01-E-g004.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 25,
+          "path": "parts/E/0025.bin",
+          "bytes": 2097152,
+          "sha256": "aea3fc439e9c3e9d1851182565084644bd1dcc05d307f8362e6fdd33b694b5bb",
+          "git_blob_sha1": "95fc1b5c0ce1f87e46122dc7ff3e86131c767544",
+          "group": "XJ01-E-g005.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 26,
+          "path": "parts/E/0026.bin",
+          "bytes": 2097152,
+          "sha256": "e33c6227d4358729c3c48082c8c9bd22e535a7b17814b49d4b98bab21ad17351",
+          "git_blob_sha1": "e39b27bbb66414c39806e71ced1768a2ac5d936b",
+          "group": "XJ01-E-g005.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 27,
+          "path": "parts/E/0027.bin",
+          "bytes": 2097152,
+          "sha256": "db3d6e48f80024332ef38b7c114761720efffb43419123253a57d67f441ac7b0",
+          "git_blob_sha1": "59edcdbe1beba7915f9e499d2e6a6463c9e99fde",
+          "group": "XJ01-E-g005.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 28,
+          "path": "parts/E/0028.bin",
+          "bytes": 2097152,
+          "sha256": "8a3ce4f00d7aee317566d3a355acaa63ba1eb53c59bd1165457eb44f0e90b414",
+          "git_blob_sha1": "d3162d1d0f2cbf2f146283a0ef233ba65dac9e69",
+          "group": "XJ01-E-g005.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 29,
+          "path": "parts/E/0029.bin",
+          "bytes": 2097152,
+          "sha256": "143b497e0cde3e30efa0fcdecdd1d361a944e02c29a2d7ec4c572e1c29075711",
+          "git_blob_sha1": "3bfe8a7b4dc9f88c432dd59ba53b7b214e8a01d4",
+          "group": "XJ01-E-g005.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 30,
+          "path": "parts/E/0030.bin",
+          "bytes": 2097152,
+          "sha256": "e3a91fc98ccbf59af86e5cd02f899016b1986eb9a9a3df4cfe522de4a461691c",
+          "git_blob_sha1": "e89cd1072c93f3ffb0c51b2237e72dce53f6798b",
+          "group": "XJ01-E-g006.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 31,
+          "path": "parts/E/0031.bin",
+          "bytes": 2097152,
+          "sha256": "dc5153ce6c24d155e0aedfe4f14e59ff3322569141c88933c92601478b8f603e",
+          "git_blob_sha1": "9b52a51bd99952eaf0620ef2553ff386e9b17533",
+          "group": "XJ01-E-g006.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 32,
+          "path": "parts/E/0032.bin",
+          "bytes": 2097152,
+          "sha256": "62f043b3bbe5e77973750f642d755cb6a983907f761287c375d8f8071aa3f414",
+          "git_blob_sha1": "6ee910c42d55cc170cc7742191a5937ec2f64994",
+          "group": "XJ01-E-g006.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 33,
+          "path": "parts/E/0033.bin",
+          "bytes": 2097152,
+          "sha256": "c17672dd7247d402cfab5b210a1a923ab375c9a5906eb071f2a35c8f9ddab925",
+          "git_blob_sha1": "cec3d19d31c78d9d0f27ceb1ea48b31fa60abdb2",
+          "group": "XJ01-E-g006.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 34,
+          "path": "parts/E/0034.bin",
+          "bytes": 2097152,
+          "sha256": "d6b00a8e30e8aa9a88207a982e3962cb7ae03fb56c4469900021272b58c1bb38",
+          "git_blob_sha1": "1538629025b4548af5c1b91f77b0d451f416e4e3",
+          "group": "XJ01-E-g006.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 35,
+          "path": "parts/E/0035.bin",
+          "bytes": 2097152,
+          "sha256": "a7390d99043ca69762dc4b2d815a38e8b8d2f92f065828f870208431fd9bede6",
+          "git_blob_sha1": "6dca4dd5c1a473fb35f9ebd01b6bf3162226b00f",
+          "group": "XJ01-E-g007.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 36,
+          "path": "parts/E/0036.bin",
+          "bytes": 2097152,
+          "sha256": "dfcb3a9dbcfed182f3488d3a3cb2ec76e1d0ffe5e2b8ad5831b0ac15bb8e2a0f",
+          "git_blob_sha1": "cd613e2d3c6c397599127d3d1ae490d96969f741",
+          "group": "XJ01-E-g007.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 37,
+          "path": "parts/E/0037.bin",
+          "bytes": 2097152,
+          "sha256": "7cf656f747b1683bfe0b13462f310519ed4a875e717997447afde69e7b1f8a8a",
+          "git_blob_sha1": "df06183481c004be75601d3016f557fd728f66d2",
+          "group": "XJ01-E-g007.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 38,
+          "path": "parts/E/0038.bin",
+          "bytes": 2097152,
+          "sha256": "6c25fec6591e3b4f8e3476ab07ec4b58a783338192b39ca5949c27a7bbcb76a2",
+          "git_blob_sha1": "5cd466baed4eca8b46edff71337d3c70c9e2a9a8",
+          "group": "XJ01-E-g007.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 39,
+          "path": "parts/E/0039.bin",
+          "bytes": 2097152,
+          "sha256": "2c794ffe90ebeec310f28f5b4dc45d3c33dd992eb4567a96d1918b184ed36c04",
+          "git_blob_sha1": "06838e1f8f896e924ecbecbf6d4c99f0c68fc84c",
+          "group": "XJ01-E-g007.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 40,
+          "path": "parts/E/0040.bin",
+          "bytes": 2097152,
+          "sha256": "2edefc1fdbe544e710e51aada6917885e700d3eb30daac5f7409444d8ac86451",
+          "git_blob_sha1": "69f2140e03437d05f53e1920cec00b52ed66627d",
+          "group": "XJ01-E-g008.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 41,
+          "path": "parts/E/0041.bin",
+          "bytes": 2097152,
+          "sha256": "e1d0c38a9284b931db1cc97aadbbcc76306018c9a5325009614cc411714aa7d1",
+          "git_blob_sha1": "279a5d20f4227d8e4230f059670dc2def07965d1",
+          "group": "XJ01-E-g008.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 42,
+          "path": "parts/E/0042.bin",
+          "bytes": 2097152,
+          "sha256": "f9d88dc4468f941df9f77fe318e30a007343cdf96ff043da2632baf552044c89",
+          "git_blob_sha1": "672924aeafc812f5aad0993bf15b4667016a09eb",
+          "group": "XJ01-E-g008.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 43,
+          "path": "parts/E/0043.bin",
+          "bytes": 2097152,
+          "sha256": "ce542b6b85f0d43293ee47942b19a867b3660c2d09b176111188677dd3d9af33",
+          "git_blob_sha1": "a966c3701461352e59e6c7c45149e941a17376c9",
+          "group": "XJ01-E-g008.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 44,
+          "path": "parts/E/0044.bin",
+          "bytes": 2097152,
+          "sha256": "3ef1faa55e659be7d470808c1bc78c1643a6ce12017e6b5cb2a273df05c0595d",
+          "git_blob_sha1": "17e1024feba52323108ed5b9be4db7c15a9c34c7",
+          "group": "XJ01-E-g008.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 45,
+          "path": "parts/E/0045.bin",
+          "bytes": 2097152,
+          "sha256": "13c0e9e5dd8a60c79ad797ea85ce4d56763ff4e428d206baaaf5da30445385ec",
+          "git_blob_sha1": "749237efcf8c62f3082ddd4bc4127ebc83702de5",
+          "group": "XJ01-E-g009.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 46,
+          "path": "parts/E/0046.bin",
+          "bytes": 2097152,
+          "sha256": "3e4645ef49df9fdf12d612fe62c85fb73c670231e0f6953e32fc1c4c9ca0ab64",
+          "git_blob_sha1": "a98d7c594f80530c9c3c7a8ef3a1ab6cd214a051",
+          "group": "XJ01-E-g009.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 47,
+          "path": "parts/E/0047.bin",
+          "bytes": 2097152,
+          "sha256": "0a5ede05e20ea9f214910e83b34d25a4a3eb4db78fb709a8e9c0ed64d13cd212",
+          "git_blob_sha1": "026d2d9fcaccf459300232938c6997def6d46162",
+          "group": "XJ01-E-g009.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 48,
+          "path": "parts/E/0048.bin",
+          "bytes": 2097152,
+          "sha256": "2c73022938e40aa6a79ef2c7028fb06d3f7e519424282bbed8ba8e57c2e11eb6",
+          "git_blob_sha1": "47a1769e2d7771dcf2cdc4b69eb53a23438c350d",
+          "group": "XJ01-E-g009.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 49,
+          "path": "parts/E/0049.bin",
+          "bytes": 2097152,
+          "sha256": "60ac657acb37fc4ecf314ee95dd56c153cac13a0b6ad8a252fc06c838f1fc1d4",
+          "git_blob_sha1": "df678daf8bc5ee8bb4f306b4c4c65967b8394222",
+          "group": "XJ01-E-g009.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 50,
+          "path": "parts/E/0050.bin",
+          "bytes": 2097152,
+          "sha256": "400467c79ae539b2a9f4226b020c0f1b70a3b0ad6b3816ca7e1e81061dae9265",
+          "git_blob_sha1": "bf8423e7f95d294c4f27530f76ff5bac2ada7ac3",
+          "group": "XJ01-E-g010.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 51,
+          "path": "parts/E/0051.bin",
+          "bytes": 2097152,
+          "sha256": "e2f196337d966a6b620d892dbb2023a6a15fa877901b924ec064e473ee61d27e",
+          "git_blob_sha1": "9f8843ac1fc397f385ffcc09ddffec8f583b235c",
+          "group": "XJ01-E-g010.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 52,
+          "path": "parts/E/0052.bin",
+          "bytes": 2097152,
+          "sha256": "90b96e4de7bb66a3f162e0cb6a37109c077e061760d80d361a04a2912f0b8bda",
+          "git_blob_sha1": "5e7b9d3238cd88b730bcebe0ff93ef03fd9f5bf3",
+          "group": "XJ01-E-g010.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 53,
+          "path": "parts/E/0053.bin",
+          "bytes": 2097152,
+          "sha256": "6bbf189aeb32dbbea181c12f3184690ddddc69e378be90f8985b385ab2957ee2",
+          "git_blob_sha1": "d8a2fc185ce1e192283efd8251e92d847393e9de",
+          "group": "XJ01-E-g010.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 54,
+          "path": "parts/E/0054.bin",
+          "bytes": 2097152,
+          "sha256": "19fc48e8adf9902789fc9bc4dd49cd659de77c50fabf90a6980685e14bc0acc5",
+          "git_blob_sha1": "de31e79113eb5a9a997079d0154152ba1bf5f21b",
+          "group": "XJ01-E-g010.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 55,
+          "path": "parts/E/0055.bin",
+          "bytes": 2097152,
+          "sha256": "811713cd415f26ff12f85599bc5a6f2ababc6fd4c0a0bcd4731329d0618efb72",
+          "git_blob_sha1": "bf880030cc97c89694ae03e16b792770fc0e8f24",
+          "group": "XJ01-E-g011.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 56,
+          "path": "parts/E/0056.bin",
+          "bytes": 2097152,
+          "sha256": "2b7bcc24d03a929f2d8598ed39cfe046e32617457346e927ce4ad645cfddc283",
+          "git_blob_sha1": "2d40ab744e71cb6f59f8fe928fe05d01a78b25ee",
+          "group": "XJ01-E-g011.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 57,
+          "path": "parts/E/0057.bin",
+          "bytes": 2097152,
+          "sha256": "830279e91bc6d820fc0e75324cbd7e0f4447fa8fca6951c6fe0ce514b3f916e6",
+          "git_blob_sha1": "b24ef64d47bdb879391367d4500c96bd4ddd38fc",
+          "group": "XJ01-E-g011.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 58,
+          "path": "parts/E/0058.bin",
+          "bytes": 2097152,
+          "sha256": "fe8584dde4c50b2885e09407e0d02141e887e6da8a5d01405e92466f51f48ea2",
+          "git_blob_sha1": "d8d7d2d37812e9f3f26e70434e62bdcb265d91b5",
+          "group": "XJ01-E-g011.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 59,
+          "path": "parts/E/0059.bin",
+          "bytes": 2097152,
+          "sha256": "de23a13673c7586da9a8f62d5e4b0b36de86c13019637116b27c266e021894b1",
+          "git_blob_sha1": "4bd73f0815cf3a335ca80467625ba868102e7374",
+          "group": "XJ01-E-g011.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 60,
+          "path": "parts/E/0060.bin",
+          "bytes": 2097152,
+          "sha256": "f518925a15ea05280b804fbed3c51b103d0b5dc4cc5597cec45a3068a1cb8528",
+          "git_blob_sha1": "c65b6a47f387165da456ff74ac08fa0d1be15039",
+          "group": "XJ01-E-g012.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 61,
+          "path": "parts/E/0061.bin",
+          "bytes": 2097152,
+          "sha256": "0e1cf4d546f0d7fc8e952f5d03eefc503fb4c03bff903a594e90ad9d388714ad",
+          "git_blob_sha1": "084f493976ed4a345e6e74492143ec7062bd7225",
+          "group": "XJ01-E-g012.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 62,
+          "path": "parts/E/0062.bin",
+          "bytes": 2097152,
+          "sha256": "929c0b39211c65ac38d2f6776b0d75da5a1196671a2676f6a5220d6c38e557eb",
+          "git_blob_sha1": "00f44afe4688ca73a270774d8a9e597c88c51dbe",
+          "group": "XJ01-E-g012.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 63,
+          "path": "parts/E/0063.bin",
+          "bytes": 2097152,
+          "sha256": "1b0dd27e55abb602c628bed86daa9999c00bbd3e53bbd1ab2effdc5d24c7304e",
+          "git_blob_sha1": "c2f77091aecbe52544fa7dc2b9bd07e204ff27f7",
+          "group": "XJ01-E-g012.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 64,
+          "path": "parts/E/0064.bin",
+          "bytes": 2097152,
+          "sha256": "224fb662ecc2a2a9e31b354d56c395e7db9003b3582c2fc4644ae32ac89afba2",
+          "git_blob_sha1": "7c38ac27812bb504c000cc4f0a7160c6653ae4aa",
+          "group": "XJ01-E-g012.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 65,
+          "path": "parts/E/0065.bin",
+          "bytes": 2097152,
+          "sha256": "fbf61323d512c01bf6d38173d1044cae7b3e77780fe8c401c328247a661dc762",
+          "git_blob_sha1": "c03b7028b8197d47176c2fc5ec3352d122991431",
+          "group": "XJ01-E-g013.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 66,
+          "path": "parts/E/0066.bin",
+          "bytes": 2097152,
+          "sha256": "0363e691dc38890f38b7c1f02c9ecfdc68ead8229aee9736d5db008d2b6c98ae",
+          "git_blob_sha1": "3b660831c3e4c11162485437b5be9dab499b7741",
+          "group": "XJ01-E-g013.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 67,
+          "path": "parts/E/0067.bin",
+          "bytes": 2097152,
+          "sha256": "2ecdeb4b83544b753efc292354de8cef7497b70f45b80ec42e4b66dfa10e4f10",
+          "git_blob_sha1": "b841a1048fc08eb7caa61284d53e40a95c9d5476",
+          "group": "XJ01-E-g013.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 68,
+          "path": "parts/E/0068.bin",
+          "bytes": 2097152,
+          "sha256": "0ca0d17cab6d46356dc2614548ed9ff4791d96ceb6a895d36a2e9a05eb8c85b3",
+          "git_blob_sha1": "b6bb38d53d5e0c07b642f6b18129f11fbbf440da",
+          "group": "XJ01-E-g013.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 69,
+          "path": "parts/E/0069.bin",
+          "bytes": 2097152,
+          "sha256": "15574f4020dc93271dc108368c5d6cc3aa81a2701035de3ce21b3ad372d3fe90",
+          "git_blob_sha1": "083933d1b43848cae0974166d37bab630b5446c7",
+          "group": "XJ01-E-g013.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 70,
+          "path": "parts/E/0070.bin",
+          "bytes": 2097152,
+          "sha256": "0b63d0e9d81d6f3087b4f157b0d40409c4f6aa7d125478387181eb4bf12eeeef",
+          "git_blob_sha1": "71168851006155c7f20dbffb315804ff1877c8e2",
+          "group": "XJ01-E-g014.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 71,
+          "path": "parts/E/0071.bin",
+          "bytes": 2097152,
+          "sha256": "408a7b9537462a9130a644b4427d3c8dab7b547d604cf89d6f4f6bcc717bef84",
+          "git_blob_sha1": "8c46e32c3acbe3990a876050dac8bac83d1ec69b",
+          "group": "XJ01-E-g014.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 72,
+          "path": "parts/E/0072.bin",
+          "bytes": 2097152,
+          "sha256": "fee4cf045176762a18795fa6a18ae81e8c74afb1104f9e3513006781d2c71fa2",
+          "git_blob_sha1": "3d92ed90b2465ab22a23472c7e7fe336ae7752be",
+          "group": "XJ01-E-g014.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 73,
+          "path": "parts/E/0073.bin",
+          "bytes": 2097152,
+          "sha256": "3aa4c2c1f709e8e87ad11a1f1fe13fa9354fa16d3ec89c5bf7fe81a39d14a633",
+          "git_blob_sha1": "c81f4e6502d2084c5e5503427a7ed34002b61445",
+          "group": "XJ01-E-g014.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 74,
+          "path": "parts/E/0074.bin",
+          "bytes": 2097152,
+          "sha256": "10a552eb0b64924c572ff091f763cb746d175632ec83f2bf92197eb3972b3ae5",
+          "git_blob_sha1": "8214c7211ba17b1ce83119790dd7fa7b47eba84b",
+          "group": "XJ01-E-g014.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 75,
+          "path": "parts/E/0075.bin",
+          "bytes": 2097152,
+          "sha256": "8b1174ee3b00fe40820e6ba9393a3e0bdb3f7ed29d9906318d8511fcfa22e4e7",
+          "git_blob_sha1": "46275ef1bf7de2fee2d7cdbb7e3cee9a0dde652e",
+          "group": "XJ01-E-g015.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 76,
+          "path": "parts/E/0076.bin",
+          "bytes": 2097152,
+          "sha256": "c35c9ba67e8bcb4a2c2eda583290e30985db3d7a25659cf34d8d50be1e214ec6",
+          "git_blob_sha1": "3b55a7ec481df41404190f21bb1270016ea4a74a",
+          "group": "XJ01-E-g015.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 77,
+          "path": "parts/E/0077.bin",
+          "bytes": 2097152,
+          "sha256": "f04a13a07a05c1706b8498e745ab0bea49aa8bdfc1d66cdbb21766669bf9399b",
+          "git_blob_sha1": "6bcfeee7df5cda5581f69c098423a82870b67a02",
+          "group": "XJ01-E-g015.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 78,
+          "path": "parts/E/0078.bin",
+          "bytes": 2097152,
+          "sha256": "81e59e12821007c3fa90f9e97b9acaa49f34088cb27747d4dc96105e873b6dee",
+          "git_blob_sha1": "93e6afa7feecc0d802b53dfb89fc8f1ecaa2a443",
+          "group": "XJ01-E-g015.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 79,
+          "path": "parts/E/0079.bin",
+          "bytes": 2097152,
+          "sha256": "2758f820edc3872d0eaa7e902c37d3351877c6a084b4d048cf530028a321377d",
+          "git_blob_sha1": "d438e2f6660ece133dafde8d9ecd4854a2b953b8",
+          "group": "XJ01-E-g015.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 80,
+          "path": "parts/E/0080.bin",
+          "bytes": 2043000,
+          "sha256": "1c89371c1a48af26432dab92c31b73d292f52d43c8539ace8a1713df099f3d20",
+          "git_blob_sha1": "3044acc7bf32bfecaa7b9d067f659636f35bf5ee",
+          "group": "XJ01-E-g016.b64.txt",
+          "start_line": 1,
+          "lines": 666,
+          "base64_chars": 2724000
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "filename": "XJ01-D-g000.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 0,
+          "path": "parts/D/0000.bin",
+          "bytes": 2097152,
+          "sha256": "d09d27604e3c4005c1fb24b92f277ce7d48b938b57d941fdd5263336f6df5d6b",
+          "git_blob_sha1": "5b45eb7aeb055a5e23c671287926e3711d27136d",
+          "group": "XJ01-D-g000.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 1,
+          "path": "parts/D/0001.bin",
+          "bytes": 2097152,
+          "sha256": "0476c0da25cfca4e9a4154ab035f4bbae36413888ccaa2bcceecc6ecc9e000c9",
+          "git_blob_sha1": "ba8a1cf7bd8f077e31d6de9543251a937cda414b",
+          "group": "XJ01-D-g000.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 2,
+          "path": "parts/D/0002.bin",
+          "bytes": 2097152,
+          "sha256": "066239b039b54062a2c5013e896d26e97dd284d40ec6bdcb8a8ad9258e43dffb",
+          "git_blob_sha1": "c78d64cb879ecfc4760eaabdd0e22fdd5335a16c",
+          "group": "XJ01-D-g000.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 3,
+          "path": "parts/D/0003.bin",
+          "bytes": 2097152,
+          "sha256": "7b706a52c686a3a6c84d033651525c430afd683b6f2f8cabdeeb07a8c90cc377",
+          "git_blob_sha1": "baf36edaee798584ee99a369b3f240c8acbb356a",
+          "group": "XJ01-D-g000.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 4,
+          "path": "parts/D/0004.bin",
+          "bytes": 2097152,
+          "sha256": "38599751a03069a839f1ce151f8a92fd6c60a88fe91299ae7abdf359755f39e8",
+          "git_blob_sha1": "dc581275091f9eaaf11f25c73612654c7aa2c996",
+          "group": "XJ01-D-g000.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g001.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 5,
+          "path": "parts/D/0005.bin",
+          "bytes": 2097152,
+          "sha256": "a6b49f480b3ceb921c4fa3fbcdef9f52f43d5b01c63e0618667730c6d603955a",
+          "git_blob_sha1": "f7509c5821111b4bac48548ab0ba5a068cc240df",
+          "group": "XJ01-D-g001.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 6,
+          "path": "parts/D/0006.bin",
+          "bytes": 2097152,
+          "sha256": "21af7fc0ed9db986601c9e1c0602434f748f2b78cd46988187a9b8bcc9fc7f54",
+          "git_blob_sha1": "8689afbf11b295515f69f374c12809e10e27290b",
+          "group": "XJ01-D-g001.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 7,
+          "path": "parts/D/0007.bin",
+          "bytes": 2097152,
+          "sha256": "d73e1dc6ebdd2325bfe831418e02c2579268800425bd84b4ce24384a65d22054",
+          "git_blob_sha1": "2c4cf7d98b16b23698e3da1abadddf3dc503ae3f",
+          "group": "XJ01-D-g001.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 8,
+          "path": "parts/D/0008.bin",
+          "bytes": 2097152,
+          "sha256": "01149eba2af54b1329696365f8808b5c58f980f28652447b36447c684bc34973",
+          "git_blob_sha1": "72f0f9fec915832bc314a186eb691fc3d8aa39a8",
+          "group": "XJ01-D-g001.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 9,
+          "path": "parts/D/0009.bin",
+          "bytes": 2097152,
+          "sha256": "d3ad443e9758fa44040a3964ef78b0897a60c764fac8c91e0e25b81910920ddf",
+          "git_blob_sha1": "249d3c55b62200407ab993d0085b9dde81d45502",
+          "group": "XJ01-D-g001.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g002.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 10,
+          "path": "parts/D/0010.bin",
+          "bytes": 2097152,
+          "sha256": "ac91f4c87a05170c23ff4f4b882fabe783e9a25c79824727776fd9ae8508576a",
+          "git_blob_sha1": "12cb5c6e13d7f5a0a1eae0d96d586a1f510a04c9",
+          "group": "XJ01-D-g002.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 11,
+          "path": "parts/D/0011.bin",
+          "bytes": 2097152,
+          "sha256": "d466e8ddeb8e0fe38cacd93c406bd21262e787fa6748e290209a842b4096c25b",
+          "git_blob_sha1": "2b128ee52371cdde6c6c42662d97e274840c92fa",
+          "group": "XJ01-D-g002.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 12,
+          "path": "parts/D/0012.bin",
+          "bytes": 2097152,
+          "sha256": "ff40dc74eca56cc4e709b3ef748462092bfe334ffba3d0af46c926408f6bd6e7",
+          "git_blob_sha1": "6b67fcee336905a705809468394a07746c9c5471",
+          "group": "XJ01-D-g002.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 13,
+          "path": "parts/D/0013.bin",
+          "bytes": 2097152,
+          "sha256": "91403563c51276a0796434763089f5e6afe4f2cd20b6decfdf49fa400fb899df",
+          "git_blob_sha1": "cbb22b7909d1978be58c03248447d822441cc17b",
+          "group": "XJ01-D-g002.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 14,
+          "path": "parts/D/0014.bin",
+          "bytes": 2097152,
+          "sha256": "187f29e1477abbf4fae5523f3dcaec4c968e08b808c970f6fc76d0b4026308a2",
+          "git_blob_sha1": "0f4882e26413d869ff6c99e964f0a7cfb08a5795",
+          "group": "XJ01-D-g002.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g003.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 15,
+          "path": "parts/D/0015.bin",
+          "bytes": 2097152,
+          "sha256": "1a316a701f2ee3e6183aa105ba7d40bd7157870bfd1591b9236941ddb3ad7347",
+          "git_blob_sha1": "1602b98d699e9ea3b1c79ef69365fc6de185281f",
+          "group": "XJ01-D-g003.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 16,
+          "path": "parts/D/0016.bin",
+          "bytes": 2097152,
+          "sha256": "25ad10b79891ad74650af3a9d84395c175841b70da3ba833acb480695b47babe",
+          "git_blob_sha1": "97edae19d7bf79020b18bdceb61ca08848bd610e",
+          "group": "XJ01-D-g003.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 17,
+          "path": "parts/D/0017.bin",
+          "bytes": 2097152,
+          "sha256": "97615ac2312778409ab25cbe609d7eeca64e6106cbc327f1107ec830daf7582d",
+          "git_blob_sha1": "6f0e73e345154aa36f9fbaf20b2dccd5a2e6212c",
+          "group": "XJ01-D-g003.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 18,
+          "path": "parts/D/0018.bin",
+          "bytes": 2097152,
+          "sha256": "f22daaa442a797581718972a20ce8d3bde9ee9f5be82414ddaec628ce3234177",
+          "git_blob_sha1": "4e11209f03dcd01c25d38311c0e3902413930c8d",
+          "group": "XJ01-D-g003.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 19,
+          "path": "parts/D/0019.bin",
+          "bytes": 2097152,
+          "sha256": "6fb5329cb1eacb8d6df735f36f53c92a641df1ace96a2faad32870c7f99dfefc",
+          "git_blob_sha1": "8322ac54af33ac33949d7184392f51786f57cf15",
+          "group": "XJ01-D-g003.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g004.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 20,
+          "path": "parts/D/0020.bin",
+          "bytes": 2097152,
+          "sha256": "5085ec34cf93eec09fd4a707103177852a0d0f9be2612820fed496d4c7b4b2e8",
+          "git_blob_sha1": "80b8abc01300f07c13e29adefe8525a81ddbc24e",
+          "group": "XJ01-D-g004.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 21,
+          "path": "parts/D/0021.bin",
+          "bytes": 2097152,
+          "sha256": "aea42f8debe6a6953a9f06165617509fc5a50815f534d409327090bc8a50a2c9",
+          "git_blob_sha1": "b41f987e28ecf4b381131bbf3ec64f3da60ae726",
+          "group": "XJ01-D-g004.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 22,
+          "path": "parts/D/0022.bin",
+          "bytes": 2097152,
+          "sha256": "d65abe85f1a2cbe28f0c9d18b550fe4b6d6d355265531f7efb64c7f0dd8f0b7c",
+          "git_blob_sha1": "0b3587dca664c4ac3d5492260ad7cdae93a62205",
+          "group": "XJ01-D-g004.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 23,
+          "path": "parts/D/0023.bin",
+          "bytes": 2097152,
+          "sha256": "d9df2397829ab2ad3a05b8b61a381f57fd66e77b1f34bf8e9a3e2f9fc36f0d40",
+          "git_blob_sha1": "2a059c65c9dd1d3fedb8e13cd2ce0951fb6ca552",
+          "group": "XJ01-D-g004.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 24,
+          "path": "parts/D/0024.bin",
+          "bytes": 2097152,
+          "sha256": "120e02080dd5ddf5c45dd4925e7f9d5c8ff01ea6d7c7461946bf30de5c4e931b",
+          "git_blob_sha1": "e98179e2cc9f9044fece3a5146642bf27fd16882",
+          "group": "XJ01-D-g004.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g005.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 25,
+          "path": "parts/D/0025.bin",
+          "bytes": 2097152,
+          "sha256": "7c9520f60dd0c497a725f8df719304d5d0da1e5b6f06a274a64f20f4db03254d",
+          "git_blob_sha1": "45795ba2843e074c183b2ff362fa8f247c7a611c",
+          "group": "XJ01-D-g005.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 26,
+          "path": "parts/D/0026.bin",
+          "bytes": 2097152,
+          "sha256": "8588ab6c99171100b76cdf703b1a5da162435c3afbd07f12fcdefc5106087bd2",
+          "git_blob_sha1": "bd7955568c5728f2b3650e766641c0bb119dbedf",
+          "group": "XJ01-D-g005.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 27,
+          "path": "parts/D/0027.bin",
+          "bytes": 2097152,
+          "sha256": "991f935ffbff423ab3d4478a80f26b96120fee0ad7a13009c4626042f3b39135",
+          "git_blob_sha1": "612f5115609a0284e46bd5dde6fc92e020c62ef2",
+          "group": "XJ01-D-g005.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 28,
+          "path": "parts/D/0028.bin",
+          "bytes": 2097152,
+          "sha256": "8f0559cde037f3ef711b4a4664feb097a0be32e9674ff3ae5be7527cdec067c9",
+          "git_blob_sha1": "faaf9aee97ed340496a3858f6ca0e809608881b1",
+          "group": "XJ01-D-g005.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 29,
+          "path": "parts/D/0029.bin",
+          "bytes": 2097152,
+          "sha256": "b538296effb8de6cfae39722e7f920066743910b3f98d2614bd965fe77d1e931",
+          "git_blob_sha1": "7cbe4560cd325a7d4d2e7af974d70a5e1b10104a",
+          "group": "XJ01-D-g005.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g006.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 30,
+          "path": "parts/D/0030.bin",
+          "bytes": 2097152,
+          "sha256": "514692f7ddd0b53b3d84aaad918945f5e579dd26089309c29fe29c73e7d1ae34",
+          "git_blob_sha1": "e2f9c72190aee988b1bcc00ac6f3de5c120635f7",
+          "group": "XJ01-D-g006.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 31,
+          "path": "parts/D/0031.bin",
+          "bytes": 2097152,
+          "sha256": "76f8f4d75146bcc2e247f6c4dcdf3ad29416f0494bc2e0394f58fc42f94fa1c0",
+          "git_blob_sha1": "131a723a16d43f35592475dd908a7c5309055336",
+          "group": "XJ01-D-g006.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 32,
+          "path": "parts/D/0032.bin",
+          "bytes": 2097152,
+          "sha256": "ff939e907ce3dd975c9b9912f2332d35022b1cfc3f08e27f1e3a62469b0e9d98",
+          "git_blob_sha1": "720a9ce7d113e780b9f0c1bd33f3f9a36528f7ae",
+          "group": "XJ01-D-g006.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 33,
+          "path": "parts/D/0033.bin",
+          "bytes": 2097152,
+          "sha256": "61c90b18412a40f6673d3662b59f79672b56706fc366b6b8b34c87f4719bb30a",
+          "git_blob_sha1": "dbdd0168d99337f4dbb283e1cab6c28ce88a85c8",
+          "group": "XJ01-D-g006.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 34,
+          "path": "parts/D/0034.bin",
+          "bytes": 2097152,
+          "sha256": "c65250adf68fe03461af3cd794c6322eebd573408e5a3a562d2d7181dabe98c9",
+          "git_blob_sha1": "b705d2e5c016ebc5aeff8d5cf13366bdb45158f6",
+          "group": "XJ01-D-g006.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g007.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 35,
+          "path": "parts/D/0035.bin",
+          "bytes": 2097152,
+          "sha256": "48a98b024ae13f5a53150d10e9d7dbfac0ca5c879063014d2d9c3805218467ad",
+          "git_blob_sha1": "913fc5227b94eb57e4dd4f03ec3e3a9a6be1f026",
+          "group": "XJ01-D-g007.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 36,
+          "path": "parts/D/0036.bin",
+          "bytes": 2097152,
+          "sha256": "6114a0443d67d40e0fb2c3204ae124255488f44341e2086bfc20bd563faa5624",
+          "git_blob_sha1": "eae609a34968656d4123f7459a29d4ad3ef00890",
+          "group": "XJ01-D-g007.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 37,
+          "path": "parts/D/0037.bin",
+          "bytes": 2097152,
+          "sha256": "3427a0b06701829d681cbbd9188f3a5ab456530f214d59f199db22737e64b136",
+          "git_blob_sha1": "2f90d46f9984e9d0f94215be9e54c27e24afe8e0",
+          "group": "XJ01-D-g007.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 38,
+          "path": "parts/D/0038.bin",
+          "bytes": 2097152,
+          "sha256": "05195d8c13697fc4a12a9e4f436c0e6df5fb9217605e46da4254309f39eb786f",
+          "git_blob_sha1": "2bc6cbd6a76dac61858f49996d408acc92c411b4",
+          "group": "XJ01-D-g007.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 39,
+          "path": "parts/D/0039.bin",
+          "bytes": 2097152,
+          "sha256": "9ffcf26ccce7f690612ad983da3a7d0ac81a59a3fb5e7a1280219bc1a1ef033d",
+          "git_blob_sha1": "93d790a160dbabaa5a28ab7b1f6ee7a930a277f2",
+          "group": "XJ01-D-g007.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g008.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 40,
+          "path": "parts/D/0040.bin",
+          "bytes": 2097152,
+          "sha256": "373c894eea9e2ec07cde4da7ec8102ffac3d2c4d7ee8796c2b12c86e03ef48c7",
+          "git_blob_sha1": "7fb66bfc6ecf43a4a9dd88c73341bcead6701c57",
+          "group": "XJ01-D-g008.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 41,
+          "path": "parts/D/0041.bin",
+          "bytes": 2097152,
+          "sha256": "5d4a56501580a9ed942b27ec1b30d7bb2724586d91690d6da7ac0bd11796afda",
+          "git_blob_sha1": "c7f6b18fe294c7e2432083b0a29050af03768eff",
+          "group": "XJ01-D-g008.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 42,
+          "path": "parts/D/0042.bin",
+          "bytes": 2097152,
+          "sha256": "1031bd8215b7d41621c534dd3b2937c5835ce94d6ffeb6eed19a22d85dc1bb31",
+          "git_blob_sha1": "dff8da6b61f90752274c8cbd773a54a80c903553",
+          "group": "XJ01-D-g008.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 43,
+          "path": "parts/D/0043.bin",
+          "bytes": 2097152,
+          "sha256": "ae32b526b7d25556a0caf783cb6c29315e61657952b33266dd63bfd15e7a55e8",
+          "git_blob_sha1": "d6d233141daca244781cad4979537cd73debaaab",
+          "group": "XJ01-D-g008.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 44,
+          "path": "parts/D/0044.bin",
+          "bytes": 2097152,
+          "sha256": "0b05c874da1dd984cfdcc26844a58831767edd3949862103de949fe692e42b1d",
+          "git_blob_sha1": "35d2d3a2dad227dea364a7c4c4d2cbcec05905f2",
+          "group": "XJ01-D-g008.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g009.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 45,
+          "path": "parts/D/0045.bin",
+          "bytes": 2097152,
+          "sha256": "071f8dd40422ac6fa8c79f946d1026638388ac996833267d12fb69c391196b2d",
+          "git_blob_sha1": "3dd187ae31df2316336da31e67fbc9a0464dce0b",
+          "group": "XJ01-D-g009.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 46,
+          "path": "parts/D/0046.bin",
+          "bytes": 2097152,
+          "sha256": "5cfa9c3a66c90c559c8731af9756f22560746b741d771e49119e4d4e7a0382a0",
+          "git_blob_sha1": "8a4772c6cd82ad7bfd9fffceeb856441c0e9bf6e",
+          "group": "XJ01-D-g009.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 47,
+          "path": "parts/D/0047.bin",
+          "bytes": 2097152,
+          "sha256": "438cda2cbe5683d164b96dcb959719c085965567eb831640e5df20a48f3d9183",
+          "git_blob_sha1": "6c779904a7a9ca82c202d2afe1118bc5f01be50f",
+          "group": "XJ01-D-g009.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 48,
+          "path": "parts/D/0048.bin",
+          "bytes": 2097152,
+          "sha256": "c5889ced03afc1df88b4004ef45b44e2023a298882a2f0d6f1405f44f3a23ee4",
+          "git_blob_sha1": "302fc40aeb589da77f7e4a703b0887cdf54d919f",
+          "group": "XJ01-D-g009.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 49,
+          "path": "parts/D/0049.bin",
+          "bytes": 2097152,
+          "sha256": "8c4b52f3f5c671d30e2af555b12dfee27780e4857db2717f751bc76059c2d3e3",
+          "git_blob_sha1": "208991536083bc33692e833ccb8e4a41fe5f7f29",
+          "group": "XJ01-D-g009.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g010.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 50,
+          "path": "parts/D/0050.bin",
+          "bytes": 2097152,
+          "sha256": "16200690add67b8f5badc3fae812fac3c10472dea828fac7a62cd8b0955cb0f9",
+          "git_blob_sha1": "3b60c58dfaea61acf8778284a8837ce4bc8456e8",
+          "group": "XJ01-D-g010.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 51,
+          "path": "parts/D/0051.bin",
+          "bytes": 2097152,
+          "sha256": "aca2ca938dcca8d5a76a8d0bf635897f4d82395ef89a7b11a0e146d175d2eae8",
+          "git_blob_sha1": "64fa85979f2eaa30b42c606de56ac88bea95cf96",
+          "group": "XJ01-D-g010.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 52,
+          "path": "parts/D/0052.bin",
+          "bytes": 2097152,
+          "sha256": "b1095bebfcbbb1bd8d7e6338730f03a7800a04f2b3bee4bd7e52778284fe7b00",
+          "git_blob_sha1": "b4721e1fe5b19fe49f8590f94e6bb853954f1980",
+          "group": "XJ01-D-g010.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 53,
+          "path": "parts/D/0053.bin",
+          "bytes": 2097152,
+          "sha256": "8e962d086a9f8fdf48f258e6226426ca20c72a16227a5c00d821149b84bda34f",
+          "git_blob_sha1": "8b99b93961540fe58f10478e0e128d75e1e11567",
+          "group": "XJ01-D-g010.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 54,
+          "path": "parts/D/0054.bin",
+          "bytes": 2097152,
+          "sha256": "05460c3b1067512f5a6004418f519f205890d88a9e8e4f7d77ae988d33c98f4a",
+          "git_blob_sha1": "981b4514588b1ac2f7737c66e0527c16f8706568",
+          "group": "XJ01-D-g010.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g011.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 55,
+          "path": "parts/D/0055.bin",
+          "bytes": 2097152,
+          "sha256": "e0832bd562d4e0d6482c57021abcddd44b5b8b7ec2de590ab3dc3e932568c244",
+          "git_blob_sha1": "5457b20cbca4a9f4ce2a050eec85918031644dab",
+          "group": "XJ01-D-g011.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 56,
+          "path": "parts/D/0056.bin",
+          "bytes": 2097152,
+          "sha256": "59fd2d27cdd8f9523defd68a73aba22626594156acbc63a5cd6a63364e663d3a",
+          "git_blob_sha1": "673adcd7c8175daf5477ca4dcd265f19bdee4ae7",
+          "group": "XJ01-D-g011.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 57,
+          "path": "parts/D/0057.bin",
+          "bytes": 2097152,
+          "sha256": "57cf0d12b926c339cdc212a2c4f3807130599adf190500a2759184101868fbbc",
+          "git_blob_sha1": "4667667eb117a5a0bf2126a60030cc5d5f32e962",
+          "group": "XJ01-D-g011.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 58,
+          "path": "parts/D/0058.bin",
+          "bytes": 2097152,
+          "sha256": "9fb2a5e69de09758c4b2ac71879d4883cdd0e5888c66858217f82910e49b33b7",
+          "git_blob_sha1": "affdefe8936015fcb2984277eed559feb0ef35fe",
+          "group": "XJ01-D-g011.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 59,
+          "path": "parts/D/0059.bin",
+          "bytes": 2097152,
+          "sha256": "479e71827613c1fd2a4d2fee808a9595d477afc38e33c3fd80a7a781efeac7e0",
+          "git_blob_sha1": "0df4899a32ba88dada2e83b0e089fa26eba72e07",
+          "group": "XJ01-D-g011.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g012.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 60,
+          "path": "parts/D/0060.bin",
+          "bytes": 2097152,
+          "sha256": "95ef175c98320cb7d8083e6f43a55bfadf094e7c56118ec8bec456a91eb0e912",
+          "git_blob_sha1": "6baa93712ee20105cad8f4853dd4f2a2017be8cb",
+          "group": "XJ01-D-g012.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 61,
+          "path": "parts/D/0061.bin",
+          "bytes": 2097152,
+          "sha256": "b7a930a2294d6f238b40395355039cd1a27b7fec0fa7b809f5f83fc2858f3342",
+          "git_blob_sha1": "53e788126b389115ff861f5793a65f347acbea13",
+          "group": "XJ01-D-g012.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 62,
+          "path": "parts/D/0062.bin",
+          "bytes": 2097152,
+          "sha256": "e0d57c5191e9f91a7b611cdefcfe93af959add6166bdec5cdcc25cb92d736b1a",
+          "git_blob_sha1": "1d2d7b4fbe11838efce7f717ff8b27ce9426bba4",
+          "group": "XJ01-D-g012.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 63,
+          "path": "parts/D/0063.bin",
+          "bytes": 2097152,
+          "sha256": "0213168696beabc286024dec5ec831619806850c6d2b190b4af6278da0d0b803",
+          "git_blob_sha1": "85a8e2557e87f9e54bbc0a7e3b4e9dfe05144045",
+          "group": "XJ01-D-g012.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 64,
+          "path": "parts/D/0064.bin",
+          "bytes": 2097152,
+          "sha256": "624356fd90c5d02bca240371455a8296f815089b60e0e7633649bcc0c4a77e0a",
+          "git_blob_sha1": "d1b5ac1aab2f5440b5af65046f8abcb735384805",
+          "group": "XJ01-D-g012.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g013.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 65,
+          "path": "parts/D/0065.bin",
+          "bytes": 2097152,
+          "sha256": "5585d700b83839eae8ab6de7aa34661e02045a85f20f7cbe0d74bef40d4f510d",
+          "git_blob_sha1": "88c228be0350a2388043e7282ef66f1dbdf4d245",
+          "group": "XJ01-D-g013.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 66,
+          "path": "parts/D/0066.bin",
+          "bytes": 2097152,
+          "sha256": "20911e540802fdaabbf26e83ca1a76f2b16ea6fc0f02b949d74cf6dffce81ddf",
+          "git_blob_sha1": "ce7c6086ad2b22e9b1ec687bb02f6c4ef379ecec",
+          "group": "XJ01-D-g013.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 67,
+          "path": "parts/D/0067.bin",
+          "bytes": 2097152,
+          "sha256": "e1f2353f8832676161107e9e29a31c22e9073d0d3085bd16543d234af6868db5",
+          "git_blob_sha1": "fa0bb7b5c2d15ac618144d834a1559e4946202e5",
+          "group": "XJ01-D-g013.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 68,
+          "path": "parts/D/0068.bin",
+          "bytes": 2097152,
+          "sha256": "099bbe0749ad9fe509d72109570a63043bd0740b2aad89703b12d7424d5423de",
+          "git_blob_sha1": "498fd2a03809b4578bcb94019f5d2414d1011ba1",
+          "group": "XJ01-D-g013.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 69,
+          "path": "parts/D/0069.bin",
+          "bytes": 2097152,
+          "sha256": "45dc79a331c78a5a78346732122fb7473973ff49e8652314ef92eaca8b630f7d",
+          "git_blob_sha1": "4ad0d22da5d063395399c0ccfe013f71d6e1b9b5",
+          "group": "XJ01-D-g013.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g014.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 70,
+          "path": "parts/D/0070.bin",
+          "bytes": 2097152,
+          "sha256": "6d72c0b1b8780c87625a4738c8024a75adf305a19d0098dfd81822d526a0fa18",
+          "git_blob_sha1": "b7195b62a4fb5da6170f94bcd2e199008b81db4c",
+          "group": "XJ01-D-g014.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 71,
+          "path": "parts/D/0071.bin",
+          "bytes": 2097152,
+          "sha256": "1f9cb33dc737f90b2fecd23e9fb2880d3cf39e858444801b206bd61266761d8d",
+          "git_blob_sha1": "ddfd316b2940c5b86cbf5146549fda8e2635d099",
+          "group": "XJ01-D-g014.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 72,
+          "path": "parts/D/0072.bin",
+          "bytes": 2097152,
+          "sha256": "2bc1cc05e918ae5575eab47a074ee4276c08de27724ceacfa1ac23320614366f",
+          "git_blob_sha1": "69d5ac35536c8357ab8b8e5c0e04ecb8a8eb3c00",
+          "group": "XJ01-D-g014.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 73,
+          "path": "parts/D/0073.bin",
+          "bytes": 2097152,
+          "sha256": "dd9b3522d79244b0fb61ed7bd5d200c17ff09a7fed17d591e7e5dfff015f440c",
+          "git_blob_sha1": "e698beb59e8fba3d2aa2cf0d82bdae696fa901ae",
+          "group": "XJ01-D-g014.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 74,
+          "path": "parts/D/0074.bin",
+          "bytes": 2097152,
+          "sha256": "6480e5d346dbffda87667e48d93b01175b551407efbc4dd642af9c0da0f5dc41",
+          "git_blob_sha1": "91684293e1625ca9273d53c44069e5437f3b61cc",
+          "group": "XJ01-D-g014.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g015.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 75,
+          "path": "parts/D/0075.bin",
+          "bytes": 2097152,
+          "sha256": "54cd2be2095905bbb79f5b3b137cc32df56eb55687e0ed575e5458768d61afb6",
+          "git_blob_sha1": "6f73110f70cf850325d02eda9deaf6b5e4f82bf0",
+          "group": "XJ01-D-g015.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 76,
+          "path": "parts/D/0076.bin",
+          "bytes": 2097152,
+          "sha256": "04e1c84a9f4c9fe6dd06fb017d58dfbe801a0c565bcca4e0d42f22cf83299a13",
+          "git_blob_sha1": "f4ed780eeae7f74b43c19e195164490b97f344bc",
+          "group": "XJ01-D-g015.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 77,
+          "path": "parts/D/0077.bin",
+          "bytes": 2097152,
+          "sha256": "834d5eaf21b184974d383723ad45eced5adeb92c2ebb37f9870b1693dc8ae73f",
+          "git_blob_sha1": "97de09e74796a5a453678ac67c188d9a4453517c",
+          "group": "XJ01-D-g015.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 78,
+          "path": "parts/D/0078.bin",
+          "bytes": 2097152,
+          "sha256": "31c9ddf8977a038785c171189fc7ad0cdf96b833d999b691e247d5d1f5e035e0",
+          "git_blob_sha1": "3844ed67a5c9c2cb418b136b9a9298e0b2308d29",
+          "group": "XJ01-D-g015.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 79,
+          "path": "parts/D/0079.bin",
+          "bytes": 2097152,
+          "sha256": "b6f06876d1b2e3069b508b1d444dff7686826fe25909d657a5482b605d016de5",
+          "git_blob_sha1": "b838145d19de1629ca9fccd535f87150203b672f",
+          "group": "XJ01-D-g015.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g016.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 80,
+          "path": "parts/D/0080.bin",
+          "bytes": 2097152,
+          "sha256": "cde187ae3613414deaaddfdac896fee4c8fc28e82f7178b9785f7f47e7aaa27c",
+          "git_blob_sha1": "62dfe113eee61750c9ad22d3651905c5d77617fc",
+          "group": "XJ01-D-g016.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 81,
+          "path": "parts/D/0081.bin",
+          "bytes": 2097152,
+          "sha256": "77b1fe8e16adb61a5c5a1db04918481c7970bc5cc2e7510e4bbf4b64adc10f0a",
+          "git_blob_sha1": "db4674b81af8685da430a56e4174665f96c8df1c",
+          "group": "XJ01-D-g016.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 82,
+          "path": "parts/D/0082.bin",
+          "bytes": 2097152,
+          "sha256": "e41f83415240068ab59cd397f40dfc7bb432c856dcf83135dfecaf5196474929",
+          "git_blob_sha1": "5e1f529c18619d75046d9e0002e6647eab9147c7",
+          "group": "XJ01-D-g016.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 83,
+          "path": "parts/D/0083.bin",
+          "bytes": 2097152,
+          "sha256": "2cc8fca4c848cc828ada07f2e5f5dfbad413b76e364a44fc6cf14624b8f58e08",
+          "git_blob_sha1": "723ca13d5cacb773274269cf4482b6be2612b8be",
+          "group": "XJ01-D-g016.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 84,
+          "path": "parts/D/0084.bin",
+          "bytes": 2097152,
+          "sha256": "b0753efcd2c7b2c9787ef777f57f95560509c8a22a212a58deeaba70ba16f5a2",
+          "git_blob_sha1": "fd6fdf362318dfb5a6876f27cb4795518b08b815",
+          "group": "XJ01-D-g016.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g017.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 85,
+          "path": "parts/D/0085.bin",
+          "bytes": 2097152,
+          "sha256": "612ee465489450b46bbdbb9ac23e0cf1157cecd9c100cb5c6d84a1ec95a012a6",
+          "git_blob_sha1": "34007e8643e1be71fad243af15c2ec31d1fc7978",
+          "group": "XJ01-D-g017.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 86,
+          "path": "parts/D/0086.bin",
+          "bytes": 2097152,
+          "sha256": "87c7ae0ad3a5abf964b311fc00ba44b07d89ed801713c3f12b47885088867eed",
+          "git_blob_sha1": "b633ad863f82efd9f1c7765e2bf4adf2c8643ca9",
+          "group": "XJ01-D-g017.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 87,
+          "path": "parts/D/0087.bin",
+          "bytes": 2097152,
+          "sha256": "0d27e24b0f0b9dc91cc8b89cd23a803a644d1afa3bfaa0e02c42c67119c53718",
+          "git_blob_sha1": "921c858a5a81f11083caeeb2d864ab5e8f0e23ae",
+          "group": "XJ01-D-g017.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 88,
+          "path": "parts/D/0088.bin",
+          "bytes": 2097152,
+          "sha256": "250247fcc112e8d890254f90449737ca9a89cd5f25e44655935de664e6d239e4",
+          "git_blob_sha1": "d960e0236e44004498a470d7f88c12b1b043fa4e",
+          "group": "XJ01-D-g017.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 89,
+          "path": "parts/D/0089.bin",
+          "bytes": 2097152,
+          "sha256": "74b95a1f460268db41a60d09cd5ffa9c3e24dc7403973073156c14c23f163862",
+          "git_blob_sha1": "bd53c7c781c2b66f3c065523223e1c74c573d858",
+          "group": "XJ01-D-g017.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-D-g018.b64.txt",
+      "code": "D",
+      "chunks": [
+        {
+          "index": 90,
+          "path": "parts/D/0090.bin",
+          "bytes": 2097152,
+          "sha256": "913b68273aff93ae1aeb9592643320783b5c082e02d152923650d80634c06f66",
+          "git_blob_sha1": "12f2dbf6baf3409d1dbacfcd796cdcc87c9c36a4",
+          "group": "XJ01-D-g018.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 91,
+          "path": "parts/D/0091.bin",
+          "bytes": 2097152,
+          "sha256": "693407919babbe411d2615cb9b54bca2aeec96b704459e612b6a5ada955b76c0",
+          "git_blob_sha1": "97dcecff86857f6f05ed1edbf41121377fd74aa1",
+          "group": "XJ01-D-g018.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 92,
+          "path": "parts/D/0092.bin",
+          "bytes": 2097152,
+          "sha256": "b28e2a53478a6b95952880404c2b8d3d7c8ac6038f8008a4d58019ce2982d8a2",
+          "git_blob_sha1": "60bd79fda8cf10c3640bc372590ecea0dfda9179",
+          "group": "XJ01-D-g018.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 93,
+          "path": "parts/D/0093.bin",
+          "bytes": 1050379,
+          "sha256": "09320377f9747d41fe6eb624abe28b73092df7f89b7a98619746d6df691e8f92",
+          "git_blob_sha1": "be82e25a4add732745a87f13331fac7d7f170bff",
+          "group": "XJ01-D-g018.b64.txt",
+          "start_line": 2050,
+          "lines": 342,
+          "base64_chars": 1400508
+        }
+      ],
+      "text_bytes": 9791511
+    },
+    {
+      "filename": "XJ01-E-g000.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 0,
+          "path": "parts/E/0000.bin",
+          "bytes": 2097152,
+          "sha256": "86825ed19412008c96d576bad5363055454c0da9b357588f8736793d67d4d1fb",
+          "git_blob_sha1": "9cb7719a4307329b322e0aeab23846016032d717",
+          "group": "XJ01-E-g000.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 1,
+          "path": "parts/E/0001.bin",
+          "bytes": 2097152,
+          "sha256": "7284128712a1aeca33944c058afc7137b454a735e0e5db084a76a8f07daf0c77",
+          "git_blob_sha1": "366f04bc990e025e5a3f775fa4a8e64555447394",
+          "group": "XJ01-E-g000.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 2,
+          "path": "parts/E/0002.bin",
+          "bytes": 2097152,
+          "sha256": "64837e6022cbf15e52b81386df5d804a9483621b085283a94ead50aed6890f51",
+          "git_blob_sha1": "33dd9dc0fe036aad960274467247b79f9068c333",
+          "group": "XJ01-E-g000.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 3,
+          "path": "parts/E/0003.bin",
+          "bytes": 2097152,
+          "sha256": "27fa121fd71ef6c960e5df080aaa67b58d6135658dcc31b289791a1907bc3745",
+          "git_blob_sha1": "037a813d13216efec2e395f7a37a07ec400773da",
+          "group": "XJ01-E-g000.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 4,
+          "path": "parts/E/0004.bin",
+          "bytes": 2097152,
+          "sha256": "0a2497534cafcc5e0be744189507e4b557f3209827573061f1dfef16c1007832",
+          "git_blob_sha1": "73bc6b9620e94e371f4189876ea3492dc87b6588",
+          "group": "XJ01-E-g000.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g001.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 5,
+          "path": "parts/E/0005.bin",
+          "bytes": 2097152,
+          "sha256": "7a68d96c7b0b5dcd8b6e2db78c94afe7653d9d6662f0c01d3d3e33b3bd6afb87",
+          "git_blob_sha1": "75388c39304141b7fd27161447b52254bb6a66ff",
+          "group": "XJ01-E-g001.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 6,
+          "path": "parts/E/0006.bin",
+          "bytes": 2097152,
+          "sha256": "e1eabc26d1a525d588544302fc34507418c68c1f25a36f4a7ab6ca9314a280b9",
+          "git_blob_sha1": "f6197a78debccd8c0121a5a153fbc20e2f7d8c4b",
+          "group": "XJ01-E-g001.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 7,
+          "path": "parts/E/0007.bin",
+          "bytes": 2097152,
+          "sha256": "2296345bee58b6bfbae46e337c506d53db74f676f3484a5f85e3e97613cbc033",
+          "git_blob_sha1": "16e8b8037318d6ee3d98c174bfacee02b74b2a7d",
+          "group": "XJ01-E-g001.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 8,
+          "path": "parts/E/0008.bin",
+          "bytes": 2097152,
+          "sha256": "a1ad5ae1dc35226a86649eedace86ccfb9519e3bdc71d3058d0a09d2d0e4b0fc",
+          "git_blob_sha1": "635ee99ea01209150710e1fbc80aa1cbe6ca1282",
+          "group": "XJ01-E-g001.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 9,
+          "path": "parts/E/0009.bin",
+          "bytes": 2097152,
+          "sha256": "f30bd322b1a8f5ed5bab762a8ecef2b8c693559491ec95c7f87a4f5a377e69c0",
+          "git_blob_sha1": "caf927c687dc80a89a4713976bd9ed563bc057f0",
+          "group": "XJ01-E-g001.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g002.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 10,
+          "path": "parts/E/0010.bin",
+          "bytes": 2097152,
+          "sha256": "e0d02cd9d9227004eaad98ccd98cc21985f4c9f01c84a49c7a7b3931ca58f3b8",
+          "git_blob_sha1": "00c4cc08c28888c84a09b77268cf54d42e251465",
+          "group": "XJ01-E-g002.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 11,
+          "path": "parts/E/0011.bin",
+          "bytes": 2097152,
+          "sha256": "f8396959c88bffd2a07d2c87364139c83f1597d9cee0630fd45d0cf5162ae2da",
+          "git_blob_sha1": "007f7d786f153c791581414e45e09ce004296e73",
+          "group": "XJ01-E-g002.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 12,
+          "path": "parts/E/0012.bin",
+          "bytes": 2097152,
+          "sha256": "b523679f188766a5e67f3ab0afacace03d81f974dab95f3affcce82e6b70c917",
+          "git_blob_sha1": "2fb027f0015f6edb49d0b72fa3dbb7a25d2c1b7b",
+          "group": "XJ01-E-g002.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 13,
+          "path": "parts/E/0013.bin",
+          "bytes": 2097152,
+          "sha256": "c8ffb2633b5cfbb7f363852517d26e04cb9afa6dadbe5838030780d1004c83b9",
+          "git_blob_sha1": "0e7bbe87c71fd13c1e32097b7fddf2430026fb3f",
+          "group": "XJ01-E-g002.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 14,
+          "path": "parts/E/0014.bin",
+          "bytes": 2097152,
+          "sha256": "5fe5759f426d64139918ad2496aa158e49a7d996f7ac2b360c0c455b0b322600",
+          "git_blob_sha1": "82bfa8d4dfc28a2b5052b4be9b865d0dea02c1ad",
+          "group": "XJ01-E-g002.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g003.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 15,
+          "path": "parts/E/0015.bin",
+          "bytes": 2097152,
+          "sha256": "44269c64d8428bb0f5dd81b48da33dbc097a6dc53e235523847fc7e416d5474b",
+          "git_blob_sha1": "7ea80c10ad4b8b76710f50af681346f381fb3a06",
+          "group": "XJ01-E-g003.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 16,
+          "path": "parts/E/0016.bin",
+          "bytes": 2097152,
+          "sha256": "101035eae4fbbf4e133bce97e0aab3f64bcf5e3b5b55fd013edec3408dc2b095",
+          "git_blob_sha1": "97bcabc8044a69b7555aed27e96ae30f88ff00f8",
+          "group": "XJ01-E-g003.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 17,
+          "path": "parts/E/0017.bin",
+          "bytes": 2097152,
+          "sha256": "123340bc52da7e27bca31ddbab78a9dd42fc831576ef032289f19241d5651364",
+          "git_blob_sha1": "03a6f9eee48f8a75d0ab5039f586bbfda9ee7a7b",
+          "group": "XJ01-E-g003.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 18,
+          "path": "parts/E/0018.bin",
+          "bytes": 2097152,
+          "sha256": "f0ddfd88ee4442f240f1dba0908f4ee94458a1b831a0e5a134ffab44f8a11d74",
+          "git_blob_sha1": "921a52707b679f96674461ff9a00c0fed7cb0310",
+          "group": "XJ01-E-g003.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 19,
+          "path": "parts/E/0019.bin",
+          "bytes": 2097152,
+          "sha256": "91b4837f8c875c2e546b206b41c96a36ec1ff47e119bf2fa33da960041af86c2",
+          "git_blob_sha1": "c6ff4fd881cf0861fd027b5168f051f541dc0ed6",
+          "group": "XJ01-E-g003.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g004.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 20,
+          "path": "parts/E/0020.bin",
+          "bytes": 2097152,
+          "sha256": "8ca03c25fc31cba71c95ded5bfa06bd3b63b19de7a16d246b547e180a30bbb0c",
+          "git_blob_sha1": "84a2d1c702a9d73fad9b8960824a5a10494b1dcf",
+          "group": "XJ01-E-g004.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 21,
+          "path": "parts/E/0021.bin",
+          "bytes": 2097152,
+          "sha256": "0ffdee7763a98c769208b8abbabee2cf97a6d9db4c37b8f149be6547f1c85513",
+          "git_blob_sha1": "3d9c6fe2716677ef4e4ad187affccdfbd7305e29",
+          "group": "XJ01-E-g004.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 22,
+          "path": "parts/E/0022.bin",
+          "bytes": 2097152,
+          "sha256": "3ff67569940e53be45b4c392bd6c100010b5121eb27b1a63d69aca486d5acf1b",
+          "git_blob_sha1": "283099d0313c92271f0817a84aed6af8483ed68a",
+          "group": "XJ01-E-g004.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 23,
+          "path": "parts/E/0023.bin",
+          "bytes": 2097152,
+          "sha256": "666fc0fdc1aaf4697175a7f4149d740f829e2158fd1020d04cc520ba752cd820",
+          "git_blob_sha1": "593c354372c2c7963975ac4ad1a893b51dd112f4",
+          "group": "XJ01-E-g004.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 24,
+          "path": "parts/E/0024.bin",
+          "bytes": 2097152,
+          "sha256": "2e70b995c06e2ed09e677d2599d9d8edcc2c5f98bd5e0ac4657c94632d2c08b0",
+          "git_blob_sha1": "3d552dfb5e9b10015e00038ef931861366f6e0de",
+          "group": "XJ01-E-g004.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g005.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 25,
+          "path": "parts/E/0025.bin",
+          "bytes": 2097152,
+          "sha256": "aea3fc439e9c3e9d1851182565084644bd1dcc05d307f8362e6fdd33b694b5bb",
+          "git_blob_sha1": "95fc1b5c0ce1f87e46122dc7ff3e86131c767544",
+          "group": "XJ01-E-g005.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 26,
+          "path": "parts/E/0026.bin",
+          "bytes": 2097152,
+          "sha256": "e33c6227d4358729c3c48082c8c9bd22e535a7b17814b49d4b98bab21ad17351",
+          "git_blob_sha1": "e39b27bbb66414c39806e71ced1768a2ac5d936b",
+          "group": "XJ01-E-g005.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 27,
+          "path": "parts/E/0027.bin",
+          "bytes": 2097152,
+          "sha256": "db3d6e48f80024332ef38b7c114761720efffb43419123253a57d67f441ac7b0",
+          "git_blob_sha1": "59edcdbe1beba7915f9e499d2e6a6463c9e99fde",
+          "group": "XJ01-E-g005.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 28,
+          "path": "parts/E/0028.bin",
+          "bytes": 2097152,
+          "sha256": "8a3ce4f00d7aee317566d3a355acaa63ba1eb53c59bd1165457eb44f0e90b414",
+          "git_blob_sha1": "d3162d1d0f2cbf2f146283a0ef233ba65dac9e69",
+          "group": "XJ01-E-g005.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 29,
+          "path": "parts/E/0029.bin",
+          "bytes": 2097152,
+          "sha256": "143b497e0cde3e30efa0fcdecdd1d361a944e02c29a2d7ec4c572e1c29075711",
+          "git_blob_sha1": "3bfe8a7b4dc9f88c432dd59ba53b7b214e8a01d4",
+          "group": "XJ01-E-g005.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g006.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 30,
+          "path": "parts/E/0030.bin",
+          "bytes": 2097152,
+          "sha256": "e3a91fc98ccbf59af86e5cd02f899016b1986eb9a9a3df4cfe522de4a461691c",
+          "git_blob_sha1": "e89cd1072c93f3ffb0c51b2237e72dce53f6798b",
+          "group": "XJ01-E-g006.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 31,
+          "path": "parts/E/0031.bin",
+          "bytes": 2097152,
+          "sha256": "dc5153ce6c24d155e0aedfe4f14e59ff3322569141c88933c92601478b8f603e",
+          "git_blob_sha1": "9b52a51bd99952eaf0620ef2553ff386e9b17533",
+          "group": "XJ01-E-g006.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 32,
+          "path": "parts/E/0032.bin",
+          "bytes": 2097152,
+          "sha256": "62f043b3bbe5e77973750f642d755cb6a983907f761287c375d8f8071aa3f414",
+          "git_blob_sha1": "6ee910c42d55cc170cc7742191a5937ec2f64994",
+          "group": "XJ01-E-g006.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 33,
+          "path": "parts/E/0033.bin",
+          "bytes": 2097152,
+          "sha256": "c17672dd7247d402cfab5b210a1a923ab375c9a5906eb071f2a35c8f9ddab925",
+          "git_blob_sha1": "cec3d19d31c78d9d0f27ceb1ea48b31fa60abdb2",
+          "group": "XJ01-E-g006.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 34,
+          "path": "parts/E/0034.bin",
+          "bytes": 2097152,
+          "sha256": "d6b00a8e30e8aa9a88207a982e3962cb7ae03fb56c4469900021272b58c1bb38",
+          "git_blob_sha1": "1538629025b4548af5c1b91f77b0d451f416e4e3",
+          "group": "XJ01-E-g006.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g007.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 35,
+          "path": "parts/E/0035.bin",
+          "bytes": 2097152,
+          "sha256": "a7390d99043ca69762dc4b2d815a38e8b8d2f92f065828f870208431fd9bede6",
+          "git_blob_sha1": "6dca4dd5c1a473fb35f9ebd01b6bf3162226b00f",
+          "group": "XJ01-E-g007.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 36,
+          "path": "parts/E/0036.bin",
+          "bytes": 2097152,
+          "sha256": "dfcb3a9dbcfed182f3488d3a3cb2ec76e1d0ffe5e2b8ad5831b0ac15bb8e2a0f",
+          "git_blob_sha1": "cd613e2d3c6c397599127d3d1ae490d96969f741",
+          "group": "XJ01-E-g007.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 37,
+          "path": "parts/E/0037.bin",
+          "bytes": 2097152,
+          "sha256": "7cf656f747b1683bfe0b13462f310519ed4a875e717997447afde69e7b1f8a8a",
+          "git_blob_sha1": "df06183481c004be75601d3016f557fd728f66d2",
+          "group": "XJ01-E-g007.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 38,
+          "path": "parts/E/0038.bin",
+          "bytes": 2097152,
+          "sha256": "6c25fec6591e3b4f8e3476ab07ec4b58a783338192b39ca5949c27a7bbcb76a2",
+          "git_blob_sha1": "5cd466baed4eca8b46edff71337d3c70c9e2a9a8",
+          "group": "XJ01-E-g007.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 39,
+          "path": "parts/E/0039.bin",
+          "bytes": 2097152,
+          "sha256": "2c794ffe90ebeec310f28f5b4dc45d3c33dd992eb4567a96d1918b184ed36c04",
+          "git_blob_sha1": "06838e1f8f896e924ecbecbf6d4c99f0c68fc84c",
+          "group": "XJ01-E-g007.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g008.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 40,
+          "path": "parts/E/0040.bin",
+          "bytes": 2097152,
+          "sha256": "2edefc1fdbe544e710e51aada6917885e700d3eb30daac5f7409444d8ac86451",
+          "git_blob_sha1": "69f2140e03437d05f53e1920cec00b52ed66627d",
+          "group": "XJ01-E-g008.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 41,
+          "path": "parts/E/0041.bin",
+          "bytes": 2097152,
+          "sha256": "e1d0c38a9284b931db1cc97aadbbcc76306018c9a5325009614cc411714aa7d1",
+          "git_blob_sha1": "279a5d20f4227d8e4230f059670dc2def07965d1",
+          "group": "XJ01-E-g008.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 42,
+          "path": "parts/E/0042.bin",
+          "bytes": 2097152,
+          "sha256": "f9d88dc4468f941df9f77fe318e30a007343cdf96ff043da2632baf552044c89",
+          "git_blob_sha1": "672924aeafc812f5aad0993bf15b4667016a09eb",
+          "group": "XJ01-E-g008.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 43,
+          "path": "parts/E/0043.bin",
+          "bytes": 2097152,
+          "sha256": "ce542b6b85f0d43293ee47942b19a867b3660c2d09b176111188677dd3d9af33",
+          "git_blob_sha1": "a966c3701461352e59e6c7c45149e941a17376c9",
+          "group": "XJ01-E-g008.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 44,
+          "path": "parts/E/0044.bin",
+          "bytes": 2097152,
+          "sha256": "3ef1faa55e659be7d470808c1bc78c1643a6ce12017e6b5cb2a273df05c0595d",
+          "git_blob_sha1": "17e1024feba52323108ed5b9be4db7c15a9c34c7",
+          "group": "XJ01-E-g008.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g009.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 45,
+          "path": "parts/E/0045.bin",
+          "bytes": 2097152,
+          "sha256": "13c0e9e5dd8a60c79ad797ea85ce4d56763ff4e428d206baaaf5da30445385ec",
+          "git_blob_sha1": "749237efcf8c62f3082ddd4bc4127ebc83702de5",
+          "group": "XJ01-E-g009.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 46,
+          "path": "parts/E/0046.bin",
+          "bytes": 2097152,
+          "sha256": "3e4645ef49df9fdf12d612fe62c85fb73c670231e0f6953e32fc1c4c9ca0ab64",
+          "git_blob_sha1": "a98d7c594f80530c9c3c7a8ef3a1ab6cd214a051",
+          "group": "XJ01-E-g009.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 47,
+          "path": "parts/E/0047.bin",
+          "bytes": 2097152,
+          "sha256": "0a5ede05e20ea9f214910e83b34d25a4a3eb4db78fb709a8e9c0ed64d13cd212",
+          "git_blob_sha1": "026d2d9fcaccf459300232938c6997def6d46162",
+          "group": "XJ01-E-g009.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 48,
+          "path": "parts/E/0048.bin",
+          "bytes": 2097152,
+          "sha256": "2c73022938e40aa6a79ef2c7028fb06d3f7e519424282bbed8ba8e57c2e11eb6",
+          "git_blob_sha1": "47a1769e2d7771dcf2cdc4b69eb53a23438c350d",
+          "group": "XJ01-E-g009.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 49,
+          "path": "parts/E/0049.bin",
+          "bytes": 2097152,
+          "sha256": "60ac657acb37fc4ecf314ee95dd56c153cac13a0b6ad8a252fc06c838f1fc1d4",
+          "git_blob_sha1": "df678daf8bc5ee8bb4f306b4c4c65967b8394222",
+          "group": "XJ01-E-g009.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g010.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 50,
+          "path": "parts/E/0050.bin",
+          "bytes": 2097152,
+          "sha256": "400467c79ae539b2a9f4226b020c0f1b70a3b0ad6b3816ca7e1e81061dae9265",
+          "git_blob_sha1": "bf8423e7f95d294c4f27530f76ff5bac2ada7ac3",
+          "group": "XJ01-E-g010.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 51,
+          "path": "parts/E/0051.bin",
+          "bytes": 2097152,
+          "sha256": "e2f196337d966a6b620d892dbb2023a6a15fa877901b924ec064e473ee61d27e",
+          "git_blob_sha1": "9f8843ac1fc397f385ffcc09ddffec8f583b235c",
+          "group": "XJ01-E-g010.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 52,
+          "path": "parts/E/0052.bin",
+          "bytes": 2097152,
+          "sha256": "90b96e4de7bb66a3f162e0cb6a37109c077e061760d80d361a04a2912f0b8bda",
+          "git_blob_sha1": "5e7b9d3238cd88b730bcebe0ff93ef03fd9f5bf3",
+          "group": "XJ01-E-g010.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 53,
+          "path": "parts/E/0053.bin",
+          "bytes": 2097152,
+          "sha256": "6bbf189aeb32dbbea181c12f3184690ddddc69e378be90f8985b385ab2957ee2",
+          "git_blob_sha1": "d8a2fc185ce1e192283efd8251e92d847393e9de",
+          "group": "XJ01-E-g010.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 54,
+          "path": "parts/E/0054.bin",
+          "bytes": 2097152,
+          "sha256": "19fc48e8adf9902789fc9bc4dd49cd659de77c50fabf90a6980685e14bc0acc5",
+          "git_blob_sha1": "de31e79113eb5a9a997079d0154152ba1bf5f21b",
+          "group": "XJ01-E-g010.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g011.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 55,
+          "path": "parts/E/0055.bin",
+          "bytes": 2097152,
+          "sha256": "811713cd415f26ff12f85599bc5a6f2ababc6fd4c0a0bcd4731329d0618efb72",
+          "git_blob_sha1": "bf880030cc97c89694ae03e16b792770fc0e8f24",
+          "group": "XJ01-E-g011.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 56,
+          "path": "parts/E/0056.bin",
+          "bytes": 2097152,
+          "sha256": "2b7bcc24d03a929f2d8598ed39cfe046e32617457346e927ce4ad645cfddc283",
+          "git_blob_sha1": "2d40ab744e71cb6f59f8fe928fe05d01a78b25ee",
+          "group": "XJ01-E-g011.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 57,
+          "path": "parts/E/0057.bin",
+          "bytes": 2097152,
+          "sha256": "830279e91bc6d820fc0e75324cbd7e0f4447fa8fca6951c6fe0ce514b3f916e6",
+          "git_blob_sha1": "b24ef64d47bdb879391367d4500c96bd4ddd38fc",
+          "group": "XJ01-E-g011.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 58,
+          "path": "parts/E/0058.bin",
+          "bytes": 2097152,
+          "sha256": "fe8584dde4c50b2885e09407e0d02141e887e6da8a5d01405e92466f51f48ea2",
+          "git_blob_sha1": "d8d7d2d37812e9f3f26e70434e62bdcb265d91b5",
+          "group": "XJ01-E-g011.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 59,
+          "path": "parts/E/0059.bin",
+          "bytes": 2097152,
+          "sha256": "de23a13673c7586da9a8f62d5e4b0b36de86c13019637116b27c266e021894b1",
+          "git_blob_sha1": "4bd73f0815cf3a335ca80467625ba868102e7374",
+          "group": "XJ01-E-g011.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g012.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 60,
+          "path": "parts/E/0060.bin",
+          "bytes": 2097152,
+          "sha256": "f518925a15ea05280b804fbed3c51b103d0b5dc4cc5597cec45a3068a1cb8528",
+          "git_blob_sha1": "c65b6a47f387165da456ff74ac08fa0d1be15039",
+          "group": "XJ01-E-g012.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 61,
+          "path": "parts/E/0061.bin",
+          "bytes": 2097152,
+          "sha256": "0e1cf4d546f0d7fc8e952f5d03eefc503fb4c03bff903a594e90ad9d388714ad",
+          "git_blob_sha1": "084f493976ed4a345e6e74492143ec7062bd7225",
+          "group": "XJ01-E-g012.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 62,
+          "path": "parts/E/0062.bin",
+          "bytes": 2097152,
+          "sha256": "929c0b39211c65ac38d2f6776b0d75da5a1196671a2676f6a5220d6c38e557eb",
+          "git_blob_sha1": "00f44afe4688ca73a270774d8a9e597c88c51dbe",
+          "group": "XJ01-E-g012.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 63,
+          "path": "parts/E/0063.bin",
+          "bytes": 2097152,
+          "sha256": "1b0dd27e55abb602c628bed86daa9999c00bbd3e53bbd1ab2effdc5d24c7304e",
+          "git_blob_sha1": "c2f77091aecbe52544fa7dc2b9bd07e204ff27f7",
+          "group": "XJ01-E-g012.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 64,
+          "path": "parts/E/0064.bin",
+          "bytes": 2097152,
+          "sha256": "224fb662ecc2a2a9e31b354d56c395e7db9003b3582c2fc4644ae32ac89afba2",
+          "git_blob_sha1": "7c38ac27812bb504c000cc4f0a7160c6653ae4aa",
+          "group": "XJ01-E-g012.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g013.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 65,
+          "path": "parts/E/0065.bin",
+          "bytes": 2097152,
+          "sha256": "fbf61323d512c01bf6d38173d1044cae7b3e77780fe8c401c328247a661dc762",
+          "git_blob_sha1": "c03b7028b8197d47176c2fc5ec3352d122991431",
+          "group": "XJ01-E-g013.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 66,
+          "path": "parts/E/0066.bin",
+          "bytes": 2097152,
+          "sha256": "0363e691dc38890f38b7c1f02c9ecfdc68ead8229aee9736d5db008d2b6c98ae",
+          "git_blob_sha1": "3b660831c3e4c11162485437b5be9dab499b7741",
+          "group": "XJ01-E-g013.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 67,
+          "path": "parts/E/0067.bin",
+          "bytes": 2097152,
+          "sha256": "2ecdeb4b83544b753efc292354de8cef7497b70f45b80ec42e4b66dfa10e4f10",
+          "git_blob_sha1": "b841a1048fc08eb7caa61284d53e40a95c9d5476",
+          "group": "XJ01-E-g013.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 68,
+          "path": "parts/E/0068.bin",
+          "bytes": 2097152,
+          "sha256": "0ca0d17cab6d46356dc2614548ed9ff4791d96ceb6a895d36a2e9a05eb8c85b3",
+          "git_blob_sha1": "b6bb38d53d5e0c07b642f6b18129f11fbbf440da",
+          "group": "XJ01-E-g013.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 69,
+          "path": "parts/E/0069.bin",
+          "bytes": 2097152,
+          "sha256": "15574f4020dc93271dc108368c5d6cc3aa81a2701035de3ce21b3ad372d3fe90",
+          "git_blob_sha1": "083933d1b43848cae0974166d37bab630b5446c7",
+          "group": "XJ01-E-g013.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g014.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 70,
+          "path": "parts/E/0070.bin",
+          "bytes": 2097152,
+          "sha256": "0b63d0e9d81d6f3087b4f157b0d40409c4f6aa7d125478387181eb4bf12eeeef",
+          "git_blob_sha1": "71168851006155c7f20dbffb315804ff1877c8e2",
+          "group": "XJ01-E-g014.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 71,
+          "path": "parts/E/0071.bin",
+          "bytes": 2097152,
+          "sha256": "408a7b9537462a9130a644b4427d3c8dab7b547d604cf89d6f4f6bcc717bef84",
+          "git_blob_sha1": "8c46e32c3acbe3990a876050dac8bac83d1ec69b",
+          "group": "XJ01-E-g014.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 72,
+          "path": "parts/E/0072.bin",
+          "bytes": 2097152,
+          "sha256": "fee4cf045176762a18795fa6a18ae81e8c74afb1104f9e3513006781d2c71fa2",
+          "git_blob_sha1": "3d92ed90b2465ab22a23472c7e7fe336ae7752be",
+          "group": "XJ01-E-g014.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 73,
+          "path": "parts/E/0073.bin",
+          "bytes": 2097152,
+          "sha256": "3aa4c2c1f709e8e87ad11a1f1fe13fa9354fa16d3ec89c5bf7fe81a39d14a633",
+          "git_blob_sha1": "c81f4e6502d2084c5e5503427a7ed34002b61445",
+          "group": "XJ01-E-g014.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 74,
+          "path": "parts/E/0074.bin",
+          "bytes": 2097152,
+          "sha256": "10a552eb0b64924c572ff091f763cb746d175632ec83f2bf92197eb3972b3ae5",
+          "git_blob_sha1": "8214c7211ba17b1ce83119790dd7fa7b47eba84b",
+          "group": "XJ01-E-g014.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g015.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 75,
+          "path": "parts/E/0075.bin",
+          "bytes": 2097152,
+          "sha256": "8b1174ee3b00fe40820e6ba9393a3e0bdb3f7ed29d9906318d8511fcfa22e4e7",
+          "git_blob_sha1": "46275ef1bf7de2fee2d7cdbb7e3cee9a0dde652e",
+          "group": "XJ01-E-g015.b64.txt",
+          "start_line": 1,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 76,
+          "path": "parts/E/0076.bin",
+          "bytes": 2097152,
+          "sha256": "c35c9ba67e8bcb4a2c2eda583290e30985db3d7a25659cf34d8d50be1e214ec6",
+          "git_blob_sha1": "3b55a7ec481df41404190f21bb1270016ea4a74a",
+          "group": "XJ01-E-g015.b64.txt",
+          "start_line": 684,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 77,
+          "path": "parts/E/0077.bin",
+          "bytes": 2097152,
+          "sha256": "f04a13a07a05c1706b8498e745ab0bea49aa8bdfc1d66cdbb21766669bf9399b",
+          "git_blob_sha1": "6bcfeee7df5cda5581f69c098423a82870b67a02",
+          "group": "XJ01-E-g015.b64.txt",
+          "start_line": 1367,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 78,
+          "path": "parts/E/0078.bin",
+          "bytes": 2097152,
+          "sha256": "81e59e12821007c3fa90f9e97b9acaa49f34088cb27747d4dc96105e873b6dee",
+          "git_blob_sha1": "93e6afa7feecc0d802b53dfb89fc8f1ecaa2a443",
+          "group": "XJ01-E-g015.b64.txt",
+          "start_line": 2050,
+          "lines": 683,
+          "base64_chars": 2796204
+        },
+        {
+          "index": 79,
+          "path": "parts/E/0079.bin",
+          "bytes": 2097152,
+          "sha256": "2758f820edc3872d0eaa7e902c37d3351877c6a084b4d048cf530028a321377d",
+          "git_blob_sha1": "d438e2f6660ece133dafde8d9ecd4854a2b953b8",
+          "group": "XJ01-E-g015.b64.txt",
+          "start_line": 2733,
+          "lines": 683,
+          "base64_chars": 2796204
+        }
+      ],
+      "text_bytes": 13984435
+    },
+    {
+      "filename": "XJ01-E-g016.b64.txt",
+      "code": "E",
+      "chunks": [
+        {
+          "index": 80,
+          "path": "parts/E/0080.bin",
+          "bytes": 2043000,
+          "sha256": "1c89371c1a48af26432dab92c31b73d292f52d43c8539ace8a1713df099f3d20",
+          "git_blob_sha1": "3044acc7bf32bfecaa7b9d067f659636f35bf5ee",
+          "group": "XJ01-E-g016.b64.txt",
+          "start_line": 1,
+          "lines": 666,
+          "base64_chars": 2724000
+        }
+      ],
+      "text_bytes": 2724666
+    }
+  ]
+}
