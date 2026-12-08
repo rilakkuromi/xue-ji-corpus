@@ -13,8 +13,9 @@
       "bytes": 78291538,
       "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
       "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
-      "storage": "public_source_indexed_not_repository_binary",
-      "status": "source_indexed"
+      "storage": "GitHub Release uploaded; independent download check pending at record time",
+      "status": "source_indexed",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/NCL-06248-0003.pdf"
     },
     {
       "id": "SHA-GJ2300660",
@@ -25,8 +26,9 @@
       "bytes": 29472893,
       "sha256": "2a20d1fbd6c4044dfaf9078b00a74cf06c54946c8dca61128ebf3b23fca6fbb3",
       "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
-      "storage": "public_source_indexed_not_repository_binary",
-      "status": "source_indexed"
+      "storage": "GitHub Release uploaded; independent download check pending at record time",
+      "status": "source_indexed",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/shanghai-mingyi-zazhu.pdf"
     },
     {
       "id": "Tianyige-330000-1705-0004701",
@@ -37,9 +39,20 @@
       "bytes": 153022867,
       "sha256": "b11f2b8956c3ec0fea056bec7e3af177b257e325a727e6000264f385eb4bf87c",
       "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
-      "storage": "public_source_indexed_not_repository_binary",
-      "status": "source_indexed"
+      "storage": "GitHub Release uploaded; independent download check pending at record time",
+      "status": "source_indexed",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/tianyige-0004701-mingyi-zazhu.pdf"
     }
   ],
-  "local_dependency": "none for CADAL originals, committed evidence and six frozen electronic texts; full external PDF bytes require public source availability or separately authorized backup; no recipient access to private Library assumed"
+  "local_dependency": "No original workstation required for six complete texts, four CADAL DjVu, committed evidence or three archived PDF files; release download verification is recorded separately. Historical uncommitted or isolated workstation files cannot be enumerated from this environment.",
+  "release": {
+    "tag": "xj05-originals-20261207-v1",
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1",
+    "archive_commit": "90e762c6f4546593e0b7d4af050b420a707589c9",
+    "archive_workflow_run": 47809604663,
+    "archive_result": "success: original files matched known sizes and hashes, then release created",
+    "independent_readback_commit": "2489a6ff436f0264e00eea0e98bd56715c8c6e29",
+    "independent_readback_run": 47973266338,
+    "independent_readback_status": "pending at time of record"
+  }
 }
