@@ -1,0 +1,49 @@
+name: XJ04 GitHub-only partial recovery audit
+on:
+  push:
+    branches: [research/xj04-transfer-release-20261208]
+    paths: ['.github/workflows/xj04-github-only-audit.yml']
+permissions:
+  contents: read
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fd13a10011e900d4d3583c3716ddbf65430a7938
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 2baa0cd643e259dfa780ea1e8939bc1f4463b740
+          path: receipt-source
+          persist-credentials: false
+      - name: Restore existing four exact files from GitHub without old context
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 research/expansion/xj04-furen-liangfang/handoff/recover_github_assets.py --receipt receipt-source/research/expansion/xj04-furen-liangfang/handoff/GITHUB_ASSET_RECEIPT_20261208.json --output-dir "$RUNNER_TEMP/xj04-github-only" --allow-partial
+          python3 - <<'PY'
+          import hashlib, os, pathlib, zipfile
+          root=pathlib.Path(os.environ["RUNNER_TEMP"])/"xj04-github-only"
+          expect={
+          "CADAL06040570.djvu":"1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+          "CADAL06040571.djvu":"15f7558f1e54adcf2f8df4484c6d93458d393036b26c4ea3e4672049d0fdf38f",
+          "CADAL06040572.djvu":"f60a6423424d66466c9feeb0523c6cef089790779db5d5fc2945547343142185",
+          "CADAL06040573.djvu":"d681775c0314b523a46cd0737262d2d3d78da18abd820b2d7601afd14fc1972d"}
+          with zipfile.ZipFile(root/"xj04-cadal-originals.zip") as z:
+              assert set(z.namelist())==set(expect)
+              for name,h in expect.items():
+                  with z.open(name) as f: assert hashlib.file_digest(f,"sha256").hexdigest()==h
+          with zipfile.ZipFile(root/"xj04-debian-trixie-decoder.zip") as z:
+              for line in z.read("SHA256SUMS").decode().splitlines():
+                  h,name=line.split(None,1)
+                  with z.open(name) as f: assert hashlib.file_digest(f,"sha256").hexdigest()==h
+          with zipfile.ZipFile(root/"xj04-handoff-remote-inventory.zip") as z:
+              assert hashlib.sha256(z.read("xj04-remote-inventory.json")).hexdigest()=="5b01d586cb53a8b982bce3018c08c18020d66ff0eb332071e4970a8bc6095230"
+          print("PASS exact CADAL, decoder and audit members. Four of five registered assets recovered; historical image ZIP still missing.")
+          PY
