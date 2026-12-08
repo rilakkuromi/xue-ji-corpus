@@ -1,0 +1,325 @@
+{
+  "source_commit": "c4ffb77b4a8c5fd123871d0026e59ba05ec81a01",
+  "archive_outer_metadata": {
+    "A": {
+      "times": [
+        20,
+        2
+      ]
+    },
+    "B": {
+      "times": [
+        40,
+        4
+      ],
+      "inner_times": [
+        30,
+        54,
+        42,
+        8,
+        26,
+        38
+      ]
+    },
+    "C": {
+      "times": [
+        [
+          28,
+          4
+        ],
+        [
+          25,
+          34
+        ],
+        [
+          27,
+          46
+        ],
+        [
+          28,
+          58
+        ],
+        [
+          28,
+          58
+        ],
+        [
+          28,
+          58
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          29,
+          4
+        ],
+        [
+          29,
+          4
+        ],
+        [
+          29,
+          4
+        ],
+        [
+          29,
+          4
+        ],
+        [
+          29,
+          4
+        ],
+        [
+          29,
+          6
+        ],
+        [
+          29,
+          6
+        ],
+        [
+          29,
+          6
+        ],
+        [
+          29,
+          6
+        ],
+        [
+          29,
+          6
+        ],
+        [
+          29,
+          8
+        ],
+        [
+          29,
+          8
+        ],
+        [
+          29,
+          8
+        ],
+        [
+          29,
+          8
+        ],
+        [
+          29,
+          8
+        ],
+        [
+          29,
+          8
+        ],
+        [
+          29,
+          10
+        ],
+        [
+          29,
+          10
+        ],
+        [
+          29,
+          10
+        ],
+        [
+          29,
+          10
+        ],
+        [
+          29,
+          12
+        ],
+        [
+          29,
+          12
+        ],
+        [
+          29,
+          12
+        ],
+        [
+          29,
+          12
+        ],
+        [
+          29,
+          12
+        ],
+        [
+          29,
+          14
+        ],
+        [
+          29,
+          14
+        ],
+        [
+          29,
+          14
+        ],
+        [
+          29,
+          14
+        ],
+        [
+          29,
+          14
+        ],
+        [
+          29,
+          16
+        ],
+        [
+          29,
+          16
+        ],
+        [
+          29,
+          16
+        ],
+        [
+          29,
+          16
+        ],
+        [
+          29,
+          16
+        ],
+        [
+          29,
+          18
+        ],
+        [
+          29,
+          18
+        ],
+        [
+          29,
+          18
+        ],
+        [
+          32,
+          6
+        ]
+      ]
+    }
+  },
+  "b_inner_members": [
+    {
+      "name": "CADAL06040582.djvu",
+      "bytes": 5293785,
+      "sha256": "2cf3f03ac514314a99ffc06584f97553ffd644a1ce6289117047223cecfa6c07"
+    },
+    {
+      "name": "CADAL06040584.djvu",
+      "bytes": 6776836,
+      "sha256": "0a65376df2bd9b6d3a152bb4c6adee25ee24b362b32483f16b7f017ee1fd08a9"
+    },
+    {
+      "name": "CADAL06040586.djvu",
+      "bytes": 6320065,
+      "sha256": "e3e72fcee7724190051c2fcaae8f7b4d3bb49d4df220d2523041b97de1b3d768"
+    },
+    {
+      "name": "CN05335-11.pdf",
+      "bytes": 19768617,
+      "sha256": "ed041cfc8e86af25b7b94641392ff3ec50e57b7de06e02961326dfb3b5c5feed"
+    },
+    {
+      "name": "TW06248-0002.pdf",
+      "bytes": 214341427,
+      "sha256": "e0cb06c5611088e404db635861dd30faeca79f3c24ce8274733e185d53703b54"
+    },
+    {
+      "name": "download_receipt.json",
+      "release_name": "PROVENANCE.json",
+      "bytes": 3329,
+      "sha256": "6907ccbca6e92dabfa5a44d8a3076bc1b939fbbf9190cce9258b97a5b345cedd"
+    }
+  ],
+  "c_byjl_members": [
+    {
+      "name": "byjl_01.png",
+      "bytes": 886194,
+      "sha256": "c36e6cc355a98db1706a74bed2bcd3f059757c57f2239ec5674f4babab23ba61"
+    },
+    {
+      "name": "byjl_02.png",
+      "bytes": 823669,
+      "sha256": "e56f6cafb8d2694d2fcbf89aee698fcf392f588df25356bbd17639b258841fcd"
+    },
+    {
+      "name": "byjl_03.png",
+      "bytes": 925046,
+      "sha256": "a727e411d8e9286c4fc80b6681ed8f0c2eace547f6f5a369de031f96ede58df0"
+    },
+    {
+      "name": "byjl_04.png",
+      "bytes": 1011401,
+      "sha256": "f1469e01860535beacd933aec2637c8f8de6a6b2e66892cd67597a85abb5f79b"
+    },
+    {
+      "name": "byjl_05.png",
+      "bytes": 988954,
+      "sha256": "e1aa40ee5cba0b16365459a893000d5353cb8b8173ba21d6c9e2d420881b8d4c"
+    },
+    {
+      "name": "byjl_53.png",
+      "bytes": 714694,
+      "sha256": "262b17c8b4649b44e6e964e25c2037ba19b52d673c8675071f9d483ff6baf5d5"
+    }
+  ],
+  "source_releases": {
+    "NCL": "xj01-exact-originals-20261208-v1",
+    "B": "xj03-research-scans-20261203-b03",
+    "MYZZ": "xj05-originals-20261207-v1",
+    "boundaries": "xj01-exact-boundaries-20261208-v1"
+  },
+  "rights": "Only previously published exact public source streams and byte-identical derived evidence; legacy wrapper policy strings retained as historical records; no expansion to mixed restricted archives."
+}

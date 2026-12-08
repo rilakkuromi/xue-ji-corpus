@@ -1,0 +1,40 @@
+name: XJ01 exact A B C archive wrappers
+on:
+  push:
+    branches: ['research/xj01-github-asset-archive']
+    paths: ['.github/workflows/xj01-exact-zip-archive.yml']
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install PyMuPDF==1.26.7
+      - name: Reconstruct original A B C byte-for-byte from verified Release assets
+        run: python research/expansion/xj01-bibliography/handoff/rebuild_exact_zip.py /tmp/xj01-zips
+      - name: Draft release and independent readback
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GH_REPO" = 'rilakkuromi/xue-ji-corpus'
+          tag=xj01-exact-transfer-abc-20261208-v1
+          if gh release view "$tag" >/dev/null 2>&1; then echo 'Existing release, refuse overwrite'; exit 1; fi
+          cd /tmp/xj01-zips
+          sha256sum -c SHA256SUMS
+          gh release create "$tag" XJ01-transfer-A-NCL-FRLF.zip XJ01-transfer-B-XJ03-original.zip XJ01-transfer-C-NCL-MYZZ-BYJL.zip SHA256SUMS --target "$GITHUB_SHA" --title 'XJ-01 exact transfer packages A B C' --notes 'Exact historical wrappers reconstructed from verified public-domain source assets and prior published evidence. All three outer SHA-256 values match the original transfer manifest. Historical rights notes retained, no new research.' --draft
+          gh release download "$tag" --dir /tmp/xj01-zips-readback --pattern '*'
+          for f in XJ01-transfer-A-NCL-FRLF.zip XJ01-transfer-B-XJ03-original.zip XJ01-transfer-C-NCL-MYZZ-BYJL.zip SHA256SUMS; do cmp "$f" "/tmp/xj01-zips-readback/$f"; done
+          cd /tmp/xj01-zips-readback
+          sha256sum -c SHA256SUMS
+          gh release edit "$tag" --draft=false
+          gh release view "$tag" --json url,isDraft,assets
