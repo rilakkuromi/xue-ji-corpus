@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "source_commit": "0002c5be39aeef4147f49795c26df974b7b5ef4b",
+  "scope": "Previously acquired exact bytes only. Never fetch a new edition or perform new scholarly review.",
+  "originals": [
+    {
+      "asset_id": "NCL-06248-0001",
+      "filename": "NCL-06248-0001_婦人良方.pdf",
+      "bytes": 172033050,
+      "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+      "sha1": "06b173a88abfab069e4bcd622d3ef29b5a2dded7",
+      "physical_pages": 784,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/NCL-06248-0001_%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9.pdf",
+      "description_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0001_%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9.pdf",
+      "attribution": "臺灣國家圖書館藏，承應三年刊本（館藏著錄）；Wikimedia Commons",
+      "existing_release": null
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "filename": "NCL-06248-0002_保嬰撮要.pdf",
+      "bytes": 214341427,
+      "sha256": "e0cb06c5611088e404db635861dd30faeca79f3c24ce8274733e185d53703b54",
+      "sha1": "daa4deb82558886280d43d58afd0e312bae832a8",
+      "physical_pages": 932,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/NCL-06248-0002_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81.pdf",
+      "description_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0002_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81.pdf",
+      "attribution": "臺灣國家圖書館藏，承應三年刊本（館藏著錄）；Wikimedia Commons",
+      "existing_release": {
+        "tag": "xj03-research-scans-20261203-b03",
+        "filename": "TW06248-0002.pdf",
+        "asset_id": 823121803
+      }
+    },
+    {
+      "asset_id": "NCL-06248-0003",
+      "filename": "NCL-06248-0003_明醫雜著.pdf",
+      "bytes": 78291538,
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "sha1": "4703ef81467ff8bcbf3deac66fa58f926320c8bc",
+      "physical_pages": 317,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/NCL-06248-0003_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97.pdf",
+      "description_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0003_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97.pdf",
+      "attribution": "臺灣國家圖書館藏，承應三年刊本（館藏著錄）；Wikimedia Commons",
+      "existing_release": {
+        "tag": "xj05-originals-20261207-v1",
+        "filename": "NCL-06248-0003.pdf",
+        "asset_id": 845229329
+      }
+    },
+    {
+      "asset_id": "NCL-06248-0015",
+      "filename": "NCL-06248-0015_保嬰金鏡錄.pdf",
+      "bytes": 12847463,
+      "sha256": "1d4db9eb451ca25d985b046d9275397533e0c02a7e68a793d4408abeda083657",
+      "sha1": "abd199ae86175112d0bd80e111e25848bceadb51",
+      "physical_pages": 54,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/NCL-06248-0015_%E4%BF%9D%E5%AC%B0%E9%87%91%E9%8F%A1%E9%8C%84.pdf",
+      "description_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0015_%E4%BF%9D%E5%AC%B0%E9%87%91%E9%8F%A1%E9%8C%84.pdf",
+      "attribution": "臺灣國家圖書館藏，承應三年刊本（館藏著錄）；Wikimedia Commons",
+      "existing_release": null
+    }
+  ],
+  "existing_derivative_rows": [
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 1,
+      "start_pdf_page": 10,
+      "end_pdf_page": 50,
+      "start_page_image_sha256": "fdf3a0d2fe649f21fa1387a0f8febf8094eafc9f6cd117819de0b5efe40456bc",
+      "end_page_image_sha256": "d003c5146e2b63999876860d1f646cf0d73ef923757589808ae8e4e7c72d597c"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 2,
+      "start_pdf_page": 51,
+      "end_pdf_page": 84,
+      "start_page_image_sha256": "d9f97190d39a305ff05a0b45968b0ed6b7d0fc8f0ac64271172ffbbe59758033",
+      "end_page_image_sha256": "9c8fcd6f2bb728a75d0b1db1c7809fcf640eb4e28977f5214316bc37816d3971"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 3,
+      "start_pdf_page": 85,
+      "end_pdf_page": 136,
+      "start_page_image_sha256": "18ca2c9e04932bef31ed8f6cfc9bc721d48ea82516da9a73d172a7bc508c948c",
+      "end_page_image_sha256": "2ac40da86e885887313fa87f1f1204e7429db6ad6c98152aeac6b2acf6b20597"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 4,
+      "start_pdf_page": 137,
+      "end_pdf_page": 183,
+      "start_page_image_sha256": "66a639c76665d97cc189212248493c428189e7972cee25bbe43c7f9a9e0cdab8",
+      "end_page_image_sha256": "3b346242015ab6ef4db9487f19ed77c26d582d8f52181e2f42feee57b9235d88"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 5,
+      "start_pdf_page": 185,
+      "end_pdf_page": 220,
+      "start_page_image_sha256": "42048a531fc8128d2684d9309ddf5d1caf74f1dd4b255600b430005b5543c427",
+      "end_page_image_sha256": "87f168e8969d50cdc69b683cf354cfe4704fc8218e90d409cb3e70d9436b1fc6"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 6,
+      "start_pdf_page": 222,
+      "end_pdf_page": 283,
+      "start_page_image_sha256": "cb4fdc98b0ac39ad7d979315193d10dd427b8b499a8572b7ffc3a32e33239d0b",
+      "end_page_image_sha256": "388e52396a0518f1e8a55e37fa831d989db23d7ddd98ba08635d2358b5ab5330"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 7,
+      "start_pdf_page": 285,
+      "end_pdf_page": 332,
+      "start_page_image_sha256": "a7f7e1fe0ba9a26bac6251ca0c39555890820711b5f27fe88d78eed2945cbc43",
+      "end_page_image_sha256": "ac243da9b0f93a6e3d36c0ccfb211242f9681a9b68e9a6f5cd7f0902661c2f94"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 8,
+      "start_pdf_page": 334,
+      "end_pdf_page": 378,
+      "start_page_image_sha256": "fcd39225e21846e768671503c74a1f1a4ecf5cf9cc40cbb5e2b1b55dcfb51cb1",
+      "end_page_image_sha256": "240261e847dd88bf561fc1d29651b8e5d97014681abcfcbfc1d6dfafa5b150a9"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 9,
+      "start_pdf_page": 380,
+      "end_pdf_page": 423,
+      "start_page_image_sha256": "5d12306b3bdfb42e5a348fca7888335786ed9eb2e84f8df76dc412d1417cc99a",
+      "end_page_image_sha256": "b54548805c73354ea47a45a07fa1db93160f9529c32c50413ca4be7d2ae40d66"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 10,
+      "start_pdf_page": 425,
+      "end_pdf_page": 463,
+      "start_page_image_sha256": "46a3a87e53dd94e638a2be9c258fd8acb92283229f28a20b2cc2015108eb2ee5",
+      "end_page_image_sha256": "83353f8556c71b46da337402a9909be82d6ea0f74286345af8a3d9d3d88e1896"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 11,
+      "start_pdf_page": 464,
+      "end_pdf_page": 516,
+      "start_page_image_sha256": "1350b4edef6f716c0577b491215b9aaa84e0ffe8891d2f26fd74df180ec52452",
+      "end_page_image_sha256": "b77378540e228dc0af7a1441f5b12dd013f78e07ff7a95e57aff3656e3a46683"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 12,
+      "start_pdf_page": 517,
+      "end_pdf_page": 564,
+      "start_page_image_sha256": "d4ee0fe7b9c5a7ac011f196ba01b043dae988bead3f9428c0459b929a497c5eb",
+      "end_page_image_sha256": "e47bf6ff42347881c84fc249772d065407e247f5b1ee1c137e1b8c541cf16ee7"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 13,
+      "start_pdf_page": 565,
+      "end_pdf_page": 604,
+      "start_page_image_sha256": "0f9022b71061bd10275ef7418ac1b2a0aacb5f074c1fb2001b6b1cb752eeb8f2",
+      "end_page_image_sha256": "c76cefec0513fb4259764cdf9fe9915beaff51da052a3ca68ab03407e9fab32f"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 14,
+      "start_pdf_page": 606,
+      "end_pdf_page": 650,
+      "start_page_image_sha256": "f8d3df47902b5645d7b7519e6a46c2dfd96db1c854e95d5f59c8c6f331ce2324",
+      "end_page_image_sha256": "1e8d2b7171570ca553fc696f76f9954c3ce2bc01778636b20a8c32465f22d51b"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 15,
+      "start_pdf_page": 651,
+      "end_pdf_page": 712,
+      "start_page_image_sha256": "65f9fa9d18904e702d122e34ea71e3ef5bc0c54670d86bb2c73e2561084b1dbc",
+      "end_page_image_sha256": "7646f341df19eacb174fe3fb63cf55f7c9808e7f15359ac73dd8d996ccb080d9"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 16,
+      "start_pdf_page": 714,
+      "end_pdf_page": 761,
+      "start_page_image_sha256": "b2a4b2d9f797a57d9efdacc174d03de135021aa2812397f92c5bab7b561823e9",
+      "end_page_image_sha256": "21478ad6db2f05a92f59d654e6bf28b8b339a254e9b97e43f9cd599bdfd64f1e"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 17,
+      "start_pdf_page": 763,
+      "end_pdf_page": 804,
+      "start_page_image_sha256": "7f6b55871843d535ac9ff41747abac5f153c824cf42ae70a126aee25816b264d",
+      "end_page_image_sha256": "364c8090fcbc78d52c1ce677c8ed1bea0ca66e0b1ca28d4d9c6f6f8a88df4456"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 18,
+      "start_pdf_page": 805,
+      "end_pdf_page": 858,
+      "start_page_image_sha256": "368cec555ece018ab58209ef49e53f90bd624d6dc1ba84eb1dd3180d6b1e698c",
+      "end_page_image_sha256": "e2240ba6da4517659b94cd426de5169a68f77d3645a1c11509eff1976b1d3d15"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 19,
+      "start_pdf_page": 860,
+      "end_pdf_page": 895,
+      "start_page_image_sha256": "e31679f508650786fad3d8f2d0a37f41f052755ed120629bf1b0118121d6cad9",
+      "end_page_image_sha256": "0ebff3d35d113b9538b633f48a53610abba38ea09875fd7434118ed787ca2803"
+    },
+    {
+      "asset_id": "NCL-06248-0002",
+      "volume": 20,
+      "start_pdf_page": 897,
+      "end_pdf_page": 932,
+      "start_page_image_sha256": "2411103e08f1af52691fe22be3b3b5aea6be962a5eb473d1916bf30f8a19a178",
+      "end_page_image_sha256": "1437b865dc53d780432239ffbb83ff875b0d4bc52e35053616b7a40e9ee81021"
+    },
+    {
+      "asset_id": "NCL-06248-0003",
+      "volume": 1,
+      "start_pdf_page": 6,
+      "end_pdf_page": 63,
+      "start_page_image_sha256": "6dbe8a7bf0b343907a73904270fe58ac71b25f4e96eb0179e92dad1375a97422",
+      "end_page_image_sha256": "0ede410d920df59009b0235a417602114d4e0fee9b9759ca91d0d76cf5806eef"
+    },
+    {
+      "asset_id": "NCL-06248-0003",
+      "volume": 2,
+      "start_pdf_page": 64,
+      "end_pdf_page": 115,
+      "start_page_image_sha256": "6d600020d813881591f162afaf289348c816c1f0e554615f3a5eae6151649835",
+      "end_page_image_sha256": "be015fca69fae2b6bd444eb7b8c5b787125fcd02e9f4898a525feb409abb0047"
+    },
+    {
+      "asset_id": "NCL-06248-0003",
+      "volume": 3,
+      "start_pdf_page": 117,
+      "end_pdf_page": 166,
+      "start_page_image_sha256": "77f5dbf2fbaf1c1325dfabc75b5a4564d7cea01715d69626c0051c62f6c108ed",
+      "end_page_image_sha256": "218730eccc282ca9db32233f4898ac2538635571dbecad260736572508dab6f7"
+    },
+    {
+      "asset_id": "NCL-06248-0003",
+      "volume": 4,
+      "start_pdf_page": 168,
+      "end_pdf_page": 207,
+      "start_page_image_sha256": "31ab8982329987d62b4a2883b329f232646ff9daba3f998a65552cd0e8c061c2",
+      "end_page_image_sha256": "d42fcd602f44ff5f8b712e0ca52c8e28ea8bdf471ac8c7625056245092b39c90"
+    },
+    {
+      "asset_id": "NCL-06248-0003",
+      "volume": 5,
+      "start_pdf_page": 208,
+      "end_pdf_page": 251,
+      "start_page_image_sha256": "bd3a0f265e1de3fd3d1c64d9d5c538132586fff8e05e9cb6ff8d91bacd2ba3eb",
+      "end_page_image_sha256": "d3400c7b39c3818320208bdefafb64e7f07c97e0b884a8ec8cb457c75e1ab261"
+    },
+    {
+      "asset_id": "NCL-06248-0003",
+      "volume": 6,
+      "start_pdf_page": 253,
+      "end_pdf_page": 316,
+      "start_page_image_sha256": "87525604eaa3e2e9c488bfc7993af4e50b47357f9273767378fb829a23f5dc5f",
+      "end_page_image_sha256": "677e4230d4db0cdfd7557819c90aedc4a89927f012382eb71fc79ff9ff5e9fdc"
+    }
+  ],
+  "rights_gate": "Public-release scope restricted to exact Commons copies with file-specific public-domain metadata verified against recorded SHA1 and size; no mixed or restricted archival package publication. Preserve institutional credit; no commercial-use endorsement. Fail closed."
+}
