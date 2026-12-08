@@ -1,0 +1,39 @@
+name: XJ05 independent release download verification
+on:
+  push:
+    branches: [research/xj05-final-asset-archive-20261207]
+    paths:
+      - '.github/workflows/xj05-verify-release.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve all release assets from GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view xj05-originals-20261207-v1 --repo "$GITHUB_REPOSITORY" --json tagName,url,assets
+          mkdir -p remote-release
+          gh release download xj05-originals-20261207-v1 --repo "$GITHUB_REPOSITORY" --dir remote-release
+      - name: Independently verify original bytes and SHA-256
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,pathlib
+          root=pathlib.Path("remote-release")
+          manifest=json.loads(pathlib.Path("research/expansion/xj05-mingyi-zazhu/archive_20261207/originals_manifest.json").read_text())
+          assert json.loads((root/"originals_manifest.json").read_text()) == manifest
+          for row in manifest["assets"]:
+              p=root/row["name"]
+              with p.open("rb") as f:
+                  assert f.read(5)==b"%PDF-"
+              with p.open("rb") as f:
+                  actual=hashlib.file_digest(f,"sha256").hexdigest()
+              assert p.stat().st_size == row["bytes"],row["name"]
+              assert actual == row["sha256"],row["name"]
+              print("PASS",row["name"],p.stat().st_size,actual,flush=True)
+          print("PASS: all three remote PDF assets independently downloaded and matched pinned original hashes.")
+          PY
