@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "controller": "rilakkuromi/xue-ji-corpus",
-  "scan_ref": "7bb6a16930c8861aebf59d52b29a86a95e18b4b6",
+  "scan_ref": "3132155f245652ec0b03b8d4ea45196c2cf35405",
   "source_inventory_blob": "76e475808589bf744fbfbe3adea3720b8e062be3",
   "originals": [
     {
@@ -13,8 +13,8 @@
       "bytes": 78291538,
       "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
       "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
-      "storage": "GitHub Release uploaded; independent download check pending at record time",
-      "status": "source_indexed",
+      "storage": "GitHub Release permanent asset",
+      "status": "github_release_download_size_hash_pages_verified",
       "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/NCL-06248-0003.pdf"
     },
     {
@@ -26,8 +26,8 @@
       "bytes": 29472893,
       "sha256": "2a20d1fbd6c4044dfaf9078b00a74cf06c54946c8dca61128ebf3b23fca6fbb3",
       "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
-      "storage": "GitHub Release uploaded; independent download check pending at record time",
-      "status": "source_indexed",
+      "storage": "GitHub Release permanent asset",
+      "status": "github_release_download_size_hash_pages_verified",
       "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/shanghai-mingyi-zazhu.pdf"
     },
     {
@@ -39,12 +39,12 @@
       "bytes": 153022867,
       "sha256": "b11f2b8956c3ec0fea056bec7e3af177b257e325a727e6000264f385eb4bf87c",
       "rights": "Public Domain Mark or PD-scan on Commons; institution terms remain source-specific",
-      "storage": "GitHub Release uploaded; independent download check pending at record time",
-      "status": "source_indexed",
+      "storage": "GitHub Release permanent asset",
+      "status": "github_release_download_size_hash_pages_verified",
       "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/tianyige-0004701-mingyi-zazhu.pdf"
     }
   ],
-  "local_dependency": "No original workstation required for six complete texts, four CADAL DjVu, committed evidence or three archived PDF files; release download verification is recorded separately. Historical uncommitted or isolated workstation files cannot be enumerated from this environment.",
+  "local_dependency": "No original account or workstation dependency for archived originals. Recipient repository authorization required; actual recipient account not tested.",
   "release": {
     "tag": "xj05-originals-20261207-v1",
     "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1",
@@ -53,6 +53,30 @@
     "archive_result": "success: original files matched known sizes and hashes, then release created",
     "independent_readback_commit": "2489a6ff436f0264e00eea0e98bd56715c8c6e29",
     "independent_readback_run": 47973266338,
-    "independent_readback_status": "pending at time of record"
+    "independent_readback_status": "success",
+    "full_recovery": {
+      "run": 47975100052,
+      "job": 147170455179,
+      "workflow_commit": "dc2e3c989fa582cc97d3ff4162ab25a33b4e13f9",
+      "status": "success",
+      "completed_utc": "2026-12-08T02:59:15Z",
+      "checked_refs": {
+        "mainline": "76f119b77c8ab2e0d018c0b095c2025e9c0d948c",
+        "scan": "7bb6a16930c8861aebf59d52b29a86a95e18b4b6"
+      },
+      "pdfs": 3,
+      "pdf_pages": 828,
+      "pdf_bytes": 260787298,
+      "djvu_originals": 4,
+      "djvu_pages": 628,
+      "mapping_rows": 617,
+      "priority_zip_images": 44,
+      "ncl_images": 11,
+      "other_parallel_images": 31,
+      "electronic_volumes": 6,
+      "candidate_ids": 143,
+      "all_specialty_json_jsonl": "parsed",
+      "old_workstation_used": false
+    }
   }
 }
