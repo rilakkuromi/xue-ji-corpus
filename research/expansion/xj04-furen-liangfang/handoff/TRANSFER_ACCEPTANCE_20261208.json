@@ -16,7 +16,7 @@
       "internal_validation": "4 ZIP CRC PASS; four CADAL members, 108 visual evidence files, decoder three package hashes; NCL 784 pages",
       "manifest": "handoff/GITHUB_ASSET_RECEIPT_20261208.json",
       "restore_program": "handoff/recover_github_assets.py",
-      "remaining": "47,860,790-byte historical visual evidence ZIP not yet uploaded to GitHub. Draft Release access with read-only runner failed. Dedicated private repo absent. Space is redundant backup, not final access endpoint.",
+      "remaining": "Authorized retry 47975409836 passed for four exact packages; historical image ZIP independently reconstructed from five source groups, 108/108 hashes and CRC passed. No remote upload of fifth package; proposed private repo lookup 404 under active connector; recipient-account access untested.",
       "github_packages": 4,
       "github_bytes": 189168199
     },
@@ -56,10 +56,12 @@
     "first_attempt_invalid_workflow_run": 47970043657,
     "first_attempt_resolution": "job-level runner.temp moved into GITHUB_ENV",
     "public_release": false,
-    "limits": "Public repository and registered source rights warnings; controlled draft only. Actual uploaded assets not confirmed.",
+    "limits": "Three exact packages and four constituent DjVu uploaded and authenticated; authorized new runner restored four complete packages including shared NCL PDF. Read-only draft access failed. Do not publish restricted material.",
     "independent_readonly_audit": 47974927885,
-    "authorized_retry": 47975409836
+    "authorized_retry": 47975409836,
+    "authorized_retry_conclusion": "success (partial recovery only)",
+    "authorized_retry_job": 147171458638
   },
-  "global_acceptance": "NOT_FINAL: 4/5 actual GitHub assets; missing historical evidence ZIP and draft independent access; inaccessible original device audit remains. No final Space dependency accepted.",
+  "global_acceptance": "NOT_FINAL: 4/5 GitHub assets; exact missing ZIP recovered locally but not uploaded; draft actual recipient access and original device audit remain; no final Space/Library dependency accepted.",
   "no_main_change": true
 }
