@@ -1,0 +1,24 @@
+name: XJ06 V2.1 published release recovery
+on:
+  push:
+    branches: [research/xj06-v21-independent-restore]
+    paths: [.github/workflows/xj06-v21-independent-restore.yml, 'research/expansion/xj06-ophthalmology-diagnostics/verify_published_releases.py']
+permissions:
+  contents: read
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install page count tool if needed
+        run: command -v pdfinfo || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+      - name: Download published assets without GitHub authentication
+        run: |
+          mkdir -p /tmp/xj06-v21
+          curl -fL --retry 3 --max-time 360 -o /tmp/xj06-v21/originals.zip https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj06-witnesses-v1/xj06-original-pdfs-v1.zip
+          curl -fL --retry 3 --max-time 180 -o /tmp/xj06-v21/renders.zip https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj06-rendered-witnesses-v1/rendered_witnesses.zip
+      - name: Verify ZIP bytes, CRC, all PDF pages and exact historical image members
+        run: python3 research/expansion/xj06-ophthalmology-diagnostics/verify_published_releases.py /tmp/xj06-v21
