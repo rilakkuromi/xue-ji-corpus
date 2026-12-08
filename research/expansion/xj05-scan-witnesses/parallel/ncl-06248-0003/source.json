@@ -22,7 +22,15 @@
     "evidence_png_width_px": 2375,
     "full_pdf_decoded_with_ghostscript_pdfstoponerror": true
   },
-  "public_archive": "GitHub 优先证据页 PNG 保留原扫描水印；完整 PDF 以公开原始 URL 加同一 SHA-256 交接。",
+  "public_archive": {
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1",
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/NCL-06248-0003.pdf",
+    "verification_runs": [
+      47973266338,
+      47975100052
+    ],
+    "status": "downloaded from release, original size SHA-256 and page count match"
+  },
   "rights": "Commons 此文件页标记 PD-scan/PD-old 及 Public Domain Mark。馆方数字授权说明另列，范围限本次查验的 Commons 文件及原水印证据页。",
   "institution_terms_url": "https://rbook.ncl.edu.tw/NCLSearch/Search/Index/9",
   "credit": "國家圖書館（臺灣），304.9 06248 / NCL-06248-0003；Wikimedia Commons 公开原件"
