@@ -576,6 +576,13 @@
       "destination": "research/xj04-transfer-release-20261208",
       "source_ref": "739f37b6385f317b203b44dad99dbff6f71d98e6",
       "action": "CI 47970191771 queued at last observation; staging only as draft, no public publication authorization or success claimed."
+    },
+    {
+      "id": "M10",
+      "scope": "V2.1 actual GitHub release archive",
+      "status": "partial_four_of_five",
+      "action": "Reuse XJ01 exact 784-page PDF, three draft complete packages read back byte-identical. Fourth package already published in shared XJ01 release. Remaining evidence ZIP 23 chunks prepared, private project repo needed. No Space grant requested.",
+      "destination": "handoff/GITHUB_ASSET_RECEIPT_20261208.json"
     }
   ],
   "safety": "No force push, no main mutation, no PR close/rebase/merge, no deletion or token upload; future default PR base rilakkuromi/main only after controller confirmation."
