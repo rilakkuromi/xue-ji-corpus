@@ -1,0 +1,98 @@
+name: KE03 CADAL prior PDF preservation
+on:
+  push:
+    branches: [research/ke03-cadal-preservation-v22]
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify exact old PDF and public-domain scan correspondence
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq djvulibre-bin
+          python -m pip install 'PyMuPDF==1.26.5' 'Pillow==11.3.0' 'numpy==2.2.6'
+          cat > preserve.py <<'PY'
+          import hashlib,json,urllib.request,subprocess,os,io
+          from pathlib import Path
+          import fitz
+          from PIL import Image, ImageOps, ImageFilter
+          import numpy as np
+          root=Path('archive');root.mkdir()
+          work=Path('work');work.mkdir()
+          pdf_url='https://archive.org/download/06048808.cn/06048808.cn.pdf'
+          djvu_url='https://upload.wikimedia.org/wikipedia/commons/4/45/CADAL06048808_%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE%C2%B7%E5%8D%B7%E4%B8%89%E5%8D%81%E5%9B%9B.djvu'
+          pdf=root/'cadal06048808-original.pdf'
+          djvu=work/'cadal06048808.djvu'
+          def digest(p,algo='sha256'):
+              with p.open('rb') as f:return hashlib.file_digest(f,algo).hexdigest()
+          def fetch(url,path,limit):
+              req=urllib.request.Request(url,headers={'User-Agent':'KE03 research asset preservation/2.2 (https://github.com/rilakkuromi/xue-ji-corpus)'})
+              n=0
+              with urllib.request.urlopen(req,timeout=90) as r,path.open('wb') as f:
+                  while b:=r.read(1048576):
+                      n+=len(b);assert n<=limit
+                      f.write(b)
+                  return r.geturl()
+          resolved_pdf=fetch(pdf_url,pdf,8000000)
+          assert pdf.stat().st_size==7192716
+          assert digest(pdf)=='df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc'
+          resolved_djvu=fetch(djvu_url,djvu,8000000)
+          assert djvu.stat().st_size==6914796
+          assert digest(djvu,'sha1')=='0e57fe73d76a235d4c2f6d8e632f08281bfd8bff'
+          doc=fitz.open(pdf);assert len(doc)==152
+          def thumb(im):
+              im=ImageOps.autocontrast(im.convert('L'))
+              return np.asarray(im.resize((96,136),Image.Resampling.LANCZOS),dtype=np.float32)/255
+          comparisons=[]
+          for i,p in enumerate(doc,1):
+              # Compare full page as rendered in each container, not just title or page count.
+              pix=p.get_pixmap(matrix=fitz.Matrix(0.35,0.35),colorspace=fitz.csGRAY,alpha=False)
+              a=thumb(Image.frombytes('L',(pix.width,pix.height),pix.samples))
+              target=work/'page.pgm'
+              subprocess.run(['ddjvu','-format=pgm','-page='+str(i),'-size=240x340',str(djvu),str(target)],check=True,timeout=25,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+              with Image.open(target) as im:b=thumb(im)
+              # Compare registration at a small translation, allowing PDF/DjVu padding/compression.
+              best=-1.;best_mae=1.
+              for dy in range(-3,4):
+                  for dx in range(-3,4):
+                      aa=a[4:132,4:92].ravel();bb=b[4+dy:132+dy,4+dx:92+dx].ravel()
+                      mae=float(np.mean(np.abs(aa-bb)))
+                      if aa.std()<.015 and bb.std()<.015: corr=1. if mae<.08 else 0.
+                      elif aa.std()<.0001 or bb.std()<.0001:corr=0.
+                      else:corr=float(np.corrcoef(aa,bb)[0,1])
+                      if corr>best:best=corr;best_mae=mae
+              comparisons.append({'page':i,'correlation':round(best,5),'mean_abs_difference':round(best_mae,5),'pdf_embedded_images':len(p.get_images(full=True))})
+          # Conservative gate: reject if rendered content is not strongly corresponding.
+          weak=[r for r in comparisons if r['correlation']<.80 or r['mean_abs_difference']>.17]
+          report={'purpose':'Preserve previously acquired PDF only, not new research','source_id':'KE03-W-CADAL06048808','pdf':{'url':pdf_url,'resolved_url':resolved_pdf,'bytes':pdf.stat().st_size,'sha256':digest(pdf),'pages':len(doc),'metadata':{k:v for k,v in doc.metadata.items() if k in ('format','producer','creator','creationDate','modDate','title')}},'commons_comparator':{'page':'https://commons.wikimedia.org/w/index.php?title=File:CADAL06048808_本草綱目·卷三十四.djvu&oldid=1104159361','url':djvu_url,'resolved_url':resolved_djvu,'bytes':djvu.stat().st_size,'sha1':digest(djvu,'sha1'),'sha256':digest(djvu),'source_catalogue':'https://cadal.edu.cn/cardpage/bookCardPage?ssno=06048808','rights':'PD-scan; Public Domain Mark 1.0; public-domain original and mechanical scan; file-history note 上載《06048808.pdf》'},'rights_basis':'Specific publicly accessible Commons scan of identical catalogue witness, documented mechanical scan/public-domain status; full rendered-page correspondence required. Not a claim that research purpose alone authorizes redistribution or that CADAL gave separate express PDF permission. Public GitHub archive, no access restrictions implied. Preserve original scan, marks and attribution. CADAL terms: https://cadal.edu.cn/index/copyrightStatement','comparison':{'method':'Full-page 96x136 normalized grayscale correlation with small translation; visual-content correspondence check, not byte identity or textual proofreading','pages':len(comparisons),'weak_pages':weak,'rows':comparisons},'research_expansion':False}
+          (root/'CADAL_PRESERVATION_REPORT.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print('CADAL_COMPARE_SUMMARY',json.dumps({'pdf':report['pdf'],'comparator':report['commons_comparator'],'weak_pages':weak,'min_corr':min(r['correlation'] for r in comparisons),'pages':len(comparisons)},ensure_ascii=False))
+          assert len(comparisons)==152 and not weak, 'PDF/DjVu visual equivalence gate did not pass; refuse public PDF publication'
+          (root/'SOURCE.txt').write_text('本草綱目·卷三十四（四庫全書影印）\\nCADAL 编号 06048808；浙江大学馆藏来源（Commons登记）。\\nOriginal previously acquired Internet Archive PDF, unchanged.\\nPublic-domain mechanical-scan evidence: https://commons.wikimedia.org/w/index.php?title=File:CADAL06048808_本草綱目·卷三十四.djvu&oldid=1104159361\\nFull 152-page comparison in CADAL_PRESERVATION_REPORT.json.\\nCADAL copyright notice: https://cadal.edu.cn/index/copyrightStatement\\n')
+          
+          PY
+          python preserve.py
+      - name: Preserve exact prior PDF in durable master release
+        run: |
+          tag=ke03-cadal06048808-v1
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then echo "Existing release; refusing overwrite"; exit 1; fi
+          gh release create "$tag" archive/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "KE03 source preservation: CADAL06048808 original research PDF" --notes "Previously acquired exact PDF, unchanged, 152 pages. Public-domain mechanical-scan comparator documented and full-page comparison verified. Source attribution and hashes in attached report. Public archive; no new clinical or research content." --prerelease
+          mkdir readback
+          gh release download "$tag" --repo "$GITHUB_REPOSITORY" --dir readback
+          for p in archive/*; do cmp "$p" "readback/$(basename "$p")"; done
+          sha256sum archive/*
+          echo CADAL_RELEASE_READBACK_BYTE_EQUAL
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ke03-cadal-preservation-report
+          path: archive/CADAL_PRESERVATION_REPORT.json
+          retention-days: 90
