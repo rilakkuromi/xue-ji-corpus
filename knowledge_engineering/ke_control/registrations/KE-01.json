@@ -3,9 +3,9 @@
   "id": "KE-01",
   "repository": "rilakkuromi/xue-ji-corpus",
   "branch": "research/ke01-handoff-v2",
-  "fixed_commit": "f19475298f555f338883cfc1405213e3d3dff2d6",
+  "fixed_commit": "04bbd47204ce424cfab2796da88b52c9e9d68c74",
   "registration_path": "knowledge_engineering/ke01_symptom_semantics/SPECIALTY_REGISTRATION.json",
-  "registration_git_blob": "f4c4321e95e9b2eabfd5289dc706061e9393e34c",
+  "registration_git_blob": "8536ed2ac98d367d22307ac2d6e8ffbf6f5935ea",
   "entry_path": "knowledge_engineering/ke01_symptom_semantics/HANDOFF.md",
   "asset_recovery": {
     "status": "all_known_entries_recovered_and_hashed",
@@ -35,6 +35,33 @@
     ],
     "observed_date": "2026-12-07"
   },
-  "status": "known_asset_bytes_verified; clean_checkout_passed; project registry integration and receiving identity access pending",
-  "coordination": "Additive specialist inbound registration for project total control; do not replace shared registry or modify main; consume this entry from PROJECT_HANDOFF.md and central registry."
+  "status": "known_asset_bytes_verified; prior_clean_checkout_passed; bounded_workstation_audit_complete_no_unique_KE01_assets; shared_materials_project_registry_and_receiving_access_pending",
+  "coordination": "Additive specialist inbound registration for project total control; do not replace shared registry or modify main; consume this entry from PROJECT_HANDOFF.md and central registry.",
+  "previous_fixed_commit": "f19475298f555f338883cfc1405213e3d3dff2d6",
+  "legacy_local_audit": {
+    "path": "knowledge_engineering/ke01_symptom_semantics/legacy_local_audit_20261208.json",
+    "bytes": 16525,
+    "sha256": "34bc97d0eff169be780fa8694897860a6912cac1ddef260805d4299bd9a2d763",
+    "ref": "8be943880a466621aebb56ee1729f7c44b4ffc93",
+    "date": "2026-12-08",
+    "status": "bounded_audit_complete_no_unique_unarchived_KE01_asset_identified",
+    "new_research_assets": 0,
+    "git_locations_related": 30,
+    "git_locations_readable": 11,
+    "stale_git_pointers": 19,
+    "ke01_unreachable_commit_trees_resolved": 92,
+    "shared_discoveries": "knowledge_engineering/ke01_symptom_semantics/legacy_shared_discoveries_20261208.json",
+    "unresolved_shared_unique_downloads": 7,
+    "limitations_preserved": true
+  },
+  "project_control_attention": {
+    "path": "knowledge_engineering/ke01_symptom_semantics/legacy_shared_discoveries_20261208.json",
+    "ref": "8be943880a466621aebb56ee1729f7c44b4ffc93",
+    "shared_download_file_instances": 13,
+    "shared_unique_sha256": 12,
+    "existing_registry_matches_instances": 6,
+    "shared_unique_contents_without_confirmed_lawful_recipient_storage": 7,
+    "other_local_commit_candidates": 4,
+    "instruction": "Project-level total control owns shared source rights, lawful durable recipient storage, unified entry and receiving identity permissions. No manual specialty prompt forwarding. No new KE-01 payload asset identified; do not certify these shared assets as transferred."
+  }
 }
