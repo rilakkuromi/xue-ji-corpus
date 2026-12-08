@@ -80,5 +80,23 @@
       "status": "source_indexed",
       "action": "Three exact public original URLs and checksums retained; NCL owner-side copy catalogued; separate two-PDF backup not confirmed after timeout"
     }
-  ]
+  ],
+  "v21": {
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1",
+    "receipt": {
+      "archive_commit": "90e762c6f4546593e0b7d4af050b420a707589c9",
+      "archive_run": 47809604663,
+      "independent_readback_commit": "2489a6ff436f0264e00eea0e98bd56715c8c6e29",
+      "independent_readback_run": 47973266338,
+      "job_id": 147164356695,
+      "status": "success",
+      "completed_utc": "2026-12-08T02:48:55Z",
+      "asset_count": 3,
+      "bytes": 260787298,
+      "verification": "fresh runner retrieved GitHub release assets; PDF header, exact size and SHA-256 matched all 3 fixed originals",
+      "v21_full_recovery_run": 47975100052,
+      "v21_full_recovery_status": "in_progress at submission"
+    },
+    "action": "Old Library copy and source-only status superseded; verified GitHub Release is primary. Original source URLs retained for provenance only; old device completeness unverified."
+  }
 }
