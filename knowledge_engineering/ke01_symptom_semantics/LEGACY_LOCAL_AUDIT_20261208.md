@@ -10,7 +10,7 @@
 
 扫描 Documents/Codex、Documents/ChatGPT、Desktop、WorkBuddy、可访问 Codex 项目与临时目录、/private/tmp 和当前 macOS 临时目录，初次共枚举160302个文件实例（含共享项目及重复实例，并非160302项 KE 资产）。另核查 Codex artifact-sessions、OpenAI/Codex、Codex cache；未发现 KE-01 资产。129个归档文件中123个读取了成员名、6个仅做文件名筛选；54个项目名称候选归档中实际读取3602个文本成员，未发现 KE-01 内容。通用文件名和 KE1 片段误命中经复查排除。未递归展开嵌套归档。
 
-未挂载 /mnt/data、/workspace、/workspaces；旧远程 ChatGPT/Work 执行容器不能回连。69个系统临时子目录及 .Trash 被系统拒绝，清单逐项记录。浏览器账号库、凭据、聊天日志正文和通用依赖目录不作为研发资产导出。不虚称历史环境穷尽。
+未挂载 /mnt/data、/workspace、/workspaces；旧远程 ChatGPT/Work 执行容器不能回连。69个系统临时子目录及 .Trash 被系统拒绝，清单逐项记录。浏览器账号库、凭据、非研发交互日志正文和通用依赖目录不作为研发资产导出。不虚称历史环境穷尽。
 
 ## 本地 Git 排查
 
