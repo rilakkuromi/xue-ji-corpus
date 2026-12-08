@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-08",
+  "baseline": "a8713f4f9490a70d019c0715bf9595232577ddf4",
+  "baseline_ci": 47810590081,
+  "known_pdf_copies": [
+    {
+      "source_group": "Downloads",
+      "filename": "NCL-06248-0014_口齒類要.pdf",
+      "bytes": 11427465,
+      "sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b"
+    },
+    {
+      "source_group": "Downloads",
+      "filename": "NCL-06248-0008_內科摘要.pdf",
+      "bytes": 26304363,
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c"
+    },
+    {
+      "source_group": "Downloads",
+      "filename": "NCL-06248-0009_女科撮要.pdf",
+      "bytes": 28822686,
+      "sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d"
+    },
+    {
+      "source_group": "Codex prior deliverables",
+      "filename": "原典参考_口齿类要_NCL-06248-0014.pdf",
+      "bytes": 11427465,
+      "sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b"
+    },
+    {
+      "source_group": "Codex prior deliverables",
+      "filename": "原典参考_内科摘要_NCL-06248-0008.pdf",
+      "bytes": 26304363,
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c"
+    },
+    {
+      "source_group": "Codex prior deliverables",
+      "filename": "原典参考_女科撮要_NCL-06248-0009.pdf",
+      "bytes": 28822686,
+      "sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d"
+    }
+  ],
+  "scope": "Downloads, Desktop, Documents/Codex, Codex data directory, system and session temporary directories. Project path discovery, targeted text references, Git status and local refs, and six project delivery ZIP member inventories.",
+  "findings": "Three distinct PDF digests across six copies, matching the preserved originals. No additional verified KE-02 payload in inspected locations. No KE-02 paths found in inspected local refs or in the reviewed ZIP inventories.",
+  "limitations": "Several temporary candidate worktrees lacked a usable HEAD or metadata. Visible filenames were inspected. Some system and application temporary directories denied traversal. Original isolated runners, other devices, full historical records and auxiliary environments remain unverified.",
+  "history_scope": "Available KE-02 and control records checked through desktop history. Bounded host history and inaccessible assets remain an origin-side responsibility.",
+  "original_archive_ref": "85c89411ddbb06650575610f4364ef27fc1ba8b3",
+  "original_archive_git_only_run": 47810266777
+}

@@ -165,7 +165,7 @@
       "id": "local-audit",
       "status": "unverified",
       "priority": "P0",
-      "description": "Known three source PDFs and historical temporary ZIP are now durably preserved and validated. Original device/old worktrees, downloads, uncommitted/unpushed files still cannot be exhaustively enumerated; origin-side project-wide audit remains unverified. Do not delegate rediscovery to receiving agent.",
+      "description": "Desktop evidence is recorded in desktop_handoff_audit.json. Six local PDF copies match three archived originals. No additional verified KE-02 payload was identified in the inspected scope. Unavailable environments remain an origin-side responsibility.",
       "depends_on": [],
       "evidence": "assets.json",
       "owner": "designated project-wide desktop asset-audit agent"
@@ -183,7 +183,7 @@
       "status": "unverified",
       "priority": "P0",
       "owner": "project control / historical export and auxiliary-agent coordinator",
-      "description": "Available historical KE02 excerpts were re-searched; known milestones and outstanding gaps corroborated, no specific additional chat-only deliverable or local path identified. Full original conversations and any inaccessible auxiliary-agent assets remain unverified.",
+      "description": "Review of available desktop history and project archive inventories is recorded in desktop_handoff_audit.json. Original records and auxiliary environments outside host access remain unverified.",
       "depends_on": [],
       "evidence": "assets.json missing/history-retrieval-2026-12-07"
     },

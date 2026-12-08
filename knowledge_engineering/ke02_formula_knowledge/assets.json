@@ -1331,5 +1331,11 @@
     "clean_checkout_run": 47810266777,
     "clean_checkout_job": 146598543691,
     "clean_checkout_scope": "fresh Git checkout only; four full assets and five ZIP members recomputed from bytes; no original site or temporary artifact needed"
+  },
+  "desktop_audit": {
+    "path": "desktop_handoff_audit.json",
+    "date": "2026-12-08",
+    "verified_pdf_copies": 6,
+    "status": "scope_limited"
   }
 }

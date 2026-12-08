@@ -214,6 +214,11 @@
       "run": 47810266777,
       "job": 146598543691,
       "asset_ref": "85c89411ddbb06650575610f4364ef27fc1ba8b3"
+    },
+    "desktop_handoff_baseline": {
+      "ref": "a8713f4f9490a70d019c0715bf9595232577ddf4",
+      "run": 47810590081,
+      "conclusion": "success"
     }
   },
   "prohibitions": [
@@ -232,6 +237,7 @@
       "inaccessible full conversation and auxiliary handoffs"
     ],
     "main_or_pr_changes": false,
-    "current_specialist_handoff_ref": "ce8f5503f5ccab2661bca8d531f2eaa18daabc18"
+    "current_specialist_handoff_ref": "a8713f4f9490a70d019c0715bf9595232577ddf4",
+    "desktop_audit": "desktop_handoff_audit.json"
   }
 }
