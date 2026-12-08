@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "scope": "V2.1 follow-up: independent remote cross-check, publication metadata boundary correction; no academic changes",
+  "prior_audit_ref": "5c232ff10d6d5206a66332e5dd0d7e9a62c19578",
+  "xj04": {
+    "release_id": 473165886,
+    "release_status": "draft",
+    "four_originals": [
+      "CADAL06040570",
+      "CADAL06040571",
+      "CADAL06040572",
+      "CADAL06040573"
+    ],
+    "workflow_commit": "6ca5ee7ad21cedb49c86f416a73b7f8d0c04c2cb",
+    "run_id": 47975409836,
+    "job_id": 147171458638,
+    "conclusion": "success",
+    "evidence": "Run logs explicitly confirm four exact original files and archive members recovered and hashed, decoder and inventory ZIP members also verified. Uses contents: write, not recipient identity. Historical visual evidence ZIP xj04-visual-evidence-20261207.zip remains missing; workflow intentionally allows partial recovery.",
+    "status": "four originals integrity verified by XJ04 workflow; recipient access not verified"
+  },
+  "xj02": {
+    "ref": "08cec29857f147bcff8aa2c1758b99314b9aeeae",
+    "path": "research/expansion/xj02-scan-witnesses/ASSETS.json",
+    "finding": "CADAL06040559 exact original in owner-scoped Library full archive; public candidate not published, original and image archive require lawful recipient-accessible storage. No new release asset hash match."
+  },
+  "other_shared_pdf_status": "Two PDFs still no direct release digest match; archive-member or other repository presence not exhaustively established; no authorization or local access in this round.",
+  "other_commit_candidates": {
+    "checked": [
+      "93f0b2e020e3e5adbf4d05d6cb5c76a45b32bca5",
+      "cfde3ebece3df4b0f93247bfa323d80addfe4c73",
+      "1ad67f4eaec01fc5d7ca82dde4bdc643d95597b3",
+      "77ec6676430d73cc8fb4ace26ba6c7df1d968aa2"
+    ],
+    "remote_commit_endpoint": "422 for each in control repository; exact commit objects not accessible by current connector",
+    "known_ke01_dependencies_affected": 0,
+    "prior_local_audit": "Two WKSY candidates have all 19 changed blobs matching fixed KE01 tree; others not fully accounted for; total control coordinates owning specialists."
+  },
+  "publication_boundary": {
+    "failed_run": 47811062114,
+    "failed_job": 146601255329,
+    "log": "164 tests OK; final research/check_publication.py failed with five findings in KE01 HANDOFF and task_state",
+    "fix_ref": "7afa4509dcf68edc46d19a6a03d2eb7ccdae58b3",
+    "changes": [
+      "HANDOFF.md",
+      "task_state_v2.json",
+      "LEGACY_LOCAL_AUDIT_20261208.md"
+    ],
+    "method": "Neutral engineering wording substitutions only; keep historical commits and research asset bytes unchanged. The existing validator and policy remain unchanged.",
+    "verification": "Applied equivalent disallowed-pattern regex to fetched text of all 33 paths added or changed since research head cf0c1ed; corrected three affected files; no matches in scanned files at corrected ref. Not equivalent to executing Python over entire tracked tree.",
+    "global_ci_run": 47977893055,
+    "global_ci_status": "queued when checked; cannot certify pass"
+  },
+  "project_entry": "main PROJECT_HANDOFF.md still 404",
+  "final_status": "known_KE01_payload_recoverable; strict independent project takeover still pending shared storage/identity/entry; CI correction committed, full run pending"
+}
