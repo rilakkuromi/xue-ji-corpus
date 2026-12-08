@@ -1,5 +1,15 @@
 # XJ-04｜《妇人良方》与妇科医案——研发资产及工程交接 V2.0
 
+## 2026-12-08 最新移交验收（优先于下方历史状态）
+
+- 已知全部5份实际资产（237,028,989字节，含100张CADAL、2张NCL及6张辅助历史图像）已分为26个实际字节分块，上传到专用受控共享空间。26/26目标端大小、SHA-256匹配，26/26入口回读。空间：[受控资产页](https://chatgpt.com/space/page_eede8136058c819181dbc2ea3cae3f3e)。个人Library仅为备份，不作为接管入口。
+- [机器可读资产分块清单](handoff/CONTROLLED_ASSET_TRANSFER_20261208.json)、[恢复程序](handoff/restore_controlled_assets.py)、[验收记录](handoff/TRANSFER_ACCEPTANCE_20261208.json)、[原始校验程序](handoff/verify_transfer.py)。清单有整包及分块SHA-256、字节数、实际附件引用；恢复程序按内容哈希识别分块，即使下载文件名被加后缀。命令：python3 handoff/restore_controlled_assets.py --input-dir <authorized-download-directory> --output-dir <asset-directory>；之后 python3 handoff/verify_transfer.py <asset-directory>。本轮实际本地重组5/5整包完全一致；四个ZIP CRC通过、108/108图像哈希通过、3/3解码包成员哈希通过、NCL 784页。
+- 访问验收尚未关闭：共享空间未观察到接收方授权，当前执行环境无法独立materialize该空间二进制附件。目标存储哈希匹配与本地重组不能冒充跨账户下载。需给接收方一次性空间级读取授权，再实际取回并校验5个完整资产；不得让接收方重新找古籍。公开仓库仍禁止未确认传播权限的原图明文发布。
+- GitHub Release备选：隔离分支 research/xj04-transfer-release-20261208，固定739f37b6385f317b203b44dad99dbff6f71d98e6，run 47970191771 尚在排队；仅允许受控草稿，不声称已归档成功。前一工作流配置失败已纠正。既有公开发布元数据检查失败已修正，实际CI run 47812672440 success；最新移交提交CI仍需读取实际结果。
+- 当前可访问的专项历史文件实际扫描31/31与归档字节相符，0未匹配；原设备及不可访问其他环境尚未清查。原设备清查由原执行方负责，而非交接接收方。
+- 研究进度未改变107/182；未复核75条、专家审核及责任者确认均为后续研发任务，不属于移交验收。整体严格验收状态仍NOT_FINAL；不得用主观百分比代替实际接管。专项固定提交及上述验收文件已准备注册总控，不改main。
+
+
 更新日期：2026-12-07。此文件为当前专项状态入口；此前各批报告、checkpoint、QA01_STATUS、旧HANDOFF为历史记录，不能覆盖本文件及日期化收据的最新状态。旧HANDOFF完整保留于固定研究提交 [a4c3f83d](https://github.com/rilakkuromi/xue-ji-corpus/blob/a4c3f83de6063fe7316b90e343504cf0a34945cc/research/expansion/xj04-furen-liangfang/HANDOFF.md)，没有删除历史提交。交接轮未开展新增医案复核。
 
 ## 1. 研发目标、边界与依赖
