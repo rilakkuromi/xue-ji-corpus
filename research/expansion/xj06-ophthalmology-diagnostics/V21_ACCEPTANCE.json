@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-08",
+  "standard": "V2.1",
+  "audited_commit": "3c9e5dd3725a3108ef1ace66242bd648c72096a3",
+  "decision": "known_assets_independently_recoverable; unconditional_v2_1_acceptance_pending",
+  "current_checks": {
+    "frozen_research_git_blobs": {
+      "matched": 27,
+      "total": 27,
+      "commit": "932d51b45a50c0e664d6e7519c29151079b4c66d",
+      "changed_current_only": [
+        "HANDOFF.md",
+        "checkpoint.json"
+      ]
+    },
+    "baseline_readback": {
+      "matched": 3,
+      "total": 3,
+      "repository": "rilakkuromi/xue-ji-corpus"
+    },
+    "external_fixed_text_readback": {
+      "matched": 6,
+      "total": 6,
+      "repository": [
+        "kanripo/KR3e0070",
+        "kanripo/KR3e0068"
+      ],
+      "method": "actual content fetched at pinned commits and returned blob identities matched; no new SHA256 calculation for four KR3e0070 texts; no redistribution with unresolved license"
+    },
+    "release_metadata": {
+      "public_repository": true,
+      "non_draft": true,
+      "uploaded_assets": 6,
+      "matched_sizes_and_digests": 6,
+      "zip_bytes": [
+        257599844,
+        27039585
+      ]
+    },
+    "historical_runner_logs_reviewed": [
+      {
+        "run": 47811287701,
+        "job": 146602027440,
+        "conclusion": "success",
+        "proof": "PASS: remote draft ZIP and all six members; cmp executed"
+      },
+      {
+        "run": 47817100118,
+        "job": 146621936729,
+        "conclusion": "success",
+        "proof": "PASS: all 26 exact Git blob chunks; PASS: exact ZIP SHA256, CRC, and all 39 historical image member hashes"
+      },
+      {
+        "run": 47970406800,
+        "job": 147154748107,
+        "conclusion": "success",
+        "proof": "PASS: 326/326 replay projections; 45/45 exact spans; three fixed input Git blobs"
+      }
+    ],
+    "prior_local_receipt": {
+      "visible_files": 53,
+      "known_missing": 0,
+      "original_device_mounted": false
+    },
+    "new_binary_readback": {
+      "status": "blocked",
+      "reason": "current runtime GitHub DNS resolution failed; connector provides metadata/text only; historical successful authenticated runner download is not new anonymous or recipient-account download"
+    },
+    "page_count": {
+      "recorded": 1499,
+      "method": "prior original PDF checks; exact member hashes verified in prior runner; no fresh page count or full-page decoding this round"
+    },
+    "rights": {
+      "published_sources": "source-specific PD-scan/PD-old evidence in public_witness_sources.json; no new assets published",
+      "external_text": "pinned public access verified; license version not established; no new redistribution"
+    }
+  },
+  "remaining": [
+    {
+      "id": "V21-01",
+      "owner": "specialist_or_work_with_network",
+      "task": "fresh published-release download in independent clean environment, verify both ZIPs, member SHA256/CRC, 1499 pages and image manifest; prior runner evidence retained"
+    },
+    {
+      "id": "V21-02",
+      "owner": "original_device_access_holder",
+      "task": "check original machine unmounted directories and unpublished Git worktrees; no known missing asset, do not claim unseen material absent"
+    },
+    {
+      "id": "V21-03",
+      "owner": "project_control",
+      "task": "update project registry and PROJECT_HANDOFF entry to corrected specialist commit; verify recipient access after grant"
+    }
+  ],
+  "no_new_research": true,
+  "no_main_changes": true
+}

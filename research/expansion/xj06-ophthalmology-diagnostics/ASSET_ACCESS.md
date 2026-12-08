@@ -9,3 +9,5 @@ Both releases are published, actual draft download byte comparison and member ch
 - Render fallback: fixed commit 3975886f1435b527ec4f45c266595e4547a892ba, research/expansion/xj06-ophthalmology-diagnostics/archive/rendered-witnesses-v1/; 26 binary chunks and restore_rendered_witnesses.py. Restore command: python restore_rendered_witnesses.py --out rendered_witnesses.zip. Original fallback: restore_assets.py --out ./xj06-assets uses public source records and exact member hashes. Neither needs private assets.
 - Rights: source-specific Commons PD-scan/PD-old, preserve institution credit and watermarks, no blanket assumption for other witnesses. See public_witness_sources.json.
 - Recipient checks both downloads against the listed SHA256 and the member manifests. No private account, prior execution environment or manual asset transfer is required for these known assets.
+
+V2.1: the published assets and previous actual runner logs were checked again; fresh binary download in this runtime was blocked by DNS. Prefer the published ZIPs, not external-source re-fetch. The exact legacy wrapper is not required. See V21_ACCEPTANCE.json for acceptance limitations.
