@@ -1,0 +1,71 @@
+name: XJ04 controlled exact asset transfer
+on:
+  push:
+    branches: [research/xj04-transfer-release-20261208]
+    paths: ['.github/workflows/xj04-transfer-release.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: xj04-controlled-transfer-20261208
+  cancel-in-progress: false
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      XJ04_OUT: ${{ runner.temp }}/xj04-transfer
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: b8b53bfc9df60979fda9c3181f0d631f159fa068
+          persist-credentials: false
+      - name: Recover registered assets and validate exact bytes
+        run: python3 research/expansion/xj04-furen-liangfang/handoff/stage_release_assets.py
+      - name: Archive verified streams in controlled draft and download independently
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GH_REPO" = 'rilakkuromi/xue-ji-corpus'
+          tag=xj04-transfer-20261208-v1
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Existing release; refusing overwrite"
+            exit 1
+          fi
+          # Target the observed existing public baseline. This does not modify main.
+          gh release create "$tag" --draft --target '3266f7ba3bbf01806b44e01f7cfe415b03f8da2a' --title 'XJ-04 controlled transfer archive (do not publish)' --notes 'Restricted research transfer staging. Exact source streams checked against XJ-04 registered hashes, with original markings intact. Research provenance is pinned in TRANSFER_PROVENANCE.json. Do not publish; CADAL and NCL reuse conditions remain applicable. Only authorized repository contributors may retrieve the draft.'
+          cd "$XJ04_OUT"
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, subprocess
+          p=pathlib.Path(".")
+          d=json.loads((p/"TRANSFER_PROVENANCE.json").read_text())
+          names=[r["filename"] for r in d["verified_inputs"]]+["TRANSFER_PROVENANCE.json","SHA256SUMS"]
+          # Attach only validated files; never copy unregistered or rejected bytes.
+          for name in names:
+              subprocess.run(["gh","release","upload","xj04-transfer-20261208-v1",name],check=True)
+          dst=pathlib.Path(os.environ["RUNNER_TEMP"])/"xj04-transfer-readback"
+          dst.mkdir()
+          for name in names:
+              subprocess.run(["gh","release","download","xj04-transfer-20261208-v1","--dir",str(dst),"--pattern",name],check=True)
+              a=(p/name).read_bytes(); b=(dst/name).read_bytes()
+              assert a==b,name
+              print("PASS remote readback",name,len(b),hashlib.sha256(b).hexdigest(),flush=True)
+          meta=json.loads(subprocess.check_output(["gh","release","view","xj04-transfer-20261208-v1","--json","url,isDraft,assets,tagName"]))
+          assert meta["isDraft"] and {a["name"] for a in meta["assets"]}==set(names)
+          print("CONTROLLED_RELEASE_METADATA",json.dumps(meta),flush=True)
+          PY
+          # Draft listing must not become an anonymous public download.
+          status=$(curl -sS -o /dev/null -w '%{http_code}' "https://api.github.com/repos/$GH_REPO/releases/tags/$tag")
+          test "$status" = 404
+          echo 'PASS: anonymous release lookup returns 404; authenticated remote readback passed.'
+          gh release view "$tag" --json url,isDraft,assets,tagName
+      - name: Record incomplete transfer as a blocker
+        run: |
+          python3 - <<'PY'
+          import os,pathlib,json
+          p=pathlib.Path(os.environ["XJ04_OUT"])/"TRANSFER_PROVENANCE.json"
+          d=json.loads(p.read_text())
+          print("Verified inputs:",len(d["verified_inputs"]),"Missing/rejected:",d["errors"],"Historical image package:",d["untransferred"])
+          PY
