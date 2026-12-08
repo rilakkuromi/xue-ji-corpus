@@ -12,15 +12,24 @@
 - B07 8/34按语定位、6整段规范化阅读、2漫漶、26待定位；魏邦彦夫人案（YJQW p75R / YM p31L）早刊本证据，1/11整段。YM重复半页32L/33L、33R/34R，列范围近似。0新增确认亲诊、0专家。
 ## 3. 资产与访问
 REPORT*.md保留历史；line_index/folio_index、shjl_line_index/shjl_folio_index/shjl_roles定位与分层；notes/note_prior_parallels/note_scan_comparisons/cases/shjl_cases/shjl_diagram_positions证据；appendix_alignment/appendix_later_groups/alignment_summary比对；sources/scan_intake/scan_observations来源；validate.py/align_batch03.js校验复现；checkpoint状态。旧HANDOFF固定于旧HEAD。asset_manifest.jsonl记录27旧文件及SHA256、外部固定底本、原件/ZIP、缺项。新交接文件自身以此次提交固定，不递归自哈希。
-原件与历史图包已受控保存。现在采用 GitHub-first 交接，以 ASSET_ACCESS.md 和 public_witness_sources.json 为入口：六份PDF可按公开原件 URL 与固定 SHA256 自动恢复；干净原件ZIP已实际生成，去除 macOS 附属文件并保留PDF字节。历史39图精确清单 historical_render_manifest.json 已入库。实际Release二进制发布仍须远端验证；不能把计划链接或本地文件称为已上传。Kanripo固定底本见asset_manifest，CC BY-SA版本待核；外部电子SHA256未本轮重新计算，旧MANIFEST值注明来源。
+六份PDF原始字节、39张历史书影实际归档至主控仓库两个公开Release；均经独立GitHub runner下载回读、CRC及成员SHA256验证。直接访问 ASSET_ACCESS.md；历史图ZIP另有26个Git分块恢复备份。旧包装的非研发附属元数据不迁移，PDF字节无损。固定电子底本详见资产表。
 ## 4. 待办及缺口
-task_status.jsonl 18条。优先P0接收方获取两ZIP、独立脚本实际执行、本地/其他执行环境残留清查；P1 26+2按语、卷9洗心散、金镜录正面见证；P2 10眼科治验、第二本31图及36全文对校；P3 后半29组未充分溯源、八书全量排重；P4权利、专家及最终验收。NCL-06248-0016缺失、149798未收到。当前可见挂载目录无.git，Mac Downloads/其他临时环境不可读，无法证明不存在未push/未commit或历史执行环境额外资产。Git ls-remote DNS失败，专项Python和JS未运行；七批CI真实通过，但不是书影或专项脚本验证。接收方权限未确认。此次仅交接，不扩大研究范围。
+task_status.jsonl 18条。优先P0独立脚本复现及未知执行环境残留核查；两ZIP已公开归档；P1 26+2按语、卷9洗心散、金镜录正面见证；P2 10眼科治验、第二本31图及36全文对校；P3 后半29组未充分溯源、八书全量排重；P4权利、专家及最终验收。NCL-06248-0016缺失、149798未收到。当前可见挂载目录无.git，Mac Downloads/其他临时环境不可读，无法证明不存在未push/未commit或历史执行环境额外资产。Git ls-remote DNS失败，专项Python和JS未运行；七批CI真实通过，但不是书影或专项脚本验证。已通过公开Release及独立runner回读确认无需原账号权限。此次仅交接，不扩大研究范围。
 ## 5. 知识继承
 稳定ID、零基半开Unicode原文跨度，PDF页1-based、左右显示；责任者异署、重复候选、版本异文单列。未匹配≠原创，题署≠逐段作者，舌图≠患者，他医治验≠亲诊；不将古籍内容作为现代治疗。分项进度，不虚构总分母。不改main、不删分支、不强推、不关闭旧PR。
 ## 6. 接续指令与交接完整度
-先读本文件、task_status.jsonl、asset_manifest.jsonl、migration_log.jsonl、handoff_verification.json、checkpoint.json、AGENT_PROMPT.md。完整独立指令在 AGENT_PROMPT.md。交接10个门槛：双库清查、固定历史、27文件哈希、六PDF校验、原ZIP持久化、图ZIP持久化、台账、独立Prompt已完成8项；接收方实际可取档案、未知本地与独立脚本验收两项待补（80%，不代表研究完成率）。最终交接提交的SHA通过远端记录确定。
+先读本文件、task_status.jsonl、asset_manifest.jsonl、migration_log.jsonl、handoff_verification.json、checkpoint.json、AGENT_PROMPT.md。完整独立指令在 AGENT_PROMPT.md。原10项门槛现9项通过：接收资产门槛以独立runner公开Release回读满足；剩余未知本地残留和独立研究脚本复现合并门槛待核。已知有效资产已完整公开归档；未取得的未来研究见证及未完成研究不计交接缺口。最终交接提交由远端记录确定。
 
-## 7. GitHub-first 资产交接补充
-优先查阅 ASSET_ACCESS.md、public_witness_sources.json、historical_render_manifest.json 和 restore_assets.py。新 Agent 指令仍在 AGENT_PROMPT.md；不需要独立转发文字。旧研究冻结点保持。上一轮CI失败于出版元数据边界，非语料结构；本轮修复专项文本，不修改公共校验器。二进制实际上传、重新下载校验及接收者验收仍待完成。
+## 7. 已完成资产发布验收（2026-12-08）
+Both releases are published, actual draft download byte comparison and member checks succeeded, and current GitHub API digest matches.
 
-独立原件归档执行分支 `research/xj06-github-asset-archive`，固定提交 72b62d3506a961c7b129206bcc52f74331c970f7；实际运行 https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811287701，最近观察为 queued。此任务只涵盖六PDF的干净ZIP及校验清单，不包括历史图包实际字节。接续者优先检查实际运行与Release状态；成功才标记原件已发布。
+- Original PDF ZIP: https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj06-witnesses-v1/xj06-original-pdfs-v1.zip
+  Bytes 257599844; SHA256 d09cb6a4328bc62d64eb9fe819efef105d0567a7e1ab20f241e0f5361e84be83; six original PDFs, 1499 pages. Clean wrapper excludes non-research macOS metadata; the original PDF bytes are unchanged. Release also contains PROVENANCE.json and SHA256SUMS.
+- Exact historical render ZIP: https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj06-rendered-witnesses-v1/rendered_witnesses.zip
+  Bytes 27039585; SHA256 fd267307c36e3887de31a1856cee0e213d3467ff6a29ffdc585372c10859cced; 39 historical image members, original ZIP byte-identical. Release contains historical_render_manifest.json and SHA256SUMS.
+- Original archive verified by https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811287701; render archive verified by https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47817100118.
+- Render fallback: fixed commit 3975886f1435b527ec4f45c266595e4547a892ba, research/expansion/xj06-ophthalmology-diagnostics/archive/rendered-witnesses-v1/; 26 binary chunks and restore_rendered_witnesses.py. Restore command: python restore_rendered_witnesses.py --out rendered_witnesses.zip. Original fallback: restore_assets.py --out ./xj06-assets uses public source records and exact member hashes. Neither needs private assets.
+- Rights: source-specific Commons PD-scan/PD-old, preserve institution credit and watermarks, no blanket assumption for other witnesses. See public_witness_sources.json.
+- Recipient checks both downloads against the listed SHA256 and the member manifests. No private account, prior execution environment or manual asset transfer is required for these known assets.
+
+项目级协调入口 research/xj-coordination-handoff-v2 的 SPECIALIST_ENTRY_REGISTER.json 已存在XJ06条目但仍固定于旧03e05cd；总控需将条目更新至本轮最终有效HEAD。专项不越权修改总控分支或main。

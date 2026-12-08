@@ -8,7 +8,7 @@
 {"id":"T08","title":"金镜录电子索引","status":"已保存至主控仓库研究分支，待审核","progress":"259行、42卷叶","evidence":"shjl_line_index.jsonl; shjl_roles.jsonl","next":"保留责任者分层"}
 {"id":"T09","title":"舌图映射","status":"正在推进","progress":"1559本36/36；嘉靖本5/36；完整对校0/36","evidence":"shjl_diagram_positions.jsonl","next":"P2余31及36对全文"}
 {"id":"T10","title":"金镜录两具名治验正面书影","status":"阻塞","progress":"两个明刊预期位置缺载；正面0/2","evidence":"shjl_cases.jsonl","next":"P1 NCL06248-0016或日藏薛校本"}
-{"id":"T11","title":"原件与衍生资产归档","status":"正在推进","progress":"6 PDF/1499页、39张书影已受控持久化；公开原件干净ZIP已本地验证，Release未验证","evidence":"asset_manifest.jsonl","next":"发布原件及历史图包；逐项远端下载校验；接收Agent由仓库读取"}
+{"id":"T11","title":"原件与衍生资产归档","status":"已保存至主控仓库Release，远端验证通过","progress":"6 PDF/1499页与39历史图均已实际发布；两ZIP远端下载比对、成员哈希及CRC通过","evidence":"asset_manifest.jsonl","next":"仅核验发布资产，不再要求人工转交"}
 {"id":"T12","title":"馆藏权利核查","status":"正在推进","progress":"书目入口登记，公开再传播未完全确认","evidence":"sources.jsonl","next":"不擅自公开图像"}
 {"id":"T13","title":"八书全量重出排查","status":"待开展","progress":"仅三组跨书方剂关系初筛","evidence":"REPORT_BATCH04.md","next":"P3全量排重、KE02共享"}
 {"id":"T14","title":"专家审核与正式验收","status":"待开展","progress":"0专家，0新增确认亲诊","evidence":"notes.jsonl; cases.jsonl; shjl_cases.jsonl","next":"P4总控审核"}

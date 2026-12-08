@@ -1,11 +1,11 @@
-# XJ-06 GitHub-first asset access
-- The authoritative entry is HANDOFF.md and AGENT_PROMPT.md on the specialist branch.
-- Six exact original PDF streams can be recovered directly from the public source records in public_witness_sources.json; run `python restore_assets.py --out ./xj06-assets` (Python >=3.11). Network source access required; failure or digest mismatch stops recovery.
-- Deterministic clean package: xj06-original-pdfs-v1.zip, 257599844 bytes, SHA256 d09cb6a4328bc62d64eb9fe819efef105d0567a7e1ab20f241e0f5361e84be83. Same six PDF byte streams, excludes __MACOSX. Not byte-identical to the legacy ZIP.
-- Planned Release tag: xj06-witnesses-v1. Publication pending verification; do not present the release as available until the GitHub release exists, lists the correct assets, and actual download hashes match. No force overwrite. Legacy ZIP SHA256 74d6ac00fcb00c565e77b95511726f5ea96b793d913c0e298e4e348920f41919.
-- Exact historical render archive: rendered_witnesses.zip (27039585 bytes, SHA256 fd267307c36e3887de31a1856cee0e213d3467ff6a29ffdc585372c10859cced). All 39 member hashes and sizes in historical_render_manifest.json, locally verified. Actual binary upload still pending; regeneration does not establish identical historical bytes.
-- Five XJ06 source file pages carry Commons PD-scan/PD-old; XJ05 fixed source and rights register corroborate NCL06248-0003 with identical SHA256. Credit institutions, preserve watermarks; do not generalize rights to different scans.
-- 2026-12-07 local Git DNS error; GitHub connector does not offer direct release binary upload. Use network-capable GitHub-authenticated runner or isolated archival workflow. No unrelated local metadata is to be published.
+# XJ-06 GitHub-only asset recovery (2026-12-08)
+Both releases are published, actual draft download byte comparison and member checks succeeded, and current GitHub API digest matches.
 
-## Actual archival runner
-The isolated branch `research/xj06-github-asset-archive` at 72b62d3506a961c7b129206bcc52f74331c970f7 contains the archival workflow. Actual run: https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811287701. Last observed queued. It verifies source hashes before drafting a release, downloads draft assets and compares bytes before making the release public. Do not claim publication without inspecting the run and the release. Exact historical image package not included in the runner.
+- Original PDF ZIP: https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj06-witnesses-v1/xj06-original-pdfs-v1.zip
+  Bytes 257599844; SHA256 d09cb6a4328bc62d64eb9fe819efef105d0567a7e1ab20f241e0f5361e84be83; six original PDFs, 1499 pages. Clean wrapper excludes non-research macOS metadata; the original PDF bytes are unchanged. Release also contains PROVENANCE.json and SHA256SUMS.
+- Exact historical render ZIP: https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj06-rendered-witnesses-v1/rendered_witnesses.zip
+  Bytes 27039585; SHA256 fd267307c36e3887de31a1856cee0e213d3467ff6a29ffdc585372c10859cced; 39 historical image members, original ZIP byte-identical. Release contains historical_render_manifest.json and SHA256SUMS.
+- Original archive verified by https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811287701; render archive verified by https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47817100118.
+- Render fallback: fixed commit 3975886f1435b527ec4f45c266595e4547a892ba, research/expansion/xj06-ophthalmology-diagnostics/archive/rendered-witnesses-v1/; 26 binary chunks and restore_rendered_witnesses.py. Restore command: python restore_rendered_witnesses.py --out rendered_witnesses.zip. Original fallback: restore_assets.py --out ./xj06-assets uses public source records and exact member hashes. Neither needs private assets.
+- Rights: source-specific Commons PD-scan/PD-old, preserve institution credit and watermarks, no blanket assumption for other witnesses. See public_witness_sources.json.
+- Recipient checks both downloads against the listed SHA256 and the member manifests. No private account, prior execution environment or manual asset transfer is required for these known assets.
