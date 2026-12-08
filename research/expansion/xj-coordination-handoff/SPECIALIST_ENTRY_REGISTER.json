@@ -44,27 +44,16 @@
     },
     {
       "branch": "research/xj04-furen-liangfang",
-      "sha": "76af7276f58b1f9b7c323a7f3088feab23e6b483",
+      "sha": "770d0a60c495a90b48cb4d9d2d2ed5d4c3cfa08b",
       "path": "research/expansion/xj04-furen-liangfang/HANDOFF.md",
-      "blob_sha": "2c3f97d387fac01213298c14ec554776801cf79d",
-      "status": "github_v2_1_partial_4_of_5",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/76af7276f58b1f9b7c323a7f3088feab23e6b483/research/expansion/xj04-furen-liangfang/HANDOFF.md",
-      "asset_manifest_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/76af7276f58b1f9b7c323a7f3088feab23e6b483/research/expansion/xj04-furen-liangfang/handoff/GITHUB_ASSET_RECEIPT_20261208.json",
-      "acceptance_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/76af7276f58b1f9b7c323a7f3088feab23e6b483/research/expansion/xj04-furen-liangfang/handoff/TRANSFER_ACCEPTANCE_20261208.json",
-      "asset_status": {
-        "package_count": 5,
-        "github_verified_packages": 4,
-        "github_verified_bytes": 189168199,
-        "missing_github_bytes": 47860790,
-        "missing": "xj04-visual-evidence-20261207.zip",
-        "private_repo_proposed": "rilakkuromi/xue-ji-corpus-assets",
-        "private_repo_exists": false,
-        "draft_independent_readonly_failed": true,
-        "authorized_retry_run": 47975409836,
-        "space_dependency": "not_accepted_backup_only",
-        "original_device_inventory": "current_visible_31_matched_original_device_unverified"
-      },
-      "observed_date": "2026-12-08"
+      "blob_sha": "9feef970e9d284bffd2430eafdf18523865e4dc8",
+      "status": "v21_partial_github_recovery_verified_not_final",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/770d0a60c495a90b48cb4d9d2d2ed5d4c3cfa08b/research/expansion/xj04-furen-liangfang/HANDOFF.md",
+      "asset_manifest_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/770d0a60c495a90b48cb4d9d2d2ed5d4c3cfa08b/research/expansion/xj04-furen-liangfang/handoff/GITHUB_ASSET_RECEIPT_20261208.json",
+      "acceptance_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/770d0a60c495a90b48cb4d9d2d2ed5d4c3cfa08b/research/expansion/xj04-furen-liangfang/handoff/TRANSFER_ACCEPTANCE_20261208.json",
+      "asset_status": "4/5 GitHub exact packages verified via authorized new runner 47975409836; fifth ZIP reconstructed 47,860,790 bytes CRC and 108/108 hashes PASS, not uploaded; private repo lookup 404; actual recipient and original device unverified; NOT_FINAL",
+      "observed_date": "2026-12-08",
+      "partial_recovery_run": 47975409836
     },
     {
       "branch": "research/xj04-furen-liangfang-validation",
