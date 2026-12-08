@@ -93,5 +93,13 @@
     }
   ],
   "no_new_research": true,
-  "no_main_changes": true
+  "no_main_changes": true,
+  "clean_published_restore_test": {
+    "branch": "research/xj06-v21-independent-restore",
+    "commit": "631ce1963a84a4cb51b6487bdfaf70e4c2547069",
+    "run_id": 47975108064,
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975108064",
+    "status": "queued_at_observation",
+    "scope": "anonymous public downloads, both ZIP hashes/size/CRC, six PDF exact member SHA256 and page count, 39 image member SHA256; read-only; no publication or main changes"
+  }
 }
