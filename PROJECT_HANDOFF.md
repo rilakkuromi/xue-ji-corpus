@@ -100,3 +100,9 @@ XJ-01、KE-03 原失败分别是 48708439544、47970759887 的 publication metad
 - 白话完整CI [48808240900](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48808240900) success，164项研究测试及3项简体测试通过；946个文本公开元数据检查零命中。只修改交接文档，不改原文、译文及检查器。
 - [基线干跑48814666589](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48814666589) 针对CORE与18个专项及根交接分支分别进行merge-tree检查（非累积合并）；RETRIEVAL有21个公共路径冲突，其余检查无冲突。历史检索保持固定版本；仅考虑专属目录的路径级迁移。草稿 [PR #2](https://github.com/rilakkuromi/xue-ji-corpus/pull/2) 提议CORE作为共享基线，PR #1仍为交接索引。正式主分支升级及逐项集成需审核批准，不得自动合并。
 - 接收者使用自己的授权身份，还须下载两份已验收共享PDF并校验 PROJECT_ASSETS.json 中的 SHA-256；实际账号授权和签收不能由发送方代替。
+
+补验最终追加：
+
+- [专家历史交接原件](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/1341e679d968855986c11942f67eadc5bd90b255/EXPERT/legacy/lizhai_expert_review_10_handoff.md) 7,231字节，原始SHA-256及Git blob均匹配，固定提交回读通过。[来源恢复凭证](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json) 同时登记六份辅助原件当前无授权原字节读取路径，不推断已删除；历史原件不等于真实专家回传。两份正式HTML仍按固定输入精确重建，不重复上传。
+- [检索专属目录集成干跑](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48815666554) success：在一次性CORE检出区仅暂存 research/retrieval_smoke_v1/ 的6件文件，未改任何共享路径；原始ZIP校验、历史输出cmp、实际CORE仓库历史检索输出摘要 2d50b731f983a54f4ac2bfd904f2d281cfce254b6ed5c300e31649b01f9bcfac 均通过。另实际核验历史专家pilot JSONL精确SHA-256。21个公共路径冲突已有可复现的路径级解决方案，但未实际合并，原始专项历史保留。
+- 源端余项以 PROJECT_ASSETS.json 的 historical_asset_followup 逐项验收：28个已知目标中10项已证实远端精确字节或可精确复建，18项尚未确认。受控库1,169个唯一对象/1,293条登记的完整逐对象恢复仍未验收，不把28目标的检查结果外推至整库。XJ-04 原设备限定清查及真实专家回传如有亦待源端核实。无已确认收到的专家意见文件，不虚构回传缺失。接收者只负责自己的账号验收，不承担源端归档。
