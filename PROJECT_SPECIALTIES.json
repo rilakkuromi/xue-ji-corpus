@@ -16,9 +16,9 @@
       "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3/research/handoffs/core-160/HANDOFF.md",
       "validation": "python3 research/run_research_checks.py; python3 research/scan_images/check_archive.py",
       "assets": "assets.json; core Git files; see expert and retrieval entries",
-      "archive_and_restore_evidence": "Public source and data pinned; CI 47771187319 success; controlled vault and historical materials not fully confirmed",
+      "archive_and_restore_evidence": "Fixed corpus and CI passed; 5/10 historical raw-source bytes verified (3 reused KE-02, 2 formal private recovery); vault manifest/objects, 4 old packages/bundle and remaining sources not confirmed",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "Expert audit, 51 reading issues; controlled vault recovery and shared baseline review",
+      "remaining": "Controlled vault source-side recovery and remaining original source bytes; true reviewer returns; baseline draft PR #2 review",
       "accepted_fixed_snapshot": {
         "restore_sha": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
         "run": 48784095605
@@ -48,25 +48,25 @@
     {
       "id": "XJ-01",
       "development_branch": "research/xj01-bibliography",
-      "observed_sha": "41b3860b93e56c3b09c9619fad9ccb334447abcf",
+      "observed_sha": "96b6851debd156dab6cb266c7281b78a0c067574",
       "handoff": "research/expansion/xj01-bibliography/HANDOFF.md",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/41b3860b93e56c3b09c9619fad9ccb334447abcf/research/expansion/xj01-bibliography/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/96b6851debd156dab6cb266c7281b78a0c067574/research/expansion/xj01-bibliography/HANDOFF.md",
       "validation": "python3 research/expansion/xj01-bibliography/handoff/verify_transfer.py (see script arguments)",
       "assets": "handoff/GITHUB_ASSET_RELEASE_RECEIPT.json; formal A–E public and F private releases; D/E historical split not required; use formal Release, verified canonical",
-      "archive_and_restore_evidence": "Six packages plus process restore 48708294729; D/E exact formal release hash and nested scan 48785618309; unchanged publication checker PASS 48785244279; latest full CI 48783241768 success",
+      "archive_and_restore_evidence": "Prior exact archive restores retained; source fetch workflow 48809080635 and full CI 48809080534 success after Poppler prerequisite fix",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "Separate research asset-fetch verification 48783241986 failed pdfinfo availability, not required for verified archived package recovery; original-device blind spots; bibliography research deferred.",
+      "remaining": "Recipient access and future research; no known CI blocker",
       "accepted_fixed_snapshot": {
         "restore_sha": "053ac8e60277ffbdcb6142d62139b74d3226cef0",
         "run": 48708294729,
         "scope": "six packages and process; later metadata-only edits"
       },
       "latest_checked_ci": {
-        "run": 48783241768,
-        "sha": "41b3860b93e56c3b09c9619fad9ccb334447abcf",
+        "run": 48809080534,
+        "sha": "96b6851debd156dab6cb266c7281b78a0c067574",
         "status": "completed",
         "conclusion": "success",
-        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48783241768"
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48809080534"
       },
       "publication_check": {
         "run": 48785244279,
@@ -74,7 +74,14 @@
         "conclusion": "success",
         "unchanged_checker": true
       },
-      "ci_verified_sha": "41b3860b93e56c3b09c9619fad9ccb334447abcf"
+      "ci_verified_sha": "96b6851debd156dab6cb266c7281b78a0c067574",
+      "source_fetch_verification": {
+        "run": 48809080635,
+        "sha": "96b6851debd156dab6cb266c7281b78a0c067574",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48809080635"
+      }
     },
     {
       "id": "XJ-02",
@@ -412,10 +419,14 @@
       "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/a52b94bbc1aa9678e1a96e735a6efb3423faa017/research/expert-review/HANDOFF.md",
       "validation": "python3 reproduce.py; python3 reproduce.py --browser (specialist working directory; fixed sources in HANDOFF)",
       "assets": "Fixed Git assets; audit exact offline package/return coverage separately",
-      "archive_and_restore_evidence": "Entry readable; do not infer all external reviewer returns recovered",
+      "archive_and_restore_evidence": "Both formal offline HTMLs rebuilt exactly from GitHub inputs in run 48808702756; SHA-256 matched; historical prototype exact-byte audit and true reviewer feedback remain separate",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "Expert return reconciliation",
-      "accepted_fixed_snapshot": null,
+      "remaining": "True reviewer feedback and historical ancillary originals not all verified; remaining 4 cases are future research",
+      "accepted_fixed_snapshot": {
+        "restore_sha": "a52b94bbc1aa9678e1a96e735a6efb3423faa017",
+        "run": 48808702756,
+        "job": 150065984862
+      },
       "latest_checked_ci": {
         "run": 47733400481,
         "sha": "a52b94bbc1aa9678e1a96e735a6efb3423faa017",
@@ -428,25 +439,23 @@
     {
       "id": "VERNACULAR",
       "development_branch": "research/vernacular-pilot-24",
-      "observed_sha": "17eac35c462f816a1b9a5f0c51cdb26477428a16",
+      "observed_sha": "fbc559edb7e7879c520d9f160af63823fe0655d9",
       "handoff": "research/vernacular_reading/HANDOFF.md",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/17eac35c462f816a1b9a5f0c51cdb26477428a16/research/vernacular_reading/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/fbc559edb7e7879c520d9f160af63823fe0655d9/research/vernacular_reading/HANDOFF.md",
       "validation": "See specialist HANDOFF and CORE tests",
       "assets": "Fixed Git data and original archive index",
-      "archive_and_restore_evidence": "Entry path checked; no new full recovery assertion",
+      "archive_and_restore_evidence": "19 fixed text assets, 160 unique roster cases and unchanged publication checker PASS 48808702756; full CI 48808240900 success",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "Latest checked CI 47773748714 failed; review separate specialty and shared baseline before promoting; not included in clean CORE/RETRIEVAL pass.",
+      "remaining": "Original evidence rights; expert feedback and shared baseline review",
       "accepted_fixed_snapshot": null,
       "latest_checked_ci": {
-        "run": 47773748714,
-        "sha": "17eac35c462f816a1b9a5f0c51cdb26477428a16",
+        "run": 48808240900,
+        "sha": "fbc559edb7e7879c520d9f160af63823fe0655d9",
         "status": "completed",
-        "conclusion": "failure",
-        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47773748714",
-        "failed_steps": [
-          "Publication metadata boundary"
-        ]
-      }
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48808240900"
+      },
+      "ci_verified_sha": "fbc559edb7e7879c520d9f160af63823fe0655d9"
     }
   ],
   "validation_and_historical_branches": [
@@ -580,5 +589,12 @@
     "XJ-09",
     "XJ-10"
   ],
-  "notes": "Observed head is not automatically an accepted commit. Historical receipts and current CI must be distinguished. No receiver identity tested.\nAccepted fixed snapshots describe specific evidence scope, not actual recipient permission. Null means no new independent restoration pin asserted; CI verified SHA is distinct."
+  "notes": "Observed head is not automatically an accepted commit. Historical receipts and current CI must be distinguished. No receiver identity tested.\nAccepted fixed snapshots describe specific evidence scope, not actual recipient permission. Null means no new independent restoration pin asserted; CI verified SHA is distinct.",
+  "baseline_review": {
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/78238566c13d5d5c78e084f200706a6ee5a01b93/PROJECT_BASELINE_REVIEW.json",
+    "run": 48814666589,
+    "candidate_pr": 2,
+    "main_promoted": false,
+    "scope": "Independent pairwise merge-tree checks; RETRIEVAL has 21 shared path conflicts, no whole branch merges"
+  }
 }
