@@ -1,0 +1,44 @@
+name: XJ01 exact E archive from committed chunks
+on:
+  push:
+    branches: ['research/xj01-github-asset-archive']
+    paths: ['.github/workflows/xj01-exact-e-archive.yml']
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: '08a36c532a92dd2b3f2293d15447a40801d278b1'
+          path: bridge
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reconstruct E from all 81 pinned Git blobs
+        run: python research/expansion/xj01-bibliography/handoff/rebuild_exact_e.py bridge/research/expansion/xj01-bibliography/handoff/binary-transport /tmp/xj01-e
+      - name: Draft release, readback, verify and publish
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GH_REPO" = 'rilakkuromi/xue-ji-corpus'
+          tag=xj01-exact-transfer-e-20261211-v1
+          if gh release view "$tag" >/dev/null 2>&1; then echo 'Existing release; refusing overwrite'; exit 1; fi
+          cd /tmp/xj01-e
+          sha256sum -c SHA256SUMS
+          gh release create "$tag" XJ01-transfer-E-XJ02-handoffs.zip SHA256SUMS --target "$GITHUB_SHA" --title 'XJ-01 exact historical E archive' --notes 'Previously acquired XJ02 sources and historical evidence. See fixed source credits, source-specific reuse conditions and provenance in research/xj01-github-binary-bridge at 08a36c532a92dd2b3f2293d15447a40801d278b1, research/expansion/xj01-bibliography/handoff/binary-transport/PROVENANCE.md. Exact wrapper hash verified; no new research or commercial-use endorsement.' --draft
+          gh release download "$tag" --dir /tmp/xj01-e-readback --pattern '*'
+          cmp XJ01-transfer-E-XJ02-handoffs.zip /tmp/xj01-e-readback/XJ01-transfer-E-XJ02-handoffs.zip
+          cd /tmp/xj01-e-readback
+          sha256sum -c SHA256SUMS
+          gh release edit "$tag" --draft=false
+          gh release view "$tag" --json url,isDraft,assets
