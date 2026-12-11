@@ -1,3 +1,9 @@
+# 2026-12-11 归档收尾
+
+NAJ 后册四帧已完成独立远端下载、ZIP完整性、逐图大小和SHA-256核验，2026-12-08 11:11 UTC+8；[run 47975390498](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975390498)。旧图哈希不可得，不能断言与早期图像逐字节一致。已知资产归档门已关闭；原设备未知遗留须由归档方统一实查，接收账号访问由总控验收。以下为历史记录。
+
+---
+
 # 后册历史证据恢复补充
 
 日本国立公文书馆302-0001后册（578183）第133–136帧已从同一官方画布恢复，4张3000×1935 JPEG均解码成功并发布 [Release](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-naj-backmatter-20261208-v1)；远端重新下载ZIP与逐图哈希复验仍未返回。[实际作业](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975390498)。旧图无可比历史SHA256，因此不能宣称历史图像逐字节一致。来源与权限逐项见Release manifest。
