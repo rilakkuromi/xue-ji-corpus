@@ -202,18 +202,27 @@
       "zip_sha256": "63d253f1b7ebd20ab88067d862b6a0d8c603e1bbf3952ab806908f82c871475c",
       "official_manifest_sha256": "6ddf78dc94707d1857c33804ebfdb5aa421d401ba208b369488fccb5e98c4e15",
       "independent_local_check": "ZIP CRC, 35 JPEG decode, all size and SHA256 matched; all 35 reviewed via montage",
-      "visual_result": "target heading not identified in NAJ early impression; frame 22 left is 臞仙活人心序, frame 23 right 新刊臞仙活人心法上卷, not 明医杂著; bounded negative only",
+      "visual_result": "Target title not identified in 35 frames; frame 21 left 類證增注傷寒百問歌卷之一, frame 22 left 臞仙活人心序, frame 23 right 新刊京本活人心法上卷; bounded negative only.",
       "manifest_rights": "https://www.digital.archives.go.jp/secondary-use",
-      "permanent_archive": "separate job pending"
+      "permanent_archive": {
+        "status": "success",
+        "commit": "cb61ca9270ce2d500b2966ab30e2db6a8da5d9d5",
+        "path": "parallel/naj-4245717-lzp/candidates.zip",
+        "manifest": "parallel/naj-4245717-lzp/manifest.json",
+        "visual_record": "parallel/naj-4245717-lzp/README.md",
+        "run_id": 48703038302,
+        "job_id": 149707136785,
+        "sha256": "63d253f1b7ebd20ab88067d862b6a0d8c603e1bbf3952ab806908f82c871475c"
+      }
     },
     "song_target": "not obtained",
     "qiao_target": "not obtained",
     "new_verified_target_images": 0,
     "main_research_handoff": "not triggered",
     "blockers": [
-      "Chat container DNS failure and missing DjVuLibre, resolved for fresh validator via Actions only",
-      "Institution target images not openly retrieved; requests not submitted",
-      "LZP candidate acquisition and visual identification pending"
+      "Local container DNS failure bypassed for NAJ via Actions",
+      "Institution target images not retrieved; requests not submitted",
+      "NDL alternate image acquisition and visual identification not yet confirmed"
     ],
     "ndl_alternate": {
       "id": "2569670",
