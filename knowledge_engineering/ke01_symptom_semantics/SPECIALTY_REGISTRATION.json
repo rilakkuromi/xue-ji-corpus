@@ -4,10 +4,10 @@
   "name": "古今症状语义映射",
   "repository": "rilakkuromi/xue-ji-corpus",
   "branch": "research/ke01-handoff-v2",
-  "payload_commit": "1509f24e0502060e4d1bd2c279f30744331f5dc8",
+  "payload_commit": "791f7bcdbca6df5e2ab5f0be406d0014491633a9",
   "entry": {
     "path": "knowledge_engineering/ke01_symptom_semantics/HANDOFF.md",
-    "ref": "1509f24e0502060e4d1bd2c279f30744331f5dc8"
+    "ref": "791f7bcdbca6df5e2ab5f0be406d0014491633a9"
   },
   "asset_manifests": [
     "knowledge_engineering/ke01_symptom_semantics/asset_manifest_v2.json",
@@ -33,7 +33,7 @@
     ],
     "observed_date": "2026-12-07"
   },
-  "status": "strict_V21_not_fully_accepted; known_146_payload_restore_passed; shared_assets_and_recipient_access_pending; publication_metadata_remediated_full_CI_pending",
+  "status": "known_146_payload_restore_passed; full_corpus_CI_passed_at_fixed_tested_ref; strict_V21_project_acceptance_pending_shared_storage_entry_recipient_access",
   "handoff_standard": "repository_only; no original account, chat, workstation or external search for previously acquired assets; unfinished research not a handoff blocker",
   "known_dependency_counts": {
     "direct_assets": 36,
@@ -88,7 +88,7 @@
       "durable_copy_unconfirmed": 3
     },
     "project_entry_and_recipient_access": "pending",
-    "global_ci": "47811062114 publication metadata boundary failure",
+    "global_ci": "47978130049 completed/success; tested 1b1aafbc5e60fe767e1016bbb715c193be3913b3",
     "research_frozen": true,
     "followup": {
       "path": "knowledge_engineering/ke01_symptom_semantics/V21_FOLLOWUP_20261208.json",
@@ -96,8 +96,21 @@
       "xj04_originals": "4/4 recovered and hashed by authorized write-token runner; draft recipient access unverified",
       "xj02": "owner-scoped Library original confirmed; independent durable archive pending",
       "other_pdfs": "two originals still unconfirmed",
-      "publication_boundary": "corrected three KE01 handoff docs; equivalent regex scan passed; whole CI pending",
-      "global_ci_run": 47977893055
+      "publication_boundary": "full CI success; zero restricted metadata findings in 1008 tracked text files",
+      "global_ci_run": 47978130049
+    },
+    "closeout": {
+      "path": "knowledge_engineering/ke01_symptom_semantics/V21_CLOSEOUT_20261211.json",
+      "ref": "968ed0fbdb60c3ca31a94ee0265976ca1aad11d5",
+      "observed_date": "2026-12-11",
+      "full_corpus_ci": {
+        "run_id": 47978130049,
+        "job_id": 147180540382,
+        "tested_ref": "1b1aafbc5e60fe767e1016bbb715c193be3913b3",
+        "conclusion": "success",
+        "restricted_metadata_findings": 0
+      },
+      "status": "specialist engineering gate closed at tested ref; project shared asset storage and recipient/entry gates pending"
     }
   }
 }
