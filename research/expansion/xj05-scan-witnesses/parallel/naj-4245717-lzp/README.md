@@ -1,3 +1,11 @@
+# NAJ 4245717 title plate confirmed — correction, 2026-12-11
+
+**Superseding correction:** targeted review using the neighboring book titles and full-resolution image establishes the requested plate at **frame 13, left half, columns 1–4 from right**. The preliminary montage negative below was a false negative, not evidence that this impression omits the plate. Both NAJ frame 13 and NDL item 2569670 frame 34 show the same tracing design. See [evidence ledger](../../lzp_title_plate_evidence_20261211.json). Original JPEG and full 35-frame archive are fixed at fb579f2645bb3390d18caaa1f916d306984749f8; remote readback of target Git blob matches local file. No underlying original Ming leaves or annotation proof.
+
+---
+
+Historical preliminary record (superseded):
+
 # NAJ 4245717 bounded negative search, 2026-12-11
 
 National Archives of Japan, Cabinet Library 別045-0001, 留真譜卷八. Source: https://www.digital.archives.go.jp/item/4245717 ; https://www.digital.archives.go.jp/api/iiif/4245717/manifest.json. Reuse statement: https://www.digital.archives.go.jp/secondary-use?lang=en (manifest itself links to the Japanese reuse conditions). Credit the institution, collection, item and frame; retain watermark. Evidence is of the tracing catalogue, not the underlying Ming edition.
