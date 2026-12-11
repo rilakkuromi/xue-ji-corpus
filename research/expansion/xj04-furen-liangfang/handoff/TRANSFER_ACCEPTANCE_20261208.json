@@ -63,5 +63,29 @@
     "authorized_retry_job": 147171458638
   },
   "global_acceptance": "NOT_FINAL: 4/5 GitHub assets; exact missing ZIP recovered locally but not uploaded; draft actual recipient access and original device audit remain; no final Space/Library dependency accepted.",
-  "no_main_change": true
+  "no_main_change": true,
+  "continuation_20261211": {
+    "authorized_by_sender": true,
+    "github_plugin_permission": "Allow all actions",
+    "private_repo_lookup": "404; not listed among accessible owner repositories",
+    "create_repository_action_available": false,
+    "release_binary_upload_action_available": false,
+    "local_git": "DNS resolution failed for github.com",
+    "source_zip": {
+      "bytes": 47860790,
+      "sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08",
+      "verified_groups": 5,
+      "verified_members": 108,
+      "crc": "PASS"
+    },
+    "previous_ci": {
+      "run": 47977637531,
+      "commit": "770d0a60c495a90b48cb4d9d2d2ed5d4c3cfa08b",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "remote_packages": 4,
+    "required_packages": 5,
+    "acceptance": "NOT_FINAL"
+  }
 }
