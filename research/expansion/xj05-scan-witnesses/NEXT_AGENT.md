@@ -1,3 +1,9 @@
+## 2026-12-11 新增取证（优先读取）
+
+[主研究交接](handoff_to_xj05_20261211.md) 已固化（3fd7f7feb777413499d002bca26b842aa56e6545）。NAJ 4245717 第13帧及 NDL 2569670 第34帧左页均已识别《留真谱》卷端摹刻；两套图录78帧、原始清单、目标图与哈希固定于 fb579f2645bb3390d18caaa1f916d306984749f8。原检查器本轮新运行成功（48702508705），归档及目标图回读通过（48703769236及连接器实际回读）。[逐栏及权利记录](lzp_title_plate_evidence_20261211.json)；[最新任务](task_status.json)；[资产](asset_inventory.json)。前期缩略图漏判已纠正。此证据不能替代第二部宋阳山本或故宫乔山堂原刻，二者目标原叶仍未取得；机构索图未发送。只在本分支提交，主研究接收回执未确认。
+
+---
+
 # V2.1 接收说明
 完整三份PDF从 [GitHub Release](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1) 取得；独立复验及完整恢复 [run 47975100052](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975100052) 已通过。原账号私人存储、旧设备不是运行前置条件。未穷尽的历史环境归档属于移交方职责，不是接收方的补归档任务。以下为研究接续说明，未完成研究不影响已知资产恢复。
 
