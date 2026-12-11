@@ -67,7 +67,7 @@
       "id": "T11",
       "title": "旧运行环境、未push/未commit及仅历史交流资产",
       "status": "无法核实",
-      "next": "原设备和失效环境无法穷尽清查；旧记录范围已核对。NAJ末四帧历史原图哈希缺失，同画布恢复作业47975390498。移交方职责。"
+      "next": "原设备和失效环境未穷尽清查，归档方/项目总控统一实查；NAJ末四帧同馆藏恢复及独立ZIP/哈希已通过，历史旧图哈希缺失。"
     },
     {
       "id": "T12",
@@ -124,7 +124,7 @@
     "scope": "XJ-05 mainline and SCAN",
     "repository": "rilakkuromi/xue-ji-corpus",
     "mainline_research_ref": "76f119b77c8ab2e0d018c0b095c2025e9c0d948c",
-    "scan_handoff_ref": "a07ee62ca2646705d006c573107bea58fcd42934",
+    "scan_handoff_ref": "e061995c747f23e7fae285e04ca03a69a5cc6c19",
     "scan_handoff_path": "research/expansion/xj05-scan-witnesses/HANDOFF.md",
     "original_release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1",
     "pdf_archive_run": 47809604663,
@@ -163,7 +163,7 @@
       "archive_job": 147171397546,
       "archive_status": "success",
       "readback_job": 147172099746,
-      "readback_status": "queued at record time",
+      "readback_status": "success",
       "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-naj-backmatter-20261208-v1",
       "scope": "Official item 578183 canvases 133–136, four 3000×1935 JPEGs; previously viewed positions restored, historical byte identity not established; all four decoded",
       "rights": "https://www.digital.archives.go.jp/secondary-use?lang=en",
@@ -178,7 +178,37 @@
         "8107cfbf23474d831837d41ef02a0f5f18c3a28e374d1c2316a0988822919951",
         "5490a76c967f888d1a395908405be7726d777fcfdcf70fb357c86df6267e4c5c",
         "cdb0303ebee10111c1c5db8659efaac4419e06fdf1a30db603b33e25472bfcdc"
-      ]
+      ],
+      "readback_receipt": {
+        "run": 47975390498,
+        "job": 147172099746,
+        "status": "success",
+        "finished_utc": "2026-12-08T03:11:46Z",
+        "zip_integrity": "passed",
+        "files": [
+          {
+            "name": "NAJ-578183-p133.jpg",
+            "bytes": 903645,
+            "sha256": "05e4d1280f85429c585ab294174af99e880d02ffd6fea44568b4c9cefc5beb45"
+          },
+          {
+            "name": "NAJ-578183-p134.jpg",
+            "bytes": 916773,
+            "sha256": "8107cfbf23474d831837d41ef02a0f5f18c3a28e374d1c2316a0988822919951"
+          },
+          {
+            "name": "NAJ-578183-p135.jpg",
+            "bytes": 841456,
+            "sha256": "5490a76c967f888d1a395908405be7726d777fcfdcf70fb357c86df6267e4c5c"
+          },
+          {
+            "name": "NAJ-578183-p136.jpg",
+            "bytes": 725224,
+            "sha256": "cdb0303ebee10111c1c5db8659efaac4419e06fdf1a30db603b33e25472bfcdc"
+          }
+        ],
+        "scope": "Release redownload, ZIP CRC, matching archived manifest, four byte sizes and SHA-256; historical original image hash unavailable"
+      }
     },
     "original_account_private_storage_required": false,
     "temporary_actions_artifacts_used_as_final_storage": false,
@@ -193,8 +223,8 @@
       },
       {
         "id": "historical_naj",
-        "status": "unverified_historical_bytes",
-        "detail": "同馆藏末四帧已重新获取、解码并上传；远端重新下载ZIP与逐图哈希复验仍未返回。旧图无历史哈希，原历史字节身份未证实。"
+        "status": "official_canvas_recovered_historical_bytes_unverified",
+        "detail": "Four previously viewed official canvases independently restored and hash-verified against new archive. Historical pre-archive bytes lack a hash; identity with earlier file not established."
       },
       {
         "id": "recipient_access",
@@ -204,6 +234,15 @@
       }
     ],
     "cache_policy": "Transient previews and deterministic renders may be regenerated; historical original rendered bytes are not asserted identical. Do not discard any recoverable independent research evidence. Unrecovered prior device assets not claimed absent.",
-    "research_backlog": "Not an acceptance gate; no new case research performed."
+    "research_backlog": "Not an acceptance gate; no new case research performed.",
+    "specialist_closeout": {
+      "date": "2026-12-11",
+      "status": "known_asset_delivery_and_independent_recovery_complete; strict_project_acceptance_pending",
+      "remaining_project_gates": [
+        "original workstation inaccessible historical inventory",
+        "recipient account authorization test"
+      ],
+      "note": "No known recoverable unarchived asset identified within the inspected scope; unknown historical environments not certified empty. No further scholarly work required for closeout."
+    }
   }
 }
