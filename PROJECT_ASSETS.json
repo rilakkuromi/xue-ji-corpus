@@ -1,0 +1,1940 @@
+{
+  "date": "2026-12-11",
+  "scope": "Both repositories release API metadata, not newly downloaded payloads; formal Release takes precedence over draft; nested content audit pending; do not delete historical copies.",
+  "release_counts": [
+    {
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "count": 22
+    },
+    {
+      "repository": "rilakkuromi/xue-ji-corpus-assets",
+      "count": 4
+    }
+  ],
+  "groups": [
+    {
+      "sha256": "1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+      "canonical": null,
+      "aliases": [
+        {
+          "repository": "rilakkuromi/xue-ji-corpus",
+          "tag": "xj04-transfer-20261208-v1",
+          "draft": true,
+          "name": "CADAL06040570.djvu",
+          "size": 2821023,
+          "sha256": "1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+          "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/CADAL06040570.djvu",
+          "asset_id": 848419193
+        }
+      ]
+    },
+    {
+      "sha256": "15f7558f1e54adcf2f8df4484c6d93458d393036b26c4ea3e4672049d0fdf38f",
+      "canonical": null,
+      "aliases": [
+        {
+          "repository": "rilakkuromi/xue-ji-corpus",
+          "tag": "xj04-transfer-20261208-v1",
+          "draft": true,
+          "name": "CADAL06040571.djvu",
+          "size": 3940469,
+          "sha256": "15f7558f1e54adcf2f8df4484c6d93458d393036b26c4ea3e4672049d0fdf38f",
+          "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/CADAL06040571.djvu",
+          "asset_id": 848419323
+        }
+      ]
+    },
+    {
+      "sha256": "f60a6423424d66466c9feeb0523c6cef089790779db5d5fc2945547343142185",
+      "canonical": null,
+      "aliases": [
+        {
+          "repository": "rilakkuromi/xue-ji-corpus",
+          "tag": "xj04-transfer-20261208-v1",
+          "draft": true,
+          "name": "CADAL06040572.djvu",
+          "size": 3992031,
+          "sha256": "f60a6423424d66466c9feeb0523c6cef089790779db5d5fc2945547343142185",
+          "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/CADAL06040572.djvu",
+          "asset_id": 848419425
+        }
+      ]
+    },
+    {
+      "sha256": "d681775c0314b523a46cd0737262d2d3d78da18abd820b2d7601afd14fc1972d",
+      "canonical": null,
+      "aliases": [
+        {
+          "repository": "rilakkuromi/xue-ji-corpus",
+          "tag": "xj04-transfer-20261208-v1",
+          "draft": true,
+          "name": "CADAL06040573.djvu",
+          "size": 5408454,
+          "sha256": "d681775c0314b523a46cd0737262d2d3d78da18abd820b2d7601afd14fc1972d",
+          "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/CADAL06040573.djvu",
+          "asset_id": 848419487
+        }
+      ]
+    },
+    {
+      "sha256": "532498a4bce5279c75e3df86e705471220bc8ce6af6bdbd83dab3290ff4dc8d3",
+      "canonical": null,
+      "aliases": [
+        {
+          "repository": "rilakkuromi/xue-ji-corpus",
+          "tag": "xj04-transfer-20261208-v1",
+          "draft": true,
+          "name": "SHA256SUMS",
+          "size": 628,
+          "sha256": "532498a4bce5279c75e3df86e705471220bc8ce6af6bdbd83dab3290ff4dc8d3",
+          "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/SHA256SUMS",
+          "asset_id": 848419980
+        }
+      ]
+    },
+    {
+      "sha256": "95859a5fc93f3a847f8948915075e07679cabae883809a0cfd9a7a58b65088b0",
+      "canonical": null,
+      "aliases": [
+        {
+          "repository": "rilakkuromi/xue-ji-corpus",
+          "tag": "xj04-transfer-20261208-v1",
+          "draft": true,
+          "name": "TRANSFER_PROVENANCE.json",
+          "size": 3115,
+          "sha256": "95859a5fc93f3a847f8948915075e07679cabae883809a0cfd9a7a58b65088b0",
+          "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/TRANSFER_PROVENANCE.json",
+          "asset_id": 848419902
+        }
+      ]
+    },
+    {
+      "sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj04-exact-support-20261211-v1",
+        "draft": false,
+        "name": "xj04-cadal-originals.zip",
+        "size": 16162447,
+        "sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj04-exact-support-20261211-v1/xj04-cadal-originals.zip",
+        "asset_id": 865281943
+      },
+      "aliases": [
+        {
+          "repository": "rilakkuromi/xue-ji-corpus",
+          "tag": "xj04-transfer-20261208-v1",
+          "draft": true,
+          "name": "xj04-cadal-originals.zip",
+          "size": 16162447,
+          "sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60",
+          "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/xj04-cadal-originals.zip",
+          "asset_id": 848419560
+        }
+      ]
+    },
+    {
+      "sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj04-exact-support-20261211-v1",
+        "draft": false,
+        "name": "xj04-debian-trixie-decoder.zip",
+        "size": 966447,
+        "sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj04-exact-support-20261211-v1/xj04-debian-trixie-decoder.zip",
+        "asset_id": 865282152
+      },
+      "aliases": [
+        {
+          "repository": "rilakkuromi/xue-ji-corpus",
+          "tag": "xj04-transfer-20261208-v1",
+          "draft": true,
+          "name": "xj04-debian-trixie-decoder.zip",
+          "size": 966447,
+          "sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409",
+          "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/xj04-debian-trixie-decoder.zip",
+          "asset_id": 848419711
+        }
+      ]
+    },
+    {
+      "sha256": "366b4018d7c95bb22a99a574561b4c09d5d3cd7a6c1fccb3f2c7aad10d1c646d",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj04-exact-support-20261211-v1",
+        "draft": false,
+        "name": "xj04-handoff-remote-inventory.zip",
+        "size": 6255,
+        "sha256": "366b4018d7c95bb22a99a574561b4c09d5d3cd7a6c1fccb3f2c7aad10d1c646d",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj04-exact-support-20261211-v1/xj04-handoff-remote-inventory.zip",
+        "asset_id": 865282282
+      },
+      "aliases": [
+        {
+          "repository": "rilakkuromi/xue-ji-corpus",
+          "tag": "xj04-transfer-20261208-v1",
+          "draft": true,
+          "name": "xj04-handoff-remote-inventory.zip",
+          "size": 6255,
+          "sha256": "366b4018d7c95bb22a99a574561b4c09d5d3cd7a6c1fccb3f2c7aad10d1c646d",
+          "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/xj04-handoff-remote-inventory.zip",
+          "asset_id": 848419819
+        }
+      ]
+    },
+    {
+      "sha256": "aad542d0fa179aead088b8df81be7338cdc5ed7a59946605cd1cae600d3c8619",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-transfer-e-20261211-v1",
+        "draft": false,
+        "name": "SHA256SUMS",
+        "size": 100,
+        "sha256": "aad542d0fa179aead088b8df81be7338cdc5ed7a59946605cd1cae600d3c8619",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-e-20261211-v1/SHA256SUMS",
+        "asset_id": 863565701
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "0f24019140d189418ba6821b2059f7794cbb37ddda8169b8a77b781126d977bf",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-transfer-e-20261211-v1",
+        "draft": false,
+        "name": "XJ01-transfer-E-XJ02-handoffs.zip",
+        "size": 169815160,
+        "sha256": "0f24019140d189418ba6821b2059f7794cbb37ddda8169b8a77b781126d977bf",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-e-20261211-v1/XJ01-transfer-E-XJ02-handoffs.zip",
+        "asset_id": 863565700
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "ffeecfba4553cb65d1972ff87ec3d3d04e0502d9c944296b4edae65e6346408d",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-transfer-d-20261211-v1",
+        "draft": false,
+        "name": "SHA256SUMS",
+        "size": 100,
+        "sha256": "ffeecfba4553cb65d1972ff87ec3d3d04e0502d9c944296b4edae65e6346408d",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-d-20261211-v1/SHA256SUMS",
+        "asset_id": 863407780
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "ec3346e05a65a57e3d47060cb48cca1488e62be14b139d4de8f26f2b72a39d9a",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-transfer-d-20261211-v1",
+        "draft": false,
+        "name": "XJ01-transfer-D-NAJ-auxiliary.zip",
+        "size": 196085515,
+        "sha256": "ec3346e05a65a57e3d47060cb48cca1488e62be14b139d4de8f26f2b72a39d9a",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-d-20261211-v1/XJ01-transfer-D-NAJ-auxiliary.zip",
+        "asset_id": 863407781
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "b6c30d2223450fff4f7179346b86ba4e638fc88b4cdd36ffd6fead7ac9b246fb",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-process-records-20261208-v1",
+        "draft": false,
+        "name": "GITHUB_ONLY_RESTORE_REPORT.json",
+        "size": 394,
+        "sha256": "b6c30d2223450fff4f7179346b86ba4e638fc88b4cdd36ffd6fead7ac9b246fb",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-process-records-20261208-v1/GITHUB_ONLY_RESTORE_REPORT.json",
+        "asset_id": 848381645
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "1891854116bd60978a8ac2aaffa7b1c625b591c963d3b8054481bd41e4c5c23d",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-process-records-20261208-v1",
+        "draft": false,
+        "name": "XJ01-transfer-process-records.zip",
+        "size": 10426,
+        "sha256": "1891854116bd60978a8ac2aaffa7b1c625b591c963d3b8054481bd41e4c5c23d",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-process-records-20261208-v1/XJ01-transfer-process-records.zip",
+        "asset_id": 848381647
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "6e6287d9aa3d304f58bc301a145e54809865f722e445e7bc659e0db64ad12112",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-transfer-abc-20261208-v1",
+        "draft": false,
+        "name": "SHA256SUMS",
+        "size": 295,
+        "sha256": "6e6287d9aa3d304f58bc301a145e54809865f722e445e7bc659e0db64ad12112",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-abc-20261208-v1/SHA256SUMS",
+        "asset_id": 848309138
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "fd4d98e7a1d81f8306c6a6ed816a6a61e10a546c0df236aedee9d38fcc9f12d2",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-transfer-abc-20261208-v1",
+        "draft": false,
+        "name": "XJ01-transfer-A-NCL-FRLF.zip",
+        "size": 172033613,
+        "sha256": "fd4d98e7a1d81f8306c6a6ed816a6a61e10a546c0df236aedee9d38fcc9f12d2",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-abc-20261208-v1/XJ01-transfer-A-NCL-FRLF.zip",
+        "asset_id": 848309139
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "1b7efac619154d2e354a14890a2a0534155438313f49a289b520adb7d5b816e1",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-transfer-abc-20261208-v1",
+        "draft": false,
+        "name": "XJ01-transfer-B-XJ03-original.zip",
+        "size": 252505480,
+        "sha256": "1b7efac619154d2e354a14890a2a0534155438313f49a289b520adb7d5b816e1",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-abc-20261208-v1/XJ01-transfer-B-XJ03-original.zip",
+        "asset_id": 848309137
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "5443fdacfebb3f8d01a0b9e945655cd93126a4c375e2cbc09a4fec7e8d1b1126",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-transfer-abc-20261208-v1",
+        "draft": false,
+        "name": "XJ01-transfer-C-NCL-MYZZ-BYJL.zip",
+        "size": 189622058,
+        "sha256": "5443fdacfebb3f8d01a0b9e945655cd93126a4c375e2cbc09a4fec7e8d1b1126",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-abc-20261208-v1/XJ01-transfer-C-NCL-MYZZ-BYJL.zip",
+        "asset_id": 848309140
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-originals-20261208-v1",
+        "draft": false,
+        "name": "NCL-06248-0001.pdf",
+        "size": 172033050,
+        "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-originals-20261208-v1/NCL-06248-0001.pdf",
+        "asset_id": 848292309
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "1d4db9eb451ca25d985b046d9275397533e0c02a7e68a793d4408abeda083657",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-originals-20261208-v1",
+        "draft": false,
+        "name": "NCL-06248-0015.pdf",
+        "size": 12847463,
+        "sha256": "1d4db9eb451ca25d985b046d9275397533e0c02a7e68a793d4408abeda083657",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-originals-20261208-v1/NCL-06248-0015.pdf",
+        "asset_id": 848292310
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "0abc24c0320dd790175933948e9bd5f2304fe331537479fbec87ece72e6bb036",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-originals-20261208-v1",
+        "draft": false,
+        "name": "PROVENANCE.json",
+        "size": 2622,
+        "sha256": "0abc24c0320dd790175933948e9bd5f2304fe331537479fbec87ece72e6bb036",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-originals-20261208-v1/PROVENANCE.json",
+        "asset_id": 848292311
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "c92f6a4e48f0e3c54b5ef0c4aa67b7cfc8278dfc9d7a32d422885d46abf81599",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-originals-20261208-v1",
+        "draft": false,
+        "name": "SHA256SUMS",
+        "size": 170,
+        "sha256": "c92f6a4e48f0e3c54b5ef0c4aa67b7cfc8278dfc9d7a32d422885d46abf81599",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-originals-20261208-v1/SHA256SUMS",
+        "asset_id": 848292312
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "769e3e88fef4d91b25be1d2b8556e660f4cc68d022c26a0df2d8d753f5a972c6",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-boundaries-20261208-v1",
+        "draft": false,
+        "name": "RENDER_MANIFEST.json",
+        "size": 25788,
+        "sha256": "769e3e88fef4d91b25be1d2b8556e660f4cc68d022c26a0df2d8d753f5a972c6",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-boundaries-20261208-v1/RENDER_MANIFEST.json",
+        "asset_id": 848293463
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "22a90afc9503f2367f2cd32ffe37df8ebd1ebee27a8b9d46aca604a517c13bcd",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-boundaries-20261208-v1",
+        "draft": false,
+        "name": "SHA256SUMS",
+        "size": 187,
+        "sha256": "22a90afc9503f2367f2cd32ffe37df8ebd1ebee27a8b9d46aca604a517c13bcd",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-boundaries-20261208-v1/SHA256SUMS",
+        "asset_id": 848293457
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "48474c88d33e7ae4565073fe83e4c6e87eea11817a4e98eaa8b4295852ef5149",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-boundaries-20261208-v1",
+        "draft": false,
+        "name": "xj01-historical-boundaries-52.zip",
+        "size": 93189135,
+        "sha256": "48474c88d33e7ae4565073fe83e4c6e87eea11817a4e98eaa8b4295852ef5149",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-boundaries-20261208-v1/xj01-historical-boundaries-52.zip",
+        "asset_id": 848293462
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "c211c3928e300443658b6a2e045c1e4c4bf72a79e09775079e265d4b3c534f4b",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj07-naj-originals-20261208-v1",
+        "draft": false,
+        "name": "NAJ-578375-Waike-Xinfa-vol-1-3.pdf",
+        "size": 95770812,
+        "sha256": "c211c3928e300443658b6a2e045c1e4c4bf72a79e09775079e265d4b3c534f4b",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/NAJ-578375-Waike-Xinfa-vol-1-3.pdf",
+        "asset_id": 848377860
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "d204dc8b474fc5a844a2766d24d01d3ad81ea5c99fad1f0fbdc8251e1ab929fa",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj07-naj-originals-20261208-v1",
+        "draft": false,
+        "name": "NAJ-578376-Waike-Xinfa-vol-4-7.pdf",
+        "size": 100374919,
+        "sha256": "d204dc8b474fc5a844a2766d24d01d3ad81ea5c99fad1f0fbdc8251e1ab929fa",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/NAJ-578376-Waike-Xinfa-vol-4-7.pdf",
+        "asset_id": 848392281
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "4e442f74f0238d9bac8396965e4c6ef672bdb2a3c8401c600729b41583429de4",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj07-naj-originals-20261208-v1",
+        "draft": false,
+        "name": "NAJ-578377-XJ07-p096-p109.pdf",
+        "size": 13754857,
+        "sha256": "4e442f74f0238d9bac8396965e4c6ef672bdb2a3c8401c600729b41583429de4",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/NAJ-578377-XJ07-p096-p109.pdf",
+        "asset_id": 848370807
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "11c5f5dc630b1095269ced4a970c0dd1422f029a73925a00d6733c3ad91f873d",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj07-naj-originals-20261208-v1",
+        "draft": false,
+        "name": "NAJ-578379-XJ07-source.pdf",
+        "size": 26708288,
+        "sha256": "11c5f5dc630b1095269ced4a970c0dd1422f029a73925a00d6733c3ad91f873d",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/NAJ-578379-XJ07-source.pdf",
+        "asset_id": 848373788
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "133901a90c22068b43df73fcca846f721eeac520883c0f92d6321690c4fa936c",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj07-naj-originals-20261208-v1",
+        "draft": false,
+        "name": "NAJ-XJ07-original-segments-part1.zip",
+        "size": 65008580,
+        "sha256": "133901a90c22068b43df73fcca846f721eeac520883c0f92d6321690c4fa936c",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/NAJ-XJ07-original-segments-part1.zip",
+        "asset_id": 848403910
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "f712e8c7e189991e1e966b2c3857ae6d9e1698be333ebfa9c0aec0a629e15767",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj07-naj-originals-20261208-v1",
+        "draft": false,
+        "name": "NAJ-XJ07-original-segments-part2.zip",
+        "size": 65488150,
+        "sha256": "f712e8c7e189991e1e966b2c3857ae6d9e1698be333ebfa9c0aec0a629e15767",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/NAJ-XJ07-original-segments-part2.zip",
+        "asset_id": 848415530
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "cdcefc8042b28b23dcd84ed22ac67f3b5777bb34a5801c7ce513d2520f19a8bc",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj07-naj-originals-20261208-v1",
+        "draft": false,
+        "name": "NAJ-XJ07-original-segments-part3.zip",
+        "size": 65587386,
+        "sha256": "cdcefc8042b28b23dcd84ed22ac67f3b5777bb34a5801c7ce513d2520f19a8bc",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/NAJ-XJ07-original-segments-part3.zip",
+        "asset_id": 848434173
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "78fcef01d402b7c0fe8bac516dbe62150034fe67d58a905fb646d2b291257731",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj05-naj-backmatter-20261208-v1",
+        "draft": false,
+        "name": "manifest.json",
+        "size": 2089,
+        "sha256": "78fcef01d402b7c0fe8bac516dbe62150034fe67d58a905fb646d2b291257731",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-naj-backmatter-20261208-v1/manifest.json",
+        "asset_id": 848470760
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "9aa83cd056ed16a3fc3174730da32e9e1453afd972945e89fadac4c08961af4e",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj05-naj-backmatter-20261208-v1",
+        "draft": false,
+        "name": "naj-backmatter.zip",
+        "size": 3386098,
+        "sha256": "9aa83cd056ed16a3fc3174730da32e9e1453afd972945e89fadac4c08961af4e",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-naj-backmatter-20261208-v1/naj-backmatter.zip",
+        "asset_id": 848470761
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "ke03-cadal06048808-v1",
+        "draft": false,
+        "name": "cadal06048808-original.pdf",
+        "size": 7192716,
+        "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-cadal06048808-v1/cadal06048808-original.pdf",
+        "asset_id": 848319216
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "d28c2b4b991cce363621ed8ad2c5ad424806c381f74e1994704841810796ba23",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "ke03-cadal06048808-v1",
+        "draft": false,
+        "name": "CADAL_PRESERVATION_REPORT.json",
+        "size": 25547,
+        "sha256": "d28c2b4b991cce363621ed8ad2c5ad424806c381f74e1994704841810796ba23",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-cadal06048808-v1/CADAL_PRESERVATION_REPORT.json",
+        "asset_id": 848319215
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "0d908c0fcacb1e5378468777041a7dc4e4ebd37d2ac096f5c1c7354a227bef2b",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "ke03-cadal06048808-v1",
+        "draft": false,
+        "name": "SOURCE.txt",
+        "size": 476,
+        "sha256": "0d908c0fcacb1e5378468777041a7dc4e4ebd37d2ac096f5c1c7354a227bef2b",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-cadal06048808-v1/SOURCE.txt",
+        "asset_id": 848319214
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "1b210b151e5ad7843c5cc20b935881a394012aac51a2a1feeea778b7a4502ae0",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj06-witnesses-v1",
+        "draft": false,
+        "name": "PROVENANCE.json",
+        "size": 5986,
+        "sha256": "1b210b151e5ad7843c5cc20b935881a394012aac51a2a1feeea778b7a4502ae0",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj06-witnesses-v1/PROVENANCE.json",
+        "asset_id": 845283706
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "445b2a4495271ff5b3d7e53346da7d017839f98a38b70d633de2ecc9b85c49f1",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj06-witnesses-v1",
+        "draft": false,
+        "name": "SHA256SUMS",
+        "size": 603,
+        "sha256": "445b2a4495271ff5b3d7e53346da7d017839f98a38b70d633de2ecc9b85c49f1",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj06-witnesses-v1/SHA256SUMS",
+        "asset_id": 845283704
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "d09cb6a4328bc62d64eb9fe819efef105d0567a7e1ab20f241e0f5361e84be83",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj06-witnesses-v1",
+        "draft": false,
+        "name": "xj06-original-pdfs-v1.zip",
+        "size": 257599844,
+        "sha256": "d09cb6a4328bc62d64eb9fe819efef105d0567a7e1ab20f241e0f5361e84be83",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj06-witnesses-v1/xj06-original-pdfs-v1.zip",
+        "asset_id": 845283705
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "79befc6451d9abb77d925c150671137a2ba0e0246b503337976ad855b8a96866",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj06-rendered-witnesses-v1",
+        "draft": false,
+        "name": "historical_render_manifest.json",
+        "size": 9281,
+        "sha256": "79befc6451d9abb77d925c150671137a2ba0e0246b503337976ad855b8a96866",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj06-rendered-witnesses-v1/historical_render_manifest.json",
+        "asset_id": 845441153
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "fd267307c36e3887de31a1856cee0e213d3467ff6a29ffdc585372c10859cced",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj06-rendered-witnesses-v1",
+        "draft": false,
+        "name": "rendered_witnesses.zip",
+        "size": 27039585,
+        "sha256": "fd267307c36e3887de31a1856cee0e213d3467ff6a29ffdc585372c10859cced",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj06-rendered-witnesses-v1/rendered_witnesses.zip",
+        "asset_id": 845441157
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "6d1115c01123829879ec9ec41feb96534a0d8d9de6f57672b88757788e2fbde2",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj06-rendered-witnesses-v1",
+        "draft": false,
+        "name": "SHA256SUMS",
+        "size": 187,
+        "sha256": "6d1115c01123829879ec9ec41feb96534a0d8d9de6f57672b88757788e2fbde2",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj06-rendered-witnesses-v1/SHA256SUMS",
+        "asset_id": 845441156
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "e12f04b190b205ead34931e0c2ac27c173a6204c84e6b3ebce701feaea3d8e0f",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj07-public-originals-20261207-v1",
+        "draft": false,
+        "name": "LOC-WDL-18718-001-XJ07.pdf",
+        "size": 4966434,
+        "sha256": "e12f04b190b205ead34931e0c2ac27c173a6204c84e6b3ebce701feaea3d8e0f",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-public-originals-20261207-v1/LOC-WDL-18718-001-XJ07.pdf",
+        "asset_id": 845253416
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "b4b663a88ffe04e0c315cb5b98302f01e5aeb1da0443b8183b76d007fc047500",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj07-public-originals-20261207-v1",
+        "draft": false,
+        "name": "LOC-WDL-18718-002-XJ07.pdf",
+        "size": 19423221,
+        "sha256": "b4b663a88ffe04e0c315cb5b98302f01e5aeb1da0443b8183b76d007fc047500",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-public-originals-20261207-v1/LOC-WDL-18718-002-XJ07.pdf",
+        "asset_id": 845253429
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "b2e563e12a788e2b96585da566b69b7dc52fff2c32780a00294f31cc03bb370e",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj07-public-originals-20261207-v1",
+        "draft": false,
+        "name": "NCL-06248-0004-XJ07-Chengying.pdf",
+        "size": 29898023,
+        "sha256": "b2e563e12a788e2b96585da566b69b7dc52fff2c32780a00294f31cc03bb370e",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-public-originals-20261207-v1/NCL-06248-0004-XJ07-Chengying.pdf",
+        "asset_id": 845253420
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "51fa82943b45a57a7ffd6aaf67b45c141d10fb2d373ac541a4a91be78d235571",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj07-public-originals-20261207-v1",
+        "draft": false,
+        "name": "PUBLIC_ORIGINALS.json",
+        "size": 1673,
+        "sha256": "51fa82943b45a57a7ffd6aaf67b45c141d10fb2d373ac541a4a91be78d235571",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-public-originals-20261207-v1/PUBLIC_ORIGINALS.json",
+        "asset_id": 845253413
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "1f922de53d6ecebbd7732917dc4997c012294095d3f930f3eab727e6e01a41a5",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj07-public-originals-20261207-v1",
+        "draft": false,
+        "name": "SHA256SUMS",
+        "size": 286,
+        "sha256": "1f922de53d6ecebbd7732917dc4997c012294095d3f930f3eab727e6e01a41a5",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-public-originals-20261207-v1/SHA256SUMS",
+        "asset_id": 845253421
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "ea98bf8f62a0ea642137a5a6576f865690cd1fe640e411419a07d3e9def18079",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj05-originals-20261207-v1",
+        "draft": false,
+        "name": "archive_report.json",
+        "size": 1241,
+        "sha256": "ea98bf8f62a0ea642137a5a6576f865690cd1fe640e411419a07d3e9def18079",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/archive_report.json",
+        "asset_id": 845229327
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj05-originals-20261207-v1",
+        "draft": false,
+        "name": "NCL-06248-0003.pdf",
+        "size": 78291538,
+        "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/NCL-06248-0003.pdf",
+        "asset_id": 845229329
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "d4e9f3592f11c4a2efc055ac6640934f8aea2cfeff71f750c3538448763d1956",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj05-originals-20261207-v1",
+        "draft": false,
+        "name": "originals_manifest.json",
+        "size": 2217,
+        "sha256": "d4e9f3592f11c4a2efc055ac6640934f8aea2cfeff71f750c3538448763d1956",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/originals_manifest.json",
+        "asset_id": 845229326
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "6f84475c686551661232b81528b0509cf90ec72f88f82bcff0b9df111399e4b3",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj05-originals-20261207-v1",
+        "draft": false,
+        "name": "SHA256SUMS",
+        "size": 277,
+        "sha256": "6f84475c686551661232b81528b0509cf90ec72f88f82bcff0b9df111399e4b3",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/SHA256SUMS",
+        "asset_id": 845229328
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "2a20d1fbd6c4044dfaf9078b00a74cf06c54946c8dca61128ebf3b23fca6fbb3",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj05-originals-20261207-v1",
+        "draft": false,
+        "name": "shanghai-mingyi-zazhu.pdf",
+        "size": 29472893,
+        "sha256": "2a20d1fbd6c4044dfaf9078b00a74cf06c54946c8dca61128ebf3b23fca6fbb3",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/shanghai-mingyi-zazhu.pdf",
+        "asset_id": 845229337
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "b11f2b8956c3ec0fea056bec7e3af177b257e325a727e6000264f385eb4bf87c",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj05-originals-20261207-v1",
+        "draft": false,
+        "name": "tianyige-0004701-mingyi-zazhu.pdf",
+        "size": 153022867,
+        "sha256": "b11f2b8956c3ec0fea056bec7e3af177b257e325a727e6000264f385eb4bf87c",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/tianyige-0004701-mingyi-zazhu.pdf",
+        "asset_id": 845229359
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "f9b47597acf4123e927c85a087c036ee2870eb95077602602b5db8696decac91",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "ke03-transfer-assets-v2-20261207",
+        "draft": false,
+        "name": "ke03-transfer-evidence.zip",
+        "size": 14250581,
+        "sha256": "f9b47597acf4123e927c85a087c036ee2870eb95077602602b5db8696decac91",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/ke03-transfer-evidence.zip",
+        "asset_id": 845302146
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "f1f6fcafee7e040a3614fbf1a45419f68f76ef12a02c37c661bf7b9e1562a6f7",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "ke03-transfer-assets-v2-20261207",
+        "draft": false,
+        "name": "ncl06212.pdf",
+        "size": 127098513,
+        "sha256": "f1f6fcafee7e040a3614fbf1a45419f68f76ef12a02c37c661bf7b9e1562a6f7",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/ncl06212.pdf",
+        "asset_id": 845302156
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "ke03-transfer-assets-v2-20261207",
+        "draft": false,
+        "name": "nlc12210-volume01.pdf",
+        "size": 12598608,
+        "sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/nlc12210-volume01.pdf",
+        "asset_id": 845302149
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "aeca74739e8d604fb3fed0ef771502fad99555da3adfb1095c2da0800860e281",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "ke03-transfer-assets-v2-20261207",
+        "draft": false,
+        "name": "nlc18358.pdf",
+        "size": 17063759,
+        "sha256": "aeca74739e8d604fb3fed0ef771502fad99555da3adfb1095c2da0800860e281",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/nlc18358.pdf",
+        "asset_id": 845302152
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "842893bf7e692d3df813e23c40d28ef7c2d92d2b2e1e36ad430ebac1ee32fd07",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "ke03-transfer-assets-v2-20261207",
+        "draft": false,
+        "name": "TRANSFER_REPORT.json",
+        "size": 11099,
+        "sha256": "842893bf7e692d3df813e23c40d28ef7c2d92d2b2e1e36ad430ebac1ee32fd07",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-transfer-assets-v2-20261207/TRANSFER_REPORT.json",
+        "asset_id": 845302148
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "94ff0aaf5957ca075b3128ca2caa98bd7098c33b96c0af3d8f81b799ab6512fd",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "ke03-source-kyushu-4491619-v1",
+        "draft": false,
+        "name": "archive_report.json",
+        "size": 368,
+        "sha256": "94ff0aaf5957ca075b3128ca2caa98bd7098c33b96c0af3d8f81b799ab6512fd",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-source-kyushu-4491619-v1/archive_report.json",
+        "asset_id": 831610514
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "c98520f9a860dbc589cc0eb24874e47a1a47cb4bb33f4cb17491ae8e9c4c4029",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "ke03-source-kyushu-4491619-v1",
+        "draft": false,
+        "name": "kyushu-4491619-vol34-original-jpeg.zip",
+        "size": 182716754,
+        "sha256": "c98520f9a860dbc589cc0eb24874e47a1a47cb4bb33f4cb17491ae8e9c4c4029",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-source-kyushu-4491619-v1/kyushu-4491619-vol34-original-jpeg.zip",
+        "asset_id": 831610523
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "acfb09f78a827f13d5219118ee9942abdc5ae4b602cc8ebf774d631248ad8159",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "ke03-source-kyushu-4491619-v1",
+        "draft": false,
+        "name": "page_index.json",
+        "size": 34130,
+        "sha256": "acfb09f78a827f13d5219118ee9942abdc5ae4b602cc8ebf774d631248ad8159",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-source-kyushu-4491619-v1/page_index.json",
+        "asset_id": 831610516
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "fb8a138fd3f35e548c45b0d045075c577e878d448c65c66b550082a361515192",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "ke03-source-kyushu-4491619-v1",
+        "draft": false,
+        "name": "SOURCE.txt",
+        "size": 211,
+        "sha256": "fb8a138fd3f35e548c45b0d045075c577e878d448c65c66b550082a361515192",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-source-kyushu-4491619-v1/SOURCE.txt",
+        "asset_id": 831610522
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "096cbe5544815e4cd90bacb4b3063546f08d1c43dfdf83c84700d470b32c951b",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b06-cn",
+        "draft": false,
+        "name": "CN05335-10.pdf",
+        "size": 14764551,
+        "sha256": "096cbe5544815e4cd90bacb4b3063546f08d1c43dfdf83c84700d470b32c951b",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b06-cn/CN05335-10.pdf",
+        "asset_id": 826450721
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "807823b494784d6ddf139471f656f6cf1479fd2e79494f887550a163f9ba61ac",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b06-cn",
+        "draft": false,
+        "name": "CN05335-12.pdf",
+        "size": 17707759,
+        "sha256": "807823b494784d6ddf139471f656f6cf1479fd2e79494f887550a163f9ba61ac",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b06-cn/CN05335-12.pdf",
+        "asset_id": 826450720
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "62fcb5193bd97f4d876b2eed93672aa2f09a33c57a1e487a10c639bda35d5565",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b06-cn",
+        "draft": false,
+        "name": "CN05335-2.pdf",
+        "size": 12371189,
+        "sha256": "62fcb5193bd97f4d876b2eed93672aa2f09a33c57a1e487a10c639bda35d5565",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b06-cn/CN05335-2.pdf",
+        "asset_id": 826450716
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "56b9042f7790417b36f89dea488b30e7c9e7629023ce7514a4e3157db33d4bbb",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b06-cn",
+        "draft": false,
+        "name": "CN05335-3.pdf",
+        "size": 19589758,
+        "sha256": "56b9042f7790417b36f89dea488b30e7c9e7629023ce7514a4e3157db33d4bbb",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b06-cn/CN05335-3.pdf",
+        "asset_id": 826450714
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "1b268b1fd2df965e3413c370aa44fb9c23f9522089b77d4b4869aef3b06687c1",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b06-cn",
+        "draft": false,
+        "name": "CN05335-4.pdf",
+        "size": 17887025,
+        "sha256": "1b268b1fd2df965e3413c370aa44fb9c23f9522089b77d4b4869aef3b06687c1",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b06-cn/CN05335-4.pdf",
+        "asset_id": 826450719
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "662a1941dde45753d135b757f88464966f9060c5e268d3c5902caf30c5a10fb5",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b06-cn",
+        "draft": false,
+        "name": "CN05335-5.pdf",
+        "size": 13589200,
+        "sha256": "662a1941dde45753d135b757f88464966f9060c5e268d3c5902caf30c5a10fb5",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b06-cn/CN05335-5.pdf",
+        "asset_id": 826450797
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "363d5f50e1c5d327e97f64404ed61076c0bc401a20dc45f9d50ca7cef5dcad93",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b06-cn",
+        "draft": false,
+        "name": "CN05335-6.pdf",
+        "size": 23329678,
+        "sha256": "363d5f50e1c5d327e97f64404ed61076c0bc401a20dc45f9d50ca7cef5dcad93",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b06-cn/CN05335-6.pdf",
+        "asset_id": 826450812
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "18246821d7b3a51bf29f7f09565973322ac9efdca9a5b57c6da3269e6782fce0",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b06-cn",
+        "draft": false,
+        "name": "CN05335-7.pdf",
+        "size": 17719222,
+        "sha256": "18246821d7b3a51bf29f7f09565973322ac9efdca9a5b57c6da3269e6782fce0",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b06-cn/CN05335-7.pdf",
+        "asset_id": 826450828
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "600ab627c8e955df92c554a4659ecfdc036350b6c75fae65e7ed41801460f124",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b06-cn",
+        "draft": false,
+        "name": "CN05335-8.pdf",
+        "size": 16778082,
+        "sha256": "600ab627c8e955df92c554a4659ecfdc036350b6c75fae65e7ed41801460f124",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b06-cn/CN05335-8.pdf",
+        "asset_id": 826450830
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "10ea94fe10ac14654770514e7699b595aee7c44abd17604dd336aeb7e4f9515d",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b06-cn",
+        "draft": false,
+        "name": "CN05335-9.pdf",
+        "size": 16398214,
+        "sha256": "10ea94fe10ac14654770514e7699b595aee7c44abd17604dd336aeb7e4f9515d",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b06-cn/CN05335-9.pdf",
+        "asset_id": 826450856
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "ed592ad4fe7c22235f00dbba9f02d251bec0ba9191cd05b34dbf2e3b118c9dde",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b06-cn",
+        "draft": false,
+        "name": "PROVENANCE.json",
+        "size": 6330,
+        "sha256": "ed592ad4fe7c22235f00dbba9f02d251bec0ba9191cd05b34dbf2e3b118c9dde",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b06-cn/PROVENANCE.json",
+        "asset_id": 826450910
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "db284346633acda7479b079ffb64af1fc9345fcf8c139b37a56b4ee078b5b49f",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b06-cn",
+        "draft": false,
+        "name": "SHA256SUMS",
+        "size": 802,
+        "sha256": "db284346633acda7479b079ffb64af1fc9345fcf8c139b37a56b4ee078b5b49f",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b06-cn/SHA256SUMS",
+        "asset_id": 826450889
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "de0d087a65a373956f5deddafb23b6e026d745f00bf379b2c31aa4a7ebb8d903",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-cadal-evidence-20261203-b06",
+        "draft": false,
+        "name": "manifest.json",
+        "size": 10384,
+        "sha256": "de0d087a65a373956f5deddafb23b6e026d745f00bf379b2c31aa4a7ebb8d903",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-cadal-evidence-20261203-b06/manifest.json",
+        "asset_id": 826449733
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "6ddcd6d53232a081dbb9c34f8da7ed6ef66de6f24b8f6a2dfeb496a5a92025c5",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-cadal-evidence-20261203-b06",
+        "draft": false,
+        "name": "XJ03-CADAL-evidence-B06.zip",
+        "size": 8922591,
+        "sha256": "6ddcd6d53232a081dbb9c34f8da7ed6ef66de6f24b8f6a2dfeb496a5a92025c5",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-cadal-evidence-20261203-b06/XJ03-CADAL-evidence-B06.zip",
+        "asset_id": 826449732
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "d21aec56edf824cdfc40b9bbbbfcf2c0a82ef5ffcc2e2f79299b0327a2097e89",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b04",
+        "draft": false,
+        "name": "CADAL06040583.djvu",
+        "size": 7058929,
+        "sha256": "d21aec56edf824cdfc40b9bbbbfcf2c0a82ef5ffcc2e2f79299b0327a2097e89",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040583.djvu",
+        "asset_id": 823237411
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "bf0c3949bfe15acd6a202e7ba18f955d9d882c4bda4428f8bd14f212ac29a831",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b04",
+        "draft": false,
+        "name": "CADAL06040585.djvu",
+        "size": 6149893,
+        "sha256": "bf0c3949bfe15acd6a202e7ba18f955d9d882c4bda4428f8bd14f212ac29a831",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040585.djvu",
+        "asset_id": 823237412
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "c2be789080b6ffcd91812b67b6193f752b6cd89a92f443c27a3e3e0a275f973a",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b04",
+        "draft": false,
+        "name": "CADAL06040587.djvu",
+        "size": 7448927,
+        "sha256": "c2be789080b6ffcd91812b67b6193f752b6cd89a92f443c27a3e3e0a275f973a",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040587.djvu",
+        "asset_id": 823237409
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "d1a49e7edb77bf782de5f599bdd3c0091af65b1ae055b1f674b6883c1b3fbbe2",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b04",
+        "draft": false,
+        "name": "CADAL06040588.djvu",
+        "size": 6024776,
+        "sha256": "d1a49e7edb77bf782de5f599bdd3c0091af65b1ae055b1f674b6883c1b3fbbe2",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040588.djvu",
+        "asset_id": 823237414
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "936c748695d02344bec0c89da34334fbb8693aaa8f58ba71a10aec5c35c85bd8",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b04",
+        "draft": false,
+        "name": "CADAL06040589.djvu",
+        "size": 4433932,
+        "sha256": "936c748695d02344bec0c89da34334fbb8693aaa8f58ba71a10aec5c35c85bd8",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040589.djvu",
+        "asset_id": 823237410
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "061c93fbdc5db73d9685e04d514c069fb66c9eb9ecbc86652e18e0f0c569375b",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b04",
+        "draft": false,
+        "name": "CADAL06040590.djvu",
+        "size": 6627523,
+        "sha256": "061c93fbdc5db73d9685e04d514c069fb66c9eb9ecbc86652e18e0f0c569375b",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040590.djvu",
+        "asset_id": 823237445
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "704b3b80301bad4ffce9d732a620813f063e5d8e335911407d81d9c1b2b71e51",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b04",
+        "draft": false,
+        "name": "CADAL06040591.djvu",
+        "size": 6422056,
+        "sha256": "704b3b80301bad4ffce9d732a620813f063e5d8e335911407d81d9c1b2b71e51",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040591.djvu",
+        "asset_id": 823237447
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "2dcd239c068741cd25a4c5a934872d8efa903dbf2bc87afce4ec522c155f4ed6",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b04",
+        "draft": false,
+        "name": "CADAL06040592.djvu",
+        "size": 5079426,
+        "sha256": "2dcd239c068741cd25a4c5a934872d8efa903dbf2bc87afce4ec522c155f4ed6",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040592.djvu",
+        "asset_id": 823237456
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "7deea07f1e7c481e7c19fd492a357219a83f3e6660e24008d91519453fb3b967",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b04",
+        "draft": false,
+        "name": "PROVENANCE.json",
+        "size": 6100,
+        "sha256": "7deea07f1e7c481e7c19fd492a357219a83f3e6660e24008d91519453fb3b967",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/PROVENANCE.json",
+        "asset_id": 823237496
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "cc057e8d310549007f37ebf394b8588b84720e4c05ebee14b32c8535b44b3712",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b04",
+        "draft": false,
+        "name": "SHA256SUMS",
+        "size": 760,
+        "sha256": "cc057e8d310549007f37ebf394b8588b84720e4c05ebee14b32c8535b44b3712",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/SHA256SUMS",
+        "asset_id": 823237477
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "b343ce42a254654de0f43ff2688ddf9bedc1ab85e2b12d08b78b473743af752d",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b04",
+        "draft": false,
+        "name": "TW06016-2.pdf",
+        "size": 34863786,
+        "sha256": "b343ce42a254654de0f43ff2688ddf9bedc1ab85e2b12d08b78b473743af752d",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/TW06016-2.pdf",
+        "asset_id": 823237458
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "2cf3f03ac514314a99ffc06584f97553ffd644a1ce6289117047223cecfa6c07",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b03",
+        "draft": false,
+        "name": "CADAL06040582.djvu",
+        "size": 5293785,
+        "sha256": "2cf3f03ac514314a99ffc06584f97553ffd644a1ce6289117047223cecfa6c07",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b03/CADAL06040582.djvu",
+        "asset_id": 823121801
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "0a65376df2bd9b6d3a152bb4c6adee25ee24b362b32483f16b7f017ee1fd08a9",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b03",
+        "draft": false,
+        "name": "CADAL06040584.djvu",
+        "size": 6776836,
+        "sha256": "0a65376df2bd9b6d3a152bb4c6adee25ee24b362b32483f16b7f017ee1fd08a9",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b03/CADAL06040584.djvu",
+        "asset_id": 823121802
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "e3e72fcee7724190051c2fcaae8f7b4d3bb49d4df220d2523041b97de1b3d768",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b03",
+        "draft": false,
+        "name": "CADAL06040586.djvu",
+        "size": 6320065,
+        "sha256": "e3e72fcee7724190051c2fcaae8f7b4d3bb49d4df220d2523041b97de1b3d768",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b03/CADAL06040586.djvu",
+        "asset_id": 823121800
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "ed041cfc8e86af25b7b94641392ff3ec50e57b7de06e02961326dfb3b5c5feed",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b03",
+        "draft": false,
+        "name": "CN05335-11.pdf",
+        "size": 19768617,
+        "sha256": "ed041cfc8e86af25b7b94641392ff3ec50e57b7de06e02961326dfb3b5c5feed",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b03/CN05335-11.pdf",
+        "asset_id": 823121804
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "6907ccbca6e92dabfa5a44d8a3076bc1b939fbbf9190cce9258b97a5b345cedd",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b03",
+        "draft": false,
+        "name": "PROVENANCE.json",
+        "size": 3329,
+        "sha256": "6907ccbca6e92dabfa5a44d8a3076bc1b939fbbf9190cce9258b97a5b345cedd",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b03/PROVENANCE.json",
+        "asset_id": 823121873
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "86274b42f610b6441fddd9e62ab8b47bdad970b0d123ddc2b4139b3225eb9df5",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b03",
+        "draft": false,
+        "name": "SHA256SUMS",
+        "size": 419,
+        "sha256": "86274b42f610b6441fddd9e62ab8b47bdad970b0d123ddc2b4139b3225eb9df5",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b03/SHA256SUMS",
+        "asset_id": 823121870
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "e0cb06c5611088e404db635861dd30faeca79f3c24ce8274733e185d53703b54",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261203-b03",
+        "draft": false,
+        "name": "TW06248-0002.pdf",
+        "size": 214341427,
+        "sha256": "e0cb06c5611088e404db635861dd30faeca79f3c24ce8274733e185d53703b54",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b03/TW06248-0002.pdf",
+        "asset_id": 823121803
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "591c3f0e8af6cf6c21a4bc81a7ad77877654f450aeb8cbebf6cf776349eb09aa",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261202-b02",
+        "draft": false,
+        "name": "CN05335-1.pdf",
+        "size": 18084511,
+        "sha256": "591c3f0e8af6cf6c21a4bc81a7ad77877654f450aeb8cbebf6cf776349eb09aa",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261202-b02/CN05335-1.pdf",
+        "asset_id": 823016224
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "85504cfc78c0903e7944486a8e5fa823c1bda44b7ec36828311818ff34a8584f",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261202-b02",
+        "draft": false,
+        "name": "PROVENANCE.json",
+        "size": 1216,
+        "sha256": "85504cfc78c0903e7944486a8e5fa823c1bda44b7ec36828311818ff34a8584f",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261202-b02/PROVENANCE.json",
+        "asset_id": 823016223
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "ffd02ce35b364b3eb2b15f01acf9ef975c24dd6ca132387b681d08f6d3349ca0",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261202-b02",
+        "draft": false,
+        "name": "SHA256SUMS",
+        "size": 160,
+        "sha256": "ffd02ce35b364b3eb2b15f01acf9ef975c24dd6ca132387b681d08f6d3349ca0",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261202-b02/SHA256SUMS",
+        "asset_id": 823016219
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-research-scans-20261202-b02",
+        "draft": false,
+        "name": "TW06016-1.pdf",
+        "size": 255548920,
+        "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261202-b02/TW06016-1.pdf",
+        "asset_id": 823016220
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "b05ced12d289fd5d4162137c35dce8aa49f71f3360da3656e27a284d11bb8cf0",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-pdf-evidence-pages-20261203-b05",
+        "draft": false,
+        "name": "manifest.json",
+        "size": 6840,
+        "sha256": "b05ced12d289fd5d4162137c35dce8aa49f71f3360da3656e27a284d11bb8cf0",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-pdf-evidence-pages-20261203-b05/manifest.json",
+        "asset_id": 823254781
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "28930b36260b503e17ac9f52f7e890f18f72daeada2c48e15d0a615bedfffe86",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj03-pdf-evidence-pages-20261203-b05",
+        "draft": false,
+        "name": "XJ03-PDF-evidence-pages-b05.zip",
+        "size": 3490869,
+        "sha256": "28930b36260b503e17ac9f52f7e890f18f72daeada2c48e15d0a615bedfffe86",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-pdf-evidence-pages-20261203-b05/XJ03-PDF-evidence-pages-b05.zip",
+        "asset_id": 823254779
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "0e9e868aa59a1d847ed1a1e636763e28bb43699fc2ea0c2052f4088e804cebe8",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "cadal-exact-derivatives-01.zip",
+        "size": 7169667,
+        "sha256": "0e9e868aa59a1d847ed1a1e636763e28bb43699fc2ea0c2052f4088e804cebe8",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/cadal-exact-derivatives-01.zip",
+        "asset_id": 864085493
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "95322f8f5393e99742356622e1d738e616a1eb428251c0a215c9ddaf98197a9c",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "cadal-exact-derivatives-02.zip",
+        "size": 7086998,
+        "sha256": "95322f8f5393e99742356622e1d738e616a1eb428251c0a215c9ddaf98197a9c",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/cadal-exact-derivatives-02.zip",
+        "asset_id": 864087665
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "8b011e809a719f64df84afc6dadb07f53bdf8692ff07bd71ee36b6845bcbee9b",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "cadal-exact-derivatives-03.zip",
+        "size": 7085814,
+        "sha256": "8b011e809a719f64df84afc6dadb07f53bdf8692ff07bd71ee36b6845bcbee9b",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/cadal-exact-derivatives-03.zip",
+        "asset_id": 864089365
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "c11f221964bc247d0347684d5c3e064f013df226e5a0af09c60f96edacffc385",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "cadal-exact-derivatives-04.zip",
+        "size": 7195638,
+        "sha256": "c11f221964bc247d0347684d5c3e064f013df226e5a0af09c60f96edacffc385",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/cadal-exact-derivatives-04.zip",
+        "asset_id": 864091017
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "1807ff35cc995728b2eb64a86ebd9ad476719bdf631cfbafbc9e4e56ba92ad85",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "cadal-exact-derivatives-05.zip",
+        "size": 7065088,
+        "sha256": "1807ff35cc995728b2eb64a86ebd9ad476719bdf631cfbafbc9e4e56ba92ad85",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/cadal-exact-derivatives-05.zip",
+        "asset_id": 864093882
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "e67c8d74e89a673abafa66b878ab35fb2bc06de5b318a930fa2221b6a51b5c0f",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "cadal-exact-derivatives-06.zip",
+        "size": 7187933,
+        "sha256": "e67c8d74e89a673abafa66b878ab35fb2bc06de5b318a930fa2221b6a51b5c0f",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/cadal-exact-derivatives-06.zip",
+        "asset_id": 864094727
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "bcc4d71cf1970deae8a55220db241b8f451073e915bc988a59c93002898e65e5",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "cadal-exact-derivatives-07.zip",
+        "size": 7152288,
+        "sha256": "bcc4d71cf1970deae8a55220db241b8f451073e915bc988a59c93002898e65e5",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/cadal-exact-derivatives-07.zip",
+        "asset_id": 864095707
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "63ed9a49c1c0ebed7071cb1746e1675be565e2a09edd875359913639a16194c7",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "cadal-exact-derivatives-08.zip",
+        "size": 7184559,
+        "sha256": "63ed9a49c1c0ebed7071cb1746e1675be565e2a09edd875359913639a16194c7",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/cadal-exact-derivatives-08.zip",
+        "asset_id": 864097272
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "1bb063698c1bccbae2bd060795635892a1d408ece53d6f38ea5c174592a88d90",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "cadal-exact-derivatives-09.zip",
+        "size": 7111504,
+        "sha256": "1bb063698c1bccbae2bd060795635892a1d408ece53d6f38ea5c174592a88d90",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/cadal-exact-derivatives-09.zip",
+        "asset_id": 864099566
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "d6ca24fcd47aa152aed0f84446c86c3ebda2f0a7a4489bde3d58dd71fbad0444",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "cadal-exact-derivatives-10.zip",
+        "size": 7123639,
+        "sha256": "d6ca24fcd47aa152aed0f84446c86c3ebda2f0a7a4489bde3d58dd71fbad0444",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/cadal-exact-derivatives-10.zip",
+        "asset_id": 864100446
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "ee436839924980a0ed7505ab332b1abdda8b912a11136fc5147dd2a669e19269",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "cadal-exact-derivatives-11.zip",
+        "size": 2564890,
+        "sha256": "ee436839924980a0ed7505ab332b1abdda8b912a11136fc5147dd2a669e19269",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/cadal-exact-derivatives-11.zip",
+        "asset_id": 864101878
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "f9af191e110701caa4fcc16bf4c3fa75c5987fd9ded49e4523f19bb0f91237f4",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-overview-exact-01.zip",
+        "size": 7119974,
+        "sha256": "f9af191e110701caa4fcc16bf4c3fa75c5987fd9ded49e4523f19bb0f91237f4",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-overview-exact-01.zip",
+        "asset_id": 864102175
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "ecc6e872500af269b12db81f52474b3808561a3a5f4273c840c7177c2982a68e",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-overview-exact-02.zip",
+        "size": 7136320,
+        "sha256": "ecc6e872500af269b12db81f52474b3808561a3a5f4273c840c7177c2982a68e",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-overview-exact-02.zip",
+        "asset_id": 864104700
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "ad7cfd4b61d8dc16137405c090793273f6d6d8456554f494b27aa0d696405c2c",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-overview-exact-03.zip",
+        "size": 7073530,
+        "sha256": "ad7cfd4b61d8dc16137405c090793273f6d6d8456554f494b27aa0d696405c2c",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-overview-exact-03.zip",
+        "asset_id": 864105624
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "ec580e398f196b04c8dec7d2e9f931bfad9bee20168cda2aeb80b7ed2be9c40e",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-overview-exact-04.zip",
+        "size": 7262269,
+        "sha256": "ec580e398f196b04c8dec7d2e9f931bfad9bee20168cda2aeb80b7ed2be9c40e",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-overview-exact-04.zip",
+        "asset_id": 864106331
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "af8632d3e44561a01a00052b6d8f22862535153ea5653771253d948ca6691e61",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-overview-exact-05.zip",
+        "size": 7148216,
+        "sha256": "af8632d3e44561a01a00052b6d8f22862535153ea5653771253d948ca6691e61",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-overview-exact-05.zip",
+        "asset_id": 864107029
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "9ca4ef2aface9f8d7a568f00090f3077de9fb22edf06d80491e2744f4cc6a9b4",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-overview-exact-06.zip",
+        "size": 7097889,
+        "sha256": "9ca4ef2aface9f8d7a568f00090f3077de9fb22edf06d80491e2744f4cc6a9b4",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-overview-exact-06.zip",
+        "asset_id": 864108114
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "f4634fa50680f2bc55de138a72134665b6afd532dcc37dd8adc0dd1ede4dd944",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-overview-exact-07.zip",
+        "size": 7189779,
+        "sha256": "f4634fa50680f2bc55de138a72134665b6afd532dcc37dd8adc0dd1ede4dd944",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-overview-exact-07.zip",
+        "asset_id": 864108424
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "3b21abe0dee4a3ed20b046f2658d27b800eece9a503b17c1b86ee6675a776cb4",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-overview-exact-08.zip",
+        "size": 7259689,
+        "sha256": "3b21abe0dee4a3ed20b046f2658d27b800eece9a503b17c1b86ee6675a776cb4",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-overview-exact-08.zip",
+        "asset_id": 864108800
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "c2ca7eeda7fe3460867d0defa4f7445987dc46caf4c3417f6d77fe981a2856c8",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-overview-exact-09.zip",
+        "size": 5816635,
+        "sha256": "c2ca7eeda7fe3460867d0defa4f7445987dc46caf4c3417f6d77fe981a2856c8",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-overview-exact-09.zip",
+        "asset_id": 864109570
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "515441de64c174d8307b99475e16658e07e420f0d32b4fee394d43d824a3274c",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-previews-exact-01.zip",
+        "size": 7141178,
+        "sha256": "515441de64c174d8307b99475e16658e07e420f0d32b4fee394d43d824a3274c",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-previews-exact-01.zip",
+        "asset_id": 864109944
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "c9d5bb937ce3ad62b28f383d7064827af835fdf62090b681a9130486bb9998fc",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-previews-exact-02.zip",
+        "size": 6797663,
+        "sha256": "c9d5bb937ce3ad62b28f383d7064827af835fdf62090b681a9130486bb9998fc",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-previews-exact-02.zip",
+        "asset_id": 864111257
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "d462e018bfba6b8d6c2d4d95bc2df36d89eda127c1ec590dce20c4253f58895d",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-previews-exact-03.zip",
+        "size": 6752240,
+        "sha256": "d462e018bfba6b8d6c2d4d95bc2df36d89eda127c1ec590dce20c4253f58895d",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-previews-exact-03.zip",
+        "asset_id": 864112675
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "0b29966d49f548071adcbb4da6806bbaf547864c681f140f793d23e1f61539c9",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-previews-exact-04.zip",
+        "size": 7196613,
+        "sha256": "0b29966d49f548071adcbb4da6806bbaf547864c681f140f793d23e1f61539c9",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-previews-exact-04.zip",
+        "asset_id": 864115361
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "022247c6dd0d86721a8f42c1aed8894f8d2ba20b5f629061ec878f65f10aedd2",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-previews-exact-05.zip",
+        "size": 7188072,
+        "sha256": "022247c6dd0d86721a8f42c1aed8894f8d2ba20b5f629061ec878f65f10aedd2",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-previews-exact-05.zip",
+        "asset_id": 864116080
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "53fc861c4fd07a94da61ac71b037edb56b044bb82769b18d3b7564c2a5fe8010",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-previews-exact-06.zip",
+        "size": 6732919,
+        "sha256": "53fc861c4fd07a94da61ac71b037edb56b044bb82769b18d3b7564c2a5fe8010",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-previews-exact-06.zip",
+        "asset_id": 864117579
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "3671957119f60770c2770cd2ef7c35accc9a9f00aba6712acd0640bad5d81734",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj05-scan-exact-derivatives-20261211-v1",
+        "draft": false,
+        "name": "ncl-previews-exact-07.zip",
+        "size": 3565544,
+        "sha256": "3671957119f60770c2770cd2ef7c35accc9a9f00aba6712acd0640bad5d81734",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj05-scan-exact-derivatives-20261211-v1/ncl-previews-exact-07.zip",
+        "asset_id": 864118373
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj04-exact-evidence-20261211-v1",
+        "draft": false,
+        "name": "xj04-visual-evidence-20261207.zip",
+        "size": 47860790,
+        "sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj04-exact-evidence-20261211-v1/xj04-visual-evidence-20261207.zip",
+        "asset_id": 865187929
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "9f0bed1102ba8519d7d5f84077b452211f89f0bf05e998963c99ace2e8ec4eaf",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj01-exact-transfer-f-20261211-v1",
+        "draft": false,
+        "name": "SHA256SUMS",
+        "size": 103,
+        "sha256": "9f0bed1102ba8519d7d5f84077b452211f89f0bf05e998963c99ace2e8ec4eaf",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj01-exact-transfer-f-20261211-v1/SHA256SUMS",
+        "asset_id": 863583130
+      },
+      "aliases": []
+    },
+    {
+      "sha256": "cb3a4cee13d115018794ed76ed56f5bb66d4bec0d4587031cc8d62578690c445",
+      "canonical": {
+        "repository": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj01-exact-transfer-f-20261211-v1",
+        "draft": false,
+        "name": "XJ01-transfer-F-historical-input.zip",
+        "size": 250506605,
+        "sha256": "cb3a4cee13d115018794ed76ed56f5bb66d4bec0d4587031cc8d62578690c445",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj01-exact-transfer-f-20261211-v1/XJ01-transfer-F-historical-input.zip",
+        "asset_id": 863583132
+      },
+      "aliases": []
+    }
+  ],
+  "shared_pdf_targets": [
+    {
+      "sha256": "1431844869450c6db29188c144406b8458629671f5b0ab943a22c1a129988ce8",
+      "title": "薛立斋医学全书",
+      "top_level_release_matches": [],
+      "status": "UNCONFIRMED_PENDING_NESTED_BYTE_SEARCH"
+    },
+    {
+      "sha256": "23703d99e0279f6133badda00804934fadba20bc5e91852b6cd3b2216158a05e",
+      "title": "薛立齊醫案全集·婦人良方 卷1–3",
+      "top_level_release_matches": [],
+      "status": "UNCONFIRMED_PENDING_NESTED_BYTE_SEARCH"
+    }
+  ],
+  "known_verified": {
+    "xj04": {
+      "receipt": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2a43d4c0e6d3f0a9763737eca510461a3acd8ea2/research/expansion/xj04-furen-liangfang/handoff/FULL_GITHUB_ONLY_RESTORE_20261211.json",
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48780160058",
+      "count": 5,
+      "recipient": false
+    },
+    "xj05scan": {
+      "receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/8675f01696a10b75e5581acf460ae03554efb7f9/XJ-05-SCAN/archive_acceptance_20261211_release.json",
+      "count": 28,
+      "recipient": false
+    },
+    "cadal06040559": {
+      "canonical": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-e-20261211-v1/XJ01-transfer-E-XJ02-handoffs.zip",
+      "status": "reuse registered E package; member verification in XJ01 historical verifier; no duplicate upload"
+    }
+  }
+}
