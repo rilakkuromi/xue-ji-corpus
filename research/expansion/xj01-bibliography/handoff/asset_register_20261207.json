@@ -565,13 +565,106 @@
       ]
     },
     "storage": {
-      "current": "personal controlled Library staging folder: 中医大模型/XJ01_独立移交包_20261207",
+      "current": "GitHub published releases; previous Library only historical staging",
       "actual_same_account_readback": true,
-      "independent_account_destination": null,
+      "independent_account_destination": "rilakkuromi/xue-ji-corpus-assets",
       "recipient_access_verified": false,
       "public_repo_visibility": "public",
-      "publication": "No restricted PDFs or PNGs pushed to public GitHub. Authorized transfer destination must be registered and receiver must read bytes and run verification; staging alone is not acceptance."
-    }
+      "publication": "A-E published in public research repo under recorded source-specific conditions. F exact historical container in private asset repo only; do not disclose restricted wrapper or metadata."
+    },
+    "github_release_receipt": "handoff/GITHUB_ASSET_RELEASE_RECEIPT.json",
+    "github_release_packages": [
+      {
+        "filename": "XJ01-transfer-A-NCL-FRLF.zip",
+        "bytes": 172033613,
+        "sha256": "fd4d98e7a1d81f8306c6a6ed816a6a61e10a546c0df236aedee9d38fcc9f12d2",
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-transfer-abc-20261208-v1",
+        "release_id": 473140255,
+        "asset_id": 848309139,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-abc-20261208-v1/XJ01-transfer-A-NCL-FRLF.zip",
+        "visibility": "public",
+        "published": true,
+        "github_digest_matches": true,
+        "readback_workflow_run": 47968425854,
+        "readback_workflow_result": "success"
+      },
+      {
+        "filename": "XJ01-transfer-B-XJ03-original.zip",
+        "bytes": 252505480,
+        "sha256": "1b7efac619154d2e354a14890a2a0534155438313f49a289b520adb7d5b816e1",
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-transfer-abc-20261208-v1",
+        "release_id": 473140255,
+        "asset_id": 848309137,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-abc-20261208-v1/XJ01-transfer-B-XJ03-original.zip",
+        "visibility": "public",
+        "published": true,
+        "github_digest_matches": true,
+        "readback_workflow_run": 47968425854,
+        "readback_workflow_result": "success"
+      },
+      {
+        "filename": "XJ01-transfer-C-NCL-MYZZ-BYJL.zip",
+        "bytes": 189622058,
+        "sha256": "5443fdacfebb3f8d01a0b9e945655cd93126a4c375e2cbc09a4fec7e8d1b1126",
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-transfer-abc-20261208-v1",
+        "release_id": 473140255,
+        "asset_id": 848309140,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-abc-20261208-v1/XJ01-transfer-C-NCL-MYZZ-BYJL.zip",
+        "visibility": "public",
+        "published": true,
+        "github_digest_matches": true,
+        "readback_workflow_run": 47968425854,
+        "readback_workflow_result": "success"
+      },
+      {
+        "filename": "XJ01-transfer-D-NAJ-auxiliary.zip",
+        "bytes": 196085515,
+        "sha256": "ec3346e05a65a57e3d47060cb48cca1488e62be14b139d4de8f26f2b72a39d9a",
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-transfer-d-20261211-v1",
+        "release_id": 477603185,
+        "asset_id": 863407781,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-d-20261211-v1/XJ01-transfer-D-NAJ-auxiliary.zip",
+        "visibility": "public",
+        "published": true,
+        "github_digest_matches": true,
+        "readback_workflow_run": 48700871202,
+        "readback_workflow_result": "success"
+      },
+      {
+        "filename": "XJ01-transfer-E-XJ02-handoffs.zip",
+        "bytes": 169815160,
+        "sha256": "0f24019140d189418ba6821b2059f7794cbb37ddda8169b8a77b781126d977bf",
+        "repo": "rilakkuromi/xue-ji-corpus",
+        "tag": "xj01-exact-transfer-e-20261211-v1",
+        "release_id": 477641536,
+        "asset_id": 863565700,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-e-20261211-v1/XJ01-transfer-E-XJ02-handoffs.zip",
+        "visibility": "public",
+        "published": true,
+        "github_digest_matches": true,
+        "readback_workflow_run": 48707286475,
+        "readback_workflow_result": "success"
+      },
+      {
+        "filename": "XJ01-transfer-F-historical-input.zip",
+        "bytes": 250506605,
+        "sha256": "cb3a4cee13d115018794ed76ed56f5bb66d4bec0d4587031cc8d62578690c445",
+        "repo": "rilakkuromi/xue-ji-corpus-assets",
+        "tag": "xj01-exact-transfer-f-20261211-v1",
+        "release_id": 477645756,
+        "asset_id": 863583132,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj01-exact-transfer-f-20261211-v1/XJ01-transfer-F-historical-input.zip",
+        "visibility": "private",
+        "published": true,
+        "github_digest_matches": true,
+        "readback_workflow_run": 48708133350,
+        "readback_workflow_result": "success"
+      }
+    ]
   },
   "historical_boundary_restoration": {
     "count": 52,

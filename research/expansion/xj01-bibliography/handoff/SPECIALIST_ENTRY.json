@@ -13,19 +13,13 @@
   "verify_path": "research/expansion/xj01-bibliography/handoff/verify_transfer.py",
   "upload_path": "research/expansion/xj01-bibliography/handoff/upload_to_github.py",
   "release_receipt_path": "research/expansion/xj01-bibliography/handoff/GITHUB_ASSET_RELEASE_RECEIPT.json",
-  "release_receipt_status": "not_created",
-  "release_destination_proposal": {
-    "repo": "rilakkuromi/xue-ji-corpus-assets",
-    "tag": "xj01-transfer-20261207",
-    "exists": false,
-    "visibility_required": "private"
-  },
-  "acceptance": "BLOCKED_GITHUB_BINARY_UPLOAD_AND_RECIPIENT_ACCESS",
-  "agent_entry": "Project controller reads this entry, resolves latest specialist branch, validates fixed handoff and any actual release receipt; no separate prompt required. Do not start research to compensate for missing transfer. No receipt means no verified GitHub binary transfer.",
+  "release_receipt_status": "all_six_archived",
+  "acceptance": "GITHUB_ONLY_RESTORE_PASSED_RECIPIENT_PERMISSION_AND_OLD_DEVICE_SCOPE_OPEN",
+  "agent_entry": "Read current specialist branch HANDOFF and GITHUB_ASSET_RELEASE_RECEIPT.json. Download all six exact packages from registered GitHub Releases (private repository access required for F) and verify via pinned verify_transfer.py. No personal Library, old device, or separate prompt needed. Check combined restore and recipient authorization before accepting.",
   "validation": {
     "package_preflight": "Re-executed actual Python, 8/8 exact SHA256 matched. No upload attempted.",
-    "upload": "Still blocked. Current owner repository list has no dedicated private asset repository; no binary release upload operation; direct DNS unresolved and gh absent.",
-    "recipient_access": "not tested",
+    "upload": "6/6 exact original packages published; remote size/digest and individual release readback success. Process archive and manifest preserved.",
+    "recipient_access": "not yet tested with recipient account",
     "other_device_scope": "unknown external device data remains explicitly unverified",
     "accessible_local_inventory": {
       "instances": 91,
@@ -33,7 +27,21 @@
       "matched": 91,
       "unmatched": 0,
       "excluded_reproducible_cache": 1
+    },
+    "combined_restore": {
+      "repo": "rilakkuromi/xue-ji-corpus-assets",
+      "run_id": 48708294729,
+      "job_id": 149724907987,
+      "status": "completed",
+      "conclusion": "success",
+      "scope": "fresh private GitHub runner; reads public and private Releases, fixed manifest and historical verifier only"
     }
   },
-  "local_inventory_receipt_path": "research/expansion/xj01-bibliography/handoff/LOCAL_ASSET_CLOSURE_20261207.json"
+  "local_inventory_receipt_path": "research/expansion/xj01-bibliography/handoff/LOCAL_ASSET_CLOSURE_20261207.json",
+  "release_storage": {
+    "public_repo": "rilakkuromi/xue-ji-corpus",
+    "private_repo": "rilakkuromi/xue-ji-corpus-assets",
+    "private_repo_verified": true,
+    "receipt_path": "research/expansion/xj01-bibliography/handoff/GITHUB_ASSET_RELEASE_RECEIPT.json"
+  }
 }

@@ -86,7 +86,7 @@
       "status": "已受控归档",
       "priority": "P1",
       "evidence": "handoff/TRANSFER_MANIFEST.json; handoff/independent_transfer_receipt_20261207.json",
-      "next": "52/52历史SHA256完全匹配；包C保存，等待接收方授权回读"
+      "next": "52/52 exact images included in published C; prior GitHub-only restore passed."
     },
     {
       "id": "XJ01-T10",
@@ -110,7 +110,7 @@
       "status": "阻塞",
       "priority": "P0",
       "evidence": "handoff/asset_register_20261207.json",
-      "next": "六个包及过程包已在受控暂存区回读；管理员提供接收方授权位置，实际交付后独立验收"
+      "next": "All six packages now published in public and private GitHub Releases. Grant recipient read access to private asset repository and verify with independent account."
     },
     {
       "id": "XJ01-T13",
@@ -158,7 +158,7 @@
       "status": "已受控归档",
       "priority": "P0",
       "evidence": "handoff/TRANSFER_MANIFEST.json; handoff/independent_transfer_receipt_20261207.json",
-      "next": "实际跨账号授权、接收端独立校验；不扩大研究"
+      "next": "All six exact package releases and individual remote readbacks passed; combined fresh-runner restore passed; independent recipient access and unavailable historical devices still open."
     }
   ],
   "not_observed": {
@@ -180,10 +180,19 @@
   },
   "transfer_acceptance": {
     "criterion": "Independent new Agent uses GitHub and registered accessible assets only, without old device/account/conversations.",
-    "status": "blocked_pending_receiver_access_and_unknown_other_device_assets",
+    "status": "GITHUB_ONLY_RESTORE_PASSED_RECIPIENT_PERMISSION_AND_OLD_DEVICE_SCOPE_OPEN",
     "portable_restore_test": "passed",
     "independent_recipient_test": "not executed",
     "research_tasks": "unchanged; missing never-acquired originals and future research documented, not acceptance prerequisites unless prior acquired evidence exists",
-    "formal_ci": "prior failures remain documented; not a transfer criterion by itself"
+    "formal_ci": "prior failures remain documented; not a transfer criterion by itself",
+    "github_release_receipt": "handoff/GITHUB_ASSET_RELEASE_RECEIPT.json",
+    "github_only_restore": {
+      "repo": "rilakkuromi/xue-ji-corpus-assets",
+      "run_id": 48708294729,
+      "job_id": 149724907987,
+      "status": "completed",
+      "conclusion": "success",
+      "scope": "fresh private GitHub runner; reads public and private Releases, fixed manifest and historical verifier only"
+    }
   }
 }

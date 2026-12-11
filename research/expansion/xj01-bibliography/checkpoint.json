@@ -75,7 +75,9 @@
   "transfer": {
     "manifest": "handoff/TRANSFER_MANIFEST.json",
     "receipt": "handoff/independent_transfer_receipt_20261207.json",
-    "acceptance": "blocked_pending_receiver_access_and_other_device_inventory",
-    "new_research": false
+    "acceptance": "GITHUB_ONLY_RESTORE_PASSED_RECIPIENT_PERMISSION_AND_OLD_DEVICE_SCOPE_OPEN",
+    "new_research": false,
+    "release_receipt": "handoff/GITHUB_ASSET_RELEASE_RECEIPT.json",
+    "all_packages_published": true
   }
 }
