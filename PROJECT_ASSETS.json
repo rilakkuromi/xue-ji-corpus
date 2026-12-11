@@ -2220,9 +2220,11 @@
         "name": "lyjy-ncl-0010.pdf",
         "bytes": 24917861,
         "sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2",
-        "status": "SOURCE_FETCH_429_NOT_ARCHIVED",
-        "canonical": null,
-        "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf"
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/lyjy-ncl-0010.pdf",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+        "asset_id": 866037020,
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/d40787581296c6ea6f00ce29e93363dabf755f8a/audit/PROJECT_CORE_SOURCE_FOLLOWUP_ACCEPTANCE_20261211.json"
       },
       {
         "name": "nkcz-ncl-0009.pdf",
@@ -2244,9 +2246,11 @@
         "name": "wksy-ncl-0005.pdf",
         "bytes": 50231558,
         "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
-        "status": "SOURCE_FETCH_429_NOT_ARCHIVED",
-        "canonical": null,
-        "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf"
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/wksy-ncl-0005.pdf",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+        "asset_id": 866037026,
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/d40787581296c6ea6f00ce29e93363dabf755f8a/audit/PROJECT_CORE_SOURCE_FOLLOWUP_ACCEPTANCE_20261211.json"
       },
       {
         "name": "wyg-0763.djvu",
@@ -2260,17 +2264,21 @@
         "name": "ztly-ncl-0011.pdf",
         "bytes": 16189110,
         "sha256": "9856a213a331da98be8c2d16c4968a804893ad917fdd63229c70ec420045fb28",
-        "status": "SOURCE_FETCH_429_NOT_ARCHIVED",
-        "canonical": null,
-        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf"
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/ztly-ncl-0011.pdf",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+        "asset_id": 866037015,
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/d40787581296c6ea6f00ce29e93363dabf755f8a/audit/PROJECT_CORE_SOURCE_FOLLOWUP_ACCEPTANCE_20261211.json"
       },
       {
         "name": "ztly-waseda-00584-0040.pdf",
         "bytes": 18230197,
         "sha256": "057ee4f4561db68906bf07f59a253fc5cec19d57fa6078148de322b710e9be62",
-        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
-        "canonical": null,
-        "source_url": null
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/ztly-waseda-00584-0040.pdf",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/WUL-ya09_00584_0040_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+        "asset_id": 866037018,
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/d40787581296c6ea6f00ce29e93363dabf755f8a/audit/PROJECT_CORE_SOURCE_FOLLOWUP_ACCEPTANCE_20261211.json"
       }
     ],
     "expert_artifacts": [
@@ -2303,7 +2311,8 @@
         "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
         "canonical": null,
         "source_materialization": "NO_AUTHORIZED_RAW_PATH_IN_CURRENT_CONTEXT",
-        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json"
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json",
+        "source_location": "Original controlled file record found; raw byte retrieval unavailable in current authorized context; source-side recovery required."
       },
       {
         "name": "lizhai_expert_review_24_preflight.html",
@@ -2316,46 +2325,41 @@
         "name": "lizhai_expert_review_24_vernacular_preview.html",
         "bytes": 70395,
         "sha256": "b9e2e0f868174dbfbd433b96ee8fc991fae71db7acf54895e6635997f02b35ef",
-        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
-        "canonical": null,
-        "source_materialization": "NO_AUTHORIZED_RAW_PATH_IN_CURRENT_CONTEXT",
-        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json"
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/17e9d5426abc60f48ffff2097c7f50ca8fd15d93/EXPERT/legacy/lizhai_expert_review_24_vernacular_preview.html",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/f49d70f8cfde34b6afaee6fdb15264534ad16895/audit/PROJECT_EXPERT_AUX_EXACT_RECOVERY_20261211.json"
       },
       {
         "name": "lizhai_expert_review_24.html",
         "bytes": 54702,
         "sha256": "fb4e72cd84eb68effce8b1da61aec02b793546ae5ac123e5dbc0c35cfc2a8f43",
-        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
-        "canonical": null,
-        "source_materialization": "NO_AUTHORIZED_RAW_PATH_IN_CURRENT_CONTEXT",
-        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json"
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/e29af88d79ad1f821e5ed2140d96bb472d9b3479/EXPERT/legacy/lizhai_expert_review_24.html",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/f49d70f8cfde34b6afaee6fdb15264534ad16895/audit/PROJECT_EXPERT_AUX_EXACT_RECOVERY_20261211.json"
       },
       {
         "name": "lizhai_expert_review_pilot_01.html",
         "bytes": 20274,
         "sha256": "6eb2a66014a248be78816a98ceffa5b5e1c94fdba1e3f1087e9c9cb2b9cd71b2",
-        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
-        "canonical": null,
-        "source_materialization": "NO_AUTHORIZED_RAW_PATH_IN_CURRENT_CONTEXT",
-        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json"
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/b0d8d02bc2a682390ee23a1b60113e4d6cb16aef/EXPERT/legacy/lizhai_expert_review_pilot_01.html",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/f49d70f8cfde34b6afaee6fdb15264534ad16895/audit/PROJECT_EXPERT_AUX_EXACT_RECOVERY_20261211.json"
       },
       {
         "name": "lizhai_24_offline_assembler.html",
         "bytes": 11753,
         "sha256": "8c7ba31e282104e7d64a2fff24011c3705f9d17824f7929ef232674ecf7c356b",
-        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
-        "canonical": null,
-        "source_materialization": "NO_AUTHORIZED_RAW_PATH_IN_CURRENT_CONTEXT",
-        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json"
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/3ac877aee4cbe1489609dbf16e5f75a5fe87dc55/EXPERT/legacy/lizhai_24_offline_assembler.html",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/f49d70f8cfde34b6afaee6fdb15264534ad16895/audit/PROJECT_EXPERT_AUX_EXACT_RECOVERY_20261211.json"
       },
       {
         "name": "embed_lizhai_scans.py",
         "bytes": 4484,
         "sha256": "69e5130f824201eec2385900fbe58c80d5c6e73a8917ca6a76c0dea5a1f91497",
-        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
-        "canonical": null,
-        "source_materialization": "NO_AUTHORIZED_RAW_PATH_IN_CURRENT_CONTEXT",
-        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json"
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/4d2948310868249b37b805a6a3613911e1ebc005/EXPERT/legacy/embed_lizhai_scans.py",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/f49d70f8cfde34b6afaee6fdb15264534ad16895/audit/PROJECT_EXPERT_AUX_EXACT_RECOVERY_20261211.json"
       },
       {
         "name": "lizhai_vernacular_pilot_24.jsonl",
@@ -2407,9 +2411,17 @@
     "expert_legacy_recovery_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json",
     "target_recovery_summary": {
       "targets": 28,
-      "exact_remote_originals_or_exact_rebuilds": 10,
-      "not_confirmed": 18,
-      "notes": "5/10 raw sources, 5/11 expert artifacts including 2 exact rebuilds. Remaining target hashes do not establish actual loss; vault manifest and all unique objects require source-side reconciliation. No expert return file confirmed."
+      "exact_remote_originals_or_exact_rebuilds": 19,
+      "not_confirmed": 9,
+      "notes": "9/10 raw sources, 10/11 expert historical assets including 2 exact rebuilds. Nine target hashes remain unconfirmed; no inference of loss. Entire vault manifest and 1,169 unique objects require source-side reconciliation."
+    },
+    "core_source_followup_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/d40787581296c6ea6f00ce29e93363dabf755f8a/audit/PROJECT_CORE_SOURCE_FOLLOWUP_ACCEPTANCE_20261211.json",
+    "expert_aux_followup_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/f49d70f8cfde34b6afaee6fdb15264534ad16895/audit/PROJECT_EXPERT_AUX_EXACT_RECOVERY_20261211.json",
+    "additional_source_side_lead": {
+      "name": "xueji_scan_archive_checkpoint.zip",
+      "bytes": 137458240,
+      "status": "SOURCE_RECORD_FOUND_RAW_BYTES_NOT_AVAILABLE",
+      "scope": "Historical 2026-12-01 archive checkpoint (70-case stage), final 160-case images already verified. Historical construction and recovery records may contain unique materials; compare members against current fixed Git before deciding what to preserve. No exact package hash or raw bytes verified this round."
     }
   }
 }
