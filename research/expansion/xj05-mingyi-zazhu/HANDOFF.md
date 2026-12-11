@@ -1,3 +1,9 @@
+# 2026-12-11 专项归档收尾
+
+本专项已知资产的归档与独立恢复全部通过：PDF、DjVu、固定证据包及数据，NAJ后册4帧远端ZIP与逐图哈希亦已通过 [run 47975390498](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975390498)。SCAN 最新固定提交 e061995c747f23e7fae285e04ca03a69a5cc6c19。早期图像缺历史哈希；不能证明旧字节身份。未穷尽的原设备历史资产清查与接收账号访问测试，由归档方及项目总控统一完成；此两项不冒称已通过。接续以 [V21_ACCEPTANCE.json](V21_ACCEPTANCE.json) 为准；不需历史交流。以下旧批次状态由本节覆盖。
+
+---
+
 # V2.1 最新证据归档补充
 
 日本国立公文书馆302-0001后册（578183）第133–136帧已从同一官方画布恢复，4张3000×1935 JPEG均解码成功并发布 [Release](https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-naj-backmatter-20261208-v1)；独立远端重新下载ZIP与逐图哈希复验仍未返回。[实际作业](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975390498)。旧图无可比历史SHA256，不能宣称历史图像逐字节一致。SCAN最新固定交接 a07ee62ca2646705d006c573107bea58fcd42934。正式验收状态以 [V21_ACCEPTANCE.json](V21_ACCEPTANCE.json) 为准。
