@@ -20,10 +20,14 @@ A single, machine-checkable Markdown corpus of the eight medical books directly 
 
 The eight books: 內科摘要, 女科撮要, 正體類要, 口齒類要, 立齋外科發揮, 外科樞要, 癘瘍機要, 保嬰粹要.
 
+## Project handoff / 项目接管
+
+Start at [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md). Current development baseline and specialty commits are pinned there; main is not yet the full development baseline. The former upstream is historical reference only.
+
 ## Quick start
 
 ```sh
-git clone https://github.com/caic99/xue-ji-corpus && cd xue-ji-corpus
+git clone https://github.com/rilakkuromi/xue-ji-corpus && cd xue-ji-corpus
 python3 work/validate_complete_corpus.py   # expects: works 8, records 5361, errors 0
 python3 work/audit_corpus.py               # source-text digest must stay a719e844…27aa
 python3 work/check_retrieval_inheritance.py
