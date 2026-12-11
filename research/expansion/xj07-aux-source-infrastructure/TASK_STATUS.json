@@ -93,10 +93,11 @@
     {
       "id": "A13",
       "title": "新接手续访资产的授权与交叉接收",
-      "status": "blocked",
-      "next": "嘉靖与承应本三份 PDF 已在 GitHub Release 下载回验。日本馆藏七个 PDF/ZIP 的完全相同字节仍需独立归档和取件验证，馆方逐页索引留作对读入口。",
+      "status": "primary_research_branch",
+      "next": "10 份登记的 PDF/ZIP 已有 GitHub Release，均已下载复验。LOC 001 备用 ZIP 可由 Release 原 PDF 精确恢复。总控可从本记录接续。",
       "owner": "项目总控与接手方",
-      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj07-public-originals-20261207-v1"
+      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj07-naj-originals-20261208-v1",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48701860255"
     },
     {
       "id": "A14",

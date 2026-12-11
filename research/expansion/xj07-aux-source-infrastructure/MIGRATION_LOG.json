@@ -118,6 +118,23 @@
       ],
       "release_download_sha256": "matched",
       "handoff_docs_ci": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47780505824"
+    },
+    {
+      "type": "naj_release_readback",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj07-naj-originals-20261208-v1",
+      "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48701860255",
+      "verified_asset_ids": [
+        "naj-578375",
+        "naj-578376",
+        "naj-578379",
+        "naj-578377-partial",
+        "naj-original-part1",
+        "naj-original-part2",
+        "naj-original-part3"
+      ],
+      "release_download_sha256": "matched",
+      "authentication": "none",
+      "loc_001_zip": "exact reproduction tested against the historical ZIP"
     }
   ]
 }

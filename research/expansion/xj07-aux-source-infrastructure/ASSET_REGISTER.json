@@ -747,10 +747,16 @@
       "rights": "馆方二次利用政策见 https://www.digital.archives.go.jp/secondary-use，保留馆藏出处。",
       "library_file_id": "libfile_a419add88ca88191a30db1383476f03c",
       "local_workspace_relative_path": "XJ07-handoff/NAJ-578375-Waike-Xinfa-vol-1-3.pdf",
-      "state": "registered_controlled_copy",
+      "state": "github_release_verified",
       "controlled_url": "https://chatgpt.com/library?file_id=libfile_a419add88ca88191a30db1383476f03c&account_id=personal",
       "verification": "local_sha256",
-      "controlled_readback": "Library metadata and PDF page count verified; remote byte SHA-256 not independently re-run"
+      "controlled_readback": "Library metadata and PDF page count verified; remote byte SHA-256 not independently re-run",
+      "github_release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/NAJ-578375-Waike-Xinfa-vol-1-3.pdf",
+      "github_verification": {
+        "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48701860255",
+        "release_download_sha256": "matched",
+        "authentication": "none"
+      }
     },
     {
       "id": "naj-578376",
@@ -762,10 +768,16 @@
       "rights": "馆方二次利用政策见 https://www.digital.archives.go.jp/secondary-use，保留馆藏出处。",
       "library_file_id": "libfile_940f52a68f048191bfef7a1c82e6a807",
       "local_workspace_relative_path": "XJ07-handoff/NAJ-578376-Waike-Xinfa-vol-4-7.pdf",
-      "state": "registered_controlled_copy",
+      "state": "github_release_verified",
       "controlled_url": "https://chatgpt.com/library?file_id=libfile_940f52a68f048191bfef7a1c82e6a807&account_id=personal",
       "verification": "local_sha256",
-      "controlled_readback": "Library metadata and PDF page count verified; remote byte SHA-256 not independently re-run"
+      "controlled_readback": "Library metadata and PDF page count verified; remote byte SHA-256 not independently re-run",
+      "github_release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/NAJ-578376-Waike-Xinfa-vol-4-7.pdf",
+      "github_verification": {
+        "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48701860255",
+        "release_download_sha256": "matched",
+        "authentication": "none"
+      }
     },
     {
       "id": "naj-578379",
@@ -778,10 +790,16 @@
       "library_file_id": "libfile_16df372a1d0c819194c7fb9c013e61f2",
       "library_filename": "578379_３０２－０００１-0036.pdf",
       "local_workspace_relative_path": "XJ07-handoff/NAJ-578379-XJ07-source.pdf",
-      "state": "registered_controlled_copy",
+      "state": "github_release_verified",
       "controlled_url": "https://chatgpt.com/library?file_id=libfile_16df372a1d0c819194c7fb9c013e61f2&account_id=personal",
       "verification": "local_sha256",
-      "controlled_readback": "Library metadata and PDF page count verified; remote byte SHA-256 not independently re-run"
+      "controlled_readback": "Library metadata and PDF page count verified; remote byte SHA-256 not independently re-run",
+      "github_release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/NAJ-578379-XJ07-source.pdf",
+      "github_verification": {
+        "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48701860255",
+        "release_download_sha256": "matched",
+        "authentication": "none"
+      }
     },
     {
       "id": "naj-578377-partial",
@@ -792,14 +810,20 @@
       "source": "https://www.digital.archives.go.jp/img/en/578377",
       "rights": "馆方二次利用政策见 https://www.digital.archives.go.jp/secondary-use，保留馆藏出处。",
       "local_workspace_relative_path": "XJ07-handoff/NAJ-578377-XJ07-p096-p109.pdf",
-      "state": "registered_controlled_copy",
+      "state": "github_release_verified",
       "verification": "local_sha256",
       "recovery": "使用馆方来源按页获取，或取得工作区原件，再按 SHA-256 校验。馆方重新生成的 PDF 可能容器字节不同，留存新哈希及逐页对应。",
       "library_file_id": "libfile_30f393f6a9488191a09e7a910257f74b",
       "library_backing_file_id": "file_000000006f48820694ea0a70dc6c20f6",
       "controlled_url": "https://chatgpt.com/library?file_id=libfile_30f393f6a9488191a09e7a910257f74b&account_id=personal",
       "controlled_size_bytes": 13754857,
-      "controlled_readback": "远端已回读名称、字节数和页数；本轮未重算远端副本 SHA-256。"
+      "controlled_readback": "远端已回读名称、字节数和页数；本轮未重算远端副本 SHA-256。",
+      "github_release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/NAJ-578377-XJ07-p096-p109.pdf",
+      "github_verification": {
+        "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48701860255",
+        "release_download_sha256": "matched",
+        "authentication": "none"
+      }
     },
     {
       "id": "loc-001-original-zip",
@@ -817,11 +841,13 @@
       "library_backing_file_id": "file_00000000a1b482118ecb8e4cc868d88f",
       "controlled_url": "https://chatgpt.com/library?file_id=libfile_53b5cd1a2bbc8191af1148453d534b6d&account_id=personal",
       "controlled_size_bytes": 4966584,
-      "state": "registered_controlled_copy",
+      "state": "exactly_reproducible",
       "rights": "馆藏数字件按目录权利说明使用。",
       "source": "LOC/WDL 18718-001 馆方 PDF，保留原件字节。",
       "local_workspace_relative_path": "XJ07-handoff/LOC-WDL-18718-001-XJ07-original.zip",
-      "verification": "本地 SHA-256、ZIP CRC、逐项字节数及逐项 SHA-256；远端名称和字节数已回读。通过下载重算远端哈希受 DNS 阻塞。"
+      "verification": "本地 SHA-256、ZIP CRC、逐项字节数及逐项 SHA-256；远端名称和字节数已回读。通过下载重算远端哈希受 DNS 阻塞。",
+      "reconstruct_from": "loc-001",
+      "reconstruction_script": "restore_loc001_zip.py"
     },
     {
       "id": "naj-original-part1",
@@ -844,11 +870,17 @@
       "library_backing_file_id": "file_00000000302c8206a700687a3e9dde70",
       "controlled_url": "https://chatgpt.com/library?file_id=libfile_9b638701262481918275933fe982ded0&account_id=personal",
       "controlled_size_bytes": 65008580,
-      "state": "registered_controlled_copy",
+      "state": "github_release_verified",
       "rights": "日本国立公文书馆数字影像二次利用政策，保留馆藏及条目出处。",
       "source": "NAJ 578375/578376 馆方分段 PDF；下列各件为原始字节。",
       "local_workspace_relative_path": "XJ07-handoff/NAJ-XJ07-original-segments-part1.zip",
-      "verification": "本地 SHA-256、ZIP CRC、逐项字节数及逐项 SHA-256；远端名称和字节数已回读。通过下载重算远端哈希受 DNS 阻塞。"
+      "verification": "本地 SHA-256、ZIP CRC、逐项字节数及逐项 SHA-256；远端名称和字节数已回读。通过下载重算远端哈希受 DNS 阻塞。",
+      "github_release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/NAJ-XJ07-original-segments-part1.zip",
+      "github_verification": {
+        "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48701860255",
+        "release_download_sha256": "matched",
+        "authentication": "none"
+      }
     },
     {
       "id": "naj-original-part2",
@@ -871,11 +903,17 @@
       "library_backing_file_id": "file_0000000086d88206a717ec339bbb1629",
       "controlled_url": "https://chatgpt.com/library?file_id=libfile_7b65ea7fff7c8191a66d949acc59ede8&account_id=personal",
       "controlled_size_bytes": 65488150,
-      "state": "registered_controlled_copy",
+      "state": "github_release_verified",
       "rights": "日本国立公文书馆数字影像二次利用政策，保留馆藏及条目出处。",
       "source": "NAJ 578375/578376 馆方分段 PDF；下列各件为原始字节。",
       "local_workspace_relative_path": "XJ07-handoff/NAJ-XJ07-original-segments-part2.zip",
-      "verification": "本地 SHA-256、ZIP CRC、逐项字节数及逐项 SHA-256；远端名称和字节数已回读。通过下载重算远端哈希受 DNS 阻塞。"
+      "verification": "本地 SHA-256、ZIP CRC、逐项字节数及逐项 SHA-256；远端名称和字节数已回读。通过下载重算远端哈希受 DNS 阻塞。",
+      "github_release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/NAJ-XJ07-original-segments-part2.zip",
+      "github_verification": {
+        "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48701860255",
+        "release_download_sha256": "matched",
+        "authentication": "none"
+      }
     },
     {
       "id": "naj-original-part3",
@@ -903,11 +941,17 @@
       "library_backing_file_id": "file_00000000205c8206b879679bb165c55c",
       "controlled_url": "https://chatgpt.com/library?file_id=libfile_b8e92bded750819187a5837e02a7e56c&account_id=personal",
       "controlled_size_bytes": 65587386,
-      "state": "registered_controlled_copy",
+      "state": "github_release_verified",
       "rights": "日本国立公文书馆数字影像二次利用政策，保留馆藏及条目出处。",
       "source": "NAJ 578375/578376 馆方分段 PDF；下列各件为原始字节。",
       "local_workspace_relative_path": "XJ07-handoff/NAJ-XJ07-original-segments-part3.zip",
-      "verification": "本地 SHA-256、ZIP CRC、逐项字节数及逐项 SHA-256；远端名称和字节数已回读。通过下载重算远端哈希受 DNS 阻塞。"
+      "verification": "本地 SHA-256、ZIP CRC、逐项字节数及逐项 SHA-256；远端名称和字节数已回读。通过下载重算远端哈希受 DNS 阻塞。",
+      "github_release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj07-naj-originals-20261208-v1/NAJ-XJ07-original-segments-part3.zip",
+      "github_verification": {
+        "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48701860255",
+        "release_download_sha256": "matched",
+        "authentication": "none"
+      }
     }
   ],
   "note": "各登记资产逐条以固定 SHA 查询。主研究路径只用于依赖与来源追踪，其未落地至本机的项目用 Git 对象 SHA 识别。原始二进制保留来源、哈希和本地相对路径；共享账号权限需另行确认。",
@@ -985,5 +1029,10 @@
     "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj07-public-originals-20261207-v1",
     "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47810898159",
     "archive_commit": "7a1e3044ab31525f19c3c3a50a6782d2956658eb"
+  },
+  "naj_release": {
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj07-naj-originals-20261208-v1",
+    "workflow": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48701860255",
+    "verified_commit": "69cfc4c36c84c54f47b516db9264fb410225c95e"
   }
 }
