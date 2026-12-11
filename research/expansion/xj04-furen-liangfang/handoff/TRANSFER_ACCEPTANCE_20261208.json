@@ -6,7 +6,7 @@
     {
       "id": 1,
       "name": "Controlled assets",
-      "status": "github_only_partial_4_of_5",
+      "status": "github_remote_readback_5_of_5_recipient_access_pending",
       "assets": 5,
       "parts": 26,
       "bytes": 237028989,
@@ -16,9 +16,9 @@
       "internal_validation": "4 ZIP CRC PASS; four CADAL members, 108 visual evidence files, decoder three package hashes; NCL 784 pages",
       "manifest": "handoff/GITHUB_ASSET_RECEIPT_20261208.json",
       "restore_program": "handoff/recover_github_assets.py",
-      "remaining": "Authorized retry 47975409836 passed for four exact packages; historical image ZIP independently reconstructed from five source groups, 108/108 hashes and CRC passed. No remote upload of fifth package; proposed private repo lookup 404 under active connector; recipient-account access untested.",
-      "github_packages": 4,
-      "github_bytes": 189168199
+      "remaining": "Three restricted draft Release packages still require migration to a private published Release or actual recipient access proof; full five-package recovery from one fresh authorized environment not yet run. Original device audit and recipient identity test pending.",
+      "github_packages": 5,
+      "github_bytes": 237028989
     },
     {
       "id": 2,
@@ -32,12 +32,15 @@
     {
       "id": 3,
       "name": "Engineering verification",
-      "status": "prior_failure_resolved_new_commits_pending_ci",
+      "status": "latest_observed_pre_correction_ci_passed",
       "passing_run": 47812672440,
       "passing_commit": "2bd4a5398e143e6376a1e55403b2313fc0362e31",
       "local_restore_script_blob": "68d943dfded95b91d50ff52ec9f4dbab117c1e67",
       "source_sha": "f8fd1242d120cca8eb2d1d6fbff66412919e8cb3",
-      "new_runs": "Inspect actual current head CI; do not treat queued as passed."
+      "new_runs": "Inspect actual current head CI; do not treat queued as passed.",
+      "latest_observed_commit": "6d40f231f498e7efce8058c5d83e98328c17d969",
+      "latest_observed_run": 48699571409,
+      "latest_observed_conclusion": "success"
     },
     {
       "id": 4,
@@ -62,7 +65,7 @@
     "authorized_retry_conclusion": "success (partial recovery only)",
     "authorized_retry_job": 147171458638
   },
-  "global_acceptance": "NOT_FINAL: 4/5 GitHub assets; exact missing ZIP recovered locally but not uploaded; draft actual recipient access and original device audit remain; no final Space/Library dependency accepted.",
+  "global_acceptance": "NOT_FINAL: 5/5 exact packages now in GitHub, separate remote readbacks passed; three draft packages, full independent five-package recovery, recipient identity and original device audit remain unclosed.",
   "no_main_change": true,
   "continuation_20261211": {
     "authorized_by_sender": true,
@@ -87,5 +90,21 @@
     "remote_packages": 4,
     "required_packages": 5,
     "acceptance": "NOT_FINAL"
+  },
+  "last_updated": "2026-12-11",
+  "latest_private_archive": {
+    "repo": "rilakkuromi/xue-ji-corpus-assets",
+    "visibility": "private",
+    "branch": "archive/xj04-exact-evidence",
+    "commit": "625c442feb96e157fe68d9a2f7484e450520c318",
+    "tag": "xj04-exact-evidence-20261211-v1",
+    "run": 48777543634,
+    "job": 149957212039,
+    "conclusion": "success",
+    "verified_bytes": 47860790,
+    "sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08",
+    "crc": "PASS",
+    "image_hashes": 108,
+    "remote_download_sha256": "PASS"
   }
 }
