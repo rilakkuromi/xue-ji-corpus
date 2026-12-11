@@ -44,13 +44,13 @@
     },
     {
       "branch": "research/xj04-furen-liangfang",
-      "sha": "875d9505a8629986c2759efd04b4c52bf25196d7",
+      "sha": "1126894294a5304c37e406cd360a43a35c94d39b",
       "path": "research/expansion/xj04-furen-liangfang/HANDOFF.md",
-      "blob_sha": "117b7a4a110b9c688fa678057c93de7c2fac7e36",
+      "blob_sha": "5ffdb44c7610e32ed770e1de4caa831b07c416be",
       "status": "v21_five_packages_remote_verified_not_final",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/875d9505a8629986c2759efd04b4c52bf25196d7/research/expansion/xj04-furen-liangfang/HANDOFF.md",
-      "asset_manifest_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/875d9505a8629986c2759efd04b4c52bf25196d7/research/expansion/xj04-furen-liangfang/handoff/GITHUB_ASSET_RECEIPT_20261208.json",
-      "acceptance_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/875d9505a8629986c2759efd04b4c52bf25196d7/research/expansion/xj04-furen-liangfang/handoff/TRANSFER_ACCEPTANCE_20261208.json",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/1126894294a5304c37e406cd360a43a35c94d39b/research/expansion/xj04-furen-liangfang/HANDOFF.md",
+      "asset_manifest_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/1126894294a5304c37e406cd360a43a35c94d39b/research/expansion/xj04-furen-liangfang/handoff/GITHUB_ASSET_RECEIPT_20261208.json",
+      "acceptance_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/1126894294a5304c37e406cd360a43a35c94d39b/research/expansion/xj04-furen-liangfang/handoff/TRANSFER_ACCEPTANCE_20261208.json",
       "asset_status": {
         "package_count": 5,
         "github_verified_packages": 5,
@@ -79,7 +79,11 @@
         "private_evidence_archive_commit": "625c442feb96e157fe68d9a2f7484e450520c318",
         "private_evidence_readback": "PASS",
         "draft_packages_remaining": 3,
-        "full_independent_five_package_recovery": "not yet performed"
+        "full_independent_five_package_recovery": "not yet performed",
+        "migration_script_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/1126894294a5304c37e406cd360a43a35c94d39b/research/expansion/xj04-furen-liangfang/handoff/migrate_private_support_and_verify.py",
+        "private_read_only_audit_run": 48780160058,
+        "private_read_only_audit_status": "in_progress_when_checked",
+        "private_read_only_audit_commit": "498232962a55aba9633f8ea57d7a8c6f40f37090"
       },
       "observed_date": "2026-12-11",
       "partial_recovery_run": 47975409836
