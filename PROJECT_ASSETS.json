@@ -209,7 +209,17 @@
         "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-e-20261211-v1/XJ01-transfer-E-XJ02-handoffs.zip",
         "asset_id": 863565700
       },
-      "aliases": []
+      "aliases": [],
+      "historical_transport_alias": {
+        "location": "rilakkuromi/xue-ji-corpus@08a36c532a92dd2b3f2293d15447a40801d278b1:XJ01-transfer-E-XJ02-handoffs.zip",
+        "manifest": "research/expansion/xj01-bibliography/handoff/binary-transport/CHUNKS.json",
+        "sha256": "0f24019140d189418ba6821b2059f7794cbb37ddda8169b8a77b781126d977bf",
+        "bytes": 169815160,
+        "manifest_chunks": 81,
+        "method": "formal_release_exact_hash",
+        "canonical_release_verified": true,
+        "not_required_for_recovery": true
+      }
     },
     {
       "sha256": "ffeecfba4553cb65d1972ff87ec3d3d04e0502d9c944296b4edae65e6346408d",
@@ -237,7 +247,17 @@
         "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-d-20261211-v1/XJ01-transfer-D-NAJ-auxiliary.zip",
         "asset_id": 863407781
       },
-      "aliases": []
+      "aliases": [],
+      "historical_transport_alias": {
+        "location": "rilakkuromi/xue-ji-corpus@08a36c532a92dd2b3f2293d15447a40801d278b1:XJ01-transfer-D-NAJ-auxiliary.zip",
+        "manifest": "research/expansion/xj01-bibliography/handoff/binary-transport/CHUNKS.json",
+        "sha256": "ec3346e05a65a57e3d47060cb48cca1488e62be14b139d4de8f26f2b72a39d9a",
+        "bytes": 196085515,
+        "manifest_chunks": 94,
+        "method": "formal_release_exact_hash",
+        "canonical_release_verified": true,
+        "not_required_for_recovery": true
+      }
     },
     {
       "sha256": "b6c30d2223450fff4f7179346b86ba4e638fc88b4cdd36ffd6fead7ac9b246fb",
@@ -657,7 +677,17 @@
         "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj06-rendered-witnesses-v1/rendered_witnesses.zip",
         "asset_id": 845441157
       },
-      "aliases": []
+      "aliases": [],
+      "historical_transport_alias": {
+        "location": "rilakkuromi/xue-ji-corpus@3975886f1435b527ec4f45c266595e4547a892ba:rendered_witnesses.zip",
+        "manifest": "research/expansion/xj06-ophthalmology-diagnostics/archive/rendered-witnesses-v1/chunks.json",
+        "sha256": "fd267307c36e3887de31a1856cee0e213d3467ff6a29ffdc585372c10859cced",
+        "bytes": 27039585,
+        "manifest_chunks": 26,
+        "method": "verified_chunk_reassembly",
+        "canonical_release_verified": true,
+        "not_required_for_recovery": true
+      }
     },
     {
       "sha256": "6d1115c01123829879ec9ec41feb96534a0d8d9de6f57672b88757788e2fbde2",
@@ -1875,7 +1905,17 @@
         "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj04-exact-evidence-20261211-v1/xj04-visual-evidence-20261207.zip",
         "asset_id": 865187929
       },
-      "aliases": []
+      "aliases": [],
+      "historical_transport_alias": {
+        "location": "rilakkuromi/xue-ji-corpus-assets@625c442feb96e157fe68d9a2f7484e450520c318:xj04-visual-evidence-20261207.zip",
+        "manifest": "xj04/evidence/manifest.json",
+        "sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08",
+        "bytes": 47860790,
+        "manifest_chunks": 23,
+        "method": "verified_chunk_reassembly",
+        "canonical_release_verified": true,
+        "not_required_for_recovery": true
+      }
     },
     {
       "sha256": "9f0bed1102ba8519d7d5f84077b452211f89f0bf05e998963c99ace2e8ec4eaf",
@@ -1911,19 +1951,23 @@
       "sha256": "1431844869450c6db29188c144406b8458629671f5b0ab943a22c1a129988ce8",
       "title": "薛立斋医学全书",
       "top_level_release_matches": [],
-      "status": "NO_MATCH_IN_SCANNED_PAYLOADS__SPLIT_ALIAS_VERIFICATION_PENDING",
+      "status": "GAP_NOT_FOUND_IN_AUDITED_GITHUB_PAYLOADS",
       "bytes": 40994245,
       "original_device_evidence": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2ac523534f67c0af0bdc34529017fa8c2f10191e/knowledge_engineering/ke01_symptom_semantics/legacy_shared_discoveries_20261208.json",
-      "rights": "No established transfer permission; do not publish or claim archived"
+      "rights": "No established transfer permission; do not publish or claim archived",
+      "canonical": null,
+      "required_action": "Original-device exact SHA-256 verification and transfer permission review; private archive only when lawful; otherwise explicit unresolved gap."
     },
     {
       "sha256": "23703d99e0279f6133badda00804934fadba20bc5e91852b6cd3b2216158a05e",
       "title": "薛立齊醫案全集·婦人良方 卷1–3",
       "top_level_release_matches": [],
-      "status": "NO_MATCH_IN_SCANNED_PAYLOADS__SPLIT_ALIAS_VERIFICATION_PENDING",
+      "status": "GAP_NOT_FOUND_IN_AUDITED_GITHUB_PAYLOADS",
       "bytes": 43538042,
       "original_device_evidence": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2ac523534f67c0af0bdc34529017fa8c2f10191e/knowledge_engineering/ke01_symptom_semantics/legacy_shared_discoveries_20261208.json",
-      "rights": "No established transfer permission; do not publish or claim archived"
+      "rights": "No established transfer permission; do not publish or claim archived",
+      "canonical": null,
+      "required_action": "Original-device exact SHA-256 verification and transfer permission review; private archive only when lawful; otherwise explicit unresolved gap."
     }
   ],
   "known_verified": {
@@ -1931,19 +1975,37 @@
       "receipt": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2a43d4c0e6d3f0a9763737eca510461a3acd8ea2/research/expansion/xj04-furen-liangfang/handoff/FULL_GITHUB_ONLY_RESTORE_20261211.json",
       "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48780160058",
       "count": 5,
-      "recipient": false
+      "recipient": false,
+      "bytes": 237028989,
+      "private_releases": [
+        "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj04-exact-support-20261211-v1",
+        "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj04-exact-evidence-20261211-v1"
+      ]
     },
     "xj05scan": {
       "receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/8675f01696a10b75e5581acf460ae03554efb7f9/XJ-05-SCAN/archive_acceptance_20261211_release.json",
       "count": 28,
-      "recipient": false
+      "recipient": false,
+      "bytes": 185049470,
+      "git_zip": {
+        "sha": "da0fa1695fd5b8649212882ba4c28bc61c08ddbe",
+        "path": "XJ-05-SCAN/remaining-local-records-01.zip",
+        "sha256": "f452ef7295c2595b40766a6e338091ce460955b9a5693b968251efb358483be5"
+      },
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj05-scan-exact-derivatives-20261211-v1"
     },
     "cadal06040559": {
       "canonical": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-e-20261211-v1/XJ01-transfer-E-XJ02-handoffs.zip",
-      "status": "reuse registered E package; member verification in XJ01 historical verifier; no duplicate upload",
+      "status": "INDEPENDENT_RESTORE_VERIFIED",
       "sha256": "a927629c0c67bc0d3c73b5495dd24a07f035d4717c806d055e1f699ab226e551",
       "bytes": 4626877,
-      "canonical_package": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-e-20261211-v1/XJ01-transfer-E-XJ02-handoffs.zip"
+      "canonical_package": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-e-20261211-v1/XJ01-transfer-E-XJ02-handoffs.zip",
+      "member": "original_archives/xj02_scan_handoff.zip!sources/cadal/CADAL06040559.djvu",
+      "alias_members": [
+        "original_archives/xj02_scan_priority.zip!sources/cadal/CADAL06040559.djvu"
+      ],
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48785618309",
+      "recipient": false
     }
   },
   "dedup_summary": {
@@ -1992,7 +2054,63 @@
     "unique_payload_sha256_count": 269,
     "status": "partial_unreadable_items",
     "receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/1dacf71f995f14f4f2904cbdf2d0e9536938f6a9/audit/PROJECT_SHARED_PDF_SEARCH_20261211.json",
-    "chunk_followup": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48785174627"
+    "chunk_followup": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48785174627",
+    "chunk_followup_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/5df903dbf627f065f7da1db6936de9a6b66bfc12/audit/PROJECT_SHARED_PDF_CHUNK_SEARCH_20261211.json",
+    "chunk_followup_result": {
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48785618309",
+      "job": 149985075737,
+      "first_attempt": 48785174627,
+      "first_attempt_issue": "XJ01 historical D/E transport incomplete at pinned manifest commit; formal releases used and exact manifest hashes checked",
+      "matches": [
+        {
+          "path": "rilakkuromi/xue-ji-corpus@08a36c532a92dd2b3f2293d15447a40801d278b1:XJ01-transfer-E-XJ02-handoffs.zip!original_archives/xj02_scan_handoff.zip!sources/cadal/CADAL06040559.djvu",
+          "sha256": "a927629c0c67bc0d3c73b5495dd24a07f035d4717c806d055e1f699ab226e551",
+          "bytes": 4626877
+        },
+        {
+          "path": "rilakkuromi/xue-ji-corpus@08a36c532a92dd2b3f2293d15447a40801d278b1:XJ01-transfer-E-XJ02-handoffs.zip!original_archives/xj02_scan_priority.zip!sources/cadal/CADAL06040559.djvu",
+          "sha256": "a927629c0c67bc0d3c73b5495dd24a07f035d4717c806d055e1f699ab226e551",
+          "bytes": 4626877
+        }
+      ],
+      "archives": [
+        {
+          "location": "rilakkuromi/xue-ji-corpus@08a36c532a92dd2b3f2293d15447a40801d278b1:XJ01-transfer-D-NAJ-auxiliary.zip",
+          "manifest": "research/expansion/xj01-bibliography/handoff/binary-transport/CHUNKS.json",
+          "sha256": "ec3346e05a65a57e3d47060cb48cca1488e62be14b139d4de8f26f2b72a39d9a",
+          "bytes": 196085515,
+          "manifest_chunks": 94,
+          "method": "formal_release_exact_hash"
+        },
+        {
+          "location": "rilakkuromi/xue-ji-corpus@08a36c532a92dd2b3f2293d15447a40801d278b1:XJ01-transfer-E-XJ02-handoffs.zip",
+          "manifest": "research/expansion/xj01-bibliography/handoff/binary-transport/CHUNKS.json",
+          "sha256": "0f24019140d189418ba6821b2059f7794cbb37ddda8169b8a77b781126d977bf",
+          "bytes": 169815160,
+          "manifest_chunks": 81,
+          "method": "formal_release_exact_hash"
+        },
+        {
+          "location": "rilakkuromi/xue-ji-corpus@3975886f1435b527ec4f45c266595e4547a892ba:rendered_witnesses.zip",
+          "manifest": "research/expansion/xj06-ophthalmology-diagnostics/archive/rendered-witnesses-v1/chunks.json",
+          "sha256": "fd267307c36e3887de31a1856cee0e213d3467ff6a29ffdc585372c10859cced",
+          "bytes": 27039585,
+          "manifest_chunks": 26,
+          "method": "verified_chunk_reassembly"
+        },
+        {
+          "location": "rilakkuromi/xue-ji-corpus-assets@625c442feb96e157fe68d9a2f7484e450520c318:xj04-visual-evidence-20261207.zip",
+          "manifest": "xj04/evidence/manifest.json",
+          "sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08",
+          "bytes": 47860790,
+          "manifest_chunks": 23,
+          "method": "verified_chunk_reassembly"
+        }
+      ],
+      "errors": [],
+      "nested_members": 536
+    },
+    "final_disposition": "No requested PDF SHA-256 matched within audited scope. All four initial partial archive errors resolved by exact whole archive hash verification and nested ZIP scan; historical D/E chunk paths themselves remain incomplete/noncanonical."
   },
   "original_device_unconfirmed": [
     {
