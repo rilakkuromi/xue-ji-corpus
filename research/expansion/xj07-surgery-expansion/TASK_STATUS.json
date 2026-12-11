@@ -116,9 +116,9 @@
     {
       "id": "ACCESS",
       "title": "原件跨Agent读取及核哈希",
-      "status": "blocked",
-      "evidence": "Three original PDFs on GitHub Release with matching digests; seven controlled files recovered and hashed (four ZIPs, three PDFs); three earlier NAJ PDF attachments deny raw retrieval. Seven original Xinfa segments recovered and hash matched from three ZIPs. Recipient-independent NAJ storage not verified.",
-      "next": "Archive verified NAJ segment ZIPs and partial PDF in permission-compliant recipient-accessible storage, and recover exact 578379 original. Preserve merged derivatives or reproducible source mapping. Verify without old account. No new research.",
+      "status": "primary_research_branch",
+      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj07-naj-originals-20261208-v1 · https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48701860255",
+      "next": "七件日本馆藏文件已完成匿名回下载和哈希核验。当前登记资产均可从 GitHub 取件或精确恢复。",
       "depends_on": [
         "AUX"
       ]
@@ -134,9 +134,9 @@
     {
       "id": "CI",
       "title": "当前提交全量与专项校验",
-      "status": "blocked",
-      "evidence": "Previous handoff commit 8726a062b failed publication metadata check, HANDOFF.md line 19; all earlier checks passed; simplified reproduction skipped.",
-      "next": "Recheck corrective commit CI; preserve original rules.",
+      "status": "primary_research_branch",
+      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47811949828",
+      "next": "上一交接版本全量 CI 已通过。本次文档更新的 CI 可单独查看。",
       "depends_on": []
     },
     {
