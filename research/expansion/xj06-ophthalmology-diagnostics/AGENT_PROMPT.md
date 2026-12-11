@@ -6,3 +6,5 @@ P0 读取已通过的 replay_receipt.json 及 LOCAL_ASSET_AUDIT_RECEIPT.json，�
 
 独立原生复现已验收通过： https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47970406800 ，固定收据 be952317e63b3ee9f1604e22fec68ea45aeef6e3，326/326计算投影、45/45原文跨度一致；824候选元数据另经独立JavaScript核验。读取本目录 replay_receipt.json 和 verify_replay.py 即可核实或重跑。全部可访问历史资产已按哈希归档；未挂载原设备不作为接续依赖，若未来发现明确新增资产再按规范补归档。
 V2.1：接续前阅读 V21_ACCEPTANCE.json。历史已通过的恢复证据与本轮未执行的公开下载/接收账号测试区分；未知原设备范围由有权限者核查，不要求接收方访问原账号或原设备。只使用GitHub登记的公开或授权资产。
+
+2026-12-11更新：V21-01已关闭，公开匿名恢复运行47975108064实际日志通过，读取 V21_PUBLISHED_RESTORE_RECEIPT.json。无须等待原设备清查才能读取已知资产；移交方仍负责未知原设备范围核查。项目级入口及接收账号授权由总控处理，不新增研究。

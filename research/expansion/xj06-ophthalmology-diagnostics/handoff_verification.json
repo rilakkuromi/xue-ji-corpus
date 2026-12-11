@@ -216,5 +216,14 @@
     "commit": "1038b71b2fa33ca79cb0bebd32896e14fb0bc7ae",
     "run": 47968614729,
     "conclusion": "success"
+  },
+  "v21_published_restore": {
+    "run_id": 47975108064,
+    "job_id": 147170482110,
+    "conclusion": "success",
+    "receipt": "V21_PUBLISHED_RESTORE_RECEIPT.json",
+    "verified_on": "2026-12-11",
+    "named_recipient_test": false,
+    "full_page_decode": false
   }
 }

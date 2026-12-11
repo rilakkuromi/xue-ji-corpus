@@ -11,3 +11,5 @@ Both releases are published, actual draft download byte comparison and member ch
 - Recipient checks both downloads against the listed SHA256 and the member manifests. No private account, prior execution environment or manual asset transfer is required for these known assets.
 
 V2.1: the published assets and previous actual runner logs were checked again; fresh binary download in this runtime was blocked by DNS. Prefer the published ZIPs, not external-source re-fetch. The exact legacy wrapper is not required. See V21_ACCEPTANCE.json for acceptance limitations.
+
+2026-12-11 update: independent public restore run 47975108064 completed successfully. Both published ZIP sizes, SHA256 and CRC, all six PDF member SHA256 and page counts (1499), and all 39 image SHA256 verified. See V21_PUBLISHED_RESTORE_RECEIPT.json. Prior local DNS limitation did not prevent this independent runner recovery. No further download from original sources required for known assets.

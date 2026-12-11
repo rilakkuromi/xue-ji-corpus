@@ -1,0 +1,371 @@
+{
+  "verified_on": "2026-12-11",
+  "executed_at": "2026-12-08T03:05:27Z",
+  "run_id": 47975108064,
+  "job_id": 147170482110,
+  "commit": "631ce1963a84a4cb51b6487bdfaf70e4c2547069",
+  "conclusion": "success",
+  "workflow_blob": "8b52929c4d98faedb494fd6374ecefb942d94930",
+  "script_blob": "d01b7640520f9f86fd3a2c19329e804aafcadc8a",
+  "download_authentication": "none; curl -fL to public release assets; checkout persist-credentials false",
+  "zip_checks": [
+    {
+      "name": "originals.zip",
+      "bytes": 257599844,
+      "sha256": "d09cb6a4328bc62d64eb9fe819efef105d0567a7e1ab20f241e0f5361e84be83",
+      "crc": "pass"
+    },
+    {
+      "name": "renders.zip",
+      "bytes": 27039585,
+      "sha256": "fd267307c36e3887de31a1856cee0e213d3467ff6a29ffdc585372c10859cced",
+      "crc": "pass"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "NCL-06248-0007",
+      "bytes": 27693418,
+      "pages": 115,
+      "sha256": "21ced64f64c77413fe2dc065dc96b0b522e8ffe36c52923cdfae135e8c95f028",
+      "verified": true
+    },
+    {
+      "id": "NLC892-CBM1393-371808",
+      "bytes": 18630489,
+      "pages": 61,
+      "sha256": "5069a0e833aee7f67ad2deda3a693acb93b47f35608b737bff34216121479d7f",
+      "verified": true
+    },
+    {
+      "id": "NCL-05998",
+      "bytes": 18472873,
+      "pages": 23,
+      "sha256": "e2575bdda2032d3c11ee4eb74570fffea4670949e32edf80abd1ff93d308191c",
+      "verified": true
+    },
+    {
+      "id": "NLC892-1240-204834",
+      "bytes": 6208806,
+      "pages": 25,
+      "sha256": "f3a3ebf6abb6d372023b89d9b44f23b90cf49e5eb13d5f0dea99faac568dd4c3",
+      "verified": true
+    },
+    {
+      "id": "NCL-06003",
+      "bytes": 108302024,
+      "pages": 958,
+      "sha256": "5eced7e3be53d3152062d125b3f6ea3850723f165dea5d9295b3e7133dcc4746",
+      "verified": true
+    },
+    {
+      "id": "NCL-06248-0003",
+      "bytes": 78291538,
+      "pages": 317,
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "verified": true
+    }
+  ],
+  "images": [
+    {
+      "name": "e0ee3a93096f_NCL-06248-0007_71.jpg",
+      "bytes": 679420,
+      "sha256": "e0ee3a93096f48ff7ade8a7eb4df89da42606c58d917d3dab7c616a8d2486485",
+      "verified": true
+    },
+    {
+      "name": "8dd0bcca9a7a_NCL-06248-0007_72.jpg",
+      "bytes": 651727,
+      "sha256": "8dd0bcca9a7a16e0f8b718f862ccd64de71f5f83cab27be9823176a9cc9a4ae7",
+      "verified": true
+    },
+    {
+      "name": "c2b871b15c91_NCL-06248-0007_73.jpg",
+      "bytes": 727186,
+      "sha256": "c2b871b15c914dfc13fa0c520c4841f816ecf2a26b42d08aa2c9fa5cbcee5ed6",
+      "verified": true
+    },
+    {
+      "name": "4a00dfa8f954_NCL-06248-0007_74.jpg",
+      "bytes": 665250,
+      "sha256": "4a00dfa8f95400eaeebf8a4f9a09a994f2747d90954351b9f8ed249ca493db0d",
+      "verified": true
+    },
+    {
+      "name": "e54d1d4ea655_NCL-06248-0007_75.jpg",
+      "bytes": 711144,
+      "sha256": "e54d1d4ea65526cd868f03f515c9f3f84f311ad55626e5f8202de1e097e0acc0",
+      "verified": true
+    },
+    {
+      "name": "197931bf7ce6_NCL-06248-0007_76.jpg",
+      "bytes": 629093,
+      "sha256": "197931bf7ce6ad760c613987d784e8591edaa855adfb6c66e9d7a4fc6a99616e",
+      "verified": true
+    },
+    {
+      "name": "d03a43228659_NCL-06248-0007_77.jpg",
+      "bytes": 669523,
+      "sha256": "d03a43228659de642f3d5d9d4aea6da1ed986d9809765b56f3ee2f382f9489e0",
+      "verified": true
+    },
+    {
+      "name": "334f3100ddf1_NCL-06248-0007_78.jpg",
+      "bytes": 632788,
+      "sha256": "334f3100ddf16377310fbd1b612fec4b7b6eb3ef203c9e18b2d5bdcfd399ecde",
+      "verified": true
+    },
+    {
+      "name": "084455e116f7_NLC892-CBM1393-371808_28.jpg",
+      "bytes": 341709,
+      "sha256": "084455e116f7bf356ebc3bc54882792ed26cb09058838d64fd87a50b9fa04cf1",
+      "verified": true
+    },
+    {
+      "name": "91becdcded40_NLC892-CBM1393-371808_29.jpg",
+      "bytes": 339326,
+      "sha256": "91becdcded403f35ab83f9acef4c4064a30319f447d9baa17ea4d778a1497a15",
+      "verified": true
+    },
+    {
+      "name": "6f799040e5a2_NLC892-CBM1393-371808_30.jpg",
+      "bytes": 329297,
+      "sha256": "6f799040e5a23194f8a12aa7e9b5dd847c17a9eca21562183e19b882a84123a1",
+      "verified": true
+    },
+    {
+      "name": "dc401b305403_NLC892-CBM1393-371808_31.jpg",
+      "bytes": 321148,
+      "sha256": "dc401b3054030e53e265aa76789811f5b3d2616ca44838f6ffa6916503ea4f9a",
+      "verified": true
+    },
+    {
+      "name": "952972cf03c5_NLC892-CBM1393-371808_32.jpg",
+      "bytes": 319266,
+      "sha256": "952972cf03c50a16bfec029fa27447853538bc83f842e8301561889c663aa5b1",
+      "verified": true
+    },
+    {
+      "name": "7b25c4b8a8a9_NLC892-CBM1393-371808_33.jpg",
+      "bytes": 338444,
+      "sha256": "7b25c4b8a8a963816fb75e79aed46efe8b7bc82cb55e43d86136450c58deb56d",
+      "verified": true
+    },
+    {
+      "name": "67586d26db60_NLC892-CBM1393-371808_34.jpg",
+      "bytes": 332952,
+      "sha256": "67586d26db60a96b167afc2b74b471b12f4988382e3afa1db3449cb57deea308",
+      "verified": true
+    },
+    {
+      "name": "1d71df7d8ce6_NLC892-CBM1393-371808_35.jpg",
+      "bytes": 250729,
+      "sha256": "1d71df7d8ce6a4a73096ce6aedfcdf5594df7c961a9f99d1a5df540482a0a565",
+      "verified": true
+    },
+    {
+      "name": "2b3ed4831331_NCL-05998_contact.jpg",
+      "bytes": 255037,
+      "sha256": "2b3ed483133108becb228e2e1c310e59d351eeab537480b22ba1345ec9f94dae",
+      "verified": true
+    },
+    {
+      "name": "fb757c836d68_NCL-05998_detail_13.jpg",
+      "bytes": 611039,
+      "sha256": "fb757c836d68a027dbeb9c85e01546a657733dabe1e1f76f4a7f8dfe70276b97",
+      "verified": true
+    },
+    {
+      "name": "f9e0359f8fc7_NCL-05998_detail_17.jpg",
+      "bytes": 581450,
+      "sha256": "f9e0359f8fc715b86250ddefce51580cc869e5ce0a13315b01fc4d44f4b21421",
+      "verified": true
+    },
+    {
+      "name": "7cfaa4bb77f1_NCL-05998_detail_21.jpg",
+      "bytes": 298198,
+      "sha256": "7cfaa4bb77f19b00dfcf48e25a4b2ef489c6b5c6aa3af900781ba698eafb5ac5",
+      "verified": true
+    },
+    {
+      "name": "9d7686aa160b_NCL-05998_detail_9.jpg",
+      "bytes": 594461,
+      "sha256": "9d7686aa160b47ce7c6e1d30e9c4ad96738f16d1f9dcf13df2a1996dbb67f2d8",
+      "verified": true
+    },
+    {
+      "name": "324733b10b1b_NCL-05998_p006_hi.png",
+      "bytes": 1179306,
+      "sha256": "324733b10b1bfb59e609f9ea2732f67016dd02ed682d0d5dc63db39d51d4d634",
+      "verified": true
+    },
+    {
+      "name": "3a0238ca1242_NCL-05998_p009_hi.png",
+      "bytes": 1880142,
+      "sha256": "3a0238ca12428375210e327fd7f3d0fed84448fb29d719aa47543ae1b8ee78de",
+      "verified": true
+    },
+    {
+      "name": "0ccf970d1244_NCL-05998_review_13.jpg",
+      "bytes": 419285,
+      "sha256": "0ccf970d1244b7bf5911d9cbcbecd3fad699d96bb206dbfddfd77ffbe7a10cec",
+      "verified": true
+    },
+    {
+      "name": "cd89f6ae0fc5_NCL-05998_review_14.jpg",
+      "bytes": 479583,
+      "sha256": "cd89f6ae0fc5ffd67bf41cfc3bdf82f520bdebd8dd14450801a5b8d1cf40d5bf",
+      "verified": true
+    },
+    {
+      "name": "3e4d251fdce7_NCL-05998_sheet_1.jpg",
+      "bytes": 373246,
+      "sha256": "3e4d251fdce71fe128d60f4e64cb00e13a02f81c355267f21eaee19a01f28f82",
+      "verified": true
+    },
+    {
+      "name": "7f77e0713655_NCL-06248-0007_p068_hi.png",
+      "bytes": 2622028,
+      "sha256": "7f77e0713655a67174759dd3c6e3fb473d4a1ed1e6dec852f85de131dc3b29ec",
+      "verified": true
+    },
+    {
+      "name": "5767c1fcbc8d_NCL-06248-0007_p069_hi.png",
+      "bytes": 2706812,
+      "sha256": "5767c1fcbc8d88025a66d528d9a2f57d77bbca3d733f1db37428c71f03d353f8",
+      "verified": true
+    },
+    {
+      "name": "7c56fec7e5fa_NCL-06248-0007_p070_hi.png",
+      "bytes": 2656435,
+      "sha256": "7c56fec7e5faf58fda42d3e8cbe96c63ee7c45a9af016850b520036ff4b4feae",
+      "verified": true
+    },
+    {
+      "name": "bed702851c80_NCL-06248-0007_sheet_61.jpg",
+      "bytes": 318229,
+      "sha256": "bed702851c80cc7bff0120f23dd9937dcb25207975d4738aee5b3ac05292fd58",
+      "verified": true
+    },
+    {
+      "name": "e179c264153b_NLC892-1240-204834_contact.jpg",
+      "bytes": 334251,
+      "sha256": "e179c264153baf943153f49aa55ff73580664989e2e350eeb4adac5646c6d025",
+      "verified": true
+    },
+    {
+      "name": "cad757c8beb5_NLC892-1240-204834_review_10.jpg",
+      "bytes": 722640,
+      "sha256": "cad757c8beb5ecc2f65ae37d413c664c188b1754ad75e5aaa93f77873e8d0cfd",
+      "verified": true
+    },
+    {
+      "name": "3f7350bb3393_NLC892-1240-204834_review_16.jpg",
+      "bytes": 774803,
+      "sha256": "3f7350bb3393d7cc4b3c54b07bc83a87e3684b62aad0fc8b3db88a4447f066c9",
+      "verified": true
+    },
+    {
+      "name": "1096306bfe05_NLC892-CBM1393-371808_p025.png",
+      "bytes": 250675,
+      "sha256": "1096306bfe05811c4a00741b258c39275cc2fbe93249e139e47e98c516aaec73",
+      "verified": true
+    },
+    {
+      "name": "8ef1ca7506d4_NLC892-CBM1393-371808_p026.png",
+      "bytes": 248454,
+      "sha256": "8ef1ca7506d4a126b233712fe9a38735a155ab904fe160ee175862e3ed2d6e45",
+      "verified": true
+    },
+    {
+      "name": "5401e21b45ea_NLC892-CBM1393-371808_p027.png",
+      "bytes": 271212,
+      "sha256": "5401e21b45ea5310beb3fa5c99fb04abc2bc67435f59e976b328bda33ace47b1",
+      "verified": true
+    },
+    {
+      "name": "0ede727c0ac0_NLC892-CBM1393-371808_p027_hi.png",
+      "bytes": 904339,
+      "sha256": "0ede727c0ac0c9d86a08a0ab507c8bc02771d434c96b6b9a200ef6ee6d0f8814",
+      "verified": true
+    },
+    {
+      "name": "a96962653e3e_NLC892-CBM1393-371808_sheet_26.jpg",
+      "bytes": 515274,
+      "sha256": "a96962653e3e47abd178b8033f4785c9e6c6f993171cbaae54c963c9676a2b20",
+      "verified": true
+    },
+    {
+      "name": "ff70a1f0f81a_NCL-06248-0007_70.jpg",
+      "bytes": 662089,
+      "sha256": "ff70a1f0f81a7468be2578964a268a56e6064e61d9db2da7a895303fc6d2b2f0",
+      "verified": true
+    }
+  ],
+  "total_pages": 1499,
+  "log_evidence": [
+    "2026-12-08T03:05:24.6531956Z ZIP SHA256, size and CRC PASS originals.zip 257599844 d09cb6a4328bc62d64eb9fe819efef105d0567a7e1ab20f241e0f5361e84be83",
+    "2026-12-08T03:05:24.6533196Z ZIP SHA256, size and CRC PASS renders.zip 27039585 fd267307c36e3887de31a1856cee0e213d3467ff6a29ffdc585372c10859cced",
+    "2026-12-08T03:05:24.6534884Z PDF exact SHA256 and page count PASS NCL-06248-0007.pdf 115",
+    "2026-12-08T03:05:24.6535681Z PDF exact SHA256 and page count PASS NLC892-CBM1393-371808.pdf 61",
+    "2026-12-08T03:05:24.6536432Z PDF exact SHA256 and page count PASS NCL-05998.pdf 23",
+    "2026-12-08T03:05:24.6537305Z PDF exact SHA256 and page count PASS NLC892-1240-204834.pdf 25",
+    "2026-12-08T03:05:24.6537835Z PDF exact SHA256 and page count PASS NCL-06003.pdf 958",
+    "2026-12-08T03:05:24.6538353Z PDF exact SHA256 and page count PASS NCL-06248-0003.pdf 317",
+    "2026-12-08T03:05:24.6538865Z historical image exact bytes PASS e0ee3a93096f_NCL-06248-0007_71.jpg",
+    "2026-12-08T03:05:24.6539483Z historical image exact bytes PASS 8dd0bcca9a7a_NCL-06248-0007_72.jpg",
+    "2026-12-08T03:05:24.6540315Z historical image exact bytes PASS c2b871b15c91_NCL-06248-0007_73.jpg",
+    "2026-12-08T03:05:24.6540872Z historical image exact bytes PASS 4a00dfa8f954_NCL-06248-0007_74.jpg",
+    "2026-12-08T03:05:24.6541761Z historical image exact bytes PASS e54d1d4ea655_NCL-06248-0007_75.jpg",
+    "2026-12-08T03:05:24.6542286Z historical image exact bytes PASS 197931bf7ce6_NCL-06248-0007_76.jpg",
+    "2026-12-08T03:05:24.6542818Z historical image exact bytes PASS d03a43228659_NCL-06248-0007_77.jpg",
+    "2026-12-08T03:05:24.6543303Z historical image exact bytes PASS 334f3100ddf1_NCL-06248-0007_78.jpg",
+    "2026-12-08T03:05:24.6543850Z historical image exact bytes PASS 084455e116f7_NLC892-CBM1393-371808_28.jpg",
+    "2026-12-08T03:05:24.6544402Z historical image exact bytes PASS 91becdcded40_NLC892-CBM1393-371808_29.jpg",
+    "2026-12-08T03:05:24.6544952Z historical image exact bytes PASS 6f799040e5a2_NLC892-CBM1393-371808_30.jpg",
+    "2026-12-08T03:05:24.6545492Z historical image exact bytes PASS dc401b305403_NLC892-CBM1393-371808_31.jpg",
+    "2026-12-08T03:05:24.6546053Z historical image exact bytes PASS 952972cf03c5_NLC892-CBM1393-371808_32.jpg",
+    "2026-12-08T03:05:24.6546611Z historical image exact bytes PASS 7b25c4b8a8a9_NLC892-CBM1393-371808_33.jpg",
+    "2026-12-08T03:05:24.6547152Z historical image exact bytes PASS 67586d26db60_NLC892-CBM1393-371808_34.jpg",
+    "2026-12-08T03:05:24.6547675Z historical image exact bytes PASS 1d71df7d8ce6_NLC892-CBM1393-371808_35.jpg",
+    "2026-12-08T03:05:24.6548190Z historical image exact bytes PASS 2b3ed4831331_NCL-05998_contact.jpg",
+    "2026-12-08T03:05:24.6548678Z historical image exact bytes PASS fb757c836d68_NCL-05998_detail_13.jpg",
+    "2026-12-08T03:05:24.6549194Z historical image exact bytes PASS f9e0359f8fc7_NCL-05998_detail_17.jpg",
+    "2026-12-08T03:05:24.6549856Z historical image exact bytes PASS 7cfaa4bb77f1_NCL-05998_detail_21.jpg",
+    "2026-12-08T03:05:24.6550525Z historical image exact bytes PASS 9d7686aa160b_NCL-05998_detail_9.jpg",
+    "2026-12-08T03:05:24.6551048Z historical image exact bytes PASS 324733b10b1b_NCL-05998_p006_hi.png",
+    "2026-12-08T03:05:24.6551536Z historical image exact bytes PASS 3a0238ca1242_NCL-05998_p009_hi.png",
+    "2026-12-08T03:05:24.6552036Z historical image exact bytes PASS 0ccf970d1244_NCL-05998_review_13.jpg",
+    "2026-12-08T03:05:24.6552570Z historical image exact bytes PASS cd89f6ae0fc5_NCL-05998_review_14.jpg",
+    "2026-12-08T03:05:24.6553054Z historical image exact bytes PASS 3e4d251fdce7_NCL-05998_sheet_1.jpg",
+    "2026-12-08T03:05:24.6553555Z historical image exact bytes PASS 7f77e0713655_NCL-06248-0007_p068_hi.png",
+    "2026-12-08T03:05:24.6554124Z historical image exact bytes PASS 5767c1fcbc8d_NCL-06248-0007_p069_hi.png",
+    "2026-12-08T03:05:24.6554804Z historical image exact bytes PASS 7c56fec7e5fa_NCL-06248-0007_p070_hi.png",
+    "2026-12-08T03:05:24.6555352Z historical image exact bytes PASS bed702851c80_NCL-06248-0007_sheet_61.jpg",
+    "2026-12-08T03:05:24.6555887Z historical image exact bytes PASS e179c264153b_NLC892-1240-204834_contact.jpg",
+    "2026-12-08T03:05:24.6556435Z historical image exact bytes PASS cad757c8beb5_NLC892-1240-204834_review_10.jpg",
+    "2026-12-08T03:05:24.6557003Z historical image exact bytes PASS 3f7350bb3393_NLC892-1240-204834_review_16.jpg",
+    "2026-12-08T03:05:24.6557580Z historical image exact bytes PASS 1096306bfe05_NLC892-CBM1393-371808_p025.png",
+    "2026-12-08T03:05:24.6558164Z historical image exact bytes PASS 8ef1ca7506d4_NLC892-CBM1393-371808_p026.png",
+    "2026-12-08T03:05:24.6558744Z historical image exact bytes PASS 5401e21b45ea_NLC892-CBM1393-371808_p027.png",
+    "2026-12-08T03:05:24.6559297Z historical image exact bytes PASS 0ede727c0ac0_NLC892-CBM1393-371808_p027_hi.png",
+    "2026-12-08T03:05:24.6560128Z historical image exact bytes PASS a96962653e3e_NLC892-CBM1393-371808_sheet_26.jpg",
+    "2026-12-08T03:05:24.6560700Z historical image exact bytes PASS ff70a1f0f81a_NCL-06248-0007_70.jpg",
+    "2026-12-08T03:05:24.6561251Z PASS: published anonymous GitHub restore; six PDFs / 1499 pages, 39 images"
+  ],
+  "scope_limit": "pdfinfo page count, exact bytes and CRC; not full rendering of all pages; not named recipient account test",
+  "prior_ci": [
+    {
+      "id": 47972086537,
+      "conclusion": "success"
+    },
+    {
+      "id": 47974891376,
+      "conclusion": "success"
+    },
+    {
+      "id": 47975184520,
+      "conclusion": "success"
+    }
+  ]
+}

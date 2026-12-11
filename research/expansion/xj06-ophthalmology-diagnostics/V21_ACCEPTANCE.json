@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-11",
   "standard": "V2.1",
   "audited_commit": "3c9e5dd3725a3108ef1ace66242bd648c72096a3",
-  "decision": "known_assets_independently_recoverable; unconditional_v2_1_acceptance_pending",
+  "decision": "known_assets_github_only_restore_passed; final_clearance_pending_original_device_and_project_entry",
   "current_checks": {
     "frozen_research_git_blobs": {
       "matched": 27,
@@ -63,24 +63,27 @@
       "original_device_mounted": false
     },
     "new_binary_readback": {
-      "status": "blocked",
-      "reason": "current runtime GitHub DNS resolution failed; connector provides metadata/text only; historical successful authenticated runner download is not new anonymous or recipient-account download"
+      "status": "passed_by_independent_public_runner",
+      "run": 47975108064,
+      "receipt": "V21_PUBLISHED_RESTORE_RECEIPT.json",
+      "note": "No new download in current chat runtime; actual prior independent run verified from detailed log on 2026-12-11"
     },
     "page_count": {
       "recorded": 1499,
-      "method": "prior original PDF checks; exact member hashes verified in prior runner; no fresh page count or full-page decoding this round"
+      "method": "pdfinfo on all 6 restored exact PDF byte streams; not all-page rasterization",
+      "status": "pass"
     },
     "rights": {
       "published_sources": "source-specific PD-scan/PD-old evidence in public_witness_sources.json; no new assets published",
       "external_text": "pinned public access verified; license version not established; no new redistribution"
+    },
+    "current_environment": {
+      "date": "2026-12-11",
+      "scope": "Linux container, /mnt/data no files; Downloads, Work and /Users not mounted",
+      "original_device_access": false
     }
   },
   "remaining": [
-    {
-      "id": "V21-01",
-      "owner": "specialist_or_work_with_network",
-      "task": "fresh published-release download in independent clean environment, verify both ZIPs, member SHA256/CRC, 1499 pages and image manifest; prior runner evidence retained"
-    },
     {
       "id": "V21-02",
       "owner": "original_device_access_holder",
@@ -89,7 +92,7 @@
     {
       "id": "V21-03",
       "owner": "project_control",
-      "task": "update project registry and PROJECT_HANDOFF entry to corrected specialist commit; verify recipient access after grant"
+      "task": "project-level PROJECT_HANDOFF integration and recipient authorization/read test; specialist registry updated separately"
     }
   ],
   "no_new_research": true,
@@ -99,7 +102,9 @@
     "commit": "631ce1963a84a4cb51b6487bdfaf70e4c2547069",
     "run_id": 47975108064,
     "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975108064",
-    "status": "queued_at_observation",
-    "scope": "anonymous public downloads, both ZIP hashes/size/CRC, six PDF exact member SHA256 and page count, 39 image member SHA256; read-only; no publication or main changes"
+    "status": "completed_success_log_verified",
+    "scope": "anonymous public downloads, both ZIP hashes/size/CRC, six PDF exact member SHA256 and page count, 39 image member SHA256; read-only; no publication or main changes",
+    "receipt": "V21_PUBLISHED_RESTORE_RECEIPT.json",
+    "job_id": 147170482110
   }
 }
