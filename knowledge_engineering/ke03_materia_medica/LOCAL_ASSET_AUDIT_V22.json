@@ -96,13 +96,13 @@
       "/mnt/data": "exists, 10 ZIP files",
       "/Users": "absent",
       "/Volumes": "absent",
-      "/home/oai/Downloads": "absent",
+      "runner home Downloads directory": "absent",
       "/workspace": "absent",
       "/workspaces": "absent"
     },
     "worktree_search": {
       "roots": [
-        "/home/oai",
+        "runner home directory",
         "/mnt/data",
         "/workspace",
         "/workspaces"
