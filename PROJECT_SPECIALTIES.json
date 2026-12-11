@@ -396,7 +396,7 @@
       "assets": "research/retrieval_smoke_v1/xueji_retrieval_v1.zip; assets.json",
       "archive_and_restore_evidence": "Original ZIP and four members SHA-256 checked; real repository historical smoke PASS, run 48784095605",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "Actual receiver account test; no Mac or old account dependency for this ZIP.",
+      "remaining": "Whole-branch merge conflicts; path-scoped migration verified, retain fixed historical entry until approved",
       "accepted_fixed_snapshot": {
         "restore_sha": "3116f6185bba741c0a7ff7f7a5d7041731370d23",
         "run": 48784095605,
@@ -409,7 +409,15 @@
         "conclusion": "success",
         "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47773553548"
       },
-      "ci_verified_sha": "3116f6185bba741c0a7ff7f7a5d7041731370d23"
+      "ci_verified_sha": "3116f6185bba741c0a7ff7f7a5d7041731370d23",
+      "scoped_integration": {
+        "run": 48815666554,
+        "job": 150090556792,
+        "files": 6,
+        "shared_paths_changed": 0,
+        "conclusion": "success",
+        "merged": false
+      }
     },
     {
       "id": "EXPERT",
@@ -419,9 +427,9 @@
       "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/a52b94bbc1aa9678e1a96e735a6efb3423faa017/research/expert-review/HANDOFF.md",
       "validation": "python3 reproduce.py; python3 reproduce.py --browser (specialist working directory; fixed sources in HANDOFF)",
       "assets": "Fixed Git assets; audit exact offline package/return coverage separately",
-      "archive_and_restore_evidence": "Both formal offline HTMLs rebuilt exactly from GitHub inputs in run 48808702756; SHA-256 matched; historical prototype exact-byte audit and true reviewer feedback remain separate",
+      "archive_and_restore_evidence": "Both formal offline HTMLs rebuilt exactly from GitHub inputs in run 48808702756; SHA-256 matched; historical prototype exact-byte audit and true reviewer feedback remain separate; exact legacy handoff document and pilot input verified",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "True reviewer feedback and historical ancillary originals not all verified; remaining 4 cases are future research",
+      "remaining": "Six ancillary originals lack authorized raw-byte materialization in current context; true reviewer return not verified; four undelivered cases are future research",
       "accepted_fixed_snapshot": {
         "restore_sha": "a52b94bbc1aa9678e1a96e735a6efb3423faa017",
         "run": 48808702756,
@@ -595,6 +603,7 @@
     "run": 48814666589,
     "candidate_pr": 2,
     "main_promoted": false,
-    "scope": "Independent pairwise merge-tree checks; RETRIEVAL has 21 shared path conflicts, no whole branch merges"
+    "scope": "Independent pairwise merge-tree checks; RETRIEVAL has 21 shared path conflicts, no whole branch merges",
+    "scoped_retrieval_run": 48815666554
   }
 }
