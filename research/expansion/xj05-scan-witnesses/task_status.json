@@ -40,8 +40,8 @@
     {
       "id": "SCAN-LZP",
       "title": "《留真谱》卷八定位乔山堂相关摹刻",
-      "status": "in_progress",
-      "next": "P1；馆方35帧。先前下载链路中断，已查 Downloads 无可辨认文件；按题名及龍田劉氏等定位，图录限核卷端"
+      "status": "controller_branch_pending_review",
+      "next": "已目验NAJ 4245717第13帧、NDL 2569670第34帧左页，卷端摹刻已入库；不等同于两部明代原刻。详见lzp_title_plate_evidence_20261211.json；故宫原刻正文仍阻塞。"
     },
     {
       "id": "SCAN-NAJ",
@@ -193,16 +193,16 @@
     "lzp_candidates": {
       "job_id": 149705360486,
       "last_observed_status": "success",
-      "target_plate_verified": false,
+      "target_plate_verified": true,
       "artifact_confirmed": true,
       "artifact_retention_days": 7,
-      "scope": "unreviewed candidates; no permanent publication or target handoff yet",
+      "scope": "35 original IIIF JPEG responses; title plate identified, not a Ming original",
       "artifact_id": 16482285632,
       "zip_bytes": 19736584,
       "zip_sha256": "63d253f1b7ebd20ab88067d862b6a0d8c603e1bbf3952ab806908f82c871475c",
       "official_manifest_sha256": "6ddf78dc94707d1857c33804ebfdb5aa421d401ba208b369488fccb5e98c4e15",
       "independent_local_check": "ZIP CRC, 35 JPEG decode, all size and SHA256 matched; all 35 reviewed via montage",
-      "visual_result": "Target title not identified in 35 frames; frame 21 left 類證增注傷寒百問歌卷之一, frame 22 left 臞仙活人心序, frame 23 right 新刊京本活人心法上卷; bounded negative only.",
+      "visual_result": "Full-size plate verified, frame 13 left half; preliminary montage false negative corrected.",
       "manifest_rights": "https://www.digital.archives.go.jp/secondary-use",
       "permanent_archive": {
         "status": "success",
@@ -213,16 +213,17 @@
         "run_id": 48703038302,
         "job_id": 149707136785,
         "sha256": "63d253f1b7ebd20ab88067d862b6a0d8c603e1bbf3952ab806908f82c871475c"
-      }
+      },
+      "preliminary_visual_result_superseded": "Target title not identified in 35 frames; frame 21 left 類證增注傷寒百問歌卷之一, frame 22 left 臞仙活人心序, frame 23 right 新刊京本活人心法上卷; bounded negative only."
     },
     "song_target": "not obtained",
     "qiao_target": "not obtained",
-    "new_verified_target_images": 0,
-    "main_research_handoff": "not triggered",
+    "new_verified_target_images": 2,
+    "main_research_handoff": "available on SCAN branch via handoff_to_xj05_20261211.md; receiving agent acceptance not verified",
     "blockers": [
-      "Local container DNS failure bypassed for NAJ via Actions",
-      "Institution target images not retrieved; requests not submitted",
-      "NDL alternate image acquisition and visual identification not yet confirmed"
+      "Second Song Yangshan copy exact two leaves not obtained; institutional request not submitted",
+      "Palace Museum Qiaoshantang original title and 化痰丸論 text not obtained; institutional request not submitted",
+      "Recipient account access and original device completeness not independently verified"
     ],
     "ndl_alternate": {
       "id": "2569670",
@@ -231,8 +232,16 @@
       "commons_file": "https://commons.wikimedia.org/wiki/File:NDL2569670_留眞譜初編12卷二編8卷.(8).pdf",
       "workflow_commit": "adb9c9cbba80ad8345e829a18c9419f6e6f3bfea",
       "run_id": 48703038302,
-      "status": "in_progress",
-      "target_plate_verified": false
-    }
+      "status": "controller_branch_pending_review",
+      "target_plate_verified": true,
+      "verified_frame": 34,
+      "archive_sha256": "99e3dd8b7f572c5e1970e25f81239a090edd295b34abb956b9c47fd1453695da"
+    },
+    "lzp_archive_commit": "fb579f2645bb3390d18caaa1f916d306984749f8",
+    "lzp_archive_run": 48703769236,
+    "lzp_archive_job": 149709621164,
+    "lzp_archive_status": "success",
+    "evidence_ledger": "lzp_title_plate_evidence_20261211.json",
+    "new_direct_ming_target_images": 0
   }
 }
