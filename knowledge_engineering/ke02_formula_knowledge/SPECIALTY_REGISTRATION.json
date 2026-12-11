@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "specialty": "KE-02",
+  "as_of": "2026-12-11",
+  "purpose": "V2.1 continuation acceptance and control registration; no research changes",
+  "repository": "rilakkuromi/xue-ji-corpus",
+  "branch": "research/ke02-formula-knowledge",
+  "verified_handoff_ref": "7e044bd9948f99db40f0d1efb59e8174757304bc",
+  "root": "knowledge_engineering/ke02_formula_knowledge",
+  "entry": "HANDOFF.md",
+  "files": [
+    "HANDOFF.md",
+    "assets.json",
+    "task_status.json",
+    "migration.json",
+    "desktop_handoff_audit.json",
+    "handoff_archive_readback.json"
+  ],
+  "research_snapshot": "31e4ed9be5ab46b39bafabcd4ac815c4e87631d5",
+  "handoff_status": "known_assets_restorable_origin_scope_and_project_acceptance_pending",
+  "supersedes": "Queued CI observation and pre-desktop audit wording in older handoff records; historical data and original ten-domain coverage definition unchanged.",
+  "verification": {
+    "current_full_ci": {
+      "ref": "7e044bd9948f99db40f0d1efb59e8174757304bc",
+      "run": 47971179794,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "historical_v2_byte_acceptance": {
+      "workflow_ref": "45b8f5bba4df8bd2d943a1dc1b385a3944d35bee",
+      "run": 47771741802,
+      "conclusion": "success"
+    },
+    "current_tree_reconciliation": {
+      "research_files": 87,
+      "archive_files": 6,
+      "mismatch_count": 0,
+      "method": "Compared each listed Git blob SHA and byte size against complete Git trees at fixed handoff and archive refs; no tree truncation. Not a new SHA-256 computation."
+    },
+    "original_asset_acceptance": {
+      "workflow_ref": "0509d32c713cc95d70d0e32208c0646c207a092c",
+      "run": 47810266777,
+      "conclusion": "success",
+      "method": "Prior fresh Git checkout, independently re-observed actual run status",
+      "assets": 4,
+      "bytes": 81406258,
+      "zip_members": 5,
+      "archive_branch": "research/ke02-v2-asset-preservation",
+      "archive_ref": "85c89411ddbb06650575610f4364ef27fc1ba8b3",
+      "manifest": "round4w/archive/preserved/preservation_manifest.json",
+      "tree_verified": true
+    },
+    "desktop": {
+      "record": "desktop_handoff_audit.json",
+      "date": "2026-12-08",
+      "pdf_copies": 6,
+      "distinct_digests": 3,
+      "additional_verified_payload": 0,
+      "status": "scope_limited",
+      "limitations": "Temporary worktrees without usable metadata, denied directories, isolated historical runners, other devices and unavailable full records remain unverified."
+    }
+  },
+  "asset_policy": {
+    "primary_repository_visibility": "public",
+    "private_asset_repository": "rilakkuromi/xue-ji-corpus-assets",
+    "private_repo_visibility": "private",
+    "decision": "Keep existing archive refs; three source PDFs recorded as public_domain_commons and ZIP contains derived pages plus acquisition metadata. No new publication or duplicate migration. Source rights inherited from manifest, not a new external legal audit."
+  },
+  "control": {
+    "branch": "research/ke-control-handoff-v2",
+    "observed_ref": "6d5019d0ecac65931891ac760107646873e953a0",
+    "registry": "knowledge_engineering/ke_control/registry.json",
+    "current_entry_ref": "7e044bd9948f99db40f0d1efb59e8174757304bc",
+    "current_entry_ci_observation": "queued_at_observation",
+    "action": "Control may register this supplementary acceptance record and update observed CI result to success; retain historical research checkpoint separately.",
+    "project_root_entry": "PROJECT_HANDOFF.md",
+    "main_lookup": "404",
+    "owner": "project-wide coordinator"
+  },
+  "remaining": [
+    {
+      "id": "origin-scope-residual",
+      "owner": "origin-side project coordinator",
+      "status": "scope_limited",
+      "action": "Check only identified accessible residual worktrees or historical records not already covered; record non-accessible scope without asserting absence. Do not assign rediscovery of known acquired assets to receiver."
+    },
+    {
+      "id": "project-entry-and-receiver-access",
+      "owner": "project-wide coordinator",
+      "status": "pending",
+      "action": "Register fixed specialty and archive refs at project entry and verify receiving identity has necessary access."
+    }
+  ],
+  "future_research": "Use existing task_status.json; no new research in this turn.",
+  "prohibitions": [
+    "No main changes",
+    "No historical PR changes",
+    "No deletion of archive refs",
+    "No modification of research data"
+  ]
+}
