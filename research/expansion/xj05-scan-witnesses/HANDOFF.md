@@ -1,3 +1,7 @@
+## 原设备补验（2026-12-11）
+
+[Mac 补验记录](mac_archive_audit_20261211.json) 核到 1,162 项与前次台账哈希相符，另两项为 Python 缓存。三份下载原件和已归档原件 SHA-256 一致。独立 Kanripo 元数据快照补存于 [mac_kanripo_metadata.json](mac_kanripo_metadata.json)。另有 1,057 张可重建的渲染页或预览图，其本机精确编码已打包，远端 ZIP 尚未核实。接收方权限仍由总控实际验收。
+
 ## 2026-12-11 最新归档验收（替代此前未完成状态）
 
 已知已取得的 XJ-05-SCAN 资产归档与独立恢复验证通过。新增《留真谱》两套78帧、目标图、清单已在 [私有资产仓库固定版](https://github.com/rilakkuromi/xue-ji-corpus-assets/tree/567c5e872495f8d9cbde3dc4e92e33947bd88eaa/XJ-05-SCAN) 保存；[归档及独立回读作业48704741503](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48704741503) 实际通过。三份已归档PDF、四件DjVu、优先图及历史后册四帧沿用已验证固定版，不重复搬运。见 [统一验收记录](archive_acceptance_20261211.json)、[资产台账](asset_inventory.json)、[任务台账](task_status.json) 与 [验证凭据](verification_receipt.json)。本轮当前可访问Linux目录111文件中89项与已归档数据逐字节相符，22项为可重建预览，0项独立未归档。未取得的宋阳山本及乔山堂本原刻书影是后续研究，不属于交接缺项。本轮不索图、不继续研究。原Mac其他历史环境未挂载，潜在遗留由移交方总控安排原设备专项清查；接收账号实际权限由总控统一验收，均不得冒充已通过。接收方无需原聊天、原账号私人存储或原设备来恢复已知资产。原公开副本保留，不改历史、main或主研究分支。

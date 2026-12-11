@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-11",
+  "scope": "XJ-05-SCAN Mac project directories, targeted Downloads and temporary paths, three checkouts and one bare snapshot; excludes offline/deleted and other devices",
+  "baseline": "1e227f54f8023be3c5d7c31e6f1df5690ff67d5f",
+  "local": {
+    "files": 1164,
+    "matching_prior_inventory": 1162,
+    "python_cache_files": 2,
+    "download_pdf_sha256_matches": 3,
+    "stashes_in_three_checkouts": 0,
+    "observed_local_only_scan_commits": 0,
+    "staged_zip_hashes_matched": 28
+  },
+  "archived_here": [
+    "mac_kanripo_metadata.json"
+  ],
+  "remaining_exact_derivatives": {
+    "count": 1057,
+    "cadal_render_pages": 585,
+    "preview_pages": 155,
+    "ncl_overview_pages": 317,
+    "classification": "regenerable from archived originals; exact local encoding staged, remote ZIP archive not verified",
+    "staging": "xj05-final-archive-20261207/payloads-small (on source device)",
+    "transport": "unauthenticated shell Git cannot read the private repository; connector manifest read succeeded"
+  },
+  "private_manifest": {
+    "commit": "567c5e872495f8d9cbde3dc4e92e33947bd88eaa",
+    "blob": "cc7965f1152852ae47b593c5619c823752812741"
+  },
+  "ci": {
+    "run_id": 48706010453,
+    "status": "in_progress",
+    "conclusion": null,
+    "commit": "1e227f54f8023be3c5d7c31e6f1df5690ff67d5f"
+  },
+  "receiver_permission": "pending project acceptance"
+}
