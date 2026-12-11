@@ -1,0 +1,56 @@
+name: XJ05 SCAN preserve identified LZP title plates
+on:
+  push:
+    branches: [research/xj05-scan-witnesses]
+    paths: ['.github/workflows/xj05-scan-lzp-plates.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/xj05-scan-witnesses
+      - name: Recover NDL artifact, validate both archives and preserve exact title plates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=research/expansion/xj05-scan-witnesses/parallel
+          mkdir -p "$base/ndl-2569670-lzp"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16481972699/zip" > "$base/ndl-2569670-lzp/candidates.zip"
+          python - <<'PY'
+          import hashlib,json,zipfile
+          from pathlib import Path
+          base=Path('research/expansion/xj05-scan-witnesses/parallel')
+          cases=[
+            ('naj-4245717-lzp',35,'63d253f1b7ebd20ab88067d862b6a0d8c603e1bbf3952ab806908f82c871475c','NAJ-4245717-p013.jpg','2d42e37081cb5a5bcf8ba08928c2d8077aff0840d9b55b112ccb014fe1de30d4'),
+            ('ndl-2569670-lzp',43,'99e3dd8b7f572c5e1970e25f81239a090edd295b34abb956b9c47fd1453695da','NDL-2569670-p034.jpg','655e611c0d1dcc35f191428a383c0c32493843387f7d54d0df3600a4a7ea77e8')]
+          sha=lambda b: hashlib.sha256(b).hexdigest()
+          for folder,n,ziphash,plate,platehash in cases:
+              d=base/folder; z=d/'candidates.zip'
+              assert sha(z.read_bytes())==ziphash
+              with zipfile.ZipFile(z) as f:
+                  assert f.testzip() is None
+                  m=json.loads(f.read('manifest.json'))
+                  assert len(m['entries'])==n
+                  assert sha(f.read('iiif-manifest.json'))==m['manifest_sha256']
+                  for e in m['entries']:
+                      b=f.read(e['file'])
+                      assert len(b)==e['bytes'] and sha(b)==e['sha256'],e['file']
+                  b=f.read(plate)
+                  assert sha(b)==platehash
+                  for name in ('manifest.json','iiif-manifest.json',plate):
+                      (d/name).write_bytes(f.read(name))
+                  (d/'archive_sha256.txt').write_text(ziphash+'  candidates.zip\n',encoding='utf-8')
+                  print(folder, n, ziphash, plate, platehash, 'PASS')
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$base/naj-4245717-lzp" "$base/ndl-2569670-lzp"
+          git commit -m "Preserve verified NAJ and NDL LZP title plate bytes and manifests"
+          git pull --rebase origin research/xj05-scan-witnesses
+          git push origin HEAD:research/xj05-scan-witnesses
+          git rev-parse HEAD
