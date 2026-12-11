@@ -1,0 +1,467 @@
+{
+  "institution": "National Archives of Japan",
+  "item": "4245717",
+  "collection": "Cabinet Library, 別045-0001, 留真譜 volume 8",
+  "source": "https://www.digital.archives.go.jp/api/iiif/4245717/manifest.json",
+  "manifest_sha256": "6ddf78dc94707d1857c33804ebfdb5aa421d401ba208b369488fccb5e98c4e15",
+  "rights_url": "https://www.digital.archives.go.jp/secondary-use?lang=en",
+  "manifest_rights": "https://www.digital.archives.go.jp/secondary-use",
+  "scope": "candidate frames only; not identified target or direct Qiaoshantang text; item-specific rights and visual review before permanent publication",
+  "entries": [
+    {
+      "page_1": 1,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172612200",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172612200/iiif/M2016092114592661022_0001.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p001.jpg",
+      "bytes": 522133,
+      "sha256": "fc4e57f5424feb97244196e2df3319b6a788ec7faff1658646483206c0dcf5c1",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 2,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172612300",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172612300/iiif/M2016092114592661022_0002.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p002.jpg",
+      "bytes": 595055,
+      "sha256": "c0afe819e951c5382dcbacb6f90178ad70a5ae2920b3a2565e485d3e147cf67e",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 3,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172612400",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172612400/iiif/M2016092114592661022_0003.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p003.jpg",
+      "bytes": 585795,
+      "sha256": "85800b08be326e33118876616551a88fbc834363fc0bc5fbb7e168d209bc73cb",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 4,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172612500",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172612500/iiif/M2016092114592661022_0004.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p004.jpg",
+      "bytes": 640096,
+      "sha256": "6626a44ab24211f3ca20c269ed2931a82e0f4b4226c4e79e4847f4a13ce336c2",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 5,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172612600",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172612600/iiif/M2016092114592661022_0005.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p005.jpg",
+      "bytes": 599348,
+      "sha256": "7daa3fb01dbd9c8e55e54ecb40c7a2c1472a2eacc74c438eab7023b1adf9e712",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 6,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172612700",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172612700/iiif/M2016092114592661022_0006.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p006.jpg",
+      "bytes": 565646,
+      "sha256": "d3bcb54ffd8c50faff3a01be1c276032905ccc437c37f709fa04cea731f303cc",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 7,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172612800",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172612800/iiif/M2016092114592661022_0007.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p007.jpg",
+      "bytes": 618740,
+      "sha256": "be33457c38703af09c329053bad2e90b0894892097898d5ae12bdedc08109616",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 8,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172612900",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172612900/iiif/M2016092114592661022_0008.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p008.jpg",
+      "bytes": 605676,
+      "sha256": "1beb7ad50c3b561f63e93b74f2309c5e0656a499665d3b7d3797f6f13c283762",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 9,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172613000",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172613000/iiif/M2016092114592661022_0009.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p009.jpg",
+      "bytes": 637017,
+      "sha256": "9eac1d0fa90ee55f85f5a2d35677e45c606c173d5814cd0512762a8b0e3a16f4",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 10,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172613100",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172613100/iiif/M2016092114592661022_0010.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p010.jpg",
+      "bytes": 591167,
+      "sha256": "0484109204ac99ddf37c45c35d6905df95a697a5d68942db345508d1f6465243",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 11,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172613200",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172613200/iiif/M2016092114592661022_0011.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p011.jpg",
+      "bytes": 593358,
+      "sha256": "cd75e91fe71d4780cf6d0790eca4701a6b9a01272c0f24fcc0c1f2a1db4e572b",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 12,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172613300",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172613300/iiif/M2016092114592661022_0012.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p012.jpg",
+      "bytes": 657124,
+      "sha256": "23cb71e4facaacd9dc9c6bacf9d3bb71fd20d97a30b46a14d60fb5b970aac48e",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 13,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172613400",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172613400/iiif/M2016092114592661022_0013.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p013.jpg",
+      "bytes": 562624,
+      "sha256": "2d42e37081cb5a5bcf8ba08928c2d8077aff0840d9b55b112ccb014fe1de30d4",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 14,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172613500",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172613500/iiif/M2016092114592661022_0014.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p014.jpg",
+      "bytes": 580777,
+      "sha256": "8e0409ee60e42ef6f918f78b32f7e1d93cff3e044d80ad5e71e8d511e87adae6",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 15,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172613600",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172613600/iiif/M2016092114592661022_0015.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p015.jpg",
+      "bytes": 577442,
+      "sha256": "1a695d4e47e9c9e0e0f3707a715f569357bca4655fb39430cde08bb52a50d489",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 16,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172613700",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172613700/iiif/M2016092114592661022_0016.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p016.jpg",
+      "bytes": 542941,
+      "sha256": "d5408f6e291c99b86f3fbe396f0c94d7093dc85c7c063a542dd5eed58c085548",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 17,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172613800",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172613800/iiif/M2016092114592661022_0017.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p017.jpg",
+      "bytes": 567760,
+      "sha256": "43918563f63b45632d31c28fc41be593bbe8a12e9772ee394f8f7734abaf641f",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 18,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172613900",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172613900/iiif/M2016092114592661022_0018.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p018.jpg",
+      "bytes": 581242,
+      "sha256": "3a9d487822f773e30dac4404b4f84831949ee1cd9b761e9f3230c35078d065c2",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 19,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172614000",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172614000/iiif/M2016092114592661022_0019.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p019.jpg",
+      "bytes": 627086,
+      "sha256": "8219503edb0b736d6cf460e58a120b7a3de44dc0d9995b4d0af235bf6a4eae06",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 20,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172614100",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172614100/iiif/M2016092114592661022_0020.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p020.jpg",
+      "bytes": 556216,
+      "sha256": "c05ef5296932fbc8ad9e9419cc7982d6506ed6e74b7b284b4e5bf2dbe72efba6",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 21,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172614200",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172614200/iiif/M2016092114592661022_0021.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p021.jpg",
+      "bytes": 550894,
+      "sha256": "fe7e2c7a5167bcebbc1af3bcab83ed42d524533371dd2c46e301f9b5c6eb105b",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 22,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172614300",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172614300/iiif/M2016092114592661022_0022.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p022.jpg",
+      "bytes": 587627,
+      "sha256": "306f5771018e0d88bcc6258ef067cc3930bb5aa6deaf804d24e022cec55cb003",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 23,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172614400",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172614400/iiif/M2016092114592661022_0023.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p023.jpg",
+      "bytes": 633067,
+      "sha256": "ca3a6441fce27db1b00d9ba88f0a2902d8393061712f7f716cc73ce0535777ea",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 24,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172614500",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172614500/iiif/M2016092114592661022_0024.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p024.jpg",
+      "bytes": 605552,
+      "sha256": "e63fda27c35510d82395f7074de233089906bd8a78b13f8d5e6b58b06c264292",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 25,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172614600",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172614600/iiif/M2016092114592661022_0025.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p025.jpg",
+      "bytes": 572397,
+      "sha256": "7a69f9afb92fb9be10b4ddf1d922ae7f375b79a26136998fee7998451a47dbcc",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 26,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172614700",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172614700/iiif/M2016092114592661022_0026.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p026.jpg",
+      "bytes": 567877,
+      "sha256": "561246d155380d2ff23fc73028c7c356ad5413ae341c18c73755fe654cfdd4b9",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 27,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172614800",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172614800/iiif/M2016092114592661022_0027.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p027.jpg",
+      "bytes": 601562,
+      "sha256": "744686def05d8cfb1a0f9a06ebb007abeb2bb792c589f7a3de12afb387db5843",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 28,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172614900",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172614900/iiif/M2016092114592661022_0028.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p028.jpg",
+      "bytes": 616075,
+      "sha256": "285e9e5d780cffd8dcee00e84cf1c3e44ca0609998bf68cbded47a8d78e84c93",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 29,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172615000",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172615000/iiif/M2016092114592661022_0029.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p029.jpg",
+      "bytes": 537882,
+      "sha256": "9686048f735729c08d23526c50b4d588abf706f56e2140c5bde20898e84bd7e5",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 30,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172615100",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172615100/iiif/M2016092114592661022_0030.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p030.jpg",
+      "bytes": 522762,
+      "sha256": "eebaa1a375b6704f22eeed9c972cf4e87b3513f0c49a0356ab2f400f6aa2d5f9",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 31,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172615200",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172615200/iiif/M2016092114592661022_0031.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p031.jpg",
+      "bytes": 531141,
+      "sha256": "3b28522b88c41ea511e2a438d9d8444ad962b7a9abc311ed251249a756828f25",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 32,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172615300",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172615300/iiif/M2016092114592661022_0032.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p032.jpg",
+      "bytes": 538943,
+      "sha256": "6f15030d67d8e761b6bfe0f8489e618855584fdf452396d71c771651a6d5da6f",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 33,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172615400",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172615400/iiif/M2016092114592661022_0033.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p033.jpg",
+      "bytes": 483036,
+      "sha256": "6c81847b54378e919db6f7f3a2546a71b3c14b521c2902cc9ffdd2b1d830e7b6",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 34,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172615500",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172615500/iiif/M2016092114592661022_0034.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p034.jpg",
+      "bytes": 458462,
+      "sha256": "05e874452e1b1a37f0df99940858e6d21139b94fa16c3811c95207de127b4bc0",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    },
+    {
+      "page_1": 35,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172615600",
+      "url": "https://www.digital.archives.go.jp/api/content/item/da12/C101172615600/iiif/M2016092114592661022_0035.jp2/full/max/0/native.jpg",
+      "file": "NAJ-4245717-p035.jpg",
+      "bytes": 424435,
+      "sha256": "c18caf9fcc7c67c29b03edfa5e76f17f7583c30f0707b4d85a92c8cb291e5672",
+      "target_plate_verified": false,
+      "size_px": [
+        3000,
+        2356
+      ]
+    }
+  ]
+}
