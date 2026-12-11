@@ -2422,6 +2422,15 @@
       "bytes": 137458240,
       "status": "SOURCE_RECORD_FOUND_RAW_BYTES_NOT_AVAILABLE",
       "scope": "Historical 2026-12-01 archive checkpoint (70-case stage), final 160-case images already verified. Historical construction and recovery records may contain unique materials; compare members against current fixed Git before deciding what to preserve. No exact package hash or raw bytes verified this round."
+    },
+    "all_reachable_git_history_audit": {
+      "run": 48817139083,
+      "job": 150095753860,
+      "receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/efd8d41fd3a8388e6236cc08613a6975139ef3d9/audit/PROJECT_REMAINING_HISTORICAL_GIT_SEARCH_20261211.json",
+      "reachable_blobs": 3520,
+      "candidates_hashed": 4,
+      "matches": 0,
+      "scope": "All reachable branch and tag Git blobs screened by exact sizes or basename, 9 remaining targets. Previous tip and nested archive audit separate. Does not prove absence in arbitrarily named unknown-size blobs, unreachable commits or original devices."
     }
   }
 }
