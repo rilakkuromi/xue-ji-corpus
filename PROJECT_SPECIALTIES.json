@@ -16,9 +16,9 @@
       "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3/research/handoffs/core-160/HANDOFF.md",
       "validation": "python3 research/run_research_checks.py; python3 research/scan_images/check_archive.py",
       "assets": "assets.json; core Git files; see expert and retrieval entries",
-      "archive_and_restore_evidence": "Fixed corpus and CI passed; 5/10 historical raw-source bytes verified (3 reused KE-02, 2 formal private recovery); vault manifest/objects, 4 old packages/bundle and remaining sources not confirmed",
+      "archive_and_restore_evidence": "Fixed corpus and CI passed; 9/10 historical raw-source bytes verified (3 reused KE-02, 6 formal private recovery); controlled vault and remaining historic objects not confirmed",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "Controlled vault source-side recovery and remaining original source bytes; true reviewer returns; baseline draft PR #2 review",
+      "remaining": "One DjVu original, controlled vault manifest and source-side unique-object reconciliation; old packages/bundle; baseline draft PR #2 review",
       "accepted_fixed_snapshot": {
         "restore_sha": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
         "run": 48784095605
@@ -427,9 +427,9 @@
       "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/a52b94bbc1aa9678e1a96e735a6efb3423faa017/research/expert-review/HANDOFF.md",
       "validation": "python3 reproduce.py; python3 reproduce.py --browser (specialist working directory; fixed sources in HANDOFF)",
       "assets": "Fixed Git assets; audit exact offline package/return coverage separately",
-      "archive_and_restore_evidence": "Both formal offline HTMLs rebuilt exactly from GitHub inputs in run 48808702756; SHA-256 matched; historical prototype exact-byte audit and true reviewer feedback remain separate; exact legacy handoff document and pilot input verified",
+      "archive_and_restore_evidence": "Both formal HTMLs exact GitHub rebuild; 10/11 historical assets verified, including five newly archived exact auxiliary files; remaining assembly ZIP raw bytes not available",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "Six ancillary originals lack authorized raw-byte materialization in current context; true reviewer return not verified; four undelivered cases are future research",
+      "remaining": "One historical assembly ZIP; true reviewer return not verified; four undelivered cases are future research",
       "accepted_fixed_snapshot": {
         "restore_sha": "a52b94bbc1aa9678e1a96e735a6efb3423faa017",
         "run": 48808702756,
