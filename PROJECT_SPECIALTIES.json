@@ -53,9 +53,9 @@
       "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/41b3860b93e56c3b09c9619fad9ccb334447abcf/research/expansion/xj01-bibliography/HANDOFF.md",
       "validation": "python3 research/expansion/xj01-bibliography/handoff/verify_transfer.py (see script arguments)",
       "assets": "handoff/GITHUB_ASSET_RELEASE_RECEIPT.json; formal A–E public and F private releases; D/E historical split not required; use formal Release, verified canonical",
-      "archive_and_restore_evidence": "Six packages plus process restore 48708294729; D/E exact formal release hash and nested scan 48785618309; unchanged publication checker PASS 48785244279; latest full CI status separately recorded",
+      "archive_and_restore_evidence": "Six packages plus process restore 48708294729; D/E exact formal release hash and nested scan 48785618309; unchanged publication checker PASS 48785244279; latest full CI 48783241768 success",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "Check latest full CI; separate research asset verification 48783241986 failed pdfinfo availability; original-device blind spots; bibliography research deferred.",
+      "remaining": "Separate research asset-fetch verification 48783241986 failed pdfinfo availability, not required for verified archived package recovery; original-device blind spots; bibliography research deferred.",
       "accepted_fixed_snapshot": {
         "restore_sha": "053ac8e60277ffbdcb6142d62139b74d3226cef0",
         "run": 48708294729,
@@ -64,8 +64,8 @@
       "latest_checked_ci": {
         "run": 48783241768,
         "sha": "41b3860b93e56c3b09c9619fad9ccb334447abcf",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48783241768"
       },
       "publication_check": {
@@ -73,7 +73,8 @@
         "sha": "41b3860b93e56c3b09c9619fad9ccb334447abcf",
         "conclusion": "success",
         "unchanged_checker": true
-      }
+      },
+      "ci_verified_sha": "41b3860b93e56c3b09c9619fad9ccb334447abcf"
     },
     {
       "id": "XJ-02",
@@ -441,7 +442,10 @@
         "sha": "17eac35c462f816a1b9a5f0c51cdb26477428a16",
         "status": "completed",
         "conclusion": "failure",
-        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47773748714"
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47773748714",
+        "failed_steps": [
+          "Publication metadata boundary"
+        ]
       }
     }
   ],
