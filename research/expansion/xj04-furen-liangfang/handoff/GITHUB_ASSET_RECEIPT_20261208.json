@@ -62,44 +62,25 @@
         "sha256": "fd4d98e7a1d81f8306c6a6ed816a6a61e10a546c0df236aedee9d38fcc9f12d2",
         "member": "originals/NCL-06248-0001.pdf"
       }
-    }
-  ],
-  "asset_count_verified_remote": 4,
-  "total_verified_bytes": 189168199,
-  "required_asset_count": 5,
-  "missing": [
+    },
     {
       "name": "xj04-visual-evidence-20261207.zip",
       "bytes": 47860790,
       "sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08",
-      "archive_contents": "108 original historical images plus manifest",
-      "status": "exact bytes retained in existing backup; not in GitHub yet",
-      "blocker": "dedicated private GitHub asset repository absent; no authorized local binary upload endpoint; do not publish restricted historical derivatives in public Git history",
-      "recommended_destination": "rilakkuromi/xue-ji-corpus-assets (proposed, not created)",
-      "transfer_preflight": {
-        "manifest": "handoff/GITHUB_BINARY_CHUNKS.json",
-        "chunk_count": 23,
-        "local_exact_reassembly": "PASS",
-        "internal_108_image_member_hashes": "PASS",
-        "connector_first_chunk_read": "2097152 bytes; SHA256 985ea88fa4c97f5844e4e2fed4716bc2fc89777166bf20cc0c96903d3ce395ee",
-        "remote_chunk_count": 0,
-        "private_upload_program": "handoff/upload_private_asset.py",
-        "status": "ready for destination creation/authorization; all transfer payloads retained in controlled staging, not a final dependency",
-        "continuation_actual_restore": {
-          "date": "2026-12-08",
-          "groups_materialized": 5,
-          "group_sha256_matches": 5,
-          "zip_bytes": 47860790,
-          "zip_sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08",
-          "zip_crc": "PASS",
-          "image_members_verified": 108,
-          "remote_chunks": 0,
-          "private_repo_lookup": "404 under active connection; absent or inaccessible",
-          "status": "exact source recovered; private destination creation/authorization and actual upload remain sender tasks"
-        }
-      }
+      "repo": "rilakkuromi/xue-ji-corpus-assets",
+      "release_tag": "xj04-exact-evidence-20261211-v1",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj04-exact-evidence-20261211-v1",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj04-exact-evidence-20261211-v1/xj04-visual-evidence-20261207.zip",
+      "draft": false,
+      "validated": "Private workflow 48777543634 job 149957212039: 23 chunks, ZIP CRC, 108 image hashes, exact 47860790 bytes; release downloaded again and SHA-256 OK",
+      "access": "Private repository authorized reader; recipient identity not tested",
+      "archive_commit": "625c442feb96e157fe68d9a2f7484e450520c318"
     }
   ],
+  "asset_count_verified_remote": 5,
+  "total_verified_bytes": 237028989,
+  "required_asset_count": 5,
+  "missing": [],
   "extra_draft_assets": [
     {
       "name": "CADAL06040570.djvu",
@@ -147,7 +128,7 @@
     "xj01_independent_run": 47969048432,
     "source_file_failure": "NCL Commons URL returned 404 in XJ04 runner; no reliance on this URL, reuse exact existing XJ01 GitHub asset"
   },
-  "note": "Actual existing release receipts; no cross-account download test yet. Draft retention/authorization checked as of run. Draft not a public release. Space only redundant backup, not final endpoint.",
+  "note": "5/5 required packages have GitHub locations and verified remote readback in separate workflows. Three original packages remain in the restricted main-repo draft; migrate to private published Release or prove recipient access. No single full five-package independent recovery or recipient identity test yet; original device inventory remains unverified. Space/Library backup only.",
   "independent_recovery_audit": {
     "read_only_run": 47974927885,
     "read_only_conclusion": "failure: release not found (draft tag lookup under contents:read)",
@@ -156,5 +137,17 @@
     "note": "Creation workflow authenticated byte-identical readback passed. New runner with read-only permission cannot find draft; no claim of general collaborator access. Prefer private asset repository published-within-private for final endpoint.",
     "authorized_retry_commit": "6ca5ee7ad21cedb49c86f416a73b7f8d0c04c2cb",
     "job_id": 147171458638
+  },
+  "last_updated": "2026-12-11",
+  "private_evidence_archive": {
+    "repository": "rilakkuromi/xue-ji-corpus-assets",
+    "visibility": "private",
+    "branch": "archive/xj04-exact-evidence",
+    "commit": "625c442feb96e157fe68d9a2f7484e450520c318",
+    "run": 48777543634,
+    "job": 149957212039,
+    "conclusion": "success",
+    "release_readback": "SHA-256 OK",
+    "image_hashes_verified": 108
   }
 }
