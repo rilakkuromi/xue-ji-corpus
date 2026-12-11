@@ -2292,15 +2292,18 @@
         "name": "lizhai_expert_review_10_handoff.md",
         "bytes": 7231,
         "sha256": "075f643700bb560a4bd15c8825f2699b2337ac3128c3734d38fe7d8a15847fc3",
-        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
-        "canonical": null
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/1341e679d968855986c11942f67eadc5bd90b255/EXPERT/legacy/lizhai_expert_review_10_handoff.md",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json"
       },
       {
         "name": "lizhai_expert_review_24_assembly_handoff.zip",
         "bytes": 34334,
         "sha256": "8bedfdca351a7daf9ce478427c341314a58cc62779ef7a9f9da62c207c9f25b1",
         "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
-        "canonical": null
+        "canonical": null,
+        "source_materialization": "NO_AUTHORIZED_RAW_PATH_IN_CURRENT_CONTEXT",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json"
       },
       {
         "name": "lizhai_expert_review_24_preflight.html",
@@ -2314,42 +2317,53 @@
         "bytes": 70395,
         "sha256": "b9e2e0f868174dbfbd433b96ee8fc991fae71db7acf54895e6635997f02b35ef",
         "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
-        "canonical": null
+        "canonical": null,
+        "source_materialization": "NO_AUTHORIZED_RAW_PATH_IN_CURRENT_CONTEXT",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json"
       },
       {
         "name": "lizhai_expert_review_24.html",
         "bytes": 54702,
         "sha256": "fb4e72cd84eb68effce8b1da61aec02b793546ae5ac123e5dbc0c35cfc2a8f43",
         "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
-        "canonical": null
+        "canonical": null,
+        "source_materialization": "NO_AUTHORIZED_RAW_PATH_IN_CURRENT_CONTEXT",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json"
       },
       {
         "name": "lizhai_expert_review_pilot_01.html",
         "bytes": 20274,
         "sha256": "6eb2a66014a248be78816a98ceffa5b5e1c94fdba1e3f1087e9c9cb2b9cd71b2",
         "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
-        "canonical": null
+        "canonical": null,
+        "source_materialization": "NO_AUTHORIZED_RAW_PATH_IN_CURRENT_CONTEXT",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json"
       },
       {
         "name": "lizhai_24_offline_assembler.html",
         "bytes": 11753,
         "sha256": "8c7ba31e282104e7d64a2fff24011c3705f9d17824f7929ef232674ecf7c356b",
         "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
-        "canonical": null
+        "canonical": null,
+        "source_materialization": "NO_AUTHORIZED_RAW_PATH_IN_CURRENT_CONTEXT",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json"
       },
       {
         "name": "embed_lizhai_scans.py",
         "bytes": 4484,
         "sha256": "69e5130f824201eec2385900fbe58c80d5c6e73a8917ca6a76c0dea5a1f91497",
         "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
-        "canonical": null
+        "canonical": null,
+        "source_materialization": "NO_AUTHORIZED_RAW_PATH_IN_CURRENT_CONTEXT",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json"
       },
       {
         "name": "lizhai_vernacular_pilot_24.jsonl",
         "bytes": 24429,
         "sha256": "f6384c1429d4b1af95b18b53422897fcf9c4bb4de82a1ea02e2ab1299effbfa7",
-        "status": "FIXED_GIT_INPUT_DOCUMENTED",
-        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus/blob/921cf2922a5ebe668c4bf03b823c18818cb3efc8/research/vernacular_reading/pilot_24_v1.jsonl"
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus/blob/921cf2922a5ebe668c4bf03b823c18818cb3efc8/research/vernacular_reading/pilot_24_v1.jsonl",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48815666554"
       }
     ],
     "controlled_vault": {
@@ -2389,6 +2403,13 @@
       "status": "NO_MATCH_IN_AUDITED_SCOPE"
     },
     "reviewer_return_status": "NOT_VERIFIED; no confirmed received review feedback files; do not infer missing feedback exists",
-    "receiver_identity_tested": false
+    "receiver_identity_tested": false,
+    "expert_legacy_recovery_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json",
+    "target_recovery_summary": {
+      "targets": 28,
+      "exact_remote_originals_or_exact_rebuilds": 10,
+      "not_confirmed": 18,
+      "notes": "5/10 raw sources, 5/11 expert artifacts including 2 exact rebuilds. Remaining target hashes do not establish actual loss; vault manifest and all unique objects require source-side reconciliation. No expert return file confirmed."
+    }
   }
 }
