@@ -125,16 +125,19 @@
     },
     {
       "branch": "research/xj06-ophthalmology-diagnostics",
-      "sha": "2922f1cf11908758bcb8f65b77353ee921bbccf4",
+      "sha": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
       "path": "research/expansion/xj06-ophthalmology-diagnostics/HANDOFF.md",
-      "blob_sha": "58aa34c412d4269d5e8df83b6b17a9b26beecfbc",
+      "blob_sha": "37bd6299d76368e0197af99f1ad589f8a6f003d3",
       "status": "entry_read",
-      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2922f1cf11908758bcb8f65b77353ee921bbccf4/research/expansion/xj06-ophthalmology-diagnostics/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/c9ecd665b62e59da6c8b1f7111671ec8eb3bb290/research/expansion/xj06-ophthalmology-diagnostics/HANDOFF.md",
       "v21_acceptance": "known_assets_github_only_restore_passed; final_clearance_pending_original_device_and_project_entry",
-      "v21_receipt": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2922f1cf11908758bcb8f65b77353ee921bbccf4/research/expansion/xj06-ophthalmology-diagnostics/V21_ACCEPTANCE.json",
+      "v21_receipt": "https://github.com/rilakkuromi/xue-ji-corpus/blob/c9ecd665b62e59da6c8b1f7111671ec8eb3bb290/research/expansion/xj06-ophthalmology-diagnostics/V21_ACCEPTANCE.json",
       "v21_restore_run": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975108064",
       "v21_restore_receipt": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2922f1cf11908758bcb8f65b77353ee921bbccf4/research/expansion/xj06-ophthalmology-diagnostics/V21_PUBLISHED_RESTORE_RECEIPT.json",
-      "v21_restore_conclusion": "success; actual log reviewed 2026-12-11"
+      "v21_restore_conclusion": "success; actual log reviewed 2026-12-11",
+      "mac_local_asset_audit_receipt": "https://github.com/rilakkuromi/xue-ji-corpus/blob/c9ecd665b62e59da6c8b1f7111671ec8eb3bb290/research/expansion/xj06-ophthalmology-diagnostics/MAC_LOCAL_ASSET_AUDIT_RECEIPT.json",
+      "mac_local_asset_inventory": "https://github.com/rilakkuromi/xue-ji-corpus/blob/c9ecd665b62e59da6c8b1f7111671ec8eb3bb290/research/expansion/xj06-ophthalmology-diagnostics/MAC_LOCAL_ASSET_INVENTORY.jsonl",
+      "mac_local_asset_audit_status": "checked_accessible_scope_no_confirmed_gap; V21-02 remains open for inaccessible or unverified scope"
     },
     {
       "branch": "research/xj07-surgery-expansion",
