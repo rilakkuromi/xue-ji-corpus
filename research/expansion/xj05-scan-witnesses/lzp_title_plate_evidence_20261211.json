@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-11",
+  "scope": "Two LZP tracing plates of the same title-page design; not direct Ming original witnesses; no annotation conclusion",
+  "coordinates": "Image frames counted from 1; left half of spread; ruled columns counted right to left; printed source leaf not independently verified",
+  "readings": [
+    {
+      "column": 1,
+      "text": "新刊明醫雜著卷之一"
+    },
+    {
+      "column": 2,
+      "text": "慈谿節齋王綸著"
+    },
+    {
+      "column": 3,
+      "text": "書林龍田劉氏梓"
+    },
+    {
+      "column": 4,
+      "text": "醫論二十條"
+    },
+    {
+      "column": 5,
+      "text": "或問仲景東垣河間丹溪諸書孰優學之宜何主曰宜專主內"
+    }
+  ],
+  "reading_note": "Both image plates visually confirmed after neighbor-title anchor review. Supersedes montage false negative. Outer left border 明醫雜著，上卷，乙; partial tracing only; not complete original leaf. Characters transcribed as seen, no inferred missing text.",
+  "witnesses": [
+    {
+      "institution": "National Archives of Japan",
+      "collection": "Cabinet Library, 別045-0001, 留真譜卷八",
+      "item": "4245717",
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/4245717/canvas/C101172613400",
+      "frame": 13,
+      "half": "left",
+      "image": "parallel/naj-4245717-lzp/NAJ-4245717-p013.jpg",
+      "source": "https://www.digital.archives.go.jp/api/content/item/da12/C101172613400/iiif/M2016092114592661022_0013.jp2/full/max/0/native.jpg",
+      "dimensions": [
+        3000,
+        2356
+      ],
+      "bytes": 562624,
+      "sha256": "2d42e37081cb5a5bcf8ba08928c2d8077aff0840d9b55b112ccb014fe1de30d4",
+      "manifest": "parallel/naj-4245717-lzp/iiif-manifest.json",
+      "manifest_sha256": "6ddf78dc94707d1857c33804ebfdb5aa421d401ba208b369488fccb5e98c4e15",
+      "archive": "parallel/naj-4245717-lzp/candidates.zip",
+      "archive_bytes": 19736584,
+      "archive_sha256": "63d253f1b7ebd20ab88067d862b6a0d8c603e1bbf3952ab806908f82c871475c",
+      "rights": "https://www.digital.archives.go.jp/secondary-use?lang=en",
+      "conditions": "General digital images may be reused without procedure; retain institutional credit and unmodified watermark; do not infer other holders' rights.",
+      "acquisition_run": 48702508705
+    },
+    {
+      "institution": "National Diet Library",
+      "collection": "026-Y667r, 留眞譜初編卷八",
+      "item": "2569670",
+      "canvas": "https://dl.ndl.go.jp/api/iiif/2569670/canvas/34",
+      "frame": 34,
+      "half": "left",
+      "image": "parallel/ndl-2569670-lzp/NDL-2569670-p034.jpg",
+      "source": "https://dl.ndl.go.jp/api/iiif/2569670/R0000034/full/2000,/0/default.jpg",
+      "dimensions": [
+        2000,
+        2000
+      ],
+      "bytes": 915295,
+      "sha256": "655e611c0d1dcc35f191428a383c0c32493843387f7d54d0df3600a4a7ea77e8",
+      "manifest": "parallel/ndl-2569670-lzp/iiif-manifest.json",
+      "manifest_sha256": "dbf95a2352a29901dbd42b42b51f87e602038c2c2db67f420970bff2b271237b",
+      "archive": "parallel/ndl-2569670-lzp/candidates.zip",
+      "archive_bytes": 40677604,
+      "archive_sha256": "99e3dd8b7f572c5e1970e25f81239a090edd295b34abb956b9c47fd1453695da",
+      "rights": "https://dl.ndl.go.jp/ja/help_iiif#api-%E3%81%AE%E5%88%A9%E7%94%A8%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+      "conditions": "Public IIIF image, 2000px delivery (not full resolution). NDL public-domain materials may be reused at user's responsibility, cite source; https://lab.ndl.go.jp/data_set/dataset/ ; corresponding Commons PDF marked PD-scan/PD-Japan, https://commons.wikimedia.org/wiki/File:NDL2569670_留眞譜初編12卷二編8卷.(8).pdf ; preserve scale and label.",
+      "acquisition_run": 48703038302
+    }
+  ],
+  "validation": {
+    "local": "Both ZIP CRC, all 78 image byte counts/hashes, both official manifest hashes, JPEG decode, and visual review of target plates passed",
+    "fresh_validator_run": 48702508705,
+    "fresh_validator_job": 149705360755,
+    "archive_workflow_run": 48703769236
+  },
+  "open_targets": [
+    "Second Song Yangshan same-edition MYZ-001 two leaves",
+    "Palace Museum Qiaoshantang title-page image and 化痰丸論 original text"
+  ]
+}
