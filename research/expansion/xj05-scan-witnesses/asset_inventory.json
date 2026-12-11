@@ -1119,5 +1119,34 @@
       "recipient account permission actual test"
     ],
     "global_final_acceptance": "not asserted"
+  },
+  "mac_exact_payload_archive_20261211": {
+    "status": "partial",
+    "local_packages_verified": 28,
+    "local_packages_bytes": 185049470,
+    "remote_packages_verified": 1,
+    "remote_packages_pending": 27,
+    "repository": "rilakkuromi/xue-ji-corpus-assets",
+    "branch": "research/xj05-scan-witnesses",
+    "verified": [
+      {
+        "path": "XJ-05-SCAN/remaining-local-records-01.zip",
+        "commit": "da0fa1695fd5b8649212882ba4c28bc61c08ddbe",
+        "bytes": 2642922,
+        "sha256": "f452ef7295c2595b40766a6e338091ce460955b9a5693b968251efb358483be5",
+        "method": "Retrieved bytes from the fixed GitHub commit and recomputed SHA-256"
+      }
+    ],
+    "pending": {
+      "cadal-exact-derivatives": 11,
+      "ncl-previews-exact": 7,
+      "ncl-overview-exact": 9
+    },
+    "receiver_permission": "pending project acceptance",
+    "publication_validation": {
+      "commit": "6b9523a3d2974127cfc34a9b33792d49316700c1",
+      "run_id": 48716042405,
+      "conclusion": "success"
+    }
   }
 }
