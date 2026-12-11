@@ -1,0 +1,38 @@
+name: XJ04 sealed exact support export
+on:
+  push:
+    branches: [research/xj04-transfer-release-20261208]
+    paths: ['.github/workflows/xj04-sealed-export.yml']
+permissions:
+  contents: write
+jobs:
+  seal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Download exact draft ZIPs and seal for private recipient
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir "$RUNNER_TEMP/xj04-seal"
+          cd "$RUNNER_TEMP/xj04-seal"
+          printf '%s' 'LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUVNekNDQXB1Z0F3SUJBZ0lVYzIwc1pOTWhoZmRzUUtXMmpTMlF2eU9peUVVd0RRWUpLb1pJaHZjTkFRRUwKQlFBd0tURW5NQ1VHQTFVRUF3d2VXRW93TkNCdmJtVXRkR2x0WlNCd2NtbDJZWFJsSUhSeVlXNXpabVZ5TUI0WApEVEkyTVRJeE1URXlNVGt6T1ZvWERUSTJNVEl4TXpFeU1Ua3pPVm93S1RFbk1DVUdBMVVFQXd3ZVdFb3dOQ0J2CmJtVXRkR2x0WlNCd2NtbDJZWFJsSUhSeVlXNXpabVZ5TUlJQm9qQU5CZ2txaGtpRzl3MEJBUUVGQUFPQ0FZOEEKTUlJQmlnS0NBWUVBM1pJWklzQlFYWVdWTXhxc0JLZWtKeXUvbFFRNXk5dUVFa2VIUFFxT1R6UVJyWWZnOGphdAprdU92MThueEdNUi9DcnJxY0paUWlrSnk1TStaSnV5V1ZxRFFBejRoVGlHZ3EwREZnWFQrQmNJcTUrdTVQcTRGClpkWVN4MEZNdTVvMVIzbEIrbUdjZUhpVDMwcnBEUWxjeXA3QUhuWjRtUWNMUGJqNmRqcjFFekx5UjJaSFhwOWMKTGJkY2l6ZllwemdkVVYvaXF3anQyRkoyWTRET2pRQ0d2dnkyYVREY243ZEZRYTFjTGxMbGdjZ2M1NkZkZnRWUgpycStaZFNNV3ozV011RGlzL3h0QldGOUQ0anF0MlFlNFgzTGZ5YUJJNEtmbkpOdmkxV25LbVBpK3Y3R3M0OFN1ClhZL1poeW44bTNrdHkrSE9TdVk4dVFLR0FTYWo0Tm9MZVZ0L0VvM2Z0QnlSQVAzTXZCRXEycDF1UDZldGE5UFgKSXBCOW8rOHdBa3hDNkhVNEthZkZWdWUvLzExV0pWN05LK3czcWNqSHNleEVZMFRtcEZjaWxySUJMQWU2dGpHNwp4c1dLZGc5NHAySUhHQUpVMkNnRmJxY0owSjRYdVIxWElZZHl4ZVhaMXdaRS9yWHBlZHZma0x4OTlHS3JzbVlPCndZWG1EWjVLOHZMYkFnTUJBQUdqVXpCUk1CMEdBMVVkRGdRV0JCUXk5c1BqOVFvRVRTRENWNjBNY2JCRnhIRDUKQWpBZkJnTlZIU01FR0RBV2dCUXk5c1BqOVFvRVRTRENWNjBNY2JCRnhIRDVBakFQQmdOVkhSTUJBZjhFQlRBRApBUUgvTUEwR0NTcUdTSWIzRFFFQkN3VUFBNElCZ1FCbjJ4V281dmFQTHJ1V2loTDdZeUpkMjZ2akZiQllvcDF6Clk0L3YwaVRkN1ZURUJoQnlWckl0YWIrcDZRWnpLZkliaHBpM01YVnVqU0syVEVYNnBLbk9VRVFDakJuVDlmMGQKQ29oZTdYWWJWMzlUWkZOdEhTQVM2N3VIVjErQS9DUUxMaDB0ZGZTQlQyN3I4UnVqN0VSdlczamkyWlQ0aVYvdQphekdKVW9yaWsxTTNDV05Bb0JWMXlOa25oTnBwRFBvSlJnOVdSa1lrbldKMmtTMWhwRWdQaXRZd1RQWGMvVEJSClgyeXBqbWtHeHdDYUxyRUhGMjBXa3ZkaC9MZ2ZycFp1NlNteTBueHkra3N4RDRuV0lNbENkOXVCMGhrYzdudSsKVGwwYVA0S0lGVVc2YnNrOTlQRjIwUk5GWkhqbG1sVDhiK25oRUlYbld1S3o0elVVTjN1MG9nMHdQMklQQVVSMQpRVDVPa1gxL3pGZDlFN2UxWWhpSVlzSTlKa1ZGSlVkMldhNmMrZ1VtR0RQbGJxTXUwVGZZeXNqWFA3VFdCait6Ckg1UnF0UnFkWjJ1bUY4ZDdoQ3hObTJpdjE1Z0NEbnFuVER0R3BkUzFDV2lZWHJWM1BsN2FscU5jS2htL0s3QUsKZjYwTlJSOHpLQW9BRUs4RlJ1QUhFYlhIVE5tckpQST0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQo=' | base64 -d > recipient.pem
+          openssl x509 -in recipient.pem -noout -subject
+          for name in xj04-cadal-originals.zip xj04-debian-trixie-decoder.zip xj04-handoff-remote-inventory.zip; do
+            gh release download xj04-transfer-20261208-v1 --repo rilakkuromi/xue-ji-corpus --pattern "$name"
+          done
+          printf '%s  %s\n' b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60 xj04-cadal-originals.zip 1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409 xj04-debian-trixie-decoder.zip 366b4018d7c95bb22a99a574561b4c09d5d3cd7a6c1fccb3f2c7aad10d1c646d xj04-handoff-remote-inventory.zip | sha256sum -c -
+          tar -cf - xj04-cadal-originals.zip xj04-debian-trixie-decoder.zip xj04-handoff-remote-inventory.zip | openssl cms -encrypt -binary -aes256 -outform DER -out sealed.cms recipient.pem
+          sha256sum sealed.cms
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xj04-sealed-support
+          path: ${{ runner.temp }}/xj04-seal/sealed.cms
+          retention-days: 1
+          if-no-files-found: error
+      - name: Remove plaintext from runner
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/xj04-seal"
