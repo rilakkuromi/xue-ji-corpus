@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "specialty": "KE-01",
+  "scope": "transfer-only closeout; no new research",
+  "tested_specialist_ref": "1b1aafbc5e60fe767e1016bbb715c193be3913b3",
+  "prior_payload_acceptance": {
+    "run_id": 47811062300,
+    "entries_verified": 146,
+    "status": "success",
+    "scope": "previous fixed payload clean restore, not receiving user identity"
+  },
+  "full_corpus_ci": {
+    "run_id": 47978130049,
+    "job_id": 147180540382,
+    "conclusion": "success",
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47978130049",
+    "tested_ref": "1b1aafbc5e60fe767e1016bbb715c193be3913b3",
+    "observed_date": "2026-12-11",
+    "steps": "all 14 steps success, including Publication metadata boundary",
+    "log_checks": {
+      "unit_tests": 164,
+      "tracked_text_files": 1008,
+      "restricted_metadata_findings": 0,
+      "simplified_reading_tests": 3
+    },
+    "supersedes_failed_run": 47811062114
+  },
+  "shared_crosscheck": {
+    "public_control_repository": true,
+    "release_count": 20,
+    "xj02": {
+      "ref": "08cec29857f147bcff8aa2c1758b99314b9aeeae",
+      "status": "CADAL06040559 remains indexed in owner-scoped archive; no direct release digest match",
+      "owner": "XJ-02-SCAN and project control"
+    },
+    "xj04": {
+      "ref": "770d0a60c495a90b48cb4d9d2d2ed5d4c3cfa08b",
+      "release_id": 473165886,
+      "draft": true,
+      "integrity_run": 47975409836,
+      "originals_verified": 4,
+      "recipient_access": "pending; authorized write-token run not recipient test",
+      "missing_visual_zip": {
+        "bytes": 47860790,
+        "status": "XJ coordination registry reports reconstructed 108 verified image hashes but missing GitHub package; outside KE01 known 146 entries"
+      },
+      "owner": "XJ-04 and project control"
+    },
+    "remaining_two_pdfs": "No direct Release digest matches for the recorded two original PDFs; nested ZIP contents and other repositories not exhaustively checked.",
+    "project_coordination_ref": "d6878203f580c526e13b3daa9e67a126aba7800d",
+    "project_coordination_path": "research/expansion/xj-coordination-handoff/SPECIALIST_ENTRY_REGISTER.json",
+    "private_asset_repo_lookup": "rilakkuromi/xue-ji-corpus-assets returned 404; absent or inaccessible, not confirmed",
+    "main_project_entry": "PROJECT_HANDOFF.md returned 404",
+    "recipient_identity": "not provided; actual receiving-account test pending"
+  },
+  "limits": "No new binary download or archive migration in this round; no private repository created, no release publication, no changes outside KE01 and its KE registration; prior local audit boundaries remain.",
+  "decision": "Close specialist full-CI issue for tested fixed commit; known KE01 payload restore and engineering validation passed. Overall strict V2.1 transfer remains pending project-level shared originals, unified entry and recipient access."
+}
