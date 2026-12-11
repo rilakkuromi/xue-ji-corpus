@@ -21,7 +21,7 @@ python3 -m pip install --no-deps opencc==1.4.2
 python3 -m unittest discover -s research -p test_simplified_reading.py
 ```
 
-当前 main 固定 `3266f7ba3bbf01806b44e01f7cfe415b03f8da2a`，CORE-160 相对其 ahead 108 / behind 0（GitHub compare 实读）。共享基线的正式升级、共享 README/NOTICE、语料、schema、研究检查器和冲突由总控另行审核；本 PR 仅交接索引，不合并任何研究分支。专题开发从下表相应 SHA 建分支，PR 基线由总控确认，勿将整个专题历史自动合并。可使用 `git worktree add --detach ../specialty <SHA>` 隔离验证。
+当前 main 固定 `3266f7ba3bbf01806b44e01f7cfe415b03f8da2a`，CORE-160 相对其 ahead 108 / behind 0（GitHub compare 实读）。共享基线的正式升级候选已提交 [草稿 PR #2](https://github.com/rilakkuromi/xue-ji-corpus/pull/2)，尚未合并。详见 [基线评审与冲突清单](PROJECT_BASELINE_REVIEW.json)；本 PR 仅交接索引，不合并任何研究分支。专题开发从下表相应 SHA 建分支，PR 基线由总控确认，勿将整个专题历史自动合并。可使用 `git worktree add --detach ../specialty <SHA>` 隔离验证。
 
 ## 2. 专项与资产
 
@@ -29,9 +29,9 @@ python3 -m unittest discover -s research -p test_simplified_reading.py
 
 | 专项 | 开发分支和当前固定入口 | 恢复证据 |
 | --- | --- | --- |
-| CORE-160 | [research/core-160-handoff-v2 @ ccfee0a6](https://github.com/rilakkuromi/xue-ji-corpus/blob/ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3/research/handoffs/core-160/HANDOFF.md) | Public source and data pinned; CI 47771187319 success; controlled vault and historical materials not fully confirmed |
+| CORE-160 | [research/core-160-handoff-v2 @ ccfee0a6](https://github.com/rilakkuromi/xue-ji-corpus/blob/ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3/research/handoffs/core-160/HANDOFF.md) | Public source and data pinned; CI 47771187319 success; 5/10 historical raw sources verified; controlled vault remains open |
 | XJ-CTRL | [research/xj-coordination-handoff-v2 @ 71e15587](https://github.com/rilakkuromi/xue-ji-corpus/blob/71e155870776772ad272135edd2b966b5e57c489/research/expansion/xj-coordination-handoff/HANDOFF.md) | Coordination entry read |
-| XJ-01 | [research/xj01-bibliography @ 41b3860b](https://github.com/rilakkuromi/xue-ji-corpus/blob/41b3860b93e56c3b09c9619fad9ccb334447abcf/research/expansion/xj01-bibliography/HANDOFF.md) | Six packages plus process restore 48708294729; D/E exact formal release hash and nested scan 48785618309; unchanged publication checker PASS 48785244279; latest full CI 48783241768 success |
+| XJ-01 | [research/xj01-bibliography @ 96b6851d](https://github.com/rilakkuromi/xue-ji-corpus/blob/96b6851debd156dab6cb266c7281b78a0c067574/research/expansion/xj01-bibliography/HANDOFF.md) | Six packages plus process restore 48708294729; D/E exact formal release hash and nested scan 48785618309; unchanged publication checker PASS 48785244279; latest full CI 48809080534 and asset workflow 48809080635 success |
 | XJ-02 | [research/xj02-pediatrics-minor @ c281bf68](https://github.com/rilakkuromi/xue-ji-corpus/blob/c281bf68f35d33b758424c758595ffe8fbb6db27/research/expansion/xj02-pediatrics-minor/HANDOFF.md) | Entry read; exact receiver access not tested |
 | XJ-02-SCAN | [research/xj02-scan-witnesses @ 08cec298](https://github.com/rilakkuromi/xue-ji-corpus/blob/08cec29857f147bcff8aa2c1758b99314b9aeeae/research/expansion/xj02-scan-witnesses/HANDOFF.md) | Original specialty receipt plus XJ-01 E restore; no fresh receiver test |
 | XJ-03 | [research/xj03-baoying-cuoyao @ 4a7f6072](https://github.com/rilakkuromi/xue-ji-corpus/blob/4a7f6072ec4acd5bae2021164eba470a141219d5/research/expansion/xj03-baoying-cuoyao/HANDOFF.md) | 16 originals recorded; release readback receipts |
@@ -46,8 +46,8 @@ python3 -m unittest discover -s research -p test_simplified_reading.py
 | KE-02 | [research/ke02-formula-knowledge @ 44028a88](https://github.com/rilakkuromi/xue-ji-corpus/blob/44028a88a155e072485df7bfe69a109d97e1e621/knowledge_engineering/ke02_formula_knowledge/HANDOFF.md) | Latest development CI 48704506230 success; acceptance manifest separately pinned |
 | KE-03 | [research/ke03-materia-medica @ a3ec62a1](https://github.com/rilakkuromi/xue-ji-corpus/blob/a3ec62a1e1b896c2c4b6347fcdd4578b3eb3bbb8/knowledge_engineering/ke03_materia_medica/HANDOFF.md) | 4 PDFs preserved; v044 independent run 47315721591 PASS; new full CI 48783236674 success; scoped original-device audit |
 | RETRIEVAL | [research/case-retrieval-v1 @ 3116f618](https://github.com/rilakkuromi/xue-ji-corpus/blob/3116f6185bba741c0a7ff7f7a5d7041731370d23/research/retrieval_smoke_v1/HANDOFF.md) | Original ZIP and four members SHA-256 checked; real repository historical smoke PASS, run 48784095605 |
-| EXPERT | [research/expert-review-handoff @ a52b94bb](https://github.com/rilakkuromi/xue-ji-corpus/blob/a52b94bbc1aa9678e1a96e735a6efb3423faa017/research/expert-review/HANDOFF.md) | Entry readable; do not infer all external reviewer returns recovered |
-| VERNACULAR | [research/vernacular-pilot-24 @ 17eac35c](https://github.com/rilakkuromi/xue-ji-corpus/blob/17eac35c462f816a1b9a5f0c51cdb26477428a16/research/vernacular_reading/HANDOFF.md) | Entry path checked; no new full recovery assertion |
+| EXPERT | [research/expert-review-handoff @ a52b94bb](https://github.com/rilakkuromi/xue-ji-corpus/blob/a52b94bbc1aa9678e1a96e735a6efb3423faa017/research/expert-review/HANDOFF.md) | Both formal HTML files rebuilt with exact historical SHA-256 in 48808702756; external reviewer returns not verified |
+| VERNACULAR | [research/vernacular-pilot-24 @ fbc559ed](https://github.com/rilakkuromi/xue-ji-corpus/blob/fbc559edb7e7879c520d9f160af63823fe0655d9/research/vernacular_reading/HANDOFF.md) | 19 fixed assets and 160 cases verified in 48808702756; full CI 48808240900 success |
 
 XJ-08/09/10 未见对应开发分支，按 XJ-CTRL 待办登记，不将未开展研究作为既有资产缺失。所有其他历史分支保留，详见机器索引。
 
@@ -71,7 +71,7 @@ XJ-08/09/10 未见对应开发分支，按 XJ-CTRL 待办登记，不将未开�
 
 [可复跑命令与固定 checkout](.github/workflows/project-clean-acceptance.yml)。本地当前容器 git ls-remote 因 DNS 无法解析 GitHub，未虚报本机成功；上列真实 runner 为全新工作区，但不是接收者本人账号。
 
-XJ-01、KE-03 原失败分别是 48708439544、47970759887 的 publication metadata；修订仅涉及公开元数据，不更改研究数据或检查器。新全库 CI：[XJ-01 48783241768](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48783241768)、[KE-03 48783236674](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48783236674)、[XJ-04 48782047978](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48782047978)。本次读取：XJ-01、KE-03 与 XJ-04 三项最新全库 CI 均 success。三者均在独立 [48785244279](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48785244279) 运行未修改的 publication checker 并 success。各状态以固定 SHA、专项索引与实际日志为准，未完成不标通过。XJ-01 独立 asset verification 48783241986 另在 pdfinfo 可用性预检失败，非已验收资产哈希错误。其他专项全库 CI 及独立恢复 pin 分别列在专项索引。
+XJ-01、KE-03 原失败分别是 48708439544、47970759887 的 publication metadata；修订仅涉及公开元数据，不更改研究数据或检查器。新全库 CI：[XJ-01 48783241768](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48783241768)、[KE-03 48783236674](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48783236674)、[XJ-04 48782047978](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48782047978)。本次读取：XJ-01、KE-03 与 XJ-04 三项最新全库 CI 均 success。三者均在独立 [48785244279](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48785244279) 运行未修改的 publication checker 并 success。各状态以固定 SHA、专项索引与实际日志为准，未完成不标通过。XJ-01 独立 asset verification 48783241986 曾在 pdfinfo 预检失败；已安装 Poppler 前置依赖，最新 [48809080635](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48809080635) 与全库 [48809080534](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48809080534) 均 success。其他专项全库 CI 及独立恢复 pin 分别列在专项索引。
 
 ## 5. 接收者签收（由实际接收者本人完成）
 
@@ -88,6 +88,15 @@ XJ-01、KE-03 原失败分别是 48708439544、47970759887 的 publication metad
 3. 从正确开发基线新建个人验证分支，在主控仓库试提非合并 PR，提交 SHA、命令和日志作为签收；不得借用发送方账号。总控待真实接收者权限与实测、缺口处理、基线确认后更新本页为最终签收。
 
 
-原设备仍需核实的材料（不等于重新获取或研究）单列于 PROJECT_ASSETS.json：CORE 旧受控包及 Git bundle、两份共享 PDF 仅余接收方取用授权与实测、XJ-04 限定清查以及真实专家回传。不得以历史哈希记录代替文件字节。
+原设备仍需核实的材料（不等于重新获取或研究）单列于 PROJECT_ASSETS.json 的 historical_asset_followup：CORE 剩余5/10原件、旧受控资料库的逐文件清单与未确认唯一对象、三个旧包及 Git bundle、专家辅助原件、XJ-04 限定清查、真实专家回传（如有）。两份共享 PDF 归档已关闭，仅余接收方取用授权与实测。不得以历史哈希记录代替文件字节。
 
 **当前判定：核心开发可在固定 CORE 基线和真实 GitHub runner 复现；不等于全量资产或接收者账号签收。** 本 PR 仅根入口、索引、只读检查工作流和 README，不改变 main，也不合并研究分支。原始设备与权限缺口按项目级处理，不要求专项重复上传已验收文件。
+
+## 6. 2026-12-11 总控补验及剩余边界
+
+- [历史资产首轮字节审计](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48808385783) 针对28项历史SHA-256，实际93个Release下载、249个Git候选对象、2070个嵌套成员；四个分块例外在 [48814446187](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48814446187) 中按整包哈希复核成功，补扫536个嵌套成员，无额外命中。审计限定于正式Release、分支及tag尖端候选对象，不代表全历史或原设备已清查。
+- CORE原始底本10份中，三份由KE-02固定Git原件复用；两份从已登记来源精确恢复、归档至 [私有正式Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/core-160-exact-sources-20261211-v1)，共21,061,724字节，独立只读 [48814593886](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48814593886) 下载验收通过。三份已登记来源HTTP 429，另两份未确认远端原字节；全部逐项状态和固定证据在 PROJECT_ASSETS.json。旧受控库仍须源端逐项比对，而非重复归档全部缓存或以重建替代独有原件。
+- [独立复验48808702756](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48808702756)：两批正式专家审核HTML精确重建、19件白话历史文本及160案、19个专项固定提交可读，三项job均success。真实专家意见、回收记录和历史辅助原件不因HTML重建而自动通过。剩余4案尚未交付属于未来研究，不在本轮补做。
+- 白话完整CI [48808240900](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48808240900) success，164项研究测试及3项简体测试通过；946个文本公开元数据检查零命中。只修改交接文档，不改原文、译文及检查器。
+- [基线干跑48814666589](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48814666589) 针对CORE与18个专项及根交接分支分别进行merge-tree检查（非累积合并）；RETRIEVAL有21个公共路径冲突，其余检查无冲突。历史检索保持固定版本；仅考虑专属目录的路径级迁移。草稿 [PR #2](https://github.com/rilakkuromi/xue-ji-corpus/pull/2) 提议CORE作为共享基线，PR #1仍为交接索引。正式主分支升级及逐项集成需审核批准，不得自动合并。
+- 接收者使用自己的授权身份，还须下载两份已验收共享PDF并校验 PROJECT_ASSETS.json 中的 SHA-256；实际账号授权和签收不能由发送方代替。
