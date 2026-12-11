@@ -1950,26 +1950,58 @@
     {
       "sha256": "1431844869450c6db29188c144406b8458629671f5b0ab943a22c1a129988ce8",
       "title": "薛立斋医学全书",
-      "top_level_release_matches": [],
-      "status": "EXACT_ORIGINAL_RECOVERED_REMOTE_ARCHIVE_PENDING",
+      "top_level_release_matches": [
+        {
+          "repository": "rilakkuromi/xue-ji-corpus-assets",
+          "tag": "project-shared-pdfs-20261211-v1",
+          "asset_id": 865802458,
+          "sha256": "1431844869450c6db29188c144406b8458629671f5b0ab943a22c1a129988ce8",
+          "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/project-shared-pdfs-20261211-v1/xue-lizhai-yixue-quanshu.pdf"
+        }
+      ],
+      "status": "INDEPENDENT_DOWNLOAD_VERIFIED_PRIVATE_RELEASE",
       "bytes": 40994245,
       "original_device_evidence": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2ac523534f67c0af0bdc34529017fa8c2f10191e/knowledge_engineering/ke01_symptom_semantics/legacy_shared_discoveries_20261208.json",
-      "rights": "No established transfer permission; do not publish or claim archived",
-      "canonical": null,
-      "required_action": "Owner-supplied original bytes verified against historical SHA-256; upload unchanged to authorized private assets repo, independently download and hash, then register canonical release. Confirm lawful transfer before receiver access.",
-      "recovery_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/55bfd80f719790bf31f2f48838022191962ad322/audit/PROJECT_SHARED_PDF_RECOVERED_20261211.json"
+      "rights": "Private controlled archive only; public redistribution not established. Confirm lawful transfer before granting recipient access.",
+      "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/project-shared-pdfs-20261211-v1/xue-lizhai-yixue-quanshu.pdf",
+      "required_action": "Confirm lawful transfer and test actual recipient-account access; exact byte archival and read-only restore passed.",
+      "recovery_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/55bfd80f719790bf31f2f48838022191962ad322/audit/PROJECT_SHARED_PDF_RECOVERED_20261211.json",
+      "original_filename": "12.明清名医全书大成%2B%2B薛立斋医学全书.pdf",
+      "remote_filename": "xue-lizhai-yixue-quanshu.pdf",
+      "asset_id": 865802458,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/project-shared-pdfs-20261211-v1",
+      "pdf_pages": 1123,
+      "independent_verification_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/9d543c5b357a0d12c44c93ca5370a6e5f0c4c569/audit/PROJECT_SHARED_PDF_RELEASE_ACCEPTANCE_20261211.json",
+      "independent_verification_run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48805898003",
+      "recipient_access_verified": false
     },
     {
       "sha256": "23703d99e0279f6133badda00804934fadba20bc5e91852b6cd3b2216158a05e",
       "title": "薛立齊醫案全集·婦人良方 卷1–3",
-      "top_level_release_matches": [],
-      "status": "EXACT_ORIGINAL_RECOVERED_REMOTE_ARCHIVE_PENDING",
+      "top_level_release_matches": [
+        {
+          "repository": "rilakkuromi/xue-ji-corpus-assets",
+          "tag": "project-shared-pdfs-20261211-v1",
+          "asset_id": 865805036,
+          "sha256": "23703d99e0279f6133badda00804934fadba20bc5e91852b6cd3b2216158a05e",
+          "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/project-shared-pdfs-20261211-v1/SSID-12152230-furen-liangfang-vol1-3.pdf"
+        }
+      ],
+      "status": "INDEPENDENT_DOWNLOAD_VERIFIED_PRIVATE_RELEASE",
       "bytes": 43538042,
       "original_device_evidence": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2ac523534f67c0af0bdc34529017fa8c2f10191e/knowledge_engineering/ke01_symptom_semantics/legacy_shared_discoveries_20261208.json",
-      "rights": "No established transfer permission; do not publish or claim archived",
-      "canonical": null,
-      "required_action": "Owner-supplied original bytes verified against historical SHA-256; upload unchanged to authorized private assets repo, independently download and hash, then register canonical release. Confirm lawful transfer before receiver access.",
-      "recovery_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/55bfd80f719790bf31f2f48838022191962ad322/audit/PROJECT_SHARED_PDF_RECOVERED_20261211.json"
+      "rights": "Private controlled archive only; public redistribution not established. Confirm lawful transfer before granting recipient access.",
+      "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/project-shared-pdfs-20261211-v1/SSID-12152230-furen-liangfang-vol1-3.pdf",
+      "required_action": "Confirm lawful transfer and test actual recipient-account access; exact byte archival and read-only restore passed.",
+      "recovery_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/55bfd80f719790bf31f2f48838022191962ad322/audit/PROJECT_SHARED_PDF_RECOVERED_20261211.json",
+      "original_filename": "SSID-12152230_薛立齊醫案全集_婦人良方_卷1-3.pdf",
+      "remote_filename": "SSID-12152230-furen-liangfang-vol1-3.pdf",
+      "asset_id": 865805036,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/project-shared-pdfs-20261211-v1",
+      "pdf_pages": 74,
+      "independent_verification_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/9d543c5b357a0d12c44c93ca5370a6e5f0c4c569/audit/PROJECT_SHARED_PDF_RELEASE_ACCEPTANCE_20261211.json",
+      "independent_verification_run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48805898003",
+      "recipient_access_verified": false
     }
   ],
   "known_verified": {
@@ -2007,6 +2039,14 @@
         "original_archives/xj02_scan_priority.zip!sources/cadal/CADAL06040559.djvu"
       ],
       "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48785618309",
+      "recipient": false
+    },
+    "shared_original_pdfs": {
+      "count": 2,
+      "bytes": 84532287,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/project-shared-pdfs-20261211-v1",
+      "receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/9d543c5b357a0d12c44c93ca5370a6e5f0c4c569/audit/PROJECT_SHARED_PDF_RELEASE_ACCEPTANCE_20261211.json",
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48805898003",
       "recipient": false
     }
   },

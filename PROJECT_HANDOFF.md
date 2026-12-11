@@ -54,7 +54,7 @@ XJ-08/09/10 未见对应开发分支，按 XJ-CTRL 待办登记，不将未开�
 ## 3. 核心风险与资产复用
 
 - XJ-04 五份资产和 XJ-05-SCAN 28 个 ZIP 使用已通过独立恢复的正式入口；不重传、不使用草稿作必需恢复依赖。XJ-05-SCAN 27 件在正式私有 Release，一件在固定 Git 提交。两项收据见资产索引。
-- KE-01 CADAL06040559 复用 XJ-01 E 包。另两份共享 PDF 以资产索引内 SHA-256 为唯一识别；已实际核查 80 个独立 Release 下载、232 个 Git 候选对象、2,070 个嵌套成员；后续四包精确哈希及 536 个嵌套成员复核成功（有重叠，不相加为唯一成员数）。两个目标 PDF 均无哈希命中，列为项目级缺口。CADAL06040559 在正式 E 包的 full 与 priority 两个内层 ZIP 中均命中同一 SHA-256，指定 full 为正式入口、priority 为别名，不重传。固定证据：[首轮收据](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/1dacf71f995f14f4f2904cbdf2d0e9536938f6a9/audit/PROJECT_SHARED_PDF_SEARCH_20261211.json) · [复核收据](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/5df903dbf627f065f7da1db6936de9a6b66bfc12/audit/PROJECT_SHARED_PDF_CHUNK_SEARCH_20261211.json)。两份 PDF 已由资产所有者重新提供，实际字节数及 SHA-256 与历史记录完全一致（[找回校验记录](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/55bfd80f719790bf31f2f48838022191962ad322/audit/PROJECT_SHARED_PDF_RECOVERED_20261211.json)）；原件找回完成，私有库二进制上传及远端独立回读尚未完成，取用授权仍需确认。
+- KE-01 CADAL06040559 复用 XJ-01 E 包。另两份共享 PDF 以资产索引内 SHA-256 为唯一识别；已实际核查 80 个独立 Release 下载、232 个 Git 候选对象、2,070 个嵌套成员；后续四包精确哈希及 536 个嵌套成员复核成功（有重叠，不相加为唯一成员数）。当时两个目标 PDF 均无哈希命中，曾列为项目级缺口。CADAL06040559 在正式 E 包的 full 与 priority 两个内层 ZIP 中均命中同一 SHA-256，指定 full 为正式入口、priority 为别名，不重传。固定证据：[首轮收据](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/1dacf71f995f14f4f2904cbdf2d0e9536938f6a9/audit/PROJECT_SHARED_PDF_SEARCH_20261211.json) · [复核收据](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/5df903dbf627f065f7da1db6936de9a6b66bfc12/audit/PROJECT_SHARED_PDF_CHUNK_SEARCH_20261211.json)。两份 PDF 已由资产所有者重新提供，实际字节数及 SHA-256 与历史记录完全一致（[找回校验记录](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/55bfd80f719790bf31f2f48838022191962ad322/audit/PROJECT_SHARED_PDF_RECOVERED_20261211.json)）；此后两份原件均已进入[正式私有 Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/project-shared-pdfs-20261211-v1)，归档缺口已关闭。独立 [GitHub Actions](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48805898003) 用只读权限重新下载两份 PDF，逐份核对资产 ID、字节数、SHA-256、页数并实际渲染首页（1123 页和 74 页）；见[固定复验凭证](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/9d543c5b357a0d12c44c93ca5370a6e5f0c4c569/audit/PROJECT_SHARED_PDF_RELEASE_ACCEPTANCE_20261211.json)。真实接收者的取用授权和账号实测仍是独立签收项。
 - CORE-160 旧受控资料库、原专家审核回传及历史 Git bundle 需逐项与其他专项归档核对；RETRIEVAL 已有固定原始 10 条测试 ZIP，EXPERT 有独立入口，不能据此宣称所有外部回传均已归档。
 - XJ-04 原设备限定清查尚未完成；已核过的 XJ-05-SCAN、XJ-06、KE-03 等范围不重复。首轮正式附件 126 条（含草稿共 135 条、132 个顶层摘要组），真实顶层重复 3 组，草稿独有 6 组；历史分块及内层同哈希成员按正式入口复用。未访问的设备、离线备份、已删除材料不宣称已核。
 - 受限资产只由获授权接收者从私有库取用；不公布原件、凭证或加密密钥。按 SHA-256 复用，历史包保留。
@@ -88,6 +88,6 @@ XJ-01、KE-03 原失败分别是 48708439544、47970759887 的 publication metad
 3. 从正确开发基线新建个人验证分支，在主控仓库试提非合并 PR，提交 SHA、命令和日志作为签收；不得借用发送方账号。总控待真实接收者权限与实测、缺口处理、基线确认后更新本页为最终签收。
 
 
-原设备仍需核实的材料（不等于重新获取或研究）单列于 PROJECT_ASSETS.json：CORE 旧受控包及 Git bundle、两份已找回共享 PDF 的私有归档及取用授权、XJ-04 限定清查以及真实专家回传。不得以历史哈希记录代替文件字节。
+原设备仍需核实的材料（不等于重新获取或研究）单列于 PROJECT_ASSETS.json：CORE 旧受控包及 Git bundle、两份共享 PDF 仅余接收方取用授权与实测、XJ-04 限定清查以及真实专家回传。不得以历史哈希记录代替文件字节。
 
 **当前判定：核心开发可在固定 CORE 基线和真实 GitHub runner 复现；不等于全量资产或接收者账号签收。** 本 PR 仅根入口、索引、只读检查工作流和 README，不改变 main，也不合并研究分支。原始设备与权限缺口按项目级处理，不要求专项重复上传已验收文件。
