@@ -28,26 +28,26 @@
     {
       "id": "SCAN-SONG",
       "title": "第二部宋阳山本核疑补叶",
-      "status": "blocked",
-      "next": "P1；先取目标连续两叶。龙谷大学690.9-31-4、北师大名录04596；旧预览接口失败，馆际索图须经机构"
+      "status": "planned",
+      "next": "第二部宋阳山本目标两叶尚未取得。留作后续研究，不属于已有资产归档缺项，本轮不索图。"
     },
     {
       "id": "SCAN-QIAO",
       "title": "故宫乔山堂本卷端、《化痰丸论》正文",
-      "status": "blocked",
-      "next": "P1；正文需馆方影像。咨询稿已备，尚未发出"
+      "status": "planned",
+      "next": "乔山堂原刻卷端及《化痰丸论》尚未取得。留作后续研究，不属于已有资产归档缺项，本轮不索图。"
     },
     {
       "id": "SCAN-LZP",
       "title": "《留真谱》卷八定位乔山堂相关摹刻",
       "status": "controller_branch_pending_review",
-      "next": "已目验NAJ 4245717第13帧、NDL 2569670第34帧左页，卷端摹刻已入库；不等同于两部明代原刻。详见lzp_title_plate_evidence_20261211.json；故宫原刻正文仍阻塞。"
+      "next": "两套图录78帧、目标图及清单在主控仓库固定版及私有仓库固定版均归档并验哈希成功；不等同于明代原刻。"
     },
     {
       "id": "SCAN-NAJ",
       "title": "302-0001精确定年及后册末四帧证据",
       "status": "planned",
-      "next": "P2；历史记录称已目验末四帧未见刊记；仍须固化帧级证据，待找到独立刊记或版式证据"
+      "next": "后册末四帧已恢复归档，独立回读通过；历史旧图字节未能比较。精确定年为后续研究，不影响归档。"
     },
     {
       "id": "SCAN-CADAL-IDENT",
@@ -58,14 +58,14 @@
     {
       "id": "SCAN-CI",
       "title": "仓库级 publication boundary 与专项新版本 CI",
-      "status": "in_progress",
-      "next": "旧固定提交在研究发布元数据关失败；原检查器复验及新运行见核验记录"
+      "status": "controller_branch_pending_review",
+      "next": "专项原检查器新运行48702508705成功；主控分支379bb97的validate-corpus 48704151292成功；新提交不预先宣称全库CI通过。"
     },
     {
       "id": "SCAN-HISTORY",
       "title": "历史环境遗漏资产排查",
       "status": "unverified",
-      "next": "此前可见范围已盘点；原Mac其他历史工作树、下载、未提交/未推送及失效环境未穷尽。后册末四帧曾目验但未固化为历史原图。不可据此判定零遗漏。"
+      "next": "本轮Linux /mnt/data 111文件清查：89项匹配已归档数据，22项可重建预览，0项独立未归档资产；原Mac及不可见历史环境由移交方项目级统一清查，不交给接收方。"
     },
     {
       "id": "SCAN-PDF-BACKUPS",
@@ -221,9 +221,8 @@
     "new_verified_target_images": 2,
     "main_research_handoff": "available on SCAN branch via handoff_to_xj05_20261211.md; receiving agent acceptance not verified",
     "blockers": [
-      "Second Song Yangshan copy exact two leaves not obtained; institutional request not submitted",
-      "Palace Museum Qiaoshantang original title and 化痰丸論 text not obtained; institutional request not submitted",
-      "Recipient account access and original device completeness not independently verified"
+      "原Mac不可访问范围历史资产清查未最终验收",
+      "接收方独立账号权限测试未实施"
     ],
     "ndl_alternate": {
       "id": "2569670",
@@ -242,6 +241,60 @@
     "lzp_archive_job": 149709621164,
     "lzp_archive_status": "success",
     "evidence_ledger": "lzp_title_plate_evidence_20261211.json",
-    "new_direct_ming_target_images": 0
+    "new_direct_ming_target_images": 0,
+    "private_archive": {
+      "repository": "rilakkuromi/xue-ji-corpus-assets",
+      "visibility": "private",
+      "branch": "research/xj05-scan-witnesses",
+      "commit": "567c5e872495f8d9cbde3dc4e92e33947bd88eaa",
+      "root": "XJ-05-SCAN/",
+      "manifest": "XJ-05-SCAN/archive_manifest.json",
+      "run": 48704741503,
+      "job": 149712945497,
+      "status": "success",
+      "frames": 78,
+      "archives": 2,
+      "archive_bytes": 60414188,
+      "verification": "actual fresh private checkout; ZIP and all entries SHA256 pass"
+    }
+  },
+  "archive_acceptance_20261211": {
+    "known_acquired_assets": "verified_and_persisted",
+    "receipt": "archive_acceptance_20261211.json",
+    "receipt_commit": "d934f3199cc772c9b537abd127f79726275f2dd6",
+    "private_archive": {
+      "repository": "rilakkuromi/xue-ji-corpus-assets",
+      "visibility": "private",
+      "branch": "research/xj05-scan-witnesses",
+      "commit": "567c5e872495f8d9cbde3dc4e92e33947bd88eaa",
+      "root": "XJ-05-SCAN/",
+      "manifest": "XJ-05-SCAN/archive_manifest.json",
+      "run": 48704741503,
+      "job": 149712945497,
+      "status": "success",
+      "frames": 78,
+      "archives": 2,
+      "archive_bytes": 60414188,
+      "verification": "actual fresh private checkout; ZIP and all entries SHA256 pass"
+    },
+    "current_workspace": {
+      "files": 111,
+      "matching_archived_bytes": 89,
+      "regenerable_previews": 22,
+      "unclassified": 0,
+      "unarchived_independent_assets": 0,
+      "scope": "current Linux /mnt/data only"
+    },
+    "future_research_not_blocking": [
+      "SCAN-SONG",
+      "SCAN-QIAO",
+      "SCAN-NAJ precise dating",
+      "SCAN-CADAL-IDENT"
+    ],
+    "project_level_pending": [
+      "original Mac inaccessible scope check",
+      "recipient account permission actual test"
+    ],
+    "global_final_acceptance": "not asserted"
   }
 }
