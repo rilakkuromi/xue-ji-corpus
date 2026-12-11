@@ -1,6 +1,11 @@
 # XJ-04｜《妇人良方》与妇科医案——研发资产及工程交接 V2.0
 
-## 2026-12-08 V2.1 接续复验（本节优先于全部较早状态）
+## 2026-12-11 V2.1 接续复验（本节优先于全部较早状态）
+
+- 发送方已明确授权创建项目专用私有资产仓库及继续归档。当前GitHub连接实际权限设置为允许所有操作，但工具未提供创建仓库或Release二进制上传操作；`rilakkuromi/xue-ji-corpus-assets`实际查询404，所列可访问的该账号仓库中没有此仓库。现有主控仓库为public。不使用无关私有仓库、不改变主控可见性、不公开未确认传播权限的图像。容器实际 `git ls-remote` 仍因 github.com DNS解析失败而不能执行。授权与执行能力不同，需具备创建仓库及上传文件能力的环境完成发送方迁移。
+- 本轮实际重新从五份暂存文件重组缺失ZIP，5组SHA-256均匹配，23块得到47,860,790字节，整包SHA-256 `46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08`，ZIP CRC PASS，manifest 108/108成员字节数及SHA-256 PASS。远端仍4/5包，未新增二进制归档；上一轮提交 `770d0a60c495a90b48cb4d9d2d2ed5d4c3cfa08b` 的正式 `validate-corpus` [run 47977637531](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47977637531) 已实际确认 completed/success。该CI不代替缺失资产及接收方权限验收。原设备残留仍未清查；整体NOT_FINAL；研究状态107/182不变，不改main。
+
+## 2026-12-08 V2.1 接续复验（历史记录）
 
 - 实际读取授权重试 [run 47975409836](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47975409836) / job 147171458638 日志，固定验证提交 `6ca5ee7ad21cedb49c86f416a73b7f8d0c04c2cb`：四份已入GitHub的完整文件从新runner下载，整包SHA-256、内部CADAL/解码包/审计成员校验通过；使用 `--allow-partial`，明确输出 NOT_FINAL（缺第五份历史书影ZIP）。此前只读runner草稿访问失败仍有效，授权runner通过不代表接收方账号访问通过。
 - 本次实际重新取回5份传输暂存文本组，5/5组SHA-256匹配，23块重组原始 `xj04-visual-evidence-20261207.zip`，47,860,790 bytes，SHA-256 `46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08`，ZIP CRC及108/108图像字节数和SHA-256通过。不是重新渲染；源字节可恢复，但未上传第五份，不能宣告完成。暂存不是最终接收路径。
