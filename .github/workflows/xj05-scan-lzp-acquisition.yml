@@ -1,0 +1,85 @@
+name: XJ05 SCAN fresh validation and LZP candidate acquisition
+on:
+  push:
+    branches: [research/xj05-scan-witnesses]
+    paths: ['.github/workflows/xj05-scan-lzp-acquisition.yml']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install DjVu decoder
+        run: sudo apt-get update -qq && sudo apt-get install -y djvulibre-bin
+      - name: Recover NCL original from verified release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download xj05-originals-20261207-v1 --repo "$GITHUB_REPOSITORY" --pattern 'NCL-06248-0003.pdf' --dir recovered
+      - name: Run original validator without changes
+        run: python3 research/expansion/xj05-scan-witnesses/validate_scan_witnesses.py --parallel-original recovered/NCL-06248-0003.pdf
+  lzp_candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Fetch bounded public official IIIF candidates
+        run: |
+          python3 - <<'PY'
+          import urllib.request,urllib.parse,json,pathlib,hashlib,time
+          base='https://www.digital.archives.go.jp'
+          item='4245717'
+          dest=pathlib.Path('lzp-candidates');dest.mkdir()
+          def get(u):
+              assert urllib.parse.urlparse(u).scheme=='https' and urllib.parse.urlparse(u).hostname=='www.digital.archives.go.jp',u
+              req=urllib.request.Request(u,headers={'User-Agent':'XJ05 academic bibliographic evidence verification'})
+              with urllib.request.urlopen(req,timeout=45) as f: return f.read()
+          url=base+'/api/iiif/'+item+'/manifest.json'
+          raw=get(url);m=json.loads(raw)
+          canvases=m.get('items') or m['sequences'][0]['canvases']
+          assert len(canvases)==35,len(canvases)
+          (dest/'iiif-manifest.json').write_bytes(raw)
+          entries=[]
+          for p,c in enumerate(canvases,1):
+              if 'images' in c: body=c['images'][0]['resource']
+              else: body=c['items'][0]['items'][0]['body']
+              if isinstance(body,list): body=body[0]
+              service=body.get('service')
+              if service:
+                  if isinstance(service,list): service=service[0]
+                  sid=service.get('id') or service.get('@id')
+                  image=sid.rstrip('/')+'/full/max/0/native.jpg'
+              else: image=body.get('id') or body.get('@id')
+              data=get(image)
+              assert data[:3]==b'\xff\xd8\xff' and len(data)>10000,(p,len(data))
+              name=f'NAJ-4245717-p{p:03}.jpg'
+              (dest/name).write_bytes(data)
+              entries.append({'page_1':p,'canvas':c.get('id') or c.get('@id'),'url':image,'file':name,'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest(),'target_plate_verified':False})
+              time.sleep(0.5)
+          report={'institution':'National Archives of Japan','item':item,'collection':'Cabinet Library, 別045-0001, 留真譜 volume 8','source':url,'manifest_sha256':hashlib.sha256(raw).hexdigest(),'rights_url':base+'/secondary-use?lang=en','manifest_rights':m.get('rights') or m.get('license'),'scope':'candidate frames only; not identified target or direct Qiaoshantang text; item-specific rights and visual review before permanent publication','entries':entries}
+          (dest/'manifest.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          print(json.dumps(report,ensure_ascii=False))
+          PY
+      - name: Decode candidate images
+        run: |
+          python3 -m pip install --quiet Pillow
+          python3 - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          import json
+          p=Path('lzp-candidates/manifest.json')
+          report=json.loads(p.read_text())
+          for a in report['entries']:
+              with Image.open(p.parent/a['file']) as im:
+                  im.load()
+                  a['size_px']=list(im.size)
+              print(a['file'],a['bytes'],a['sha256'],a['size_px'])
+          p.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lzp-candidates-unreviewed
+          path: lzp-candidates/
+          retention-days: 7
+          if-no-files-found: error
