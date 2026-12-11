@@ -6,7 +6,7 @@
     {
       "id": 1,
       "name": "Controlled assets",
-      "status": "github_remote_readback_5_of_5_recipient_access_pending",
+      "status": "github_only_full_read_only_recovery_pass",
       "assets": 5,
       "parts": 26,
       "bytes": 237028989,
@@ -16,9 +16,18 @@
       "internal_validation": "4 ZIP CRC PASS; four CADAL members, 108 visual evidence files, decoder three package hashes; NCL 784 pages",
       "manifest": "handoff/GITHUB_ASSET_RECEIPT_20261208.json",
       "restore_program": "handoff/recover_github_assets.py",
-      "remaining": "Three restricted draft Release packages still require migration to a private published Release or actual recipient access proof; full five-package recovery from one fresh authorized environment not yet run. Original device audit and recipient identity test pending.",
+      "remaining": "Actual recipient identity access verification reserved to project total controller; no source draft dependency.",
       "github_packages": 5,
-      "github_bytes": 237028989
+      "github_bytes": 237028989,
+      "full_read_only_recovery": {
+        "run": 48780160058,
+        "job": 149971265242,
+        "commit": "498232962a55aba9633f8ea57d7a8c6f40f37090",
+        "conclusion": "success",
+        "permission": "contents:read",
+        "marker": "FULL_READ_ONLY_RECOVERY_PASS",
+        "receipt_path": "handoff/FULL_GITHUB_ONLY_RESTORE_20261211.json"
+      }
     },
     {
       "id": 2,
@@ -32,7 +41,7 @@
     {
       "id": 3,
       "name": "Engineering verification",
-      "status": "latest_observed_pre_correction_ci_passed",
+      "status": "prior_ci_passed_latest_final_commit_ci_pending",
       "passing_run": 47812672440,
       "passing_commit": "2bd4a5398e143e6376a1e55403b2313fc0362e31",
       "local_restore_script_blob": "68d943dfded95b91d50ff52ec9f4dbab117c1e67",
@@ -40,12 +49,16 @@
       "new_runs": "Inspect actual current head CI; do not treat queued as passed.",
       "latest_observed_commit": "6d40f231f498e7efce8058c5d83e98328c17d969",
       "latest_observed_run": 48699571409,
-      "latest_observed_conclusion": "success"
+      "latest_observed_conclusion": "success",
+      "observed_pending_runs": [
+        48780261480,
+        48781744431
+      ]
     },
     {
       "id": 4,
       "name": "Project registration",
-      "status": "specialist_entry_ready",
+      "status": "specialist_entry_update_pending_final_commit",
       "registry_branch": "research/xj-coordination-handoff-v2",
       "registry_path": "research/expansion/xj-coordination-handoff/SPECIALIST_ENTRY_REGISTER.json",
       "remaining": "Update XJ04 fixed entry without altering other entries; project root integration reserved for total controller."
@@ -65,7 +78,7 @@
     "authorized_retry_conclusion": "success (partial recovery only)",
     "authorized_retry_job": 147171458638
   },
-  "global_acceptance": "NOT_FINAL: 5/5 exact packages now in GitHub, separate remote readbacks passed; three draft packages, full independent five-package recovery, recipient identity and original device audit remain unclosed.",
+  "global_acceptance": "NOT_FINAL: GitHub-only five-package fresh read-only recovery PASS; original device inventory, final handoff CI and actual recipient-account access remain.",
   "no_main_change": true,
   "continuation_20261211": {
     "authorized_by_sender": true,
@@ -106,5 +119,29 @@
     "crc": "PASS",
     "image_hashes": 108,
     "remote_download_sha256": "PASS"
+  },
+  "latest_private_support_archive": {
+    "repository": "rilakkuromi/xue-ji-corpus-assets",
+    "release_tag": "xj04-exact-support-20261211-v1",
+    "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj04-exact-support-20261211-v1",
+    "source_export_run": 48781375903,
+    "private_import_run": 48781493539,
+    "private_import_job": 149970796321,
+    "private_import_commit": "815cc7f959b707b598f4be9284dec210c44a18c3",
+    "source_draft_retained": true,
+    "packages": 3,
+    "bytes": 17135149,
+    "readback": "PASS",
+    "full_five_package_verify": "PASS",
+    "full_read_only_recovery": "PASS"
+  },
+  "full_read_only_recovery": {
+    "run": 48780160058,
+    "job": 149971265242,
+    "commit": "498232962a55aba9633f8ea57d7a8c6f40f37090",
+    "conclusion": "success",
+    "permission": "contents:read",
+    "marker": "FULL_READ_ONLY_RECOVERY_PASS",
+    "receipt_path": "handoff/FULL_GITHUB_ONLY_RESTORE_20261211.json"
   }
 }

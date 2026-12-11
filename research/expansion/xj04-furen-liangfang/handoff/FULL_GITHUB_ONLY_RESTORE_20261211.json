@@ -1,0 +1,43 @@
+{
+  "result": "PASS",
+  "packages": {
+    "xj04-cadal-originals.zip": {
+      "bytes": 16162447,
+      "sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60"
+    },
+    "NCL-06248-0001.pdf": {
+      "bytes": 172033050,
+      "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c"
+    },
+    "xj04-debian-trixie-decoder.zip": {
+      "bytes": 966447,
+      "sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409"
+    },
+    "xj04-visual-evidence-20261207.zip": {
+      "bytes": 47860790,
+      "sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08"
+    },
+    "xj04-handoff-remote-inventory.zip": {
+      "bytes": 6255,
+      "sha256": "366b4018d7c95bb22a99a574561b4c09d5d3cd7a6c1fccb3f2c7aad10d1c646d"
+    }
+  },
+  "cadal_originals": 4,
+  "decoder_packages": 3,
+  "evidence_images": 108,
+  "cadal_evidence_images": 100,
+  "audit_inventory_files": 73,
+  "scope": "GitHub-only full exact recovery in current authorized identity; recipient identity and original device clearance remain separate.",
+  "source_draft_dependency": false,
+  "private_support_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj04-exact-support-20261211-v1",
+  "private_evidence_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj04-exact-evidence-20261211-v1",
+  "workflow": {
+    "run": 48780160058,
+    "job": 149971265242,
+    "commit": "498232962a55aba9633f8ea57d7a8c6f40f37090",
+    "conclusion": "success",
+    "permission": "contents:read",
+    "marker": "FULL_READ_ONLY_RECOVERY_PASS",
+    "receipt_path": "handoff/FULL_GITHUB_ONLY_RESTORE_20261211.json"
+  }
+}

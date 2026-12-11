@@ -152,7 +152,7 @@
     "xj01_independent_run": 47969048432,
     "source_file_failure": "NCL Commons URL returned 404 in XJ04 runner; no reliance on this URL, reuse exact existing XJ01 GitHub asset"
   },
-  "note": "Five exact packages now available via non-draft GitHub releases. Private support ZIPs 3/3 and private historical evidence ZIP verified; shared NCL PDF reused. Full fresh five-package recovery and member verifier passed in private import run 48781493539. Independent read-only rerun 48780160058 pending observed result; original device inventory and recipient identity still pending. Historical source draft is retained as backup, not a dependency.",
+  "note": "All five exact packages are now independently restored and verified from non-draft GitHub releases only; four ZIPs private and one shared public NCL original. Source draft backup retained, no dependency. Original device audit and actual recipient identity remain open.",
   "independent_recovery_audit": {
     "read_only_run": 47974927885,
     "read_only_conclusion": "failure: release not found (draft tag lookup under contents:read)",
@@ -160,7 +160,16 @@
     "authorized_retry_status": "completed success; job 147171458638; recovered all four archived files under --allow-partial; ZIP internal hashes passed; NOT_FINAL missing historical image ZIP; no recipient-account proof",
     "note": "Creation workflow authenticated byte-identical readback passed. New runner with read-only permission cannot find draft; no claim of general collaborator access. Prefer private asset repository published-within-private for final endpoint.",
     "authorized_retry_commit": "6ca5ee7ad21cedb49c86f416a73b7f8d0c04c2cb",
-    "job_id": 147171458638
+    "job_id": 147171458638,
+    "latest_full_read_only": {
+      "run": 48780160058,
+      "job": 149971265242,
+      "commit": "498232962a55aba9633f8ea57d7a8c6f40f37090",
+      "conclusion": "success",
+      "permission": "contents:read",
+      "marker": "FULL_READ_ONLY_RECOVERY_PASS",
+      "receipt_path": "handoff/FULL_GITHUB_ONLY_RESTORE_20261211.json"
+    }
   },
   "last_updated": "2026-12-11",
   "private_evidence_archive": {
@@ -186,6 +195,16 @@
     "packages": 3,
     "bytes": 17135149,
     "readback": "PASS",
-    "full_five_package_verify": "PASS"
+    "full_five_package_verify": "PASS",
+    "full_read_only_recovery": "PASS"
+  },
+  "full_read_only_recovery": {
+    "run": 48780160058,
+    "job": 149971265242,
+    "commit": "498232962a55aba9633f8ea57d7a8c6f40f37090",
+    "conclusion": "success",
+    "permission": "contents:read",
+    "marker": "FULL_READ_ONLY_RECOVERY_PASS",
+    "receipt_path": "handoff/FULL_GITHUB_ONLY_RESTORE_20261211.json"
   }
 }

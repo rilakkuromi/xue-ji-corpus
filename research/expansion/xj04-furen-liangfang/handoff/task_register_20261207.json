@@ -59,7 +59,7 @@
       "id": "XJ04-T04",
       "name": "原始影像获取与持久化",
       "status": "saved_research_branch_pending_review",
-      "progress": "4/4 CADAL、1/1 NCL、604/604历史解码，4个必需配套包回读验证",
+      "progress": "4 CADAL + shared NCL; 604 decoded pages; all five exact required packages full GitHub-only recovery PASS.",
       "evidence": "handoff/asset_register_20261207.json; qa01/scan_acquisition_receipt_20261204.json; qa01/decoder_and_visual_review_20261204.json",
       "next": null
     },
@@ -131,17 +131,17 @@
       "id": "XJ04-T13",
       "name": "遗留CI、网络及本地验证",
       "status": "in_progress",
-      "progress": "Historical publication metadata failure fixed, run 47812672440 success. Release transfer 47970191771 success with three full packages. Readonly fresh runner 47974927885 failed on draft; authorized retry 47975409836 queued. Latest commit CI pending.",
+      "progress": "Private import run 48781493539 PASS; independent read-only full recovery 48780160058 job 149971265242 PASS; final corpus CI pending.",
       "evidence": "qa01/PYTHON_VALIDATION.md; qa01/python_validation_log.txt; qa01/scan_byte_validation.json; handoff/remote_inventory_20261207.json",
-      "next": "Read latest CI on final transfer commit; no new research or Node replay required for handoff unless total controller requests."
+      "next": "Read final handoff commit CI and total controller registration CI; no new research."
     },
     {
       "id": "XJ04-T14",
       "name": "跨账户受控资产可用性",
       "status": "blocked",
-      "progress": "V2.1: 4/5 exact packages now actually archived in GitHub Releases, 189168199 bytes. Three XJ04 draft packages, exact shared NCL from XJ01. Read-only draft recovery failed; authorized retry 47975409836 queued. Remaining 47860790-byte evidence archive locally verified; 23 exact chunks prepared, first bridge read hash passed; no public binary upload.",
+      "progress": "All five exact assets accessible from private runner with contents:read; no draft, Space, Library, original-account dependency.",
       "evidence": "handoff/asset_register_20261207.json; handoff/CONTROLLED_ASSET_TRANSFER_20261208.json; handoff/restore_controlled_assets.py; handoff/GITHUB_ASSET_RECEIPT_20261208.json; handoff/GITHUB_BINARY_CHUNKS.json; handoff/upload_private_asset.py; handoff/recover_github_assets.py",
-      "next": "Total controller create/authorize project PRIVATE asset repository rilakkuromi/xue-ji-corpus-assets (not present in current repository list). Sender uploads exact remaining archive, verifies independent download and 108 members; migrate draft packages to durable private published Release if necessary. Do not request separate Space grant."
+      "next": "Project total controller grants recipient GitHub identity repository access and verifies actual recipient access once, not per specialist."
     },
     {
       "id": "XJ04-T15",
@@ -168,12 +168,13 @@
   },
   "handoff_checks": {
     "known_repo_files": "73/73 audited",
-    "known_required_asset_packages": "5/5 local SHA256 and member verification; 26/26 controlled destination digest match",
+    "known_required_asset_packages": "5/5 exact GitHub-only read-only full recovery PASS; 237028989 bytes; non-draft releases only",
     "review_page_files": "100/100 receipt hash match",
     "task_entries": "15/15 status documented",
-    "cross_account_asset_access": "GitHub-only final delivery 4/5 actual stored; draft access restricted; recipient verification and image archive outstanding",
+    "cross_account_asset_access": "Independent private runner contents:read restored all five packages, job 149971265242. Actual recipient identity still untested.",
     "inaccessible_local_or_transcript_inventory": "31/31 current visible files matched; original device unavailable",
     "local_reassembly": "5/5 exact SHA256 match",
-    "github_only_receipt": "handoff/GITHUB_ASSET_RECEIPT_20261208.json"
+    "github_only_receipt": "handoff/GITHUB_ASSET_RECEIPT_20261208.json",
+    "github_full_read_only_receipt": "handoff/FULL_GITHUB_ONLY_RESTORE_20261211.json"
   }
 }

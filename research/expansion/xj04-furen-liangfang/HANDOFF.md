@@ -1,5 +1,11 @@
 # XJ-04｜《妇人良方》与妇科医案——研发资产及工程交接 V2.0
 
+## 2026-12-11 最新：GitHub 侧五份资产正式归档与独立恢复已通过（优先于以下历史记录）
+
+- 三份旧草稿 ZIP 已实际迁入项目私有正式 [支持资产 Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj04-exact-support-20261211-v1)，合计17,135,149字节。源仓库 [加密导出 48781375903](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48781375903) 与私有库 [解密归档 48781493539](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48781493539) 均成功，实际逐包哈希及再次下载 cmp 完全一致。仅加密临时制品经过源公共仓库，未公开原始受限文件；临时密钥在私有库短期制品中，保留期1天。保留旧草稿作为备份，不再作为必需恢复入口。
+- 全五包237,028,989字节从正式非草稿 Release 重新下载，原 verify_transfer.py 全部通过。另在私有仓库独立只读 runner 实际复验 [run 48780160058](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48780160058)，job 149971265242，contents:read，实际输出 FULL_READ_ONLY_RECOVERY_PASS。4 CADAL原件、3解码包、108原始证据图、其中100 CADAL图及73历史审计文件均通过，source_draft_dependency=false。[完整机器可读终验收据](handoff/FULL_GITHUB_ONLY_RESTORE_20261211.json)、[资产收据](handoff/GITHUB_ASSET_RECEIPT_20261208.json)。接收方恢复只依赖GitHub授权访问，不需要原账号、旧草稿、Space、Library或原设备。取得实际接收方身份授权仍由总控验收。
+- 原Mac及未访问历史环境的残留清查暂缓，按发送方要求本轮不访问原Mac；不宣称历史盲区已消除。研究状态107/182不变。最终交接CI须从实际最终提交查询；原设备清查、实际接收方权限和最终CI尚未关闭时整体仍 NOT_FINAL。下方关于缺失第五包、旧草稿访问阻塞、迁移待执行的内容均为历史记录，不再代表当前状态。
+
 ## 2026-12-11 接续：三包私有迁移及全量恢复程序（最新执行入口）
 
 - [migrate_private_support_and_verify.py](handoff/migrate_private_support_and_verify.py) 已入库，固定提交 `784e4da8d13643b9133444836372706ddc56c2d0`。发送方在已登录 gh CLI、具备源草稿读取及私有资产库写权限的合法环境运行 `python3 handoff/migrate_private_support_and_verify.py --mode migrate-and-verify --receipt /path/to/xj04-full-receipt.json`（从专项目录执行）。只取三份登记原ZIP，逐包精确哈希，创建/复用私有正式 Release `xj04-exact-support-20261211-v1`，不覆盖或删除同名文件；然后新临时目录从 GitHub 取回五包并运行原 verify_transfer.py。接收方只需读取权限，以 --mode verify-only 执行同一程序。程序完成不代表已经迁移；必须实际读取PASS收据。原草稿保留，不公开、不删除。此处命令供授权执行Agent使用，不要求发送方手工上传。

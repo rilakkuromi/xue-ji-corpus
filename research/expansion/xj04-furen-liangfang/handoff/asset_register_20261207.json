@@ -17,7 +17,7 @@
       "library_file_id": "libfile_7c97b1e1b16c8191ae4a80a6948e9fc3",
       "status": "archived_readback_verified",
       "rights": "research only; Commons PD Old/PDM labels not blanket authorization; underlying provider/public redistribution not cleared",
-      "access": "Use registered GitHub Release via authorized GitHub account, not original account assets.",
+      "access": "Private repository authorized reader; recipient identity not yet tested",
       "members": [
         {
           "id": "06040570",
@@ -109,16 +109,24 @@
         "name": "xj04-cadal-originals.zip",
         "bytes": 16162447,
         "sha256": "b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60",
-        "repo": "rilakkuromi/xue-ji-corpus",
-        "release_tag": "xj04-transfer-20261208-v1",
-        "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/untagged-aabc0b635a2698086e83",
-        "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419560",
-        "download_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/xj04-cadal-originals.zip",
-        "draft": true,
-        "validated": "uploaded and authenticated download byte-identical in workflow 47970191771",
-        "access": "authorized collaborator with draft Release access; independent recipient permission not tested"
+        "repo": "rilakkuromi/xue-ji-corpus-assets",
+        "release_tag": "xj04-exact-support-20261211-v1",
+        "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj04-exact-support-20261211-v1",
+        "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/865281943",
+        "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj04-exact-support-20261211-v1/xj04-cadal-originals.zip",
+        "draft": false,
+        "validated": "Private import run 48781493539 job 149970796321: exact decrypted size/hash and byte-identical private Release readback; all five packages recovered and original verifier PASS",
+        "access": "Private repository authorized reader; recipient identity not yet tested",
+        "previous_draft": {
+          "repo": "rilakkuromi/xue-ji-corpus",
+          "release_tag": "xj04-transfer-20261208-v1",
+          "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/untagged-aabc0b635a2698086e83",
+          "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419560",
+          "download_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/xj04-cadal-originals.zip",
+          "validated": "uploaded and authenticated download byte-identical in workflow 47970191771"
+        }
       },
-      "final_storage_status": "github_release_bytes_verified; authorized_draft_read_gate_pending_where_applicable"
+      "final_storage_status": "github_non_draft_full_readonly_verified"
     },
     {
       "asset_id": "XJ04-NCL-ANNOTATED",
@@ -135,7 +143,7 @@
       "catalog": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=850c9de99d334e26acd98796b262d26ffDcyNDY10.ve6CfT1HKEIzlYoNqS7C09dzx5bRyS53mVpAxsDft0k_&page=",
       "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/NCL-06248-0001_%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%99.pdf",
       "rights": "provider terms/public redistribution not cleared; private research only",
-      "access": "Use registered GitHub Release via authorized GitHub account, not original account assets.",
+      "access": "published shared original; use existing asset, no duplicate upload",
       "note": "Independent witness, not WYG page mapping; only p1,p3 title/content anchors reviewed",
       "controlled_destination": {
         "type": "shared_space",
@@ -164,7 +172,7 @@
           "member": "originals/NCL-06248-0001.pdf"
         }
       },
-      "final_storage_status": "github_release_bytes_verified; authorized_draft_read_gate_pending_where_applicable"
+      "final_storage_status": "github_non_draft_full_readonly_verified"
     },
     {
       "asset_id": "XJ04-DECODER",
@@ -185,21 +193,29 @@
         "parts": 1,
         "status": "uploaded_destination_digest_match"
       },
-      "access": "Use registered GitHub Release via authorized GitHub account, not original account assets.",
+      "access": "Private repository authorized reader; recipient identity not yet tested",
       "github_destination": {
         "name": "xj04-debian-trixie-decoder.zip",
         "bytes": 966447,
         "sha256": "1e2194983cf5658b4b3bd0ddd2a634a88067b1806172930951b25e9e56510409",
-        "repo": "rilakkuromi/xue-ji-corpus",
-        "release_tag": "xj04-transfer-20261208-v1",
-        "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/untagged-aabc0b635a2698086e83",
-        "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419711",
-        "download_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/xj04-debian-trixie-decoder.zip",
-        "draft": true,
-        "validated": "uploaded and authenticated download byte-identical in workflow 47970191771",
-        "access": "authorized collaborator with draft Release access; independent recipient permission not tested"
+        "repo": "rilakkuromi/xue-ji-corpus-assets",
+        "release_tag": "xj04-exact-support-20261211-v1",
+        "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj04-exact-support-20261211-v1",
+        "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/865282152",
+        "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj04-exact-support-20261211-v1/xj04-debian-trixie-decoder.zip",
+        "draft": false,
+        "validated": "Private import run 48781493539 job 149970796321: exact decrypted size/hash and byte-identical private Release readback; all five packages recovered and original verifier PASS",
+        "access": "Private repository authorized reader; recipient identity not yet tested",
+        "previous_draft": {
+          "repo": "rilakkuromi/xue-ji-corpus",
+          "release_tag": "xj04-transfer-20261208-v1",
+          "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/untagged-aabc0b635a2698086e83",
+          "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419711",
+          "download_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/xj04-debian-trixie-decoder.zip",
+          "validated": "uploaded and authenticated download byte-identical in workflow 47970191771"
+        }
       },
-      "final_storage_status": "github_release_bytes_verified; authorized_draft_read_gate_pending_where_applicable"
+      "final_storage_status": "github_non_draft_full_readonly_verified"
     },
     {
       "asset_id": "XJ04-VISUAL-EVIDENCE-20261207",
@@ -211,7 +227,7 @@
       "library_file_id": "libfile_4491bf089ba08191b1ef939bd1253302",
       "status": "archived_readback_verified",
       "rights": "same restrictions as underlying images; private research use only",
-      "access": "Original exact archive retained as redundant backup; sender completes GitHub transfer. Not final delivery.",
+      "access": "Private repository authorized reader; recipient identity not tested",
       "cadal_pages": 100,
       "queue_target_pages": 92,
       "context_pages": 8,
@@ -228,7 +244,20 @@
         "parts": 5,
         "status": "uploaded_destination_digest_match"
       },
-      "final_storage_status": "github_upload_pending_private_destination"
+      "final_storage_status": "github_non_draft_full_readonly_verified",
+      "github_destination": {
+        "name": "xj04-visual-evidence-20261207.zip",
+        "bytes": 47860790,
+        "sha256": "46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08",
+        "repo": "rilakkuromi/xue-ji-corpus-assets",
+        "release_tag": "xj04-exact-evidence-20261211-v1",
+        "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj04-exact-evidence-20261211-v1",
+        "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj04-exact-evidence-20261211-v1/xj04-visual-evidence-20261207.zip",
+        "draft": false,
+        "validated": "Private workflow 48777543634 job 149957212039: 23 chunks, ZIP CRC, 108 image hashes, exact 47860790 bytes; release downloaded again and SHA-256 OK",
+        "access": "Private repository authorized reader; recipient identity not tested",
+        "archive_commit": "625c442feb96e157fe68d9a2f7484e450520c318"
+      }
     },
     {
       "asset_id": "XJ04-ORIGINAL-USER-UPLOAD",
@@ -258,17 +287,25 @@
         "name": "xj04-handoff-remote-inventory.zip",
         "bytes": 6255,
         "sha256": "366b4018d7c95bb22a99a574561b4c09d5d3cd7a6c1fccb3f2c7aad10d1c646d",
-        "repo": "rilakkuromi/xue-ji-corpus",
-        "release_tag": "xj04-transfer-20261208-v1",
-        "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/untagged-aabc0b635a2698086e83",
-        "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419819",
-        "download_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/xj04-handoff-remote-inventory.zip",
-        "draft": true,
-        "validated": "uploaded and authenticated download byte-identical in workflow 47970191771",
-        "access": "authorized collaborator with draft Release access; independent recipient permission not tested"
+        "repo": "rilakkuromi/xue-ji-corpus-assets",
+        "release_tag": "xj04-exact-support-20261211-v1",
+        "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj04-exact-support-20261211-v1",
+        "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/865282282",
+        "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj04-exact-support-20261211-v1/xj04-handoff-remote-inventory.zip",
+        "draft": false,
+        "validated": "Private import run 48781493539 job 149970796321: exact decrypted size/hash and byte-identical private Release readback; all five packages recovered and original verifier PASS",
+        "access": "Private repository authorized reader; recipient identity not yet tested",
+        "previous_draft": {
+          "repo": "rilakkuromi/xue-ji-corpus",
+          "release_tag": "xj04-transfer-20261208-v1",
+          "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/untagged-aabc0b635a2698086e83",
+          "api_url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus/releases/assets/848419819",
+          "download_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/untagged-aabc0b635a2698086e83/xj04-handoff-remote-inventory.zip",
+          "validated": "uploaded and authenticated download byte-identical in workflow 47970191771"
+        }
       },
-      "final_storage_status": "github_release_bytes_verified; authorized_draft_read_gate_pending_where_applicable",
-      "access": "Use registered GitHub Release via authorized GitHub account, not original account assets."
+      "final_storage_status": "github_non_draft_full_readonly_verified",
+      "access": "Private repository authorized reader; recipient identity not yet tested"
     }
   ],
   "electronic_sources": [
@@ -406,7 +443,7 @@
     "status": "python_audit_success; downloaded runner artifact; 73 files, 2,725,304 bytes; 50 JSON/JSONL syntax passes; three original validators rerun pass"
   },
   "derived_records": "qa01/decoder_and_visual_review_20261204.json and visual_review_batch02–09; page-level SHA256 in individual receipts",
-  "access_warning": "V2.1 supersedes earlier Space access instructions. No Space grant is required or requested. Backup storage is temporary/redundant only, not the accepted handoff endpoint. Recipient GitHub account must have appropriate access to registered repositories.",
+  "access_warning": "GitHub-only recovery of five required exact packages passed. Space, Library and original device are not required for restoring the known assets. Recipient account must be granted appropriate repo access by the project controller; original device historical residue audit remains sender responsibility.",
   "supersedes_status_only": [
     "qa01/source_register.json",
     "qa01/scan_byte_validation.json",
@@ -435,12 +472,22 @@
   },
   "github_final_destination": {
     "receipt": "handoff/GITHUB_ASSET_RECEIPT_20261208.json",
-    "github_asset_count": 4,
+    "github_asset_count": 5,
     "required": 5,
-    "bytes": 189168199,
-    "remaining_bytes": 47860790,
-    "access_status": "draft recovery with readonly identity failed; authorized retry 47975409836 queued",
-    "proposed_private_repository": "rilakkuromi/xue-ji-corpus-assets",
-    "proposed_repository_exists": false
+    "bytes": 237028989,
+    "remaining_bytes": 0,
+    "access_status": "Five-package independent read-only recovery PASS; recipient identity pending",
+    "private_repository": "rilakkuromi/xue-ji-corpus-assets",
+    "private_repository_exists": true,
+    "source_draft_dependency": false,
+    "full_read_only_recovery": {
+      "run": 48780160058,
+      "job": 149971265242,
+      "commit": "498232962a55aba9633f8ea57d7a8c6f40f37090",
+      "conclusion": "success",
+      "permission": "contents:read",
+      "marker": "FULL_READ_ONLY_RECOVERY_PASS",
+      "receipt_path": "handoff/FULL_GITHUB_ONLY_RESTORE_20261211.json"
+    }
   }
 }
