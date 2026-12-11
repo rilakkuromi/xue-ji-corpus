@@ -919,27 +919,30 @@
   "unresolved_assets": [
     {
       "id": "song-target",
-      "status": "blocked",
-      "source": "myz001_same_edition_followup.md"
+      "status": "not_acquired_future_research",
+      "source": "myz001_same_edition_followup.md",
+      "archive_blocker": false
     },
     {
       "id": "qiao-target",
-      "status": "blocked",
-      "source": "qiaoshantang_request_draft.md"
+      "status": "not_acquired_future_research",
+      "source": "qiaoshantang_request_draft.md",
+      "archive_blocker": false
     },
     {
       "id": "NAJ-4245717-LZP",
       "status": "recovered_and_hash_verified",
       "source": "https://www.digital.archives.go.jp/img/4245717",
-      "last_location": "download triggered; no matching completed file found in Downloads",
-      "recovery": "35-frame archive preserved and frame 13 left confirmed; see continuation_20261211 and lzp_title_plate_evidence_20261211.json"
+      "last_location": "private archive verified; see archive_acceptance_20261211",
+      "recovery": "35-frame archive preserved and frame 13 left confirmed; see continuation_20261211 and lzp_title_plate_evidence_20261211.json",
+      "archive_blocker": false
     },
     {
       "id": "NAJ-backmatter-133-136",
-      "status": "unverified",
+      "status": "recovered_and_hash_verified",
       "source": "https://www.digital.archives.go.jp/img/en/578183#133",
-      "last_location": "historically visually reviewed; not in committed set of 14 first-volume images",
-      "recovery": "obtain 4 original frames and record colophon search"
+      "last_location": "GitHub Release xj05-naj-backmatter-20261208-v1; run 47975390498 passed",
+      "recovery": "Redownload release, compare manifest and per-file SHA256; historical exact bytes unknown"
     }
   ],
   "v21": {
@@ -1061,6 +1064,60 @@
         "plate_sha256": "655e611c0d1dcc35f191428a383c0c32493843387f7d54d0df3600a4a7ea77e8",
         "plate_git_blob": "731f2940c629dd3ce6ea0957fd0f4c9c55e12ec9"
       }
-    ]
+    ],
+    "private_archive": {
+      "repository": "rilakkuromi/xue-ji-corpus-assets",
+      "visibility": "private",
+      "branch": "research/xj05-scan-witnesses",
+      "commit": "567c5e872495f8d9cbde3dc4e92e33947bd88eaa",
+      "root": "XJ-05-SCAN/",
+      "manifest": "XJ-05-SCAN/archive_manifest.json",
+      "run": 48704741503,
+      "job": 149712945497,
+      "status": "success",
+      "frames": 78,
+      "archives": 2,
+      "archive_bytes": 60414188,
+      "verification": "actual fresh private checkout; ZIP and all entries SHA256 pass"
+    }
+  },
+  "archive_acceptance_20261211": {
+    "known_acquired_assets": "verified_and_persisted",
+    "receipt": "archive_acceptance_20261211.json",
+    "receipt_commit": "d934f3199cc772c9b537abd127f79726275f2dd6",
+    "private_archive": {
+      "repository": "rilakkuromi/xue-ji-corpus-assets",
+      "visibility": "private",
+      "branch": "research/xj05-scan-witnesses",
+      "commit": "567c5e872495f8d9cbde3dc4e92e33947bd88eaa",
+      "root": "XJ-05-SCAN/",
+      "manifest": "XJ-05-SCAN/archive_manifest.json",
+      "run": 48704741503,
+      "job": 149712945497,
+      "status": "success",
+      "frames": 78,
+      "archives": 2,
+      "archive_bytes": 60414188,
+      "verification": "actual fresh private checkout; ZIP and all entries SHA256 pass"
+    },
+    "current_workspace": {
+      "files": 111,
+      "matching_archived_bytes": 89,
+      "regenerable_previews": 22,
+      "unclassified": 0,
+      "unarchived_independent_assets": 0,
+      "scope": "current Linux /mnt/data only"
+    },
+    "future_research_not_blocking": [
+      "SCAN-SONG",
+      "SCAN-QIAO",
+      "SCAN-NAJ precise dating",
+      "SCAN-CADAL-IDENT"
+    ],
+    "project_level_pending": [
+      "original Mac inaccessible scope check",
+      "recipient account permission actual test"
+    ],
+    "global_final_acceptance": "not asserted"
   }
 }
