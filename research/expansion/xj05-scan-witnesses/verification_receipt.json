@@ -98,7 +98,8 @@
         false
       ]
     ],
-    "definition": "交接可恢复性，等权；第七项以发布后逐文件回读结果兑现。未完成研究本身不纳入评分。"
+    "definition": "交接可恢复性，等权；第七项以发布后逐文件回读结果兑现。未完成研究本身不纳入评分。",
+    "current_scope": "Known acquired assets verified; original Mac unknown scope and actual receiver account permission remain project-level final checks. Historic score is not a current acceptance claim."
   },
   "v21": {
     "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj05-originals-20261207-v1",
@@ -191,5 +192,44 @@
         "scope": "Release redownload, ZIP CRC, matching archived manifest, four byte sizes and SHA-256; historical original image hash unavailable"
       }
     }
+  },
+  "archive_acceptance_20261211": {
+    "known_acquired_assets": "verified_and_persisted",
+    "receipt": "archive_acceptance_20261211.json",
+    "receipt_commit": "d934f3199cc772c9b537abd127f79726275f2dd6",
+    "private_archive": {
+      "repository": "rilakkuromi/xue-ji-corpus-assets",
+      "visibility": "private",
+      "branch": "research/xj05-scan-witnesses",
+      "commit": "567c5e872495f8d9cbde3dc4e92e33947bd88eaa",
+      "root": "XJ-05-SCAN/",
+      "manifest": "XJ-05-SCAN/archive_manifest.json",
+      "run": 48704741503,
+      "job": 149712945497,
+      "status": "success",
+      "frames": 78,
+      "archives": 2,
+      "archive_bytes": 60414188,
+      "verification": "actual fresh private checkout; ZIP and all entries SHA256 pass"
+    },
+    "current_workspace": {
+      "files": 111,
+      "matching_archived_bytes": 89,
+      "regenerable_previews": 22,
+      "unclassified": 0,
+      "unarchived_independent_assets": 0,
+      "scope": "current Linux /mnt/data only"
+    },
+    "future_research_not_blocking": [
+      "SCAN-SONG",
+      "SCAN-QIAO",
+      "SCAN-NAJ precise dating",
+      "SCAN-CADAL-IDENT"
+    ],
+    "project_level_pending": [
+      "original Mac inaccessible scope check",
+      "recipient account permission actual test"
+    ],
+    "global_final_acceptance": "not asserted"
   }
 }
