@@ -1,0 +1,39 @@
+name: XJ01 exact D archive from existing GitHub assets
+on:
+  push:
+    branches: ['research/xj01-github-asset-archive']
+    paths: ['.github/workflows/xj01-exact-d-archive.yml']
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reassemble exact historical D from pinned existing GitHub asset IDs
+        run: python research/expansion/xj01-bibliography/handoff/rebuild_exact_d.py /tmp/xj01-d
+      - name: Upload, download, verify and publish D
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GH_REPO" = 'rilakkuromi/xue-ji-corpus'
+          tag=xj01-exact-transfer-d-20261211-v1
+          if gh release view "$tag" >/dev/null 2>&1; then echo 'Existing release; refusing overwrite'; exit 1; fi
+          cd /tmp/xj01-d
+          sha256sum -c SHA256SUMS
+          gh release create "$tag" XJ01-transfer-D-NAJ-auxiliary.zip SHA256SUMS --target "$GITHUB_SHA" --title 'XJ-01 exact historical D archive' --notes 'National Archives of Japan source 578375 and 578376, original three segment archives. Reuse conditions: https://www.digital.archives.go.jp/secondary-use?lang=en . Exact archive digest checked against the prior manifest; prior research terms preserved. No new research.' --draft
+          gh release download "$tag" --dir /tmp/xj01-d-readback --pattern '*'
+          cmp XJ01-transfer-D-NAJ-auxiliary.zip /tmp/xj01-d-readback/XJ01-transfer-D-NAJ-auxiliary.zip
+          cd /tmp/xj01-d-readback
+          sha256sum -c SHA256SUMS
+          gh release edit "$tag" --draft=false
+          gh release view "$tag" --json url,isDraft,assets
