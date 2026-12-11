@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "scope": "Both repositories release API metadata, not newly downloaded payloads; formal Release takes precedence over draft; nested content audit pending; do not delete historical copies.",
+  "scope": "Release metadata plus actual independent formal Release/Git blob/nested byte audit. Preserve historical copies; no raw assets newly uploaded. Draft-only metadata is not recovery evidence.",
   "release_counts": [
     {
       "repository": "rilakkuromi/xue-ji-corpus",
@@ -1911,13 +1911,19 @@
       "sha256": "1431844869450c6db29188c144406b8458629671f5b0ab943a22c1a129988ce8",
       "title": "薛立斋医学全书",
       "top_level_release_matches": [],
-      "status": "UNCONFIRMED_PENDING_NESTED_BYTE_SEARCH"
+      "status": "NO_MATCH_IN_SCANNED_PAYLOADS__SPLIT_ALIAS_VERIFICATION_PENDING",
+      "bytes": 40994245,
+      "original_device_evidence": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2ac523534f67c0af0bdc34529017fa8c2f10191e/knowledge_engineering/ke01_symptom_semantics/legacy_shared_discoveries_20261208.json",
+      "rights": "No established transfer permission; do not publish or claim archived"
     },
     {
       "sha256": "23703d99e0279f6133badda00804934fadba20bc5e91852b6cd3b2216158a05e",
       "title": "薛立齊醫案全集·婦人良方 卷1–3",
       "top_level_release_matches": [],
-      "status": "UNCONFIRMED_PENDING_NESTED_BYTE_SEARCH"
+      "status": "NO_MATCH_IN_SCANNED_PAYLOADS__SPLIT_ALIAS_VERIFICATION_PENDING",
+      "bytes": 43538042,
+      "original_device_evidence": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2ac523534f67c0af0bdc34529017fa8c2f10191e/knowledge_engineering/ke01_symptom_semantics/legacy_shared_discoveries_20261208.json",
+      "rights": "No established transfer permission; do not publish or claim archived"
     }
   ],
   "known_verified": {
@@ -1934,7 +1940,80 @@
     },
     "cadal06040559": {
       "canonical": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-e-20261211-v1/XJ01-transfer-E-XJ02-handoffs.zip",
-      "status": "reuse registered E package; member verification in XJ01 historical verifier; no duplicate upload"
+      "status": "reuse registered E package; member verification in XJ01 historical verifier; no duplicate upload",
+      "sha256": "a927629c0c67bc0d3c73b5495dd24a07f035d4717c806d055e1f699ab226e551",
+      "bytes": 4626877,
+      "canonical_package": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-e-20261211-v1/XJ01-transfer-E-XJ02-handoffs.zip"
     }
-  }
+  },
+  "dedup_summary": {
+    "release_records": 135,
+    "formal_release_records": 126,
+    "unique_top_level_digest_groups": 132,
+    "duplicate_top_level_digest_groups": 3,
+    "draft_only_digest_groups": 6,
+    "policy": "formal canonical entry, draft aliases preserved; split transport aliases do not imply extra originals"
+  },
+  "actual_byte_audit": {
+    "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48784011343",
+    "job": 149979505971,
+    "targets": [
+      "1431844869450c6db29188c144406b8458629671f5b0ab943a22c1a129988ce8",
+      "23703d99e0279f6133badda00804934fadba20bc5e91852b6cd3b2216158a05e"
+    ],
+    "matches": [],
+    "errors": [
+      {
+        "location": "https://github.com/rilakkuromi/xue-ji-corpus/blob/08a36c532a92dd2b3f2293d15447a40801d278b1/research/expansion/xj01-bibliography/handoff/binary-transport/parts/D/0000.bin",
+        "error": "File is not a zip file"
+      },
+      {
+        "location": "https://github.com/rilakkuromi/xue-ji-corpus/blob/08a36c532a92dd2b3f2293d15447a40801d278b1/research/expansion/xj01-bibliography/handoff/binary-transport/parts/E/0000.bin",
+        "error": "File is not a zip file"
+      },
+      {
+        "location": "https://github.com/rilakkuromi/xue-ji-corpus/blob/3975886f1435b527ec4f45c266595e4547a892ba/research/expansion/xj06-ophthalmology-diagnostics/archive/rendered-witnesses-v1/part-000.bin",
+        "error": "File is not a zip file"
+      },
+      {
+        "location": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/625c442feb96e157fe68d9a2f7484e450520c318/xj04/evidence/parts/0000.bin",
+        "error": "File is not a zip file"
+      }
+    ],
+    "release_assets": 126,
+    "unique_release_downloads": 80,
+    "git_candidate_blobs": 232,
+    "nested_members": 2070,
+    "scope": "all formal Releases; Git PDF/archive candidate blobs in all fetched heads and tags; nested ZIP/TAR/GZIP by content magic; no draft dependency",
+    "git_ref_counts": {
+      "rilakkuromi/xue-ji-corpus": 98,
+      "rilakkuromi/xue-ji-corpus-assets": 11
+    },
+    "unique_payload_sha256_count": 269,
+    "status": "partial_unreadable_items",
+    "receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/1dacf71f995f14f4f2904cbdf2d0e9536938f6a9/audit/PROJECT_SHARED_PDF_SEARCH_20261211.json",
+    "chunk_followup": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48785174627"
+  },
+  "original_device_unconfirmed": [
+    {
+      "name": "盲測輸入包_2026-11-18.zip",
+      "sha256": "c52b427e26c0f1c1f1fe3dd67f4cbc6754f3e76663bf5e6046d7d25292d430a9",
+      "bytes": 28921090
+    },
+    {
+      "name": "薛己医案研究_Ready审阅快照.zip",
+      "sha256": "777c0630bab57e661a61cc16cf062591e804855a1df94c4cb448e424064d8594",
+      "bytes": 3110886
+    },
+    {
+      "name": "薛己医案研究_完整源码与数据快照.zip",
+      "sha256": "20d601c259f68ec8afcf30d220c80c8f31625390b61c1c169ae0be9156fac199",
+      "bytes": 3108174
+    },
+    {
+      "name": "kcly-historical-local.bundle",
+      "sha256": "1c054aa39cb82235ef7ac9f161eede1591fac0de6c3bcbbc6f929e8b7f9b0f3f",
+      "bytes": 68015
+    }
+  ]
 }
