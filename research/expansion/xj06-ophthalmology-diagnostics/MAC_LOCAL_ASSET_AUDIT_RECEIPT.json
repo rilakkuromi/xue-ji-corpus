@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-11",
+  "baseline": "2922f1cf11908758bcb8f65b77353ee921bbccf4",
+  "scope": {
+    "Downloads": "scanned",
+    "Desktop": "scanned",
+    "Documents": "scanned",
+    "Temporary": "scanned",
+    "Codex archives": "unavailable"
+  },
+  "counts": {
+    "eligible": 19194,
+    "zip": 107,
+    "zip_members": 11753,
+    "other_archive": 8,
+    "nested_project_zip": 872,
+    "nested_member_entries": 23060,
+    "byte_matches": 33,
+    "unique_byte_matches": 10,
+    "other_screening_hits": 191,
+    "other_unique_screening_hits": 109
+  },
+  "git": [
+    {
+      "repo": "repo-1",
+      "worktrees": [
+        {
+          "accessible": true,
+          "status_entries": 2,
+          "status_path_matches": 0,
+          "diff_content_matches": 0
+        }
+      ],
+      "stashes": 0,
+      "stash_matches": [],
+      "local_branches": 5,
+      "cached_remote_refs": 6,
+      "local_only_commits": 1,
+      "reflog_entries": 454,
+      "history_path_matches": 0,
+      "history_message_commits": [],
+      "local_only_matches": []
+    },
+    {
+      "repo": "repo-2",
+      "worktrees": [
+        {
+          "accessible": true,
+          "status_entries": 7,
+          "status_path_matches": 0,
+          "diff_content_matches": 0
+        }
+      ],
+      "stashes": 0,
+      "stash_matches": [],
+      "local_branches": 1,
+      "cached_remote_refs": 63,
+      "local_only_commits": 0,
+      "reflog_entries": 65,
+      "history_path_matches": 65,
+      "history_message_commits": [
+        "b0ea734711af380460c7eb07daaceef426d2b0bd",
+        "932d51b45a50c0e664d6e7519c29151079b4c66d",
+        "c39e66cbb6cabc1192e8140c68a3441b88959f2e",
+        "65f29595378ae32212848675b7eba8e1febd7742",
+        "7d65d180b4431f3115dfa2b1d4883b118deb7f2a",
+        "70bb26bcfb9dcd1d73ca8debeb3a354b69fdea2b",
+        "94a9c094fde64bf0d30b134dee785d22544895b3",
+        "6341cb4d30c94117ff9e27f705155cf6000f1c19"
+      ],
+      "local_only_matches": []
+    },
+    {
+      "repo": "repo-3",
+      "worktrees": [
+        {
+          "accessible": true,
+          "status_entries": 0,
+          "status_path_matches": 0,
+          "diff_content_matches": 0
+        }
+      ],
+      "stashes": 0,
+      "stash_matches": [],
+      "local_branches": 1,
+      "cached_remote_refs": 1,
+      "local_only_commits": 0,
+      "reflog_entries": 2,
+      "history_path_matches": 0,
+      "history_message_commits": [],
+      "local_only_matches": []
+    },
+    {
+      "repo": "repo-4",
+      "worktrees": [
+        {
+          "accessible": true,
+          "status_entries": 2,
+          "status_path_matches": 0,
+          "diff_content_matches": 0
+        }
+      ],
+      "stashes": 0,
+      "stash_matches": [],
+      "local_branches": 2,
+      "cached_remote_refs": 2,
+      "local_only_commits": 2,
+      "reflog_entries": 9,
+      "history_path_matches": 0,
+      "history_message_commits": [],
+      "local_only_matches": []
+    }
+  ],
+  "remote_history": {
+    "local_specialist_tip": "b0ea734711af380460c7eb07daaceef426d2b0bd",
+    "in_controller_specialist_branch": true,
+    "controller_ahead": 8,
+    "upstream_main_additional_commits_from_merge_base": 0
+  },
+  "method": "File names, work context, selected text contents, known byte lengths, and SHA-256 against the current asset and witness manifests. Nine project candidate ZIP containers received recursive name/text review of nested ZIPs through depth four. Git inspection covered working tree, index, untracked and ignored paths, refs, stash, reflogs, and changes in commits absent from cached remotes.",
+  "findings": "Six known original PDF byte streams and known research source snapshots matched. No confirmed unarchived XJ-06 asset or unpublished XJ-06 change was found in the checked scope; no asset bytes were newly uploaded. Screening hits include cross-project references, shared witnesses, earlier coordination/audit outputs and false positives. Other specialist materials were not established as new omissions by this audit.",
+  "limits": [
+    "Two temporary directory traversal permission errors. Temporary top-level directory inspection restricted to research/work naming patterns.",
+    "Historical remote environments or expired snapshots not mounted; deleted files and offline backups unavailable. No dedicated archived_sessions or worktrees directory available.",
+    "Text review size/format limited; no blanket OCR or extraction of anonymous binaries. iCloud top two levels searched by project name only; no external data volume mounted. Other archive formats were screened by name only.",
+    "Local native Git network access failed DNS; live specialist ancestry was checked through GitHub, while general local branch divergence screening used cached remote refs. Raw account conversation stores excluded."
+  ],
+  "disposition": {
+    "T16": "checked_scope_no_confirmed_gap; residual inaccessible scope recorded",
+    "V21-02": "open_for_unavailable_or_unverified_scope",
+    "known_asset_restore": "prior_pass_run_47975108064"
+  }
+}

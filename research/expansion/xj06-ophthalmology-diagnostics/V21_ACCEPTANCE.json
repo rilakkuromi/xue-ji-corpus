@@ -106,5 +106,14 @@
     "scope": "anonymous public downloads, both ZIP hashes/size/CRC, six PDF exact member SHA256 and page count, 39 image member SHA256; read-only; no publication or main changes",
     "receipt": "V21_PUBLISHED_RESTORE_RECEIPT.json",
     "job_id": 147170482110
+  },
+  "mac_local_asset_audit": {
+    "receipt": "MAC_LOCAL_ASSET_AUDIT_RECEIPT.json",
+    "inventory": "MAC_LOCAL_ASSET_INVENTORY.jsonl",
+    "decision": {
+      "T16": "checked_scope_no_confirmed_gap; residual inaccessible scope recorded",
+      "V21-02": "open_for_unavailable_or_unverified_scope",
+      "known_asset_restore": "prior_pass_run_47975108064"
+    }
   }
 }

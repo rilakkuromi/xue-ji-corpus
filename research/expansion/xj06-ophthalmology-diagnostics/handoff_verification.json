@@ -225,5 +225,14 @@
     "verified_on": "2026-12-11",
     "named_recipient_test": false,
     "full_page_decode": false
+  },
+  "mac_local_asset_audit": {
+    "receipt": "MAC_LOCAL_ASSET_AUDIT_RECEIPT.json",
+    "inventory": "MAC_LOCAL_ASSET_INVENTORY.jsonl",
+    "decision": {
+      "T16": "checked_scope_no_confirmed_gap; residual inaccessible scope recorded",
+      "V21-02": "open_for_unavailable_or_unverified_scope",
+      "known_asset_restore": "prior_pass_run_47975108064"
+    }
   }
 }

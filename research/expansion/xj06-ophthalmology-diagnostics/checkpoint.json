@@ -253,5 +253,14 @@
     "original_device_clearance": "pending actual access",
     "project_entry_and_recipient_authorization": "pending project control",
     "research": "frozen"
+  },
+  "mac_local_asset_audit": {
+    "receipt": "MAC_LOCAL_ASSET_AUDIT_RECEIPT.json",
+    "inventory": "MAC_LOCAL_ASSET_INVENTORY.jsonl",
+    "decision": {
+      "T16": "checked_scope_no_confirmed_gap; residual inaccessible scope recorded",
+      "V21-02": "open_for_unavailable_or_unverified_scope",
+      "known_asset_restore": "prior_pass_run_47975108064"
+    }
   }
 }
