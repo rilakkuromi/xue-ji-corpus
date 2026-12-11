@@ -1,0 +1,94 @@
+name: XJ05 SCAN archive negative witness and acquire NDL volume 8
+on:
+  push:
+    branches: [research/xj05-scan-witnesses]
+    paths: ['.github/workflows/xj05-scan-lzp-ndl.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preserve_naj:
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/xj05-scan-witnesses
+      - name: Recover exact candidate ZIP and verify independent readback
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          d=research/expansion/xj05-scan-witnesses/parallel/naj-4245717-lzp
+          mkdir -p "$d"
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16482285632/zip > "$d/candidates.zip"
+          python3 - <<'PY'
+          import pathlib,zipfile,json,hashlib
+          p=pathlib.Path('research/expansion/xj05-scan-witnesses/parallel/naj-4245717-lzp')
+          with zipfile.ZipFile(p/'candidates.zip') as z:
+              assert z.testzip() is None
+              m=json.loads(z.read('manifest.json')); assert len(m['entries'])==35
+              assert hashlib.sha256(z.read('iiif-manifest.json')).hexdigest()==m['manifest_sha256']
+              for a in m['entries']:
+                  b=z.read(a['file'])
+                  assert len(b)==a['bytes'] and hashlib.sha256(b).hexdigest()==a['sha256']
+              (p/'manifest.json').write_bytes(z.read('manifest.json'))
+              (p/'iiif-manifest.json').write_bytes(z.read('iiif-manifest.json'))
+          digest=hashlib.sha256((p/'candidates.zip').read_bytes()).hexdigest()
+          (p/'archive_sha256.txt').write_text(digest+'  candidates.zip\n')
+          print('PASS 35 original JPEG responses and manifest; archive SHA256',digest)
+          PY
+      - name: Commit only bounded evidence to specialist branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/expansion/xj05-scan-witnesses/parallel/naj-4245717-lzp
+          git commit -m "XJ-05-SCAN preserve NAJ volume 8 bounded negative witness"
+          git pull --rebase origin research/xj05-scan-witnesses
+          git push origin HEAD:research/xj05-scan-witnesses
+  ndl_candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Retrieve later impression from public NDL IIIF
+        run: |
+          python3 - <<'PY'
+          import urllib.request,urllib.parse,pathlib,hashlib,json,time
+          item='2569670'; base='https://dl.ndl.go.jp'
+          dest=pathlib.Path('ndl-candidates');dest.mkdir()
+          def get(u):
+              q=urllib.parse.urlparse(u)
+              assert q.scheme=='https' and q.hostname in ('dl.ndl.go.jp','www.dl.ndl.go.jp'),u
+              with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'XJ05 academic bibliographic evidence verification'}),timeout=45) as f: return f.read()
+          url=base+'/api/iiif/'+item+'/manifest.json'
+          raw=get(url);m=json.loads(raw)
+          cs=m.get('items') or m['sequences'][0]['canvases']
+          assert 30<=len(cs)<=60,len(cs)
+          (dest/'iiif-manifest.json').write_bytes(raw)
+          entries=[]
+          for p,c in enumerate(cs,1):
+              body=c['images'][0]['resource'] if 'images' in c else c['items'][0]['items'][0]['body']
+              if isinstance(body,list):body=body[0]
+              service=body.get('service')
+              if service:
+                  if isinstance(service,list):service=service[0]
+                  sid=service.get('@id') or service.get('id')
+                  image=sid.rstrip('/')+'/full/2000,/0/default.jpg'
+              else:image=body.get('@id') or body.get('id')
+              if image.startswith('http://'):image='https://'+image[7:]
+              data=get(image);assert data[:3]==b'\xff\xd8\xff',(p,len(data))
+              name=f'NDL-2569670-p{p:03}.jpg'
+              (dest/name).write_bytes(data)
+              entries.append({'page_1':p,'canvas':c.get('@id') or c.get('id'),'url':image,'file':name,'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest(),'target_plate_verified':False})
+              time.sleep(0.6)
+          report={'institution':'National Diet Library','item':item,'collection':'026-Y667r, 留眞譜初編 volume 8','source':url,'manifest_sha256':hashlib.sha256(raw).hexdigest(),'manifest_rights':m.get('rights') or m.get('license'),'commons_rights':'https://commons.wikimedia.org/wiki/File:NDL2569670_留眞譜初編12卷二編8卷.(8).pdf','scope':'2000px IIIF candidate responses; not full resolution or direct original Qiaoshantang text; target requires visual review','entries':entries}
+          (dest/'manifest.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ndl-lzp-candidates-unreviewed
+          path: ndl-candidates/
+          retention-days: 7
+          if-no-files-found: error
