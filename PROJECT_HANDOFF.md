@@ -43,7 +43,7 @@ python3 -m unittest discover -s research -p test_simplified_reading.py
 | KE-01 | [research/ke01-handoff-v2 @ 2ac52353](https://github.com/rilakkuromi/xue-ji-corpus/blob/2ac523534f67c0af0bdc34529017fa8c2f10191e/knowledge_engineering/ke01_symptom_semantics/HANDOFF.md) | 146/146 direct/text/image entries; separate run 47811062300 success at acceptance ref; full CI at acceptance ref failed metadata |
 | KE-02 | [research/ke02-formula-knowledge @ 44028a88](https://github.com/rilakkuromi/xue-ji-corpus/blob/44028a88a155e072485df7bfe69a109d97e1e621/knowledge_engineering/ke02_formula_knowledge/HANDOFF.md) | Latest development CI 48704506230 success; acceptance manifest separately pinned |
 | KE-03 | [research/ke03-materia-medica @ a3ec62a1](https://github.com/rilakkuromi/xue-ji-corpus/blob/a3ec62a1e1b896c2c4b6347fcdd4578b3eb3bbb8/knowledge_engineering/ke03_materia_medica/HANDOFF.md) | 4 PDFs preserved; prior dedicated v044 run 47315721591 success; bounded original-device audit; new full CI pending |
-| RETRIEVAL | [research/case-retrieval-v1 @ 3116f618](https://github.com/rilakkuromi/xue-ji-corpus/blob/3116f6185bba741c0a7ff7f7a5d7041731370d23/research/retrieval_smoke_v1/HANDOFF.md) | Exact ZIP fixed, earlier local rerun; new clean clone test pending |
+| RETRIEVAL | [research/case-retrieval-v1 @ 3116f618](https://github.com/rilakkuromi/xue-ji-corpus/blob/3116f6185bba741c0a7ff7f7a5d7041731370d23/research/retrieval_smoke_v1/HANDOFF.md) | Original ZIP, four members and real-repository historical smoke PASS (48784095605) |
 | EXPERT | [research/expert-review-handoff @ a52b94bb](https://github.com/rilakkuromi/xue-ji-corpus/blob/a52b94bbc1aa9678e1a96e735a6efb3423faa017/research/expert-review/HANDOFF.md) | Entry readable; do not infer all external reviewer returns recovered |
 | VERNACULAR | [research/vernacular-pilot-24 @ 17eac35c](https://github.com/rilakkuromi/xue-ji-corpus/blob/17eac35c462f816a1b9a5f0c51cdb26477428a16/research/vernacular_reading/HANDOFF.md) | Entry path checked; no new full recovery assertion |
 
@@ -52,18 +52,38 @@ XJ-08/09/10 未见对应开发分支，按 XJ-CTRL 待办登记，不将未开�
 ## 3. 核心风险与资产复用
 
 - XJ-04 五份资产和 XJ-05-SCAN 28 个 ZIP 使用已通过独立恢复的正式入口；不重传、不使用草稿作必需恢复依赖。XJ-05-SCAN 27 件在正式私有 Release，一件在固定 Git 提交。两项收据见资产索引。
-- KE-01 CADAL06040559 复用 XJ-01 E 包。另两份共享 PDF 以资产索引内 SHA-256 为唯一识别；正式 Release 顶层元数据检查不等于包内真实字节检查，尚未确认可下载位置。
+- KE-01 CADAL06040559 复用 XJ-01 E 包。另两份共享 PDF 以资产索引内 SHA-256 为唯一识别；实际下载及嵌套字节扫描已完成首轮，80 个独立 Release 下载、232 个 Git 候选对象、2,070 个嵌套成员均未命中两份目标；四个分块 ZIP 头需重组确认。详见资产索引及固定审计收据。两份原件曾在原设备发现，未建立获授权的远端取用位置。
 - CORE-160 旧受控资料库、原专家审核回传及历史 Git bundle 需逐项与其他专项归档核对；RETRIEVAL 已有固定原始 10 条测试 ZIP，EXPERT 有独立入口，不能据此宣称所有外部回传均已归档。
 - XJ-04 原设备限定清查尚未完成；已核过的 XJ-05-SCAN、XJ-06、KE-03 等范围不重复。未访问的设备、离线备份、已删除材料不宣称已核。
 - 受限资产只由获授权接收者从私有库取用；不公布原件、凭证或加密密钥。按 SHA-256 复用，历史包保留。
 
 ## 4. 工程验收
 
-历史 CI 与新实测分别记录。CORE-160 run 47771187319 成功；历史检索交接 run 47773553548 成功，但此前未执行带真实 Git 仓库的冒烟测试。当前执行环境 git ls-remote 失败（DNS）；Git 2.47.3、Python 3.13.5。本轮已修 XJ-01/KE-03 公开元数据命中行，未调整检查器或研究数据；新 CI 未确认成功。XJ-04 run 48782047978 在读取时运行中。本分支已提交 [干净 runner 工作流](.github/workflows/project-clean-acceptance.yml)，只读检出 CORE 与 RETRIEVAL 固定版本并执行上述基础、书影及真实仓库冒烟检查。另在私有资产库 audit/project-shared-pdf-20261211 分支提交只读跨两库 PDF 字节审计工作流；执行结果待实际回读。无实测结果不得标记通过。
+[实际干净 GitHub runner：48784095605](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48784095605)，两项 job 均 success，Git 2.56.1 / Python 3.11.18，工作流固定提交 5815e1813261d4c0bd5626e9938e6705ca566e70。
+
+| 检查 | 真实输出与证据 |
+| --- | --- |
+| CORE 固定 ccfee0a6 | [job 149979802399](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48784095605/job/149979802399)：validate_complete_corpus.py，8 works、5361 records、0 errors、0 duplicate、8 warnings；audit_corpus.py 1532 cases；check_retrieval_inheritance.py PASS |
+| 160 案书影 | 同一 job：check_archive.py，193 rows、160 complete cases、143 full-page images、5 crops |
+| 历史检索 | [job 149979801888](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48784095605/job/149979801888)：固定 3116f618，原 ZIP 及四成员 SHA-256/CRC、py_compile、默认模式、历史模式、历史输出 cmp、真实仓库 --repo 历史模式均 PASS。原始 ZIP SHA-256 6d47febd9e0ab2985017bb6e96944501ba8ea722ad208872b8ecf37d649d4f92；真实仓库结果 SHA-256 2d50b731f983a54f4ac2bfd904f2d281cfce254b6ed5c300e31649b01f9bcfac |
+
+[可复跑命令与固定 checkout](.github/workflows/project-clean-acceptance.yml)。本地当前容器 git ls-remote 因 DNS 无法解析 GitHub，未虚报本机成功；上列真实 runner 为全新工作区，但不是接收者本人账号。
+
+XJ-01、KE-03 原失败分别是 48708439544、47970759887 的 publication metadata；修订仅涉及公开元数据，不更改研究数据或检查器。新全库 CI：[XJ-01 48783241768](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48783241768)、[KE-03 48783236674](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48783236674)、[XJ-04 48782047978](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48782047978)。各状态以最新专项索引与实际日志为准，未完成不标通过。XJ-01 独立 asset verification 48783241986 另在 pdfinfo 可用性预检失败，非已验收资产哈希错误。其他专项全库 CI 及独立恢复 pin 分别列在专项索引。
 
 ## 5. 接收者签收（由实际接收者本人完成）
 
 1. 接受两个仓库授权，使用自己的账号在新电脑克隆主控；按本页固定 CORE 和专项分支运行检查及 RETRIEVAL 原 ZIP 的 `--repo` 历史模式。
-2. 从私有正式 Release 各下载一件 XJ-04 和 XJ-05-SCAN，按收据运行 `sha256sum <file>`（macOS 可用 `shasum -a 256 <file>`），记录实际结果。
+2. 使用自己的 gh 登录（gh auth status），下载下面两件，按实际字节 SHA-256 验证：
+
+   ```sh
+   gh release download xj04-exact-support-20261211-v1 --repo rilakkuromi/xue-ji-corpus-assets --pattern xj04-cadal-originals.zip
+   gh release download xj05-scan-exact-derivatives-20261211-v1 --repo rilakkuromi/xue-ji-corpus-assets --pattern cadal-exact-derivatives-01.zip
+   shasum -a 256 xj04-cadal-originals.zip cadal-exact-derivatives-01.zip
+   ```
+
+   预期分别为 b8f410a026d330fab94d8b51638a002b7cc31fa42bc1bfdbc94f2776f311bf60、0e9e868aa59a1d847ed1a1e636763e28bb43699fc2ea0c2052f4088e804cebe8。Linux 可用 sha256sum。
 3. 从正确开发基线新建个人验证分支，在主控仓库试提非合并 PR，提交 SHA、命令和日志作为签收；不得借用发送方账号。总控待真实接收者权限与实测、缺口处理、基线确认后更新本页为最终签收。
 
+
+原设备仍需核实的材料（不等于重新获取或研究）单列于 PROJECT_ASSETS.json：CORE 旧受控包及 Git bundle、两份共享 PDF 的取用授权、XJ-04 限定清查以及真实专家回传。不得以历史哈希记录代替文件字节。
