@@ -929,10 +929,10 @@
     },
     {
       "id": "NAJ-4245717-LZP",
-      "status": "unverified",
+      "status": "recovered_and_hash_verified",
       "source": "https://www.digital.archives.go.jp/img/4245717",
       "last_location": "download triggered; no matching completed file found in Downloads",
-      "recovery": "retrieve exact plate from 35 frames under the official item; capture hash and canvas ID"
+      "recovery": "35-frame archive preserved and frame 13 left confirmed; see continuation_20261211 and lzp_title_plate_evidence_20261211.json"
     },
     {
       "id": "NAJ-backmatter-133-136",
@@ -1034,5 +1034,33 @@
         "scope": "Release redownload, ZIP CRC, matching archived manifest, four byte sizes and SHA-256; historical original image hash unavailable"
       }
     }
+  },
+  "continuation_20261211": {
+    "archive_commit": "fb579f2645bb3390d18caaa1f916d306984749f8",
+    "archive_run": 48703769236,
+    "archive_job": 149709621164,
+    "archive_status": "success",
+    "source_ledger": "lzp_title_plate_evidence_20261211.json",
+    "scope": "78 official IIIF JPEG responses from two LZP impressions, 2 title-plate targets independently read back; no direct Ming original target obtained",
+    "archives": [
+      {
+        "path": "parallel/naj-4245717-lzp/candidates.zip",
+        "count": 35,
+        "bytes": 19736584,
+        "sha256": "63d253f1b7ebd20ab88067d862b6a0d8c603e1bbf3952ab806908f82c871475c",
+        "plate": "parallel/naj-4245717-lzp/NAJ-4245717-p013.jpg",
+        "plate_sha256": "2d42e37081cb5a5bcf8ba08928c2d8077aff0840d9b55b112ccb014fe1de30d4",
+        "plate_git_blob": "682698d44975bf74156d39cf86e9302bffc39da5"
+      },
+      {
+        "path": "parallel/ndl-2569670-lzp/candidates.zip",
+        "count": 43,
+        "bytes": 40677604,
+        "sha256": "99e3dd8b7f572c5e1970e25f81239a090edd295b34abb956b9c47fd1453695da",
+        "plate": "parallel/ndl-2569670-lzp/NDL-2569670-p034.jpg",
+        "plate_sha256": "655e611c0d1dcc35f191428a383c0c32493843387f7d54d0df3600a4a7ea77e8",
+        "plate_git_blob": "731f2940c629dd3ce6ea0957fd0f4c9c55e12ec9"
+      }
+    ]
   }
 }
