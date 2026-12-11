@@ -1,0 +1,45 @@
+name: Project scoped retrieval integration acceptance
+on:
+  push:
+    branches: ['handoff/github-independent-acceptance-20261211']
+    paths: ['.github/workflows/project-retrieval-path-check.yml']
+permissions:
+  contents: read
+jobs:
+  scoped:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Stage only the historical retrieval folder on a disposable CORE checkout
+        run: |
+          set -euo pipefail
+          git restore --source=3116f6185bba741c0a7ff7f7a5d7041731370d23 --staged --worktree -- research/retrieval_smoke_v1
+          python3 - <<'PY'
+          import subprocess, hashlib, pathlib, json, zipfile
+          names=subprocess.check_output(['git','diff','--cached','--name-only','-z']).decode().split('\0')
+          assert all(n.startswith('research/retrieval_smoke_v1/') for n in names if n),names
+          print('SCOPED_PATHS',json.dumps([n for n in names if n]))
+          data=subprocess.check_output(['git','show','921cf2922a5ebe668c4bf03b823c18818cb3efc8:research/vernacular_reading/pilot_24_v1.jsonl'])
+          assert len(data)==24429 and hashlib.sha256(data).hexdigest()=='f6384c1429d4b1af95b18b53422897fcf9c4bb4de82a1ea02e2ab1299effbfa7'
+          print('PASS fixed historical expert pilot input SHA-256')
+          p=pathlib.Path('research/retrieval_smoke_v1/xueji_retrieval_v1.zip')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='6d47febd9e0ab2985017bb6e96944501ba8ea722ad208872b8ecf37d649d4f92'
+          with zipfile.ZipFile(p) as z: assert z.testzip() is None
+          PY
+          root="$(pwd)"
+          d=$(mktemp -d)
+          python3 -m zipfile -e research/retrieval_smoke_v1/xueji_retrieval_v1.zip "$d"
+          cd "$d/xueji_retrieval_v1"
+          python3 run.py --historical-research > results_rerun.md
+          cmp results.md results_rerun.md
+          python3 run.py --repo "$root" --historical-research > results_verified.md
+          sha256sum results_verified.md
+          echo 'PASS exact retrieval directory only, historical replay on CORE; no shared file overwritten'
