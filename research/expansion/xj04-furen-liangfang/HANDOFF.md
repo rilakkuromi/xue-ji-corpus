@@ -1,5 +1,12 @@
 # XJ-04｜《妇人良方》与妇科医案——研发资产及工程交接 V2.0
 
+## 2026-12-11 接续：三包私有迁移及全量恢复程序（最新执行入口）
+
+- [migrate_private_support_and_verify.py](handoff/migrate_private_support_and_verify.py) 已入库，固定提交 `784e4da8d13643b9133444836372706ddc56c2d0`。发送方在已登录 gh CLI、具备源草稿读取及私有资产库写权限的合法环境运行 `python3 handoff/migrate_private_support_and_verify.py --mode migrate-and-verify --receipt /path/to/xj04-full-receipt.json`（从专项目录执行）。只取三份登记原ZIP，逐包精确哈希，创建/复用私有正式 Release `xj04-exact-support-20261211-v1`，不覆盖或删除同名文件；然后新临时目录从 GitHub 取回五包并运行原 verify_transfer.py。接收方只需读取权限，以 --mode verify-only 执行同一程序。程序完成不代表已经迁移；必须实际读取PASS收据。原草稿保留，不公开、不删除。此处命令供授权执行Agent使用，不要求发送方手工上传。
+- 新私有验证分支 `archive/xj04-full-restore` 固定提交 `498232962a55aba9633f8ea57d7a8c6f40f37090`，[只读验证 run 48780160058](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48780160058) 已触发，观察时 in_progress；正式支持包存在时全五包恢复，否则明确 NOT_FINAL 并只验证现有私有历史书影和共享PDF。不得把部分成功当全量通过。
+- 当前 Chat 容器无 gh CLI，github.com DNS 未解析，连接器没有 Release 二进制迁移/上传接口，未获得可跨仓库读取草稿及写私有库的 CLI 身份。三份草稿尚未证实迁移；不通过公共日志、公共Git或临时外部存储绕开访问控制。发送方授权 Work/原Mac环境负责实际运行上述程序及原设备清查（Downloads、Desktop、Documents、项目目录、可访问的历史Work/Codex目录、Git工作树、未提交/未推送/stash；按原件与成员哈希去重，仅补传确认遗漏；记录范围和盲区）。把执行凭据及清查结果写回本专项分支，再更新总控；接收方不承担发送方遗留归档。
+- 纠偏前 CI run 48778940541、总控 run 48778985542、程序提交 run 48779951128 在本次查询时均 in_progress，不能报告通过。研究107/182不变，main未改，整体 NOT_FINAL。
+
 ## 2026-12-11 私有资产归档纠偏（最新状态，优先于以下全部历史记录）
 
 - 专用资产库 `rilakkuromi/xue-ji-corpus-assets` 已实际创建并通过连接器确认 private、pull/push/admin 可用。私有分支 `archive/xj04-exact-evidence` 固定提交 `625c442feb96e157fe68d9a2f7484e450520c318`，[归档运行 48777543634](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48777543634) completed/success，job 149957212039 日志实际确认 23 分块重组、47,860,790 字节、ZIP CRC 与108/108图像哈希通过；[私有正式 Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj04-exact-evidence-20261211-v1) 发布后实际再下载，SHA-256 `46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08` OK。未重新渲染，不重复上传。
