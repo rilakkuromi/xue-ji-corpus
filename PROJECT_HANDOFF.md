@@ -29,7 +29,7 @@ python3 -m unittest discover -s research -p test_simplified_reading.py
 
 | 专项 | 开发分支和当前固定入口 | 恢复证据 |
 | --- | --- | --- |
-| CORE-160 | [research/core-160-handoff-v2 @ ccfee0a6](https://github.com/rilakkuromi/xue-ji-corpus/blob/ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3/research/handoffs/core-160/HANDOFF.md) | Public source and data pinned; CI 47771187319 success; 5/10 historical raw sources verified; controlled vault remains open |
+| CORE-160 | [research/core-160-handoff-v2 @ ccfee0a6](https://github.com/rilakkuromi/xue-ji-corpus/blob/ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3/research/handoffs/core-160/HANDOFF.md) | Public source and data pinned; CI 47771187319 success; 9/10 historical raw sources verified; controlled vault remains open |
 | XJ-CTRL | [research/xj-coordination-handoff-v2 @ 71e15587](https://github.com/rilakkuromi/xue-ji-corpus/blob/71e155870776772ad272135edd2b966b5e57c489/research/expansion/xj-coordination-handoff/HANDOFF.md) | Coordination entry read |
 | XJ-01 | [research/xj01-bibliography @ 96b6851d](https://github.com/rilakkuromi/xue-ji-corpus/blob/96b6851debd156dab6cb266c7281b78a0c067574/research/expansion/xj01-bibliography/HANDOFF.md) | Six packages plus process restore 48708294729; D/E exact formal release hash and nested scan 48785618309; unchanged publication checker PASS 48785244279; latest full CI 48809080534 and asset workflow 48809080635 success |
 | XJ-02 | [research/xj02-pediatrics-minor @ c281bf68](https://github.com/rilakkuromi/xue-ji-corpus/blob/c281bf68f35d33b758424c758595ffe8fbb6db27/research/expansion/xj02-pediatrics-minor/HANDOFF.md) | Entry read; exact receiver access not tested |
@@ -88,14 +88,14 @@ XJ-01、KE-03 原失败分别是 48708439544、47970759887 的 publication metad
 3. 从正确开发基线新建个人验证分支，在主控仓库试提非合并 PR，提交 SHA、命令和日志作为签收；不得借用发送方账号。总控待真实接收者权限与实测、缺口处理、基线确认后更新本页为最终签收。
 
 
-原设备仍需核实的材料（不等于重新获取或研究）单列于 PROJECT_ASSETS.json 的 historical_asset_followup：CORE 剩余5/10原件、旧受控资料库的逐文件清单与未确认唯一对象、三个旧包及 Git bundle、专家辅助原件、XJ-04 限定清查、真实专家回传（如有）。两份共享 PDF 归档已关闭，仅余接收方取用授权与实测。不得以历史哈希记录代替文件字节。
+原设备仍需核实的材料（不等于重新获取或研究）单列于 PROJECT_ASSETS.json 的 historical_asset_followup：CORE 剩余1/10原件、旧受控资料库的逐文件清单与未确认唯一对象、三个旧包及 Git bundle、专家辅助原件、XJ-04 限定清查、真实专家回传（如有）。两份共享 PDF 归档已关闭，仅余接收方取用授权与实测。不得以历史哈希记录代替文件字节。
 
 **当前判定：核心开发可在固定 CORE 基线和真实 GitHub runner 复现；不等于全量资产或接收者账号签收。** 本 PR 仅根入口、索引、只读检查工作流和 README，不改变 main，也不合并研究分支。原始设备与权限缺口按项目级处理，不要求专项重复上传已验收文件。
 
 ## 6. 2026-12-11 总控补验及剩余边界
 
 - [历史资产首轮字节审计](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48808385783) 针对28项历史SHA-256，实际93个Release下载、249个Git候选对象、2070个嵌套成员；四个分块例外在 [48814446187](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48814446187) 中按整包哈希复核成功，补扫536个嵌套成员，无额外命中。审计限定于正式Release、分支及tag尖端候选对象，不代表全历史或原设备已清查。
-- CORE原始底本10份中，三份由KE-02固定Git原件复用；两份从已登记来源精确恢复、归档至 [私有正式Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/core-160-exact-sources-20261211-v1)，共21,061,724字节，独立只读 [48814593886](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48814593886) 下载验收通过。三份已登记来源HTTP 429，另两份未确认远端原字节；全部逐项状态和固定证据在 PROJECT_ASSETS.json。旧受控库仍须源端逐项比对，而非重复归档全部缓存或以重建替代独有原件。
+- 上一轮CORE原始底本10份中，三份由KE-02固定Git原件复用；两份从已登记来源精确恢复、归档至 [私有正式Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/core-160-exact-sources-20261211-v1)，共21,061,724字节，独立只读 [48814593886](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48814593886) 下载验收通过。当时三份已登记来源HTTP 429，另两份未确认远端原字节；以下新补验已关闭其中四份；全部逐项状态和固定证据在 PROJECT_ASSETS.json。旧受控库仍须源端逐项比对，而非重复归档全部缓存或以重建替代独有原件。
 - [独立复验48808702756](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48808702756)：两批正式专家审核HTML精确重建、19件白话历史文本及160案、19个专项固定提交可读，三项job均success。真实专家意见、回收记录和历史辅助原件不因HTML重建而自动通过。剩余4案尚未交付属于未来研究，不在本轮补做。
 - 白话完整CI [48808240900](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48808240900) success，164项研究测试及3项简体测试通过；946个文本公开元数据检查零命中。只修改交接文档，不改原文、译文及检查器。
 - [基线干跑48814666589](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48814666589) 针对CORE与18个专项及根交接分支分别进行merge-tree检查（非累积合并）；RETRIEVAL有21个公共路径冲突，其余检查无冲突。历史检索保持固定版本；仅考虑专属目录的路径级迁移。草稿 [PR #2](https://github.com/rilakkuromi/xue-ji-corpus/pull/2) 提议CORE作为共享基线，PR #1仍为交接索引。正式主分支升级及逐项集成需审核批准，不得自动合并。
@@ -103,6 +103,15 @@ XJ-01、KE-03 原失败分别是 48708439544、47970759887 的 publication metad
 
 补验最终追加：
 
-- [专家历史交接原件](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/1341e679d968855986c11942f67eadc5bd90b255/EXPERT/legacy/lizhai_expert_review_10_handoff.md) 7,231字节，原始SHA-256及Git blob均匹配，固定提交回读通过。[来源恢复凭证](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json) 同时登记六份辅助原件当前无授权原字节读取路径，不推断已删除；历史原件不等于真实专家回传。两份正式HTML仍按固定输入精确重建，不重复上传。
+- [专家历史交接原件](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/1341e679d968855986c11942f67eadc5bd90b255/EXPERT/legacy/lizhai_expert_review_10_handoff.md) 7,231字节，原始SHA-256及Git blob均匹配，固定提交回读通过。[来源恢复凭证](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json) 同时登记当时六份辅助原件无授权原字节读取路径（后续五份已按精确SHA-256恢复），不推断已删除；历史原件不等于真实专家回传。两份正式HTML仍按固定输入精确重建，不重复上传。
 - [检索专属目录集成干跑](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48815666554) success：在一次性CORE检出区仅暂存 research/retrieval_smoke_v1/ 的6件文件，未改任何共享路径；原始ZIP校验、历史输出cmp、实际CORE仓库历史检索输出摘要 2d50b731f983a54f4ac2bfd904f2d281cfce254b6ed5c300e31649b01f9bcfac 均通过。另实际核验历史专家pilot JSONL精确SHA-256。21个公共路径冲突已有可复现的路径级解决方案，但未实际合并，原始专项历史保留。
-- 源端余项以 PROJECT_ASSETS.json 的 historical_asset_followup 逐项验收：28个已知目标中10项已证实远端精确字节或可精确复建，18项尚未确认。受控库1,169个唯一对象/1,293条登记的完整逐对象恢复仍未验收，不把28目标的检查结果外推至整库。XJ-04 原设备限定清查及真实专家回传如有亦待源端核实。无已确认收到的专家意见文件，不虚构回传缺失。接收者只负责自己的账号验收，不承担源端归档。
+- 源端余项以 PROJECT_ASSETS.json 的 historical_asset_followup 逐项验收：上一轮28个已知目标中10项已证实远端精确字节或可精确复建；最新补验见下。受控库1,169个唯一对象/1,293条登记的完整逐对象恢复仍未验收，不把28目标的检查结果外推至整库。XJ-04 原设备限定清查及真实专家回传如有亦待源端核实。无已确认收到的专家意见文件，不虚构回传缺失。接收者只负责自己的账号验收，不承担源端归档。
+
+## 7. 最新源端归档补验（优先于此前中间状态）
+
+- 上一轮总交接固定提交 924137ae3c29faef5277d5be589cfd5e4b15192b 的 [CI 48816022816](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48816022816) 已完成并成功。
+- CORE 四份历史原件（疠疡机要国图、外科枢要国图、正体类要国图、正体类要早稻田）合计109,568,726字节，正式[私有Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/core-160-exact-sources-followup-20261211-v1) 与[独立下载验收](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48816550238)均通过。原始字节数、SHA-256与历史清单完全一致；CORE历史底本9/10已证实，只剩wyg-0763.djvu，原件来源仍无可靠记录。
+- 专家审核五份历史HTML/脚本从获授权可读源文本按原始SHA-256精确恢复，已保存私有Git固定版本并重新读取校验。见[归档凭证](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/f49d70f8cfde34b6afaee6fdb15264534ad16895/audit/PROJECT_EXPERT_AUX_EXACT_RECOVERY_20261211.json)。原登记11件资产10件通过（其中两份正式HTML精确复建），剩余历史装配ZIP 34,334字节：已找到原受控记录，但当前无授权原字节读取路径。真实回传仍待源端确认，不虚构实际专家意见。
+- [全可达Git历史审计48817139083](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48817139083) 与[固定凭证](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/efd8d41fd3a8388e6236cc08613a6975139ef3d9/audit/PROJECT_REMAINING_HISTORICAL_GIT_SEARCH_20261211.json)：对主控和私有仓库共3,520个可达blob的大小或目标文件名进行筛选、4个候选计算SHA-256，剩余9个目标无命中；结合之前正式Release与内层档案审计，缩小源端待找回范围，不能外推为原设备确已遗失或所有历史对象均已排除。
+- 已定位历史70案书影检查点xueji_scan_archive_checkpoint.zip（137,458,240字节）的受控文件记录；当前未取得原ZIP字节及整包SHA-256。最终160案书影已经独立验收，不重做；历史检查点中独有构建和恢复记录仍待源端成员级比对。
+- 最新28项历史哈希目标19项通过、9项未确认。其余为一份DjVu、三个旧ZIP、Git bundle、受控库manifest及两份盘点清单、专家装配ZIP。受控库1,169个唯一对象的全量去重仍须取得原清单。XJ-04原设备限定清查、真实专家回传如有、基线PR #2审核及接收者本人权限/签收仍开放。不要求接收者补做源端清查。
