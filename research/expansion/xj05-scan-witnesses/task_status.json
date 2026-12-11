@@ -168,5 +168,44 @@
         "scope": "Release redownload, ZIP CRC, matching archived manifest, four byte sizes and SHA-256; historical original image hash unavailable"
       }
     }
+  },
+  "continuation_20261211": {
+    "baseline": "7bb6a16930c8861aebf59d52b29a86a95e18b4b6",
+    "notes_commit": "7bb2f064e68e7521e937780d259f5a2159900918",
+    "notes_path": "continuation_20261211.md",
+    "workflow_commit": "ce404f50c25b2b1a482d80ca3297bf3513d9702d",
+    "run_id": 48702508705,
+    "fresh_validation": {
+      "job_id": 149705360755,
+      "status": "success",
+      "command": "python3 research/expansion/xj05-scan-witnesses/validate_scan_witnesses.py --parallel-original recovered/NCL-06248-0003.pdf",
+      "output": {
+        "originals": 4,
+        "physical_pages": 628,
+        "mapping_rows": 617,
+        "visually_verified": 617,
+        "priority_leaves": 40,
+        "priority_pngs": 44,
+        "parallel_priority_pngs": 11
+      },
+      "verified_utc": "2026-12-11T03:00:46Z"
+    },
+    "lzp_candidates": {
+      "job_id": 149705360486,
+      "last_observed_status": "in_progress",
+      "target_plate_verified": false,
+      "artifact_confirmed": false,
+      "artifact_retention_days": 7,
+      "scope": "unreviewed candidates; no permanent publication or target handoff yet"
+    },
+    "song_target": "not obtained",
+    "qiao_target": "not obtained",
+    "new_verified_target_images": 0,
+    "main_research_handoff": "not triggered",
+    "blockers": [
+      "Chat container DNS failure and missing DjVuLibre, resolved for fresh validator via Actions only",
+      "Institution target images not openly retrieved; requests not submitted",
+      "LZP candidate acquisition and visual identification pending"
+    ]
   }
 }
