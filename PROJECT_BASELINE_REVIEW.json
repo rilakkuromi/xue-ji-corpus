@@ -196,5 +196,15 @@
     }
   ],
   "decision": "Keep frozen core as default development base; promote only after review of draft PR. Retain historical retrieval branch for exact replay; integrate its dedicated directory only after path-scoped review; never import its older shared files. Do not merge specialty histories wholesale. PR #1 remains handoff metadata; PR #2 remains proposed core baseline.",
-  "next": "Review and approve PR #2, verify cumulative integration and shared path ownership before any actual merge. Actual recipient account remains untested."
+  "next": "Review and approve PR #2, verify cumulative integration and shared path ownership before any actual merge. Actual recipient account remains untested.",
+  "scoped_retrieval_acceptance": {
+    "run": 48815666554,
+    "job": 150090556792,
+    "conclusion": "success",
+    "path": "research/retrieval_smoke_v1/",
+    "files": 6,
+    "shared_paths_changed": 0,
+    "historical_result_sha256": "2d50b731f983a54f4ac2bfd904f2d281cfce254b6ed5c300e31649b01f9bcfac",
+    "scope": "staged only on disposable CORE checkout; not committed to or merged into main"
+  }
 }
