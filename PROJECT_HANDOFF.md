@@ -9,7 +9,7 @@ git clone https://github.com/rilakkuromi/xue-ji-corpus.git
 cd xue-ji-corpus
 git fetch origin --tags
 git switch --detach ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3
-git switch -c dev/<your-task>
+git switch -c dev/my-task
 python3 work/validate_complete_corpus.py
 python3 work/audit_corpus.py
 python3 work/check_retrieval_inheritance.py
@@ -59,7 +59,7 @@ XJ-08/09/10 未见对应开发分支，按 XJ-CTRL 待办登记，不将未开�
 
 ## 4. 工程验收
 
-历史 CI 与新实测分别记录。CORE-160 run 47771187319 成功；历史检索交接 run 47773553548 成功，但此前未执行带真实 Git 仓库的冒烟测试。当前执行环境 git ls-remote 失败（DNS）；Git 2.47.3、Python 3.13.5。本轮已修 XJ-01/KE-03 公开元数据命中行，未调整检查器或研究数据；新 CI 未确认成功。XJ-04 run 48782047978 在读取时运行中。详见后续固定 CI 收据；无实测结果不得标记通过。
+历史 CI 与新实测分别记录。CORE-160 run 47771187319 成功；历史检索交接 run 47773553548 成功，但此前未执行带真实 Git 仓库的冒烟测试。当前执行环境 git ls-remote 失败（DNS）；Git 2.47.3、Python 3.13.5。本轮已修 XJ-01/KE-03 公开元数据命中行，未调整检查器或研究数据；新 CI 未确认成功。XJ-04 run 48782047978 在读取时运行中。本分支已提交 [干净 runner 工作流](.github/workflows/project-clean-acceptance.yml)，只读检出 CORE 与 RETRIEVAL 固定版本并执行上述基础、书影及真实仓库冒烟检查。另在私有资产库 audit/project-shared-pdf-20261211 分支提交只读跨两库 PDF 字节审计工作流；执行结果待实际回读。无实测结果不得标记通过。
 
 ## 5. 接收者签收（由实际接收者本人完成）
 
