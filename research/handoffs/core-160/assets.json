@@ -1,0 +1,1895 @@
+{
+  "specialty": "XJ-CORE-160",
+  "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "repository_assets": [
+    {
+      "id": "canonical_source",
+      "state": "control_branch_pending_review",
+      "path": "outputs/薛己核心医案_结构化样本.md",
+      "bytes": 9625810,
+      "sha256": "65b0b26472c54ae394bfd99f92a2d36b750a7cd5704c6adaadd829983b1ffe27",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "scope",
+      "state": "control_branch_pending_review",
+      "path": "research/CORPUS_SCOPE.md",
+      "bytes": 4302,
+      "sha256": "68389f33ecc0054d50eaecb27b3eb26499db0f27a7e0cd8588c6e21ed59240b4",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "legal_provenance",
+      "state": "control_branch_pending_review",
+      "path": "NOTICE.md",
+      "bytes": 3493,
+      "sha256": "67a651ec08e3a54ace5b12a85b118d073308b85ea27eca21566d14581a038075",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "subset_roster",
+      "state": "control_branch_pending_review",
+      "path": "research/samples/manifest_160_v1.csv",
+      "bytes": 21014,
+      "sha256": "b43c3655c70d9010b7b53406358cb75a780359e45b55ec04f580eff17093aab8",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "selected_evidence",
+      "state": "control_branch_pending_review",
+      "path": "research/samples/close_read_160_v1.jsonl",
+      "bytes": 794951,
+      "sha256": "15de98bee7c8bb6086d1420cb3f5983307629ceb9d5abf1da4ee2d2dd6dc4ab9",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "selected_evidence_summary",
+      "state": "control_branch_pending_review",
+      "path": "research/samples/close_read_160_summary.json",
+      "bytes": 1536,
+      "sha256": "c336c12ca0adc5e2875fae6dd4ab39860a1a5a676d2632080eff88c22ab5f646",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "event_pilot_entry",
+      "state": "control_branch_pending_review",
+      "path": "research/build_event_pilot.py",
+      "bytes": 12193,
+      "sha256": "93fecf579412f0dbe2c3c624fab89e952c1030e07725011267d442b9d8339e7e",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "role_pilot",
+      "state": "control_branch_pending_review",
+      "path": "research/samples/role_pilot_bycy_v1.json",
+      "bytes": 4382,
+      "sha256": "d0be3f1923c9c833693ff50a800f8c91c5f64db42ade636c61efff4b341d95ce",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "image_comparison",
+      "state": "control_branch_pending_review",
+      "path": "research/samples/image_case_summary.json",
+      "bytes": 949,
+      "sha256": "af82475e3b2c6e0dc42260573683648b0ba00f810d538189622beb9f1e6cb0b4",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "images_inventory",
+      "state": "control_branch_pending_review",
+      "path": "research/scan_images/manifest.jsonl",
+      "bytes": 467183,
+      "sha256": "a9ad3ce52ecf1774d78c0742a102457d87cb8ac8482fa7c3b6f9fca16fe37d68",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "simplified_index",
+      "state": "control_branch_pending_review",
+      "path": "research/simplified_reading/progress.csv",
+      "bytes": 14408,
+      "sha256": "9305e35fba1ad90c3b3f3094860d26c10905b9453ec01e5abd2a80be77c1f322",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "unresolved",
+      "state": "control_branch_pending_review",
+      "path": "research/simplified_reading/pending.md",
+      "bytes": 9327,
+      "sha256": "547588294714b7afb7d7b52c820963ece2271eeb599a940201af4c5e948a602a",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "vernacular_readme",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/README.md",
+      "bytes": 5031,
+      "sha256": "48ba2f89dd16b09694f325513eb183ecaa06af6c7cc03899ebf62d7a89cfad57",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "final_validation_history",
+      "state": "control_branch_pending_review",
+      "path": "research/validation/2026-12-02-kcly-final-four-local.json",
+      "bytes": 86080,
+      "sha256": "07b693b40675be38da022da41e8cf0fce7b188b3c82ab83c2d6413ae1da755df",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "validator",
+      "state": "control_branch_pending_review",
+      "path": "research/run_research_checks.py",
+      "bytes": 5093,
+      "sha256": "55d445de3933371ccffbbe62c276f43269d7e98f6959b7c406f18c9643178e6d",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "skqs_snapshot_manifest",
+      "state": "control_branch_pending_review",
+      "path": "work/source-snapshots/wikisource-skqs/MANIFEST.json",
+      "bytes": 1938,
+      "sha256": "a5adb2d4756c3e1dea4e28e1276506f0fb233ab72f20ca1bcdeaf247a1b0617e",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "batch_02_bycy_17_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/batch_02_bycy_17_v1.jsonl",
+      "bytes": 31336,
+      "sha256": "24e2890cef5c2c3627d0146efaf8b6f8ffb184e3abeec27bd059c616b5f89f58",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "batch_03_kcly_10_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/batch_03_kcly_10_v1.jsonl",
+      "bytes": 16653,
+      "sha256": "96e160ac9191b245df59e6c8d1a1b7647925b69f983564919be5e8ef060ec5a2",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "batch_04_lyjy_lzwkfh_9_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/batch_04_lyjy_lzwkfh_9_v1.jsonl",
+      "bytes": 14949,
+      "sha256": "0d626a9fc633f5ae59ae09bb675ab1e8aa4660266d60e3de524fcaa7965fd764",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "batch_05_nkcz_15_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/batch_05_nkcz_15_v1.jsonl",
+      "bytes": 24967,
+      "sha256": "6edbaab2aedcd81bef8e806cdc5ec68a76aaa477445eedc91869b3e3edcb7869",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "batch_06_nkzy_wksy_10_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/batch_06_nkzy_wksy_10_v1.jsonl",
+      "bytes": 19488,
+      "sha256": "86adc56e91c311c525519a7281c6e4dd4e866ee620ae82395fc7d8631f2500f7",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "batch_07_ztly_5_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/batch_07_ztly_5_v1.jsonl",
+      "bytes": 8941,
+      "sha256": "80846ba25d752bb9cdc99ed1021edccc5f7fb51a4da61f04e9217b9599e8a3c5",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "batch_08_lyjy_fork_12_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/batch_08_lyjy_fork_12_v1.jsonl",
+      "bytes": 22608,
+      "sha256": "3228519296246a26e32b55f5ac00ceaa9ae9d312e60c4467e5a66ef51c45befa",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "batch_09_ztly_fork_12_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/batch_09_ztly_fork_12_v1.jsonl",
+      "bytes": 22862,
+      "sha256": "a4d15c5b2725b57b51003c0b3a5c2dfb4747dc2555a4d9f8cfcbbb61ae6b31f5",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "batch_10_lzwkfh_fork_10_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/batch_10_lzwkfh_fork_10_v1.jsonl",
+      "bytes": 17757,
+      "sha256": "49ea8d32b4e210feb5e87bdf7d85b68c81bc9d6d7da0a9ff29ffd39c61c06f0f",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "batch_11_wksy_fork_5_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/batch_11_wksy_fork_5_v1.jsonl",
+      "bytes": 10594,
+      "sha256": "7ad7e8ef28940e1ba37f47b92c235a33dc7b6c8b3b8bd8970c64c5627baa1e86",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "batch_12_nkzy_additional_13_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/batch_12_nkzy_additional_13_v1.jsonl",
+      "bytes": 25661,
+      "sha256": "fce6b745ef7690258013717c72b7e322f10b6ce4825c7d2697d84ff3a64c9eaf",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "batch_13_lzwkfh_wksy_additional_11_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/batch_13_lzwkfh_wksy_additional_11_v1.jsonl",
+      "bytes": 18569,
+      "sha256": "a230527f9afeb14f5341858aa36d2741eaabee007183b9407f4b44003045c3fe",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "batch_14_kcly_h3_additions_2_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/batch_14_kcly_h3_additions_2_v1.jsonl",
+      "bytes": 5544,
+      "sha256": "c64fc181c6d5f389d255a614643eb114c5627819acb7c814978405064eb48ae7",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "batch_15_kcly_final_5_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/batch_15_kcly_final_5_v1.jsonl",
+      "bytes": 15685,
+      "sha256": "7cbe4b7942fcd0fc9b6331fab6d416f3c14efc890214fc7fd47209df672324aa",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "pilot_24_v1",
+      "state": "control_branch_pending_review",
+      "path": "research/vernacular_reading/pilot_24_v1.jsonl",
+      "bytes": 41397,
+      "sha256": "3dfec4c6a3a89b3acc862d930c698231beccb9ee110062776163fd294cfb1202",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P094_RYUKOKU_2026-11-12",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LYJY_V1_P094_RYUKOKU_2026-11-12.json",
+      "bytes": 1343,
+      "sha256": "6ef17d862688da0a2957432995755aefecc8de65d99b81bf03d866358109ca15",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V1_P002_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V1_P002_1_2026-12-01.json",
+      "bytes": 2511,
+      "sha256": "7070a8eed9736ca53bce29455e0ec1c20ddc49c5975e050d7a9683870a44f2e7",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V1_P016_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V1_P016_1_2026-12-01.json",
+      "bytes": 2394,
+      "sha256": "a205e5014dc84de91dff2c608f20f7b52ccaa7566b599973d89dec4ab3195075",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V2_P006_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V2_P006_1_2026-12-01.json",
+      "bytes": 2525,
+      "sha256": "721a05cfbf50e207a2c30dde7e53fcafe01de3c202a2fe687cd02cbf8609f258",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V2_P015_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V2_P015_1_2026-12-01.json",
+      "bytes": 2927,
+      "sha256": "66a29808d70e44d4b3ea396e9990b066d2fb4bc5221001992d0db83495869ff9",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V2_P057_2_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V2_P057_2_2026-12-01.json",
+      "bytes": 4413,
+      "sha256": "d59be6b625ae17d4796d6b774e86e8ac22da560f11b1687f9a184844bc629f66",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V3_P069_2026-11-11",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V3_P069_2026-11-11.json",
+      "bytes": 2336,
+      "sha256": "53df80cd1362a51ca04dec49216dbd68b9574301baa5c673eb5c1a0b3d8da6e6",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V3_P072_2026-11-11",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V3_P072_2026-11-11.json",
+      "bytes": 2625,
+      "sha256": "b466b8584c3d60c346b72fe89138e90caa9c3dd7173fef91e8c3e6c382deb538",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V3_P088_2026-11-19",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V3_P088_2026-11-19.json",
+      "bytes": 2319,
+      "sha256": "f8dec7d40b496c0ef6d95db9ef948b1cc0023135435d1735a645199a9aa8103b",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V3_P091_2026-11-19",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V3_P091_2026-11-19.json",
+      "bytes": 2230,
+      "sha256": "72f9a5f8faa8501bc018991be9440ae2646b219e123a1be4117a2e119b5873f5",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V4_P005_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V4_P005_2026-12-01.json",
+      "bytes": 2362,
+      "sha256": "6238e26457bb21eb101968a88fd9ca65f87550ed92d03256fe76faa5da2a9173",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V4_P086_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V4_P086_2026-12-01.json",
+      "bytes": 2338,
+      "sha256": "3d61ad179a42eaf9b48018579c9bdcac56341441b82d387601352e080b2c75ff",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V4_P090_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V4_P090_2026-12-01.json",
+      "bytes": 2695,
+      "sha256": "bebfbd84464ae160dcb0fe7ecaf80655b5698840ed726412ea1d1425bbe87710",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V5_P030_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V5_P030_2026-12-01.json",
+      "bytes": 3454,
+      "sha256": "8a43e51a502289410363d68da721956331340c6b2e4a561ec9afa89439f7ef19",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V5_P183_2026-11-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V5_P183_2026-11-01.json",
+      "bytes": 7981,
+      "sha256": "a1773e06c7cea002dc4b721f059fd0b248191ddadc0aa491ff502122901236e8",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V6_P019_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V6_P019_2026-12-01.json",
+      "bytes": 2349,
+      "sha256": "3f23d725908afa7b7278d81757ff1732ebd2e76686ad2662e8ab1760eb147eaf",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V7_P117_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V7_P117_1_2026-12-01.json",
+      "bytes": 2579,
+      "sha256": "2fdd591be25220a1de400b248efcd890594c9ef938d17a58762923540c3d6f1f",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V7_P122_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V7_P122_1_2026-12-01.json",
+      "bytes": 2539,
+      "sha256": "50d0cc7cdafbe1d8434971cf484748e5c77c4ba9ef5502977ca90e850cafc18c",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V8_P086_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V8_P086_1_2026-12-01.json",
+      "bytes": 2187,
+      "sha256": "27fba10f4f19c70e0bd99e89770b55a0057e04230e104dfa2500b2b5449ac072",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V8_P113_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V8_P113_1_2026-12-01.json",
+      "bytes": 2907,
+      "sha256": "5803e852cb0aad62aacfb929229a07d57750f7e8f5f62f522fcc337bd2a2debd",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_V8_P118_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_V8_P118_1_2026-12-01.json",
+      "bytes": 3017,
+      "sha256": "3cd0ca0943d44ef13abb1cdbf65ca15f9762cfa8821729fcb532bc5f7d3fcdbd",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_utokyo_manifest_2026-11-01",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_utokyo_manifest_2026-11-01.json",
+      "bytes": 57745,
+      "sha256": "68515bd79c17017d8314296af9d6f40bc15c30e33b0d41897efdad8b667bd83c",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_utokyo_manifest_book1",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_utokyo_manifest_book1.json",
+      "bytes": 52134,
+      "sha256": "b017d46f781e82151f2ba7791d56cd1f2ceeb94716024f9504dabba21cd0b352",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_utokyo_manifest_book4",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_utokyo_manifest_book4.json",
+      "bytes": 47638,
+      "sha256": "a7df547220cc9f629c00cc95619a75df2158c4daf788bc6db6bedcd1ec4854ba",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LZWKFH_utokyo_manifest_vol3_2026-11-11",
+      "state": "control_branch_pending_review",
+      "path": "research/iiif_reviews/LZWKFH_utokyo_manifest_vol3_2026-11-11.json",
+      "bytes": 49884,
+      "sha256": "a57e01d0a7c463b71772eb45da4fabba4b994e780d26b9ffd3c29313b2f5bc55",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "BYCY_CADAL_2026-11-05",
+      "state": "control_branch_pending_review",
+      "path": "research/djvu_reviews/BYCY_CADAL_2026-11-05.json",
+      "bytes": 10005,
+      "sha256": "1001150c0c636f1f5da3928fdc27c26fa1ad1dffde0dc80d63e7227fb4702378",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "BYCY_V5_L0021_2026-11-04",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/BYCY_V5_L0021_2026-11-04.json",
+      "bytes": 2220,
+      "sha256": "4d19add8e593d314fe7cae35f420080b8b92bac2cdf05d3693e9c298db3e1867",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "BYCY_V5_L0026_2026-11-04",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/BYCY_V5_L0026_2026-11-04.json",
+      "bytes": 2173,
+      "sha256": "15a0c1ca99756bb34df4ee89ad40e69f1769c816805fc698427e94c026114f3b",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "BYCY_V5_L0028_2026-11-04",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/BYCY_V5_L0028_2026-11-04.json",
+      "bytes": 1904,
+      "sha256": "f64e8cf026b0afe6e0cf93979508fb3ada4b4763e1eb0b482f5052fa53988f97",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "BYCY_V5_L0046_2026-11-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/BYCY_V5_L0046_2026-11-02.json",
+      "bytes": 1458,
+      "sha256": "9800f33828efd666988d76cd50a3072baa07c22f751909ba93fcf19e52a10252",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "BYCY_V5_L0052_2026-11-04",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/BYCY_V5_L0052_2026-11-04.json",
+      "bytes": 2168,
+      "sha256": "4ccd4b0602a563fea0768d5d011c4e33dccaefabd1b913ef688ddfd18c3ecf8f",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "BYCY_V5_L0061_2026-11-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/BYCY_V5_L0061_2026-11-02.json",
+      "bytes": 1393,
+      "sha256": "cbb2896b62c6d941a07387bbec0434452847c3deb1df32eecaf65c2a6e93d018",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "BYCY_V5_L0203_2026-11-05",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/BYCY_V5_L0203_2026-11-05.json",
+      "bytes": 2579,
+      "sha256": "43db46ad0eeba4ce0b3e086d1f439636625e56859a24a9479c0fa0e2b21caf63",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "BYCY_V5_L0213_2026-11-05",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/BYCY_V5_L0213_2026-11-05.json",
+      "bytes": 1479,
+      "sha256": "df8fe369e7701f56c0cab0aba7fb8ab11145d2ce01f1eedb2a27dac8b0754a22",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "BYCY_V5_L0227_2026-11-05",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/BYCY_V5_L0227_2026-11-05.json",
+      "bytes": 1739,
+      "sha256": "36d455d7ce67177ed58d90f48ab84094a5ef1c03ba93b4b30da5364a46215e44",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "BYCY_V5_L0234_2026-11-04",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/BYCY_V5_L0234_2026-11-04.json",
+      "bytes": 1531,
+      "sha256": "e85050909242e833b1311ac556b53a14269bac2e02eacc327878f1e80742eba8",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "BYCY_V5_L0261_2026-11-04",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/BYCY_V5_L0261_2026-11-04.json",
+      "bytes": 1388,
+      "sha256": "5aae5fdc104ccceba8b3259c389aea58f32e0c280141f69df898ff426492b6aa",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "BYCY_V5_L0521_2026-11-05",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/BYCY_V5_L0521_2026-11-05.json",
+      "bytes": 1517,
+      "sha256": "348cccace4222cbfeb72151318328bcb63c0b7600cab8e512bb051ea6371cb57",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "BYCY_V5_L0527_2026-11-05",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/BYCY_V5_L0527_2026-11-05.json",
+      "bytes": 1520,
+      "sha256": "09c28f74c3fa18b6e7697c6f61d5bc2d924dfe096a3be6960ccbf0d8ee412148",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H1_P005_2026-10-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H1_P005_2026-10-30.json",
+      "bytes": 1267,
+      "sha256": "371bb96caed095d93c0661cfd60bf65cf353a1b2ad1439485b25dc8e35b5b694",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H1_P006_2026-10-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H1_P006_2026-10-30.json",
+      "bytes": 1544,
+      "sha256": "3117b7c889e94121aa96d03adc76c1901a237105deb3a5ab361a93918eb6ab04",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H1_P009_2026-10-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H1_P009_2026-10-30.json",
+      "bytes": 1604,
+      "sha256": "9326857135e9540323b1742491a2d5e1188eda4e807ab424be2e5646cc3b5952",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H1_P010_2026-10-29",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H1_P010_2026-10-29.json",
+      "bytes": 3591,
+      "sha256": "d413f3f46b804261a379b50054666ccf7cbe52046096d94882a4d61188f2c6ea",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H1_P011_2026-10-28",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H1_P011_2026-10-28.json",
+      "bytes": 2271,
+      "sha256": "e676b2a2968a960396c517f5e104fdc4b654f1bff4efa103ab1610858ec326a2",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H1_P012_2026-10-28",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H1_P012_2026-10-28.json",
+      "bytes": 3034,
+      "sha256": "5a7c23458d1ff1739dfc58b77adef21a31a086518e127fbefb33f0b54eba3e4d",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H2_P004_2026-10-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H2_P004_2026-10-30.json",
+      "bytes": 1517,
+      "sha256": "1ffdb414e5a649f581e018d0a624ea49d93da61b2a994e21d223909960108b06",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H2_P005_2026-10-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H2_P005_2026-10-30.json",
+      "bytes": 1251,
+      "sha256": "f27b24130bdcfec5626c9f26dad52676173c92b06412f2f21efbd7f864964164",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H2_P008_2026-10-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H2_P008_2026-10-30.json",
+      "bytes": 1248,
+      "sha256": "7a9c55310549a7b19ef2eb2a630edde52e783539a140a79fef132eafe066be4c",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H2_P012_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H2_P012_1_2026-12-02.json",
+      "bytes": 1590,
+      "sha256": "cf8af4b4e88cac0a7841a7123f3045369b536979e93739c50c32718328d5b14a",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H3_P005_2026-10-28",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H3_P005_2026-10-28.json",
+      "bytes": 1344,
+      "sha256": "045ea337ab375944128ea0fbfa8edf058bc0112458b988ebf2b31d333e41231b",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H3_P012_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H3_P012_1_2026-12-02.json",
+      "bytes": 1661,
+      "sha256": "d5fe60b9e39483e5e7f5e028a7b56bb0265c553671f5faab30b4d9078953b606",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H3_P014_2026-10-28",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H3_P014_2026-10-28.json",
+      "bytes": 1156,
+      "sha256": "bf3ef6f7a7420adba1fa0ad3ee41b6f918e8a6ee75a9ab2fe7671647ad4cc2a6",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H3_P023_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H3_P023_1_2026-12-02.json",
+      "bytes": 1308,
+      "sha256": "093cde8b74be0b628da72a26600e48c5193f689515450cf441ddcdcb34033080",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H4_P008_1_2026-11-09",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H4_P008_1_2026-11-09.json",
+      "bytes": 2213,
+      "sha256": "7de9627b3c30b3becc2f77423d8f13facc07e8b8131628a5af7c6892deb26a5d",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H4_P009_1_2026-11-09",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H4_P009_1_2026-11-09.json",
+      "bytes": 1632,
+      "sha256": "bd0ff989dfd1a5846de5b187f1ff603db0dbd45680577c9f0baee6ca9bec5af2",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H5_P011_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H5_P011_1_2026-12-02.json",
+      "bytes": 2186,
+      "sha256": "b8f5159efa450100a45f933bbd395a1d6cc36238cb3b6d6c76fc75c83f2152bd",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H6_P013_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H6_P013_1_2026-12-02.json",
+      "bytes": 1540,
+      "sha256": "fd1162741785b64e935b5ed38a09e493684e2d97873aa8820114fa1fb2e8869f",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H6_P015_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H6_P015_1_2026-12-02.json",
+      "bytes": 3086,
+      "sha256": "87b1035f2814bc9a61a91526a40c03dbbe09d834824398f3cff95688141ed4c0",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "KCLY_H6_P018_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/KCLY_H6_P018_1_2026-12-02.json",
+      "bytes": 3346,
+      "sha256": "e803dc99b83b72fa72f58db3ecf870e9370afbdff987c63521653d2bca0ad915",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P064_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P064_2026-12-02.json",
+      "bytes": 3266,
+      "sha256": "2959dd7909d6c9cfd889975fa94e2e8ef5538eca0adaaec0f5fa89623bcdce01",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P072_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P072_2026-12-02.json",
+      "bytes": 1676,
+      "sha256": "0568229372443db524dd5066752e33236a40c07584f26031e9b3ed392968316c",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P075_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P075_2026-12-02.json",
+      "bytes": 2177,
+      "sha256": "07a3d724ce2b60f9be66d77b1e62bedf41e6750ad6158f5840c8444eaf92083a",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P078_2026-11-09",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P078_2026-11-09.json",
+      "bytes": 1624,
+      "sha256": "88ab4edb24fdf84eb66efc375ee7b5f18bedfb40455baeac2e8fce49bc6a3a3d",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P080_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P080_2026-12-02.json",
+      "bytes": 1658,
+      "sha256": "38ff3554971627278ed66c017a2c6c89a1666692e03532909e82892fc594009e",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P081_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P081_2026-12-02.json",
+      "bytes": 1896,
+      "sha256": "ea40f7c2224a97275eac3ae6621db44bd107bdec2b4ee7ff406f2718a6d04433",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P082_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P082_2026-12-02.json",
+      "bytes": 2135,
+      "sha256": "ade3495aecb9009e14f710abe4fa239be5f388cca596bff1d66dd5bee3c3036d",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P083_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P083_2026-12-02.json",
+      "bytes": 1646,
+      "sha256": "a397669e3de0cb1584c5fb8a531000d0631979b0c41bc50e5fd668af7bbbd058",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P086_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P086_2026-12-02.json",
+      "bytes": 2320,
+      "sha256": "7fb53646f7bdbac1836c2dd56ba4378d896d1af1ec3a010af49592b648b17eb3",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P087_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P087_2026-12-02.json",
+      "bytes": 1900,
+      "sha256": "20c09ba8cf7a5e0e3cc230826285fa12273a9fdb49183c97dfba93ebfb6a30ea",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P090_2026-11-20",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P090_2026-11-20.json",
+      "bytes": 1707,
+      "sha256": "06bc4d3f95260d7e2df1002297bede29e9a1d2ce4de7ad59c51dde9fe1df9312",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P091_2026-11-20",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P091_2026-11-20.json",
+      "bytes": 2216,
+      "sha256": "fdb9846fabc1a37415bf93ead4c261a2228a1bb8428c041eeb979c38cae3f709",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P092_2026-11-20",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P092_2026-11-20.json",
+      "bytes": 2585,
+      "sha256": "a99d88468770557cb57c86092aad0619a96c4aaac9cd1f63a1fe6b7af5c9e553",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P093_2026-11-09",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P093_2026-11-09.json",
+      "bytes": 1886,
+      "sha256": "6e6b5b63e07f9de49c0aa9eab4225baf5320e7552be728ca9ea597fd4fb0060b",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P094_2026-11-09",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P094_2026-11-09.json",
+      "bytes": 1920,
+      "sha256": "1b7d89f5313f6d0d6e5ff405b5fcb1a372bc943339a745e6484cc720f5cce50c",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P095_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P095_2026-12-02.json",
+      "bytes": 2259,
+      "sha256": "ea3b816cd02cc664ba3cb132888301f257b78940b9195c406043539315528b3e",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P096_2026-11-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P096_2026-11-01.json",
+      "bytes": 1469,
+      "sha256": "0e97cb25e06c21baf3bda0f7aa82fbc16cdde58db170bcc2727e986f7699c9d7",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V1_P097_2026-11-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V1_P097_2026-11-01.json",
+      "bytes": 1464,
+      "sha256": "c70726d144b918edf99f191001da2ccdc6edf1f480bf9484e3d60a93ed9e51d5",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V2_P002_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V2_P002_2026-12-02.json",
+      "bytes": 2412,
+      "sha256": "7bfc4374f80e92169f32a74c7287f1eba0bdf93befb53dd2c769e9ba9e82a62a",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "LYJY_V2_P013_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/LYJY_V2_P013_2026-12-02.json",
+      "bytes": 2152,
+      "sha256": "c985bcb839ad14f4cc39345ba5e63f996cf51b82c75969a57a17773019da094d",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P010_1_2026-11-09",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P010_1_2026-11-09.json",
+      "bytes": 1919,
+      "sha256": "03860ace88c7edc827d918888d5a741031675d26434a863b1479e4009e91a02b",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P011_1_2026-11-09",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P011_1_2026-11-09.json",
+      "bytes": 1410,
+      "sha256": "a1c835af3d5634c61393a98732e2f1262a89aecbd826765a4814eb20f4068e97",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P022_1_2026-11-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P022_1_2026-11-30.json",
+      "bytes": 2584,
+      "sha256": "43e384c3402cad88476e54f1dcc5d829522a1a57a191fcd664838d14c4dd0e6f",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P024_1_2026-11-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P024_1_2026-11-30.json",
+      "bytes": 1574,
+      "sha256": "767cdb1af9b350ca4f04a9c6bf5ab5c99796adb6ff9a11ceafdb5dffedb61887",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P026_1_2026-11-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P026_1_2026-11-30.json",
+      "bytes": 1442,
+      "sha256": "7880f7dc1e5a424dbac1ba19ba290912fc2e7a5610b343061e395f41402267be",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P033_1_2026-11-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P033_1_2026-11-30.json",
+      "bytes": 2674,
+      "sha256": "a5442dacdbe7befe931d689f11983350606a4d70cc31ceccf2461938fcf5c8ff",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P037_1_2026-11-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P037_1_2026-11-30.json",
+      "bytes": 1264,
+      "sha256": "004aceb18e097ca132c1b9f88c441f26de939aa3a492405f3c21d19cf649033a",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P038_1_2026-11-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P038_1_2026-11-30.json",
+      "bytes": 2313,
+      "sha256": "95c147e8d0e8d470a63662f88a69f8e9541b2d1bd2e954489290eb0a7ea0fb6e",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P096_2026-10-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P096_2026-10-30.json",
+      "bytes": 1327,
+      "sha256": "1d274a0aef0068e3758ecebdeb29780ae679189b871ac94ddcfcb96de27d4019",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P103_2026-10-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P103_2026-10-30.json",
+      "bytes": 1536,
+      "sha256": "253571702b3f41054ebdebc831747df41356d8ba9cf0016451d0095b85f19b47",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P105_2026-10-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P105_2026-10-30.json",
+      "bytes": 1453,
+      "sha256": "e372424b1f400bceebc32b8cdcd82b5f31d07f01c98a73a6e42b8f4ee3b72694",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P106_2026-10-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P106_2026-10-30.json",
+      "bytes": 1372,
+      "sha256": "805d344fb1fa60c7d6d4eff9bbcbc3c563507accc7fd4718d9aef310c7581916",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P111_1_2026-11-24",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P111_1_2026-11-24.json",
+      "bytes": 2087,
+      "sha256": "ae659b251380a3d4c3db39a72fb6e7c7ddb0df6bd1b239f7b72a1f3f8424fc08",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P113_1_2026-11-24",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P113_1_2026-11-24.json",
+      "bytes": 1526,
+      "sha256": "803948009c06a5b7b1dab1f8792d38429278800bd5f557a5d28d763c942f52f6",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P119_1_2026-11-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P119_1_2026-11-30.json",
+      "bytes": 1305,
+      "sha256": "41fb2e5ac984950408b88659907f9213c2a31d82dd421ae127fa84c40bf1037b",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P125_1_2026-11-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P125_1_2026-11-30.json",
+      "bytes": 1447,
+      "sha256": "6ee9ae3122d4476b933d59e71df77c9dc0ba668320fc5b3b357eca8e118eee3b",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P146_1_2026-11-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P146_1_2026-11-30.json",
+      "bytes": 2240,
+      "sha256": "1f37234c649b6f2e48c4167e6465e93c725453d5ee1a824bcad4747e669d1a89",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P147_1_2026-11-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P147_1_2026-11-30.json",
+      "bytes": 2567,
+      "sha256": "cc4ab725a7d4a7762d8eff687d9feb73b47b0c29aef8cd5d413777af6bce3c75",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V1_P155_1_2026-11-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V1_P155_1_2026-11-30.json",
+      "bytes": 2105,
+      "sha256": "e10fb482dc47eb932aae7c9be1f3327794cdd85666130562a360739ffb5764f2",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKCZ_V2_P048_1_2026-11-30",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKCZ_V2_P048_1_2026-11-30.json",
+      "bytes": 1389,
+      "sha256": "36b10e969d33291212c90f6aa5f319936b420c122b3498fa06c08a864e438aaf",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P002_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P002_1_2026-12-01.json",
+      "bytes": 2255,
+      "sha256": "149753c4c41397e99d1d41dc858ae598922440cf65975b762efe1fb9285b6d08",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P008_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P008_1_2026-12-01.json",
+      "bytes": 2399,
+      "sha256": "e2cb86eb0cf6672abcf2edfcf40f1896f5056a8f74c19262814f4a62d1a2d82c",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P020_1_2026-11-19",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P020_1_2026-11-19.json",
+      "bytes": 1231,
+      "sha256": "4e1d9bfc2706ea8d3b80f37a6379c81fc1859046326a011b4f1e0addaa717acc",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P021_1_2026-11-19",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P021_1_2026-11-19.json",
+      "bytes": 1301,
+      "sha256": "e5d1da07fea071beaf6baa8c391b2239bd7f1e0c70e77f35ab1948f7277dc57d",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P023_1_2026-11-19",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P023_1_2026-11-19.json",
+      "bytes": 1248,
+      "sha256": "bb52ab457bfe6fc1dc06755c4c66ad5036d23891b9e201d153e0d2847343f952",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P046_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P046_1_2026-12-01.json",
+      "bytes": 2128,
+      "sha256": "4ce37d21233c7036929ed38f3e43e80e51a2ef309a4a2d179ee29a0b18e960fd",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P056_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P056_1_2026-12-01.json",
+      "bytes": 1723,
+      "sha256": "e8c17610a72ebcdd3b983cdce2058a962cdcfef24727954306f20eaea5b1a894",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P062_1_2026-11-09",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P062_1_2026-11-09.json",
+      "bytes": 2561,
+      "sha256": "7565cc9f2b5e2061c820ba4fbe2e65f99f5559f20063848b119debab773a7fff",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P063_1_2026-11-09",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P063_1_2026-11-09.json",
+      "bytes": 1791,
+      "sha256": "53e4b5a484a71540025e2dd5733b2563d6ca89a153b386829c58da6b911f455f",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P075_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P075_1_2026-12-01.json",
+      "bytes": 2687,
+      "sha256": "76924e1218a6682a7cb595f47da624fa391a32306a55c1abed592b990a38d611",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P098_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P098_1_2026-12-01.json",
+      "bytes": 1902,
+      "sha256": "a50306ba27db701214ab4ef3dc41e4d93f0e3dadce768c361ccdb5e99f61684f",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P107_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P107_1_2026-12-01.json",
+      "bytes": 2192,
+      "sha256": "1bfcc56dc3d264d5426a6912be6d0211c83a17456e3262350ecac754d3a9cf0e",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P120_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P120_1_2026-12-01.json",
+      "bytes": 1371,
+      "sha256": "06a0b5491af61660cc2d01a2a5720a65c73f45651f0000d28a51589191a609ca",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P126_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P126_1_2026-12-01.json",
+      "bytes": 3292,
+      "sha256": "7931fa54ee279c3ab4784fa6058130b7357625d8dd8bd3e62d936ab6afa489cd",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V1_P128_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V1_P128_1_2026-12-01.json",
+      "bytes": 1800,
+      "sha256": "02d9bd5360f7f4327ea9e8fb4dd619a2fb1c37e961a24b0005642eea275f397f",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V2_P007_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V2_P007_1_2026-12-01.json",
+      "bytes": 1616,
+      "sha256": "e5a489b8cad3907acc6a3c99a55c52d5acfa46bd0d72d3b5ba44f905f4f080b0",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V2_P051_2026-11-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V2_P051_2026-11-01.json",
+      "bytes": 1546,
+      "sha256": "666b697a6262ebd566fceb879af4147319f8cb414231c26b18de9e2e7183337e",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V2_P062_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V2_P062_1_2026-12-01.json",
+      "bytes": 1808,
+      "sha256": "475cc3322bdcaa0af201b5f1358caa8390e3e082b0e5cdfb8f73060e876eb1ee",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V2_P078_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V2_P078_1_2026-12-01.json",
+      "bytes": 4297,
+      "sha256": "58058d95fff54baaebb038c8afda9447dc7c52992caf39ab6012b28bfba7b4a6",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "NKZY_V2_P092_2026-11-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/NKZY_V2_P092_2026-11-01.json",
+      "bytes": 1730,
+      "sha256": "acdad771bc0f93abcec0f70f6497e39c5200000a74cf68a16b10dbe2cafa3593",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V1_P048_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V1_P048_1_2026-12-01.json",
+      "bytes": 1452,
+      "sha256": "ee55768681df3f1de7c1ae81251b91df148b7cb56362d36ab1b51759a2de7502",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V1_P051_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V1_P051_1_2026-12-01.json",
+      "bytes": 1662,
+      "sha256": "aa7a14e6f5758f1fe97503d4ea15372f886091664ff7a3e8f5151aa33e08e50a",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V1_P082_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V1_P082_1_2026-12-01.json",
+      "bytes": 1785,
+      "sha256": "568c567ef23d90542260239ea5bd044432202368af47cb35d7f0207cd8a0c8c2",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V1_P085_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V1_P085_1_2026-12-01.json",
+      "bytes": 4591,
+      "sha256": "3e784768b3f1d6fa64aa1d66dbbe458cf104307e367af779d0271019cac2d93d",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V1_P091_1_2026-11-19",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V1_P091_1_2026-11-19.json",
+      "bytes": 1912,
+      "sha256": "8090702822356e0e97f3a9769dc9188c3cfdae36a8298e5575a37549284244f2",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V1_P095_1_2026-11-19",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V1_P095_1_2026-11-19.json",
+      "bytes": 2303,
+      "sha256": "89432d82eb48edb4a055c58232dbe5e2202bf1396e92b8f23a3bdbb948b6c37e",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V1_P098_1_2026-11-19",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V1_P098_1_2026-11-19.json",
+      "bytes": 2219,
+      "sha256": "f561b6f480ef7a840841775e4247b55cd812b7f41470ac761c40620b1fa97126",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V2_P012_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V2_P012_1_2026-12-01.json",
+      "bytes": 1590,
+      "sha256": "3168ede9de28bfc7464f8b578c0ab0915140eddc068014346d6fb2388e41ad9d",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V2_P097_1_2026-11-19",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V2_P097_1_2026-11-19.json",
+      "bytes": 1960,
+      "sha256": "43ce50ace93ef00f62e5a05115476680492cb111a3f1b0b9029b584885a3fb84",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V2_P121_1_2026-11-09",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V2_P121_1_2026-11-09.json",
+      "bytes": 3094,
+      "sha256": "21b168d4790cbc56d2117cd4f65bc361fcef04018998bc06fb13aaa976263891",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V2_P122_1_2026-11-09",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V2_P122_1_2026-11-09.json",
+      "bytes": 1839,
+      "sha256": "ee3d647ffbbd84f9bbd38524dbe2988799f145c5c3ea641e96c74550f46431e5",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V2_P126_1_2026-11-19",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V2_P126_1_2026-11-19.json",
+      "bytes": 2127,
+      "sha256": "28f4348ed072fb02847885663fa658c2acdf47b3442fdc7197563a39f6ce18ac",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V3_P017_2026-11-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V3_P017_2026-11-01.json",
+      "bytes": 2834,
+      "sha256": "466c6818a72813061d9427f78b6c5e498581ea4b34eb648f55421536eb827b22",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V3_P026_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V3_P026_1_2026-12-01.json",
+      "bytes": 3666,
+      "sha256": "5b00c6686c84db2a42b76c44a4cacaf3066eeb0bf6ca8c75ffeaba8b55534665",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V3_P039_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V3_P039_1_2026-12-01.json",
+      "bytes": 2142,
+      "sha256": "6d091be858ee7d7dfbcfcb22e5b1ffa37d983e20ea5de0ee5cb06c272f4b59e1",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V3_P053_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V3_P053_1_2026-12-01.json",
+      "bytes": 1948,
+      "sha256": "192761d15f9efe66d8eacefdee0df698a8fbe7459b212af49ce9c1593a1cad22",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V3_P063_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V3_P063_1_2026-12-01.json",
+      "bytes": 2206,
+      "sha256": "f2f69a4c98c706977cef178824df70152932265f359c06617f02a34d76b5756d",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V3_P083_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V3_P083_1_2026-12-01.json",
+      "bytes": 2197,
+      "sha256": "ce30eeba9900eec53eea28b665f689db372b3ffe0cc03de27c327d0e0b5f0c2b",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V3_P120_2026-11-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V3_P120_2026-11-01.json",
+      "bytes": 1947,
+      "sha256": "eda7287a06238f6b9b5ab47ce144f7bd1ef576cd45bdea6644f00f203aee23f0",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "WKSY_V3_P149_1_2026-12-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/WKSY_V3_P149_1_2026-12-01.json",
+      "bytes": 2206,
+      "sha256": "7478ec72b7429cff7a5a8d56a19404930ff50475e4cb7969bdf40a620f485129",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P021_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P021_1_2026-12-02.json",
+      "bytes": 2033,
+      "sha256": "742454f3c3fb1c0ca034f417a06c1b6e8b79d9cfa0fc2b316d7def4ba18fb0fb",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P022_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P022_1_2026-12-02.json",
+      "bytes": 3151,
+      "sha256": "2a6db6d5ca15c10e81f460515419ae9c55e38187ead9fb2f5a999243db61e458",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P028_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P028_1_2026-12-02.json",
+      "bytes": 1735,
+      "sha256": "4b1bc5a9a9991c92db9bcaa256c0a4a6d308c102cb48f1a60520820b2cbd56b9",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P034_1_2026-11-24",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P034_1_2026-11-24.json",
+      "bytes": 2156,
+      "sha256": "8497dd63b85b7e31b919c7b08d58b340c24f1a386179473c6c765dfabaf43bde",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P036_1_2026-11-09",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P036_1_2026-11-09.json",
+      "bytes": 2193,
+      "sha256": "34a4c9669ae219438fa210904bfc8eb0d0b0d08bbb9c6f6a7d7fdc796cf709c9",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P037_1_2026-11-09",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P037_1_2026-11-09.json",
+      "bytes": 2855,
+      "sha256": "1574f67e731554b0aa716bc3be4b2482934f66fe37804004fcca088dccb8e6a6",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P038_1_2026-11-09",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P038_1_2026-11-09.json",
+      "bytes": 1798,
+      "sha256": "f6bcb0e73058076e399b19eaf9b519a7486a586b7e449605d4671bd2c21a04a7",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P039_1_2026-11-24",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P039_1_2026-11-24.json",
+      "bytes": 1862,
+      "sha256": "e1b253a48791ad9331868333cd078f3b9ee73b7138bde8c5ee75c46ac1294ce1",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P040_1_2026-11-24",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P040_1_2026-11-24.json",
+      "bytes": 1551,
+      "sha256": "2e0d63f6cdc3c179d1c65d1d5cfeb599af7004a6e53e38fa1967fdf4db7dcda8",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P054_2026-11-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P054_2026-11-01.json",
+      "bytes": 1412,
+      "sha256": "b3b03503d7515d5a0910b197ff7c8bc84ed2e3309a5f56cf6b3b2e3c6a137b0d",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P057_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P057_1_2026-12-02.json",
+      "bytes": 1767,
+      "sha256": "61567f4717c8058d67cadda8069a78f75bcbd85ec5b19c8cf1aec1ba3b93b3e3",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P060_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P060_1_2026-12-02.json",
+      "bytes": 2321,
+      "sha256": "3fcaf330be0d9dcfd1434ab1dbba8070716b20e1fa0a8a08b64504426ee45bf2",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P068_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P068_1_2026-12-02.json",
+      "bytes": 2979,
+      "sha256": "36283fd9e5f1f7ce67899c25599d541d1fa22ed59aa54e0ca44c06f892980c93",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P086_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P086_1_2026-12-02.json",
+      "bytes": 2297,
+      "sha256": "7623859cee057eb3603b0a366f99d6ee2162b60f080fc54b9f24bf7374d3664d",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P090_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P090_1_2026-12-02.json",
+      "bytes": 2028,
+      "sha256": "1e6b4b298d6fa043507472b1218c642a636cbacdeefb6e9f9a82ff23fb962b71",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P091_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P091_1_2026-12-02.json",
+      "bytes": 1928,
+      "sha256": "1a38a8094947d993c76af02b1fb8fff2ccb8faf5c4db59d368f58c6731058680",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P102_2026-11-01",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P102_2026-11-01.json",
+      "bytes": 1490,
+      "sha256": "80e8380e62504307df25b4fb99d73f8854afc9a1529427346ed38e8c44f9b55c",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P108_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P108_1_2026-12-02.json",
+      "bytes": 2214,
+      "sha256": "9a443b6b26e1aecfab6ce2c53c354173e5923b3dd247731a619f3e571f36d58b",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P109_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P109_1_2026-12-02.json",
+      "bytes": 2464,
+      "sha256": "cdb63e8fc7726827ed135fd5dcd055765a68aea6f46c48d83ade96c03913c7ea",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    },
+    {
+      "id": "ZTLY_V1_P112_1_2026-12-02",
+      "state": "control_branch_pending_review",
+      "path": "research/print_case_reviews/ZTLY_V1_P112_1_2026-12-02.json",
+      "bytes": 2947,
+      "sha256": "ef6094eb9dad83fd39b8d8dbfe7e87c13dff356c0b64e12ea75cfad671de2d7c",
+      "source": "caic99/xue-ji-corpus@0b6208d000c0ef2823456a970f60b14782183dfa",
+      "access": "public_git"
+    }
+  ],
+  "raw_sources": [
+    {
+      "id": "bycy-ncl-0013.pdf",
+      "bytes": 17041014,
+      "sha256": "6ad34811aff376298258f8b5c6ee358ef4259805c7cc575cd1b069000218ab0c",
+      "state": "controlled_local_verified",
+      "vault_object": "objects/6ad34811aff376298258f8b5c6ee358ef4259805c7cc575cd1b069000218ab0c",
+      "provenance_path": "research/scan_reviews/BYCY_target_spots_2026-11-02.json",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/NCL-06248-0013_%E4%BF%9D%E5%AC%B0%E7%B2%B9%E8%A6%81.pdf",
+      "access": "本机受控备份；机构来源见公开记录"
+    },
+    {
+      "id": "cadal-06040558.djvu",
+      "bytes": 4020710,
+      "sha256": "616279ce69c2518e4abfce5b5a556361e2c1dbda416b76a635cb51af4ef92138",
+      "state": "controlled_local_verified",
+      "vault_object": "objects/616279ce69c2518e4abfce5b5a556361e2c1dbda416b76a635cb51af4ef92138",
+      "provenance_path": "research/djvu_reviews/BYCY_CADAL_2026-11-05.json",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/CADAL06040558_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94.djvu",
+      "access": "本机受控备份；来源见公开记录"
+    },
+    {
+      "id": "kcly-ncl-0014.pdf",
+      "bytes": 11427465,
+      "sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+      "state": "controlled_local_verified",
+      "vault_object": "objects/6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+      "provenance_path": "research/scan_reviews/KCLY_target_spots_2026-10-27.json",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+      "access": "本机受控备份；机构来源见公开记录"
+    },
+    {
+      "id": "lyjy-ncl-0010.pdf",
+      "bytes": 24917861,
+      "sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2",
+      "state": "controlled_local_verified",
+      "vault_object": "objects/84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2",
+      "provenance_path": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "access": "本机受控备份；机构来源见公开记录"
+    },
+    {
+      "id": "nkcz-ncl-0009.pdf",
+      "bytes": 28822686,
+      "sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "state": "controlled_local_verified",
+      "vault_object": "objects/658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "provenance_path": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "access": "本机受控备份；机构来源见公开记录"
+    },
+    {
+      "id": "nkzy-ncl-0008.pdf",
+      "bytes": 26304363,
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "state": "controlled_local_verified",
+      "vault_object": "objects/31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "provenance_path": "research/scan_reviews/NKZY_target_spots_2026-10-27.json",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "access": "本机受控备份；机构来源见公开记录"
+    },
+    {
+      "id": "wksy-ncl-0005.pdf",
+      "bytes": 50231558,
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "state": "controlled_local_verified",
+      "vault_object": "objects/b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "provenance_path": "research/scan_reviews/WKSY_target_spots_2026-10-28.json",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "access": "本机受控备份；机构来源见公开记录"
+    },
+    {
+      "id": "wyg-0763.djvu",
+      "bytes": 2191080,
+      "sha256": "8558aa7ba1023036b6b7e65401fedbe5c06d584866872f154ec7c1c4ec6f3ffa",
+      "state": "controlled_local_verified",
+      "vault_object": "objects/8558aa7ba1023036b6b7e65401fedbe5c06d584866872f154ec7c1c4ec6f3ffa",
+      "provenance_path": null,
+      "download_url": null,
+      "access": "受控；版次引用及公开条件待单独核验"
+    },
+    {
+      "id": "ztly-ncl-0011.pdf",
+      "bytes": 16189110,
+      "sha256": "9856a213a331da98be8c2d16c4968a804893ad917fdd63229c70ec420045fb28",
+      "state": "controlled_local_verified",
+      "vault_object": "objects/9856a213a331da98be8c2d16c4968a804893ad917fdd63229c70ec420045fb28",
+      "provenance_path": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+      "access": "本机受控备份；机构来源见公开记录"
+    },
+    {
+      "id": "ztly-waseda-00584-0040.pdf",
+      "bytes": 18230197,
+      "sha256": "057ee4f4561db68906bf07f59a253fc5cec19d57fa6078148de322b710e9be62",
+      "state": "controlled_local_verified",
+      "vault_object": "objects/057ee4f4561db68906bf07f59a253fc5cec19d57fa6078148de322b710e9be62",
+      "provenance_path": "research/witness_reviews/ZTLY_P036_WASEDA_2026-11-18.json",
+      "download_url": null,
+      "access": "受控；公开许可待核"
+    }
+  ],
+  "controlled_vault": {
+    "vault_id": "XJ-CORE-160-controlled",
+    "manifest_sha256": "e99b2c7b0b64f00aa6266e8a2360144ca7619125b5d042b83edeca893175ba6a",
+    "file_records": 1293,
+    "unique_objects": 1169,
+    "unique_bytes": 1240965604,
+    "groups": {
+      "continuation-2-outputs": 15,
+      "early-handoff": 60,
+      "early-handoff-kit": 4,
+      "early-outputs": 3,
+      "early-work": 24,
+      "research-outputs": 248,
+      "research-tools": 51,
+      "scan-audit": 511
+    },
+    "manifest": "manifest.jsonl",
+    "access": "项目保管人授予同机账号或受控副本；跨设备访问待登记",
+    "temporary_file_records": 377
+  },
+  "controlled_packages": [
+    {
+      "relative_path": "盲测输入包_2026-11-18.zip",
+      "bytes": 28921090,
+      "sha256": "c52b427e26c0f1c1f1fe3dd67f4cbc6754f3e76663bf5e6046d7d25292d430a9",
+      "local_object": "objects/c52b427e26c0f1c1f1fe3dd67f4cbc6754f3e76663bf5e6046d7d25292d430a9"
+    },
+    {
+      "relative_path": "薛己医案研究_Ready审阅快照.zip",
+      "bytes": 3110886,
+      "sha256": "777c0630bab57e661a61cc16cf062591e804855a1df94c4cb448e424064d8594",
+      "local_object": "objects/777c0630bab57e661a61cc16cf062591e804855a1df94c4cb448e424064d8594"
+    },
+    {
+      "relative_path": "薛己医案研究_完整源码与数据快照.zip",
+      "bytes": 3108174,
+      "sha256": "20d601c259f68ec8afcf30d220c80c8f31625390b61c1c169ae0be9156fac199",
+      "local_object": "objects/20d601c259f68ec8afcf30d220c80c8f31625390b61c1c169ae0be9156fac199"
+    }
+  ],
+  "historical_local_git": {
+    "file": "kcly-historical-local.bundle",
+    "bytes": 68015,
+    "sha256": "1c054aa39cb82235ef7ac9f161eede1591fac0de6c3bcbbc6f929e8b7f9b0f3f"
+  },
+  "working_copy_inventory": {
+    "file": "working-copy-inventory.json",
+    "sha256": "2c6c494433e9b23843285def118bc9a79368c7b9e1545c9d212e8dffb940ea76",
+    "scratch_repositories": 18,
+    "retained_different_files": 6
+  },
+  "unavailable_assets": [
+    {
+      "id": "EXPERT-OFFLINE-HTML",
+      "last_verified_evidence": "仅见交付记录，原定24案，最近可见记录称20案成包",
+      "state": "unable_to_verify",
+      "recovery": "向试审材料保管人取得原件、版本及逐案名册；校验字节与离线导入导出",
+      "last_known_filenames": [
+        "lizhai_expert_review_24_preflight.html",
+        "lizhai_expert_review_batch2_10.html"
+      ]
+    },
+    {
+      "id": "EXPERT-RETURN",
+      "state": "unable_to_verify",
+      "recovery": "向审核负责人确认回传数量，有结果时在受控位置登记哈希及冻结版本"
+    },
+    {
+      "id": "RET-10",
+      "last_verified_evidence": "记载有10条离线检索验证与下载包；当前所在环境未取得字节",
+      "state": "unable_to_verify",
+      "recovery": "从原试验交付位置取回脚本、测试输入及结果，取得后复跑",
+      "last_known_filenames": [
+        "xueji_retrieval_v1.zip"
+      ]
+    }
+  ]
+}

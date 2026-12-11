@@ -1,0 +1,82 @@
+{
+  "as_of": "2026-12-07",
+  "snapshot": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "local_checks": [
+    {
+      "name": "research/run_research_checks.py",
+      "result": "passed",
+      "commands": 33,
+      "regressions": 164,
+      "structural_errors": 0,
+      "existing_warnings": 8,
+      "log": "validation-local.json",
+      "sha256": "437dd057652c38ae67f50122c169be69d44927ae954e6e026399bdb26c71d2a5"
+    },
+    {
+      "name": "test_simplified_reading.py",
+      "result": "passed",
+      "test_count": 3,
+      "opencc_version": "1.4.2"
+    },
+    {
+      "name": "research/scan_images/check_archive.py --decode",
+      "result": "passed",
+      "pillow_version": "13.0.0",
+      "manifest_rows": 193,
+      "complete_cases": 160,
+      "full_pages": 143,
+      "crops": 5
+    },
+    {
+      "name": "snapshot and handoff consistency",
+      "result": "passed",
+      "unique_cases": 160,
+      "vernacular_source_blobs_match": 160,
+      "public_asset_hashes": 190,
+      "raw_asset_hashes": 10,
+      "task_records": 12,
+      "parallel_branch_files_match": 113
+    },
+    {
+      "name": "controlled vault object readback",
+      "result": "passed",
+      "unique_objects": 1169,
+      "manifest_entries": 1293
+    },
+    {
+      "name": "historical local Git bundle / blind-test ZIP integrity",
+      "result": "passed"
+    }
+  ],
+  "historical_ci": [
+    {
+      "repo": "caic99/xue-ji-corpus",
+      "run_id": 46865525303,
+      "result": "success"
+    },
+    {
+      "repo": "caic99/xue-ji-corpus",
+      "run_id": 46855973400,
+      "result": "success"
+    },
+    {
+      "repo": "caic99/xue-ji-corpus",
+      "run_id": 46810707263,
+      "result": "success"
+    },
+    {
+      "repo": "caic99/xue-ji-corpus",
+      "run_id": 46795582923,
+      "result": "success"
+    }
+  ],
+  "control_branch_ci": {
+    "result": "not_available_before_publication",
+    "lookup": "GitHub commit Checks for this handoff revision"
+  },
+  "not_executed": [
+    "跨设备受控库访问验证",
+    "专家审核包真实输入测试",
+    "离线检索交付包复跑"
+  ]
+}
