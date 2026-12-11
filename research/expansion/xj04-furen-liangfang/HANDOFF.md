@@ -1,5 +1,11 @@
 # XJ-04｜《妇人良方》与妇科医案——研发资产及工程交接 V2.0
 
+## 2026-12-11 私有资产归档纠偏（最新状态，优先于以下全部历史记录）
+
+- 专用资产库 `rilakkuromi/xue-ji-corpus-assets` 已实际创建并通过连接器确认 private、pull/push/admin 可用。私有分支 `archive/xj04-exact-evidence` 固定提交 `625c442feb96e157fe68d9a2f7484e450520c318`，[归档运行 48777543634](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48777543634) completed/success，job 149957212039 日志实际确认 23 分块重组、47,860,790 字节、ZIP CRC 与108/108图像哈希通过；[私有正式 Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj04-exact-evidence-20261211-v1) 发布后实际再下载，SHA-256 `46b807742a37095daa62f9813aace925089b9870a679238a54bdc0d3ab2f7b08` OK。未重新渲染，不重复上传。
+- 五份完整资产合计237,028,989字节，现均有 GitHub 持久化位置，分别有远端回读证据。更新 [GitHub资产收据](handoff/GITHUB_ASSET_RECEIPT_20261208.json) 与 [验收记录](handoff/TRANSFER_ACCEPTANCE_20261208.json)。其余三份原草稿 Release 包仍需迁往私有正式 Release 或实际证明接收方具备草稿下载权限；共享 NCL PDF 继续复用。未完成一次新环境五包全量独立恢复及内部校验；不能用分开运行的成功冒充全量验收。原Mac及不可访问历史环境清查未获证据，接收方身份权限未实测，整体 NOT_FINAL。旧文所述“私有库不存在”“第五包未上传”均已失效。
+- 纠偏前主控专项固定提交 `6d40f231f498e7efce8058c5d83e98328c17d969` 的 [validate-corpus 48699571409](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48699571409) 已实际核实成功。纠偏后以最新 HEAD 的实际 CI 为准；研究状态107/182不变，未改main。接收方不得依赖 Space、Library、原账号或原设备。
+
 ## 2026-12-11 V2.1 接续复验（本节优先于全部较早状态）
 
 - 发送方已明确授权创建项目专用私有资产仓库及继续归档。当前GitHub连接实际权限设置为允许所有操作，但工具未提供创建仓库或Release二进制上传操作；`rilakkuromi/xue-ji-corpus-assets`实际查询404，所列可访问的该账号仓库中没有此仓库。现有主控仓库为public。不使用无关私有仓库、不改变主控可见性、不公开未确认传播权限的图像。容器实际 `git ls-remote` 仍因 github.com DNS解析失败而不能执行。授权与执行能力不同，需具备创建仓库及上传文件能力的环境完成发送方迁移。
