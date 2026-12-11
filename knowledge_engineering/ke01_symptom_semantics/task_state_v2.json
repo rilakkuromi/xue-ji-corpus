@@ -305,7 +305,7 @@
       "draft_release_metadata_match": 4,
       "durable_copy_unconfirmed": 3
     },
-    "global_ci": "47811062114 failed Publication metadata boundary; project control investigates separately",
+    "global_ci": "47978130049 completed/success at 1b1aafbc5e60fe767e1016bbb715c193be3913b3; supersedes 47811062114 failure",
     "owner": "project total control",
     "recipient_identity_test": "pending",
     "project_entry": "main PROJECT_HANDOFF.md not found at audit",
@@ -316,8 +316,21 @@
       "shared_xj04": "four originals restored and hashed on authorized write-token runner; draft recipient access pending; separate visual ZIP absent",
       "xj02": "owner-scoped archive confirmed; migrate lawful bytes under project control",
       "other_commit_candidates": "all four remote commit queries returned 422; none intersect known KE01 payload",
-      "publication_boundary": "three documents normalized; equivalent regex scan no findings in changed paths; full CI pending",
-      "global_ci_run": 47977893055
+      "publication_boundary": "full corpus CI completed success at fixed tested ref; 1008 tracked text files, zero restricted metadata findings",
+      "global_ci_run": 47978130049
+    },
+    "closeout": {
+      "date": "2026-12-11",
+      "path": "knowledge_engineering/ke01_symptom_semantics/V21_CLOSEOUT_20261211.json",
+      "ref": "968ed0fbdb60c3ca31a94ee0265976ca1aad11d5",
+      "full_corpus_ci": {
+        "run_id": 47978130049,
+        "job_id": 147180540382,
+        "tested_ref": "1b1aafbc5e60fe767e1016bbb715c193be3913b3",
+        "conclusion": "success",
+        "metadata_findings": 0
+      },
+      "status": "specialist engineering issue closed at tested ref; project shared storage and receiving identity/entry pending"
     }
   }
 }
