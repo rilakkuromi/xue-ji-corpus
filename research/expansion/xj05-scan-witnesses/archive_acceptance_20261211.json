@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-11",
+  "scope": "XJ-05-SCAN only; archive already obtained assets, do not acquire new literature",
+  "status": "known_acquired_assets_verified; project_level_final_acceptance_pending",
+  "private_archive": {
+    "repo": "rilakkuromi/xue-ji-corpus-assets",
+    "visibility": "private",
+    "branch": "research/xj05-scan-witnesses",
+    "commit": "567c5e872495f8d9cbde3dc4e92e33947bd88eaa",
+    "root": "XJ-05-SCAN/",
+    "manifest": "XJ-05-SCAN/archive_manifest.json",
+    "manifest_git_blob": "cc7965f1152852ae47b593c5619c823752812741",
+    "workflow_run": 48704741503,
+    "job": 149712945497,
+    "result": "success",
+    "checks": [
+      "archive ZIP byte length and SHA256",
+      "all 78 JPEG entry SHA256",
+      "two target JPEG SHA256",
+      "fresh private branch checkout and independent readback"
+    ],
+    "entries": [
+      {
+        "folder": "naj-4245717-lzp",
+        "frames": 35,
+        "archive_bytes": 19736584,
+        "archive_sha256": "63d253f1b7ebd20ab88067d862b6a0d8c603e1bbf3952ab806908f82c871475c",
+        "target_image": "NAJ-4245717-p013.jpg",
+        "target_sha256": "2d42e37081cb5a5bcf8ba08928c2d8077aff0840d9b55b112ccb014fe1de30d4",
+        "source_commit": "fb579f2645bb3390d18caaa1f916d306984749f8",
+        "rights_manifest": "naj-4245717-lzp/manifest.json",
+        "private_archive_path": "XJ-05-SCAN/naj-4245717-lzp/candidates.zip",
+        "private_target_path": "XJ-05-SCAN/naj-4245717-lzp/NAJ-4245717-p013.jpg"
+      },
+      {
+        "folder": "ndl-2569670-lzp",
+        "frames": 43,
+        "archive_bytes": 40677604,
+        "archive_sha256": "99e3dd8b7f572c5e1970e25f81239a090edd295b34abb956b9c47fd1453695da",
+        "target_image": "NDL-2569670-p034.jpg",
+        "target_sha256": "655e611c0d1dcc35f191428a383c0c32493843387f7d54d0df3600a4a7ea77e8",
+        "source_commit": "fb579f2645bb3390d18caaa1f916d306984749f8",
+        "rights_manifest": "ndl-2569670-lzp/manifest.json",
+        "private_archive_path": "XJ-05-SCAN/ndl-2569670-lzp/candidates.zip",
+        "private_target_path": "XJ-05-SCAN/ndl-2569670-lzp/NDL-2569670-p034.jpg"
+      }
+    ],
+    "total_archive_bytes": 60414188,
+    "permissions_current_connection": {
+      "pull": true,
+      "push": true
+    },
+    "public_source_copies_retained": true
+  },
+  "previously_verified_assets": {
+    "cadal_and_existing_parallel": {
+      "ref": "7bb6a16930c8861aebf59d52b29a86a95e18b4b6",
+      "fresh_validator_run": 48702508705,
+      "job": 149705360755,
+      "originals": 4,
+      "physical_pages": 628,
+      "mapping_rows": 617,
+      "priority_pngs": 44,
+      "ncl_priority_pngs": 11,
+      "result": "success"
+    },
+    "original_pdf_release": {
+      "tag": "xj05-originals-20261207-v1",
+      "run": 47973266338,
+      "count": 3,
+      "bytes": 260787298,
+      "result": "success"
+    },
+    "full_recovery": {
+      "run": 47975100052,
+      "job": 147170455179,
+      "result": "success",
+      "scope": "previous independent recovery of fixed SCAN/mainline snapshots; no former-account storage"
+    },
+    "naj_backmatter": {
+      "tag": "xj05-naj-backmatter-20261208-v1",
+      "run": 47975390498,
+      "job": 147172099746,
+      "result": "success",
+      "frames": [
+        133,
+        134,
+        135,
+        136
+      ],
+      "historical_exact_bytes": "unknown"
+    },
+    "corpus_ci": {
+      "ref": "379bb97c2116ab67db754f9d8044af6a19c0254f",
+      "run": 48704151292,
+      "result": "success",
+      "scope": "that fixed commit, not future commits"
+    }
+  },
+  "current_workspace_audit": {
+    "scope": "current Linux session /mnt/data recursive regular files; not original Mac",
+    "files": 111,
+    "exact_match_to_archived_zip_or_members": 89,
+    "preview_derivatives": 22,
+    "unique_preview_derivatives": 11,
+    "unclassified": 0,
+    "unarchived_independent_assets": 0,
+    "git_worktree_markers": 0,
+    "mac_users_dir_present": false,
+    "preview_policy": "unannotated contact sheets derived from archived originals; not unique evidence; retained as regenerable caches"
+  },
+  "future_research_not_archive_blockers": [
+    {
+      "id": "SCAN-SONG",
+      "status": "not acquired",
+      "reference": "myz001_same_edition_followup.md"
+    },
+    {
+      "id": "SCAN-QIAO",
+      "status": "not acquired",
+      "reference": "qiaoshantang_request_draft.md"
+    },
+    {
+      "id": "SCAN-NAJ",
+      "status": "precise dating remains future research; four historical positions archived"
+    },
+    {
+      "id": "SCAN-CADAL-IDENT",
+      "status": "future research"
+    }
+  ],
+  "project_level_open_checks": [
+    {
+      "id": "original_device",
+      "status": "not verified outside already inspected scope",
+      "owner": "outgoing project controller/Work with original Mac access",
+      "requirement": "actual original Mac historical Downloads/Work/Codex directories, Git worktrees, stash, uncommitted and unpushed data; archive genuinely missing assets only"
+    },
+    {
+      "id": "receiver_access",
+      "status": "not tested on receiving account",
+      "owner": "project controller",
+      "requirement": "grant receiver both repo permissions and verify access with receiver account; not dependent on original chat/device"
+    }
+  ],
+  "decisions": "No new research, no new requests to institutions, no merges, no deletion of historic public copies or history; private archival does not change permissions on old public copies. Previously verified public-domain materials remain at existing fixed Git/Release locations rather than unnecessarily duplicating them. Scope limited to XJ-05-SCAN; do not claim other specialties' assets or old Mac have been audited."
+}
