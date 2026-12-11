@@ -1,0 +1,609 @@
+{
+  "date": "2026-12-11",
+  "status": "ENGINEERING_CORE_AND_RETRIEVAL_PASS__FULL_HANDOFF_GAPS_OPEN",
+  "primary": "rilakkuromi/xue-ji-corpus",
+  "private_assets": "rilakkuromi/xue-ji-corpus-assets",
+  "main_observed": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+  "core_pin": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_ahead_of_main": 108,
+  "core_behind_main": 0,
+  "entries": [
+    {
+      "id": "CORE-160",
+      "development_branch": "research/core-160-handoff-v2",
+      "observed_sha": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "handoff": "research/handoffs/core-160/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3/research/handoffs/core-160/HANDOFF.md",
+      "validation": "python3 research/run_research_checks.py; python3 research/scan_images/check_archive.py",
+      "assets": "assets.json; core Git files; see expert and retrieval entries",
+      "archive_and_restore_evidence": "Fixed corpus and CI passed; 9/10 historical raw-source bytes verified (3 reused KE-02, 6 formal private recovery); controlled vault and remaining historic objects not confirmed",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "One DjVu original, controlled vault manifest and source-side unique-object reconciliation; old packages/bundle; baseline draft PR #2 review",
+      "accepted_fixed_snapshot": {
+        "restore_sha": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+        "run": 48784095605
+      },
+      "latest_checked_ci": {
+        "run": 47771187319,
+        "sha": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47771187319"
+      },
+      "ci_verified_sha": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3"
+    },
+    {
+      "id": "XJ-CTRL",
+      "development_branch": "research/xj-coordination-handoff-v2",
+      "observed_sha": "71e155870776772ad272135edd2b966b5e57c489",
+      "handoff": "research/expansion/xj-coordination-handoff/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/71e155870776772ad272135edd2b966b5e57c489/research/expansion/xj-coordination-handoff/HANDOFF.md",
+      "validation": "python3 work/validate_complete_corpus.py",
+      "assets": "SPECIALIST_ENTRY_REGISTER.json (older pointers superseded by this index)",
+      "archive_and_restore_evidence": "Coordination entry read",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "XJ-08/09/10 not started; no branch observed",
+      "accepted_fixed_snapshot": null
+    },
+    {
+      "id": "XJ-01",
+      "development_branch": "research/xj01-bibliography",
+      "observed_sha": "96b6851debd156dab6cb266c7281b78a0c067574",
+      "handoff": "research/expansion/xj01-bibliography/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/96b6851debd156dab6cb266c7281b78a0c067574/research/expansion/xj01-bibliography/HANDOFF.md",
+      "validation": "python3 research/expansion/xj01-bibliography/handoff/verify_transfer.py (see script arguments)",
+      "assets": "handoff/GITHUB_ASSET_RELEASE_RECEIPT.json; formal A–E public and F private releases; D/E historical split not required; use formal Release, verified canonical",
+      "archive_and_restore_evidence": "Prior exact archive restores retained; source fetch workflow 48809080635 and full CI 48809080534 success after Poppler prerequisite fix",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Recipient access and future research; no known CI blocker",
+      "accepted_fixed_snapshot": {
+        "restore_sha": "053ac8e60277ffbdcb6142d62139b74d3226cef0",
+        "run": 48708294729,
+        "scope": "six packages and process; later metadata-only edits"
+      },
+      "latest_checked_ci": {
+        "run": 48809080534,
+        "sha": "96b6851debd156dab6cb266c7281b78a0c067574",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48809080534"
+      },
+      "publication_check": {
+        "run": 48785244279,
+        "sha": "41b3860b93e56c3b09c9619fad9ccb334447abcf",
+        "conclusion": "success",
+        "unchanged_checker": true
+      },
+      "ci_verified_sha": "96b6851debd156dab6cb266c7281b78a0c067574",
+      "source_fetch_verification": {
+        "run": 48809080635,
+        "sha": "96b6851debd156dab6cb266c7281b78a0c067574",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48809080635"
+      }
+    },
+    {
+      "id": "XJ-02",
+      "development_branch": "research/xj02-pediatrics-minor",
+      "observed_sha": "c281bf68f35d33b758424c758595ffe8fbb6db27",
+      "handoff": "research/expansion/xj02-pediatrics-minor/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/c281bf68f35d33b758424c758595ffe8fbb6db27/research/expansion/xj02-pediatrics-minor/HANDOFF.md",
+      "validation": "python3 research/run_research_checks.py",
+      "assets": "XJ-02-SCAN and XJ-01 formal E package",
+      "archive_and_restore_evidence": "Entry read; exact receiver access not tested",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "44 candidate passages pending review",
+      "accepted_fixed_snapshot": null,
+      "latest_checked_ci": {
+        "run": 47073587276,
+        "sha": "c281bf68f35d33b758424c758595ffe8fbb6db27",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47073587276"
+      },
+      "ci_verified_sha": "c281bf68f35d33b758424c758595ffe8fbb6db27"
+    },
+    {
+      "id": "XJ-02-SCAN",
+      "development_branch": "research/xj02-scan-witnesses",
+      "observed_sha": "08cec29857f147bcff8aa2c1758b99314b9aeeae",
+      "handoff": "research/expansion/xj02-scan-witnesses/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/08cec29857f147bcff8aa2c1758b99314b9aeeae/research/expansion/xj02-scan-witnesses/HANDOFF.md",
+      "validation": "python3 scripts/verify_archive.py --full-zip <full> --priority-zip <priority> (in extracted technical bundle)",
+      "assets": "XJ-01 E release; verify nested full/priority bundles by specialty receipt",
+      "archive_and_restore_evidence": "Original specialty receipt plus XJ-01 E restore; no fresh receiver test",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Rights review and original archive member matching",
+      "accepted_fixed_snapshot": null,
+      "latest_checked_ci": {
+        "run": 47771495235,
+        "sha": "08cec29857f147bcff8aa2c1758b99314b9aeeae",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47771495235"
+      },
+      "ci_verified_sha": "08cec29857f147bcff8aa2c1758b99314b9aeeae"
+    },
+    {
+      "id": "XJ-03",
+      "development_branch": "research/xj03-baoying-cuoyao",
+      "observed_sha": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "handoff": "research/expansion/xj03-baoying-cuoyao/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/4a7f6072ec4acd5bae2021164eba470a141219d5/research/expansion/xj03-baoying-cuoyao/HANDOFF.md",
+      "validation": "python3 research/run_research_checks.py; see validation branch",
+      "assets": "Formal xj03-* releases and fixed specialist evidence",
+      "archive_and_restore_evidence": "16 originals recorded; release readback receipts",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Candidate boundaries, authorship and remaining comparisons",
+      "accepted_fixed_snapshot": null,
+      "latest_checked_ci": {
+        "run": 47074542846,
+        "sha": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47074542846"
+      },
+      "ci_verified_sha": "4a7f6072ec4acd5bae2021164eba470a141219d5"
+    },
+    {
+      "id": "XJ-04",
+      "development_branch": "research/xj04-furen-liangfang",
+      "observed_sha": "2a43d4c0e6d3f0a9763737eca510461a3acd8ea2",
+      "handoff": "research/expansion/xj04-furen-liangfang/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2a43d4c0e6d3f0a9763737eca510461a3acd8ea2/research/expansion/xj04-furen-liangfang/HANDOFF.md",
+      "validation": "python3 handoff/migrate_private_support_and_verify.py --help (from specialty directory); read-only restore mode per HANDOFF",
+      "assets": "FULL_GITHUB_ONLY_RESTORE_20261211.json; formal releases, including private xj04-exact-support and xj04-exact-evidence",
+      "archive_and_restore_evidence": "5/5 237028989 bytes; private run 48780160058 PASS; full CI 48782047978 success; no draft dependency",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Original-device residual audit deferred; recipient access; research 107/182",
+      "accepted_fixed_snapshot": {
+        "restore_sha": "2a43d4c0e6d3f0a9763737eca510461a3acd8ea2",
+        "private_run": 48780160058
+      },
+      "latest_checked_ci": {
+        "run": 48782047978,
+        "sha": "2a43d4c0e6d3f0a9763737eca510461a3acd8ea2",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48782047978"
+      },
+      "ci_verified_sha": "2a43d4c0e6d3f0a9763737eca510461a3acd8ea2",
+      "publication_check": {
+        "run": 48785244279,
+        "sha": "2a43d4c0e6d3f0a9763737eca510461a3acd8ea2",
+        "conclusion": "success",
+        "unchanged_checker": true
+      }
+    },
+    {
+      "id": "XJ-05",
+      "development_branch": "research/xj05-mingyi-zazhu",
+      "observed_sha": "f9ac61301a1fcc388b41a05571cf7c3d32a4dee6",
+      "handoff": "research/expansion/xj05-mingyi-zazhu/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/f9ac61301a1fcc388b41a05571cf7c3d32a4dee6/research/expansion/xj05-mingyi-zazhu/HANDOFF.md",
+      "validation": "python3 research/expansion/xj05-mingyi-zazhu/validate_xj05.py (see HANDOFF)",
+      "assets": "V21_ACCEPTANCE.json; xj05-originals and xj05-naj-backmatter releases",
+      "archive_and_restore_evidence": "Independent restore 47975100052 and 47975390498; latest SCAN index below",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Old NAJ bytes no historical hash; research pending",
+      "accepted_fixed_snapshot": {
+        "run": 47975100052,
+        "additional_run": 47975390498
+      },
+      "latest_checked_ci": {
+        "run": 48700444977,
+        "sha": "f9ac61301a1fcc388b41a05571cf7c3d32a4dee6",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48700444977"
+      },
+      "ci_verified_sha": "f9ac61301a1fcc388b41a05571cf7c3d32a4dee6"
+    },
+    {
+      "id": "XJ-05-SCAN",
+      "development_branch": "research/xj05-scan-witnesses",
+      "observed_sha": "7ba65fb63ad40ba3daa079ae5a1bff8bc924b5c5",
+      "handoff": "research/expansion/xj05-scan-witnesses/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7ba65fb63ad40ba3daa079ae5a1bff8bc924b5c5/research/expansion/xj05-scan-witnesses/HANDOFF.md",
+      "validation": "python3 research/expansion/xj05-scan-witnesses/validate_scan_witnesses.py",
+      "assets": "Private 8675f01696a10b75e5581acf460ae03554efb7f9:XJ-05-SCAN/archive_acceptance_20261211_release.json; 27 release ZIPs + 1 fixed Git ZIP",
+      "archive_and_restore_evidence": "28/28 185049470 bytes independently downloaded, receipt 8675f016; 27 formal Release + 1 fixed Git ZIP; latest CI success",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Recipient permission; unacquired witnesses future research",
+      "accepted_fixed_snapshot": {
+        "private_receipt_sha": "8675f01696a10b75e5581acf460ae03554efb7f9",
+        "scope": "28 independently downloaded ZIPs; 27 formal release, one Git blob"
+      },
+      "latest_checked_ci": {
+        "run": 48726779437,
+        "sha": "7ba65fb63ad40ba3daa079ae5a1bff8bc924b5c5",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48726779437"
+      },
+      "ci_verified_sha": "7ba65fb63ad40ba3daa079ae5a1bff8bc924b5c5"
+    },
+    {
+      "id": "XJ-06",
+      "development_branch": "research/xj06-ophthalmology-diagnostics",
+      "observed_sha": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+      "handoff": "research/expansion/xj06-ophthalmology-diagnostics/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/c9ecd665b62e59da6c8b1f7111671ec8eb3bb290/research/expansion/xj06-ophthalmology-diagnostics/HANDOFF.md",
+      "validation": "python3 research/expansion/xj06-ophthalmology-diagnostics/validate.py (see specialist instructions)",
+      "assets": "xj06-witnesses-v1 and xj06-rendered-witnesses-v1; V21_ACCEPTANCE.json",
+      "archive_and_restore_evidence": "Independent restore 47975108064; bounded Mac audit receipt",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Uninspected scope; remaining research",
+      "accepted_fixed_snapshot": {
+        "run": 47975108064
+      },
+      "latest_checked_ci": {
+        "run": 48704344318,
+        "sha": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48704344318"
+      },
+      "ci_verified_sha": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290"
+    },
+    {
+      "id": "XJ-07",
+      "development_branch": "research/xj07-surgery-expansion",
+      "observed_sha": "26b2cde3fc455ea38361068d98b44c9aa1fba802",
+      "handoff": "research/expansion/xj07-surgery-expansion/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/26b2cde3fc455ea38361068d98b44c9aa1fba802/research/expansion/xj07-surgery-expansion/HANDOFF.md",
+      "validation": "python3 validate.py <KR3e0070_074.txt>; python3 validate_readings_b02a.py <KR3e0070_074.txt> (from specialty dir)",
+      "assets": "XJ-07-AUX; HANDOFF_ACCEPTANCE.json; official formal xj07 releases",
+      "archive_and_restore_evidence": "Seven NAJ assets independent run 48701860255; 11 assets recoverable including one reproducible ZIP",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Remaining candidate verification and old-device blind spots",
+      "accepted_fixed_snapshot": {
+        "run": 48701860255,
+        "scope": "seven NAJ assets; eleven recoverable including reproducible ZIP"
+      },
+      "latest_checked_ci": {
+        "run": 48702259225,
+        "sha": "26b2cde3fc455ea38361068d98b44c9aa1fba802",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48702259225"
+      },
+      "ci_verified_sha": "26b2cde3fc455ea38361068d98b44c9aa1fba802"
+    },
+    {
+      "id": "XJ-07-AUX",
+      "development_branch": "research/xj07-aux-source-infrastructure",
+      "observed_sha": "243d85303b29e379a07dbca5b87e67a465e4a310",
+      "handoff": "research/expansion/xj07-aux-source-infrastructure/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/243d85303b29e379a07dbca5b87e67a465e4a310/research/expansion/xj07-aux-source-infrastructure/HANDOFF.md",
+      "validation": "python3 research/expansion/xj07-aux-source-infrastructure/check_handoff.py --raw-dir <raw>",
+      "assets": "ASSET_REGISTER.json; two official xj07 releases; restore_loc001_zip.py",
+      "archive_and_restore_evidence": "Three public PDF readback and seven NAJ restore receipts",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Remaining source alignment; recipient access",
+      "accepted_fixed_snapshot": null,
+      "latest_checked_ci": {
+        "run": 48702181715,
+        "sha": "243d85303b29e379a07dbca5b87e67a465e4a310",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48702181715"
+      },
+      "ci_verified_sha": "243d85303b29e379a07dbca5b87e67a465e4a310"
+    },
+    {
+      "id": "KE-CTRL",
+      "development_branch": "research/ke-control-handoff-v2",
+      "observed_sha": "6d5019d0ecac65931891ac760107646873e953a0",
+      "handoff": "knowledge_engineering/ke_control/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/6d5019d0ecac65931891ac760107646873e953a0/knowledge_engineering/ke_control/HANDOFF.md",
+      "validation": "python3 work/validate_complete_corpus.py",
+      "assets": "registry.json; older pointers superseded by this index",
+      "archive_and_restore_evidence": "Coordination entry read",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Shared originals, source-side and recipient gates",
+      "accepted_fixed_snapshot": null
+    },
+    {
+      "id": "KE-01",
+      "development_branch": "research/ke01-handoff-v2",
+      "observed_sha": "2ac523534f67c0af0bdc34529017fa8c2f10191e",
+      "handoff": "knowledge_engineering/ke01_symptom_semantics/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2ac523534f67c0af0bdc34529017fa8c2f10191e/knowledge_engineering/ke01_symptom_semantics/HANDOFF.md",
+      "validation": "python3 knowledge_engineering/ke01_symptom_semantics/validate.py --check-upstream; separate acceptance workflow",
+      "assets": "repository_only_acceptance_v2.json; 146 listed assets; XJ-01 E for CADAL06040559; CADAL06040559 exact E nested full ZIP canonical, priority ZIP alias; see PROJECT_ASSETS.json",
+      "archive_and_restore_evidence": "146/146 accepted at 5a6f6783; latest development CI 48699482860 success; older acceptance-branch publication failure is not the latest development CI.",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Two shared PDFs not found by SHA-256 in audited GitHub payloads (project-level, not 146-entry acceptance gap); remaining research 140 cases/385 mentions/183 normalization expressions.",
+      "accepted_fixed_snapshot": {
+        "restore_sha": "5a6f67839aedb6038ec2665be3d9a75359198dd2",
+        "run": 47811062300,
+        "scope": "146 entries; development CI separate"
+      },
+      "latest_checked_ci": {
+        "run": 48699482860,
+        "sha": "2ac523534f67c0af0bdc34529017fa8c2f10191e",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48699482860"
+      },
+      "ci_verified_sha": "2ac523534f67c0af0bdc34529017fa8c2f10191e"
+    },
+    {
+      "id": "KE-02",
+      "development_branch": "research/ke02-formula-knowledge",
+      "observed_sha": "44028a88a155e072485df7bfe69a109d97e1e621",
+      "handoff": "knowledge_engineering/ke02_formula_knowledge/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/44028a88a155e072485df7bfe69a109d97e1e621/knowledge_engineering/ke02_formula_knowledge/HANDOFF.md",
+      "validation": "python3 knowledge_engineering/ke02_formula_knowledge/validate.py; see dedicated acceptance workflow",
+      "assets": "assets.json; handoff_byte_manifest.json at independent acceptance ref; W1 fixed archive 60d1fa6f",
+      "archive_and_restore_evidence": "Latest development CI 48704506230 success; acceptance manifest separately pinned",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Remaining 726 contexts; shared original PDF reuse, not reacquire already archived material",
+      "accepted_fixed_snapshot": {
+        "restore_sha": "832350cae3e78c8513398e2aff56c52d6fb8d67a",
+        "run": 47771741802,
+        "scope": "byte manifest receipt; acceptance workflow head 45b8f5bba4df8bd2d943a1dc1b385a3944d35bee"
+      },
+      "latest_checked_ci": {
+        "run": 48704506230,
+        "sha": "44028a88a155e072485df7bfe69a109d97e1e621",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48704506230"
+      },
+      "ci_verified_sha": "44028a88a155e072485df7bfe69a109d97e1e621"
+    },
+    {
+      "id": "KE-03",
+      "development_branch": "research/ke03-materia-medica",
+      "observed_sha": "a3ec62a1e1b896c2c4b6347fcdd4578b3eb3bbb8",
+      "handoff": "knowledge_engineering/ke03_materia_medica/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/a3ec62a1e1b896c2c4b6347fcdd4578b3eb3bbb8/knowledge_engineering/ke03_materia_medica/HANDOFF.md",
+      "validation": "python3 knowledge_engineering/ke03_materia_medica/validate_schema.py; see fixed v044 acceptance workflow",
+      "assets": "ASSET_REGISTER_V2.json; TRANSFER_STATUS_V2.json; ke03-* releases",
+      "archive_and_restore_evidence": "4 PDFs preserved; v044 independent run 47315721591 PASS; new full CI 48783236674 success; scoped original-device audit",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Remaining research B07; no known KE03-specific source gap; shared materials separate",
+      "accepted_fixed_snapshot": {
+        "restore_sha": "a4542a011f23fab8f4b0d544f9b262c77c9ed107",
+        "data_sha": "201f5bad177edc3306c458763b1a0a59521dd18e",
+        "run": 47315721591
+      },
+      "latest_checked_ci": {
+        "run": 48783236674,
+        "sha": "a3ec62a1e1b896c2c4b6347fcdd4578b3eb3bbb8",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48783236674"
+      },
+      "publication_check": {
+        "run": 48785244279,
+        "sha": "a3ec62a1e1b896c2c4b6347fcdd4578b3eb3bbb8",
+        "conclusion": "success",
+        "unchanged_checker": true
+      },
+      "ci_verified_sha": "a3ec62a1e1b896c2c4b6347fcdd4578b3eb3bbb8"
+    },
+    {
+      "id": "RETRIEVAL",
+      "development_branch": "research/case-retrieval-v1",
+      "observed_sha": "3116f6185bba741c0a7ff7f7a5d7041731370d23",
+      "handoff": "research/retrieval_smoke_v1/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/3116f6185bba741c0a7ff7f7a5d7041731370d23/research/retrieval_smoke_v1/HANDOFF.md",
+      "validation": "python3 run.py; python3 run.py --historical-research; python3 run.py --repo <clone> --historical-research (extracted ZIP)",
+      "assets": "research/retrieval_smoke_v1/xueji_retrieval_v1.zip; assets.json",
+      "archive_and_restore_evidence": "Original ZIP and four members SHA-256 checked; real repository historical smoke PASS, run 48784095605",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Whole-branch merge conflicts; path-scoped migration verified, retain fixed historical entry until approved",
+      "accepted_fixed_snapshot": {
+        "restore_sha": "3116f6185bba741c0a7ff7f7a5d7041731370d23",
+        "run": 48784095605,
+        "scope": "clean checkout original ZIP and real repository historical smoke"
+      },
+      "latest_checked_ci": {
+        "run": 47773553548,
+        "sha": "3116f6185bba741c0a7ff7f7a5d7041731370d23",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47773553548"
+      },
+      "ci_verified_sha": "3116f6185bba741c0a7ff7f7a5d7041731370d23",
+      "scoped_integration": {
+        "run": 48815666554,
+        "job": 150090556792,
+        "files": 6,
+        "shared_paths_changed": 0,
+        "conclusion": "success",
+        "merged": false
+      }
+    },
+    {
+      "id": "EXPERT",
+      "development_branch": "research/expert-review-handoff",
+      "observed_sha": "a52b94bbc1aa9678e1a96e735a6efb3423faa017",
+      "handoff": "research/expert-review/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/a52b94bbc1aa9678e1a96e735a6efb3423faa017/research/expert-review/HANDOFF.md",
+      "validation": "python3 reproduce.py; python3 reproduce.py --browser (specialist working directory; fixed sources in HANDOFF)",
+      "assets": "Fixed Git assets; audit exact offline package/return coverage separately",
+      "archive_and_restore_evidence": "Both formal HTMLs exact GitHub rebuild; 10/11 historical assets verified, including five newly archived exact auxiliary files; remaining assembly ZIP raw bytes not available",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "One historical assembly ZIP; true reviewer return not verified; four undelivered cases are future research",
+      "accepted_fixed_snapshot": {
+        "restore_sha": "a52b94bbc1aa9678e1a96e735a6efb3423faa017",
+        "run": 48808702756,
+        "job": 150065984862
+      },
+      "latest_checked_ci": {
+        "run": 47733400481,
+        "sha": "a52b94bbc1aa9678e1a96e735a6efb3423faa017",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47733400481"
+      },
+      "ci_verified_sha": "a52b94bbc1aa9678e1a96e735a6efb3423faa017"
+    },
+    {
+      "id": "VERNACULAR",
+      "development_branch": "research/vernacular-pilot-24",
+      "observed_sha": "fbc559edb7e7879c520d9f160af63823fe0655d9",
+      "handoff": "research/vernacular_reading/HANDOFF.md",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/fbc559edb7e7879c520d9f160af63823fe0655d9/research/vernacular_reading/HANDOFF.md",
+      "validation": "See specialist HANDOFF and CORE tests",
+      "assets": "Fixed Git data and original archive index",
+      "archive_and_restore_evidence": "19 fixed text assets, 160 unique roster cases and unchanged publication checker PASS 48808702756; full CI 48808240900 success",
+      "recipient_permission": "NOT_TESTED",
+      "remaining": "Original evidence rights; expert feedback and shared baseline review",
+      "accepted_fixed_snapshot": null,
+      "latest_checked_ci": {
+        "run": 48808240900,
+        "sha": "fbc559edb7e7879c520d9f160af63823fe0655d9",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48808240900"
+      },
+      "ci_verified_sha": "fbc559edb7e7879c520d9f160af63823fe0655d9"
+    }
+  ],
+  "validation_and_historical_branches": [
+    {
+      "branch": "research/xj03-baoying-cuoyao-validation",
+      "sha": "e7ac18fc8f6163cfaa36728ce851ba6b92b989dd",
+      "path": "research/expansion/xj03-baoying-cuoyao/HANDOFF.md"
+    },
+    {
+      "branch": "research/xj04-furen-liangfang-validation",
+      "sha": "1408230f411c6403b517a7b86a38ca1b4f32c1ba",
+      "path": "research/expansion/xj04-furen-liangfang/HANDOFF.md"
+    },
+    {
+      "branch": "research/xj05-mingyi-zazhu-validation",
+      "sha": "4194353df87cdc67d60c02d3c69278afb9e250e2",
+      "path": "research/expansion/xj05-mingyi-zazhu/HANDOFF.md"
+    },
+    {
+      "branch": "research/ke01-handoff-acceptance-v2",
+      "sha": "5a6f67839aedb6038ec2665be3d9a75359198dd2",
+      "path": "knowledge_engineering/ke01_symptom_semantics/HANDOFF.md"
+    },
+    {
+      "branch": "research/ke02-v2-handoff-acceptance",
+      "sha": "832350cae3e78c8513398e2aff56c52d6fb8d67a",
+      "path": "knowledge_engineering/ke02_formula_knowledge/HANDOFF.md"
+    },
+    {
+      "branch": "research/ke03-acceptance-v044",
+      "sha": "a4542a011f23fab8f4b0d544f9b262c77c9ed107",
+      "path": ".github/workflows/validate.yml"
+    },
+    {
+      "branch": "research/scan-image-archive",
+      "sha": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+      "path": "research/scan_images/README.md"
+    },
+    {
+      "branch": "reading/zh-hans-reviewed-90",
+      "sha": "f770aa7409e05c3ab43c6ca2b79b4e50afffa35e",
+      "path": "research/simplified_reading/progress.csv"
+    },
+    {
+      "branch": "research/evidence-audit-v2",
+      "sha": "5da54f017a1816cba33d4457c188bb083647da49",
+      "path": "research/CONTINUATION_HANDOFF_2026-10-26.md"
+    }
+  ],
+  "all_observed_main_repository_branches": {
+    "handoff/github-independent-acceptance-20261211": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+    "main": "3266f7ba3bbf01806b44e01f7cfe415b03f8da2a",
+    "reading/zh-hans-reviewed-90": "f770aa7409e05c3ab43c6ca2b79b4e50afffa35e",
+    "research/case-retrieval-v1": "3116f6185bba741c0a7ff7f7a5d7041731370d23",
+    "research/core-160-handoff-v2": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+    "research/evidence-audit-v2": "5da54f017a1816cba33d4457c188bb083647da49",
+    "research/expert-review-handoff": "a52b94bbc1aa9678e1a96e735a6efb3423faa017",
+    "research/ke01-handoff-acceptance-v2": "5a6f67839aedb6038ec2665be3d9a75359198dd2",
+    "research/ke01-handoff-v2": "2ac523534f67c0af0bdc34529017fa8c2f10191e",
+    "research/ke01-symptom-semantics": "cf0c1ed6228e3a01df8538cecdb51fd4e01a2790",
+    "research/ke01-validation-v03": "3c0f16aa5af9656b64bb0223aa332aaf4e384940",
+    "research/ke02-b04b-acceptance": "0a0098b0331027e1ccbca3375be23132a31fdd36",
+    "research/ke02-b04c-acceptance": "c372ce3cc9c240daf0ccaaceb9bed3f620333460",
+    "research/ke02-b04d-acceptance": "354044139d830f5acefdb27eeaf382ba961c582a",
+    "research/ke02-b04e-acceptance": "d5088d147b9083bf3a8899b6937c47f544de324f",
+    "research/ke02-b04f-acceptance": "993665b5401439fe090a4d1a7309fba34f99325c",
+    "research/ke02-b04w-acquisition": "60d1fa6f9f63d8b4b40700ace416d2a5fbe4d23f",
+    "research/ke02-b05a-acceptance": "758e1f460b262c7f1b5ab1e42845e38acc4e9c02",
+    "research/ke02-b05b-acceptance": "2c5133e034755f141bdd8dc6a204fb3230b8f687",
+    "research/ke02-b05c-acceptance": "133636d88c861706b286dd51019fd406b5484694",
+    "research/ke02-formula-knowledge": "44028a88a155e072485df7bfe69a109d97e1e621",
+    "research/ke02-python-acceptance": "e9cfd32d08b596b0c2f67b8f4d8ceacc7d80e364",
+    "research/ke02-v2-asset-preservation": "0509d32c713cc95d70d0e32208c0646c207a092c",
+    "research/ke02-v2-handoff-acceptance": "832350cae3e78c8513398e2aff56c52d6fb8d67a",
+    "research/ke03-acceptance-current-v042": "1ce7c4f7ff40f740cd5996936c41540bad75b10c",
+    "research/ke03-acceptance-v03-b01": "1f2eaec437267f16326ecbbc1ad5a15776235b27",
+    "research/ke03-acceptance-v04": "81874444769d73ef28286cfc8ba6edbcbafae880",
+    "research/ke03-acceptance-v021": "f05d8c07d3e102d0d9fab590d5f0241172c77426",
+    "research/ke03-acceptance-v031-hk": "ea6c9fb513ac8036f18c9841cebcf298480f26b6",
+    "research/ke03-acceptance-v042": "5152225dbbaaef61c048eb8affcbaf33499f8dba",
+    "research/ke03-acceptance-v043": "a870b6423596d8d4d9fecc8781530db2a3fd1f27",
+    "research/ke03-acceptance-v044": "a4542a011f23fab8f4b0d544f9b262c77c9ed107",
+    "research/ke03-cadal-preservation-v22": "e312c9eddbaad5c4714ef1efb31cfb5a89df038c",
+    "research/ke03-chp-b05": "97068fb6f4ef785b406436984f12be28eafa9d23",
+    "research/ke03-chp-definition-context-b06": "f8ef11fa0033dc4d13563e78ab0e0adae5386de1",
+    "research/ke03-chp-scientific-b05": "e84eafc84406612d66d0a1b812c9f9ba1bc39c32",
+    "research/ke03-chp-ui-recovery-b03": "5534af93478ad506ac3d73ebcb63cab3804c7711",
+    "research/ke03-kyushu-archive-b05": "34a9b50aa3310a6969bc67d42918a93077ac6859",
+    "research/ke03-kyushu-durable-archive": "9144fae224056f2631b6c86c482bd7b72c008fc9",
+    "research/ke03-materia-medica": "a3ec62a1e1b896c2c4b6347fcdd4578b3eb3bbb8",
+    "research/ke03-public-witness-fetch": "a610b6c5e1d1a84cc46540ee9cc72673207551f3",
+    "research/ke03-source-assets-kyushu": "492f41a0344625a6da6a2d0356f890478ab0704f",
+    "research/ke03-source-evidence-b04": "baf42120bad40f6b20ef632fa19c985e77c14351",
+    "research/ke03-transfer-assets-v2": "bcca081f7f73e7c8c6e23a47abe955672250220a",
+    "research/ke03-witness-recovery-b02": "2709709f140ae58f23caac68bbfdf9a6a81de0d1",
+    "research/ke-control-handoff-v2": "6d5019d0ecac65931891ac760107646873e953a0",
+    "research/lyjy-ztly-fixed-samples": "006361bf7fb4a447a3cf04d7844fb9aa14492a01",
+    "research/lzwkfh-fixed-ten": "55e7c3d77e6ee7d9614d1ce7c95356d8e24db2ec",
+    "research/scan-image-archive": "7fa20ae6ba4607045548ca291dbe21d65fe6104f",
+    "research/simplified-reading": "c3f6a72768a58edc087680ec8859d6631b0fa00e",
+    "research/vernacular-pilot-24": "17eac35c462f816a1b9a5f0c51cdb26477428a16",
+    "research/wksy-v3-final-five": "f6f9af4b3eff102162a236adefc6a248edbb1fa0",
+    "research/xj01-bibliography": "41b3860b93e56c3b09c9619fad9ccb334447abcf",
+    "research/xj01-github-asset-archive": "ea3c91975b999d11776006cc73bc057a7dfbae4a",
+    "research/xj01-github-binary-bridge": "08a36c532a92dd2b3f2293d15447a40801d278b1",
+    "research/xj02-pediatrics-minor": "c281bf68f35d33b758424c758595ffe8fbb6db27",
+    "research/xj02-scan-witnesses": "08cec29857f147bcff8aa2c1758b99314b9aeeae",
+    "research/xj03-baoying-cuoyao": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+    "research/xj03-baoying-cuoyao-validation": "e7ac18fc8f6163cfaa36728ce851ba6b92b989dd",
+    "research/xj04-furen-liangfang": "2a43d4c0e6d3f0a9763737eca510461a3acd8ea2",
+    "research/xj04-furen-liangfang-validation": "1408230f411c6403b517a7b86a38ca1b4f32c1ba",
+    "research/xj04-transfer-release-20261208": "f257e927156ce9c4ff523c7cab8d4b3f24a51f65",
+    "research/xj05-final-asset-archive-20261207": "2d40e0d3c9b51495e919f57ef114fe085ce456ef",
+    "research/xj05-mingyi-zazhu": "f9ac61301a1fcc388b41a05571cf7c3d32a4dee6",
+    "research/xj05-mingyi-zazhu-validation": "4194353df87cdc67d60c02d3c69278afb9e250e2",
+    "research/xj05-scan-witnesses": "7ba65fb63ad40ba3daa079ae5a1bff8bc924b5c5",
+    "research/xj06-github-asset-archive": "72b62d3506a961c7b129206bcc52f74331c970f7",
+    "research/xj06-github-render-archive": "3975886f1435b527ec4f45c266595e4547a892ba",
+    "research/xj06-handoff-reproduction-v1": "be952317e63b3ee9f1604e22fec68ea45aeef6e3",
+    "research/xj06-ophthalmology-diagnostics": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+    "research/xj06-v21-independent-restore": "631ce1963a84a4cb51b6487bdfaf70e4c2547069",
+    "research/xj07-aux-source-infrastructure": "243d85303b29e379a07dbca5b87e67a465e4a310",
+    "research/xj07-naj-exact-archive": "5fdf3425fb7b0d92a28540f5ac90b87fe1cc21a6",
+    "research/xj07-naj-release-verification": "69cfc4c36c84c54f47b516db9264fb410225c95e",
+    "research/xj07-public-originals-archive": "7a1e3044ab31525f19c3c3a50a6782d2956658eb",
+    "research/xj07-surgery-expansion": "26b2cde3fc455ea38361068d98b44c9aa1fba802",
+    "research/xj-coordination-handoff-v2": "71e155870776772ad272135edd2b966b5e57c489"
+  },
+  "unstarted": [
+    "XJ-08",
+    "XJ-09",
+    "XJ-10"
+  ],
+  "notes": "Observed head is not automatically an accepted commit. Historical receipts and current CI must be distinguished. No receiver identity tested.\nAccepted fixed snapshots describe specific evidence scope, not actual recipient permission. Null means no new independent restoration pin asserted; CI verified SHA is distinct.",
+  "baseline_review": {
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/78238566c13d5d5c78e084f200706a6ee5a01b93/PROJECT_BASELINE_REVIEW.json",
+    "run": 48814666589,
+    "candidate_pr": 2,
+    "main_promoted": false,
+    "scope": "Independent pairwise merge-tree checks; RETRIEVAL has 21 shared path conflicts, no whole branch merges",
+    "scoped_retrieval_run": 48815666554
+  }
+}

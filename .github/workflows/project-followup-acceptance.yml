@@ -1,0 +1,70 @@
+name: Project follow-up handoff acceptance
+on:
+  push:
+    branches: ['handoff/github-independent-acceptance-20261211']
+    paths: ['.github/workflows/project-followup-acceptance.yml']
+permissions:
+  contents: read
+jobs:
+  vernacular:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fbc559edb7e7879c520d9f160af63823fe0655d9
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify fixed 160-case translation and unchanged metadata checker
+        run: |
+          git fetch --no-tags --depth=1 origin 0b6208d000c0ef2823456a970f60b14782183dfa
+          python3 research/vernacular_reading/verify_handoff.py
+          python3 research/check_publication.py
+  expert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a52b94bbc1aa9678e1a96e735a6efb3423faa017
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Rebuild the two exact reviewer HTML files
+        run: |
+          python3 -m pip install Pillow
+          cd research/expert-review
+          python3 reproduce.py
+          sha256sum lizhai_expert_review_10.html lizhai_expert_review_batch2_10.html
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify ancestry and merge-tree compatibility without merging any branch
+        run: |
+          python3 - <<'PY'
+          import json, subprocess
+          core='ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3'
+          main='3266f7ba3bbf01806b44e01f7cfe415b03f8da2a'
+          entries=json.loads('[{"id":"CORE-160","sha":"ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3"},{"id":"XJ-CTRL","sha":"71e155870776772ad272135edd2b966b5e57c489"},{"id":"XJ-01","sha":"41b3860b93e56c3b09c9619fad9ccb334447abcf"},{"id":"XJ-02","sha":"c281bf68f35d33b758424c758595ffe8fbb6db27"},{"id":"XJ-02-SCAN","sha":"08cec29857f147bcff8aa2c1758b99314b9aeeae"},{"id":"XJ-03","sha":"4a7f6072ec4acd5bae2021164eba470a141219d5"},{"id":"XJ-04","sha":"2a43d4c0e6d3f0a9763737eca510461a3acd8ea2"},{"id":"XJ-05","sha":"f9ac61301a1fcc388b41a05571cf7c3d32a4dee6"},{"id":"XJ-05-SCAN","sha":"7ba65fb63ad40ba3daa079ae5a1bff8bc924b5c5"},{"id":"XJ-06","sha":"c9ecd665b62e59da6c8b1f7111671ec8eb3bb290"},{"id":"XJ-07","sha":"26b2cde3fc455ea38361068d98b44c9aa1fba802"},{"id":"XJ-07-AUX","sha":"243d85303b29e379a07dbca5b87e67a465e4a310"},{"id":"KE-CTRL","sha":"6d5019d0ecac65931891ac760107646873e953a0"},{"id":"KE-01","sha":"2ac523534f67c0af0bdc34529017fa8c2f10191e"},{"id":"KE-02","sha":"44028a88a155e072485df7bfe69a109d97e1e621"},{"id":"KE-03","sha":"a3ec62a1e1b896c2c4b6347fcdd4578b3eb3bbb8"},{"id":"RETRIEVAL","sha":"3116f6185bba741c0a7ff7f7a5d7041731370d23"},{"id":"EXPERT","sha":"a52b94bbc1aa9678e1a96e735a6efb3423faa017"},{"id":"VERNACULAR","sha":"fbc559edb7e7879c520d9f160af63823fe0655d9"}]')
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          assert git('rev-parse','HEAD')==core
+          subprocess.run(['git','merge-base','--is-ancestor',main,core],check=True)
+          print('BASELINE_MAIN_TO_CORE',git('rev-list','--left-right','--count',main+'...'+core))
+          for row in entries:
+              sha=row['sha']
+              subprocess.run(['git','cat-file','-e',sha+'^{commit}'],check=True)
+              counts=git('rev-list','--left-right','--count',core+'...'+sha)
+              mb=git('merge-base',core,sha)
+              print('ANCESTRY',row['id'],sha,mb,counts,flush=True)
+          print('PASS baseline and every fixed specialty commit accessible; no actual merges performed')
+          PY
