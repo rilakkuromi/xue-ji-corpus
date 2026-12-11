@@ -1951,23 +1951,25 @@
       "sha256": "1431844869450c6db29188c144406b8458629671f5b0ab943a22c1a129988ce8",
       "title": "薛立斋医学全书",
       "top_level_release_matches": [],
-      "status": "GAP_NOT_FOUND_IN_AUDITED_GITHUB_PAYLOADS",
+      "status": "EXACT_ORIGINAL_RECOVERED_REMOTE_ARCHIVE_PENDING",
       "bytes": 40994245,
       "original_device_evidence": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2ac523534f67c0af0bdc34529017fa8c2f10191e/knowledge_engineering/ke01_symptom_semantics/legacy_shared_discoveries_20261208.json",
       "rights": "No established transfer permission; do not publish or claim archived",
       "canonical": null,
-      "required_action": "Original-device exact SHA-256 verification and transfer permission review; private archive only when lawful; otherwise explicit unresolved gap."
+      "required_action": "Owner-supplied original bytes verified against historical SHA-256; upload unchanged to authorized private assets repo, independently download and hash, then register canonical release. Confirm lawful transfer before receiver access.",
+      "recovery_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/55bfd80f719790bf31f2f48838022191962ad322/audit/PROJECT_SHARED_PDF_RECOVERED_20261211.json"
     },
     {
       "sha256": "23703d99e0279f6133badda00804934fadba20bc5e91852b6cd3b2216158a05e",
       "title": "薛立齊醫案全集·婦人良方 卷1–3",
       "top_level_release_matches": [],
-      "status": "GAP_NOT_FOUND_IN_AUDITED_GITHUB_PAYLOADS",
+      "status": "EXACT_ORIGINAL_RECOVERED_REMOTE_ARCHIVE_PENDING",
       "bytes": 43538042,
       "original_device_evidence": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2ac523534f67c0af0bdc34529017fa8c2f10191e/knowledge_engineering/ke01_symptom_semantics/legacy_shared_discoveries_20261208.json",
       "rights": "No established transfer permission; do not publish or claim archived",
       "canonical": null,
-      "required_action": "Original-device exact SHA-256 verification and transfer permission review; private archive only when lawful; otherwise explicit unresolved gap."
+      "required_action": "Owner-supplied original bytes verified against historical SHA-256; upload unchanged to authorized private assets repo, independently download and hash, then register canonical release. Confirm lawful transfer before receiver access.",
+      "recovery_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/55bfd80f719790bf31f2f48838022191962ad322/audit/PROJECT_SHARED_PDF_RECOVERED_20261211.json"
     }
   ],
   "known_verified": {
