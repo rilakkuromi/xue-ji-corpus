@@ -2158,22 +2158,237 @@
     {
       "name": "盲測輸入包_2026-11-18.zip",
       "sha256": "c52b427e26c0f1c1f1fe3dd67f4cbc6754f3e76663bf5e6046d7d25292d430a9",
-      "bytes": 28921090
+      "bytes": 28921090,
+      "status": "NO_MATCH_IN_AUDITED_SCOPE",
+      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/0ea0dccec29994395f1f12444f30e3a8091dc3c5/audit/PROJECT_HISTORICAL_ASSET_FOLLOWUP_20261211.json"
     },
     {
       "name": "薛己医案研究_Ready审阅快照.zip",
       "sha256": "777c0630bab57e661a61cc16cf062591e804855a1df94c4cb448e424064d8594",
-      "bytes": 3110886
+      "bytes": 3110886,
+      "status": "NO_MATCH_IN_AUDITED_SCOPE",
+      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/0ea0dccec29994395f1f12444f30e3a8091dc3c5/audit/PROJECT_HISTORICAL_ASSET_FOLLOWUP_20261211.json"
     },
     {
       "name": "薛己医案研究_完整源码与数据快照.zip",
       "sha256": "20d601c259f68ec8afcf30d220c80c8f31625390b61c1c169ae0be9156fac199",
-      "bytes": 3108174
+      "bytes": 3108174,
+      "status": "NO_MATCH_IN_AUDITED_SCOPE",
+      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/0ea0dccec29994395f1f12444f30e3a8091dc3c5/audit/PROJECT_HISTORICAL_ASSET_FOLLOWUP_20261211.json"
     },
     {
       "name": "kcly-historical-local.bundle",
       "sha256": "1c054aa39cb82235ef7ac9f161eede1591fac0de6c3bcbbc6f929e8b7f9b0f3f",
-      "bytes": 68015
+      "bytes": 68015,
+      "status": "NO_MATCH_IN_AUDITED_SCOPE",
+      "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/0ea0dccec29994395f1f12444f30e3a8091dc3c5/audit/PROJECT_HISTORICAL_ASSET_FOLLOWUP_20261211.json"
     }
-  ]
+  ],
+  "historical_asset_followup": {
+    "first_audit_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/fe421d43df68cd6a245aa399af626792257af111/audit/PROJECT_HISTORICAL_ASSET_SEARCH_20261211.json",
+    "followup_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/0ea0dccec29994395f1f12444f30e3a8091dc3c5/audit/PROJECT_HISTORICAL_ASSET_FOLLOWUP_20261211.json",
+    "first_run": 48808385783,
+    "chunk_run": 48814446187,
+    "source_restore_run": 48814593886,
+    "scope": "28 SHA-256 targets; formal release payloads, selected branch/tag-tip Git blobs and nested archive members; resolved four split archive exceptions; not all historical commits or source device",
+    "raw_sources": [
+      {
+        "name": "bycy-ncl-0013.pdf",
+        "bytes": 17041014,
+        "sha256": "6ad34811aff376298258f8b5c6ee358ef4259805c7cc575cd1b069000218ab0c",
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-20261211-v1/bycy-ncl-0013.pdf",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/NCL-06248-0013_%E4%BF%9D%E5%AC%B0%E7%B2%B9%E8%A6%81.pdf"
+      },
+      {
+        "name": "cadal-06040558.djvu",
+        "bytes": 4020710,
+        "sha256": "616279ce69c2518e4abfce5b5a556361e2c1dbda416b76a635cb51af4ef92138",
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-20261211-v1/cadal-06040558.djvu",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/CADAL06040558_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%94.djvu"
+      },
+      {
+        "name": "kcly-ncl-0014.pdf",
+        "bytes": 11427465,
+        "sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0014.pdf.part000",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf"
+      },
+      {
+        "name": "lyjy-ncl-0010.pdf",
+        "bytes": 24917861,
+        "sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2",
+        "status": "SOURCE_FETCH_429_NOT_ARCHIVED",
+        "canonical": null,
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf"
+      },
+      {
+        "name": "nkcz-ncl-0009.pdf",
+        "bytes": 28822686,
+        "sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0009.pdf.part000",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf"
+      },
+      {
+        "name": "nkzy-ncl-0008.pdf",
+        "bytes": 26304363,
+        "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0008.pdf.part000",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf"
+      },
+      {
+        "name": "wksy-ncl-0005.pdf",
+        "bytes": 50231558,
+        "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+        "status": "SOURCE_FETCH_429_NOT_ARCHIVED",
+        "canonical": null,
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf"
+      },
+      {
+        "name": "wyg-0763.djvu",
+        "bytes": 2191080,
+        "sha256": "8558aa7ba1023036b6b7e65401fedbe5c06d584866872f154ec7c1c4ec6f3ffa",
+        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
+        "canonical": null,
+        "source_url": null
+      },
+      {
+        "name": "ztly-ncl-0011.pdf",
+        "bytes": 16189110,
+        "sha256": "9856a213a331da98be8c2d16c4968a804893ad917fdd63229c70ec420045fb28",
+        "status": "SOURCE_FETCH_429_NOT_ARCHIVED",
+        "canonical": null,
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf"
+      },
+      {
+        "name": "ztly-waseda-00584-0040.pdf",
+        "bytes": 18230197,
+        "sha256": "057ee4f4561db68906bf07f59a253fc5cec19d57fa6078148de322b710e9be62",
+        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
+        "canonical": null,
+        "source_url": null
+      }
+    ],
+    "expert_artifacts": [
+      {
+        "name": "lizhai_expert_review_10.html",
+        "bytes": 27368877,
+        "sha256": "66a119f9aa8c0760f883fcdee65bce73c0932058f0826cc8650be7158c8e2ef7",
+        "status": "EXACT_GITHUB_REBUILD_VERIFIED",
+        "canonical": null
+      },
+      {
+        "name": "lizhai_expert_review_batch2_10.html",
+        "bytes": 23861084,
+        "sha256": "1e7f2f07ec6d309a60f8789ab89f235d39eb514832072950f343b9f9a622f90f",
+        "status": "EXACT_GITHUB_REBUILD_VERIFIED",
+        "canonical": null
+      },
+      {
+        "name": "lizhai_expert_review_10_handoff.md",
+        "bytes": 7231,
+        "sha256": "075f643700bb560a4bd15c8825f2699b2337ac3128c3734d38fe7d8a15847fc3",
+        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
+        "canonical": null
+      },
+      {
+        "name": "lizhai_expert_review_24_assembly_handoff.zip",
+        "bytes": 34334,
+        "sha256": "8bedfdca351a7daf9ce478427c341314a58cc62779ef7a9f9da62c207c9f25b1",
+        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
+        "canonical": null
+      },
+      {
+        "name": "lizhai_expert_review_24_preflight.html",
+        "bytes": 79744,
+        "sha256": "d0b4939bb204a7e92cc7b740b9ea94e0d395d9145524d094e1649f38766e9739",
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus/blob/a52b94bbc1aa9678e1a96e735a6efb3423faa017/research/expert-review/work/old/lizhai_expert_review_24_preflight.html"
+      },
+      {
+        "name": "lizhai_expert_review_24_vernacular_preview.html",
+        "bytes": 70395,
+        "sha256": "b9e2e0f868174dbfbd433b96ee8fc991fae71db7acf54895e6635997f02b35ef",
+        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
+        "canonical": null
+      },
+      {
+        "name": "lizhai_expert_review_24.html",
+        "bytes": 54702,
+        "sha256": "fb4e72cd84eb68effce8b1da61aec02b793546ae5ac123e5dbc0c35cfc2a8f43",
+        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
+        "canonical": null
+      },
+      {
+        "name": "lizhai_expert_review_pilot_01.html",
+        "bytes": 20274,
+        "sha256": "6eb2a66014a248be78816a98ceffa5b5e1c94fdba1e3f1087e9c9cb2b9cd71b2",
+        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
+        "canonical": null
+      },
+      {
+        "name": "lizhai_24_offline_assembler.html",
+        "bytes": 11753,
+        "sha256": "8c7ba31e282104e7d64a2fff24011c3705f9d17824f7929ef232674ecf7c356b",
+        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
+        "canonical": null
+      },
+      {
+        "name": "embed_lizhai_scans.py",
+        "bytes": 4484,
+        "sha256": "69e5130f824201eec2385900fbe58c80d5c6e73a8917ca6a76c0dea5a1f91497",
+        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
+        "canonical": null
+      },
+      {
+        "name": "lizhai_vernacular_pilot_24.jsonl",
+        "bytes": 24429,
+        "sha256": "f6384c1429d4b1af95b18b53422897fcf9c4bb4de82a1ea02e2ab1299effbfa7",
+        "status": "FIXED_GIT_INPUT_DOCUMENTED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus/blob/921cf2922a5ebe668c4bf03b823c18818cb3efc8/research/vernacular_reading/pilot_24_v1.jsonl"
+      }
+    ],
+    "controlled_vault": {
+      "id": "XJ-CORE-160-controlled",
+      "manifest_sha256": "e99b2c7b0b64f00aa6266e8a2360144ca7619125b5d042b83edeca893175ba6a",
+      "file_records": 1293,
+      "unique_objects": 1169,
+      "unique_bytes": 1240965604,
+      "status": "MANIFEST_AND_UNIQUE_OBJECTS_NOT_INDEPENDENTLY_RECOVERED",
+      "working_copy_inventory": "2c6c494433e9b23843285def118bc9a79368c7b9e1545c9d212e8dffb940ea76",
+      "temporary_recovery_inventory": "0a5a94ae58265326c3d92a8c96f4aca14c246a9ed007d0bf9af8ba274fb7f519"
+    },
+    "controlled_packages": [
+      {
+        "name": "盲测输入包_2026-11-18.zip",
+        "bytes": 28921090,
+        "sha256": "c52b427e26c0f1c1f1fe3dd67f4cbc6754f3e76663bf5e6046d7d25292d430a9",
+        "status": "NO_MATCH_IN_AUDITED_SCOPE"
+      },
+      {
+        "name": "薛己医案研究_Ready审阅快照.zip",
+        "bytes": 3110886,
+        "sha256": "777c0630bab57e661a61cc16cf062591e804855a1df94c4cb448e424064d8594",
+        "status": "NO_MATCH_IN_AUDITED_SCOPE"
+      },
+      {
+        "name": "薛己医案研究_完整源码与数据快照.zip",
+        "bytes": 3108174,
+        "sha256": "20d601c259f68ec8afcf30d220c80c8f31625390b61c1c169ae0be9156fac199",
+        "status": "NO_MATCH_IN_AUDITED_SCOPE"
+      }
+    ],
+    "historical_bundle": {
+      "file": "kcly-historical-local.bundle",
+      "bytes": 68015,
+      "sha256": "1c054aa39cb82235ef7ac9f161eede1591fac0de6c3bcbbc6f929e8b7f9b0f3f",
+      "status": "NO_MATCH_IN_AUDITED_SCOPE"
+    },
+    "reviewer_return_status": "NOT_VERIFIED; no confirmed received review feedback files; do not infer missing feedback exists",
+    "receiver_identity_tested": false
+  }
 }
