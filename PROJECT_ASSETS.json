@@ -2308,11 +2308,12 @@
         "name": "lizhai_expert_review_24_assembly_handoff.zip",
         "bytes": 34334,
         "sha256": "8bedfdca351a7daf9ce478427c341314a58cc62779ef7a9f9da62c207c9f25b1",
-        "status": "EXACT_REMOTE_BYTES_NOT_CONFIRMED",
-        "canonical": null,
-        "source_materialization": "NO_AUTHORIZED_RAW_PATH_IN_CURRENT_CONTEXT",
-        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json",
-        "source_location": "Original controlled file record found; raw byte retrieval unavailable in current authorized context; source-side recovery required."
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/197720f9c47f9cdfc350a3c79cdc60bb7e7dc2b3/EXPERT/legacy/lizhai_expert_review_24_assembly_handoff.zip",
+        "source_materialization": "ORIGINAL_BYTES_RECOVERED_AND_PRIVATELY_ARCHIVED",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/44391705b44ae00d8c26bb2ef1ce277cf0575c3c/audit/PROJECT_EXPERT_ASSEMBLY_ACCEPTANCE_20261214.json",
+        "source_location": "Exact original is recoverable from the private GitHub assets repository.",
+        "previous_evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json"
       },
       {
         "name": "lizhai_expert_review_24_preflight.html",
@@ -2411,9 +2412,9 @@
     "expert_legacy_recovery_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/08076052c0b2c24ce637f9ca4f68eecdc13932b6/audit/PROJECT_EXPERT_LEGACY_RECOVERY_20261211.json",
     "target_recovery_summary": {
       "targets": 28,
-      "exact_remote_originals_or_exact_rebuilds": 19,
-      "not_confirmed": 9,
-      "notes": "9/10 raw sources, 10/11 expert historical assets including 2 exact rebuilds. Nine target hashes remain unconfirmed; no inference of loss. Entire vault manifest and 1,169 unique objects require source-side reconciliation."
+      "exact_remote_originals_or_exact_rebuilds": 20,
+      "not_confirmed": 8,
+      "notes": "9/10 raw sources, 11/11 expert historical assets including 2 exact rebuilds. Eight target hashes remain unconfirmed; no inference of loss. Entire vault manifest and 1,169 unique objects require source-side reconciliation."
     },
     "core_source_followup_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/d40787581296c6ea6f00ce29e93363dabf755f8a/audit/PROJECT_CORE_SOURCE_FOLLOWUP_ACCEPTANCE_20261211.json",
     "expert_aux_followup_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/f49d70f8cfde34b6afaee6fdb15264534ad16895/audit/PROJECT_EXPERT_AUX_EXACT_RECOVERY_20261211.json",

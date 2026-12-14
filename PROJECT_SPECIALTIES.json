@@ -427,9 +427,9 @@
       "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/a52b94bbc1aa9678e1a96e735a6efb3423faa017/research/expert-review/HANDOFF.md",
       "validation": "python3 reproduce.py; python3 reproduce.py --browser (specialist working directory; fixed sources in HANDOFF)",
       "assets": "Fixed Git assets; audit exact offline package/return coverage separately",
-      "archive_and_restore_evidence": "Both formal HTMLs exact GitHub rebuild; 10/11 historical assets verified, including five newly archived exact auxiliary files; remaining assembly ZIP raw bytes not available",
+      "archive_and_restore_evidence": "11/11 historical assets verified, including two exact GitHub HTML rebuilds and the original assembly ZIP independently read back from private GitHub; receipt: https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/44391705b44ae00d8c26bb2ef1ce277cf0575c3c/audit/PROJECT_EXPERT_ASSEMBLY_ACCEPTANCE_20261214.json",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "One historical assembly ZIP; true reviewer return not verified; four undelivered cases are future research",
+      "remaining": "True reviewer return not verified; four undelivered cases are future research",
       "accepted_fixed_snapshot": {
         "restore_sha": "a52b94bbc1aa9678e1a96e735a6efb3423faa017",
         "run": 48808702756,
