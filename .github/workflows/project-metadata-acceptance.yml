@@ -1,0 +1,30 @@
+name: Project publication metadata verification
+on:
+  push:
+    branches: [handoff/github-independent-acceptance-20261211]
+    paths: [.github/workflows/project-metadata-acceptance.yml]
+permissions:
+  contents: read
+jobs:
+  publication:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - specialty: XJ-01
+            sha: 41b3860b93e56c3b09c9619fad9ccb334447abcf
+          - specialty: KE-03
+            sha: a3ec62a1e1b896c2c4b6347fcdd4578b3eb3bbb8
+          - specialty: XJ-04
+            sha: 2a43d4c0e6d3f0a9763737eca510461a3acd8ea2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ matrix.sha }}
+          persist-credentials: false
+      - name: Run unchanged publication checker
+        run: |
+          git rev-parse HEAD
+          python3 --version
+          python3 research/check_publication.py

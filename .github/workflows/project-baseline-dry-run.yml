@@ -1,0 +1,39 @@
+name: Project baseline integration dry-run
+on:
+  push:
+    branches: ['handoff/github-independent-acceptance-20261211']
+    paths: ['.github/workflows/project-baseline-dry-run.yml']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Dry merge each specialist into core using isolated local Git objects
+        run: |
+          python3 - <<'PY'
+          import json, subprocess
+          core='ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3'
+          main='3266f7ba3bbf01806b44e01f7cfe415b03f8da2a'
+          entries=json.loads('[{"id":"CORE-160","sha":"ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3"},{"id":"XJ-CTRL","sha":"71e155870776772ad272135edd2b966b5e57c489"},{"id":"XJ-01","sha":"96b6851debd156dab6cb266c7281b78a0c067574"},{"id":"XJ-02","sha":"c281bf68f35d33b758424c758595ffe8fbb6db27"},{"id":"XJ-02-SCAN","sha":"08cec29857f147bcff8aa2c1758b99314b9aeeae"},{"id":"XJ-03","sha":"4a7f6072ec4acd5bae2021164eba470a141219d5"},{"id":"XJ-04","sha":"2a43d4c0e6d3f0a9763737eca510461a3acd8ea2"},{"id":"XJ-05","sha":"f9ac61301a1fcc388b41a05571cf7c3d32a4dee6"},{"id":"XJ-05-SCAN","sha":"7ba65fb63ad40ba3daa079ae5a1bff8bc924b5c5"},{"id":"XJ-06","sha":"c9ecd665b62e59da6c8b1f7111671ec8eb3bb290"},{"id":"XJ-07","sha":"26b2cde3fc455ea38361068d98b44c9aa1fba802"},{"id":"XJ-07-AUX","sha":"243d85303b29e379a07dbca5b87e67a465e4a310"},{"id":"KE-CTRL","sha":"6d5019d0ecac65931891ac760107646873e953a0"},{"id":"KE-01","sha":"2ac523534f67c0af0bdc34529017fa8c2f10191e"},{"id":"KE-02","sha":"44028a88a155e072485df7bfe69a109d97e1e621"},{"id":"KE-03","sha":"a3ec62a1e1b896c2c4b6347fcdd4578b3eb3bbb8"},{"id":"RETRIEVAL","sha":"3116f6185bba741c0a7ff7f7a5d7041731370d23"},{"id":"EXPERT","sha":"a52b94bbc1aa9678e1a96e735a6efb3423faa017"},{"id":"VERNACULAR","sha":"fbc559edb7e7879c520d9f160af63823fe0655d9"}]')
+          entries.append(dict(id='PROJECT-HANDOFF',sha='18457d2564bc66bbc54c7bb7575395662c10b6a1'))
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          rows=[]
+          for e in entries:
+              sha=e['sha']
+              subprocess.run(['git','cat-file','-e',sha+'^{commit}'],check=True)
+              r=subprocess.run(['git','merge-tree','--write-tree','--name-only','--no-messages',core,sha],capture_output=True,text=True)
+              assert r.returncode in (0,1),r.stderr
+              lines=r.stdout.strip().splitlines()
+              rows.append(dict(id=e['id'],sha=sha,merge_base=git('merge-base',core,sha),status='clean' if r.returncode==0 else 'conflict',conflicts=lines[1:] if r.returncode else [],tree=lines[0] if lines else None))
+          print('BASELINE_DRY_RUN_RESULT '+json.dumps(rows,ensure_ascii=False),flush=True)
+          assert git('rev-parse','HEAD')==core
+          print('PASS dry-run completed; no remote branch or main changed')
+          PY

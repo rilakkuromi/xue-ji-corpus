@@ -1,0 +1,82 @@
+name: Project clean checkout acceptance
+on:
+  push:
+    branches: ['handoff/github-independent-acceptance-20261211']
+    paths: ['.github/workflows/project-clean-acceptance.yml']
+permissions:
+  contents: read
+jobs:
+  core-and-images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fixed core and 160-case image archive
+        run: |
+          set -euo pipefail
+          git --version
+          python3 --version
+          git rev-parse HEAD
+          test "$(git rev-parse HEAD)" = ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3
+          python3 work/validate_complete_corpus.py > /tmp/structure.json
+          python3 - <<'PY'
+          import json
+          s=json.load(open('/tmp/structure.json'))['summary']
+          print(s)
+          assert s['errors']==0 and s['duplicate_source_ids']==0 and s['records']==5361
+          PY
+          python3 work/audit_corpus.py | tee /tmp/audit.json
+          grep -q 'a719e844641d9b610848a923e108f663d0fc1620d4f28c26f1925bfc9d5d27aa' /tmp/audit.json
+          python3 work/check_retrieval_inheritance.py
+          python3 research/scan_images/check_archive.py
+          git status --short
+  retrieval-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 3116f6185bba741c0a7ff7f7a5d7041731370d23
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reproduce original fixed historical-only retrieval smoke
+        run: |
+          set -euo pipefail
+          git --version
+          python3 --version
+          git rev-parse HEAD
+          git fetch --no-tags --depth=1 origin 0fa5255b6dd00c8305a449b56b598fdf5495f98c
+          git cat-file -t 0fa5255b6dd00c8305a449b56b598fdf5495f98c
+          P=research/retrieval_smoke_v1
+          python3 - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          p=pathlib.Path('research/retrieval_smoke_v1')
+          a=json.loads((p/'assets.json').read_text())['assets'][0]
+          b=(p/'xueji_retrieval_v1.zip').read_bytes()
+          assert len(b)==a['bytes'] and hashlib.sha256(b).hexdigest()==a['sha256']
+          with zipfile.ZipFile(p/'xueji_retrieval_v1.zip') as z:
+              assert z.testzip() is None
+              for m in a['members']:
+                  x=z.read(m['path'])
+                  assert len(x)==m['bytes'] and hashlib.sha256(x).hexdigest()==m['sha256']
+          print('PASS original ZIP and four member SHA-256')
+          PY
+          d=$(mktemp -d)
+          python3 -m zipfile -e "$P/xueji_retrieval_v1.zip" "$d"
+          repo=$(pwd)
+          cd "$d/xueji_retrieval_v1"
+          python3 -m py_compile run.py
+          python3 run.py
+          python3 run.py --historical-research > results_rerun.md
+          cmp results.md results_rerun.md
+          python3 run.py --repo "$repo" --historical-research > results_verified.md
+          sha256sum results.md results_rerun.md results_verified.md
+          echo 'PASS real-repository historical smoke, original result replay'
