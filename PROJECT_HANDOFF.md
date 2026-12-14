@@ -115,3 +115,11 @@ XJ-01、KE-03 原失败分别是 48708439544、47970759887 的 publication metad
 - [全可达Git历史审计48817139083](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/48817139083) 与[固定凭证](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/efd8d41fd3a8388e6236cc08613a6975139ef3d9/audit/PROJECT_REMAINING_HISTORICAL_GIT_SEARCH_20261211.json)：对主控和私有仓库共3,520个可达blob的大小或目标文件名进行筛选、4个候选计算SHA-256，剩余9个目标无命中；结合之前正式Release与内层档案审计，缩小源端待找回范围，不能外推为原设备确已遗失或所有历史对象均已排除。
 - 已定位历史70案书影检查点xueji_scan_archive_checkpoint.zip（137,458,240字节）的受控文件记录；当前未取得原ZIP字节及整包SHA-256。最终160案书影已经独立验收，不重做；历史检查点中独有构建和恢复记录仍待源端成员级比对。
 - 截至2026-12-14，28项历史哈希目标20项通过、8项未确认。其余为一份DjVu、三个旧ZIP、Git bundle、受控库manifest及两份盘点清单。受控库1,169个唯一对象的全量去重仍须取得原清单。XJ-04原设备限定清查、真实专家回传如有、基线PR #2审核及接收者本人权限/签收仍开放。不要求接收者补做源端清查。
+
+## 8. 2026-12-14 源端去重及恢复准备
+
+- 前次交接固定提交 3a3c9c9665f7af03ec5553285b089c587bbdf2cd 的两个validate-corpus运行 [48817548832](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48817548832) 和 [48817536300](https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/48817536300) 均success。19个专项固定分支未变，历史上游无额外Release。
+- 私有库已固化 [原设备清查和受控库验收入口](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/477f8a05e460410cae6b72ece517337c92105634/tools/core_handoff/SOURCE_SIDE_HANDOFF.md)，包括9项已知目标哈希、原manifest严格验收、指定项目目录扫描、远端哈希去重、独立恢复程序和XJ-04/专家回传清查边界。旧70案检查点目录线索仅存私有入口，不等于已找到CORE资料库。当前未取得原设备实际清查权限/文件；不推断原件遗失。
+- [去重工具测试49233875360](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49233875360) 和 [恢复工具测试49234209839](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49234209839) 均success，验证合成数据的精确复用、独有对象、损坏文件、错误manifest拒绝、嵌套ZIP/TAR/GZIP恢复和错误定位拒绝；不是实际1169对象恢复验收。
+- [全远端内容索引49233691488](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49233691488) 已提交执行，范围扩展到正式Release及受支持内层成员、所有可达Git blob的内容摘要与可恢复定位。此登记时仍未取得完成结果；仅在持久化索引实际回读和校验后才更新为通过。索引只保存在私有仓库。
+- 本轮新增原件0份；28项历史目标仍19项通过、9项未确认，原受控库manifest及原设备清查仍是关键依赖。受控库1,169个唯一对象不能按历史登记数字视为全部缺失。不得要求接收者替发送方找回原件。PR #1、PR #2保持草稿，不改main。
