@@ -2435,9 +2435,9 @@
     },
     "source_side_reconciliation": {
       "date": "2026-12-14",
-      "source_side_entry": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/477f8a05e460410cae6b72ece517337c92105634/tools/core_handoff/SOURCE_SIDE_HANDOFF.md",
-      "tool_sha": "477f8a05e460410cae6b72ece517337c92105634",
-      "source_targets": 9,
+      "source_side_entry": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/1583c5a830c8c06eb2c0b4a1bfa15d8474694196/tools/core_handoff/SOURCE_SIDE_HANDOFF.md",
+      "tool_sha": "1583c5a830c8c06eb2c0b4a1bfa15d8474694196",
+      "source_targets": 8,
       "original_vault_manifest_status": "NOT_FOUND",
       "original_device_audit": "NOT_EXECUTED",
       "original_checkpoint_location": "Historical project-specific source-side lead documented in private entry; not confirmed current path or CORE vault directory",
@@ -2454,9 +2454,19 @@
       "remote_content_inventory": {
         "run": 49233691488,
         "workflow_sha": "1c04f7ea2b93d2d5530a4de710943b30d5ce936f",
-        "status": "IN_PROGRESS_NOT_ACCEPTED",
-        "expected_private_path": "audit/core-remote-inventory-20261214/",
-        "scope": "formal releases, supported nested archives, reachable Git blobs; excludes source device and inaccessible assets"
+        "status": "PERSISTED_INDEX_VERIFIED_WITH_DECLARED_SPLIT_EXCEPTIONS",
+        "fixed_commit": "d1e3e26a3fd6a85131290191f7641fe6a2ef4c31",
+        "index_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/d1e3e26a3fd6a85131290191f7641fe6a2ef4c31/audit/core-remote-inventory-20261214/remote_objects.jsonl",
+        "receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/d1e3e26a3fd6a85131290191f7641fe6a2ef4c31/audit/core-remote-inventory-20261214/remote_inventory_receipt.json",
+        "index_sha256": "609b8f51988bf64cf09562681a1ddbc89c82453196064d8c02c57a3a5b42ce85",
+        "counts": {
+          "release_assets": 136,
+          "archive_members": 2161,
+          "git_blobs": 3539
+        },
+        "unique_sha256": 5434,
+        "split_archive_exceptions": 5,
+        "scope": "All formal Release assets and their supported nested archive members; all reachable Git blobs and their supported nested archives. Split archive exceptions are separately documented by earlier chunk audit. No original-device or draft-only completeness assertion."
       },
       "upstream_release_check": "0 releases; upstream main matches known historical pin",
       "previous_final_ci": {
@@ -2467,7 +2477,16 @@
         ],
         "conclusion": "success"
       },
-      "new_original_assets_archived": 0
+      "new_original_assets_archived": 0,
+      "concurrent_expert_assembly_closed": {
+        "status": "EXACT_GITHUB_BYTES_VERIFIED",
+        "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/44391705b44ae00d8c26bb2ef1ce277cf0575c3c/audit/PROJECT_EXPERT_ASSEMBLY_ACCEPTANCE_20261214.json"
+      },
+      "actual_restore_sample": {
+        "workflow_sha": "1583c5a830c8c06eb2c0b4a1bfa15d8474694196",
+        "status": "SUBMITTED_NOT_YET_ACCEPTED",
+        "samples": 4
+      }
     }
   }
 }
