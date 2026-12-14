@@ -2483,9 +2483,16 @@
         "evidence": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/44391705b44ae00d8c26bb2ef1ce277cf0575c3c/audit/PROJECT_EXPERT_ASSEMBLY_ACCEPTANCE_20261214.json"
       },
       "actual_restore_sample": {
-        "workflow_sha": "1583c5a830c8c06eb2c0b4a1bfa15d8474694196",
-        "status": "SUBMITTED_NOT_YET_ACCEPTED",
-        "samples": 4
+        "run": 49234646560,
+        "job": 151466481638,
+        "conclusion": "success",
+        "samples": 4,
+        "verified": 4,
+        "bytes": 55883435,
+        "residual_targets": 8,
+        "residual_matches": 0,
+        "receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/6a477dded4bc2ef60c071a487fc1da9287c8e754/audit/PROJECT_CORE_REMOTE_INDEX_REAL_RESTORE_20261214.json",
+        "scope": "Representative public Git, private Git, private Release, two-level nested ZIP in formal public Release; not full original vault or recipient acceptance"
       }
     }
   }
