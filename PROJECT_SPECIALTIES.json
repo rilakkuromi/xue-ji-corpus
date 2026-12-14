@@ -18,7 +18,7 @@
       "assets": "assets.json; core Git files; see expert and retrieval entries",
       "archive_and_restore_evidence": "Fixed corpus and CI passed; 9/10 historical raw-source bytes verified (3 reused KE-02, 6 formal private recovery); controlled vault and remaining historic objects not confirmed",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "Find original manifest and eight historical target hashes; reconcile 1169 unique objects against the verified private remote index; original-device audit and actual recipient signoff pending",
+      "remaining": "Eight remaining exact targets absent in current remote inventory; original manifest and actual source-side unique-object reconciliation required; actual receiver signoff pending",
       "accepted_fixed_snapshot": {
         "restore_sha": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
         "run": 48784095605
@@ -39,7 +39,13 @@
         "restore_fixture_run": 49234209839,
         "actual_source_audit": "NOT_EXECUTED",
         "inventory_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/d1e3e26a3fd6a85131290191f7641fe6a2ef4c31/audit/core-remote-inventory-20261214/remote_inventory_receipt.json",
-        "inventory_unique_sha256": 5434
+        "inventory_unique_sha256": 5434,
+        "actual_index_restore": {
+          "run": 49234646560,
+          "verified": 4,
+          "receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/6a477dded4bc2ef60c071a487fc1da9287c8e754/audit/PROJECT_CORE_REMOTE_INDEX_REAL_RESTORE_20261214.json",
+          "conclusion": "success"
+        }
       }
     },
     {
