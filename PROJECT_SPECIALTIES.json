@@ -18,7 +18,7 @@
       "assets": "assets.json; core Git files; see expert and retrieval entries",
       "archive_and_restore_evidence": "Fixed corpus and CI passed; 9/10 historical raw-source bytes verified (3 reused KE-02, 6 formal private recovery); controlled vault and remaining historic objects not confirmed",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "One DjVu original, controlled vault manifest and source-side unique-object reconciliation; old packages/bundle; baseline draft PR #2 review",
+      "remaining": "Find original manifest and nine historical target hashes; reconcile 1169 unique objects against private remote inventory; original-device audit and actual recipient signoff pending",
       "accepted_fixed_snapshot": {
         "restore_sha": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
         "run": 48784095605
@@ -30,7 +30,15 @@
         "conclusion": "success",
         "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47771187319"
       },
-      "ci_verified_sha": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3"
+      "ci_verified_sha": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "source_side_reconciliation": {
+        "entry": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/477f8a05e460410cae6b72ece517337c92105634/tools/core_handoff/SOURCE_SIDE_HANDOFF.md",
+        "tool_sha": "477f8a05e460410cae6b72ece517337c92105634",
+        "inventory_run": 49233691488,
+        "reconcile_fixture_run": 49233875360,
+        "restore_fixture_run": 49234209839,
+        "actual_source_audit": "NOT_EXECUTED"
+      }
     },
     {
       "id": "XJ-CTRL",
