@@ -2432,6 +2432,42 @@
       "candidates_hashed": 4,
       "matches": 0,
       "scope": "All reachable branch and tag Git blobs screened by exact sizes or basename, 9 remaining targets. Previous tip and nested archive audit separate. Does not prove absence in arbitrarily named unknown-size blobs, unreachable commits or original devices."
+    },
+    "source_side_reconciliation": {
+      "date": "2026-12-14",
+      "source_side_entry": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/477f8a05e460410cae6b72ece517337c92105634/tools/core_handoff/SOURCE_SIDE_HANDOFF.md",
+      "tool_sha": "477f8a05e460410cae6b72ece517337c92105634",
+      "source_targets": 9,
+      "original_vault_manifest_status": "NOT_FOUND",
+      "original_device_audit": "NOT_EXECUTED",
+      "original_checkpoint_location": "Historical project-specific source-side lead documented in private entry; not confirmed current path or CORE vault directory",
+      "reconcile_test": {
+        "run": 49233875360,
+        "conclusion": "success",
+        "scope": "synthetic fixture only"
+      },
+      "restore_test": {
+        "run": 49234209839,
+        "conclusion": "success",
+        "scope": "synthetic nested ZIP/TAR/GZIP only"
+      },
+      "remote_content_inventory": {
+        "run": 49233691488,
+        "workflow_sha": "1c04f7ea2b93d2d5530a4de710943b30d5ce936f",
+        "status": "IN_PROGRESS_NOT_ACCEPTED",
+        "expected_private_path": "audit/core-remote-inventory-20261214/",
+        "scope": "formal releases, supported nested archives, reachable Git blobs; excludes source device and inaccessible assets"
+      },
+      "upstream_release_check": "0 releases; upstream main matches known historical pin",
+      "previous_final_ci": {
+        "sha": "3a3c9c9665f7af03ec5553285b089c587bbdf2cd",
+        "runs": [
+          48817548832,
+          48817536300
+        ],
+        "conclusion": "success"
+      },
+      "new_original_assets_archived": 0
     }
   }
 }
