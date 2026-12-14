@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "status": "ENGINEERING_CORE_AND_RETRIEVAL_PASS__FULL_HANDOFF_GAPS_OPEN",
   "primary": "rilakkuromi/xue-ji-corpus",
   "private_assets": "rilakkuromi/xue-ji-corpus-assets",
@@ -16,9 +16,9 @@
       "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3/research/handoffs/core-160/HANDOFF.md",
       "validation": "python3 research/run_research_checks.py; python3 research/scan_images/check_archive.py",
       "assets": "assets.json; core Git files; see expert and retrieval entries",
-      "archive_and_restore_evidence": "Fixed corpus and CI passed; 9/10 historical raw-source bytes verified (3 reused KE-02, 6 formal private recovery); controlled vault and remaining historic objects not confirmed",
+      "archive_and_restore_evidence": "Fixed CORE corpus and CI passed; 10/10 historical raw sources, all 1169/1169 controlled objects (515 reused +654 newly archived), all 12 original ZIPs, original 93-member checkpoint independently recovered; https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/8c6ad31470ea29c4fe733ab61ed985031a698687/CORE-160/final-acceptance/FINAL_RESTORE.json",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "Eight remaining exact targets absent in current remote inventory; original manifest and actual source-side unique-object reconciliation required; actual receiver signoff pending",
+      "remaining": "Historical local Git commit leads (three) and bounded source audit limitations; actual receiver account and baseline approval pending",
       "accepted_fixed_snapshot": {
         "restore_sha": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
         "run": 48784095605
@@ -37,7 +37,7 @@
         "inventory_run": 49233691488,
         "reconcile_fixture_run": 49233875360,
         "restore_fixture_run": 49234209839,
-        "actual_source_audit": "NOT_EXECUTED",
+        "actual_source_audit": "BOUNDED_MAC_AUDIT_RECEIVED",
         "inventory_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/d1e3e26a3fd6a85131290191f7641fe6a2ef4c31/audit/core-remote-inventory-20261214/remote_inventory_receipt.json",
         "inventory_unique_sha256": 5434,
         "actual_index_restore": {
@@ -45,6 +45,145 @@
           "verified": 4,
           "receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/6a477dded4bc2ef60c071a487fc1da9287c8e754/audit/PROJECT_CORE_REMOTE_INDEX_REAL_RESTORE_20261214.json",
           "conclusion": "success"
+        },
+        "full_restore": {
+          "status": "INDEPENDENT_FULL_GITHUB_RESTORE_VERIFIED",
+          "receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/8c6ad31470ea29c4fe733ab61ed985031a698687/CORE-160/final-acceptance/FINAL_RESTORE.json",
+          "run": 49303929070,
+          "job": 151703213748,
+          "source_commit": "f34f0b049d958040f906ab30ebe73323f4219559",
+          "evidence_commit": "8c6ad31470ea29c4fe733ab61ed985031a698687",
+          "persist_run": 49304417010,
+          "persist_status": "completed",
+          "persist_conclusion": "success",
+          "manifest": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/f34f0b049d958040f906ab30ebe73323f4219559/CORE-160/manifest.jsonl",
+          "manifest_sha256": "e99b2c7b0b64f00aa6266e8a2360144ca7619125b5d042b83edeca893175ba6a",
+          "records": 1293,
+          "unique_objects": 1169,
+          "object_bytes": 1240965604,
+          "reused_verified": 515,
+          "new_verified": 654,
+          "archives": [
+            {
+              "name": "core-objects-01.zip",
+              "tag": "core-160-mac-recovery-remainder-20261214-v1",
+              "asset_id": 879689875,
+              "bytes": 82600506,
+              "sha256": "377afb23439535cdbbb6acd0a749ab3135baff460f3ca4c8911fb6b941d8af81",
+              "objects": 73,
+              "object_bytes": 82550125
+            },
+            {
+              "name": "core-objects-02.zip",
+              "tag": "core-160-mac-recovery-remainder-20261214-v1",
+              "asset_id": 879695408,
+              "bytes": 83735472,
+              "sha256": "29d7fcbf0c2d4f58a039bea4cc90417dfe4af77886f5f9f5ee73426cce420333",
+              "objects": 73,
+              "object_bytes": 83684573
+            },
+            {
+              "name": "core-objects-03.zip",
+              "tag": "core-160-mac-recovery-remainder-20261214-v1",
+              "asset_id": 879703574,
+              "bytes": 82932229,
+              "sha256": "d35f731331b835c2fbadcb930a0219ccf47b16e66b4b1f9a71ea56e42c8c5153",
+              "objects": 47,
+              "object_bytes": 82899010
+            },
+            {
+              "name": "core-objects-04.zip",
+              "tag": "core-160-mac-recovery-remainder-20261214-v1",
+              "asset_id": 879710623,
+              "bytes": 83426611,
+              "sha256": "0294d00f583f3ca5e9c165e8df80e9cb4ba0db7626aa8b2ff3c4fd56d8b73164",
+              "objects": 48,
+              "object_bytes": 83393083
+            },
+            {
+              "name": "core-objects-05.zip",
+              "tag": "core-160-mac-recovery-remainder-20261214-v1",
+              "asset_id": 879717850,
+              "bytes": 83272293,
+              "sha256": "6cf667d80a39f6955baec8da603360361c3b84768bfbaf5592ca25e7bb3e7857",
+              "objects": 101,
+              "object_bytes": 83202408
+            },
+            {
+              "name": "core-objects-06.zip",
+              "tag": "core-160-mac-recovery-remainder-20261214-v1",
+              "asset_id": 879726484,
+              "bytes": 84789528,
+              "sha256": "6e41c805ef7055101cd5d247877540c254df43358a05dd848ffb000038e07c05",
+              "objects": 85,
+              "object_bytes": 84730520
+            },
+            {
+              "name": "core-objects-07.zip",
+              "tag": "core-160-mac-recovery-remainder-20261214-v1",
+              "asset_id": 879741006,
+              "bytes": 69369555,
+              "sha256": "3e2ed19a88d7daa4b161b89a4c2893aeabeb42f47200a0032c82d03b2455d475",
+              "objects": 82,
+              "object_bytes": 69310908
+            },
+            {
+              "name": "core-objects-08.zip",
+              "tag": "core-160-mac-recovery-archive08-20261214",
+              "asset_id": 879312943,
+              "bytes": 44232024,
+              "sha256": "91f9f5be9749b42a827c424d9d4a7bd6ce1a8c76ef3ddea6df827188cda5b67c",
+              "objects": 84,
+              "object_bytes": 44173029
+            },
+            {
+              "name": "core-objects-09.zip",
+              "tag": "core-160-mac-recovery-remainder-20261214-v1",
+              "asset_id": 879760795,
+              "bytes": 68963302,
+              "sha256": "6b1564b76add3bb904ec315f5ce9072ce38fd47227ebf00fd49b3676710e18a4",
+              "objects": 7,
+              "object_bytes": 68957954
+            },
+            {
+              "name": "core-objects-10.zip",
+              "tag": "core-160-mac-recovery-remainder-20261214-v1",
+              "asset_id": 879774444,
+              "bytes": 67921544,
+              "sha256": "73656d6e7663fb7b2e0d129bea1a08fb052065da3182a66ada6a23f8ad043683",
+              "objects": 7,
+              "object_bytes": 67916682
+            },
+            {
+              "name": "core-objects-11.zip",
+              "tag": "core-160-mac-recovery-remainder-20261214-v1",
+              "asset_id": 879781250,
+              "bytes": 84508107,
+              "sha256": "0226ce6e05d9121d618ba178bfdc21643984abe9a69fd14e7b81ab8f14dc82e2",
+              "objects": 34,
+              "object_bytes": 84486081
+            },
+            {
+              "name": "core-objects-12.zip",
+              "tag": "core-160-mac-recovery-archive12-20261214",
+              "asset_id": 879280964,
+              "bytes": 10238201,
+              "sha256": "11ccad0d8a01a25390ede761ed482f20b5ac9bbb095d9676d0726ba5a96fb94b",
+              "objects": 13,
+              "object_bytes": 10229687
+            }
+          ],
+          "checkpoint": {
+            "name": "xueji_scan_archive_checkpoint.zip",
+            "tag": "core-160-mac-recovery-remainder-20261214-v1",
+            "asset_id": 879787113,
+            "bytes": 137458240,
+            "sha256": "10dd9ca570fe7af9e2031c7f17cb48745aaa67688bdf64e3928d5e0df07f8566",
+            "members": 93
+          },
+          "new_locators": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/8c6ad31470ea29c4fe733ab61ed985031a698687/CORE-160/final-acceptance/object_recovery.jsonl",
+          "reused_locators": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/8c6ad31470ea29c4fe733ab61ed985031a698687/CORE-160/final-acceptance/reused_restore.json",
+          "recipient_account_tested": false
         }
       }
     },
@@ -318,7 +457,7 @@
       "assets": "registry.json; older pointers superseded by this index",
       "archive_and_restore_evidence": "Coordination entry read",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "Shared originals, source-side and recipient gates",
+      "remaining": "Shared originals verified; remaining source-side audit and recipient gates",
       "accepted_fixed_snapshot": null
     },
     {
@@ -331,7 +470,7 @@
       "assets": "repository_only_acceptance_v2.json; 146 listed assets; XJ-01 E for CADAL06040559; CADAL06040559 exact E nested full ZIP canonical, priority ZIP alias; see PROJECT_ASSETS.json",
       "archive_and_restore_evidence": "146/146 accepted at 5a6f6783; latest development CI 48699482860 success; older acceptance-branch publication failure is not the latest development CI.",
       "recipient_permission": "NOT_TESTED",
-      "remaining": "Two shared PDFs not found by SHA-256 in audited GitHub payloads (project-level, not 146-entry acceptance gap); remaining research 140 cases/385 mentions/183 normalization expressions.",
+      "remaining": "Two shared PDFs now independently archived; remaining research 140 cases/385 mentions/183 normalization expressions; recipient permission pending",
       "accepted_fixed_snapshot": {
         "restore_sha": "5a6f67839aedb6038ec2665be3d9a75359198dd2",
         "run": 47811062300,
