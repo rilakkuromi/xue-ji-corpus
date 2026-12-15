@@ -1,0 +1,46 @@
+{
+  "strategy": "V2 extraction first",
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "fb3c9bee9d889ec5cd7090d3b96048d60c9089ba",
+  "lines_scanned": [
+    1,
+    834
+  ],
+  "leaf_range": [
+    "1a",
+    "46b"
+  ],
+  "work_volume_label_transcribed": "十二",
+  "work_volume_parallel_candidate": 14,
+  "sections": {
+    "肺癰肺痿": 7,
+    "腸癰": 1,
+    "痔瘡": 8,
+    "下疳隂痿": 11,
+    "便癰": 17,
+    "囊癰": 12,
+    "足指凍瘡": 4,
+    "湯火瘡": 11,
+    "翻花瘡": 3,
+    "多骨疽": 5,
+    "漏瘡": 6,
+    "五瘤": 7
+  },
+  "records": 92,
+  "new_records": 92,
+  "attribution": {
+    "context_candidate": 61,
+    "first_person_candidate": 31
+  },
+  "nonindividual_leads_not_counted": 7,
+  "verified_source_span_records": 92,
+  "verified_lead_spans": 7,
+  "whole_work_registered_candidates": 995,
+  "cross_work_screen_status": "pending_phase_2",
+  "limitations": [
+    "四庫67原題十二，物理第十四冊；保留原題。",
+    "便癰400與424疑似同案重出；下疳隂痿及囊癰多條與四庫62疝氣平行，喉痺84–85（四庫66）與本卷下疳隂痿女子案關聯待核。",
+    "第615–617行死肉不潰保留連讀，非死亡轉歸；未新圖讀，未查重。"
+  ],
+  "next": "四庫68"
+}
