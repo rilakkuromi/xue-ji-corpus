@@ -1,0 +1,286 @@
+{
+  "schema": "xj08-b57-bianshu-chapter1-v1",
+  "source": {
+    "url": "https://jicheng.tw/tcm/book/%E8%96%9B%E6%A1%88%E8%BE%A8%E7%96%8F/index.html",
+    "access_date": "2026-12-15",
+    "locator": "retrieved webpage lines",
+    "coverage": [
+      51,
+      110
+    ],
+    "next_line": 111
+  },
+  "entries": [
+    {
+      "id": "B57-BS-01",
+      "case_line": 52,
+      "comment_line": 54,
+      "locator": "劉允功",
+      "target": "XJ-NKZY-C-V1-P009-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "麻軟/麻痹；疏解升降配合，非新增病程",
+      "new_case": false
+    },
+    {
+      "id": "B57-BS-02",
+      "case_line": 55,
+      "comment_line": 57,
+      "locator": "顧斐齋",
+      "target": "XJ-NKZY-C-V1-P010-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 0.5,
+      "notes": "幕友/憲幕，王竹西三劑/未具數；疏者另疑未痊與治法相關，不替換原轉歸",
+      "new_case": false
+    },
+    {
+      "id": "B57-BS-03",
+      "case_line": 58,
+      "comment_line": 60,
+      "locator": "陳時用",
+      "target": "XJ-NKZY-C-V1-P011-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "滑曲/滑數；疏據曲字論火，異文影響解釋",
+      "new_case": false
+    },
+    {
+      "id": "B57-BS-04",
+      "case_line": 62,
+      "comment_line": 63,
+      "locator": "楊永奧",
+      "target": "XJ-NKZY-C-V1-P012-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 0.75,
+      "notes": "永奧/永興；八味丸/八味九；引錄外科精要通論不屬患者結局，疏者推測飲冷行為非實載",
+      "new_case": false
+    },
+    {
+      "id": "B57-BS-05",
+      "case_line": 65,
+      "comment_line": 66,
+      "locator": "先母",
+      "target": "XJ-NKZY-C-V1-P013-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "母親為患者；疏明言脈未載，後列脈象是辨析條件",
+      "new_case": false
+    },
+    {
+      "id": "B57-BS-06",
+      "case_line": 68,
+      "comment_line": 69,
+      "locator": "時瘡後男子",
+      "target": "XJ-NKZY-C-V1-P013-2",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "風寒/風客；疏者據風寒字作義理辨析",
+      "new_case": false
+    },
+    {
+      "id": "B57-BS-07",
+      "case_line": 71,
+      "comment_line": 72,
+      "locator": "兩臂不遂老人",
+      "target": "XJ-NKZY-C-V1-P014-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "疏者解釋佐用與單用愈風丹的差異",
+      "new_case": false
+    },
+    {
+      "id": "B57-BS-08",
+      "case_line": 74,
+      "comment_line": 75,
+      "locator": "怒後吐痰婦人",
+      "target": "XJ-NKZY-C-V1-P015-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "肝脾/脾肝；評者解釋處方次序",
+      "new_case": false
+    },
+    {
+      "id": "B57-BS-09",
+      "case_line": 77,
+      "comment_line": 78,
+      "locator": "脾胃弱婦人",
+      "target": "XJ-NKZY-C-V1-P016-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "疏者推論未有木旺，原案未明述",
+      "new_case": false
+    },
+    {
+      "id": "B57-BS-10",
+      "case_line": 80,
+      "comment_line": 81,
+      "locator": "鬱結婦人",
+      "target": "XJ-NKZY-C-V1-P017-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "傷肝脾/傷脾；日晡內熱/內熱晡熱",
+      "new_case": false
+    },
+    {
+      "id": "B57-BS-11",
+      "case_line": 83,
+      "comment_line": 84,
+      "locator": "筋攣產婦",
+      "target": "XJ-NKZY-C-V1-P018-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "與女科撮要短案同病程候選，原案另有復發",
+      "new_case": false,
+      "other_parallel_candidates": [
+        "XJ-NKCZ-C-V2-P055-1"
+      ]
+    },
+    {
+      "id": "B57-BS-12",
+      "case_line": 86,
+      "comment_line": 87,
+      "locator": "麻木產婦",
+      "target": "XJ-NKZY-C-V1-P019-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "與女科撮要高度平行，末段加味及血虛解釋有異",
+      "new_case": false,
+      "other_parallel_candidates": [
+        "XJ-NKCZ-C-V2-P056-1"
+      ]
+    },
+    {
+      "id": "B57-BS-13",
+      "case_line": 89,
+      "comment_line": 91,
+      "locator": "善飲男子",
+      "target": "XJ-NKZY-C-V1-P020-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "建議治法非實際服藥；疏者補述辨證脈便條件",
+      "new_case": false
+    },
+    {
+      "id": "B57-BS-14",
+      "case_line": 93,
+      "comment_line": 94,
+      "locator": "善怒婦人",
+      "target": "XJ-NKZY-C-V1-P021-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "內科記建議，口齒類要記愈；不能直接補上轉歸",
+      "new_case": false,
+      "other_parallel_candidates": [
+        "XJ-KCLY-C-H4-P012-1"
+      ]
+    },
+    {
+      "id": "B57-BS-15",
+      "case_line": 96,
+      "comment_line": 98,
+      "locator": "舌下牽強男子",
+      "target": "XJ-NKZY-C-V1-P022-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "內科記建議，口齒類要記愈；待歸屬裁定",
+      "new_case": false,
+      "other_parallel_candidates": [
+        "XJ-KCLY-C-H4-P010-1"
+      ]
+    },
+    {
+      "id": "B57-BS-16",
+      "case_line": 100,
+      "comment_line": 101,
+      "locator": "足痿男子",
+      "target": "XJ-NKZY-C-V1-P023-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "建議，非已治；疏者脈象為條件",
+      "new_case": false
+    },
+    {
+      "id": "B57-BS-17",
+      "case_line": 103,
+      "comment_line": 105,
+      "locator": "腿足無力婦人",
+      "target": "XJ-NKZY-C-V1-P024-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "anchor_recall": 1,
+      "notes": "案後俱不從及死亡為五案共享結局候選，疏明指前五案；不只附末案亦不直接逐案確認",
+      "new_case": false
+    },
+    {
+      "id": "B57-BS-18",
+      "case_line": 106,
+      "comment_line": 107,
+      "locator": "韓廷議",
+      "target": "XJ08-MYZ-V04-L0189-C03",
+      "target_ref": "13123b036353cded66d9b0b543af2f5d7f138716",
+      "target_path": "research/expansion/xj08-extant-case-coverage/batch01/candidates.jsonl",
+      "status": "strong_parallel",
+      "notes": "廷議/廷儀、腿彎骨內/腿膝骨肉；原著首段而痊，評本省略；另續名醫類案19卷相關引文。",
+      "new_case": false
+    },
+    {
+      "id": "B57-BS-19",
+      "case_line": 109,
+      "comment_line": 110,
+      "locator": "錢東墟",
+      "target": "XJ05-MYZ-V02-C026",
+      "target_ref": "f9ac61301a1fcc388b41a05571cf7c3d32a4dee6",
+      "target_path": "research/expansion/xj05-mingyi-zazhu/v02_s04_cases.jsonl",
+      "status": "strong_parallel",
+      "notes": "墟/圩；四庫本原著同載肩疽，另一明醫雜著影印索引顯示東圃、先患有痰，僅索引線索未讀PDF圖；疏者提出不同治法，非原案實施。",
+      "new_case": false
+    }
+  ],
+  "previous_comment_completed": {
+    "target": "XJ-NKZY-C-V1-P008-1",
+    "line": 51,
+    "notes": "疏者從好飲推兼濕熱，非原案明言；不增患者。"
+  },
+  "shared_outcome": {
+    "source_line": 103,
+    "comment_line": 105,
+    "related_ids": [
+      "XJ-NKZY-C-V1-P020-1",
+      "XJ-NKZY-C-V1-P021-1",
+      "XJ-NKZY-C-V1-P022-1",
+      "XJ-NKZY-C-V1-P023-1",
+      "XJ-NKZY-C-V1-P024-1"
+    ],
+    "status": "shared_outcome_scope_candidate",
+    "note": "後世疏者將共同拒治及死亡解為前五案；CORE正文共享語存在，不把末案截短或逐案無條件繼承死亡。口齒類要兩平行記載愈，需裁定版本/病程是否同一。"
+  },
+  "counts": {
+    "new_aligned": 19,
+    "core": 17,
+    "mingyi": 2,
+    "new_cases": 0,
+    "commentary_blocks_read": 20,
+    "cumulative_aligned": 28
+  },
+  "limits": [
+    "webpage locator not fixed raw snapshot",
+    "no new image verification",
+    "no global deduplication"
+  ]
+}
