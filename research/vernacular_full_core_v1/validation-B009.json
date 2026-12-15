@@ -1,0 +1,118 @@
+{
+  "batch_id": "VFC-B009",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "a9841234d830bf0e1bbefa3cd916bcd27a10aa19",
+  "new_batch_commit": "7584f47efe4b47775f95d5d219ba25e4363b4498",
+  "new_batch_blob": "a8699c27269aa41b071d229d7951abf4847cc170",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 146,
+  "new_records": 20,
+  "cumulative_new_records": 166,
+  "total_translated": 326,
+  "missing": 1206,
+  "isolated_total": 7,
+  "isolated_missing": 1,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 152,
+      "missing": 44,
+      "isolated": 7,
+      "isolated_missing": 1
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 163,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 255,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 423,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B010",
+  "next_pending_case_id": "XJ-NKZY-C-V2-P045-1",
+  "checks": [
+    "20 frozen texts extracted from fixed source; character-span lengths and metadata checked",
+    "20 batch records read back from fixed Git commit",
+    "pending exact ordered set difference checked",
+    "1532 unique case_ids; 306 previous translation references unchanged; 7 exclusion flags unchanged",
+    "new pointers refer to fixed batch commit/blob/line; clinical and draft flags checked",
+    "P022 signed testimony author distinguished; P030 split cases kept separate; P038/P041 cross-case references retained; P040 sampled variant not silently changed"
+  ],
+  "violations": [],
+  "prior_review_followup": [
+    {
+      "case_id": "XJ-NKZY-C-V2-P014-1",
+      "source_batch": "VFC-B008",
+      "source_translation_ref": {
+        "commit": "17e2b7f8ca00f9c1529e0dcf564621d6d5880e27",
+        "path": "research/vernacular_full_core_v1/batches/VFC-B008.jsonl",
+        "line": 13,
+        "blob": "1302d40aab2c06c8172723829952ac9f3b0121d1"
+      },
+      "source_phrase": "小便如故",
+      "current_rendering": "小便如常",
+      "proposed_rendering": "小便仍如先前一样（尚未改善）",
+      "reason": "上文为小便涩滞、滴沥；后续再兼服补中益气加麦门五味而愈。‘如故’不宜默认为恢复正常，关系到阶段性转归。旧稿已有歧义说明，但主译文宜修订。",
+      "status": "model_revision_proposed_pending_review",
+      "prior_translation_unchanged": true
+    }
+  ],
+  "limitations": [
+    "No independent expert review, new scan verification or local full corpus validation.",
+    "20 model drafts retain source uncertainties.",
+    "CI requires separate verification."
+  ]
+}
