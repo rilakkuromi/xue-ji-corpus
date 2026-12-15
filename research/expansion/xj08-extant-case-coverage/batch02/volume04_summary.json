@@ -10,7 +10,6 @@
   "strong_parallel_candidates_batch02": 33,
   "strong_parallel_candidates_volume4": 42,
   "conflicting_patient_identity": 2,
-  "other_named_person_links": 5,
   "question_series_candidate_not_counted": 1,
   "scanned_lines": [
     13,
@@ -21,5 +20,13 @@
     "39b"
   ],
   "scan_collation": "not performed; inherited existing mapping",
-  "next": "KR3e0070_024.txt"
+  "next": "KR3e0070_024.txt",
+  "related_person_not_same_patient_links": 1,
+  "same_name_different_episode_possible_links": 5,
+  "supplemental_screens": {
+    "xj05": 9009,
+    "xj02_xj03_xj06": 4725,
+    "xj07": 2394,
+    "notes": "XJ07 22 original span start anchors checked plus 16 electronic_text; SHJL two other-doctor records not included; no threshold hit is not absence of repetition"
+  }
 }
