@@ -1,0 +1,151 @@
+{
+  "batch_id": "VFC-B027",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "e34cc1eb83b8813e317c2d8a070c3ab523084e54",
+  "new_batch_commit": "330201db34cd3762d22e41dd77c5790bf096c401",
+  "new_batch_blob": "a8bc60500d250e743b0b3cbc0629611f5a386805",
+  "index_checkpoint": "cb760efb6a3a920be1f23fe2c4188d3e36e1d484",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 516,
+  "new_records": 20,
+  "cumulative_new_records": 536,
+  "total_translated": 696,
+  "missing": 836,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 92,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 423,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "wksy_volume_counts": {
+    "1": {
+      "total": 39,
+      "translated": 39,
+      "missing": 0
+    },
+    "2": {
+      "total": 118,
+      "translated": 118,
+      "missing": 0
+    },
+    "3": {
+      "total": 120,
+      "translated": 28,
+      "missing": 92
+    }
+  },
+  "next_batch": "VFC-B028",
+  "next_pending_case_id": "XJ-WKSY-C-V3-P034-1",
+  "prior_ci": [
+    {
+      "batch": "B024",
+      "commit": "6b230a5d29d09f2a798b2291c805daa9341621db",
+      "runs": [
+        {
+          "id": 49488138176,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B025",
+      "commit": "2ac049b2b4a2a9dc9c96d1fb0a75f0efc8c25793",
+      "runs": [
+        {
+          "id": 49488916344,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B026",
+      "commit": "e34cc1eb83b8813e317c2d8a070c3ab523084e54",
+      "runs": [
+        {
+          "id": 49490286206,
+          "status": "queued",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "20 frozen texts extracted from fixed CORE; blob, source locations and span lengths checked; first 20 prior pending IDs in order; exact batch readback",
+    "1532 unique coverage IDs and 836 ordered pending IDs; all 1512 other coverage lines unchanged, including all 676 previous translation refs; 7 exclusion flags unchanged; new clinical flags false",
+    "Remote coverage and pending exact readback; new references point to fixed batch commit/blob/line",
+    "P004 advice versus actual single herb; P007 delayed needle intervention; P011 refusal and death; P018 first prescription not taken in time; P020 episodes and third-party treatment separated; P027 general theory distinguished from case treatment; P028 differing historical reasoning preserved; P029 residual drainage and recurrence"
+  ],
+  "violations": [],
+  "limitations": [
+    "No independent expert review, new scan verification or local full corpus validation.",
+    "Historical high-risk interventions and dosage retained in frozen source; translation does not repeat operational dosage.",
+    "CI requires separate verification."
+  ]
+}
