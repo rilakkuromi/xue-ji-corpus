@@ -1,0 +1,64 @@
+{
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "940f1925441250b54cbb997b2a8a091d927d9413",
+  "lines_scanned": [
+    1,
+    889
+  ],
+  "leaf_range": [
+    "1a",
+    "49b"
+  ],
+  "work_volume": 7,
+  "sections": {
+    "執吐": 12,
+    "寒吐&KR0938;逆": 7,
+    "霍亂吐瀉": 13,
+    "冷瀉": 7,
+    "熱瀉": 11,
+    "食瀉": 9,
+    "驚瀉": 5,
+    "諸痢": 10,
+    "瘧": 12
+  },
+  "records": 86,
+  "new_records": 86,
+  "first_person_candidates": 35,
+  "context_candidates": 51,
+  "nonindividual_leads_not_counted": 2,
+  "verified_source_span_records": 86,
+  "whole_work_registered_candidates": 397,
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "pairs": {
+    "CORE": 131752,
+    "MYZ05": 4128,
+    "WYG055": 3268,
+    "WYG056": 3956,
+    "WYG057": 6536,
+    "WYG058": 5332,
+    "WYG059": 6192,
+    "WYG060_current": 3655
+  },
+  "total_pairs": 164819,
+  "threshold_hits": 17,
+  "reviews": {
+    "possible_parallel_more_evidence_needed": 5,
+    "weak_overlap_not_merged": 9,
+    "strong_parallel_candidate": 2,
+    "attribution_or_identity_conflict_not_merged": 1
+  },
+  "prior_gap_check": {
+    "scope": "WYG059 B13+B14 72 × MYZ05 B03 6",
+    "pairs": 432,
+    "hits": 0
+  },
+  "method": "Complete multiline CORE prose, Han trigram containment >=0.30; review all hits; no merge. Source spans zero-based Unicode codepoints, end exclusive.",
+  "limitations": [
+    "卷首题名电子原读執吐，后文自称熱吐；待书影核。",
+    "L0370与CORE妇人案身份冲突；L0802/L0822小便/大便异文待书影。",
+    "B13与MYZ05 B04的42条仍未比；54、63及其他专项待补。",
+    "未新图读；候选非独立案，魃病仅通论未识别个案。"
+  ],
+  "next": "四库61卷首"
+}
