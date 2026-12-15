@@ -1,0 +1,48 @@
+{
+  "strategy": "V2 extraction first",
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "57401f07b9a0f546fba866f9993dfba2532ad03b",
+  "lines_scanned": [
+    1,
+    960
+  ],
+  "leaf_range": [
+    "1a",
+    "53b"
+  ],
+  "work_volume_label_transcribed": "丸",
+  "work_volume_parallel_candidate": 11,
+  "sections": {
+    "腫瘍": 0,
+    "潰痬": 0,
+    "胎毒發丹": 12,
+    "傷寒發丹": 11,
+    "胎毒瘡瘍": 14,
+    "熱毒瘡瘍": 13,
+    "胎毒瘰&KR1031;": 6,
+    "熱毒瘰&KR1031;": 13,
+    "驚風結核": 5,
+    "胎毒瘡疥": 6,
+    "熱毒瘡疥": 5,
+    "諸疳瘡疥": 7,
+    "諸疳口瘡": 7,
+    "熱毒口瘡": 6
+  },
+  "records": 105,
+  "new_records": 105,
+  "attribution": {
+    "first_person_candidate": 34,
+    "context_candidate": 71
+  },
+  "nonindividual_leads_not_counted": 7,
+  "verified_source_span_records": 105,
+  "verified_lead_spans": 7,
+  "whole_work_registered_candidates": 713,
+  "cross_work_screen_status": "pending_phase_2",
+  "limitations": [
+    "卷端電子原題丸，XJ03圖讀九，印本對應十一；不默改原題。",
+    "傷寒發丹篇標題與正文傷食發丹不同；保留底本標題。",
+    "本卷有多組疑似重出，未合併；案末泛論另列，未新圖讀。"
+  ],
+  "next": "四庫65"
+}
