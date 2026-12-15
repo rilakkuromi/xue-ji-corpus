@@ -1,0 +1,114 @@
+{
+  "batch_id": "VFC-B017",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "1d7a6234f4e8d8e5537702ae3f2dac107301f625",
+  "new_batch_commit": "382ebb35c78da7cba6036bf091b27406482f1d34",
+  "new_batch_blob": "0f47389e19b40ec26cb3341a40091999aa124e2e",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 310,
+  "new_records": 20,
+  "cumulative_new_records": 330,
+  "total_translated": 490,
+  "missing": 1042,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 122,
+      "missing": 43,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 255,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 423,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "nkcz_volume_counts": [
+    {
+      "volume": 1,
+      "total": 123,
+      "translated": 123,
+      "missing": 0
+    },
+    {
+      "volume": 2,
+      "total": 62,
+      "translated": 19,
+      "missing": 43
+    }
+  ],
+  "next_batch": "VFC-B018",
+  "next_pending_case_id": "XJ-NKCZ-C-V2-P027-1",
+  "checks": [
+    "20 frozen texts extracted from fixed source; character-span lengths and metadata checked",
+    "20 batch records read back from fixed Git commit",
+    "pending exact ordered set difference checked",
+    "1532 unique case_ids; 470 previous translation references unchanged; 7 exclusion flags unchanged",
+    "new pointers refer to fixed batch commit/blob/line; clinical and draft flags checked",
+    "NKCZ V1 no missing cases; 18 V2 cases translated; P008 punctuation uncertainty retained; P020 narrator Chen Xun and physician Xue Ji distinguished; P023 two case spans and three distinct birth narratives preserved; P003/P023 historical causal explanations not modern facts; P018/P026 historical obstetric drug references not clinical guidance"
+  ],
+  "violations": [],
+  "limitations": [
+    "No independent expert review, new scan verification or local full corpus validation.",
+    "Historical obstetric interventions described as records, not procedural instructions; exact source retained in frozen_case_text. Clinical safety flag remains false.",
+    "CI requires separate verification."
+  ]
+}
