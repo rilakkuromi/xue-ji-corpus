@@ -42,5 +42,18 @@
     "楊梅瘡第418行又一小兒按字符分為獨立個別記錄；發癍癸丑歲群體敘事不計數；頭面瘡兩條先君判斷保留他醫標記。",
     "未新圖讀，未查重，跨書歸屬及嵌入通論邊界待第二階段。"
   ],
-  "next": "四庫66"
+  "next": "四庫66",
+  "boundary_revisions": [
+    {
+      "candidate_id": "XJ08-BYCY20-WYG065-L0193",
+      "lead_id": "XJ08-BYCY20-WYG065-L0193-NOTE",
+      "line": 198,
+      "old_cut": 3,
+      "new_cut": 20,
+      "reason": "first 此 misidentified; outcome belongs to case",
+      "old_candidate_blob": "73878c3b4469f557c37f498aa29ded904b153610",
+      "old_lead_blob": "ea6dc72ade0e118823268fc522ae2974c83b2d6b",
+      "record_count_delta": 0
+    }
+  ]
 }
