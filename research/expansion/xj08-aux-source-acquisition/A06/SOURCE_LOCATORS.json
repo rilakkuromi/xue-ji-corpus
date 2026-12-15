@@ -1,0 +1,75 @@
+{
+  "schema": "xj08-aux-a06-source-locators-v1",
+  "date": "2026-12-15",
+  "A05_verified_ref": "3acce603650f56cfd53d30ea5ed55b5faa0536d2",
+  "mainline_read": "e0726e0db7d9e1a9619215763a2bf3719c008426",
+  "sources": [
+    {
+      "title": "彙輯薛氏内科醫案",
+      "holder": "大阪府立中之島図書館・石崎文庫",
+      "shelf": "石崎692/106/#",
+      "digitization": "DIG-OPNL-94131",
+      "doi": "https://doi.org/10.20730/300096960",
+      "IIIF_manifest": "https://kokusho.nijl.ac.jp/biblio/300096960/manifest",
+      "manifest_bytes": 324265,
+      "manifest_sha256": "6049eda71f3155caa76ad1cbf57a5f538010df5226c7ca94bb83d222f4ec52de",
+      "canvas_count": 340,
+      "record_date": "承応2（1653）",
+      "rights": "No Copyright – Contractual Restrictions; not archived to GitHub",
+      "rights_url": "https://kokusho.nijl.ac.jp/page/list-opnl.html",
+      "permission_route": "https://www.library.pref.osaka.jp/site/osaka/shuppan-keisai.html",
+      "useful_frames": [
+        {
+          "frame": 12,
+          "anchors": "右黃承昊崇禎己卯秋题；左凡例，内科摘要为主、附明医杂著"
+        },
+        {
+          "frame": 15,
+          "anchors": "左卷上卷端，右目录末列末卷附方"
+        },
+        {
+          "frame": 277,
+          "anchors": "右承應二癸巳正月荒木利兵衛開板"
+        },
+        {
+          "frame": 280,
+          "anchors": "左《評註薛氏醫案附方卷上》卷端"
+        },
+        {
+          "frame": 337,
+          "anchors": "右外版心见「附方」「卷下」，正文已实见"
+        },
+        {
+          "frame": 339,
+          "anchors": "附方终段，非明确尾题；340末封"
+        }
+      ]
+    },
+    {
+      "title": "評註薛氏醫案 卷五及附方上下",
+      "holder": "春日井市図書館",
+      "collection": "医書の部",
+      "catalog_url": "https://www.kasugai-lib.jp/TOSHOW/pdf/collection/isho.pdf#page=2",
+      "catalog_bytes": 96596,
+      "catalog_sha256": "a8d3d778aee85c3c7a72367b0056f787f213e6483cc8bb981afeca9608be96d4",
+      "status": "catalog_original_read_no_book_scan",
+      "shelf_or_list": [
+        {
+          "no": 394,
+          "label": "10-3 卷五"
+        },
+        {
+          "no": 397,
+          "label": "11-1 附方卷上",
+          "listed_date": "1671（寬文11年3月）"
+        },
+        {
+          "no": 398,
+          "label": "11-2 附方卷下",
+          "listed_date": "1671（寬文11年3月）"
+        }
+      ],
+      "scope": "卷五日期栏空白，不能仅因相邻条目就断为1671；无图版或新增病例定案。"
+    }
+  ]
+}
