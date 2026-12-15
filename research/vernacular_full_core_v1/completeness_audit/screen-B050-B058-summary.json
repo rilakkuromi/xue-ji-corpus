@@ -1,0 +1,13 @@
+{
+  "base": "29d7a6beb5008fe4d3fa54d2cd13b58560531033",
+  "range": "VFC-B050–B058",
+  "expected_full_scope": 1310,
+  "records_screened": 182,
+  "counts": {
+    "no_heuristic_hit_pending_semantic_review": 169,
+    "candidate_pending_review": 9,
+    "revision_already_indexed": 4
+  },
+  "remaining_unscreened": 1128,
+  "method": "Explicit omission-cue and literal numeral-unit comparison; no semantic or expert validation. False positives and false negatives possible."
+}
