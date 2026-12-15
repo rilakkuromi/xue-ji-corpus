@@ -1,0 +1,58 @@
+{
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "7762e4da01d4d4431132bb29d82294d2031c5acb",
+  "lines_scanned": [
+    1,
+    870
+  ],
+  "leaf_range": [
+    "1a",
+    "48b"
+  ],
+  "work_volume": 4,
+  "sections": {
+    "風熱風症": 0,
+    "痙症": 9,
+    "夜啼": 3,
+    "悲哭": 4,
+    "胎症": 0,
+    "解顱&KR0479;塡&KR0479;陷": 8,
+    "目内症": 37,
+    "耳症": 6,
+    "鼻塞鼻䘐": 9,
+    "龜胸龜背": 0
+  },
+  "records": 76,
+  "first_person_candidates": 23,
+  "context_candidates": 52,
+  "explicit_other_practitioner": 1,
+  "grouped_narratives": 2,
+  "stated_group_patients": 4,
+  "verified_source_span_records": 78,
+  "volume_total_individual_candidates": 76,
+  "whole_work_registered_candidates": 180,
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "pairs": {
+    "CORE": 116432,
+    "WYG055": 2888,
+    "MYZ05": 3648,
+    "WYG056": 3496,
+    "WYG057_current": 2850
+  },
+  "threshold_hits": 27,
+  "reviews": {
+    "strong_parallel_candidate": 14,
+    "possible_parallel_more_evidence_needed": 5,
+    "weak_overlap_not_merged": 7,
+    "identity_conflict_not_merged": 1
+  },
+  "method": "Complete multiline CORE case prose; Unicode Han trigram containment >=0.30; all threshold hits read; no merge",
+  "limitations": [
+    "L0051先兄判断，后续治疗者未详",
+    "L0153案尾泛论保留；L087–089、L440–442二人共治另列",
+    "电子首轮，未图读；其他专项尚未全量比对；未对共治群组进行自动筛查",
+    "阈值未命中不能排除重出，尤其异名及不同叙事片段"
+  ],
+  "next": "四库58已有局部三条记录，先取旧案及源文定位，完整首筛并避免重计"
+}
