@@ -1,0 +1,28 @@
+{
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "b354ed1fbb0112caa471d00372ce88d9fa25761e",
+  "lines_scanned": [
+    1,
+    323
+  ],
+  "leaf_range": [
+    "1a",
+    "18b"
+  ],
+  "records": 18,
+  "first_person_candidates": 8,
+  "context_candidates": 10,
+  "case_like_lead": 1,
+  "comparison": {
+    "pool": "MYZ volume 5",
+    "rows": 48,
+    "pairs": 864,
+    "hits": 6
+  },
+  "next": "KR3e0070_055.txt line324 唇口蠕動",
+  "limitations": [
+    "四库序号55不是已裁定原书卷号",
+    "未完成全卷、CORE、其他专项去重或原件图读",
+    "不把第一人称默认薛己亲诊"
+  ]
+}
