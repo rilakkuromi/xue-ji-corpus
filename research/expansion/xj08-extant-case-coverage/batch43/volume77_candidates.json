@@ -1,0 +1,3343 @@
+{
+  "schema": "xj08-electronic-candidate-b43",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_077.txt",
+    "blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+    "raw_lines": 1141,
+    "offset_convention": "zero-based Unicode code points in each physical raw line before terminal ¶; exclusive end; page markers excluded",
+    "source_attribution": "Kanseki Repository KR3e0070; CC BY-SA 4.0 research derivative; source glyphs retained"
+  },
+  "coverage": "1–1141 entire WYG volume 77, 小兒痘疹方論, including 類集疹痘已效名方 and 附方",
+  "counts": {
+    "all_occurrences": 68,
+    "xue_related_candidates": 68,
+    "roles": {
+      "other_physician": 7,
+      "father": 25,
+      "first_person": 11,
+      "annotation_context": 24,
+      "other_physician_and_narrator": 1
+    },
+    "noncase_notes": 5,
+    "prior_xj02_window_overlap": 8
+  },
+  "candidates": [
+    {
+      "candidate_id": "XJ08-WYG077-L0069",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L69-L73",
+      "section": "論痘疹治法",
+      "leaf_start": "4a",
+      "leaf_end": "4b",
+      "role": "other_physician",
+      "working_text": "一小兒出痘不起發紅活腹脹瀉渴皆以為不治施院使為表裡虚寒用十二味異功散一劑即起發紅活諸症頓退又用參茋内托散貫膿而靨",
+      "evidence_spans": [
+        {
+          "line": 69,
+          "leaf": "4a",
+          "start_char": 20,
+          "end_char_exclusive": 21,
+          "quote": "一"
+        },
+        {
+          "line": 71,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "小兒出痘不起發紅活腹脹瀉渴皆以為不治施院"
+        },
+        {
+          "line": 72,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "使為表裡虚寒用十二味異功散一劑即起發紅活"
+        },
+        {
+          "line": 73,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 16,
+          "quote": "諸症頓退又用參茋内托散貫膿而靨"
+        }
+      ],
+      "attribution_status": "third_party_treatment_in_annotation",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": true,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0073",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L73-L77",
+      "section": "論痘疹治法",
+      "leaf_start": "4b",
+      "leaf_end": "4b",
+      "role": "other_physician",
+      "working_text": "儒者薛戒甫子五歲出痘三四日下紫血十數滴至八日不止而瘡不起御醫錢春林謂脾氣虚寒用木香散二劑用丁香十一粒人參五錢一日服之次日痘皆起而有膿由是血漸止二十餘日而愈",
+      "evidence_spans": [
+        {
+          "line": 73,
+          "leaf": "4b",
+          "start_char": 17,
+          "end_char_exclusive": 21,
+          "quote": "儒者薛戒"
+        },
+        {
+          "line": 74,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "甫子五歲出痘三四日下紫血十數滴至八日不止"
+        },
+        {
+          "line": 75,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "而瘡不起御醫錢春林謂脾氣虚寒用木香散二劑"
+        },
+        {
+          "line": 76,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "用丁香十一粒人參五錢一日服之次日痘皆起而"
+        },
+        {
+          "line": 77,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 14,
+          "quote": "有膿由是血漸止二十餘日而愈"
+        }
+      ],
+      "attribution_status": "third_party_treatment_in_annotation",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": true,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0077",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L77-L82",
+      "section": "論痘疹治法",
+      "leaf_start": "4b",
+      "leaf_end": "5a",
+      "role": "father",
+      "working_text": "一小兒起發紅活但不時作痒口乾作渴便血面赤發熱先君謂腸胃有熱先用濟生犀角地黄湯加柴胡一劑諸症漸退形體倦怠此邪氣去而形氣虚弱耳用四君子湯加當歸黄茋紅花二劑而安",
+      "evidence_spans": [
+        {
+          "line": 77,
+          "leaf": "4b",
+          "start_char": 15,
+          "end_char_exclusive": 21,
+          "quote": "一小兒起發紅"
+        },
+        {
+          "line": 78,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "活但不時作痒口乾作渴便血面赤發熱先君謂腸"
+        },
+        {
+          "line": 80,
+          "leaf": "5a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "胃有熱先用濟生犀角地黄湯加柴胡一劑諸症漸"
+        },
+        {
+          "line": 81,
+          "leaf": "5a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "退形體倦怠此邪氣去而形氣虚弱耳用四君子湯"
+        },
+        {
+          "line": 82,
+          "leaf": "5a",
+          "start_char": 1,
+          "end_char_exclusive": 12,
+          "quote": "加當歸黄茋紅花二劑而安"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": true,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0082",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L82-L85",
+      "section": "論痘疹治法",
+      "leaf_start": "5a",
+      "leaf_end": "5a",
+      "role": "father",
+      "working_text": "一小兒痘瘡赤痛煩熱作渴或便血或䘐血先君用犀角地黄湯而血愈又用紫草快㿀湯加黄茋芍藥而愈後瘡痕色白用四君歸茋治之而痊",
+      "evidence_spans": [
+        {
+          "line": 82,
+          "leaf": "5a",
+          "start_char": 13,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘瘡赤痛煩"
+        },
+        {
+          "line": 83,
+          "leaf": "5a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "熱作渴或便血或䘐血先君用犀角地黄湯而血愈"
+        },
+        {
+          "line": 84,
+          "leaf": "5a",
+          "start_char": 1,
+          "end_char_exclusive": 20,
+          "quote": "又用紫草快㿀湯加黄茋芍藥而愈後瘡痕色白"
+        },
+        {
+          "line": 85,
+          "leaf": "5a",
+          "start_char": 1,
+          "end_char_exclusive": 10,
+          "quote": "用四君歸茋治之而痊"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": true,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0085",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L85-L89",
+      "section": "論痘疹治法",
+      "leaf_start": "5a",
+      "leaf_end": "5b",
+      "role": "first_person",
+      "working_text": "一小兒出痘吐血其痘赤痛如錐或瘡出血余謂肝火熾盛用小柴胡湯加生地一劑隨用濟生犀角地黄湯一劑頓愈又用芹菜汁而痊",
+      "evidence_spans": [
+        {
+          "line": 85,
+          "leaf": "5a",
+          "start_char": 11,
+          "end_char_exclusive": 21,
+          "quote": "一小兒出痘吐血其痘赤"
+        },
+        {
+          "line": 86,
+          "leaf": "5a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "痛如錐或瘡出血余謂肝火熾盛用小柴胡湯加生"
+        },
+        {
+          "line": 87,
+          "leaf": "5a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "地一劑隨用濟生犀角地黄湯一劑頓愈又用芹菜"
+        },
+        {
+          "line": 89,
+          "leaf": "5b",
+          "start_char": 1,
+          "end_char_exclusive": 4,
+          "quote": "汁而痊"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": true,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0089",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L89-L92",
+      "section": "論痘疹治法",
+      "leaf_start": "5b",
+      "leaf_end": "5b",
+      "role": "father",
+      "working_text": "一小兒痘瘡下血而不起發先君謂氣血不足用紫草快㿀湯加參茋歸术治之血止瘡起但貫膿遲緩用八珍湯倍加參茋數劑瘡靨而根白痒此氣血虚而熱也用八珍湯二十餘劑而愈",
+      "evidence_spans": [
+        {
+          "line": 89,
+          "leaf": "5b",
+          "start_char": 5,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘瘡下血而不起發先君謂氣血"
+        },
+        {
+          "line": 90,
+          "leaf": "5b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "不足用紫草快㿀湯加參茋歸术治之血止瘡起但"
+        },
+        {
+          "line": 91,
+          "leaf": "5b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "貫膿遲緩用八珍湯倍加參茋數劑瘡靨而根白痒"
+        },
+        {
+          "line": 92,
+          "leaf": "5b",
+          "start_char": 1,
+          "end_char_exclusive": 18,
+          "quote": "此氣血虚而熱也用八珍湯二十餘劑而愈"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": true,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0092",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L92-L95",
+      "section": "論痘疹治法",
+      "leaf_start": "5b",
+      "leaf_end": "5b",
+      "role": "father",
+      "working_text": "一小兒痘疹大便下血小便甚赤瘡顆色赤發熱飲冷先君謂熱毒鬰滯先用八正散一劑後用解毒防風湯一劑頓愈又飲芹菜汁而全痊",
+      "evidence_spans": [
+        {
+          "line": 92,
+          "leaf": "5b",
+          "start_char": 19,
+          "end_char_exclusive": 22,
+          "quote": "一小兒"
+        },
+        {
+          "line": 93,
+          "leaf": "5b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "痘疹大便下血小便甚赤瘡顆色赤發熱飲冷先君"
+        },
+        {
+          "line": 94,
+          "leaf": "5b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "謂熱毒鬰滯先用八正散一劑後用解毒防風湯一"
+        },
+        {
+          "line": 95,
+          "leaf": "5b",
+          "start_char": 1,
+          "end_char_exclusive": 12,
+          "quote": "劑頓愈又飲芹菜汁而全痊"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": true,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0095",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L95-L99",
+      "section": "論痘疹治法",
+      "leaf_start": "5b",
+      "leaf_end": "6a",
+      "role": "first_person",
+      "working_text": "一小兒痘正發而便血倦怠少食作渴飲湯余謂倦怠便血此脾虚而不能攝血也少食作渴此脾虚而津液短少也用五味異功散加升麻紫草治之而愈",
+      "evidence_spans": [
+        {
+          "line": 95,
+          "leaf": "5b",
+          "start_char": 13,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘正發而便"
+        },
+        {
+          "line": 96,
+          "leaf": "5b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "血倦怠少食作渴飲湯余謂倦怠便血此脾虚而不"
+        },
+        {
+          "line": 98,
+          "leaf": "6a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "能攝血也少食作渴此脾虚而津液短少也用五味"
+        },
+        {
+          "line": 99,
+          "leaf": "6a",
+          "start_char": 1,
+          "end_char_exclusive": 13,
+          "quote": "異功散加升麻紫草治之而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": true,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0099",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L99-L102",
+      "section": "論痘疹治法",
+      "leaf_start": "6a",
+      "leaf_end": "6a",
+      "role": "father",
+      "working_text": "一小兒便血腹脹困倦發熱口乾飲湯四肢逆冷先君以為脾氣虚寒不能攝血用五味異功散加丁香十粒炮薑五分二劑血止痘貫而靨",
+      "evidence_spans": [
+        {
+          "line": 99,
+          "leaf": "6a",
+          "start_char": 14,
+          "end_char_exclusive": 21,
+          "quote": "一小兒便血腹脹"
+        },
+        {
+          "line": 100,
+          "leaf": "6a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "困倦發熱口乾飲湯四肢逆冷先君以為脾氣虚寒"
+        },
+        {
+          "line": 101,
+          "leaf": "6a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "不能攝血用五味異功散加丁香十粒炮薑五分二"
+        },
+        {
+          "line": 102,
+          "leaf": "6a",
+          "start_char": 1,
+          "end_char_exclusive": 8,
+          "quote": "劑血止痘貫而靨"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0102",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L102-L104",
+      "section": "論痘疹治法",
+      "leaf_start": "6a",
+      "leaf_end": "6a",
+      "role": "father",
+      "working_text": "一小兒七歲患痘瘡腹脹八九日矣先君云當急補脾主不信仍服消毒之藥忽大便下血甚多而歿",
+      "evidence_spans": [
+        {
+          "line": 102,
+          "leaf": "6a",
+          "start_char": 9,
+          "end_char_exclusive": 21,
+          "quote": "一小兒七歲患痘瘡腹脹八九"
+        },
+        {
+          "line": 103,
+          "leaf": "6a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "日矣先君云當急補脾主不信仍服消毒之藥忽大"
+        },
+        {
+          "line": 104,
+          "leaf": "6a",
+          "start_char": 1,
+          "end_char_exclusive": 8,
+          "quote": "便下血甚多而歿"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0104",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L104-L107",
+      "section": "論痘疹治法",
+      "leaf_start": "6a",
+      "leaf_end": "6b",
+      "role": "father",
+      "working_text": "一小兒作渴泄瀉發熱飲冷唇舌皺裂瀉糞穢臭先君以為内熱所作用前胡枳殻散稍愈又用清涼飲加漏蘆乳母服之兒頓安",
+      "evidence_spans": [
+        {
+          "line": 104,
+          "leaf": "6a",
+          "start_char": 9,
+          "end_char_exclusive": 21,
+          "quote": "一小兒作渴泄瀉發熱飲冷唇"
+        },
+        {
+          "line": 105,
+          "leaf": "6a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "舌皺裂瀉糞穢臭先君以為内熱所作用前胡枳殻"
+        },
+        {
+          "line": 107,
+          "leaf": "6b",
+          "start_char": 1,
+          "end_char_exclusive": 19,
+          "quote": "散稍愈又用清涼飲加漏蘆乳母服之兒頓安"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0125",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L125-L129",
+      "section": "論痘疹治法",
+      "leaf_start": "7b",
+      "leaf_end": "7b",
+      "role": "annotation_context",
+      "working_text": "一婦人患時疫將愈更出痘瘡大起發體倦痛甚則昏憒煩渴飲湯不思食用十全大補湯及朱砂末其痛頓止食進體徤仍用前湯倍加參茋十餘劑而貫膿又數劑而愈",
+      "evidence_spans": [
+        {
+          "line": 125,
+          "leaf": "7b",
+          "start_char": 19,
+          "end_char_exclusive": 21,
+          "quote": "一婦"
+        },
+        {
+          "line": 126,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "人患時疫將愈更出痘瘡大起發體倦痛甚則昏憒"
+        },
+        {
+          "line": 127,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "煩渴飲湯不思食用十全大補湯及朱砂末其痛頓"
+        },
+        {
+          "line": 128,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "止食進體徤仍用前湯倍加參茋十餘劑而貫膿又"
+        },
+        {
+          "line": 129,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 5,
+          "quote": "數劑而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0129",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L129-L134",
+      "section": "論痘疹治法",
+      "leaf_start": "7b",
+      "leaf_end": "8a",
+      "role": "annotation_context",
+      "working_text": "一姙婦發熱作渴遍身骨節作痛用仙方活命飲二劑諸症稍愈至十一日出痘百餘顆形氣甚倦用紫草木香散又出少許但口乾作渴用人參白木散而渴止用八珍湯加丹皮柴胡而貫膿後去丹皮柴胡倍加參茋數劑而痘靨",
+      "evidence_spans": [
+        {
+          "line": 129,
+          "leaf": "7b",
+          "start_char": 6,
+          "end_char_exclusive": 21,
+          "quote": "一姙婦發熱作渴遍身骨節作痛用仙"
+        },
+        {
+          "line": 130,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "方活命飲二劑諸症稍愈至十一日出痘百餘顆形"
+        },
+        {
+          "line": 131,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "氣甚倦用紫草木香散又出少許但口乾作渴用人"
+        },
+        {
+          "line": 132,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "參白木散而渴止用八珍湯加丹皮柴胡而貫膿後"
+        },
+        {
+          "line": 134,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 15,
+          "quote": "去丹皮柴胡倍加參茋數劑而痘靨"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0134",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L134-L138",
+      "section": "論痘疹治法",
+      "leaf_start": "8a",
+      "leaf_end": "8a",
+      "role": "first_person",
+      "working_text": "一男子年將三十出痘根窠赤痛發熱作渴服紫草飲之類前症益甚痘裂出血余用小柴胡加生地犀角二劑諸症頓減又用聖濟犀角地黄湯而貫膿再用八珍湯而結痂",
+      "evidence_spans": [
+        {
+          "line": 134,
+          "leaf": "8a",
+          "start_char": 16,
+          "end_char_exclusive": 21,
+          "quote": "一男子年將"
+        },
+        {
+          "line": 135,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "三十出痘根窠赤痛發熱作渴服紫草飲之類前症"
+        },
+        {
+          "line": 136,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "益甚痘裂出血余用小柴胡加生地犀角二劑諸症"
+        },
+        {
+          "line": 137,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "頓減又用聖濟犀角地黄湯而貫膿再用八珍湯而"
+        },
+        {
+          "line": 138,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 3,
+          "quote": "結痂"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0138",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L138-L140",
+      "section": "論痘疹治法",
+      "leaf_start": "8a",
+      "leaf_end": "8a",
+      "role": "father",
+      "working_text": "一小兒煩躁飲冷不止先君用濟生犀角地黄湯頓愈後渴而喜熱又用當歸補血湯而痊惟倦怠少食用七味白术散而瘥",
+      "evidence_spans": [
+        {
+          "line": 138,
+          "leaf": "8a",
+          "start_char": 4,
+          "end_char_exclusive": 21,
+          "quote": "一小兒煩躁飲冷不止先君用濟生犀角地"
+        },
+        {
+          "line": 139,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "黄湯頓愈後渴而喜熱又用當歸補血湯而痊惟倦"
+        },
+        {
+          "line": 140,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 12,
+          "quote": "怠少食用七味白术散而瘥"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0140",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L140-L143",
+      "section": "論痘疹治法",
+      "leaf_start": "8a",
+      "leaf_end": "8b",
+      "role": "father",
+      "working_text": "一小兒患此飲冷不止或痘脹痛先君用濟生犀角地黄湯并芹菜汁而頓愈",
+      "evidence_spans": [
+        {
+          "line": 140,
+          "leaf": "8a",
+          "start_char": 13,
+          "end_char_exclusive": 21,
+          "quote": "一小兒患此飲冷不"
+        },
+        {
+          "line": 141,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "止或痘脹痛先君用濟生犀角地黄湯并芹菜汁而"
+        },
+        {
+          "line": 143,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 3,
+          "quote": "頓愈"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0149",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L149-L152",
+      "section": "論痘疹治法",
+      "leaf_start": "8b",
+      "leaf_end": "9a",
+      "role": "other_physician",
+      "working_text": "一小兒九歲出痘六日痒塌寒戰院使錢宻庵用十一味木香散二劑貫膿用參茋托裡散而靨後痕白作痒用十全大補湯而愈",
+      "evidence_spans": [
+        {
+          "line": 149,
+          "leaf": "8b",
+          "start_char": 7,
+          "end_char_exclusive": 21,
+          "quote": "一小兒九歲出痘六日痒塌寒戰院"
+        },
+        {
+          "line": 150,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "使錢宻庵用十一味木香散二劑貫膿用參茋托裡"
+        },
+        {
+          "line": 152,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 17,
+          "quote": "散而靨後痕白作痒用十全大補湯而愈"
+        }
+      ],
+      "attribution_status": "third_party_treatment_in_annotation",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0152",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L152-L155",
+      "section": "論痘疹治法",
+      "leaf_start": "9a",
+      "leaf_end": "9a",
+      "role": "first_person",
+      "working_text": "一小兒痘瘡膿未滿面赤作痒余謂氣血虚而有熱欲用溫補之劑不信乃服清熱之藥至十三日瘡痕色赤虚煩作渴腹痛不食手足逆冷而殁",
+      "evidence_spans": [
+        {
+          "line": 152,
+          "leaf": "9a",
+          "start_char": 18,
+          "end_char_exclusive": 21,
+          "quote": "一小兒"
+        },
+        {
+          "line": 153,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "痘瘡膿未滿面赤作痒余謂氣血虚而有熱欲用溫"
+        },
+        {
+          "line": 154,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "補之劑不信乃服清熱之藥至十三日瘡痕色赤虚"
+        },
+        {
+          "line": 155,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 14,
+          "quote": "煩作渴腹痛不食手足逆冷而殁"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0155",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L155-L158",
+      "section": "論痘疹治法",
+      "leaf_start": "9a",
+      "leaf_end": "9a",
+      "role": "annotation_context",
+      "working_text": "一小兒未過歲瘡痘焮痛出血哭不能已診其母有肝火先用小柴胡加山梔生地與母服子飲數滴頓愈又用加味逍遥散而痊",
+      "evidence_spans": [
+        {
+          "line": 155,
+          "leaf": "9a",
+          "start_char": 15,
+          "end_char_exclusive": 21,
+          "quote": "一小兒未過歲"
+        },
+        {
+          "line": 156,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "瘡痘焮痛出血哭不能已診其母有肝火先用小柴"
+        },
+        {
+          "line": 157,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 22,
+          "quote": "胡加山梔生地與母服子飲數滴頓愈又用加味逍遥"
+        },
+        {
+          "line": 158,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 4,
+          "quote": "散而痊"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0158",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L158-L161",
+      "section": "論痘疹治法",
+      "leaf_start": "9a",
+      "leaf_end": "9b",
+      "role": "father",
+      "working_text": "一小兒出痘内有痘疔數枚雖挑破出黑血熱毒不解餘痘不發皆以為不治先君以仙方活命飲徐灌一劑痘疔解而諸痘亦愈",
+      "evidence_spans": [
+        {
+          "line": 158,
+          "leaf": "9a",
+          "start_char": 5,
+          "end_char_exclusive": 21,
+          "quote": "一小兒出痘内有痘疔數枚雖挑破出黑"
+        },
+        {
+          "line": 159,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "血熱毒不解餘痘不發皆以為不治先君以仙方活"
+        },
+        {
+          "line": 161,
+          "leaf": "9b",
+          "start_char": 1,
+          "end_char_exclusive": 15,
+          "quote": "命飲徐灌一劑痘疔解而諸痘亦愈"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0161",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L161-L164",
+      "section": "論痘疹治法",
+      "leaf_start": "9b",
+      "leaf_end": "9b",
+      "role": "father",
+      "working_text": "一小兒痘疔患在臀間色黑大痛挑出黑血仍復堅痛皆以為不治先君用隔蒜灸數壯痛止色淡而軟挑出黑血甚多灌以活命飲患處及諸痘貫膿而愈",
+      "evidence_spans": [
+        {
+          "line": 161,
+          "leaf": "9b",
+          "start_char": 16,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘疔"
+        },
+        {
+          "line": 162,
+          "leaf": "9b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "患在臀間色黑大痛挑出黑血仍復堅痛皆以為不"
+        },
+        {
+          "line": 163,
+          "leaf": "9b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "治先君用隔蒜灸數壯痛止色淡而軟挑出黑血甚"
+        },
+        {
+          "line": 164,
+          "leaf": "9b",
+          "start_char": 1,
+          "end_char_exclusive": 16,
+          "quote": "多灌以活命飲患處及諸痘貫膿而愈"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0168",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L168-L174",
+      "section": "論痘疹治法",
+      "leaf_start": "9b",
+      "leaf_end": "10a",
+      "role": "first_person",
+      "working_text": "一儒者年三十餘因勞役倦怠發熱服補中益氣湯數劑發赤㸃以為㿀另服升麻葛根湯一劑更加惡寒仍服益氣湯四劑至九日出痘甚多余用八珍湯加黄茋白芷紫草四劑至二十日膿始貫用十全大補湯月餘而靨",
+      "evidence_spans": [
+        {
+          "line": 168,
+          "leaf": "9b",
+          "start_char": 16,
+          "end_char_exclusive": 21,
+          "quote": "一儒者年三"
+        },
+        {
+          "line": 170,
+          "leaf": "10a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "十餘因勞役倦怠發熱服補中益氣湯數劑發赤㸃"
+        },
+        {
+          "line": 171,
+          "leaf": "10a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "以為㿀另服升麻葛根湯一劑更加惡寒仍服益氣"
+        },
+        {
+          "line": 172,
+          "leaf": "10a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "湯四劑至九日出痘甚多余用八珍湯加黄茋白芷"
+        },
+        {
+          "line": 173,
+          "leaf": "10a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "紫草四劑至二十日膿始貫用十全大補湯月餘而"
+        },
+        {
+          "line": 174,
+          "leaf": "10a",
+          "start_char": 1,
+          "end_char_exclusive": 2,
+          "quote": "靨"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0181",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L181-L183",
+      "section": "論痘疹治法",
+      "leaf_start": "10b",
+      "leaf_end": "10b",
+      "role": "first_person",
+      "working_text": "一小兒第五日不紅活至九日貫膿不滿余謂氣血虚弱用十全大補湯治之庻無後患不信至脱痂痕作痒色白至十四日而殁",
+      "evidence_spans": [
+        {
+          "line": 181,
+          "leaf": "10b",
+          "start_char": 6,
+          "end_char_exclusive": 21,
+          "quote": "一小兒第五日不紅活至九日貫膿不"
+        },
+        {
+          "line": 182,
+          "leaf": "10b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "滿余謂氣血虚弱用十全大補湯治之庻無後患不"
+        },
+        {
+          "line": 183,
+          "leaf": "10b",
+          "start_char": 1,
+          "end_char_exclusive": 16,
+          "quote": "信至脱痂痕作痒色白至十四日而殁"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0183",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L183-L186",
+      "section": "論痘疹治法",
+      "leaf_start": "10b",
+      "leaf_end": "10b",
+      "role": "annotation_context",
+      "working_text": "一小兒第七日膿清不滿形氣倦怠飲食少思大便不實用托裡散二劑手足指冷咬牙作渴用木香散倍用參茋一劑諸症頓退又用參茋四聖散四劑而愈",
+      "evidence_spans": [
+        {
+          "line": 183,
+          "leaf": "10b",
+          "start_char": 17,
+          "end_char_exclusive": 21,
+          "quote": "一小兒第"
+        },
+        {
+          "line": 184,
+          "leaf": "10b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "七日膿清不滿形氣倦怠飲食少思大便不實用托"
+        },
+        {
+          "line": 185,
+          "leaf": "10b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "裡散二劑手足指冷咬牙作渴用木香散倍用參茋"
+        },
+        {
+          "line": 186,
+          "leaf": "10b",
+          "start_char": 1,
+          "end_char_exclusive": 18,
+          "quote": "一劑諸症頓退又用參茋四聖散四劑而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0193",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L193-L198",
+      "section": "論痘疹治法",
+      "leaf_start": "11a",
+      "leaf_end": "11b",
+      "role": "father",
+      "working_text": "一小兒腹脹渴瀉氣促體倦先君以為表裡俱虚用六君子湯加歸茋送四神丸一服諸症頓退瘡勢頓正但膿遲而渴仍用前湯加歸茋二劑瘡色紅活形體頗安任其貫膿而痊",
+      "evidence_spans": [
+        {
+          "line": 193,
+          "leaf": "11a",
+          "start_char": 13,
+          "end_char_exclusive": 21,
+          "quote": "一小兒腹脹渴瀉氣"
+        },
+        {
+          "line": 194,
+          "leaf": "11a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "促體倦先君以為表裡俱虚用六君子湯加歸茋送"
+        },
+        {
+          "line": 195,
+          "leaf": "11a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "四神丸一服諸症頓退瘡勢頓正但膿遲而渴仍用"
+        },
+        {
+          "line": 197,
+          "leaf": "11b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "前湯加歸茋二劑瘡色紅活形體頗安任其貫膿而"
+        },
+        {
+          "line": 198,
+          "leaf": "11b",
+          "start_char": 1,
+          "end_char_exclusive": 2,
+          "quote": "痊"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0207",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L207-L209",
+      "section": "論痘疹治法",
+      "leaf_start": "12a",
+      "leaf_end": "12a",
+      "role": "other_physician",
+      "working_text": "一小兒第九日不紅活不貫膿云殁於十三日陳院長謂属虚寒用十一味木香散二劑漸紅活貫膿又用紫草木香湯及人參白术散而愈",
+      "evidence_spans": [
+        {
+          "line": 207,
+          "leaf": "12a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒第九日不紅活不貫膿云殁於十三日陳院"
+        },
+        {
+          "line": 208,
+          "leaf": "12a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "長謂属虚寒用十一味木香散二劑漸紅活貫膿又"
+        },
+        {
+          "line": 209,
+          "leaf": "12a",
+          "start_char": 1,
+          "end_char_exclusive": 15,
+          "quote": "用紫草木香湯及人參白术散而愈"
+        }
+      ],
+      "attribution_status": "third_party_treatment_in_annotation",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0209",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L209-L213",
+      "section": "論痘疹治法",
+      "leaf_start": "12a",
+      "leaf_end": "12a",
+      "role": "first_person",
+      "working_text": "族姪孫衍慶六歲出痘稀少瘡痂悉落至十三日身煩熱而畏寒手足逆冷厚衣圍火不能溫皆謂不治余思大熱而不熱者是無火也急用人參理中湯煎服一杯肢體頓溫更用人參白术散調理而痊",
+      "evidence_spans": [
+        {
+          "line": 209,
+          "leaf": "12a",
+          "start_char": 16,
+          "end_char_exclusive": 21,
+          "quote": "族姪孫衍慶"
+        },
+        {
+          "line": 210,
+          "leaf": "12a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "六歲出痘稀少瘡痂悉落至十三日身煩熱而畏寒"
+        },
+        {
+          "line": 211,
+          "leaf": "12a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "手足逆冷厚衣圍火不能溫皆謂不治余思大熱而"
+        },
+        {
+          "line": 212,
+          "leaf": "12a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "不熱者是無火也急用人參理中湯煎服一杯肢體"
+        },
+        {
+          "line": 213,
+          "leaf": "12a",
+          "start_char": 1,
+          "end_char_exclusive": 14,
+          "quote": "頓溫更用人參白术散調理而痊"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0213",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L213-L216",
+      "section": "論痘疹治法",
+      "leaf_start": "12a",
+      "leaf_end": "12b",
+      "role": "annotation_context",
+      "working_text": "一男子年二十餘發熱煩躁痘黯出血足熱腰痛用聖濟犀角地黄湯二劑而貫膿用地黄丸料數劑而瘡靨",
+      "evidence_spans": [
+        {
+          "line": 213,
+          "leaf": "12a",
+          "start_char": 15,
+          "end_char_exclusive": 21,
+          "quote": "一男子年二十"
+        },
+        {
+          "line": 215,
+          "leaf": "12b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "餘發熱煩躁痘黯出血足熱腰痛用聖濟犀角地黄"
+        },
+        {
+          "line": 216,
+          "leaf": "12b",
+          "start_char": 1,
+          "end_char_exclusive": 17,
+          "quote": "湯二劑而貫膿用地黄丸料數劑而瘡靨"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0216",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L216-L219",
+      "section": "論痘疹治法",
+      "leaf_start": "12b",
+      "leaf_end": "12b",
+      "role": "first_person",
+      "working_text": "一男子年將三十出痘色紫作渴飲水腰痛足熱耳聾余謂腎虚之症用加減八味丸料煎與恣飲熱渴頓止佐以補中益氣湯加五味麥門而愈",
+      "evidence_spans": [
+        {
+          "line": 216,
+          "leaf": "12b",
+          "start_char": 18,
+          "end_char_exclusive": 21,
+          "quote": "一男子"
+        },
+        {
+          "line": 217,
+          "leaf": "12b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "年將三十出痘色紫作渴飲水腰痛足熱耳聾余謂"
+        },
+        {
+          "line": 218,
+          "leaf": "12b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "腎虚之症用加減八味丸料煎與恣飲熱渴頓止佐"
+        },
+        {
+          "line": 219,
+          "leaf": "12b",
+          "start_char": 1,
+          "end_char_exclusive": 14,
+          "quote": "以補中益氣湯加五味麥門而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0219",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L219-L224",
+      "section": "論痘疹治法",
+      "leaf_start": "12b",
+      "leaf_end": "13a",
+      "role": "father",
+      "working_text": "一小兒十二歲出痘色黯兩足及腰熱痛便秘咽舌乾渴引飲不絶衆謂腎虚不治先君用加減八味丸料作大劑煎與恣飲至二觔諸症悉退又佐以補中益氣及八珍湯各十餘劑而痊",
+      "evidence_spans": [
+        {
+          "line": 219,
+          "leaf": "12b",
+          "start_char": 15,
+          "end_char_exclusive": 21,
+          "quote": "一小兒十二歲"
+        },
+        {
+          "line": 220,
+          "leaf": "12b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "出痘色黯兩足及腰熱痛便秘咽舌乾渴引飲不絶"
+        },
+        {
+          "line": 221,
+          "leaf": "12b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "衆謂腎虚不治先君用加減八味丸料作大劑煎與"
+        },
+        {
+          "line": 222,
+          "leaf": "12b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "恣飲至二觔諸症悉退又佐以補中益氣及八珍湯"
+        },
+        {
+          "line": 224,
+          "leaf": "13a",
+          "start_char": 1,
+          "end_char_exclusive": 7,
+          "quote": "各十餘劑而痊"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0238",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L238-L242",
+      "section": "論痘疹治法",
+      "leaf_start": "13b",
+      "leaf_end": "14a",
+      "role": "first_person",
+      "working_text": "一小兒痘疹宻甚至九日貫膿不滿色不紅活或云當殁於十二日余以為氣血虚弱用八珍湯内加糯米百粒數劑至十五日膿完色正結痂而愈",
+      "evidence_spans": [
+        {
+          "line": 238,
+          "leaf": "13b",
+          "start_char": 18,
+          "end_char_exclusive": 21,
+          "quote": "一小兒"
+        },
+        {
+          "line": 239,
+          "leaf": "13b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "痘疹宻甚至九日貫膿不滿色不紅活或云當殁於"
+        },
+        {
+          "line": 240,
+          "leaf": "13b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "十二日余以為氣血虚弱用八珍湯内加糯米百粒"
+        },
+        {
+          "line": 242,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 15,
+          "quote": "數劑至十五日膿完色正結痂而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0242",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L242-L247",
+      "section": "論痘疹治法",
+      "leaf_start": "14a",
+      "leaf_end": "14a",
+      "role": "father",
+      "working_text": "一小兒五歲出痘宻而色白属虚弱也始末悉用補托之藥而安旬餘飲食過多忽作嘔吐面白兼青目唇牽動先君以為慢脾風症用五味異功散加升麻柴胡不信翌日手足時㗜服前藥而不應急加木香乾薑二劑而愈",
+      "evidence_spans": [
+        {
+          "line": 242,
+          "leaf": "14a",
+          "start_char": 16,
+          "end_char_exclusive": 21,
+          "quote": "一小兒五歲"
+        },
+        {
+          "line": 243,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "出痘宻而色白属虚弱也始末悉用補托之藥而安"
+        },
+        {
+          "line": 244,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "旬餘飲食過多忽作嘔吐面白兼青目唇牽動先君"
+        },
+        {
+          "line": 245,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "以為慢脾風症用五味異功散加升麻柴胡不信翌"
+        },
+        {
+          "line": 246,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "日手足時㗜服前藥而不應急加木香乾薑二劑而"
+        },
+        {
+          "line": 247,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 2,
+          "quote": "愈"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0247",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L247-L249",
+      "section": "論痘疹治法",
+      "leaf_start": "14a",
+      "leaf_end": "14a",
+      "role": "father",
+      "working_text": "一小兒第五日矣稠宻色黑煩躁喜冷先君以為火極似水令恣飲冷芹汁煩熱頓止乃以地黄丸料服之至二十餘日而愈",
+      "evidence_spans": [
+        {
+          "line": 247,
+          "leaf": "14a",
+          "start_char": 3,
+          "end_char_exclusive": 21,
+          "quote": "一小兒第五日矣稠宻色黑煩躁喜冷先君以"
+        },
+        {
+          "line": 248,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "為火極似水令恣飲冷芹汁煩熱頓止乃以地黄丸"
+        },
+        {
+          "line": 249,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 11,
+          "quote": "料服之至二十餘日而愈"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0262",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L262-L266",
+      "section": "論痘疹治法",
+      "leaf_start": "15a",
+      "leaf_end": "15a",
+      "role": "annotation_context",
+      "working_text": "一小兒九嵗出痘第七日發熱煩躁不貫膿色灰白寒戰咬牙瀉渴腹脹手足冷時仲夏飲沸湯而不熱腹中隂冷先用木香散二劑益甚用異功散一劑頓安又用六君子加附子三分二劑後用調補之劑至十四日而愈",
+      "evidence_spans": [
+        {
+          "line": 262,
+          "leaf": "15a",
+          "start_char": 4,
+          "end_char_exclusive": 21,
+          "quote": "一小兒九嵗出痘第七日發熱煩躁不貫膿"
+        },
+        {
+          "line": 263,
+          "leaf": "15a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "色灰白寒戰咬牙瀉渴腹脹手足冷時仲夏飲沸湯"
+        },
+        {
+          "line": 264,
+          "leaf": "15a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "而不熱腹中隂冷先用木香散二劑益甚用異功散"
+        },
+        {
+          "line": 265,
+          "leaf": "15a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一劑頓安又用六君子加附子三分二劑後用調補"
+        },
+        {
+          "line": 266,
+          "leaf": "15a",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "之劑至十四日而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0278",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L278-L281",
+      "section": "論痘疹治法",
+      "leaf_start": "16a",
+      "leaf_end": "16a",
+      "role": "annotation_context",
+      "working_text": "一小兒頭生一癤出膿將愈忽癤間腫脹發痘二十餘顆遍身赤㸃用快斑湯而漸出用紫草散倍加參茋而出完用托裡消毒散而膿貫用托裡散而瘡靨",
+      "evidence_spans": [
+        {
+          "line": 278,
+          "leaf": "16a",
+          "start_char": 2,
+          "end_char_exclusive": 21,
+          "quote": "一小兒頭生一癤出膿將愈忽癤間腫脹發痘二"
+        },
+        {
+          "line": 279,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "十餘顆遍身赤㸃用快斑湯而漸出用紫草散倍加"
+        },
+        {
+          "line": 280,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "參茋而出完用托裡消毒散而膿貫用托裡散而瘡"
+        },
+        {
+          "line": 281,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 2,
+          "quote": "靨"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0281",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L281-L284",
+      "section": "論痘疹治法",
+      "leaf_start": "16a",
+      "leaf_end": "16a",
+      "role": "annotation_context",
+      "working_text": "一小兒痘已靨其痕色赤而錯縱日食粥七八碗作渴面赤先用白术散二劑渇減五六粥減大半又用四君加蕪荑黄連二劑痕平色退乃用八珍湯加蕪荑山梔而痊",
+      "evidence_spans": [
+        {
+          "line": 281,
+          "leaf": "16a",
+          "start_char": 3,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘已靨其痕色赤而錯縱日食粥七八"
+        },
+        {
+          "line": 282,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "碗作渴面赤先用白术散二劑渇減五六粥減大半"
+        },
+        {
+          "line": 283,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "又用四君加蕪荑黄連二劑痕平色退乃用八珍湯"
+        },
+        {
+          "line": 284,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 8,
+          "quote": "加蕪荑山梔而痊"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0284",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L284-L285",
+      "section": "論痘疹治法",
+      "leaf_start": "16a",
+      "leaf_end": "16a",
+      "role": "annotation_context",
+      "working_text": "一小兒痘瘡愈後泄瀉飲食不化此脾腎氣虚用六君加補骨脂肉荳蔲治之而愈",
+      "evidence_spans": [
+        {
+          "line": 284,
+          "leaf": "16a",
+          "start_char": 9,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘瘡愈後泄瀉飲食不"
+        },
+        {
+          "line": 285,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "化此脾腎氣虚用六君加補骨脂肉荳蔲治之而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0287",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L287-L288",
+      "section": "論痘疹治法",
+      "leaf_start": "16b",
+      "leaf_end": "16b",
+      "role": "annotation_context",
+      "working_text": "一小兒痘瘡將愈患泄瀉侵晨為甚飲食不化属脾腎虚也朝用補中益氣湯夕用二神丸而愈",
+      "evidence_spans": [
+        {
+          "line": 287,
+          "leaf": "16b",
+          "start_char": 2,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘瘡將愈患泄瀉侵晨為甚飲食不化属"
+        },
+        {
+          "line": 288,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 19,
+          "quote": "脾腎虚也朝用補中益氣湯夕用二神丸而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0293",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L293-L297",
+      "section": "論痘疹治法",
+      "leaf_start": "16b",
+      "leaf_end": "17a",
+      "role": "other_physician_and_narrator",
+      "working_text": "一男子患痘瘡作痛發熱不止其勢可畏皆以為不起施銀臺用消毒救苦湯治之諸症頓退予先用仙方活命飲痛全止又用八珍湯加紫草三錢四劑貫膿而靨",
+      "evidence_spans": [
+        {
+          "line": 293,
+          "leaf": "16b",
+          "start_char": 3,
+          "end_char_exclusive": 21,
+          "quote": "一男子患痘瘡作痛發熱不止其勢可畏皆以"
+        },
+        {
+          "line": 294,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "為不起施銀臺用消毒救苦湯治之諸症頓退予先"
+        },
+        {
+          "line": 296,
+          "leaf": "17a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "用仙方活命飲痛全止又用八珍湯加紫草三錢四"
+        },
+        {
+          "line": 297,
+          "leaf": "17a",
+          "start_char": 1,
+          "end_char_exclusive": 6,
+          "quote": "劑貫膿而靨"
+        }
+      ],
+      "attribution_status": "shared_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0297",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L297-L299",
+      "section": "論痘疹治法",
+      "leaf_start": "17a",
+      "leaf_end": "17a",
+      "role": "father",
+      "working_text": "一小兒患痘稠宻大痛發熱勢甚危急先君用消毒救苦湯一劑安卧良久遍身出小痘頓消再劑俱實膿而靨",
+      "evidence_spans": [
+        {
+          "line": 297,
+          "leaf": "17a",
+          "start_char": 7,
+          "end_char_exclusive": 21,
+          "quote": "一小兒患痘稠宻大痛發熱勢甚危"
+        },
+        {
+          "line": 298,
+          "leaf": "17a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "急先君用消毒救苦湯一劑安卧良久遍身出小痘"
+        },
+        {
+          "line": 299,
+          "leaf": "17a",
+          "start_char": 1,
+          "end_char_exclusive": 10,
+          "quote": "頓消再劑俱實膿而靨"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0306",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L306-L310",
+      "section": "論痘疹治法",
+      "leaf_start": "17b",
+      "leaf_end": "17b",
+      "role": "other_physician",
+      "working_text": "一小兒六歲患痘第七日根顆赤痛大便秘結小便赤濇煩躁飲冷或用清涼解毒之劑未應錢宻庵以為熱毒内藴用四順清涼飲一劑并猪膽汁導下結糞而安又用犀角地黄湯其痘自靨",
+      "evidence_spans": [
+        {
+          "line": 306,
+          "leaf": "17b",
+          "start_char": 10,
+          "end_char_exclusive": 21,
+          "quote": "一小兒六歲患痘第七日根"
+        },
+        {
+          "line": 307,
+          "leaf": "17b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "顆赤痛大便秘結小便赤濇煩躁飲冷或用清涼解"
+        },
+        {
+          "line": 308,
+          "leaf": "17b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "毒之劑未應錢宻庵以為熱毒内藴用四順清涼飲"
+        },
+        {
+          "line": 309,
+          "leaf": "17b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一劑并猪膽汁導下結糞而安又用犀角地黄湯其"
+        },
+        {
+          "line": 310,
+          "leaf": "17b",
+          "start_char": 1,
+          "end_char_exclusive": 4,
+          "quote": "痘自靨"
+        }
+      ],
+      "attribution_status": "third_party_treatment_in_annotation",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0310",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L310-L314",
+      "section": "論痘疹治法",
+      "leaf_start": "17b",
+      "leaf_end": "18a",
+      "role": "annotation_context",
+      "working_text": "一小兒痘瘡發熱作渴焮赤脹痛大便秘結先用四順清涼飲一劑諸症頓退又用四味䑕粘子湯一劑諸症全退再用紫草湯而貫膿用消毒飲而痘靨",
+      "evidence_spans": [
+        {
+          "line": 310,
+          "leaf": "17b",
+          "start_char": 5,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘瘡發熱作渴焮赤脹痛大便秘"
+        },
+        {
+          "line": 311,
+          "leaf": "17b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "結先用四順清涼飲一劑諸症頓退又用四味䑕粘"
+        },
+        {
+          "line": 312,
+          "leaf": "17b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "子湯一劑諸症全退再用紫草湯而貫膿用消毒飲"
+        },
+        {
+          "line": 314,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 4,
+          "quote": "而痘靨"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0314",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L314-L316",
+      "section": "論痘疹治法",
+      "leaf_start": "18a",
+      "leaf_end": "18a",
+      "role": "father",
+      "working_text": "一小兒痘愈而聲瘖面赤足心發熱小便赤少先君以為腎經虚熱用六味地黄丸補中益氣湯而愈",
+      "evidence_spans": [
+        {
+          "line": 314,
+          "leaf": "18a",
+          "start_char": 5,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘愈而聲瘖面赤足心發熱小便"
+        },
+        {
+          "line": 315,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "赤少先君以為腎經虚熱用六味地黄丸補中益氣"
+        },
+        {
+          "line": 316,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 4,
+          "quote": "湯而愈"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0316",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L316-L320",
+      "section": "論痘疹治法",
+      "leaf_start": "18a",
+      "leaf_end": "18a",
+      "role": "annotation_context",
+      "working_text": "一小兒十一歲患痘第四日根盤紅活起發因痛甚不止至七日形氣甚倦痘色淡而欲陷此因痛盛而傷元氣也先用仙方活命飲一劑而痛止再用八珍湯而貫靨",
+      "evidence_spans": [
+        {
+          "line": 316,
+          "leaf": "18a",
+          "start_char": 19,
+          "end_char_exclusive": 21,
+          "quote": "一小"
+        },
+        {
+          "line": 317,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "兒十一歲患痘第四日根盤紅活起發因痛甚不止"
+        },
+        {
+          "line": 318,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "至七日形氣甚倦痘色淡而欲陷此因痛盛而傷元"
+        },
+        {
+          "line": 319,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "氣也先用仙方活命飲一劑而痛止再用八珍湯而"
+        },
+        {
+          "line": 320,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 3,
+          "quote": "貫靨"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0326",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L326-L329",
+      "section": "論痘疹治法",
+      "leaf_start": "18b",
+      "leaf_end": "18b",
+      "role": "first_person",
+      "working_text": "一小兒痘瘡十二日患咳嗽十餘日不愈所服皆發表化痰余曰此脾肺氣虚復傷眞氣而變肺癰也不信仍服前藥果吐膿血用桔梗湯而愈",
+      "evidence_spans": [
+        {
+          "line": 326,
+          "leaf": "18b",
+          "start_char": 9,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘瘡十二日患咳嗽十"
+        },
+        {
+          "line": 327,
+          "leaf": "18b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "餘日不愈所服皆發表化痰余曰此脾肺氣虚復傷"
+        },
+        {
+          "line": 328,
+          "leaf": "18b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "眞氣而變肺癰也不信仍服前藥果吐膿血用桔梗"
+        },
+        {
+          "line": 329,
+          "leaf": "18b",
+          "start_char": 1,
+          "end_char_exclusive": 4,
+          "quote": "湯而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0329",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L329-L330",
+      "section": "論痘疹治法",
+      "leaf_start": "18b",
+      "leaf_end": "18b",
+      "role": "annotation_context",
+      "working_text": "一小兒痘將愈咳嗽面色黄白嗽甚則赤用五味異功散調補而愈",
+      "evidence_spans": [
+        {
+          "line": 329,
+          "leaf": "18b",
+          "start_char": 5,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘將愈咳嗽面色黄白嗽甚則赤"
+        },
+        {
+          "line": 330,
+          "leaf": "18b",
+          "start_char": 1,
+          "end_char_exclusive": 11,
+          "quote": "用五味異功散調補而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0336",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L336-L337",
+      "section": "論痘疹治法",
+      "leaf_start": "19a",
+      "leaf_end": "19a",
+      "role": "annotation_context",
+      "working_text": "一小兒痘赤壯熱咳嗽痰甚煩熱作渴用人參清膈散一劑諸症頓退日用芹菜汁旬餘而靨",
+      "evidence_spans": [
+        {
+          "line": 336,
+          "leaf": "19a",
+          "start_char": 2,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘赤壯熱咳嗽痰甚煩熱作渴用人參清"
+        },
+        {
+          "line": 337,
+          "leaf": "19a",
+          "start_char": 1,
+          "end_char_exclusive": 18,
+          "quote": "膈散一劑諸症頓退日用芹菜汁旬餘而靨"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0337",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L337-L341",
+      "section": "論痘疹治法",
+      "leaf_start": "19a",
+      "leaf_end": "19b",
+      "role": "father",
+      "working_text": "一小兒痘瘡狂喘躁熱作渴飲冷痰涎不利先君用十六味清膈散犀角地黄湯各一劑頓愈又用當歸補血湯而愈",
+      "evidence_spans": [
+        {
+          "line": 337,
+          "leaf": "19a",
+          "start_char": 19,
+          "end_char_exclusive": 21,
+          "quote": "一小"
+        },
+        {
+          "line": 338,
+          "leaf": "19a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "兒痘瘡狂喘躁熱作渴飲冷痰涎不利先君用十六"
+        },
+        {
+          "line": 339,
+          "leaf": "19a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "味清膈散犀角地黄湯各一劑頓愈又用當歸補血"
+        },
+        {
+          "line": 341,
+          "leaf": "19b",
+          "start_char": 1,
+          "end_char_exclusive": 4,
+          "quote": "湯而愈"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0341",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L341-L342",
+      "section": "論痘疹治法",
+      "leaf_start": "19b",
+      "leaf_end": "19b",
+      "role": "father",
+      "working_text": "一小兒痘赤狂喘大便不利先君治以犀角地黄湯芹菜汁而痊",
+      "evidence_spans": [
+        {
+          "line": 341,
+          "leaf": "19b",
+          "start_char": 5,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘赤狂喘大便不利先君治以犀"
+        },
+        {
+          "line": 342,
+          "leaf": "19b",
+          "start_char": 1,
+          "end_char_exclusive": 10,
+          "quote": "角地黄湯芹菜汁而痊"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0342",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L342-L344",
+      "section": "論痘疹治法",
+      "leaf_start": "19b",
+      "leaf_end": "19b",
+      "role": "annotation_context",
+      "working_text": "一小兒痘愈後涕唾口乾飲湯鼻塞或腹作脹先用白术散二劑後用六君子湯而愈",
+      "evidence_spans": [
+        {
+          "line": 342,
+          "leaf": "19b",
+          "start_char": 11,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘愈後涕唾口乾"
+        },
+        {
+          "line": 343,
+          "leaf": "19b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "飲湯鼻塞或腹作脹先用白术散二劑後用六君子"
+        },
+        {
+          "line": 344,
+          "leaf": "19b",
+          "start_char": 1,
+          "end_char_exclusive": 4,
+          "quote": "湯而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0348",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L348-L351",
+      "section": "論痘疹治法",
+      "leaf_start": "19b",
+      "leaf_end": "20a",
+      "role": "other_physician",
+      "working_text": "一小兒患痘赤痛痰喘作渴大便不利錢宻庵用前胡枳殻散一劑諸症頓退又用濟生犀角地黄湯二劑月餘而愈",
+      "evidence_spans": [
+        {
+          "line": 348,
+          "leaf": "19b",
+          "start_char": 7,
+          "end_char_exclusive": 21,
+          "quote": "一小兒患痘赤痛痰喘作渴大便不"
+        },
+        {
+          "line": 350,
+          "leaf": "20a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "利錢宻庵用前胡枳殻散一劑諸症頓退又用濟生"
+        },
+        {
+          "line": 351,
+          "leaf": "20a",
+          "start_char": 1,
+          "end_char_exclusive": 12,
+          "quote": "犀角地黄湯二劑月餘而愈"
+        }
+      ],
+      "attribution_status": "third_party_treatment_in_annotation",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0351",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L351-L354",
+      "section": "論痘疹治法",
+      "leaf_start": "20a",
+      "leaf_end": "20a",
+      "role": "other_physician",
+      "working_text": "一小兒第八日根窠赤腫脹痛作渴大便下黑血煩渴痰喘飲冷呻吟求治施銀臺以為血熱毒蓄於内用聖濟犀角地黄湯一劑諸症悉退又用消毒丸及化斑湯而愈",
+      "evidence_spans": [
+        {
+          "line": 351,
+          "leaf": "20a",
+          "start_char": 13,
+          "end_char_exclusive": 21,
+          "quote": "一小兒第八日根窠"
+        },
+        {
+          "line": 352,
+          "leaf": "20a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "赤腫脹痛作渴大便下黑血煩渴痰喘飲冷呻吟求"
+        },
+        {
+          "line": 353,
+          "leaf": "20a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "治施銀臺以為血熱毒蓄於内用聖濟犀角地黄湯"
+        },
+        {
+          "line": 354,
+          "leaf": "20a",
+          "start_char": 1,
+          "end_char_exclusive": 18,
+          "quote": "一劑諸症悉退又用消毒丸及化斑湯而愈"
+        }
+      ],
+      "attribution_status": "third_party_treatment_in_annotation",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0354",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L354-L357",
+      "section": "論痘疹治法",
+      "leaf_start": "20a",
+      "leaf_end": "20a",
+      "role": "annotation_context",
+      "working_text": "一小兒痘根色赤作痛發熱口渴喜冷大便堅實用清涼飲一劑痛熱少減再劑便利渴止却用聖濟犀角地黄湯而安用芹菜汁而靨",
+      "evidence_spans": [
+        {
+          "line": 354,
+          "leaf": "20a",
+          "start_char": 19,
+          "end_char_exclusive": 21,
+          "quote": "一小"
+        },
+        {
+          "line": 355,
+          "leaf": "20a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "兒痘根色赤作痛發熱口渴喜冷大便堅實用清涼"
+        },
+        {
+          "line": 356,
+          "leaf": "20a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "飲一劑痛熱少減再劑便利渴止却用聖濟犀角地"
+        },
+        {
+          "line": 357,
+          "leaf": "20a",
+          "start_char": 1,
+          "end_char_exclusive": 11,
+          "quote": "黄湯而安用芹菜汁而靨"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0357",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L357-L361",
+      "section": "論痘疹治法",
+      "leaf_start": "20a",
+      "leaf_end": "20b",
+      "role": "annotation_context",
+      "working_text": "一小兒痘根色赤作痛熱渴喜飲冷水大便不利先用五味前胡枳殻散大便利而熱渴減又用聖濟犀角地黄湯而安用芹菜汁而靨",
+      "evidence_spans": [
+        {
+          "line": 357,
+          "leaf": "20a",
+          "start_char": 12,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘根色赤作痛"
+        },
+        {
+          "line": 359,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "熱渴喜飲冷水大便不利先用五味前胡枳殻散大"
+        },
+        {
+          "line": 360,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "便利而熱渴減又用聖濟犀角地黄湯而安用芹菜"
+        },
+        {
+          "line": 361,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 4,
+          "quote": "汁而靨"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0361",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L361-L363",
+      "section": "論痘疹治法",
+      "leaf_start": "20b",
+      "leaf_end": "20b",
+      "role": "father",
+      "working_text": "一小兒大便不利小便赤澁作渴飲冷先君用涼膈散一劑漸愈又用濟生犀角地黄湯及芹菜汁而痊",
+      "evidence_spans": [
+        {
+          "line": 361,
+          "leaf": "20b",
+          "start_char": 5,
+          "end_char_exclusive": 21,
+          "quote": "一小兒大便不利小便赤澁作渴飲冷先"
+        },
+        {
+          "line": 362,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "君用涼膈散一劑漸愈又用濟生犀角地黄湯及芹"
+        },
+        {
+          "line": 363,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 5,
+          "quote": "菜汁而痊"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0364",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L364-L366",
+      "section": "論痘疹治法",
+      "leaf_start": "20b",
+      "leaf_end": "20b",
+      "role": "father",
+      "working_text": "一小兒痘已愈而痕赤作痛内熱作渴二便不利先君用濟生犀角地黄湯及芹菜汁而痊後用四物黄茋而安",
+      "evidence_spans": [
+        {
+          "line": 364,
+          "leaf": "20b",
+          "start_char": 11,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘已愈而痕赤作"
+        },
+        {
+          "line": 365,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "痛内熱作渴二便不利先君用濟生犀角地黄湯及"
+        },
+        {
+          "line": 366,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 14,
+          "quote": "芹菜汁而痊後用四物黄茋而安"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0366",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L366-L369",
+      "section": "論痘疹治法",
+      "leaf_start": "20b",
+      "leaf_end": "21a",
+      "role": "father",
+      "working_text": "一小兒痘痕白或時痒作渴飲湯大便稀溏先君用五味異功散加當歸黄茋而瘥",
+      "evidence_spans": [
+        {
+          "line": 366,
+          "leaf": "20b",
+          "start_char": 15,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘痕白"
+        },
+        {
+          "line": 368,
+          "leaf": "21a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "或時痒作渴飲湯大便稀溏先君用五味異功散加"
+        },
+        {
+          "line": 369,
+          "leaf": "21a",
+          "start_char": 1,
+          "end_char_exclusive": 7,
+          "quote": "當歸黄茋而瘥"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0369",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L369-L371",
+      "section": "論痘疹治法",
+      "leaf_start": "21a",
+      "leaf_end": "21a",
+      "role": "father",
+      "working_text": "一小兒痘痕白時或痒先君以為氣血俱虚用八珍湯補之不信自用解毒之劑後卒變慢脾風而殁惜哉",
+      "evidence_spans": [
+        {
+          "line": 369,
+          "leaf": "21a",
+          "start_char": 8,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘痕白時或痒先君以為"
+        },
+        {
+          "line": 370,
+          "leaf": "21a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "氣血俱虚用八珍湯補之不信自用解毒之劑後卒"
+        },
+        {
+          "line": 371,
+          "leaf": "21a",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "變慢脾風而殁惜哉"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0397",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L397-L398",
+      "section": "論痘疹治法",
+      "leaf_start": "22b",
+      "leaf_end": "22b",
+      "role": "annotation_context",
+      "working_text": "一小兒痘毒蝕陥敷以雄黄散及服加味解毒散而愈",
+      "evidence_spans": [
+        {
+          "line": 397,
+          "leaf": "22b",
+          "start_char": 8,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘毒蝕陥敷以雄黄散及"
+        },
+        {
+          "line": 398,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "服加味解毒散而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0398",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L398-L400",
+      "section": "論痘疹治法",
+      "leaf_start": "22b",
+      "leaf_end": "22b",
+      "role": "annotation_context",
+      "working_text": "一小兒痘毒遍身腐潰膿水淋漓以經霜茅草研末鋪於寢席更服九味解毒散頓愈用神效當歸膏敷之而痊",
+      "evidence_spans": [
+        {
+          "line": 398,
+          "leaf": "22b",
+          "start_char": 10,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘毒遍身腐潰膿水"
+        },
+        {
+          "line": 399,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "淋漓以經霜茅草研末鋪於寢席更服九味解毒散"
+        },
+        {
+          "line": 400,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 13,
+          "quote": "頓愈用神效當歸膏敷之而痊"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0400",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L400-L402",
+      "section": "論痘疹治法",
+      "leaf_start": "22b",
+      "leaf_end": "22b",
+      "role": "annotation_context",
+      "working_text": "一小兒痘毒後腿膝腫痛此脾腎虛而毒流注先用活命飲四劑腫痛頓減再用補中益氣湯及六味地黄丸而痊",
+      "evidence_spans": [
+        {
+          "line": 400,
+          "leaf": "22b",
+          "start_char": 14,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘毒後腿"
+        },
+        {
+          "line": 401,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "膝腫痛此脾腎虛而毒流注先用活命飲四劑腫痛"
+        },
+        {
+          "line": 402,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 18,
+          "quote": "頓減再用補中益氣湯及六味地黄丸而痊"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0402",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L402-L405",
+      "section": "論痘疹治法",
+      "leaf_start": "22b",
+      "leaf_end": "23a",
+      "role": "father",
+      "working_text": "一小兒腿膝腫潰而膿水不止内熱晡熱體倦肌痩先君以為元氣復傷用補隂八珍湯六味丸三月餘而愈",
+      "evidence_spans": [
+        {
+          "line": 402,
+          "leaf": "22b",
+          "start_char": 19,
+          "end_char_exclusive": 21,
+          "quote": "一小"
+        },
+        {
+          "line": 404,
+          "leaf": "23a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "兒腿膝腫潰而膿水不止内熱晡熱體倦肌痩先君"
+        },
+        {
+          "line": 405,
+          "leaf": "23a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "以為元氣復傷用補隂八珍湯六味丸三月餘而愈"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0406",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L406-L408",
+      "section": "論痘疹治法",
+      "leaf_start": "23a",
+      "leaf_end": "23a",
+      "role": "father",
+      "working_text": "一小兒痘已愈兩目昏閉先君用䑕粘子湯加山梔龍膽草犀角目開而有赤白翳佐以蛇蛻散外用二粉散尋愈",
+      "evidence_spans": [
+        {
+          "line": 406,
+          "leaf": "23a",
+          "start_char": 2,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘已愈兩目昏閉先君用䑕粘子湯加山"
+        },
+        {
+          "line": 407,
+          "leaf": "23a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "梔龍膽草犀角目開而有赤白翳佐以蛇蛻散外用"
+        },
+        {
+          "line": 408,
+          "leaf": "23a",
+          "start_char": 1,
+          "end_char_exclusive": 6,
+          "quote": "二粉散尋愈"
+        }
+      ],
+      "attribution_status": "father_treatment_narrator_identity_pending",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0417",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L417-L419",
+      "section": "論痘疹治法",
+      "leaf_start": "23b",
+      "leaf_end": "23b",
+      "role": "annotation_context",
+      "working_text": "一女子痘痂將脫因其穢氣以湯浴已而身熱如炙四肢強直如發痙然此腠理開泄熱毒乘虛而入用十全大補湯一劑頓安",
+      "evidence_spans": [
+        {
+          "line": 417,
+          "leaf": "23b",
+          "start_char": 9,
+          "end_char_exclusive": 21,
+          "quote": "一女子痘痂將脫因其穢氣以"
+        },
+        {
+          "line": 418,
+          "leaf": "23b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "湯浴已而身熱如炙四肢強直如發痙然此腠理開"
+        },
+        {
+          "line": 419,
+          "leaf": "23b",
+          "start_char": 1,
+          "end_char_exclusive": 18,
+          "quote": "泄熱毒乘虛而入用十全大補湯一劑頓安"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0419",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L419-L424",
+      "section": "論痘疹治法",
+      "leaf_start": "23b",
+      "leaf_end": "24a",
+      "role": "annotation_context",
+      "working_text": "一小兒痘出甚宻先四肢患毒膿潰而愈後口患疳涎蝕牙齦先用大蕪荑湯活命飲一劑各又用清胃散加犀角及蟬蜍丸而愈後發熱作渇口中作痛服蟾蜍丸搽人中黄而安",
+      "evidence_spans": [
+        {
+          "line": 419,
+          "leaf": "23b",
+          "start_char": 19,
+          "end_char_exclusive": 21,
+          "quote": "一小"
+        },
+        {
+          "line": 420,
+          "leaf": "23b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "兒痘出甚宻先四肢患毒膿潰而愈後口患疳涎蝕"
+        },
+        {
+          "line": 422,
+          "leaf": "24a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "牙齦先用大蕪荑湯活命飲一劑各又用清胃散加"
+        },
+        {
+          "line": 423,
+          "leaf": "24a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "犀角及蟬蜍丸而愈後發熱作渇口中作痛服蟾蜍"
+        },
+        {
+          "line": 424,
+          "leaf": "24a",
+          "start_char": 1,
+          "end_char_exclusive": 8,
+          "quote": "丸搽人中黄而安"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0963",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L963-L965",
+      "section": "羊肝散",
+      "leaf_start": "54a",
+      "leaf_end": "54a",
+      "role": "first_person",
+      "working_text": "一小兒痘瘡目生昏翳或作或徹服退翳之藥不愈診之脉弦細而數此乃肝腎有疳症余用九味蘆薈丸及六味地黄丸又與輕粉黄丹散尋愈",
+      "evidence_spans": [
+        {
+          "line": 963,
+          "leaf": "54a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘瘡目生昏翳或作或徹服退翳之藥不愈"
+        },
+        {
+          "line": 964,
+          "leaf": "54a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "診之脉弦細而數此乃肝腎有疳症余用九味蘆薈"
+        },
+        {
+          "line": 965,
+          "leaf": "54a",
+          "start_char": 1,
+          "end_char_exclusive": 17,
+          "quote": "丸及六味地黄丸又與輕粉黄丹散尋愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0966",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L966-L968",
+      "section": "羊肝散",
+      "leaf_start": "54a",
+      "leaf_end": "54a",
+      "role": "annotation_context",
+      "working_text": "一小兒患兩目赤腫痛不可當此肝火為患用四物合小柴胡加山梔牛蒡子生甘草倍用穀精草數劑而愈",
+      "evidence_spans": [
+        {
+          "line": 966,
+          "leaf": "54a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒患兩目赤腫痛不可當此肝火為患用四物"
+        },
+        {
+          "line": 967,
+          "leaf": "54a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "合小柴胡加山梔牛蒡子生甘草倍用穀精草數劑"
+        },
+        {
+          "line": 968,
+          "leaf": "54a",
+          "start_char": 1,
+          "end_char_exclusive": 3,
+          "quote": "而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG077-L0969",
+      "source_ref": "KR3e0070_077.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "6d9ef99de3929c65fbb84802966d79a506514585",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_077.txt#L969-L972",
+      "section": "羊肝散",
+      "leaf_start": "54a",
+      "leaf_end": "54b",
+      "role": "annotation_context",
+      "working_text": "一小兒痘愈後眼痛不開用犀角地黄湯加柴胡湯一劑而開又生赤翳迷滿仍用前藥加穀精草治之而愈",
+      "evidence_spans": [
+        {
+          "line": 969,
+          "leaf": "54a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒痘愈後眼痛不開用犀角地黄湯加柴胡湯"
+        },
+        {
+          "line": 971,
+          "leaf": "54b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一劑而開又生赤翳迷滿仍用前藥加穀精草治之"
+        },
+        {
+          "line": 972,
+          "leaf": "54b",
+          "start_char": 1,
+          "end_char_exclusive": 3,
+          "quote": "而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "prior_xj02_window": false,
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    }
+  ],
+  "noncase_notes": [
+    {
+      "kind": "generalized_experience",
+      "evidence_spans": [
+        {
+          "line": 123,
+          "leaf": "7a",
+          "start_char": 2,
+          "end_char_exclusive": 21,
+          "quote": "北方出痘不拘冬夏若喜冷者再不用藥但與水"
+        },
+        {
+          "line": 125,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 18,
+          "quote": "飲無有不愈葢北方地燥而又睡熱炕故也"
+        }
+      ],
+      "working_text": "北方出痘不拘冬夏若喜冷者再不用藥但與水飲無有不愈葢北方地燥而又睡熱炕故也"
+    },
+    {
+      "kind": "group_outcome_not_counted",
+      "evidence_spans": [
+        {
+          "line": 316,
+          "leaf": "18a",
+          "start_char": 4,
+          "end_char_exclusive": 18,
+          "quote": "其時患是症用清熱解毒者俱不起"
+        }
+      ],
+      "working_text": "其時患是症用清熱解毒者俱不起"
+    },
+    {
+      "kind": "general_commentary",
+      "evidence_spans": [
+        {
+          "line": 363,
+          "leaf": "20b",
+          "start_char": 5,
+          "end_char_exclusive": 21,
+          "quote": "若乳母有肝火兒患此症必用加味逍遥"
+        },
+        {
+          "line": 364,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 10,
+          "quote": "加黄芩犀角兼治其母"
+        }
+      ],
+      "working_text": "若乳母有肝火兒患此症必用加味逍遥加黄芩犀角兼治其母"
+    },
+    {
+      "kind": "Chen_Wenzhong_generalized_claim",
+      "evidence_spans": [
+        {
+          "line": 670,
+          "leaf": "37b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "右小兒瘡疹無正方論雖有王譚錢氏之書止見其方"
+        },
+        {
+          "line": 671,
+          "leaf": "37b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "未見其源療之者往往以藥宣利解散因耗傷眞氣遂"
+        },
+        {
+          "line": 672,
+          "leaf": "37b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "至不救者多矣深可痛憫文中今將祖父秘傳方論集"
+        },
+        {
+          "line": 674,
+          "leaf": "38a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "為一卷葢守此方三十餘年全活者甚衆百不失一今"
+        },
+        {
+          "line": 675,
+          "leaf": "38a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "合廣其傳使患者無枉夭之禍醫者有活人之功此僕"
+        },
+        {
+          "line": 676,
+          "leaf": "38a",
+          "start_char": 0,
+          "end_char_exclusive": 4,
+          "quote": "之夙心也"
+        }
+      ],
+      "working_text": "右小兒瘡疹無正方論雖有王譚錢氏之書止見其方未見其源療之者往往以藥宣利解散因耗傷眞氣遂至不救者多矣深可痛憫文中今將祖父秘傳方論集為一卷葢守此方三十餘年全活者甚衆百不失一今合廣其傳使患者無枉夭之禍醫者有活人之功此僕之夙心也"
+    },
+    {
+      "kind": "generalized_observation",
+      "evidence_spans": [
+        {
+          "line": 875,
+          "leaf": "49a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "京師嘗見治此者即以線針挑破出毒血諸毒隨時"
+        },
+        {
+          "line": 876,
+          "leaf": "49a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "貫膿若挑破不痛不出血者難治若用此法灸之即"
+        },
+        {
+          "line": 877,
+          "leaf": "49a",
+          "start_char": 1,
+          "end_char_exclusive": 20,
+          "quote": "知痛更用針挑破紫血隨出諸痘隨貫亦有生者"
+        }
+      ],
+      "working_text": "京師嘗見治此者即以線針挑破出毒血諸毒隨時貫膿若挑破不痛不出血者難治若用此法灸之即知痛更用針挑破紫血隨出諸痘隨貫亦有生者"
+    }
+  ],
+  "verification": {
+    "nonoverlap": "pass",
+    "covered_code_points": 3880,
+    "scan": "not_started",
+    "cross_work": "pending",
+    "independent_patients": null
+  }
+}
