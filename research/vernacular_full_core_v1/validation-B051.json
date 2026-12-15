@@ -1,0 +1,143 @@
+{
+  "batch_id": "VFC-B051",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "19b79dc88eb07af18eb200da6d579399f9179e6b",
+  "new_batch_commit": "1a9cbd298c193ddfb7d728fb677c86a7747b22ca",
+  "new_batch_blob": "c32d7799aa1788fc4fed8810dc163d85ce797926",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 988,
+  "new_records": 20,
+  "cumulative_new_records": 1008,
+  "total_translated": 1168,
+  "missing": 364,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 257,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 382,
+      "missing": 43,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B052",
+  "next_pending_case_id": "XJ-LZWKFH-C-V8-P007-1",
+  "prior_ci": [
+    {
+      "batch": "B047",
+      "commit": "18cb64b1a7ecf114270786df8e36f2b799f6f30d",
+      "runs": [
+        {
+          "id": 49517559417,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B048",
+      "commit": "94b74b6c7a42c60768c8693f4d2ca9be80ee1042",
+      "runs": [
+        {
+          "id": 49518358155,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B049",
+      "commit": "773b5ac359942113f879fcf30985e14355b27c46",
+      "runs": [
+        {
+          "id": 49519059161,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B050",
+      "commit": "19b79dc88eb07af18eb200da6d579399f9179e6b",
+      "runs": [
+        {
+          "id": 49520777039,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "20 cases matched fixed CORE and character spans, batch file read back byte-for-byte; IDs equal first 20 pending IDs",
+    "1532 unique coverage IDs; 364 missing IDs equal pending list in order; 1512 other coverage lines unchanged including 1148 existing translation references; 7 exclusions unchanged; new clinical flags false",
+    "P090 preserved 腫已成, previous formula reference and uncertainty about other physician's actions; P091 retained historical measurement and ambiguous chronology; P110 separated pain resolution and prolapse recurrence; P121 distinguished hemorrhoidal bleeding from menstruation; V8 P006 preserved recurrence and uncertainty of 丸剂 order"
+  ],
+  "violations": [],
+  "limitations": [
+    "No new scan verification or independent expert review.",
+    "Historical interventions described without procedural instructions; frozen text preserved.",
+    "Full CI separately pending."
+  ]
+}

@@ -1,6 +1,6 @@
 # CORE 八书全量白话译解 V1（XJ-VR 扩充）
  
-截至 2026-12-15，批次 VFC-B035：固定 1532 案，沿用 160 案，累计新增模型译解 688 案，待译 684 案；记录覆盖率 55.35%。隔离 7 案均已有白话，缺译 0 案。白话不改变原检索准入，未获得专家审定，不作现代临床诊断或治疗建议。
+截至 2026-12-15，批次 VFC-B051：固定 1532 案，沿用 160 案，累计新增模型译解 1008 案，待译 364 案；记录覆盖率 76.24%。隔离 7 案均已有白话，缺译 0 案。白话不改变原检索准入，未获得专家审定，不作现代临床诊断或治疗建议。
 
 ## 固定来源与分支
 - CORE：`ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3`，`outputs/薛己核心医案_结构化样本.md`，Git blob `e8459e27e93711c44357fafcf7d106f97ecaca26`。
@@ -291,3 +291,8 @@
 - [VFC-B050.jsonl](batches/VFC-B050.jsonl)：《立斋外科发挥》卷七悬痈、下疳、囊痈20案（P045-1至P089-1，按待办顺序）；固定提交 `32a2c1e666b49e71159f1e70aa7591515290d3d9`，blob `f14147b33c1b6dab23ce5006b9ee047b7bf628d0`。
 - [validation-B050.json](validation-B050.json)：20案冻结案文、来源引用、字符跨度及覆盖待办集合检查；1128个既有译解引用未改。累计1148案，待办384案；立斋外科发挥382/445。P046未采纳拟议治法及死亡转归，P065–067及P068–069共同治法转归，P086历史病因解释，P089相对改善程度及便利歧义均保留或标注；3案疑似同书重录未合并。7个隔离案保持排除。未新增书影校勘或专家审定。
 - B045—B049 CI：[{"batch":"B045","commit":"70bd26ddecf36526cfee0b36f28bc303f3e8f294","runs":[{"id":49516119049,"status":"completed","conclusion":"success"}]},{"batch":"B046","commit":"12c1366a5dbda2d984b7d842f96303fdfd977341","runs":[{"id":49516598945,"status":"completed","conclusion":"success"}]},{"batch":"B047","commit":"18cb64b1a7ecf114270786df8e36f2b799f6f30d","runs":[{"id":49517559417,"status":"in_progress","conclusion":null}]},{"batch":"B048","commit":"94b74b6c7a42c60768c8693f4d2ca9be80ee1042","runs":[{"id":49518358155,"status":"in_progress","conclusion":null}]},{"batch":"B049","commit":"773b5ac359942113f879fcf30985e14355b27c46","runs":[{"id":49519059161,"status":"in_progress","conclusion":null}]}]；B050 CI待查询。下一批 VFC-B051，首个待办 `XJ-LZWKFH-C-V7-P090-1`。
+
+## VFC-B051 续接记录
+- [VFC-B051.jsonl](batches/VFC-B051.jsonl)：《立斋外科发挥》卷七囊痈末2案、痔漏13案及卷八便秘5案（按待办顺序）；固定提交 `1a9cbd298c193ddfb7d728fb677c86a7747b22ca`，blob `c32d7799aa1788fc4fed8810dc163d85ce797926`。
+- [validation-B051.json](validation-B051.json)：20案冻结案文、来源引用、字符跨度及覆盖待办集合检查；1148个既有译解引用未改。累计1168案，待办364案；立斋外科发挥402/445。P090腫已成及他医处置未明、P091针迟句读、P110止痛与不再下脱、P121便血与经血、卷八P006复发及丸剂先后均保留或标注。7个隔离案保持排除。未新增书影校勘或专家审定。
+- 前批 CI：[{"batch":"B047","commit":"18cb64b1a7ecf114270786df8e36f2b799f6f30d","runs":[{"id":49517559417,"status":"completed","conclusion":"success"}]},{"batch":"B048","commit":"94b74b6c7a42c60768c8693f4d2ca9be80ee1042","runs":[{"id":49518358155,"status":"completed","conclusion":"success"}]},{"batch":"B049","commit":"773b5ac359942113f879fcf30985e14355b27c46","runs":[{"id":49519059161,"status":"completed","conclusion":"success"}]},{"batch":"B050","commit":"19b79dc88eb07af18eb200da6d579399f9179e6b","runs":[{"id":49520777039,"status":"in_progress","conclusion":null}]}]；B051 CI待查询。下一批 VFC-B052，首个待办 `XJ-LZWKFH-C-V8-P007-1`。
