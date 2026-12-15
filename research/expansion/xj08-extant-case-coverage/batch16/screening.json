@@ -1,0 +1,299 @@
+{
+  "method": "Han-script Unicode codepoint trigram set containment (intersection/min unique trigram count), >=0.30; full multiline CORE prose; no merge",
+  "core_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "counts": {
+    "CORE": {
+      "pairs": 59748,
+      "hits": 6
+    },
+    "MYZ05": {
+      "pairs": 1872,
+      "hits": 0
+    },
+    "WYG055": {
+      "pairs": 1482,
+      "hits": 1
+    },
+    "WYG056": {
+      "pairs": 1794,
+      "hits": 0
+    },
+    "WYG057": {
+      "pairs": 2964,
+      "hits": 3
+    },
+    "WYG058": {
+      "pairs": 2418,
+      "hits": 0
+    },
+    "WYG059": {
+      "pairs": 2808,
+      "hits": 1
+    },
+    "WYG060": {
+      "pairs": 3354,
+      "hits": 7
+    },
+    "WYG061_current": {
+      "pairs": 741,
+      "hits": 4
+    },
+    "B13_MYZO5_B04_gap": {
+      "pairs": 672,
+      "hits": 3
+    }
+  },
+  "hits": [
+    {
+      "scope": "CORE",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0035",
+      "comparison_id": "XJ-BYCY-C-V5-L0046",
+      "score": 0.3226,
+      "source_text": "一小兒痢乆脱肛目睛多白面色漸黄余用補中益氣湯六味地黄丸調補脾腎而痊",
+      "comparison_text": "一小兒十四嵗患二年矣膿水清稀肌體骨立晡熱盜\n\n汗口乾欬痰此腎水不能生肝木用補中益氣湯六味\n\n地黄丸三月餘元氣復而瘡漸愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "CORE",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0040",
+      "comparison_id": "XJ-BYCY-C-V5-L0492",
+      "score": 0.5319,
+      "source_text": "一小兒脱肛用寒涼之藥肢體倦怠飲食少思肛門重墜此脾氣虚而中氣下陷也用補中益氣湯加酒炒芍藥白术茯苓而瘥",
+      "comparison_text": "侍御陸釣雪子患此彼執用寒凉之藥肢體倦怠飲食\n\n少思肛門重墜大便不實余曰此脾胃傷而中氣陷故\n\n爾用補中益氣湯加酒炒白芍藥白术茯苓而康",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "CORE",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0044",
+      "comparison_id": "XJ-BYCY-C-V5-L0495",
+      "score": 0.5769,
+      "source_text": "一小兒肛門腫痛出血水年餘未愈忽吐血便血皆成紫塊此腸胃積熱用聖濟犀角地黄湯頓止更用金銀花甘草為末白湯調服半載而痊",
+      "comparison_text": "倪二守孫肛門腫痛出血水年餘矣忽吐血便血皆紫\n\n而成塊此膓胃積熱用犀角地黄湯頓止更用金銀花\n\n炙甘草末白湯調服半載而痊",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "CORE",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0092",
+      "comparison_id": "XJ-LYJY-C-V2-P064",
+      "score": 0.5942,
+      "source_text": "一小兒十二嵗肛門作痒或脱出或大便血遍身生瘡發熱作渴腹大青筋用大蘆薈丸五味異功散其瘡漸愈佐以補中益氣湯熱渴漸止肛門悉愈又用異功散為主佐以補中益氣湯加呉茱萸所製黄連治之而血愈",
+      "comparison_text": "一小兒遍身生瘡，大便下血，發熱作渴，腹大青筋，眉毛漸落。余用大蘆薈丸、五味異功散，其瘡漸愈，佐以補中益氣湯，熱渴漸止。又用異功散為主，佐以補中益氣湯，加吳茱萸所制黃連治之，血止瘡愈。",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "CORE",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0104",
+      "comparison_id": "XJ-BYCY-C-V5-L0509-1",
+      "score": 0.3529,
+      "source_text": "一小兒肛門作痒悞以為痔服槐角丸等藥肢體消痩鼻下濕爛下唇内生瘡此蟲食下部也先用化蟲丸二服乃用五味異功散四劑却用大蕪荑湯四味肥兒丸而痊",
+      "comparison_text": "一小兒肛門作痒余以為大腸經風熱用槐角丸",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "CORE",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0118",
+      "comparison_id": "XJ-BYCY-C-V5-L0509-1",
+      "score": 0.7059,
+      "source_text": "一小兒肛門作痒屬大腸經風熱用槐角丸而愈",
+      "comparison_text": "一小兒肛門作痒余以為大腸經風熱用槐角丸",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG055",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0035",
+      "comparison_id": "XJ08-BYCY20-WYG055-L0227",
+      "score": 0.3226,
+      "source_text": "一小兒痢乆脱肛目睛多白面色漸黄余用補中益氣湯六味地黄丸調補脾腎而痊",
+      "comparison_text": "一小兒目内青色發搐目直上視呌哭不已或用牛黄清心丸更加咬牙頓悶小便自遺余謂此肝脾虚甚用補中益氣湯六味地黄丸而愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG057",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0035",
+      "comparison_id": "XJ08-BYCY20-WYG057-L0051",
+      "score": 0.3226,
+      "source_text": "一小兒痢乆脱肛目睛多白面色漸黄余用補中益氣湯六味地黄丸調補脾腎而痊",
+      "comparison_text": "一小兒因驚發熱誤行表散出汗靣白日晡發痙先兄謂脾肺氣虚而肝膽邪盛以六君子加柴胡升麻治之乃發於寅卯時此肝邪自旺也用加味逍遥散一劑其熱&KR0592;退又用補中益氣湯六味地黄丸而愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG057",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0035",
+      "comparison_id": "XJ08-BYCY20-WYG057-L0418",
+      "score": 0.3226,
+      "source_text": "一小兒痢乆脱肛目睛多白面色漸黄余用補中益氣湯六味地黄丸調補脾腎而痊",
+      "comparison_text": "一小兒因發熱表散出汗眼赤發搐審其母素有肝火發熱以異功散加柴胡升麻子母並服稍愈又用加味逍遥散其熱&KR0592;退繼用補中益氣湯六味地黄丸母子尋瘥",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG057",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0098",
+      "comparison_id": "XJ08-BYCY20-WYG057-L0390",
+      "score": 0.3784,
+      "source_text": "一小兒十五嵗兩目白翳遍身似疥非疥肛門作痒晡熱口渴形體骨立余以為肝疳之症也用六味地黄丸而痊後陰莖作痒小便澄白服蟠䓗散肛門腫痛服大黄等藥肛門脱出作痒不可忍雜用降火之藥不應下唇内生小白瘡余以為蟲蝕肛門用九味蘆薈丸而愈",
+      "comparison_text": "一小兒十五嵗兩目白翳腹膈遍身似疥非疥晡熱口乾形體骨立此肝疳之症也用六味肥兒丸而痊後隂莖作痒小便澄白瘡疥益焮狀如大風用大蘆薈四味肥兒丸諸症漸愈又用大蕪荑湯而痊",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG059",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0035",
+      "comparison_id": "XJ08-BYCY20-WYG059-L0118",
+      "score": 0.3226,
+      "source_text": "一小兒痢乆脱肛目睛多白面色漸黄余用補中益氣湯六味地黄丸調補脾腎而痊",
+      "comparison_text": "一小兒發熱體瘦夜間遺尿日間頻數此禀脾腎不足用補中益氣湯加補骨脂及地黄丸加鹿茸治之而痊畢姻後小便頻數作渇發熱服補隂丸等藥發熱尤甚小便如淋用補中益氣湯六味地黄丸而愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG060",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0022",
+      "comparison_id": "XJ08-BYCY20-WYG060-L0568",
+      "score": 0.4,
+      "source_text": "一小兒痢後脱肛飲食少思面色青黄余謂脾土虧損肝木所勝也不信另服消導尅滯之劑腹痛膨脹倦怠作嘔余曰脾氣虚甚矣又不信恪服前藥腹益脹重墜四肢浮腫復請治之仍欲尅滯余曰腹脹重墜脾氣下陷也先用五味異功散加木香四劑更手足冷又加乾薑四劑而腹脹諸症漸愈後因飲食過多作瀉脱肛用補中益氣湯加木香及五味異功散而愈",
+      "comparison_text": "一小兒因驚久瀉面色青黄余謂肝木勝脾土也朝用補中益氣湯夕用五味異功散加木香子母俱服而愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG060",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0022",
+      "comparison_id": "XJ08-BYCY20-WYG060-L0793",
+      "score": 0.4643,
+      "source_text": "一小兒痢後脱肛飲食少思面色青黄余謂脾土虧損肝木所勝也不信另服消導尅滯之劑腹痛膨脹倦怠作嘔余曰脾氣虚甚矣又不信恪服前藥腹益脹重墜四肢浮腫復請治之仍欲尅滯余曰腹脹重墜脾氣下陷也先用五味異功散加木香四劑更手足冷又加乾薑四劑而腹脹諸症漸愈後因飲食過多作瀉脱肛用補中益氣湯加木香及五味異功散而愈",
+      "comparison_text": "一小兒瘧發熱服消導之劑腹脹作嘔四肢浮腫先用五味異功散加木香諸症頓退飲食頓進後因飲食過多作瀉用補中益氣湯加木香又用五味異功散而痊",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG060",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0144",
+      "comparison_id": "XJ08-BYCY20-WYG060-L0822",
+      "score": 0.3256,
+      "source_text": "一小兒七嵗食菱芡過多腹脹發熱大便不通小便下血先用消積丸大便即通小便血止又用保和丸及異功散而愈",
+      "comparison_text": "一小兒瘧疾將愈飲食過多腹脹發熱大便不通用消積丸保和丸異功散調理脾胃而愈後飲食不節寒熱吐瀉先用胃苓散吐瀉止又用異功散柴胡升麻寒熱愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG060",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0156",
+      "comparison_id": "XJ08-BYCY20-WYG060-L0827",
+      "score": 0.3,
+      "source_text": "一小兒便血兩足發熱齒齦潰臭朝用六味地黄丸夕用異功散加蕪荑月餘漸愈乃佐以補中益氣湯而愈",
+      "comparison_text": "一小兒十五嵗瘧後發熱吐痰余謂脾氣所變不信反服黄栢知母之類諸症悉具謂余曰(闕/)火盛而滋水其症益甚何也余曰症在脾陰上喜温和而惡寒濕前所用藥悉屬沈陰復傷其生氣故病愈甚也先用六君柴胡升麻木香四劑諸症頓愈乃佐以異功散加柴胡升麻元氣漸𠑽又朝用補中益氣湯夕用異功散而愈畢姻後發熱如瘧用補中益氣湯寒熱益甚手足並冷另用清熱等藥大便去則小便牽痛小便去則大便先出余謂此陰精已耗而復傷耳乃腎氣虚寒之危症也用大劑補中益氣湯八味地黄丸喜其逺幃幙而生",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG060",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0197",
+      "comparison_id": "XJ08-BYCY20-WYG060-L0812",
+      "score": 0.3611,
+      "source_text": "一小兒年十一嵗因勞發熱尿血小便不利先用清心蓮子飲二劑後用補中益氣湯加山梔而痊",
+      "comparison_text": "一小兒愈後便濇用補中益氣湯加山梔而小便通因勞發熱不食小便不利用補中益氣五味異功散加升麻柴胡而痊後每勞心寒熱如瘧用補中益氣湯飲食失節如瘧用五味異功散隨愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG060",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0199",
+      "comparison_id": "XJ08-BYCY20-WYG060-L0809",
+      "score": 0.3514,
+      "source_text": "一小兒便血服寒藥過多腹脹小便不利其血益甚余朝用補中益氣湯夕用金匱加減腎氣丸而痊",
+      "comparison_text": "一小兒瘧後腹脹用五味異功散四味肥兒丸而漸愈用補中益氣湯而愈後傷食腹脹大便不實小便不利用五味異功散金匱加減腎氣丸而愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG060",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0199",
+      "comparison_id": "XJ08-BYCY20-WYG060-L0816",
+      "score": 0.5676,
+      "source_text": "一小兒便血服寒藥過多腹脹小便不利其血益甚余朝用補中益氣湯夕用金匱加減腎氣丸而痊",
+      "comparison_text": "一小兒十四嵗瘧後肚腹膨脹小便不利屬脾腎虚寒朝用補中益氣湯夕用金匱加減腎氣丸而痊畢姻後朝寒暮熱肌體消瘦服滋陰之劑更痰甚發熱腹中作脹小便不利余朝用補中益氣湯夕用金匱加減腎氣丸而愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG061_current",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0104",
+      "comparison_id": "XJ08-BYCY20-WYG061-L0118",
+      "score": 0.3529,
+      "source_text": "一小兒肛門作痒悞以為痔服槐角丸等藥肢體消痩鼻下濕爛下唇内生瘡此蟲食下部也先用化蟲丸二服乃用五味異功散四劑却用大蕪荑湯四味肥兒丸而痊",
+      "comparison_text": "一小兒肛門作痒屬大腸經風熱用槐角丸而愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG061_current",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0153",
+      "comparison_id": "XJ08-BYCY20-WYG061-L0177",
+      "score": 0.3023,
+      "source_text": "一小兒稟父氣不足不時便血用六味地黄丸補中益氣湯而愈後因母飲酒炙煿復致前患母服加味清胃散子服地黄丸而愈",
+      "comparison_text": "一小兒尿血兩足發熱用六味地黄丸而愈後患痢乆不愈復尿血作渴飲冷以前丸料煎服兼用補中益氣湯而愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG061_current",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0156",
+      "comparison_id": "XJ08-BYCY20-WYG061-L0177",
+      "score": 0.325,
+      "source_text": "一小兒便血兩足發熱齒齦潰臭朝用六味地黄丸夕用異功散加蕪荑月餘漸愈乃佐以補中益氣湯而愈",
+      "comparison_text": "一小兒尿血兩足發熱用六味地黄丸而愈後患痢乆不愈復尿血作渴飲冷以前丸料煎服兼用補中益氣湯而愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "WYG061_current",
+      "candidate_id": "XJ08-BYCY20-WYG061-L0163",
+      "comparison_id": "XJ08-BYCY20-WYG061-L0181",
+      "score": 0.5313,
+      "source_text": "一小兒便血面青脇痛小便頻數此肝木侮脾土而不能統攝也用異功散加柴胡炒黒龍膽草二劑肝症頓退仍用異功散而血止",
+      "comparison_text": "一小兒尿血面青脇痛小便頻數用五味異功散加柴胡炒黒龍膽草次用地黄丸而愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "B13_MYZO5_B04_gap",
+      "candidate_id": "XJ08-BYCY20-WYG059-L0092",
+      "comparison_id": "XJ08-MYZ-V05-L0428-C13",
+      "score": 0.5128,
+      "source_text": "一小兒十三歲内熱晡熱形體倦怠食少作渇此禀賦怯弱之虛熱也用地黄丸異功散補之不越月而痊",
+      "comparison_text": "一小兒十三歲内熱晡熱形體倦怠食少作渴或用清熱等藥治之虛症悉具余以為所禀怯弱用六味丸加鹿茸補之不越月而痊",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "B13_MYZO5_B04_gap",
+      "candidate_id": "XJ08-BYCY20-WYG059-L0099",
+      "comparison_id": "XJ08-MYZ-V05-L0423-C15",
+      "score": 0.6471,
+      "source_text": "一小兒十四歲肢體倦怠發熱晡熱口乾作渇吐痰如湧小便淋瀝靣目赤色身不欲衣此禀腎不足而虛熱也用補中益氣湯六味丸而愈",
+      "comparison_text": "一小兒十四歲肢體倦怠發熱晡熱口乾作渴吐痰如湧小便淋瀝或面目赤色身不欲衣此亦禀賦不足也用補中益氣湯及前丸而愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    },
+    {
+      "scope": "B13_MYZO5_B04_gap",
+      "candidate_id": "XJ08-BYCY20-WYG059-L0126",
+      "comparison_id": "XJ08-MYZ-V05-L0235-C09",
+      "score": 0.3077,
+      "source_text": "一小兒十四歲傷食發熱服消食丸胸腹膨脹發熱作渇此脾氣復傷也先用四君升麻柴胡飲食漸進用補中益氣湯而愈後因勞心發熱少食用四君升麻柴胡而愈",
+      "comparison_text": "一小兒停食服通利之劑作嘔腹脹此脾胃復傷也用補中益氣湯而愈",
+      "decision": "pending_actual_read",
+      "merged": false
+    }
+  ]
+}
