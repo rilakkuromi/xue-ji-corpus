@@ -1,0 +1,102 @@
+{
+  "batch_id": "VFC-B059",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "29d7a6beb5008fe4d3fa54d2cd13b58560531033",
+  "new_batch_commit": "9dacdef0038ba4dad464c05312193a224d63398d",
+  "new_batch_blob": "10867997273f03af59c19efcea7c27795943942c",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 1150,
+  "new_records": 22,
+  "cumulative_new_records": 1172,
+  "total_translated": 1332,
+  "missing": 200,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 257,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 425,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 61,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 64,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B060",
+  "next_pending_case_id": "XJ-LYJY-C-V1-P062",
+  "prior_ci": [],
+  "checks": [
+    "22 cases matched frozen CORE ID, source location and character spans; batch and revision files read back byte-for-byte; IDs equal first 22 pending IDs",
+    "1532 unique coverage IDs; 200 missing IDs match pending order; 1506 unchanged coverage lines including 1306 existing translated references; 4 prior translated references revised and one new reference targets revision; 7 exclusions unchanged",
+    "Five revisions restore historical information in original units, supersedes references verified against preceding coverage/batch; all clinical flags false"
+  ],
+  "violations": [],
+  "limitations": [
+    "No new scan verification or independent expert review.",
+    "Full prior 1310-record completeness audit not completed; heuristic screening and manual adjudication required.",
+    "KCLY, LZWKFH, ZTLY independent book-wide reference audits pending.",
+    "CI not rechecked in this step."
+  ],
+  "revision_commit": "f0a25c8637eb89cdda9ecf466bd28e09d6f228c8",
+  "revision_blob": "0aca5f40ddb708d7bb5debd02db2965c932943e6",
+  "revision_count": 5
+}

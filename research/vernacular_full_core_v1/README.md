@@ -1,6 +1,6 @@
 # CORE 八书全量白话译解 V1（XJ-VR 扩充）
  
-截至 2026-12-15，批次 VFC-B058：固定 1532 案，沿用 160 案，累计新增模型译解 1150 案，待译 222 案；记录覆盖率 85.51%。隔离 7 案均已有白话，缺译 0 案。白话不改变原检索准入，未获得专家审定，不作现代临床诊断或治疗建议。
+截至 2026-12-15，批次 VFC-B059：固定 1532 案，沿用 160 案，累计新增模型译解 1172 案，待译 200 案；记录覆盖率 86.95%。隔离 7 案均已有白话，缺译 0 案。白话不改变原检索准入，未获得专家审定，不作现代临床诊断或治疗建议。
 
 ## 固定来源与分支
 - CORE：`ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3`，`outputs/薛己核心医案_结构化样本.md`，Git blob `e8459e27e93711c44357fafcf7d106f97ecaca26`。
@@ -9,7 +9,7 @@
 
 ## 交付及调用
 - [coverage.jsonl](coverage.jsonl)：1532 个唯一 case_id；逐案登记出处、白话定位、隔离状态、简体稿及书影清单位置。已有译文和新增草稿分开标识，不意味着专家审定。
-- [pending.jsonl](pending.jsonl)：222 个缺译案；顺序承袭冻结语料的案号排列，隔离待核案单独标识。后续可对常见检索主题作优先排序，不删不漏。
+- [pending.jsonl](pending.jsonl)：200 个缺译案；顺序承袭冻结语料的案号排列，隔离待核案单独标识。后续可对常见检索主题作优先排序，不删不漏。
 - [VFC-B001.jsonl](batches/VFC-B001.jsonl)：八书各两案的实译（16案），固定提交 `363aa28ab3f2fda58e82dc4f6fe8d29cda9b9170`，blob `72268a51f51862b2f2b8b4ffba45cb7529eab3ae`。
 - [validation-B001.json](validation-B001.json)：实际程序检查结果。覆盖表、待办表与本批全部远端回读；覆盖 1532 条、待办 1356 条、本批 16 条，交叉检查零错误。另实际读取全部旧15批，160条的 source_blob、source_path、批次归属和隔离标记逐一与 case_sources.json 一致，无空译文、无重复、无越界；旧15批 Git blob 均与既有 assets.json 相符。此项并非重新逐个下载160个简体文件或再次审定译意。
  
@@ -28,7 +28,7 @@
 - translation_ref：固定 commit/path/blob 及 case_id 或行号；scan_manifest_lines：固定清单行号；pending.priority：book_order 或 isolated_manual_review。
  
 ## 接续
-下批 VFC-B059，从 pending.jsonl 首项 `XJ-ZTLY-C-V1-P080-1` 继续。优先临床历史检索常见主题、否定/主体/时序风险，之后按书卷连续处理；7个隔离案均已有白话，但继续保持检索隔离，待源证及专家审定。每批新增独立文件，回读并核对 ID、冻结案文、出处及偏移、旧译不变、隔离不变，更新索引与待办；不修改已完成旧译、不动 main、不合并 PR。
+下批 VFC-B060，从 pending.jsonl 首项 `XJ-LYJY-C-V1-P062` 继续。优先临床历史检索常见主题、否定/主体/时序风险，之后按书卷连续处理；7个隔离案均已有白话，但继续保持检索隔离，待源证及专家审定。每批新增独立文件，回读并核对 ID、冻结案文、出处及偏移、旧译不变、隔离不变，更新索引与待办；不修改已完成旧译、不动 main、不合并 PR。
  
 首批新16案均无固定简体/书影条目，直接据冻结案文译解，明确未逐案校勘。模型回读不等于独立专家审核；书影二进制未重验。CI另行确认，不将程序检查冒称全库CI成功。
 
@@ -331,3 +331,9 @@
 - [VFC-B058.jsonl](batches/VFC-B058.jsonl)：《正体类要》上卷扑伤、坠跌金伤治验20个缺译案（P051-1至P079-1，按待办顺序）；固定提交 `9777694afc9f38874cbeb5c3bbbdd2efd05aa5d7`，blob `327ef5c9edf4707366ee175aeb46959ff133ddbb`。
 - [validation-B058.json](validation-B058.json)：20案冻结案文、字符跨度、来源引用、覆盖及待办集合检查；1290个已有译解引用未改。累计1310案，待办222案；正体类要62/84。P069/P073保留𩨽异文，P064不补写骨伤愈合，P075不补写最终生死，P077保留复发及相对改善，P079保留死亡。7个隔离案保持排除，未新增书影校勘或专家审定。
 - B056/B057 CI：[{"batch":"B056","commit":"d42093405b84cca131b9c6db464af9ec620451ae","runs":[{"id":49544911049,"status":"in_progress","conclusion":null}]},{"batch":"B057","commit":"05a4a607af9f67d30eb36a2cbcad907a57903a2b","runs":[{"id":49545720022,"status":"in_progress","conclusion":null}]}]；B058 CI待查询。下一批 VFC-B059，首个待办 `XJ-ZTLY-C-V1-P080-1`。
+
+## VFC-B059 续接记录
+- [VFC-B059.jsonl](batches/VFC-B059.jsonl)：《正体类要》上卷末22个缺译案，固定提交 `9dacdef0038ba4dad464c05312193a224d63398d`，blob `10867997273f03af59c19efcea7c27795943942c`。
+- [VFC-B059-R01.jsonl](revisions/VFC-B059-R01.jsonl)：5案版本化修订，固定提交 `f0a25c8637eb89cdda9ecf466bd28e09d6f228c8`，blob `0aca5f40ddb708d7bb5debd02db2965c932943e6`。P027/P041/P064/P066/P097 恢复历史操作及剂量信息，历史单位照录，不构成现代诊疗指导；保留旧版并在 coverage 更新引用。
+- [译解完整性纠偏规范](COMPLETENESS_POLICY.md) 自本批执行；既有1310案完整性审计另行登记，不把覆盖率作为完整性审定结果。
+- [validation-B059.json](validation-B059.json)：新增22案、修订5案；累计1332案、待译200案，正体类要84/84。7个隔离案保持排除。独立整书引用审计、书影校勘及专家审定仍待处理；CI另查。下一批 VFC-B060，首个待办 `XJ-LYJY-C-V1-P062`。
