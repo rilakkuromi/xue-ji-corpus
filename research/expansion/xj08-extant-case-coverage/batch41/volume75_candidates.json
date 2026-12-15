@@ -1,0 +1,2499 @@
+{
+  "schema": "xj08-electronic-candidate-b41",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_075.txt",
+    "blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+    "raw_lines": 637,
+    "offset_convention": "zero-based Unicode code points in each physical raw line before terminal ¶; exclusive end; page markers excluded",
+    "source_attribution": "Kanseki Repository KR3e0070; CC BY-SA 4.0 research derivative; source glyphs retained"
+  },
+  "coverage": "1–637 entire electronic volume 75, 外科精要中, not 外科心法",
+  "counts": {
+    "all_occurrences": 38,
+    "xue_related_candidates": 35,
+    "quarantined": 3,
+    "roles": {
+      "annotation_context": 16,
+      "first_person": 18,
+      "prior_text": 2,
+      "observed_third_party": 1,
+      "prior_formula_anecdote": 1
+    },
+    "noncase_notes": 9
+  },
+  "candidates": [
+    {
+      "candidate_id": "XJ08-WYG075-L0047",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L47-L50",
+      "section": "察疽發有内外之别第二十四",
+      "leaf_start": "3a",
+      "leaf_end": "3a",
+      "role": "annotation_context",
+      "working_text": "進士申天益臂患癰寒熱頭痛形氣虚弱此手足陽明經風邪之症用桔梗升麻湯二劑外邪頓散用托裏消毒散二劑腫痛頓退乃用補中益氣湯調理形氣漸復而愈",
+      "evidence_spans": [
+        {
+          "line": 47,
+          "leaf": "3a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "進士申天益臂患癰寒熱頭痛形氣虚弱此手足陽"
+        },
+        {
+          "line": 48,
+          "leaf": "3a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "明經風邪之症用桔梗升麻湯二劑外邪頓散用托"
+        },
+        {
+          "line": 49,
+          "leaf": "3a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "裏消毒散二劑腫痛頓退乃用補中益氣湯調理形"
+        },
+        {
+          "line": 50,
+          "leaf": "3a",
+          "start_char": 1,
+          "end_char_exclusive": 6,
+          "quote": "氣漸復而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0051",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L51-L55",
+      "section": "察疽發有内外之别第二十四",
+      "leaf_start": "3a",
+      "leaf_end": "3b",
+      "role": "annotation_context",
+      "working_text": "秋官錢可容腹患癰焮瘇作痛煩渴飲冷大便不通脉沉數實此熱毒藴於内用清熱消毒散加大黄二錢一劑諸症悉退但形氣頓虚用托裏消毒散去金銀花白芷倍加參茋歸术而安",
+      "evidence_spans": [
+        {
+          "line": 51,
+          "leaf": "3a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "秋官錢可容腹患癰焮瘇作痛煩渴飲冷大便不通"
+        },
+        {
+          "line": 53,
+          "leaf": "3b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "脉沉數實此熱毒藴於内用清熱消毒散加大黄二"
+        },
+        {
+          "line": 54,
+          "leaf": "3b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "錢一劑諸症悉退但形氣頓虚用托裏消毒散去金"
+        },
+        {
+          "line": 55,
+          "leaf": "3b",
+          "start_char": 1,
+          "end_char_exclusive": 13,
+          "quote": "銀花白芷倍加參茋歸术而安"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0056",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L56-L59",
+      "section": "察疽發有内外之别第二十四",
+      "leaf_start": "3b",
+      "leaf_end": "3b",
+      "role": "annotation_context",
+      "working_text": "一男子股内患毒欲求内消其脉滑數膿已成矣因氣血虚而不潰遂針之膿出作痛以八珍湯治之漸可但膿水清稀更以十全大補湯加炮附子五分數劑漸愈乃去附子又三十餘劑而愈",
+      "evidence_spans": [
+        {
+          "line": 56,
+          "leaf": "3b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一男子股内患毒欲求内消其脉滑數膿已成矣因"
+        },
+        {
+          "line": 57,
+          "leaf": "3b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "氣血虚而不潰遂針之膿出作痛以八珍湯治之漸"
+        },
+        {
+          "line": 58,
+          "leaf": "3b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "可但膿水清稀更以十全大補湯加炮附子五分數"
+        },
+        {
+          "line": 59,
+          "leaf": "3b",
+          "start_char": 1,
+          "end_char_exclusive": 15,
+          "quote": "劑漸愈乃去附子又三十餘劑而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0060",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L60-L62",
+      "section": "察疽發有内外之别第二十四",
+      "leaf_start": "3b",
+      "leaf_end": "4a",
+      "role": "annotation_context",
+      "working_text": "一童子腋下患癰久不斂膿清脉大怠倦懶食自汗口乾用内補黄茋湯及豆䜴餅兩月而愈",
+      "evidence_spans": [
+        {
+          "line": 60,
+          "leaf": "3b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一童子腋下患癰久不斂膿清脉大怠倦懶食自汗"
+        },
+        {
+          "line": 62,
+          "leaf": "4a",
+          "start_char": 1,
+          "end_char_exclusive": 17,
+          "quote": "口乾用内補黄茋湯及豆䜴餅兩月而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0065",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L65-L67",
+      "section": "察疽發有内外之别第二十四",
+      "leaf_start": "4a",
+      "leaf_end": "4a",
+      "role": "annotation_context",
+      "working_text": "一男子肩患毒焮痛飲冷煩躁便秘脉數而實以清凉飲二劑少愈以金銀花散四劑悉退又以十宣散去桂加天花粉金銀花數劑瘡潰而痊",
+      "evidence_spans": [
+        {
+          "line": 65,
+          "leaf": "4a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一男子肩患毒焮痛飲冷煩躁便秘脉數而實以清"
+        },
+        {
+          "line": 66,
+          "leaf": "4a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "凉飲二劑少愈以金銀花散四劑悉退又以十宣散"
+        },
+        {
+          "line": 67,
+          "leaf": "4a",
+          "start_char": 1,
+          "end_char_exclusive": 16,
+          "quote": "去桂加天花粉金銀花數劑瘡潰而痊"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0069",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L69-L72",
+      "section": "察疽發有内外之别第二十四",
+      "leaf_start": "4a",
+      "leaf_end": "4b",
+      "role": "annotation_context",
+      "working_text": "一男子背瘡潰而瘀血不散此陽氣虚弱也用參茋歸术峻補更以桑枝灸又用托裡散加肉桂瘡口自斂",
+      "evidence_spans": [
+        {
+          "line": 69,
+          "leaf": "4a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一男子背瘡潰而瘀血不散此陽氣虚弱也用參茋"
+        },
+        {
+          "line": 71,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "歸术峻補更以桑枝灸又用托裡散加肉桂瘡口自"
+        },
+        {
+          "line": 72,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 2,
+          "quote": "斂"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0073",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L73-L83",
+      "section": "察疽發有内外之别第二十四",
+      "leaf_start": "4b",
+      "leaf_end": "5a",
+      "role": "first_person",
+      "working_text": "上舍毛體仁素隂虚春初咳𠻳胸中隱痛腎脉洪數肺脉數而時不見余曰内當結癰先用六味地黄丸料一劑服之翌早來謂余曰昨得良劑嗽愈六七務求一方到監調理余曰此隂火上炎患癰之症苐因元氣虚弱未能發出因其易忽余辭不能乃别用降火化痰等劑愈甚月餘復請診之脉洪滑而數余曰膿已成矣當請常治者同議針之且免内潰之患仍不决又月餘請視他醫已先開瘡孔偏上兠膿不出仍内潰脉愈洪大余曰脉洪滑而數視其舌青黯内臓已壞無能為矣後果然",
+      "evidence_spans": [
+        {
+          "line": 73,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "上舍毛體仁素隂虚春初咳𠻳胸中隱痛腎脉洪數"
+        },
+        {
+          "line": 74,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "肺脉數而時不見余曰内當結癰先用六味地黄丸"
+        },
+        {
+          "line": 75,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "料一劑服之翌早來謂余曰昨得良劑嗽愈六七務"
+        },
+        {
+          "line": 76,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "求一方到監調理余曰此隂火上炎患癰之症苐因"
+        },
+        {
+          "line": 77,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "元氣虚弱未能發出因其易忽余辭不能乃别用降"
+        },
+        {
+          "line": 78,
+          "leaf": "4b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "火化痰等劑愈甚月餘復請診之脉洪滑而數余曰"
+        },
+        {
+          "line": 80,
+          "leaf": "5a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "膿已成矣當請常治者同議針之且免内潰之患仍"
+        },
+        {
+          "line": 81,
+          "leaf": "5a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "不决又月餘請視他醫已先開瘡孔偏上兠膿不出"
+        },
+        {
+          "line": 82,
+          "leaf": "5a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "仍内潰脉愈洪大余曰脉洪滑而數視其舌青黯内"
+        },
+        {
+          "line": 83,
+          "leaf": "5a",
+          "start_char": 1,
+          "end_char_exclusive": 11,
+          "quote": "臓已壞無能為矣後果然"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0103",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L103-L110",
+      "section": "辨癰疽隂陽淺深緩急治法第二十五",
+      "leaf_start": "6a",
+      "leaf_end": "6b",
+      "role": "first_person",
+      "working_text": "鄰人蘇子遇之内左手指患疔麻痒寒熱惡心左半體皆麻脉數不時見余曰凡瘡不宜不痛不可大痛煩悶者不治今作麻痒尤其惡也用奪命丹二服不應又用解毒之劑麻痒始去乃作痛腫余曰勢雖危所喜作痛但毒氣無從而泄欲針之適值望日其家俱言凥神不從勢愈腫甚余强針之諸症頓退又用解毒之劑其瘡全愈",
+      "evidence_spans": [
+        {
+          "line": 103,
+          "leaf": "6a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "鄰人蘇子遇之内左手指患疔麻痒寒熱惡心左半"
+        },
+        {
+          "line": 104,
+          "leaf": "6a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "體皆麻脉數不時見余曰凡瘡不宜不痛不可大痛"
+        },
+        {
+          "line": 105,
+          "leaf": "6a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "煩悶者不治今作麻痒尤其惡也用奪命丹二服不"
+        },
+        {
+          "line": 107,
+          "leaf": "6b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "應又用解毒之劑麻痒始去乃作痛腫余曰勢雖危"
+        },
+        {
+          "line": 108,
+          "leaf": "6b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "所喜作痛但毒氣無從而泄欲針之適值望日其家"
+        },
+        {
+          "line": 109,
+          "leaf": "6b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "俱言凥神不從勢愈腫甚余强針之諸症頓退又用"
+        },
+        {
+          "line": 110,
+          "leaf": "6b",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "解毒之劑其瘡全愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0111",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L111-L119",
+      "section": "辨癰疽隂陽淺深緩急治法第二十五",
+      "leaf_start": "6b",
+      "leaf_end": "7a",
+      "role": "first_person",
+      "working_text": "辛丑孟夏余至四明有屠壽卿氏當門齒忽如所擊痛不可忍脉洪大而弦余曰弦洪相摶將發瘡毒也先用清胃散加白芷銀花連翹一劑痛即止至晩鼻上發一瘡面腫黯痛用前藥加犀角一劑腫至兩額口出穢氣脉益洪大惡寒内熱此毒熾血瘀藥力不能敵也乃數砭患處出紫血服犀角解毒之劑翌日腫痛尤甚又砭患處與唇上并刺口内赤脉各出毒血再服前藥至數劑而愈",
+      "evidence_spans": [
+        {
+          "line": 111,
+          "leaf": "6b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "辛丑孟夏余至四明有屠壽卿氏當門齒忽如所擊"
+        },
+        {
+          "line": 112,
+          "leaf": "6b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "痛不可忍脉洪大而弦余曰弦洪相摶將發瘡毒也"
+        },
+        {
+          "line": 113,
+          "leaf": "6b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "先用清胃散加白芷銀花連翹一劑痛即止至晩鼻"
+        },
+        {
+          "line": 114,
+          "leaf": "6b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "上發一瘡面腫黯痛用前藥加犀角一劑腫至兩額"
+        },
+        {
+          "line": 116,
+          "leaf": "7a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "口出穢氣脉益洪大惡寒内熱此毒熾血瘀藥力不"
+        },
+        {
+          "line": 117,
+          "leaf": "7a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "能敵也乃數砭患處出紫血服犀角解毒之劑翌日"
+        },
+        {
+          "line": 118,
+          "leaf": "7a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "腫痛尤甚又砭患處與唇上并刺口内赤脉各出毒"
+        },
+        {
+          "line": 119,
+          "leaf": "7a",
+          "start_char": 1,
+          "end_char_exclusive": 11,
+          "quote": "血再服前藥至數劑而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0120",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L120-L128",
+      "section": "辨癰疽隂陽淺深緩急治法第二十五",
+      "leaf_start": "7a",
+      "leaf_end": "7b",
+      "role": "annotation_context",
+      "working_text": "一婦人背患流注内潰脹痛服流氣化痰之劑自汗盜汗脉大而弱此元氣虧損之症也與參茋各一兩歸术各五錢肉桂二錢服而針之至夜半始出稀膿二碗許翌日大汗倦甚煩熱作渴揚手氣促脉洪大而數仍用前藥加附子一錢炙甘草二錢二劑脉症悉退又以六君加薑桂二十餘劑始離床褥後因勞復寒熱作渴汗出時仲冬寢幃氣出如霧用十全大補加桂附二劑而痊",
+      "evidence_spans": [
+        {
+          "line": 120,
+          "leaf": "7a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一婦人背患流注内潰脹痛服流氣化痰之劑自汗"
+        },
+        {
+          "line": 121,
+          "leaf": "7a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "盜汗脉大而弱此元氣虧損之症也與參茋各一兩"
+        },
+        {
+          "line": 122,
+          "leaf": "7a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "歸术各五錢肉桂二錢服而針之至夜半始出稀膿"
+        },
+        {
+          "line": 123,
+          "leaf": "7a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "二碗許翌日大汗倦甚煩熱作渴揚手氣促脉洪大"
+        },
+        {
+          "line": 125,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "而數仍用前藥加附子一錢炙甘草二錢二劑脉症"
+        },
+        {
+          "line": 126,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "悉退又以六君加薑桂二十餘劑始離床褥後因勞"
+        },
+        {
+          "line": 127,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "復寒熱作渴汗出時仲冬寢幃氣出如霧用十全大"
+        },
+        {
+          "line": 128,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "補加桂附二劑而痊"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0129",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L129-L136",
+      "section": "辨癰疽隂陽淺深緩急治法第二十五",
+      "leaf_start": "7b",
+      "leaf_end": "8a",
+      "role": "first_person",
+      "working_text": "中翰鄭朝用疽潰發熱吐痰飲食無味肌肉不生瘡出鮮血余曰此脾氣虧損不能攝血歸源也法當補脾彼不信用消毒涼血之劑加惡寒嘔吐始悟余言用六君加炮薑半夏茯苓數劑諸症悉退又用十全大補瘡口漸斂後因飲食稍多泄㵼成痢此脾胃虚寒下䧟用補中益氣送四神丸而痢止繼以六君子湯而瘡愈",
+      "evidence_spans": [
+        {
+          "line": 129,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "中翰鄭朝用疽潰發熱吐痰飲食無味肌肉不生瘡"
+        },
+        {
+          "line": 130,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "出鮮血余曰此脾氣虧損不能攝血歸源也法當補"
+        },
+        {
+          "line": 131,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "脾彼不信用消毒涼血之劑加惡寒嘔吐始悟余言"
+        },
+        {
+          "line": 132,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "用六君加炮薑半夏茯苓數劑諸症悉退又用十全"
+        },
+        {
+          "line": 134,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "大補瘡口漸斂後因飲食稍多泄㵼成痢此脾胃虚"
+        },
+        {
+          "line": 135,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "寒下䧟用補中益氣送四神丸而痢止繼以六君子"
+        },
+        {
+          "line": 136,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 5,
+          "quote": "湯而瘡愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0137",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L137-L147",
+      "section": "辨癰疽隂陽淺深緩急治法第二十五",
+      "leaf_start": "8a",
+      "leaf_end": "8b",
+      "role": "annotation_context",
+      "working_text": "一婦人癸卯冬失物發怒缺盆内微腫甲辰春大如覆碗左肩脾亦腫肉色如故或針出鮮血三碗許腹痛如錐泄㵼不止四肢逆冷嘔吐惡寒或時發熱絶食已七日矣其脉洪大時或微細此陽氣脫陷也用六君加炮薑三錢附子二錢早服至午不應再劑加附子五錢熟睡覺來諸症頓退六七少進稀粥再四劑諸症悉退飲食如故缺盆始痛針出清膿二碗許諸症復至此虚極也以十全大補加薑桂附各一錢三劑而安後減乾薑桂附各五分與歸脾湯兼服五十餘劑而愈",
+      "evidence_spans": [
+        {
+          "line": 137,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一婦人癸卯冬失物發怒缺盆内微腫甲辰春大如"
+        },
+        {
+          "line": 138,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "覆碗左肩脾亦腫肉色如故或針出鮮血三碗許腹"
+        },
+        {
+          "line": 139,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "痛如錐泄㵼不止四肢逆冷嘔吐惡寒或時發熱絶"
+        },
+        {
+          "line": 140,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "食已七日矣其脉洪大時或微細此陽氣脫陷也用"
+        },
+        {
+          "line": 141,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "六君加炮薑三錢附子二錢早服至午不應再劑加"
+        },
+        {
+          "line": 143,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "附子五錢熟睡覺來諸症頓退六七少進稀粥再四"
+        },
+        {
+          "line": 144,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "劑諸症悉退飲食如故缺盆始痛針出清膿二碗許"
+        },
+        {
+          "line": 145,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "諸症復至此虚極也以十全大補加薑桂附各一錢"
+        },
+        {
+          "line": 146,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "三劑而安後減乾薑桂附各五分與歸脾湯兼服五"
+        },
+        {
+          "line": 147,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 6,
+          "quote": "十餘劑而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0148",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L148-L153",
+      "section": "辨癰疽隂陽淺深緩急治法第二十五",
+      "leaf_start": "8b",
+      "leaf_end": "9a",
+      "role": "first_person",
+      "working_text": "一男子背瘡漫腫微痛食少體倦余曰症屬形病俱虚法當補元氣為主彼不信乃用攻毒之劑中央肉黯五寸許惡症悉具復求治余曰此胃氣虚寒而變症作矣當急温補脾胃則惡症自退黯肉自生仍不信乃割死肉祛惡症遂致不起",
+      "evidence_spans": [
+        {
+          "line": 148,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一男子背瘡漫腫微痛食少體倦余曰症屬形病俱"
+        },
+        {
+          "line": 149,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "虚法當補元氣為主彼不信乃用攻毒之劑中央肉"
+        },
+        {
+          "line": 150,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "黯五寸許惡症悉具復求治余曰此胃氣虚寒而變"
+        },
+        {
+          "line": 152,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "症作矣當急温補脾胃則惡症自退黯肉自生仍不"
+        },
+        {
+          "line": 153,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 13,
+          "quote": "信乃割死肉祛惡症遂致不起"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0154",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L154-L161",
+      "section": "辨癰疽隂陽淺深緩急治法第二十五",
+      "leaf_start": "9a",
+      "leaf_end": "9b",
+      "role": "first_person",
+      "working_text": "毛礪菴側室肚患癰月餘矣色黯不腫内痛作嘔飲食不入四肢逆冷其脉或脫絶或浮大雜用定痛敗毒之劑余曰此氣血俱虚而作痛内决無膿不治之症也强用大温補之藥二劑痛止色赤飲食少進余謂但可延日而已人皆以為有膿復强針之又用大補之劑始出清膿少許衆仍以為毒結於内用攻膿保其必生殊不知乃速其死耳惜哉",
+      "evidence_spans": [
+        {
+          "line": 154,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "毛礪菴側室肚患癰月餘矣色黯不腫内痛作嘔飲"
+        },
+        {
+          "line": 155,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "食不入四肢逆冷其脉或脫絶或浮大雜用定痛敗"
+        },
+        {
+          "line": 156,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "毒之劑余曰此氣血俱虚而作痛内决無膿不治之"
+        },
+        {
+          "line": 157,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "症也强用大温補之藥二劑痛止色赤飲食少進余"
+        },
+        {
+          "line": 158,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "謂但可延日而已人皆以為有膿復强針之又用大"
+        },
+        {
+          "line": 159,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "補之劑始出清膿少許衆仍以為毒結於内用攻膿"
+        },
+        {
+          "line": 161,
+          "leaf": "9b",
+          "start_char": 1,
+          "end_char_exclusive": 15,
+          "quote": "保其必生殊不知乃速其死耳惜哉"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0221",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L221-L227",
+      "section": "審内症用藥附",
+      "leaf_start": "12b",
+      "leaf_end": "13a",
+      "role": "first_person",
+      "working_text": "通府李廷儀患流注唾痰氣促自恃知醫用化痰理氣等劑半載而潰用托裡等劑膿水淋漓腫硬不消寒熱往來飲食少思肌肉消痩大便不實手足時冷兩尺脉浮大按之微細余曰此屬命門火衰當用八味丸不信乃服參茋歸术之類更加痰喘泄瀉服八味丸益氣湯年餘而痊",
+      "evidence_spans": [
+        {
+          "line": 221,
+          "leaf": "12b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "通府李廷儀患流注唾痰氣促自恃知醫用化痰理"
+        },
+        {
+          "line": 222,
+          "leaf": "12b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "氣等劑半載而潰用托裡等劑膿水淋漓腫硬不消"
+        },
+        {
+          "line": 224,
+          "leaf": "13a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "寒熱往來飲食少思肌肉消痩大便不實手足時冷"
+        },
+        {
+          "line": 225,
+          "leaf": "13a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "兩尺脉浮大按之微細余曰此屬命門火衰當用八"
+        },
+        {
+          "line": 226,
+          "leaf": "13a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "味丸不信乃服參茋歸术之類更加痰喘泄瀉服八"
+        },
+        {
+          "line": 227,
+          "leaf": "13a",
+          "start_char": 1,
+          "end_char_exclusive": 10,
+          "quote": "味丸益氣湯年餘而痊"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0228",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L228-L235",
+      "section": "審内症用藥附",
+      "leaf_start": "13a",
+      "leaf_end": "13b",
+      "role": "annotation_context",
+      "working_text": "御醫王介之室背疽不起發不焮赤泄㵼欲嘔飲食少思手足厥冷脉息如無此陽氣虚寒用大補之劑加附子二錢薑桂各一錢不應附子加至三錢二劑泄㵼愈甚又以附子一枚薑桂各三錢參茋歸术各五錢作一劑腹内始熱嘔吐始止手足始温脉息始復仍用大補加薑附四劑乃潰三十劑得愈六年後仍殁虚寒之症",
+      "evidence_spans": [
+        {
+          "line": 228,
+          "leaf": "13a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "御醫王介之室背疽不起發不焮赤泄㵼欲嘔飲食"
+        },
+        {
+          "line": 229,
+          "leaf": "13a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "少思手足厥冷脉息如無此陽氣虚寒用大補之劑"
+        },
+        {
+          "line": 230,
+          "leaf": "13a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "加附子二錢薑桂各一錢不應附子加至三錢二劑"
+        },
+        {
+          "line": 231,
+          "leaf": "13a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "泄㵼愈甚又以附子一枚薑桂各三錢參茋歸术各"
+        },
+        {
+          "line": 233,
+          "leaf": "13b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "五錢作一劑腹内始熱嘔吐始止手足始温脉息始"
+        },
+        {
+          "line": 234,
+          "leaf": "13b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "復仍用大補加薑附四劑乃潰三十劑得愈六年後"
+        },
+        {
+          "line": 235,
+          "leaf": "13b",
+          "start_char": 1,
+          "end_char_exclusive": 7,
+          "quote": "仍殁虚寒之症"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0236",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L236-L243",
+      "section": "審内症用藥附",
+      "leaf_start": "13b",
+      "leaf_end": "14a",
+      "role": "first_person",
+      "working_text": "大尹陳國信素隂虚背患疽用參茋大補而不斂内熱發熱舌燥唇裂小便頻數口乾飲湯嘔吐㵼利耳閉目盲仰首眩暈脉浮大而數余曰瘡口不斂脾土敗也舌燥唇裂腎水枯也小便頻數肺氣衰也内熱發熱虚火上炎也口乾飲湯真寒之象也嘔吐㵼利真火衰敗也耳閉目盲肝木枯敗也仰首眩暈腎氣絶也辭不治後果殁",
+      "evidence_spans": [
+        {
+          "line": 236,
+          "leaf": "13b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "大尹陳國信素隂虚背患疽用參茋大補而不斂内"
+        },
+        {
+          "line": 237,
+          "leaf": "13b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "熱發熱舌燥唇裂小便頻數口乾飲湯嘔吐㵼利耳"
+        },
+        {
+          "line": 238,
+          "leaf": "13b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "閉目盲仰首眩暈脉浮大而數余曰瘡口不斂脾土"
+        },
+        {
+          "line": 239,
+          "leaf": "13b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "敗也舌燥唇裂腎水枯也小便頻數肺氣衰也内熱"
+        },
+        {
+          "line": 240,
+          "leaf": "13b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "發熱虚火上炎也口乾飲湯真寒之象也嘔吐㵼利"
+        },
+        {
+          "line": 242,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "真火衰敗也耳閉目盲肝木枯敗也仰首眩暈腎氣"
+        },
+        {
+          "line": 243,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "絶也辭不治後果殁"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0244",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L244-L249",
+      "section": "審内症用藥附",
+      "leaf_start": "14a",
+      "leaf_end": "14a",
+      "role": "first_person",
+      "working_text": "一男子患癰腫硬不潰脉弱時嘔彼欲用敗毒等藥余謂腫硬不潰乃陽氣虚弱嘔吐少食乃胃氣虚寒法當温補脾胃大抵腫赤痛甚煩躁脉實而嘔為有餘當下之腫硬不潰脉弱而嘔為不足當補之若痛傷胃氣或感寒邪穢氣而嘔者雖腫瘍猶當助胃壯氣彼不信仍服攻伐之藥而果殁",
+      "evidence_spans": [
+        {
+          "line": 244,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一男子患癰腫硬不潰脉弱時嘔彼欲用敗毒等藥"
+        },
+        {
+          "line": 245,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "余謂腫硬不潰乃陽氣虚弱嘔吐少食乃胃氣虚寒"
+        },
+        {
+          "line": 246,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "法當温補脾胃大抵腫赤痛甚煩躁脉實而嘔為有"
+        },
+        {
+          "line": 247,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "餘當下之腫硬不潰脉弱而嘔為不足當補之若痛"
+        },
+        {
+          "line": 248,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "傷胃氣或感寒邪穢氣而嘔者雖腫瘍猶當助胃壯"
+        },
+        {
+          "line": 249,
+          "leaf": "14a",
+          "start_char": 1,
+          "end_char_exclusive": 14,
+          "quote": "氣彼不信仍服攻伐之藥而果殁"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0275",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L275-L281",
+      "section": "瘡出未辨用津潤墨圍論第三十",
+      "leaf_start": "15b",
+      "leaf_end": "16a",
+      "role": "annotation_context",
+      "working_text": "水部曹文兆背胛患之半月餘瘡頭如粟且多内痛如刺其脉歇止此元氣虚而疽蓄於内非灸不可遂灼二三十餘壯飲以六君加藿香歸數劑瘡勢漸起内痛頓去胃脉漸至但瘡色紫瘀肉不潰此陽氣虚也燃桑枝炙患處以解散其毒補接陽氣仍以前藥加參茋歸桂色赤膿稠瘀肉漸腐兩月而愈",
+      "evidence_spans": [
+        {
+          "line": 275,
+          "leaf": "15b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "水部曹文兆背胛患之半月餘瘡頭如粟且多内痛"
+        },
+        {
+          "line": 276,
+          "leaf": "15b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "如刺其脉歇止此元氣虚而疽蓄於内非灸不可遂"
+        },
+        {
+          "line": 278,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "灼二三十餘壯飲以六君加藿香歸數劑瘡勢漸起"
+        },
+        {
+          "line": 279,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "内痛頓去胃脉漸至但瘡色紫瘀肉不潰此陽氣虚"
+        },
+        {
+          "line": 280,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "也燃桑枝炙患處以解散其毒補接陽氣仍以前藥"
+        },
+        {
+          "line": 281,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 18,
+          "quote": "加參茋歸桂色赤膿稠瘀肉漸腐兩月而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0284",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L284-L294",
+      "section": "瘡出未辨用津潤墨圍論第三十",
+      "leaf_start": "16a",
+      "leaf_end": "16b",
+      "role": "annotation_context",
+      "working_text": "上舍陳履學之内先從左肩下一㸃寒三日後右肩下發一白腫如甌中紅如酒盞自用消解涼藥一劑不散次投十宣散四劑加痛畧紅次連投參茋丁桂防芷之劑膿潰後惡心嘔吐頭暈不止厥逆寒戰鼓牙虚汗頂平膿清此投解散涼劑之誤急洗去圍藥投以參茋歸术地黄薑附大劑一服原從左肩下舊寒一㸃先熱起又進一服遍腫浮熱腫高膿稠兼絍烏金膏數日出腐筋如脂膜大小數片日進前藥二服參茋投至八錢踰兩月始安愈後時以勞厥即投參茋歸术薑附大劑乃甦",
+      "evidence_spans": [
+        {
+          "line": 284,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "上舍陳履學之内先從左肩下一㸃寒三日後右肩"
+        },
+        {
+          "line": 285,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "下發一白腫如甌中紅如酒盞自用消解涼藥一劑"
+        },
+        {
+          "line": 287,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "不散次投十宣散四劑加痛畧紅次連投參茋丁桂"
+        },
+        {
+          "line": 288,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "防芷之劑膿潰後惡心嘔吐頭暈不止厥逆寒戰鼓"
+        },
+        {
+          "line": 289,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "牙虚汗頂平膿清此投解散涼劑之誤急洗去圍藥"
+        },
+        {
+          "line": 290,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "投以參茋歸术地黄薑附大劑一服原從左肩下舊"
+        },
+        {
+          "line": 291,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "寒一㸃先熱起又進一服遍腫浮熱腫高膿稠兼絍"
+        },
+        {
+          "line": 292,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "烏金膏數日出腐筋如脂膜大小數片日進前藥二"
+        },
+        {
+          "line": 293,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "服參茋投至八錢踰兩月始安愈後時以勞厥即投"
+        },
+        {
+          "line": 294,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 11,
+          "quote": "參茋歸术薑附大劑乃甦"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0308",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L308-L311",
+      "section": "看色灼艾防蔓論第三十一",
+      "leaf_start": "17b",
+      "leaf_end": "17b",
+      "role": "first_person",
+      "working_text": "二守施希禄項患毒膿已成因畏針焮延至胸色赤如霞其脉滑數飲食不進月餘不寐肢體甚倦此氣血虚而不能潰也余針之膿出即睡覺而思食用托裡藥兩月而愈",
+      "evidence_spans": [
+        {
+          "line": 308,
+          "leaf": "17b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "二守施希禄項患毒膿已成因畏針焮延至胸色赤"
+        },
+        {
+          "line": 309,
+          "leaf": "17b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "如霞其脉滑數飲食不進月餘不寐肢體甚倦此氣"
+        },
+        {
+          "line": 310,
+          "leaf": "17b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "血虚而不能潰也余針之膿出即睡覺而思食用托"
+        },
+        {
+          "line": 311,
+          "leaf": "17b",
+          "start_char": 1,
+          "end_char_exclusive": 7,
+          "quote": "裡藥兩月而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0312",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L312-L316",
+      "section": "看色灼艾防蔓論第三十一",
+      "leaf_start": "17b",
+      "leaf_end": "18a",
+      "role": "first_person",
+      "working_text": "州守胡廷器膿熟不潰倦怠發熱余為針之膿遂湧出已而發熱惡寒大渴不止此虚之極也服人黄茋湯二劑熱愈甚又二劑始應再以當歸補血湯數劑漸痊",
+      "evidence_spans": [
+        {
+          "line": 312,
+          "leaf": "17b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "州守胡廷器膿熟不潰倦怠發熱余為針之膿遂湧"
+        },
+        {
+          "line": 314,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "出已而發熱惡寒大渴不止此虚之極也服人黄茋"
+        },
+        {
+          "line": 315,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "湯二劑熱愈甚又二劑始應再以當歸補血湯數劑"
+        },
+        {
+          "line": 316,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 3,
+          "quote": "漸痊"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0317",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L317-L318",
+      "section": "看色灼艾防蔓論第三十一",
+      "leaf_start": "18a",
+      "leaf_end": "18a",
+      "role": "annotation_context",
+      "working_text": "一老人腿患癰膿自潰忽發昏瞀脉細而微此氣血虚極也以大補之劑而甦",
+      "evidence_spans": [
+        {
+          "line": 317,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一老人腿患癰膿自潰忽發昏瞀脉細而微此氣血"
+        },
+        {
+          "line": 318,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 11,
+          "quote": "虚極也以大補之劑而甦"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0319",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L319-L321",
+      "section": "看色灼艾防蔓論第三十一",
+      "leaf_start": "18a",
+      "leaf_end": "18a",
+      "role": "annotation_context",
+      "working_text": "一弱人流注内潰出敗膿五六碗是時口眼歪斜以獨參湯加附子二錢二劑少愈更以十全大補之劑月餘而痊",
+      "evidence_spans": [
+        {
+          "line": 319,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一弱人流注内潰出敗膿五六碗是時口眼歪斜以"
+        },
+        {
+          "line": 320,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "獨參湯加附子二錢二劑少愈更以十全大補之劑"
+        },
+        {
+          "line": 321,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 5,
+          "quote": "月餘而痊"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0337",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L337-L342",
+      "section": "論瘡口冷濇難合第三十二",
+      "leaf_start": "19a",
+      "leaf_end": "19b",
+      "role": "first_person",
+      "working_text": "地官李孟卿環跳穴患疽内服外敷皆敗毒寒劑因痛極刺之膿瘀大泄瘡口開張其色紫黯右關脉浮大此胃氣復傷不能榮於患處也余以豆豉餅六君子加藿香砂仁炮薑數劑由是胃氣醒而飲食漸進患處暖而肌肉漸生再以十全大補湯而愈",
+      "evidence_spans": [
+        {
+          "line": 337,
+          "leaf": "19a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "地官李孟卿環跳穴患疽内服外敷皆敗毒寒劑因"
+        },
+        {
+          "line": 338,
+          "leaf": "19a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "痛極刺之膿瘀大泄瘡口開張其色紫黯右關脉浮"
+        },
+        {
+          "line": 339,
+          "leaf": "19a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "大此胃氣復傷不能榮於患處也余以豆豉餅六君"
+        },
+        {
+          "line": 341,
+          "leaf": "19b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "子加藿香砂仁炮薑數劑由是胃氣醒而飲食漸進"
+        },
+        {
+          "line": 342,
+          "leaf": "19b",
+          "start_char": 1,
+          "end_char_exclusive": 18,
+          "quote": "患處暖而肌肉漸生再以十全大補湯而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0343",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L343-L347",
+      "section": "論瘡口冷濇難合第三十二",
+      "leaf_start": "19b",
+      "leaf_end": "19b",
+      "role": "annotation_context",
+      "working_text": "大尹都承慶患附骨疽内痛如錐外色不變勢不可消喜其未用寒劑祇因痛傷胃氣而不思飲食用六君子湯治之飲食少進更以十全大補三十餘劑而膿成針去仍以大補湯倍用參茋歸术加麥門五味逺志貝母數服膿漸止而瘡亦愈",
+      "evidence_spans": [
+        {
+          "line": 343,
+          "leaf": "19b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "大尹都承慶患附骨疽内痛如錐外色不變勢不可"
+        },
+        {
+          "line": 344,
+          "leaf": "19b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "消喜其未用寒劑祇因痛傷胃氣而不思飲食用六"
+        },
+        {
+          "line": 345,
+          "leaf": "19b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "君子湯治之飲食少進更以十全大補三十餘劑而"
+        },
+        {
+          "line": 346,
+          "leaf": "19b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "膿成針去仍以大補湯倍用參茋歸术加麥門五味"
+        },
+        {
+          "line": 347,
+          "leaf": "19b",
+          "start_char": 1,
+          "end_char_exclusive": 14,
+          "quote": "逺志貝母數服膿漸止而瘡亦愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0352",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L352-L354",
+      "section": "治背疽糝藥方",
+      "leaf_start": "20a",
+      "leaf_end": "20a",
+      "role": "prior_text",
+      "working_text": "李氏云龍遊有患背疽者大潰五臟僅隔膜耳自謂必死用鯽魚去腸實以羯羊糞烘焦為末乾糝之瘡口自收",
+      "evidence_spans": [
+        {
+          "line": 352,
+          "leaf": "20a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "李氏云龍遊有患背疽者大潰五臟僅隔膜耳自謂必"
+        },
+        {
+          "line": 353,
+          "leaf": "20a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "死用鯽魚去腸實以羯羊糞烘焦為末乾糝之瘡口自"
+        },
+        {
+          "line": 354,
+          "leaf": "20a",
+          "start_char": 0,
+          "end_char_exclusive": 1,
+          "quote": "收"
+        }
+      ],
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0357",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L357-L361",
+      "section": "治背疽糝藥方",
+      "leaf_start": "20a",
+      "leaf_end": "20b",
+      "role": "first_person",
+      "working_text": "黄汝耘患發背用生肌藥益潰大便泄㵼其脉微緩余謂脾胃虚先用二神丸以止其㵼次用大補藥以固其本更用猪蹄湯洗患處用黄茋末以塗其外喜其初起曾用艾灸毒不内攻兩月而愈",
+      "evidence_spans": [
+        {
+          "line": 357,
+          "leaf": "20a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "黄汝耘患發背用生肌藥益潰大便泄㵼其脉微緩"
+        },
+        {
+          "line": 359,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "余謂脾胃虚先用二神丸以止其㵼次用大補藥以"
+        },
+        {
+          "line": 360,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "固其本更用猪蹄湯洗患處用黄茋末以塗其外喜"
+        },
+        {
+          "line": 361,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 16,
+          "quote": "其初起曾用艾灸毒不内攻兩月而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0362",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L362-L365",
+      "section": "治背疽糝藥方",
+      "leaf_start": "20b",
+      "leaf_end": "20b",
+      "role": "annotation_context",
+      "working_text": "許鴻臚發背十餘日腫硬木悶肉色不變脉沉而實此毒在内先以黄連内疏湯更以消毒托裡散其毒始發奈欲速愈急用生肌藥患處如負石身如火焮遂致不起",
+      "evidence_spans": [
+        {
+          "line": 362,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "許鴻臚發背十餘日腫硬木悶肉色不變脉沉而實"
+        },
+        {
+          "line": 363,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "此毒在内先以黄連内疏湯更以消毒托裡散其毒"
+        },
+        {
+          "line": 364,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "始發奈欲速愈急用生肌藥患處如負石身如火焮"
+        },
+        {
+          "line": 365,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 5,
+          "quote": "遂致不起"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0388",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L388-L400",
+      "section": "用藥温涼須防秘泄論第三十三",
+      "leaf_start": "22a",
+      "leaf_end": "22b",
+      "role": "first_person",
+      "working_text": "儒者顧大有年幾六旬仲冬背疽初起入房患處黑死五寸許黯暈尺餘漫腫堅硬背如負石發熱作渴小便頻數兩耳重聽揚手露體神思昏憒脉沉而細右手為甚便秘廿七日計進飲食百餘碗腹内如常衆欲通之余曰所喜者此耳急用大劑六君加薑附肉桂三劑瘡始焮痛自後空心用前藥午後以六味丸料加參茋歸术五劑復用活命飲二劑針出黑血甚多瘀膿少許背即輕軟仍用前藥便亦通利余他往四日神思復昏瘡仍黑陷膿水淋漓飲食不進急以參茋歸术各一兩炮附子五錢薑桂各三錢服之即索飲食并鴨子二枚自後日進前藥二劑肉腐膿潰而愈",
+      "evidence_spans": [
+        {
+          "line": 388,
+          "leaf": "22a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "儒者顧大有年幾六旬仲冬背疽初起入房患處黑"
+        },
+        {
+          "line": 389,
+          "leaf": "22a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "死五寸許黯暈尺餘漫腫堅硬背如負石發熱作渴"
+        },
+        {
+          "line": 390,
+          "leaf": "22a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "小便頻數兩耳重聽揚手露體神思昏憒脉沉而細"
+        },
+        {
+          "line": 391,
+          "leaf": "22a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "右手為甚便秘廿七日計進飲食百餘碗腹内如常"
+        },
+        {
+          "line": 392,
+          "leaf": "22a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "衆欲通之余曰所喜者此耳急用大劑六君加薑附"
+        },
+        {
+          "line": 393,
+          "leaf": "22a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "肉桂三劑瘡始焮痛自後空心用前藥午後以六味"
+        },
+        {
+          "line": 395,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "丸料加參茋歸术五劑復用活命飲二劑針出黑血"
+        },
+        {
+          "line": 396,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "甚多瘀膿少許背即輕軟仍用前藥便亦通利余他"
+        },
+        {
+          "line": 397,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "往四日神思復昏瘡仍黑陷膿水淋漓飲食不進急"
+        },
+        {
+          "line": 398,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "以參茋歸术各一兩炮附子五錢薑桂各三錢服之"
+        },
+        {
+          "line": 399,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "即索飲食并鴨子二枚自後日進前藥二劑肉腐膿"
+        },
+        {
+          "line": 400,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 4,
+          "quote": "潰而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0401",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L401-L408",
+      "section": "用藥温涼須防秘泄論第三十三",
+      "leaf_start": "22b",
+      "leaf_end": "23a",
+      "role": "first_person",
+      "working_text": "錦衣傅允承母年踰七十腰生一㿔作痒異常脉浮數而反惡寒余曰此瘡疽之症也未潰而先弱何以收斂况大便不通則真氣已竭治之無功其子懇請不得已用六君加藿香神麯數劑飲食漸進大便始通更用峻補之劑潰而膿清作渴再用參茋當歸麥門五味熟地而渴止允承喜曰吾母可無虞矣余曰尚難收斂先日之言也彼疑遂延他醫卒致不起",
+      "evidence_spans": [
+        {
+          "line": 401,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "錦衣傅允承母年踰七十腰生一㿔作痒異常脉浮"
+        },
+        {
+          "line": 402,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "數而反惡寒余曰此瘡疽之症也未潰而先弱何以"
+        },
+        {
+          "line": 404,
+          "leaf": "23a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "收斂况大便不通則真氣已竭治之無功其子懇請"
+        },
+        {
+          "line": 405,
+          "leaf": "23a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "不得已用六君加藿香神麯數劑飲食漸進大便始"
+        },
+        {
+          "line": 406,
+          "leaf": "23a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "通更用峻補之劑潰而膿清作渴再用參茋當歸麥"
+        },
+        {
+          "line": 407,
+          "leaf": "23a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "門五味熟地而渴止允承喜曰吾母可無虞矣余曰"
+        },
+        {
+          "line": 408,
+          "leaf": "23a",
+          "start_char": 1,
+          "end_char_exclusive": 20,
+          "quote": "尚難收斂先日之言也彼疑遂延他醫卒致不起"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0435",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L435-L449",
+      "section": "體察愛䕶論第三十五",
+      "leaf_start": "24b",
+      "leaf_end": "25b",
+      "role": "first_person",
+      "working_text": "太守朱陽山之内年五十二四月四日當背心生疽如粟三日漸大根盤五寸許不腫痛不寒熱脉微而沉余曰實則痛虚則痒不發不治潰而不斂亦不治乃與大補陽氣之劑色白而黯瘡勢如故神疲食減小便淋濇乃與大補氣血加薑桂二劑瘡仍不起十五日渉怒嘔㵼並作復與大補藥一劑瘡仍不起留前藥二劑昏憒不服或勸之省悟依方連進七劑十六日瘡起而潰色紅而淡十九日與大補二十餘劑後因勞自汗口乾舌强太陽髪際腦頂俱脹此血氣俱虚肝膽火上炎用補中益氣加山梔芍藥頓愈但内熱少睡手足發熱不時霍熱用逍遥散加山梔熱退復用歸脾湯瘡亦愈計瘡發及斂凡四十二日未嘗一日用攻瘡之藥",
+      "evidence_spans": [
+        {
+          "line": 435,
+          "leaf": "24b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "太守朱陽山之内年五十二四月四日當背心生疽"
+        },
+        {
+          "line": 436,
+          "leaf": "24b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "如粟三日漸大根盤五寸許不腫痛不寒熱脉微而"
+        },
+        {
+          "line": 437,
+          "leaf": "24b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "沉余曰實則痛虚則痒不發不治潰而不斂亦不治"
+        },
+        {
+          "line": 438,
+          "leaf": "24b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "乃與大補陽氣之劑色白而黯瘡勢如故神疲食減"
+        },
+        {
+          "line": 440,
+          "leaf": "25a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "小便淋濇乃與大補氣血加薑桂二劑瘡仍不起十"
+        },
+        {
+          "line": 441,
+          "leaf": "25a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "五日渉怒嘔㵼並作復與大補藥一劑瘡仍不起留"
+        },
+        {
+          "line": 442,
+          "leaf": "25a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "前藥二劑昏憒不服或勸之省悟依方連進七劑十"
+        },
+        {
+          "line": 443,
+          "leaf": "25a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "六日瘡起而潰色紅而淡十九日與大補二十餘劑"
+        },
+        {
+          "line": 444,
+          "leaf": "25a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "後因勞自汗口乾舌强太陽髪際腦頂俱脹此血氣"
+        },
+        {
+          "line": 445,
+          "leaf": "25a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "俱虚肝膽火上炎用補中益氣加山梔芍藥頓愈但"
+        },
+        {
+          "line": 446,
+          "leaf": "25a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "内熱少睡手足發熱不時霍熱用逍遥散加山梔熱"
+        },
+        {
+          "line": 447,
+          "leaf": "25a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "退復用歸脾湯瘡亦愈計瘡發及斂凡四十二日未"
+        },
+        {
+          "line": 449,
+          "leaf": "25b",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "嘗一日用攻瘡之藥"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0450",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L450-L453",
+      "section": "體察愛䕶論第三十五",
+      "leaf_start": "25b",
+      "leaf_end": "25b",
+      "role": "first_person",
+      "working_text": "江隂舉人陳鳴岐寓京患背疽用大補之劑而愈翌日欲囘先期設席作謝對談如常是晩得家信大拂其意惱怒發熱作渴食梨子少許至夜連㵼數次早促余視脉已脫矣竟至不起",
+      "evidence_spans": [
+        {
+          "line": 450,
+          "leaf": "25b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "江隂舉人陳鳴岐寓京患背疽用大補之劑而愈翌"
+        },
+        {
+          "line": 451,
+          "leaf": "25b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "日欲囘先期設席作謝對談如常是晩得家信大拂"
+        },
+        {
+          "line": 452,
+          "leaf": "25b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "其意惱怒發熱作渴食梨子少許至夜連㵼數次早"
+        },
+        {
+          "line": 453,
+          "leaf": "25b",
+          "start_char": 1,
+          "end_char_exclusive": 12,
+          "quote": "促余視脉已脫矣竟至不起"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0479",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L479-L483",
+      "section": "論醫者更易良方第三十八",
+      "leaf_start": "27a",
+      "leaf_end": "27a",
+      "role": "prior_text",
+      "working_text": "昔趙公宣敎字季修來宰龍泉兼程而進患鼻䘐日出數升時家兄敎以服藕汁地黄膏趙叩諸醫云此為戒服之劑乃數易醫無效家兄隂餽前汁服三日而疾愈兄曰此即前所獻之方趙驚嘆曰向非醫者譎計以惑我早信此方豈乆受此困耶",
+      "evidence_spans": [
+        {
+          "line": 479,
+          "leaf": "27a",
+          "start_char": 7,
+          "end_char_exclusive": 21,
+          "quote": "昔趙公宣敎字季修來宰龍泉兼程"
+        },
+        {
+          "line": 480,
+          "leaf": "27a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "而進患鼻䘐日出數升時家兄敎以服藕汁地黄膏趙"
+        },
+        {
+          "line": 481,
+          "leaf": "27a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "叩諸醫云此為戒服之劑乃數易醫無效家兄隂餽前"
+        },
+        {
+          "line": 482,
+          "leaf": "27a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "汁服三日而疾愈兄曰此即前所獻之方趙驚嘆曰向"
+        },
+        {
+          "line": 483,
+          "leaf": "27a",
+          "start_char": 0,
+          "end_char_exclusive": 18,
+          "quote": "非醫者譎計以惑我早信此方豈乆受此困耶"
+        }
+      ],
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0494",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L494-L495",
+      "section": "論醫者更易良方第三十八",
+      "leaf_start": "28a",
+      "leaf_end": "28a",
+      "role": "observed_third_party",
+      "working_text": "余嘗觀太無先生治滇南一僧逺遊江浙思親成疾先生惠之以飲食藥餌復贈金一鎰以資其歸",
+      "evidence_spans": [
+        {
+          "line": 494,
+          "leaf": "28a",
+          "start_char": 3,
+          "end_char_exclusive": 21,
+          "quote": "余嘗觀太無先生治滇南一僧逺遊江浙思親"
+        },
+        {
+          "line": 495,
+          "leaf": "28a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "成疾先生惠之以飲食藥餌復贈金一鎰以資其歸"
+        }
+      ],
+      "attribution_status": "observed_third_party_not_direct_care",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0512",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L512-L513",
+      "section": "神仙追毒丸",
+      "leaf_start": "29a",
+      "leaf_end": "29a",
+      "role": "prior_formula_anecdote",
+      "working_text": "昔有一女久病勞瘵為尸蟲所噬磨服一粒吐下小蟲甚衆更服蘇合香丸遂愈",
+      "evidence_spans": [
+        {
+          "line": 512,
+          "leaf": "29a",
+          "start_char": 3,
+          "end_char_exclusive": 21,
+          "quote": "昔有一女久病勞瘵為尸蟲所噬磨服一粒吐"
+        },
+        {
+          "line": 513,
+          "leaf": "29a",
+          "start_char": 1,
+          "end_char_exclusive": 14,
+          "quote": "下小蟲甚衆更服蘇合香丸遂愈"
+        }
+      ],
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0535",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L535-L537",
+      "section": "孫真人单煑大黄湯",
+      "leaf_start": "30a",
+      "leaf_end": "30a",
+      "role": "annotation_context",
+      "working_text": "僉憲申天益兄背患疽脉沉而實腫硬木悶大便秘結此毒蓄於内用大黄白芷名萬全散一服去瘀血瘡頓消",
+      "evidence_spans": [
+        {
+          "line": 535,
+          "leaf": "30a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "僉憲申天益兄背患疽脉沉而實腫硬木悶大便秘"
+        },
+        {
+          "line": 536,
+          "leaf": "30a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "結此毒蓄於内用大黄白芷名萬全散一服去瘀血"
+        },
+        {
+          "line": 537,
+          "leaf": "30a",
+          "start_char": 1,
+          "end_char_exclusive": 4,
+          "quote": "瘡頓消"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG075-L0539",
+      "source_ref": "KR3e0070_075.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b3844b4d2ba7a6725d626ee12184fc15793995b8",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_075.txt#L539-L541",
+      "section": "孫真人单煑大黄湯",
+      "leaf_start": "30b",
+      "leaf_end": "30b",
+      "role": "first_person",
+      "working_text": "鄺進士患癰將痊大便秘結服大黄等藥反廢飲食余用補氣血之劑加桃仁麻仁未效更以猪膽汁深納榖道續以養血氣而愈",
+      "evidence_spans": [
+        {
+          "line": 539,
+          "leaf": "30b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "鄺進士患癰將痊大便秘結服大黄等藥反廢飲食"
+        },
+        {
+          "line": 540,
+          "leaf": "30b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "余用補氣血之劑加桃仁麻仁未效更以猪膽汁深"
+        },
+        {
+          "line": 541,
+          "leaf": "30b",
+          "start_char": 1,
+          "end_char_exclusive": 11,
+          "quote": "納榖道續以養血氣而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    }
+  ],
+  "noncase_notes": [
+    {
+      "kind": "general_commentary_or_group_experience_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 62,
+          "leaf": "4a",
+          "start_char": 17,
+          "end_char_exclusive": 21,
+          "quote": "凡瘡潰而"
+        },
+        {
+          "line": 63,
+          "leaf": "4a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "膿清或瘡口不合或聚腫不潰肌寒肉冷自汗色脫"
+        },
+        {
+          "line": 64,
+          "leaf": "4a",
+          "start_char": 1,
+          "end_char_exclusive": 14,
+          "quote": "者皆氣血虚極也非大温補不可"
+        }
+      ],
+      "working_text": "凡瘡潰而膿清或瘡口不合或聚腫不潰肌寒肉冷自汗色脫者皆氣血虚極也非大温補不可"
+    },
+    {
+      "kind": "general_commentary_or_group_experience_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 67,
+          "leaf": "4a",
+          "start_char": 16,
+          "end_char_exclusive": 21,
+          "quote": "此脉與症皆"
+        },
+        {
+          "line": 68,
+          "leaf": "4a",
+          "start_char": 1,
+          "end_char_exclusive": 5,
+          "quote": "屬有餘也"
+        }
+      ],
+      "working_text": "此脉與症皆屬有餘也"
+    },
+    {
+      "kind": "general_commentary_or_group_experience_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 72,
+          "leaf": "4b",
+          "start_char": 2,
+          "end_char_exclusive": 10,
+          "quote": "此補接陽氣之法也"
+        }
+      ],
+      "working_text": "此補接陽氣之法也"
+    },
+    {
+      "kind": "general_commentary_or_group_experience_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 281,
+          "leaf": "16a",
+          "start_char": 18,
+          "end_char_exclusive": 21,
+          "quote": "夫邪氣"
+        },
+        {
+          "line": 282,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "沉伏真氣怯弱不能起發須灸而兼大補若投以常"
+        },
+        {
+          "line": 283,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 11,
+          "quote": "藥待其自潰鮮有不誤者"
+        }
+      ],
+      "working_text": "夫邪氣沉伏真氣怯弱不能起發須灸而兼大補若投以常藥待其自潰鮮有不誤者"
+    },
+    {
+      "kind": "general_commentary_or_group_experience_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 321,
+          "leaf": "18a",
+          "start_char": 5,
+          "end_char_exclusive": 21,
+          "quote": "大抵瘡瘍膿血既泄當大補氣血為先雖"
+        },
+        {
+          "line": 323,
+          "leaf": "18b",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "有他症當以末治之"
+        }
+      ],
+      "working_text": "大抵瘡瘍膿血既泄當大補氣血為先雖有他症當以末治之"
+    },
+    {
+      "kind": "general_commentary_or_group_experience_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 347,
+          "leaf": "19b",
+          "start_char": 14,
+          "end_char_exclusive": 21,
+          "quote": "按二症葢因濕熱"
+        },
+        {
+          "line": 348,
+          "leaf": "19b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "滯於肉理真氣不能運化其始治宜實脾土和氣血"
+        },
+        {
+          "line": 350,
+          "leaf": "20a",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "隔蒜灸而疽自消矣"
+        }
+      ],
+      "working_text": "按二症葢因濕熱滯於肉理真氣不能運化其始治宜實脾土和氣血隔蒜灸而疽自消矣"
+    },
+    {
+      "kind": "general_commentary_or_group_experience_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 453,
+          "leaf": "25b",
+          "start_char": 12,
+          "end_char_exclusive": 21,
+          "quote": "夫梨者利也疏利下行"
+        },
+        {
+          "line": 454,
+          "leaf": "25b",
+          "start_char": 1,
+          "end_char_exclusive": 17,
+          "quote": "之物凡脾胃虚寒産婦金瘡者皆當忌之"
+        }
+      ],
+      "working_text": "夫梨者利也疏利下行之物凡脾胃虚寒産婦金瘡者皆當忌之"
+    },
+    {
+      "kind": "general_commentary_or_group_experience_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 496,
+          "leaf": "28a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "此固我醫道之當然也今之醫者或泥古或吝秘或"
+        },
+        {
+          "line": 497,
+          "leaf": "28a",
+          "start_char": 1,
+          "end_char_exclusive": 14,
+          "quote": "嗜利以惑人其得罪於名敎多矣"
+        }
+      ],
+      "working_text": "此固我醫道之當然也今之醫者或泥古或吝秘或嗜利以惑人其得罪於名敎多矣"
+    },
+    {
+      "kind": "general_commentary_or_group_experience_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 545,
+          "leaf": "30b",
+          "start_char": 4,
+          "end_char_exclusive": 21,
+          "quote": "吳安世云吾家三世用之無有不驗又聞獵"
+        },
+        {
+          "line": 546,
+          "leaf": "30b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "者云凡中藥箭急飲麻油藥毒即消鄭學諭德甫屢"
+        },
+        {
+          "line": 548,
+          "leaf": "31a",
+          "start_char": 1,
+          "end_char_exclusive": 5,
+          "quote": "用之甚驗"
+        }
+      ],
+      "working_text": "吳安世云吾家三世用之無有不驗又聞獵者云凡中藥箭急飲麻油藥毒即消鄭學諭德甫屢用之甚驗"
+    }
+  ],
+  "verification": {
+    "nonoverlap": "pass",
+    "covered_code_points": 4034,
+    "scan": "not_started",
+    "cross_work": "pending",
+    "independent_patients": null
+  }
+}
