@@ -1,0 +1,165 @@
+{
+  "batch_id": "VFC-B033",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "7a5afff5186db644e87512159eea61f1ab6cd79d",
+  "new_batch_commit": "23d533ae65b0fc04260e7305b7ccfadd8fb5ed33",
+  "new_batch_blob": "59aff9a333f1a5d53eadf1e2813aabcaa6834ab5",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 628,
+  "new_records": 20,
+  "cumulative_new_records": 648,
+  "total_translated": 808,
+  "missing": 724,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 257,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 22,
+      "missing": 403,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B034",
+  "next_pending_case_id": "XJ-LZWKFH-C-V1-P061-1",
+  "prior_ci": [
+    {
+      "batch": "B027",
+      "commit": "4ce1065980469cd219b7419a88c4a0ee49063dd8",
+      "runs": [
+        {
+          "id": 49490774574,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B028",
+      "commit": "e718616227b32e57859a7ffdceba56c94b264376",
+      "runs": [
+        {
+          "id": 49491327413,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B029",
+      "commit": "da447d8102a9a6b1b3fe954213d4f5deb9c84597",
+      "runs": [
+        {
+          "id": 49491772258,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B030",
+      "commit": "263eb1c04c7b33e5f213da9a7032dc6da8fe68ec",
+      "runs": [
+        {
+          "id": 49492647890,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B031",
+      "commit": "f738cd65b755daa1f316ce9e7c59b0a3ad5b1897",
+      "runs": [
+        {
+          "id": 49493163900,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B032",
+      "commit": "7a5afff5186db644e87512159eea61f1ab6cd79d",
+      "runs": [
+        {
+          "id": 49494593282,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "20 frozen source texts and lengths verified against fixed CORE blob before batch write; exact batch remote readback confirmed",
+    "1532 unique coverage IDs; 724 pending IDs exactly equal missing coverage IDs in order; 1512 other coverage lines unchanged, including 788 previous translation references; 7 original exclusion flags retained; new clinical flags false",
+    "P009 case boundary excludes general moxibustion rule; P017 proposed and actual management separated; P055 quotation attributed to Danxi; P058 later chronic illness separated; P059 patient proposal not actual treatment"
+  ],
+  "violations": [],
+  "limitations": [
+    "No new scan verification, independent expert review, or local full corpus validation.",
+    "High-risk historical procedures are described without operational details in translation; original text preserved.",
+    "Full CI separately pending."
+  ]
+}

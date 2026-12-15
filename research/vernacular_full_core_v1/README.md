@@ -1,6 +1,6 @@
 # CORE 八书全量白话译解 V1（XJ-VR 扩充）
  
-截至 2026-12-15，批次 VFC-B032：固定 1532 案，沿用 160 案，累计新增模型译解 628 案，待译 744 案；记录覆盖率 51.44%。隔离 7 案均已有白话，缺译 0 案。白话不改变原检索准入，未获得专家审定，不作现代临床诊断或治疗建议。
+截至 2026-12-15，批次 VFC-B033：固定 1532 案，沿用 160 案，累计新增模型译解 648 案，待译 724 案；记录覆盖率 52.74%。隔离 7 案均已有白话，缺译 0 案。白话不改变原检索准入，未获得专家审定，不作现代临床诊断或治疗建议。
 
 ## 固定来源与分支
 - CORE：`ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3`，`outputs/薛己核心医案_结构化样本.md`，Git blob `e8459e27e93711c44357fafcf7d106f97ecaca26`。
@@ -9,7 +9,7 @@
 
 ## 交付及调用
 - [coverage.jsonl](coverage.jsonl)：1532 个唯一 case_id；逐案登记出处、白话定位、隔离状态、简体稿及书影清单位置。已有译文和新增草稿分开标识，不意味着专家审定。
-- [pending.jsonl](pending.jsonl)：744 个缺译案；顺序承袭冻结语料的案号排列，隔离待核案单独标识。后续可对常见检索主题作优先排序，不删不漏。
+- [pending.jsonl](pending.jsonl)：724 个缺译案；顺序承袭冻结语料的案号排列，隔离待核案单独标识。后续可对常见检索主题作优先排序，不删不漏。
 - [VFC-B001.jsonl](batches/VFC-B001.jsonl)：八书各两案的实译（16案），固定提交 `363aa28ab3f2fda58e82dc4f6fe8d29cda9b9170`，blob `72268a51f51862b2f2b8b4ffba45cb7529eab3ae`。
 - [validation-B001.json](validation-B001.json)：实际程序检查结果。覆盖表、待办表与本批全部远端回读；覆盖 1532 条、待办 1356 条、本批 16 条，交叉检查零错误。另实际读取全部旧15批，160条的 source_blob、source_path、批次归属和隔离标记逐一与 case_sources.json 一致，无空译文、无重复、无越界；旧15批 Git blob 均与既有 assets.json 相符。此项并非重新逐个下载160个简体文件或再次审定译意。
  
@@ -28,7 +28,7 @@
 - translation_ref：固定 commit/path/blob 及 case_id 或行号；scan_manifest_lines：固定清单行号；pending.priority：book_order 或 isolated_manual_review。
  
 ## 接续
-下批 VFC-B033，从 pending.jsonl 首项 `XJ-LZWKFH-C-V1-P005-1` 继续。优先临床历史检索常见主题、否定/主体/时序风险，之后按书卷连续处理；7个隔离案均已有白话，但继续保持检索隔离，待源证及专家审定。每批新增独立文件，回读并核对 ID、冻结案文、出处及偏移、旧译不变、隔离不变，更新索引与待办；不修改已完成旧译、不动 main、不合并 PR。
+下批 VFC-B034，从 pending.jsonl 首项 `XJ-LZWKFH-C-V1-P061-1` 继续。优先临床历史检索常见主题、否定/主体/时序风险，之后按书卷连续处理；7个隔离案均已有白话，但继续保持检索隔离，待源证及专家审定。每批新增独立文件，回读并核对 ID、冻结案文、出处及偏移、旧译不变、隔离不变，更新索引与待办；不修改已完成旧译、不动 main、不合并 PR。
  
 首批新16案均无固定简体/书影条目，直接据冻结案文译解，明确未逐案校勘。模型回读不等于独立专家审核；书影二进制未重验。CI另行确认，不将程序检查冒称全库CI成功。
 
@@ -201,3 +201,8 @@
 - [validation-B032.json](validation-B032.json)：12案冻结案文、跨度、覆盖与待办远端回读；776个既有译解引用未改。累计788案，待办744案；外科枢要277/277，卷三120/120。7个隔离案保持排除。未新增书影校勘或专家审定。
 - [book-audit-WKSY.json](book-audit-WKSY.json)：整书277案引用独立复核，257案新增草稿冻结文本及跨度字段核对，20案历史引用核对，18个文件，未发现违规；固定提交 `86ee4d752f3ce6a8a943ee5144a5f779945456a7`。非专家译文审定。
 - B026—B031 CI：[{"batch":"B026","commit":"e34cc1eb83b8813e317c2d8a070c3ab523084e54","runs":[{"id":49490286206,"status":"completed","conclusion":"success"}]},{"batch":"B027","commit":"4ce1065980469cd219b7419a88c4a0ee49063dd8","runs":[{"id":49490774574,"status":"in_progress","conclusion":null}]},{"batch":"B028","commit":"e718616227b32e57859a7ffdceba56c94b264376","runs":[{"id":49491327413,"status":"in_progress","conclusion":null}]},{"batch":"B029","commit":"da447d8102a9a6b1b3fe954213d4f5deb9c84597","runs":[{"id":49491772258,"status":"queued","conclusion":null}]},{"batch":"B030","commit":"263eb1c04c7b33e5f213da9a7032dc6da8fe68ec","runs":[{"id":49492647890,"status":"queued","conclusion":null}]},{"batch":"B031","commit":"f738cd65b755daa1f316ce9e7c59b0a3ad5b1897","runs":[{"id":49493163900,"status":"queued","conclusion":null}]}]；B032 CI待查询。下一批 VFC-B033，首个待办 `XJ-LZWKFH-C-V1-P005-1`，转入《立斋外科发挥》。
+
+## VFC-B033 续接记录
+- [VFC-B033.jsonl](batches/VFC-B033.jsonl)：《立斋外科发挥》卷一20个缺译案（P005-1至P060-1，按待办顺序）；固定提交 `23d533ae65b0fc04260e7305b7ccfadd8fb5ed33`，blob `59aff9a333f1a5d53eadf1e2813aabcaa6834ab5`。
+- [validation-B033.json](validation-B033.json)：20案冻结案文、字符跨度及覆盖待办集合检查；788个既有译解引用未改。累计808案，待办724案；立斋外科发挥42/445。P009通论独立，P017建议与实治、P055丹溪引语、P058后发痼疾、P059患者拟议与实际治法分开。7个隔离案保持排除。未新增书影校勘或专家审定。
+- B027—B032 CI：[{"batch":"B027","commit":"4ce1065980469cd219b7419a88c4a0ee49063dd8","runs":[{"id":49490774574,"status":"completed","conclusion":"success"}]},{"batch":"B028","commit":"e718616227b32e57859a7ffdceba56c94b264376","runs":[{"id":49491327413,"status":"completed","conclusion":"success"}]},{"batch":"B029","commit":"da447d8102a9a6b1b3fe954213d4f5deb9c84597","runs":[{"id":49491772258,"status":"completed","conclusion":"success"}]},{"batch":"B030","commit":"263eb1c04c7b33e5f213da9a7032dc6da8fe68ec","runs":[{"id":49492647890,"status":"in_progress","conclusion":null}]},{"batch":"B031","commit":"f738cd65b755daa1f316ce9e7c59b0a3ad5b1897","runs":[{"id":49493163900,"status":"in_progress","conclusion":null}]},{"batch":"B032","commit":"7a5afff5186db644e87512159eea61f1ab6cd79d","runs":[{"id":49494593282,"status":"in_progress","conclusion":null}]}]；B033 CI待查询。下一批 VFC-B034，首个待办 `XJ-LZWKFH-C-V1-P061-1`。
