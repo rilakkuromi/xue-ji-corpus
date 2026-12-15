@@ -1,0 +1,233 @@
+{
+  "schema": "xj08-aux-acquisition-v1",
+  "date": "2026-12-15",
+  "main_baseline": "1e70f1782c9d6fa5101c3bcfbaf80a0375f5b6d3",
+  "exact_pdf_assets": [
+    {
+      "id": "XJ08-AUX-P0-03-TW-NCL-06023",
+      "title": "家居醫錄·女科撮要",
+      "witness": "臺北國家圖書館 304.1 06023",
+      "status": "complete_two_volumes_of_one_component_archived_not_complete_collection",
+      "edition_institution": "明嘉靖丙午（1546）海虞王舜耕刊家居醫錄本",
+      "dated_evidence": [
+        "1546 年王舜耕序及薛己跋",
+        "1548 年范慶《家居醫錄序》；合刊標年應另議，並非簡單矛盾"
+      ],
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/NCL-06023_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:NCL-06023_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "institution_record": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?SourceID=0&item=40abba4b117f4c498262e466e11cf156fDcyMjE30.bxdocDLL4_LFvBDJB3_xzBwAvJV3D5vrY73FsHxne_M_",
+      "pages": 110,
+      "bytes": 33659884,
+      "sha256": "cb716698c064f60a172be13bc5212e9559c2bfc0e6ea530aa85fb10dde072e57",
+      "rights": "Commons PD-scan/PDM for mechanical reproduction of ancient pages, archived privately with attribution",
+      "all_pages_rendered": true,
+      "page_map": {
+        "59": "上卷末",
+        "110": "下冊後封",
+        "3-5": "范慶序；第5頁右半有嘉靖戊申落款",
+        "5-8": "王舜耕《女科撮要序》；第7–8頁見嘉靖丙午及王舜耕署名",
+        "8-10": "上卷目錄及卷端；9與10為同一版面重攝/近重複，不刪源頁",
+        "64-65": "下卷目錄及卷端",
+        "107-108": "跋及嘉靖丙午薛己落款"
+      },
+      "remote": {
+        "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl-06023-20261215-v1",
+        "asset_id": 883931036,
+        "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-ncl-06023-20261215-v1/NCL-06023_Nuke-Cuoyao.pdf",
+        "archive_commit": "caf4d5abcd6c0bf7635c983e7d18fa58849ffcb1",
+        "action_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49490184242",
+        "independent_download_sha256_pass": true
+      }
+    },
+    {
+      "id": "12641262",
+      "status": "exact_pdf_acquired_verified_no_reupload",
+      "title": "家居醫錄二種（1993影印）",
+      "contents": "內科摘要卷上",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/SSID-12641262_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:SSID-12641262_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE.pdf",
+      "pages": 89,
+      "bytes": 63990349,
+      "sha256": "b5b5273814978e9166571fdf2538b1c1a947563c27315192aec300b67f72bf5b",
+      "all_pages_rendered": true,
+      "page_map": {
+        "1": "封面一",
+        "3": "據明嘉靖二十七年（1548）刻本影印",
+        "13": "卷端",
+        "89": "卷上末",
+        "4-6": "1993版出版說明及前言，明載本次只選內科摘要及女科撮要",
+        "7-10": "范慶原序至落款",
+        "11-12": "卷上目錄"
+      },
+      "rights": "Commons marks PD-scan/PDM; modern 1993 publishing matter and cover attribution not independently cleared; do not reupload original containers",
+      "repository_copy": false
+    },
+    {
+      "id": "12641263",
+      "status": "exact_pdf_acquired_verified_no_reupload",
+      "title": "家居醫錄二種（1993影印）",
+      "contents": "內科摘要卷下",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/SSID-12641263_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_2.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:SSID-12641263_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_2.pdf",
+      "pages": 87,
+      "bytes": 60022513,
+      "sha256": "0d3218e12c38d4a62c7e5f195be03c397bd931cea5745907348107f90dc982c0",
+      "all_pages_rendered": true,
+      "page_map": {
+        "1": "封面二",
+        "4": "卷端",
+        "87": "卷下末",
+        "2-3": "卷下目錄"
+      },
+      "rights": "Commons marks PD-scan/PDM; modern 1993 publishing matter and cover attribution not independently cleared; do not reupload original containers",
+      "repository_copy": false
+    },
+    {
+      "id": "12641264",
+      "status": "exact_pdf_acquired_verified_no_reupload",
+      "title": "家居醫錄二種（1993影印）",
+      "contents": "女科撮要卷上",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/SSID-12641264_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_3.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:SSID-12641264_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_3.pdf",
+      "pages": 101,
+      "bytes": 74412031,
+      "sha256": "a1acdb7888e0199066506b2268f307d761b11d4e2ff404af2d3ef39ed84b2135",
+      "all_pages_rendered": true,
+      "page_map": {
+        "1": "封面三",
+        "6": "卷端",
+        "101": "本PDF末頁，仍在方藥，非獨立刻本",
+        "2-3": "薛己後序，嘉靖丙午",
+        "4-5": "上卷目錄"
+      },
+      "rights": "Commons marks PD-scan/PDM; modern 1993 publishing matter and cover attribution not independently cleared; do not reupload original containers",
+      "repository_copy": false
+    },
+    {
+      "id": "12641265",
+      "status": "exact_pdf_acquired_verified_no_reupload",
+      "title": "家居醫錄二種（1993影印）",
+      "contents": "女科撮要卷下",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/SSID-12641265_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_4.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:SSID-12641265_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_4.pdf",
+      "pages": 94,
+      "bytes": 64195553,
+      "sha256": "774de53bfecf1eda2dcae271b584db6590595e92c42de6cc7a2217ee039629fa",
+      "all_pages_rendered": true,
+      "page_map": {
+        "1": "封面四",
+        "2": "1993版權頁（見中醫古籍出版社，1993年12月第1版/印刷；勿與前言1993年5月落款混淆）",
+        "8": "下卷目錄",
+        "94": "古籍下卷末",
+        "3-7": "現代叢書廣告/書目"
+      },
+      "rights": "Commons marks PD-scan/PDM; modern 1993 publishing matter and cover attribution not independently cleared; do not reupload original containers",
+      "repository_copy": false
+    }
+  ],
+  "shidian": {
+    "book_id": "NCM011X411999029543",
+    "edition_as_displayed": "明嘉靖刻本",
+    "holding_shelfmark": null,
+    "digital_shelfmark_verified": false,
+    "status": "two_digital_chapters_retrieved_catalog_complete_as_displayed_preview_only_original_scan",
+    "chapter_sources": [
+      {
+        "url": "https://www.shidianguji.com/zh/book/NCM011X411999029543/chapter/1kyh7yg36wdv7",
+        "retrieved_bytes": 1131680,
+        "raw_html_sha256": "445354230d806e26455e92e22891a16ff401ea2120385c4605c39b4d6ad3be4f",
+        "catalog_start_page": 1,
+        "catalog_end_page": 164,
+        "paragraphs_from_catalog": 222
+      },
+      {
+        "url": "https://www.shidianguji.com/zh/book/NCM011X411999029543/chapter/1kyh7yorx0mq1",
+        "retrieved_bytes": 1487922,
+        "raw_html_sha256": "56e4a2005ffba44de36511091eb8579d416a1a419fd40d2b5be4be09c2fa3971",
+        "catalog_start_page": 165,
+        "catalog_end_page": 378,
+        "paragraphs_from_catalog": 386
+      }
+    ],
+    "scan_previews": [
+      {
+        "page_label": "0005A",
+        "bytes": 1877792,
+        "sha256": "41f94f9ecd2b369b96d5476885c631b9b8aa1038c74cec1a223302ad465ee3a5",
+        "status": "downloaded_from_displayed_preview_and_decoded_not_redistributed"
+      },
+      {
+        "page_label": "0005B",
+        "bytes": 2031606,
+        "sha256": "d987e08c7fde8439b00319619f7c94e8084e470218da38fcb9ea1940ae0b94c7",
+        "status": "downloaded_from_displayed_preview_and_decoded_not_redistributed"
+      },
+      {
+        "page_label": "0006A",
+        "bytes": 1821413,
+        "sha256": "7fcaa16b85686431a0a0b8ebb20512d45e66d987c3e779dc71be2de8c85782ba",
+        "status": "downloaded_from_displayed_preview_and_decoded_not_redistributed"
+      },
+      {
+        "page_label": "0006B",
+        "bytes": 1875532,
+        "sha256": "924f1645eabdb992ce23f53d357381672f5ea72b0d547530d428bc42be599102",
+        "status": "downloaded_from_displayed_preview_and_decoded_not_redistributed"
+      },
+      {
+        "page_label": "0007A",
+        "bytes": 2233755,
+        "sha256": "33af92f7633e04abc9ff46c870a947383ac09df71717837bf25af13b2ac9b1d5",
+        "status": "downloaded_from_displayed_preview_and_decoded_not_redistributed"
+      },
+      {
+        "page_label": "0007B",
+        "bytes": 2518447,
+        "sha256": "b2cd7da418ab5dca45079e26e76cb79b51bd6149a76ef000136a78adb9c19f6f",
+        "status": "downloaded_from_displayed_preview_and_decoded_not_redistributed"
+      },
+      {
+        "page_label": "0008A",
+        "bytes": 2519901,
+        "sha256": "d5acf66107fd1e0fcca8fd756e0296e1a322167ab137a219982620ca842881ad",
+        "status": "downloaded_from_displayed_preview_and_decoded_not_redistributed"
+      },
+      {
+        "page_label": "0008B",
+        "bytes": 2664500,
+        "sha256": "328fe7c9f703e8c1e5178a4610490ff2464604ff39eab5a8cd5b10c8cfa0f340",
+        "status": "downloaded_from_displayed_preview_and_decoded_not_redistributed"
+      }
+    ],
+    "rights": "platform license and source/holding fields empty in observed metadata; no reposting of original HTML, URLs with signatures, or page bytes"
+  },
+  "dedup": {
+    "searched": [
+      "fixed PROJECT_ASSETS.json c62597e",
+      "frozen B31/B32 leads",
+      "public branch file paths",
+      "code search assets/main & corpus"
+    ],
+    "note": "No same-hash asset was found in consulted indexes; no claim about unseen binary release history."
+  },
+  "document_checks": {
+    "kobe_catalog": {
+      "url": "https://lib.kobe-u.ac.jp/media/sites/2/shoda_catalogue.pdf#page=5",
+      "bytes": 1500259,
+      "sha256": "9ccc35cf8b22e0b918038a54c61a12b64b4b50e8b89bd6115dabd4d57b448d7b",
+      "pages": 9,
+      "rows": [
+        [
+          "Sh-168",
+          "050200102883",
+          "上"
+        ],
+        [
+          "Sh-169",
+          "050200102884",
+          "下"
+        ]
+      ]
+    }
+  }
+}
