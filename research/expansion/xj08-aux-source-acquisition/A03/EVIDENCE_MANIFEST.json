@@ -1,0 +1,185 @@
+{
+  "schema": "xj08-aux-a03-acquisition-v1",
+  "date": "2026-12-15",
+  "prior_user_ref": "68c365ec5e32c40d1675307cdd66f5a9d7d96a75",
+  "prior_actual_aux": "c58f251bb414f77bf4aa9a7fc6b5a5fa4b519cbd",
+  "mainline_receipt": "50aa2d1d5a724a30ca0919b67046b1a9023b539d",
+  "kyoto": [
+    {
+      "id": "RB00002247",
+      "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00002247",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license",
+      "attribution": {
+        "label": {
+          "ja": [
+            "所蔵"
+          ]
+        },
+        "value": {
+          "ja": [
+            "京都大学附属図書館 Main Library, Kyoto University"
+          ]
+        }
+      },
+      "manifest_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002247/manifest.json",
+      "manifest_sha256": "09dfcb5659ed4fca91c4cbee8d2b9a2fc58532f9d229277256644e35eb7c0dd9",
+      "manifest_bytes": 142753,
+      "zip_name": "Kyoto-RB00002247-IIIF.zip",
+      "zip_size": 39862309,
+      "zip_sha256": "2d8044ac8342c1867a477d83d5d8c0bd913a751461ad2f73cdbb41160feb9241",
+      "canvases": 127,
+      "rights_terms": "https://rmda.kulib.kyoto-u.ac.jp/en/reuse",
+      "status": "verified_independent_redownload",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a03-surgical-20261215-v1",
+      "asset_id": 884183780,
+      "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a03-surgical-20261215-v1/Kyoto-RB00002247-IIIF.zip",
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49500884528",
+      "anchors": {
+        "5": "总目开始",
+        "127": "后封",
+        "9右": "总目署续补附录；列瘡瘍隱括關鍵處治之法",
+        "9左": "上卷卷端；陳自明編、薛巳註、陸鶴校",
+        "46右／左": "卷上终／卷中起",
+        "80右／左": "卷中终／卷下起",
+        "119右": "附錄：瘡瘍隱括關鍵處治之法",
+        "125右": "卷下终、承應三甲午二月刊记"
+      },
+      "fixed_metadata_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/2dd2e6e81f7f0be090b75a4ef7b48a9d57c64e9e/XJ-08-AUX/A03/RB00002247-expected.json"
+    },
+    {
+      "id": "RB00003800",
+      "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003800",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license",
+      "attribution": {
+        "label": {
+          "ja": [
+            "所蔵"
+          ]
+        },
+        "value": {
+          "ja": [
+            "京都大学附属図書館 Main Library, Kyoto University "
+          ]
+        }
+      },
+      "manifest_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003800/manifest.json",
+      "manifest_sha256": "a21acb3f90cbbb56a4e32c72593a3a5bcffa6d705abdf08c9093543619981637",
+      "manifest_bytes": 406372,
+      "zip_name": "Kyoto-RB00003800-IIIF.zip",
+      "zip_size": 83081505,
+      "zip_sha256": "42f26f8f45430e4a89c721bd5f8484cc977022b2dd92a17250fe3cd7bf6158fd",
+      "canvases": 268,
+      "rights_terms": "https://rmda.kulib.kyoto-u.ac.jp/en/reuse",
+      "status": "verified_independent_redownload",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a03-rb00003800-20261215-v1",
+      "asset_id": 884186567,
+      "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a03-rb00003800-20261215-v1/Kyoto-RB00003800-IIIF.zip",
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49500983507",
+      "anchors": {
+        "268": "卷末组末幅",
+        "11左": "彙輯薛立齋内科醫錄小引卷前",
+        "1,65,90,142,187,232": "六个实物分组起幅；依馆目上、上二、3、4、6、7",
+        "234左": "評註薛氏醫案卷之七卷端",
+        "265右": "承應二癸巳正月荒木利兵衛開板"
+      },
+      "fixed_metadata_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/72c29dff6c94cc49cb1d1653b5697b93ef8aa5d5/XJ-08-AUX/A03/RB00003800-expected.json"
+    },
+    {
+      "id": "RB00003831",
+      "source_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003831",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license",
+      "attribution": {
+        "label": {
+          "ja": [
+            "所蔵"
+          ]
+        },
+        "value": {
+          "ja": [
+            "京都大学附属図書館 Main Library, Kyoto University "
+          ]
+        }
+      },
+      "manifest_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003831/manifest.json",
+      "manifest_sha256": "d3e0b459b74054ba6062a3765c87c9389769759f95a90b839baf1420cd0f9c85",
+      "manifest_bytes": 379026,
+      "zip_name": "Kyoto-RB00003831-IIIF.zip",
+      "zip_size": 75191440,
+      "zip_sha256": "bfafd1e911ae61fcb5618557095e941bda46254d3b62faadb6c21ac4996ceee3",
+      "canvases": 250,
+      "rights_terms": "https://rmda.kulib.kyoto-u.ac.jp/en/reuse",
+      "status": "verified_independent_redownload",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a03-rb00003831-20261215-v1",
+      "asset_id": 884187069,
+      "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a03-rb00003831-20261215-v1/Kyoto-RB00003831-IIIF.zip",
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49500983507",
+      "anchors": {
+        "107": "第二册封面",
+        "248": "指形图样",
+        "249": "卷七末及刊记",
+        "250": "后封",
+        "4–10": "全九集七卷目录范围，包含妇人和小儿门等分类",
+        "10左": "正文起"
+      },
+      "fixed_metadata_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/72c29dff6c94cc49cb1d1653b5697b93ef8aa5d5/XJ-08-AUX/A03/RB00003831-expected.json"
+    }
+  ],
+  "seoul": {
+    "id": "GA00143_00",
+    "shelf": "奎古143-v.1-8",
+    "attribution": "서울대학교 규장각한국학연구원",
+    "source": "https://kyudb.snu.ac.kr/book/view.do?book_cd=GA00143_00",
+    "reuse": "https://kyudb.snu.ac.kr/brd/viewBrd.do?menuId=280&postSeq=21422&siteCd=KYU",
+    "status": "verified_independent_git_checkout_partial_first_book_only",
+    "workflow_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49501099946",
+    "failed_initial_api_run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49500884528",
+    "fixed_source_commit": "2dd2e6e81f7f0be090b75a4ef7b48a9d57c64e9e",
+    "bound_book_last_labels": [
+      "057b",
+      "041b",
+      "046b",
+      "064b",
+      "069b",
+      "055b",
+      "067b",
+      "062b"
+    ],
+    "last_labels_not_image_counts": true,
+    "files": [
+      {
+        "leaf": "000a",
+        "bytes": 516142,
+        "git_blob": "510eafe784b8c69f948de87cf1bb6e0f92c143d8",
+        "sha256": "38a062c1af96b7173df1b7c3be982a1a2f0489f235646634b6eac603ea710758",
+        "path": "XJ-08-AUX/A03/GA00143_00/0001-000a.jpg",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/2dd2e6e81f7f0be090b75a4ef7b48a9d57c64e9e/XJ-08-AUX/A03/GA00143_00/0001-000a.jpg"
+      },
+      {
+        "leaf": "001a",
+        "bytes": 656619,
+        "git_blob": "a8192567bea629bbbc7d1bbb80494f5b21213102",
+        "sha256": "a31c77891c5bc84fb7440f65c5d367339eae46d9e5c3116684d3f8db25738a0c",
+        "path": "XJ-08-AUX/A03/GA00143_00/0001-001a.jpg",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/2dd2e6e81f7f0be090b75a4ef7b48a9d57c64e9e/XJ-08-AUX/A03/GA00143_00/0001-001a.jpg"
+      },
+      {
+        "leaf": "003a",
+        "bytes": 546309,
+        "git_blob": "aeeaa776fea37d91f94bbb84a64a49da41f15242",
+        "sha256": "e46173151e6c0a1554cd86954f9c7a746905e1a5f72d75128bf6cbfd78e7e3d8",
+        "path": "XJ-08-AUX/A03/GA00143_00/0001-003a.jpg",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/2dd2e6e81f7f0be090b75a4ef7b48a9d57c64e9e/XJ-08-AUX/A03/GA00143_00/0001-003a.jpg"
+      },
+      {
+        "leaf": "057b",
+        "bytes": 350373,
+        "git_blob": "cf020a94faa11c6aa9f33e742abad9b14f613b9c",
+        "sha256": "3e86016b0547d6e9054257773e79e08cdd89379f67bbc2f75400b6e342651704",
+        "path": "XJ-08-AUX/A03/GA00143_00/0001-057b.jpg",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/2dd2e6e81f7f0be090b75a4ef7b48a9d57c64e9e/XJ-08-AUX/A03/GA00143_00/0001-057b.jpg"
+      }
+    ]
+  },
+  "status_index": "OPEN_ITEMS.json",
+  "new_project_case_count": 0
+}

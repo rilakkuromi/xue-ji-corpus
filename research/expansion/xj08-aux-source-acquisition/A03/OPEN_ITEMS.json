@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-15",
+  "known_states": {
+    "verified": "已取得并验收",
+    "local_unverified": "已取得但尚未验收",
+    "active_research": "可继续主动调查",
+    "blocked_until_condition": "暂时阻塞，等待特定条件",
+    "needs_user_assistance": "需要用户协助"
+  },
+  "verified_see": "EVIDENCE_MANIFEST.json",
+  "local_unverified": [],
+  "outstanding": [
+    {
+      "key": "pox-1632-exact",
+      "priority": "P0",
+      "state": "needs_user_assistance",
+      "source": "https://tsg.cintcm.cn/",
+      "known": "十竹斋崇祯五年四卷原图、独立馆号尚缺。另有九种/十三种双书目题名路线；不能与保嬰撮要末四卷合并。",
+      "resume": "用户选择是否发馆藏查询；先查号与总目，再索四卷卷端末叶及刊记。"
+    },
+    {
+      "key": "pox-1667-waseda-kobe",
+      "priority": "P0",
+      "state": "blocked_until_condition",
+      "known": "E1445 早稻田复查安排12月17日；神户Sh-168/169为目录，无公开扫描；研医会4447–4450是1667胡订四卷候选，不是二卷替代。",
+      "resume": "12月17日早稻田公开影像可正常打开，或用户授权询神户/研医会。"
+    },
+    {
+      "key": "pox-toyo-wei-exact",
+      "priority": "P0",
+      "state": "needs_user_assistance",
+      "source": "https://kanseki.toyobunko-lab.jp/item/103001273",
+      "known": "日本内阁文库万历本原图确认魏一元题署，非东洋本；东洋本暂无足以图校的公开页。",
+      "resume": "查许可并核内阁文库具体物理分目；用户决定是否向东洋文库询复制。"
+    },
+    {
+      "key": "poq-ying-last-four",
+      "priority": "comparison",
+      "state": "active_research",
+      "known": "作为独立比较底本；不因题名、有痘疹门或四卷就合并。",
+      "resume": "三种指定本取得原图后，比较卷端末叶、目录、同一段原文。"
+    },
+    {
+      "key": "seoul-full",
+      "priority": "P1",
+      "state": "active_research",
+      "source": "https://kyudb.snu.ac.kr/book/view.do?book_cd=GA00143_00",
+      "known": "22卷8册，公开查看可读；已取得第一册4幅；并非全套。",
+      "resume": "先识别公开影像目录与完整下载入口；若只有逐幅或水印打印，问整套复制办法、规格和费用，不自动申请。"
+    },
+    {
+      "key": "ncl-05933-exact",
+      "priority": "P1",
+      "state": "active_research",
+      "known": "LOC仅卷上；京都异版本三卷有附录，不补齐指定臺北本；龙谷明刻近缘馆藏存在三卷，但本馆图像需按规则申请再利用，且该件缺补录。",
+      "resume": "以龙谷官网图对读已验收LOC卷上版式、文字及印记；查 NCL 原馆卷中、下与补录。"
+    },
+    {
+      "key": "toyo-other-exact",
+      "priority": "P1",
+      "state": "needs_user_assistance",
+      "known": "精要103001280、外科心法103001278、直诀103001272原图仍缺；不可把京都/北京本当同件。",
+      "resume": "优先与同馆魏校辨版同时询图像可得性。"
+    },
+    {
+      "key": "hch-extended",
+      "priority": "expansion",
+      "state": "active_research",
+      "source": "https://www.digital.archives.go.jp/file/en/1084092",
+      "known": "日本国立公文书馆302-0007江户本五册七卷附方二卷，需实读比对；京都1653仅存六册，缺卷五，不能替代带附方两卷的完整见证。",
+      "resume": "以 NAJ 具体件号找有许可的影像，优先卷五与附方，再比京都本和臺北06024。"
+    },
+    {
+      "key": "tokyo-V11-1090",
+      "priority": "expansion",
+      "state": "active_research",
+      "source": "https://doi.org/10.20730/100347081",
+      "known": "1714 抄本《吳郡薛己先生外科濟世經驗心法奇方抜萃内療集》，未与已有案作实质对照。 已实见 p5《外科心法奇方序》、p10 双人体图及 p151–152 抄年款，未取全文。",
+      "resume": "检查序、卷末及著录职责；先判材料属医论/方药/图谱/叙事，再判断有无新增医案价值。"
+    }
+  ]
+}
