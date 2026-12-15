@@ -1,0 +1,44 @@
+{
+  "strategy": "V2 extraction first",
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "4ff24d8e209bdf1a8d7c8981b28c96af38a64e9d",
+  "lines_scanned": [
+    1,
+    744
+  ],
+  "leaf_range": [
+    "1a",
+    "41b"
+  ],
+  "work_volume_label_transcribed": "十一",
+  "work_volume_parallel_candidate": 13,
+  "sections": {
+    "喉痺": 14,
+    "腮癰": 14,
+    "臂癰": 16,
+    "腋癰": 7,
+    "脇癰": 8,
+    "腹癰": 9,
+    "臀癰": 7,
+    "腿癰": 8,
+    "鶴膝風": 5
+  },
+  "records": 88,
+  "new_records": 88,
+  "attribution": {
+    "first_person_candidate": 26,
+    "context_candidate": 62
+  },
+  "nonindividual_leads_not_counted": 6,
+  "verified_source_span_records": 88,
+  "verified_lead_spans": 6,
+  "whole_work_registered_candidates": 903,
+  "cross_work_screen_status": "pending_phase_2",
+  "limitations": [
+    "按四庫物理序號66，電子原題十一；物理第十三冊不等於已校定原書卷號。",
+    "第13行一小兒開頭實為通論，不計；第84–85行個別敘事明示詳見下疳瘡，保留為文獻候選而非獨立患者。",
+    "臂癰篇251行原文臋癰，保留不改；第154行與前冊流注李通府子案疑似異部位重出，待集中核定。",
+    "未新圖讀、未查重。"
+  ],
+  "next": "四庫67"
+}
