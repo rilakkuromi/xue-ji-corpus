@@ -1,0 +1,337 @@
+{
+  "schema": "xj08-aux-a02-acquisition",
+  "checked": "2026-12-15",
+  "starting_refs": {
+    "aux": "64fd7d027c84a5e547b532c8bbb747dca6b0017d",
+    "mainline": "fe0362e84ae3916504fb4716ad2f84a936e080d5"
+  },
+  "archive": {
+    "visibility": "private",
+    "tag": "xj08-aux-a02-20261215-v1",
+    "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a02-20261215-v1",
+    "run_id": 49493244444,
+    "run_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49493244444",
+    "archive_commit": "5223570a38373029bffa9561a24a832b01b89bb8",
+    "independent_redownload_pass": true,
+    "private_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/1fe54d69fd65c2a3401ec4f1b987cd0528fba234/XJ-08-AUX/A02_PDF_ACCEPTANCE.json"
+  },
+  "pdf_assets": [
+    {
+      "name": "HCH-06024.pdf",
+      "sha256": "034c067c0fdc612bd5ee594c218ecf0d2e12ba75831c09ee1953e83a8bea2f5f",
+      "bytes": 72665554,
+      "pages": 300,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/NCL-06024_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:NCL-06024_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88.pdf",
+      "rights": "Commons source file page PD-scan / Public Domain Mark for ancient mechanical scan; original bytes retained privately",
+      "all_pages_rendered": true,
+      "visual_page_map": {
+        "291": "附論嶺南諸病起页",
+        "297": "卷下終",
+        "300": "后封",
+        "1-58": "实体第1册",
+        "59-94": "实体第2册",
+        "95-139": "实体第3册",
+        "140-184": "实体第4册",
+        "185-245": "实体第5册",
+        "246-300": "实体第6册",
+        "4-7": "黃承昊小引，p7崇禎己卯（1639）秋署名",
+        "7-9": "評註薛氏醫案目錄",
+        "9-10": "彙輯薛氏內科醫案卷上，薛己著、黃承昊評註"
+      },
+      "github": {
+        "asset_id": 884018482,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/HCH-06024.pdf"
+      }
+    },
+    {
+      "name": "JJYL-1.pdf",
+      "sha256": "d2084a9b58b5f726ad17f03142702ee023bacf83168d83297dd1942d8ff80d9c",
+      "bytes": 28951249,
+      "pages": 84,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/NLC011-411999029543-1235_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_%E7%AC%AC1%E5%86%8A.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:NLC011-411999029543-1235_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_%E7%AC%AC1%E5%86%8A.pdf",
+      "rights": "Commons source file page PD-scan / Public Domain Mark for ancient mechanical scan; original bytes retained privately",
+      "all_pages_rendered": true,
+      "visual_page_map": {
+        "2": "小兒直訣前签",
+        "83": "卷三末",
+        "84": "后封",
+        "3-6right": "錢氏小兒直訣目錄",
+        "6left": "卷一，後學薛鎧校註"
+      },
+      "github": {
+        "asset_id": 884018880,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/JJYL-1.pdf"
+      }
+    },
+    {
+      "name": "JJYL-2.pdf",
+      "sha256": "b01f1dd7d3c9d54636a449a4bc9a820adcd3202a58e7514f9914ae3e9c917c17",
+      "bytes": 37627842,
+      "pages": 109,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/NLC011-411999029543-1236_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_%E7%AC%AC2%E5%86%8A.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:NLC011-411999029543-1236_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_%E7%AC%AC2%E5%86%8A.pdf",
+      "rights": "Commons source file page PD-scan / Public Domain Mark for ancient mechanical scan; original bytes retained privately",
+      "all_pages_rendered": true,
+      "visual_page_map": {
+        "2": "錢氏小兒直訣卷四，與卷一題署同",
+        "107": "保嬰粹要終",
+        "109": "后封",
+        "51right": "錢氏小兒直訣卷四終",
+        "51left-52right": "保嬰粹要目錄",
+        "52left": "保嬰粹要卷端，署吳郡立齋薛己著"
+      },
+      "github": {
+        "asset_id": 884019090,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/JJYL-2.pdf"
+      }
+    },
+    {
+      "name": "WKXF-1.pdf",
+      "sha256": "a299b454c33892ef49a1d79f2b5fc8ff747afb22ae15c2a7ce6028f1545318f0",
+      "bytes": 16467550,
+      "pages": 46,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/NLC892-411999011191-87985_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC1%E5%86%8A.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:NLC892-411999011191-87985_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC1%E5%86%8A.pdf",
+      "rights": "Commons source file page PD-scan / Public Domain Mark for ancient mechanical scan; original bytes retained privately",
+      "all_pages_rendered": true,
+      "visual_page_map": {
+        "46": "卷二終；卷一转卷二精确页可复查",
+        "1-3": "序（p3可见嘉靖甲申署年；与刊刻日期分列）",
+        "4-6": "全书目录，p6左半卷一卷端"
+      },
+      "github": {
+        "asset_id": 884019427,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/WKXF-1.pdf"
+      }
+    },
+    {
+      "name": "WKXF-2.pdf",
+      "sha256": "0f786f6e868c9dccece7203ab5b1cc1a2296aebc6ce63fe0181bff755e7dcd6d",
+      "bytes": 8719024,
+      "pages": 25,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/NLC892-411999011191-87471_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:NLC892-411999011191-87471_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC2%E5%86%8A.pdf",
+      "rights": "Commons source file page PD-scan / Public Domain Mark for ancient mechanical scan; original bytes retained privately",
+      "all_pages_rendered": true,
+      "visual_page_map": {
+        "1": "卷三，肺疽",
+        "25": "卷三終"
+      },
+      "github": {
+        "asset_id": 884019811,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/WKXF-2.pdf"
+      }
+    },
+    {
+      "name": "WKXF-3.pdf",
+      "sha256": "27736ad3c0ce956f85751cc18fec7abe3af89491c85c5d340a8c09fb12844dd5",
+      "bytes": 6779803,
+      "pages": 19,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/NLC892-411999011191-87472_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC3%E5%86%8A.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:NLC892-411999011191-87472_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC3%E5%86%8A.pdf",
+      "rights": "Commons source file page PD-scan / Public Domain Mark for ancient mechanical scan; original bytes retained privately",
+      "all_pages_rendered": true,
+      "visual_page_map": {
+        "1": "卷四，痰疽",
+        "19": "卷四終"
+      },
+      "github": {
+        "asset_id": 884019975,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/WKXF-3.pdf"
+      }
+    },
+    {
+      "name": "WKXF-4.pdf",
+      "sha256": "a0d0e3bb4e149d381000a4ca5d29f360cf4360340c59a93b90b8210390052cad",
+      "bytes": 8498180,
+      "pages": 24,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/NLC892-411999011191-87508_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC4%E5%86%8A.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:NLC892-411999011191-87508_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_%E7%AC%AC4%E5%86%8A.pdf",
+      "rights": "Commons source file page PD-scan / Public Domain Mark for ancient mechanical scan; original bytes retained privately",
+      "all_pages_rendered": true,
+      "visual_page_map": {
+        "1": "卷五附方",
+        "24": "嘉靖戊戌（1538）蔡经署跋"
+      },
+      "github": {
+        "asset_id": 884020161,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/WKXF-4.pdf"
+      }
+    }
+  ],
+  "source_groups": {
+    "WKXF": {
+      "institution": "中國國家圖書館",
+      "call_number": "05232",
+      "catalog_id": "411999011191",
+      "edition": "嘉靖十七年（1538）蔡經刻本｜四冊五卷",
+      "pages": 114
+    },
+    "HCH": {
+      "institution": "臺北國家圖書館",
+      "call_number": "304.1 06024",
+      "edition": "明崇禎間刊；黃承昊小引署崇禎己卯（1639）秋；不得與1642標記本直接等同",
+      "pages": 300
+    },
+    "JJYL": {
+      "institution": "中國國家圖書館",
+      "call_number": "17490",
+      "catalog_id": "411999029543",
+      "edition": "明嘉靖刻本",
+      "pages": 193,
+      "visually_matched_shidian_sample_to_original": [
+        [
+          "0005A",
+          4,
+          "left"
+        ],
+        [
+          "0005B",
+          5,
+          "right"
+        ],
+        [
+          "0006A",
+          5,
+          "left"
+        ],
+        [
+          "0006B",
+          6,
+          "right"
+        ],
+        [
+          "0007A",
+          6,
+          "left"
+        ],
+        [
+          "0007B",
+          7,
+          "right"
+        ],
+        [
+          "0008A",
+          7,
+          "left"
+        ],
+        [
+          "0008B",
+          8,
+          "right"
+        ]
+      ],
+      "book_id": "NCM011X411999029543",
+      "edition_note": "本次精確比對葉序、行款、版框及文字；不是數位文件逐字節相同。全套兩冊涵蓋錢氏直訣四卷及保嬰粹要一卷。"
+    }
+  },
+  "comparison": {
+    "kyoto": {
+      "institution": "京都大學附屬圖書館，富士川文庫",
+      "call_number": "シ/429",
+      "id": "RB00004227",
+      "title": "陳氏小児痘疹方論",
+      "edition_as_catalogued": "承應三年（1654）刊，蔣宗澹校",
+      "source": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00004227",
+      "rights": "京都大学附属図書館所蔵；二次利用可，須明示所蔵",
+      "terms": "https://rmda.kulib.kyoto-u.ac.jp/en/reuse",
+      "dimensional_scope": "官方公開 IIIF Manifest 逐頁給出的 2000px JPEG，不是掃描主 TIFF",
+      "canvases": 70,
+      "archive_zip_size": 22075790,
+      "archive_zip_sha256": "25c934ec2f7d0b6d960a6034178738807b11eb1b338793961494e25fd5d6a605",
+      "manifest": {
+        "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00004227/manifest.json",
+        "sha256": "3b512e4a82e5c180cfc22ff601b30ab54e6ca1a4667854042785ea8c351341da",
+        "bytes": 79100
+      },
+      "visual_anchors": {
+        "5": "目錄",
+        "6": "方論卷端，薛己注、蔣宗澹校",
+        "67": "卷末及承應三年甲午曆二月武村市兵衛刊記",
+        "70": "後封",
+        "1–3": "封套、封面《小兒痘疹方》"
+      },
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49493814927",
+      "remote_status": "independent_download_pending"
+    },
+    "taipei_06248_0012": {
+      "name": "NLC-06248-0012.pdf",
+      "bytes": 15016464,
+      "sha256": "eb44c5f96f1cb434aea967fb12fe8cc1d59c9530077f6c60e3255fbb4e750410",
+      "pages": 64,
+      "all_pages_rendered": true,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/NCL-06248-0012_%E5%B0%8F%E5%85%92%E7%97%98%E7%96%B9%E6%96%B9.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:NCL-06248-0012_%E5%B0%8F%E5%85%92%E7%97%98%E7%96%B9%E6%96%B9.pdf",
+      "rights_marker_checked": "not rearchived in A02; XJ01 previously registered source URL; local bytes were read for comparison",
+      "anchors": {
+        "3": "薛己注、蔣宗澹校單卷卷端",
+        "64": "小兒痘疹方論終",
+        "1–2": "目錄"
+      }
+    },
+    "korea": {
+      "id": "GA00143_00",
+      "call_number": "奎古143-v.1-8",
+      "source": "https://kyudb.snu.ac.kr/book/list.do?book_cate=MED0209&mid=GDS",
+      "extent": "22 卷、8 冊（詳細官目）",
+      "material": "刊年未詳木板本；薛己著、吳玄有校；藏本右上腐蝕",
+      "external_source_check": "HTML分類頁執行環境503；雲瀏覽成功開詳細書目和原文圖像。實見第1冊000a、000b與第4冊000a已載入；第4冊終點064b只是該冊視圖，不代表8冊頁數。未取得可入庫的整件。",
+      "contents": [
+        [
+          "1–3",
+          "外科發揮"
+        ],
+        [
+          "4–5",
+          "外科心法"
+        ],
+        [
+          "6–7",
+          "外科樞要"
+        ],
+        [
+          "8",
+          "癘瘍機要"
+        ]
+      ],
+      "prefaces": [
+        [
+          "外科發揮",
+          1528
+        ],
+        [
+          "外科樞要",
+          1571
+        ],
+        [
+          "癘瘍機要",
+          1554
+        ]
+      ],
+      "license": "未完成圖像再利用核對，不轉載影像或 session 連結"
+    },
+    "LOC_05933": {
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/xj07-public-originals-20261207-v1",
+      "sha_match_true": true,
+      "part1": {
+        "name": "LOC-WDL-18718-001-XJ07.pdf",
+        "pages": 12,
+        "sha256": "e12f04b190b205ead34931e0c2ac27c173a6204c84e6b3ebce701feaea3d8e0f"
+      },
+      "part2": {
+        "name": "LOC-WDL-18718-002-XJ07.pdf",
+        "pages": 37,
+        "sha256": "b4b663a88ffe04e0c315cb5b98302f01e5aeb1da0443b8183b76d007fc047500"
+      },
+      "visual_evidence": "P1:p12 and P2:p1 overlap; P2:p35 explicit 卷上終 / 右方見下卷; p36–37 enclosure. These exact two files are only cover/front matter and first volume, not proof of full edition or appendix."
+    }
+  },
+  "counts": {
+    "formal_works_added": 0,
+    "case_annotations_added": 0,
+    "original_pdf_assets": 7,
+    "original_pdf_pages": 607
+  }
+}

@@ -1,0 +1,640 @@
+{
+  "manifest": {
+    "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00004227/manifest.json",
+    "sha256": "3b512e4a82e5c180cfc22ff601b30ab54e6ca1a4667854042785ea8c351341da",
+    "bytes": 79100
+  },
+  "rights": "京都大学附属図書館所蔵；二次利用可，須明示所蔵",
+  "rows": [
+    {
+      "name": "001.jpg",
+      "bytes": 231412,
+      "sha256": "10cfc800ea5389ad1957e8f41f5373931300b58494b4c30bd8b6bb212a02ee4a",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00001_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p1"
+    },
+    {
+      "name": "002.jpg",
+      "bytes": 318831,
+      "sha256": "0933547acc50b2073c4a1cce554b2c88308152c8cdb6a40c9816e4acd997d1c3",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00002_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p2"
+    },
+    {
+      "name": "003.jpg",
+      "bytes": 238171,
+      "sha256": "c758be7cab408f2a0e3c68326589075b5d86849186c76238099a028f98bd619d",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00003_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p3"
+    },
+    {
+      "name": "004.jpg",
+      "bytes": 187026,
+      "sha256": "323abf7305a85657f2bc3cafff4449e466295f2981423ba1f73cab827b77b16b",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00004_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p4"
+    },
+    {
+      "name": "005.jpg",
+      "bytes": 225635,
+      "sha256": "48e0e5b3258886ff37be3a794b3bc7a1c08cd002b9dd111c942dd27b7362c450",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00005_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p5"
+    },
+    {
+      "name": "006.jpg",
+      "bytes": 264688,
+      "sha256": "9c2171db7b5343788a894de911950b5dafe31eec3db98eddc1d74b9d126876f2",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00006_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p6"
+    },
+    {
+      "name": "007.jpg",
+      "bytes": 319132,
+      "sha256": "f8c3998e89f310cb65728fd194275ad11c375e58ce434122f7929babab28d917",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00007_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p7"
+    },
+    {
+      "name": "008.jpg",
+      "bytes": 325693,
+      "sha256": "117ebd3f7e249c30acd03eaa9f7cae793d99eb0f17c05f98d9ad60b1bba4cccc",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00008_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p8"
+    },
+    {
+      "name": "009.jpg",
+      "bytes": 335944,
+      "sha256": "7c6be26f6fe21a81de73ce96cbc09bc7ccec0606cd76b8e29cb44874bee82418",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00009_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p9"
+    },
+    {
+      "name": "010.jpg",
+      "bytes": 337813,
+      "sha256": "bc153b7d96bd671e9e9960b131b9ccd9b1f95d8317809ace8eb98acf479f9edc",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00010_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p10"
+    },
+    {
+      "name": "011.jpg",
+      "bytes": 338962,
+      "sha256": "3b1802d0d5e681ad0767a7828db21ea3f45ab5db29433b5deb393aa915a97d44",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00011_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p11"
+    },
+    {
+      "name": "012.jpg",
+      "bytes": 344486,
+      "sha256": "a63a0ce71e3eece501d9cb8dc7dd4c36de2aa70ebaa3d04d5292b6fdc851ef33",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00012_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p12"
+    },
+    {
+      "name": "013.jpg",
+      "bytes": 336512,
+      "sha256": "95622da46f746ebad9484aef0bfc0e303254896f0e13c4955827ad03803ee4fd",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00013_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p13"
+    },
+    {
+      "name": "014.jpg",
+      "bytes": 341572,
+      "sha256": "1217f29c75913d6d64c175c555eea7fc7b38584a8a900e1ae661e5d7c848dfeb",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00014_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p14"
+    },
+    {
+      "name": "015.jpg",
+      "bytes": 334571,
+      "sha256": "8aca6955e45058d0004f0a2e6b6451ff570deba26bebdf9a31aa62877628ec4c",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00015_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p15"
+    },
+    {
+      "name": "016.jpg",
+      "bytes": 343956,
+      "sha256": "3f5b90071997e202bf93ad4be8d71b42cf355f8a34ce6e1ed57f77f8bc9d3b82",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00016_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p16"
+    },
+    {
+      "name": "017.jpg",
+      "bytes": 344838,
+      "sha256": "403690fe8d71414389f14fecd9dc0eddc10973b1795e2b468db91a3a4b08ddad",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00017_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p17"
+    },
+    {
+      "name": "018.jpg",
+      "bytes": 343879,
+      "sha256": "80025ccf6a1b37fd4c47e26eb37d0fdf025a0fc851c74bdaeff04e3120f7eb7a",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00018_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p18"
+    },
+    {
+      "name": "019.jpg",
+      "bytes": 345106,
+      "sha256": "215a528040cf706ec0148baad2ac7f891370db95e635b6207787d7423c9ac4db",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00019_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p19"
+    },
+    {
+      "name": "020.jpg",
+      "bytes": 348768,
+      "sha256": "00ab76283b93b39713046c35f8df785f6870c2868162f478c06996f0116b1218",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00020_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p20"
+    },
+    {
+      "name": "021.jpg",
+      "bytes": 343052,
+      "sha256": "daf58a19ab6cc32eedf50b39fb57946c82e6b4435f144c1c3c2a11d067048c05",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00021_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p21"
+    },
+    {
+      "name": "022.jpg",
+      "bytes": 349545,
+      "sha256": "71a81e402ca78377c6e0b833ab9c8e2e202a163781b843083c8e834668233c68",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00022_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p22"
+    },
+    {
+      "name": "023.jpg",
+      "bytes": 343186,
+      "sha256": "d48fdd164c2a4c9e9f10706c5bd0b52ef4da695042fa5162a4a4d48e31fcdcab",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00023_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p23"
+    },
+    {
+      "name": "024.jpg",
+      "bytes": 344226,
+      "sha256": "ce16afa44ca25af294747c7e382c07c4490832b86a4ce3e0bcc3404aaa93b462",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00024_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p24"
+    },
+    {
+      "name": "025.jpg",
+      "bytes": 346903,
+      "sha256": "28a144c3592bdd8e1facf9912ec95e7ce7fdcc19f9f8895567e214f26dcd2bc1",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00025_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p25"
+    },
+    {
+      "name": "026.jpg",
+      "bytes": 336379,
+      "sha256": "d83f6341200c05414d7c4e3bedcb52a62aa8cf8895b9ecd48f40cb7f59b47752",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00026_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p26"
+    },
+    {
+      "name": "027.jpg",
+      "bytes": 342746,
+      "sha256": "2361fd4183cb48e27b5b6def84f8cd84e72012caaf81d7a08619839e1e62f3f2",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00027_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p27"
+    },
+    {
+      "name": "028.jpg",
+      "bytes": 342702,
+      "sha256": "3e9a522f1919f889a6a3128d75843d8583c40e9b0a7877f3444c59a3c7f2e36b",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00028_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p28"
+    },
+    {
+      "name": "029.jpg",
+      "bytes": 321693,
+      "sha256": "251f31223cbf03a8feeebbf8671df5923bfcc5902c003dee6086c9e41c26b665",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00029_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p29"
+    },
+    {
+      "name": "030.jpg",
+      "bytes": 319848,
+      "sha256": "80986c180f82a23958515fcf90a1ed2f9d779db475e0e0e8517d3250a38a6b89",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00030_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p30"
+    },
+    {
+      "name": "031.jpg",
+      "bytes": 322933,
+      "sha256": "04057c792f352d104713a2ea2c26d08fdd159097be09e618251d0bdf9c5140fc",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00031_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p31"
+    },
+    {
+      "name": "032.jpg",
+      "bytes": 333331,
+      "sha256": "caa204113a2d10c79469f57ab572e34ec91cf397fbb7b18edf231048f643e03f",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00032_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p32"
+    },
+    {
+      "name": "033.jpg",
+      "bytes": 331383,
+      "sha256": "5d662cc3245b900696741c7add5bfde0a2a43281a8d03216f6d8043482759d99",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00033_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p33"
+    },
+    {
+      "name": "034.jpg",
+      "bytes": 325538,
+      "sha256": "e733240e04da9de1c5a82d6861411383dba0e244db196c1875cf871e4a2ca464",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00034_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p34"
+    },
+    {
+      "name": "035.jpg",
+      "bytes": 320813,
+      "sha256": "d780bf1f6fe4415279e068d72bd2fd44594add3c375e2f7db59ff5a9e5570f32",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00035_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p35"
+    },
+    {
+      "name": "036.jpg",
+      "bytes": 325908,
+      "sha256": "db8826413c692f158a5daccb40c0a1aa6bba83bef397854af23069933c48f2d0",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00036_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p36"
+    },
+    {
+      "name": "037.jpg",
+      "bytes": 339272,
+      "sha256": "b8e24027113c7b22662f8fec4a9ff880b7386af1ade3246d2d5f1de34e955450",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00037_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p37"
+    },
+    {
+      "name": "038.jpg",
+      "bytes": 329007,
+      "sha256": "7559bef20f862ea9d3386347eb57c31c88aae4e4fd147aec6b37eab4e0344ef4",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00038_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p38"
+    },
+    {
+      "name": "039.jpg",
+      "bytes": 333299,
+      "sha256": "b0a1d4da073f89db6c27775d575d417dd9b719d2eea34668900cc45e75a2a123",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00039_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p39"
+    },
+    {
+      "name": "040.jpg",
+      "bytes": 338445,
+      "sha256": "b83119dc5aa7fcef6d1b14c06396e862420447af0f5167cd53593f072ea60a7a",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00040_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p40"
+    },
+    {
+      "name": "041.jpg",
+      "bytes": 326013,
+      "sha256": "7faa154b3e9f9d5dac6bbf994459ea67b58e3266e2ef2901cc2eb3c374a38a28",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00041_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p41"
+    },
+    {
+      "name": "042.jpg",
+      "bytes": 313539,
+      "sha256": "e46dc398f66b66cafecc37a5ff965e5f3ac8bd3c92200c2db2077452777c64e7",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00042_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p42"
+    },
+    {
+      "name": "043.jpg",
+      "bytes": 296504,
+      "sha256": "40db254551430d21dad232ef36214d81e07c8732d6a91424d5f090bb7698e1cf",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00043_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p43"
+    },
+    {
+      "name": "044.jpg",
+      "bytes": 299092,
+      "sha256": "d9052afbe2fda2c907a0e77594afa1d8e4a7eb785ed9ca5a141fef05a4e32db0",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00044_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p44"
+    },
+    {
+      "name": "045.jpg",
+      "bytes": 316296,
+      "sha256": "2f2d9c4e77d6ab6c2c0cf285429f035fcad93fd180fcb2d8577d56c4455bc6c9",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00045_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p45"
+    },
+    {
+      "name": "046.jpg",
+      "bytes": 310158,
+      "sha256": "059be891f9187e603756799e1973dc6bfab438294188a729fa066d467994a391",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00046_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p46"
+    },
+    {
+      "name": "047.jpg",
+      "bytes": 328653,
+      "sha256": "2ef053c4dd5d40a8ecdb54c9be8aceedfaf16cbbcdcca91cc9c04c87e16b21c9",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00047_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p47"
+    },
+    {
+      "name": "048.jpg",
+      "bytes": 308030,
+      "sha256": "8bc227bf063d24c569dd44e230c98c4008e05867f247c868265816c6ccd3ab2a",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00048_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p48"
+    },
+    {
+      "name": "049.jpg",
+      "bytes": 309896,
+      "sha256": "d974e50188c3395e6fb660c6258f2b7b8633284cfcfe288fe71583b2bf1ad665",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00049_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p49"
+    },
+    {
+      "name": "050.jpg",
+      "bytes": 301442,
+      "sha256": "432f1f764bc25ee7190c4aef0ee4b79db2af7cb34aa0721716e06683682a2be1",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00050_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p50"
+    },
+    {
+      "name": "051.jpg",
+      "bytes": 305997,
+      "sha256": "4a0ca281c2710393b26430d92559ea19e64957dcdf5fd85ad609ce44c87a586b",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00051_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p51"
+    },
+    {
+      "name": "052.jpg",
+      "bytes": 318400,
+      "sha256": "7441985ecc5d5d1f2cc35d271cea80d328715efa10d19aa016987f0e8399df1c",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00052_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p52"
+    },
+    {
+      "name": "053.jpg",
+      "bytes": 327918,
+      "sha256": "22b7ec70e98544f90fa9236eaad7fc1fc7f0b8f51c3c99fb457fbb08754883f4",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00053_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p53"
+    },
+    {
+      "name": "054.jpg",
+      "bytes": 309799,
+      "sha256": "d11e6ff1d94e44f278abd32d81dc791de3fd63f2ae17111b0e27282c22e9fc2c",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00054_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p54"
+    },
+    {
+      "name": "055.jpg",
+      "bytes": 331735,
+      "sha256": "9ececc146776b174c07e041301f3f7abdd8bd1fc817def9375c5c6074aef02ee",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00055_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p55"
+    },
+    {
+      "name": "056.jpg",
+      "bytes": 324148,
+      "sha256": "871ed0d37ec2798174490c650c840cfb25fc5d8bd9a9540df179403032954a9d",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00056_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p56"
+    },
+    {
+      "name": "057.jpg",
+      "bytes": 328332,
+      "sha256": "d037b95930dc8cd2b90156fc22a9c8296be478d8d3a25eaad0152a6f5e117cfb",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00057_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p57"
+    },
+    {
+      "name": "058.jpg",
+      "bytes": 307224,
+      "sha256": "e9633169522cd454eeed7559aa91c600216da504c19819ea151ece30dabd1ad0",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00058_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p58"
+    },
+    {
+      "name": "059.jpg",
+      "bytes": 306738,
+      "sha256": "827be7a9ee5434e54ba955d363ed97a7ed84caa750e573822509cd3d57ca7049",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00059_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p59"
+    },
+    {
+      "name": "060.jpg",
+      "bytes": 322858,
+      "sha256": "73fc3d05b80d4eafd2a64724b7eebc39fe0c66c12c99d44c49d072fe580dfd0a",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00060_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p60"
+    },
+    {
+      "name": "061.jpg",
+      "bytes": 315946,
+      "sha256": "2f80b6ca542aa6f6fde16ecd60cdcf7b81d92ecf6cf895504005cbc0336d77d8",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00061_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p61"
+    },
+    {
+      "name": "062.jpg",
+      "bytes": 318686,
+      "sha256": "8e8ec76708c72228ee31fadac93d153b65e1b9f93ec3675ccfcf1232f6c1614c",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00062_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p62"
+    },
+    {
+      "name": "063.jpg",
+      "bytes": 313909,
+      "sha256": "51e0398bb617acc1e2eae299ce51fde63593f1f47fbbd29a373e4d125bc85945",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00063_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p63"
+    },
+    {
+      "name": "064.jpg",
+      "bytes": 302653,
+      "sha256": "c134e0968cb62a87e3bcae7cda9a712bd8cd7d4125fb236d6fae8fe6da9165a9",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00064_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p64"
+    },
+    {
+      "name": "065.jpg",
+      "bytes": 310204,
+      "sha256": "38f173ebcb0089bc199b74f1567e155bccb68a90b7d9ff2d32cf00d052f06450",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00065_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p65"
+    },
+    {
+      "name": "066.jpg",
+      "bytes": 333459,
+      "sha256": "786a066c04be5a5fe37d0eb6aca34c76bcb0a03b56dfc08fb15aaf518e2a47d7",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00066_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p66"
+    },
+    {
+      "name": "067.jpg",
+      "bytes": 288855,
+      "sha256": "9e4af03a71e39b2c5623ac122c6ca1ea4e60ae9c51f054b0e4cec28b153b9dd8",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00067_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p67"
+    },
+    {
+      "name": "068.jpg",
+      "bytes": 216057,
+      "sha256": "b2f9ffe6c687b9371c3314deeedc96b49cb225c8b5f0ae82bf893e9d98b82c93",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00068_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p68"
+    },
+    {
+      "name": "069.jpg",
+      "bytes": 217693,
+      "sha256": "4597394190feaac0c188435dd8b4c80e27b8dca76b881bf2944204e76252008c",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00069_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p69"
+    },
+    {
+      "name": "070.jpg",
+      "bytes": 182828,
+      "sha256": "72c7aa1ab6b45d2a0853db194a02b8c6e3708e08cd9acb5481457ad87d0ef73b",
+      "width": 2000,
+      "height": 1333,
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00004227%2FRB00004227_00070_0.ptif/full/2000,/0/default.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00004227/canvas/p70"
+    }
+  ]
+}
