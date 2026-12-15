@@ -1,0 +1,154 @@
+{
+  "batch_id": "VFC-B050",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "773b5ac359942113f879fcf30985e14355b27c46",
+  "new_batch_commit": "32a2c1e666b49e71159f1e70aa7591515290d3d9",
+  "new_batch_blob": "f14147b33c1b6dab23ce5006b9ee047b7bf628d0",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 968,
+  "new_records": 20,
+  "cumulative_new_records": 988,
+  "total_translated": 1148,
+  "missing": 384,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 257,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 362,
+      "missing": 63,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B051",
+  "next_pending_case_id": "XJ-LZWKFH-C-V7-P090-1",
+  "prior_ci": [
+    {
+      "batch": "B045",
+      "commit": "70bd26ddecf36526cfee0b36f28bc303f3e8f294",
+      "runs": [
+        {
+          "id": 49516119049,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B046",
+      "commit": "12c1366a5dbda2d984b7d842f96303fdfd977341",
+      "runs": [
+        {
+          "id": 49516598945,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B047",
+      "commit": "18cb64b1a7ecf114270786df8e36f2b799f6f30d",
+      "runs": [
+        {
+          "id": 49517559417,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B048",
+      "commit": "94b74b6c7a42c60768c8693f4d2ca9be80ee1042",
+      "runs": [
+        {
+          "id": 49518358155,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B049",
+      "commit": "773b5ac359942113f879fcf30985e14355b27c46",
+      "runs": [
+        {
+          "id": 49519059161,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "20 case records previously compared against fixed CORE text and character spans and read back byte-for-byte; batch IDs match first 20 pending IDs",
+    "1532 unique coverage IDs; 384 missing IDs exactly match new pending list in order; 1512 other coverage lines unchanged including 1128 previous translation references; 7 exclusions retained; clinical flags false",
+    "P065–067 and P068–069 shared treatments and outcomes noted separately; P046 rejected proposal and fatal outcome retained; P086 historical causal explanation; P083/P084/P087 suspected repetitions kept; P089 relative improvement and ambiguous 便利 retained"
+  ],
+  "violations": [],
+  "limitations": [
+    "No new scan verification or independent expert review.",
+    "Historical procedures described without operational details; frozen text preserved.",
+    "Full CI separately pending."
+  ]
+}
