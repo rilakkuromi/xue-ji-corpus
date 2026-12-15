@@ -1,0 +1,273 @@
+{
+  "schema": "xj08-b43-targeted-pox-repeat-screen",
+  "source_ref": "257833b2d642f74c3c0429e67ffba30951ae87b7",
+  "sources": [
+    {
+      "batch": 26,
+      "volume": [
+        70
+      ],
+      "n": 59
+    },
+    {
+      "batch": 27,
+      "volume": [
+        71
+      ],
+      "n": 88
+    },
+    {
+      "batch": 28,
+      "volume": [
+        72
+      ],
+      "n": 79
+    },
+    {
+      "batch": 29,
+      "volume": [
+        73
+      ],
+      "n": 89
+    }
+  ],
+  "method": "Han bigram set Dice; 㵼→瀉 虚→虛 𤼵→發 宻→密; each query highest score, >=0.45 retained; no identity decision",
+  "comparisons": 21420,
+  "pairs": [
+    {
+      "a": "XJ08-WYG077-L0073",
+      "b": "XJ08-BYCY20-WYG073-L0161",
+      "score": 0.629371
+    },
+    {
+      "a": "XJ08-WYG077-L0077",
+      "b": "XJ08-BYCY20-WYG073-L0165",
+      "score": 0.592
+    },
+    {
+      "a": "XJ08-WYG077-L0082",
+      "b": "XJ08-BYCY20-WYG073-L0168",
+      "score": 0.692308
+    },
+    {
+      "a": "XJ08-WYG077-L0085",
+      "b": "XJ08-BYCY20-WYG073-L0076",
+      "score": 0.688172
+    },
+    {
+      "a": "XJ08-WYG077-L0089",
+      "b": "XJ08-BYCY20-WYG073-L0080",
+      "score": 0.54717
+    },
+    {
+      "a": "XJ08-WYG077-L0092",
+      "b": "XJ08-BYCY20-WYG073-L0082",
+      "score": 0.48
+    },
+    {
+      "a": "XJ08-WYG077-L0095",
+      "b": "XJ08-BYCY20-WYG073-L0085",
+      "score": 0.593407
+    },
+    {
+      "a": "XJ08-WYG077-L0099",
+      "b": "XJ08-BYCY20-WYG073-L0089",
+      "score": 0.792079
+    },
+    {
+      "a": "XJ08-WYG077-L0104",
+      "b": "XJ08-BYCY20-WYG070-L0348",
+      "score": 0.659794
+    },
+    {
+      "a": "XJ08-WYG077-L0125",
+      "b": "XJ08-BYCY20-WYG073-L0562",
+      "score": 0.533333
+    },
+    {
+      "a": "XJ08-WYG077-L0129",
+      "b": "XJ08-BYCY20-WYG073-L0635",
+      "score": 0.460317
+    },
+    {
+      "a": "XJ08-WYG077-L0134",
+      "b": "XJ08-BYCY20-WYG073-L0639",
+      "score": 0.605505
+    },
+    {
+      "a": "XJ08-WYG077-L0138",
+      "b": "XJ08-BYCY20-WYG073-L0217",
+      "score": 0.6
+    },
+    {
+      "a": "XJ08-WYG077-L0140",
+      "b": "XJ08-BYCY20-WYG073-L0215",
+      "score": 0.644068
+    },
+    {
+      "a": "XJ08-WYG077-L0149",
+      "b": "XJ08-BYCY20-WYG072-L0188",
+      "score": 0.618557
+    },
+    {
+      "a": "XJ08-WYG077-L0152",
+      "b": "XJ08-BYCY20-WYG072-L0203",
+      "score": 0.634615
+    },
+    {
+      "a": "XJ08-WYG077-L0155",
+      "b": "XJ08-BYCY20-WYG073-L0558",
+      "score": 0.643678
+    },
+    {
+      "a": "XJ08-WYG077-L0213",
+      "b": "XJ08-BYCY20-WYG070-L0356",
+      "score": 0.477273
+    },
+    {
+      "a": "XJ08-WYG077-L0216",
+      "b": "XJ08-BYCY20-WYG070-L0411",
+      "score": 0.660714
+    },
+    {
+      "a": "XJ08-WYG077-L0219",
+      "b": "XJ08-BYCY20-WYG070-L0414",
+      "score": 0.73913
+    },
+    {
+      "a": "XJ08-WYG077-L0238",
+      "b": "XJ08-BYCY20-WYG072-L0033",
+      "score": 0.685714
+    },
+    {
+      "a": "XJ08-WYG077-L0242",
+      "b": "XJ08-BYCY20-WYG072-L0037",
+      "score": 0.575342
+    },
+    {
+      "a": "XJ08-WYG077-L0247",
+      "b": "XJ08-BYCY20-WYG072-L0042",
+      "score": 0.537634
+    },
+    {
+      "a": "XJ08-WYG077-L0284",
+      "b": "XJ08-BYCY20-WYG070-L0346",
+      "score": 0.704225
+    },
+    {
+      "a": "XJ08-WYG077-L0287",
+      "b": "XJ08-BYCY20-WYG070-L0359",
+      "score": 0.695652
+    },
+    {
+      "a": "XJ08-WYG077-L0310",
+      "b": "XJ08-BYCY20-WYG070-L0458",
+      "score": 0.725664
+    },
+    {
+      "a": "XJ08-WYG077-L0314",
+      "b": "XJ08-BYCY20-WYG073-L0509",
+      "score": 0.816901
+    },
+    {
+      "a": "XJ08-WYG077-L0316",
+      "b": "XJ08-BYCY20-WYG073-L0560",
+      "score": 0.520833
+    },
+    {
+      "a": "XJ08-WYG077-L0326",
+      "b": "XJ08-BYCY20-WYG072-L0576",
+      "score": 0.489796
+    },
+    {
+      "a": "XJ08-WYG077-L0329",
+      "b": "XJ08-BYCY20-WYG072-L0582",
+      "score": 1
+    },
+    {
+      "a": "XJ08-WYG077-L0336",
+      "b": "XJ08-BYCY20-WYG072-L0570",
+      "score": 0.823529
+    },
+    {
+      "a": "XJ08-WYG077-L0337",
+      "b": "XJ08-BYCY20-WYG072-L0648",
+      "score": 0.847826
+    },
+    {
+      "a": "XJ08-WYG077-L0341",
+      "b": "XJ08-BYCY20-WYG070-L0462",
+      "score": 0.792453
+    },
+    {
+      "a": "XJ08-WYG077-L0348",
+      "b": "XJ08-BYCY20-WYG070-L0556",
+      "score": 0.674157
+    },
+    {
+      "a": "XJ08-WYG077-L0354",
+      "b": "XJ08-BYCY20-WYG073-L0441",
+      "score": 0.583333
+    },
+    {
+      "a": "XJ08-WYG077-L0357",
+      "b": "XJ08-BYCY20-WYG073-L0441",
+      "score": 0.723404
+    },
+    {
+      "a": "XJ08-WYG077-L0361",
+      "b": "XJ08-BYCY20-WYG073-L0444",
+      "score": 0.727273
+    },
+    {
+      "a": "XJ08-WYG077-L0364",
+      "b": "XJ08-BYCY20-WYG073-L0447",
+      "score": 0.725
+    },
+    {
+      "a": "XJ08-WYG077-L0366",
+      "b": "XJ08-BYCY20-WYG073-L0450",
+      "score": 0.705882
+    },
+    {
+      "a": "XJ08-WYG077-L0369",
+      "b": "XJ08-BYCY20-WYG073-L0462",
+      "score": 0.472222
+    },
+    {
+      "a": "XJ08-WYG077-L0397",
+      "b": "XJ08-BYCY20-WYG071-L0728",
+      "score": 0.9
+    },
+    {
+      "a": "XJ08-WYG077-L0398",
+      "b": "XJ08-BYCY20-WYG071-L0729",
+      "score": 0.829787
+    },
+    {
+      "a": "XJ08-WYG077-L0400",
+      "b": "XJ08-BYCY20-WYG071-L0743",
+      "score": 0.707317
+    },
+    {
+      "a": "XJ08-WYG077-L0402",
+      "b": "XJ08-BYCY20-WYG071-L0735",
+      "score": 0.708861
+    },
+    {
+      "a": "XJ08-WYG077-L0406",
+      "b": "XJ08-BYCY20-WYG071-L0738",
+      "score": 0.738095
+    },
+    {
+      "a": "XJ08-WYG077-L0419",
+      "b": "XJ08-BYCY20-WYG071-L0423",
+      "score": 0.660714
+    },
+    {
+      "a": "XJ08-WYG077-L0969",
+      "b": "XJ08-BYCY20-WYG071-L0087",
+      "score": 0.534884
+    }
+  ]
+}
