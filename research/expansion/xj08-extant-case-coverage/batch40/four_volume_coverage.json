@@ -1,0 +1,964 @@
+{
+  "schema": "xj08-b40-four-volume-coverage-v1",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_053.txt",
+    "blob": "a369723c1fb10c6e78cf9e83fc6b21abc9065fa2",
+    "raw_lines": 907,
+    "source_attribution": "Kanseki Repository KR3e0070 CC BY-SA 4.0 research derivative; original glyphs retained"
+  },
+  "volume53": {
+    "reviewed_lines": [
+      1,
+      907
+    ],
+    "individual_case_candidates": 0,
+    "heading_count": 133,
+    "formula_or_formula_reference": 129,
+    "procedure": 4,
+    "headings": [
+      {
+        "line": 12,
+        "leaf": "1a",
+        "heading": "瀉青丸　治肝經實熱急驚搐搦",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 35,
+        "leaf": "2b",
+        "heading": "抑青丸即前方去山梔大黄",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 36,
+        "leaf": "2b",
+        "heading": "抑肝散　治肝經虚熱發搐或發熱咬牙或驚悸寒熱",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 41,
+        "leaf": "2b",
+        "heading": "瀉心湯　治心經實熱",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 54,
+        "leaf": "3b",
+        "heading": "導赤散　治小腸實熱小便秘赤",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 59,
+        "leaf": "3b",
+        "heading": "生犀散　治心經虚熱",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 68,
+        "leaf": "4a",
+        "heading": "秘旨安神丸　治心血虚而睡中驚悸或受驚嚇而作",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 73,
+        "leaf": "4b",
+        "heading": "瀉黄散　治脾胃實熱",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 86,
+        "leaf": "5a",
+        "heading": "五味異功散　治脾胃虚弱吐瀉不食",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 93,
+        "leaf": "5b",
+        "heading": "益黄散　治脾土虚寒嘔吐泄瀉",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 102,
+        "leaf": "6a",
+        "heading": "人參安胃散　治因服峻厲脾胃虧損或成慢驚泄瀉",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 108,
+        "leaf": "6b",
+        "heading": "七味白术散　治吐瀉或病後津液不足口乾作渇",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 116,
+        "leaf": "7a",
+        "heading": "秘旨補脾湯　治久病面黄肌瘦咬牙目劄頭髪稀少",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 121,
+        "leaf": "7a",
+        "heading": "瀉白散　治肺經實熱咳𠻳痰喘",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 135,
+        "leaf": "8a",
+        "heading": "阿膠散　治肺虚咳𠻳口乾作渇",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 141,
+        "leaf": "8a",
+        "heading": "地黄丸　治腎虚解顱或行遲語遲等症",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 158,
+        "leaf": "9a",
+        "heading": "四君子湯　治脾氣虚弱飲食不化腸鳴泄瀉或嘔穢",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 163,
+        "leaf": "9b",
+        "heading": "四物湯　治肝經血虚發熱日晡益甚或煩躁不寐",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 166,
+        "leaf": "9b",
+        "heading": "八珍湯　治氣血俱虚或因失血過多或因剋伐元氣",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 168,
+        "leaf": "9b",
+        "heading": "十全大補湯　治氣血虚熱或因病後惡寒發熱或自",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 172,
+        "leaf": "10a",
+        "heading": "六君子湯　治脾胃虚弱體瘦面黄或久患瘧痢不思",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 179,
+        "leaf": "10b",
+        "heading": "補中益氣湯　治中氣不足困睡發熱或元氣虚弱感",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 184,
+        "leaf": "10b",
+        "heading": "香砂助胃膏　治胃寒吐瀉乳食不化",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 189,
+        "leaf": "11a",
+        "heading": "人參養胃湯　治外感風寒内傷生冷寒熱如瘧或嘔",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 194,
+        "leaf": "11a",
+        "heading": "大蕪荑湯　治小兒脾疳少食發熱作渇大便不調髪",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 201,
+        "leaf": "11b",
+        "heading": "肥兒丸　治食積五疳頸項結核髪稀成穗發熱作渇",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 208,
+        "leaf": "12a",
+        "heading": "九味蘆薈丸　治小兒肝脾疳積體瘦熱渇大便不調",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 213,
+        "leaf": "12a",
+        "heading": "黄連丸　治疳癆",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 219,
+        "leaf": "12b",
+        "heading": "木香丸　治冷疳",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 227,
+        "leaf": "13a",
+        "heading": "胡黄連丸　治熱疳",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 235,
+        "leaf": "13b",
+        "heading": "如聖丸　治冷熱疳瀉",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 244,
+        "leaf": "14a",
+        "heading": "蘭香散　治鼻疳赤爛",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 247,
+        "leaf": "14a",
+        "heading": "白粉散　治諸疳瘡",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 253,
+        "leaf": "14b",
+        "heading": "四味肥兒丸　治食積脾疳目生雲翳口舌生瘡牙根",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 258,
+        "leaf": "14b",
+        "heading": "蟾蜍丸　治無辜疳症一服虚熱退二服煩渇止三服",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 266,
+        "leaf": "15a",
+        "heading": "蕪荑散　治蟲動口内流涎",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 270,
+        "leaf": "15b",
+        "heading": "安蟲散　治蟲動心痛",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 276,
+        "leaf": "15b",
+        "heading": "史君子丸　治臓腑虚滑及疳瘦下痢腹脇脹滿不思",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 282,
+        "leaf": "16a",
+        "heading": "白玉散　治丹瘤",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 292,
+        "leaf": "16b",
+        "heading": "神功散　治瘡瘍腫臖作痛未成者敷之即散已潰者",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 297,
+        "leaf": "17a",
+        "heading": "仙方活命飲　治一切瘡毒未成内消已成即潰能消",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 305,
+        "leaf": "17b",
+        "heading": "塌氣丸　治肚腹虚脹",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 311,
+        "leaf": "17b",
+        "heading": "消積丸　治食積大便酸臭發熱",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 323,
+        "leaf": "18b",
+        "heading": "保和丸　治食積",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 327,
+        "leaf": "18b",
+        "heading": "清中解鬱湯　治脾氣虚弱飲食停滯鬱熱生痰或身",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 333,
+        "leaf": "19a",
+        "heading": "四神丸　治脾腎稟虚泄瀉不食或不時去後不實或",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 339,
+        "leaf": "19a",
+        "heading": "香連丸　治赤白痢疾并水瀉暑瀉",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 346,
+        "leaf": "19b",
+        "heading": "五苓散　治霍亂吐瀉躁渇飲水小便不利",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 355,
+        "leaf": "20a",
+        "heading": "大黄丸　治風熱便秘飲水",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 361,
+        "leaf": "20b",
+        "heading": "白虎湯　治傷暑煩躁身熱痰盛頭痛口燥大渇",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 364,
+        "leaf": "20b",
+        "heading": "羌活散　治風邪所傷頭目昏眩痰涎壅滯肢節煩疼",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 370,
+        "leaf": "21a",
+        "heading": "地骨皮散　治壯熱作渇",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 374,
+        "leaf": "21a",
+        "heading": "大羌活湯",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 380,
+        "leaf": "21b",
+        "heading": "人參羌活散　治傷寒時氣頭疼發熱",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 388,
+        "leaf": "22a",
+        "heading": "秘旨清肺散　治感冒發熱鼻流清涕或咳𠻳吐痰輕",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 398,
+        "leaf": "22b",
+        "heading": "敗毒散　治傷風時氣寒熱咳𠻳",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 410,
+        "leaf": "23a",
+        "heading": "百部丸　治肺寒壅𠻳㣲喘",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 414,
+        "leaf": "23b",
+        "heading": "麻黄湯　治傷風發熱無汗咳𠻳喘急",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 422,
+        "leaf": "24a",
+        "heading": "地黄清肺飲　治肺疳咳𠻳痰唾稠粘",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 426,
+        "leaf": "24a",
+        "heading": "葶藶丸　治傷風咳𠻳面赤身熱痰盛喘促",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 434,
+        "leaf": "24b",
+        "heading": "惺惺散　治傷寒時氣風熱痰壅咳𠻳",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 438,
+        "leaf": "24b",
+        "heading": "參蘇飲　治感冐風寒或腹脹少食泄㵼嘔吐或手足",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 444,
+        "leaf": "25a",
+        "heading": "茯苓半夏湯　治胃氣虚弱痰涎惡心或飲食不化嘔",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 451,
+        "leaf": "25b",
+        "heading": "甘桔散　治咳吐熱涎咽喉不利",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 456,
+        "leaf": "25b",
+        "heading": "桔梗湯　治咳𠻳吐膿痰中有血已成肺癰症",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 463,
+        "leaf": "26a",
+        "heading": "人參平肺散　治心火尅肺咳𠻳喘嘔痰涎壅盛胸膈",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 469,
+        "leaf": "26b",
+        "heading": "小柴胡湯　治傷寒温熱患身熱惡風頭痛項強四肢",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 473,
+        "leaf": "26b",
+        "heading": "加味小柴胡湯　治乳母肝火發熱等症致兒為患即",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 476,
+        "leaf": "27a",
+        "heading": "加味逍遙散　治乳母肝脾氣血虛弱發熱致兒為患",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 480,
+        "leaf": "27a",
+        "heading": "柴术參苓湯　治肝火血熱遍身瘙痒或起赤暈或筋",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 486,
+        "leaf": "27b",
+        "heading": "芍藥參苓散　治肝木剋脾土目劄面青食少體倦",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 490,
+        "leaf": "27b",
+        "heading": "梔子清肝散　治三焦或足少陽驚風熱耳内作痒生",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 496,
+        "leaf": "28a",
+        "heading": "龍膽瀉肝湯　治肝經濕熱或囊癰便毒小便澁滯",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 500,
+        "leaf": "28a",
+        "heading": "茵陳湯　治身熱鼻乾汗出二便赤濇濕熱發黄",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 504,
+        "leaf": "28b",
+        "heading": "大連翹飲　治積熱大小便不利或痘後餘毒肢體患",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 510,
+        "leaf": "28b",
+        "heading": "清凉散　治消中能食體瘦口乾自汗大便結燥小便",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 518,
+        "leaf": "29a",
+        "heading": "四順清凉飲　治臓腑有熱頰赤作渇四肢驚掣大便",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 524,
+        "leaf": "29b",
+        "heading": "黄連香薷飲",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 528,
+        "leaf": "29b",
+        "heading": "金匱加減腎氣丸　治脾腎虚腰重脚腫小便不利或",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 539,
+        "leaf": "30b",
+        "heading": "五色丸　治五癎",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 546,
+        "leaf": "30b",
+        "heading": "斷癎丹　治癎差後變症不止",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 552,
+        "leaf": "31a",
+        "heading": "宣風散　治驚風",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 560,
+        "leaf": "31b",
+        "heading": "褊銀丸　治風涎膈熱及乳食不消腹脹喘促",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 569,
+        "leaf": "32a",
+        "heading": "牛黄丸　治驚熱消積疳",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 572,
+        "leaf": "32a",
+        "heading": "紫霜丸　治驚積",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 576,
+        "leaf": "32b",
+        "heading": "利驚丸　治急驚",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 579,
+        "leaf": "32b",
+        "heading": "白餅子　治腹中有癖但飲乳𠻳而吐痰涎",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 590,
+        "leaf": "33a",
+        "heading": "凉驚丸　治驚疳",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 598,
+        "leaf": "33b",
+        "heading": "羌活膏　治脾虚肝熱熱盛生風或吐瀉或誤藥變為",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 609,
+        "leaf": "34a",
+        "heading": "抱龍丸　治傷風温疫身熱昏睡風熱痰實壅𠻳又治",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 618,
+        "leaf": "34b",
+        "heading": "小續命湯治中風不省人事涎鳴失音肢體反張或時厥冷",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 625,
+        "leaf": "35a",
+        "heading": "寳鑑天麻散　治急驚脾胃虚弱或變慢驚者",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 631,
+        "leaf": "35b",
+        "heading": "釣藤鈎飲　治吐利脾胃虧損虚風慢驚",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 639,
+        "leaf": "36a",
+        "heading": "大青膏　治傷風吐瀉身温凉熱",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 648,
+        "leaf": "36b",
+        "heading": "温白丸　治瀉泄瘦弱冷疳洞利及久病而成慢驚",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 654,
+        "leaf": "36b",
+        "heading": "參茋四聖散　治痘瘡已出至六七日不起發不成膿",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 659,
+        "leaf": "37a",
+        "heading": "陳氏木香散",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 670,
+        "leaf": "37b",
+        "heading": "十二味異功散",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 683,
+        "leaf": "38b",
+        "heading": "百祥丸　治痘瘡黑陷及𠻳而吐青綠水",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 696,
+        "leaf": "39a",
+        "heading": "牛李膏　治痘瘡黑陷",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 699,
+        "leaf": "39a",
+        "heading": "雄黄散　治痘後牙齦生疳蝕瘡",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 703,
+        "leaf": "39b",
+        "heading": "化毒丹　治胎毒及痘後頭面生瘡眼目腫痛",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 710,
+        "leaf": "40a",
+        "heading": "括蔞湯　治慢驚",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 719,
+        "leaf": "40b",
+        "heading": "温驚丸　治慢驚風症",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 728,
+        "leaf": "41a",
+        "heading": "人參理中丸　治中氣虚熱",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 731,
+        "leaf": "41a",
+        "heading": "調中丸　治脾胃虚寒",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 738,
+        "leaf": "41b",
+        "heading": "張氏温脾散　治脾胃虧損腹脇虚脹乳食不進困倦",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 746,
+        "leaf": "42a",
+        "heading": "歸脾湯　治乳母脾經氣鬱致兒為患",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 750,
+        "leaf": "42a",
+        "heading": "越鞠丸　治乳母六鬱傳兒為患或胸滿吐酸齒痛瘡",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 757,
+        "leaf": "42b",
+        "heading": "清心丸　治驚熱煩躁",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 761,
+        "leaf": "42b",
+        "heading": "安神丸　治邪熱驚啼心肝壯面黄頰赤",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 774,
+        "leaf": "43b",
+        "heading": "六神散　治面青啼哭口出氣冷或泄㵼不乳",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 778,
+        "leaf": "43b",
+        "heading": "當歸散　治夜啼不乳",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 783,
+        "leaf": "44a",
+        "heading": "蝉蜕鈎藤散　治肚疼驚啼",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 786,
+        "leaf": "44a",
+        "heading": "羚羊角丸　治行遲",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 791,
+        "leaf": "44b",
+        "heading": "葛花解醒湯　治乳母酒後乳兒遺熱為患",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 798,
+        "leaf": "44b",
+        "heading": "花大膏　治夜啼",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 805,
+        "leaf": "45a",
+        "heading": "鈎藤飲　治夜啼",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 809,
+        "leaf": "45b",
+        "heading": "菖蒲丸　治心氣不足不能言語",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 814,
+        "leaf": "45b",
+        "heading": "止汗散　治睡而自汗",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 818,
+        "leaf": "46a",
+        "heading": "香𤓰丸　治遍身汗出",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 828,
+        "leaf": "46b",
+        "heading": "當歸六黄湯　治血氣不足虚火内動盜汗不止",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 832,
+        "leaf": "46b",
+        "heading": "團參湯　治心血虚熱自汗盜汗",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 836,
+        "leaf": "47a",
+        "heading": "茋附湯　治稟賦氣虚陽弱自汗不止肢體倦怠或大",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 840,
+        "leaf": "47a",
+        "heading": "參附湯　治稟賦不足上氣喘急自汗盜汗或病久陽",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 845,
+        "leaf": "47b",
+        "heading": "人參養榮湯　治脾肺俱虚發熱惡寒肢體瘦倦食少",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 851,
+        "leaf": "47b",
+        "heading": "玉露散　治傷熱吐㵼黄色",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 859,
+        "leaf": "48a",
+        "heading": "木𤓰丸　治生下吐",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 865,
+        "leaf": "48b",
+        "heading": "塗顋法",
+        "kind": "procedure"
+      },
+      {
+        "line": 876,
+        "leaf": "49a",
+        "heading": "浴體法　治胎肥胎熱胎怯",
+        "kind": "procedure"
+      },
+      {
+        "line": 883,
+        "leaf": "49b",
+        "heading": "神效當歸膏　治跌撲湯火等瘡不問已潰未潰",
+        "kind": "formula_or_formula_reference"
+      },
+      {
+        "line": 887,
+        "leaf": "49b",
+        "heading": "砭法　治丹毒赤色逰走不定以口吮毒聚在一處用",
+        "kind": "procedure"
+      },
+      {
+        "line": 895,
+        "leaf": "50a",
+        "heading": "製附子法",
+        "kind": "procedure"
+      }
+    ],
+    "excluded_passages": [
+      {
+        "lines": [
+          64,
+          67
+        ],
+        "reason": "生犀散疑傳冩之誤，方論非個案"
+      },
+      {
+        "lines": [
+          258,
+          265
+        ],
+        "reason": "蟾蜍丸一般療效宣稱，非個案"
+      },
+      {
+        "lines": [
+          676,
+          681
+        ],
+        "reason": "十二味異功散泛論，亦有復生者未具體個案"
+      },
+      {
+        "lines": [
+          686,
+          695
+        ],
+        "reason": "百祥丸泛論十救一二，非個案或可用臨床數據"
+      },
+      {
+        "lines": [
+          713,
+          717
+        ],
+        "reason": "徐用誠質疑傳寫，非個案"
+      },
+      {
+        "lines": [
+          869,
+          875
+        ],
+        "reason": "余毎概括經驗及治驗見前，未敘個體，不新增案"
+      }
+    ],
+    "candidates": []
+  },
+  "volume_coverage": [
+    {
+      "path": "batch38/volume50_candidates.json",
+      "blob": "ba336e492a1965fa5e09c9f0ffe8fd9321f7532a",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "raw_lines": 829,
+      "all_occurrences": 64,
+      "xue_related": 50,
+      "quarantined": 14,
+      "groups": 1
+    },
+    {
+      "path": "batch37/volume51_candidates.json",
+      "blob": "e25399ccc7b41661990e27dfd1b610f4016610bb",
+      "source_blob": "0463707a276a625e17f2483237239a771d3d37ae",
+      "raw_lines": 241,
+      "all_occurrences": 26,
+      "xue_related": 19,
+      "quarantined": 7,
+      "groups": 0
+    },
+    {
+      "path": "batch39/volume52_candidates.json",
+      "blob": "1193fc1a0b48c8c3465455b27b3d14d9afd5bbe1",
+      "source_blob": "c45a496c0c2adb74206acf8aa949ceebd70a84ce",
+      "raw_lines": 475,
+      "all_occurrences": 58,
+      "xue_related": 57,
+      "quarantined": 1,
+      "groups": 2
+    }
+  ],
+  "totals": {
+    "electronic_volumes": 4,
+    "raw_lines": 2452,
+    "individual_occurrences": 148,
+    "xue_related": 126,
+    "quarantined": 22,
+    "group_records": 3,
+    "independent_patients": null
+  },
+  "parallel_screen": {
+    "method": "Han Unicode bigram set Dice; 㵼→瀉 虚→虛 𤼵→發; all unordered pairs including quarantined; no merge",
+    "comparisons": 10878,
+    "threshold": 0.45,
+    "pairs": [
+      {
+        "a": "XJ08-WYG050-L0491",
+        "b": "XJ08-WYG051-L0206",
+        "score": 0.897436,
+        "status": "screening_only_pending_adjudication"
+      },
+      {
+        "a": "XJ08-WYG050-L0330",
+        "b": "XJ08-WYG050-L0509",
+        "score": 0.773333,
+        "status": "screening_only_pending_adjudication"
+      },
+      {
+        "a": "XJ08-WYG051-L0102",
+        "b": "XJ08-WYG052-L0143",
+        "score": 0.752688,
+        "status": "screening_only_pending_adjudication"
+      },
+      {
+        "a": "XJ08-WYG050-L0764",
+        "b": "XJ08-WYG051-L0221",
+        "score": 0.685714,
+        "status": "screening_only_pending_adjudication"
+      },
+      {
+        "a": "XJ08-WYG050-L0280",
+        "b": "XJ08-WYG050-L0546",
+        "score": 0.671429,
+        "status": "screening_only_pending_adjudication"
+      },
+      {
+        "a": "XJ08-WYG050-L0320",
+        "b": "XJ08-WYG050-L0494",
+        "score": 0.615385,
+        "status": "screening_only_pending_adjudication"
+      },
+      {
+        "a": "XJ08-WYG050-L0767",
+        "b": "XJ08-WYG051-L0193",
+        "score": 0.605634,
+        "status": "screening_only_pending_adjudication"
+      },
+      {
+        "a": "XJ08-WYG050-L0760",
+        "b": "XJ08-WYG051-L0212",
+        "score": 0.595745,
+        "status": "screening_only_pending_adjudication"
+      }
+    ]
+  },
+  "scan_status": "pending",
+  "expert_status": "pending"
+}
