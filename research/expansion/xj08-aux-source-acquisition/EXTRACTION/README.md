@@ -4,3 +4,5 @@
 
 - P0 [视觉初录](WKXF4_APPENDIX.jsonl)；[结论与定位](WKXF4_APPENDIX.md)；[候选案 JSONL](WKXF4_CASES.jsonl)（零案，按约定为空）。
 - P1 [《附論嶺南諸病》首录与归属](HCH_LINGNAN.md) · [逐半叶 JSONL](HCH_LINGNAN_VISUAL.jsonl) · [视觉候选 JSONL](HCH_CASES_VISUAL.jsonl)。其余正文分批推进；以 [PROGRESS.md](PROGRESS.md) 为准。
+
+- [分批正文机器稿与逐页映射](hch-ocr/HCH_PAGE_MAP.jsonl)。每批25个 PDF 页；正文候选和发声线索必须回图，机器稿不宜进入专家对照或正式语料。

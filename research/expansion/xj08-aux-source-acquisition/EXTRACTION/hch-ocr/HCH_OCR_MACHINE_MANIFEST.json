@@ -1,0 +1,22 @@
+{
+  "page_count": 150,
+  "half_count": 300,
+  "zero_recognized_cjk_half_count": 36,
+  "total_recognized_CJK_glyphs_not_source_count": 26142,
+  "median_ocr_model_conf_of_longer_fragments_not_exactness": 0.8721,
+  "case_review_queue_items_not_patient_counts": 20,
+  "speaker_theory_cue_items_not_attributions": 61,
+  "engine": "rapidocr_onnxruntime 1.4.4 / bundled ch PP-OCRv4 det+rec; first pass, non-diplomatic",
+  "downloaded_book_in_this_run": false,
+  "sha256": {
+    "HCH_OCR_001-025.jsonl": "8a6332341d1fd5d3b5cc3f78cc3f19d36015a4cced42068d1888d436bb02ee8b",
+    "HCH_OCR_026-050.jsonl": "347b1f2e112848cd7a153b818c4f389b79e9b1771a0d47c55f326a22b1839be8",
+    "HCH_OCR_051-075.jsonl": "90f57edd9c2cae9035b9329bac57b2000e7acd3641a3950150606dcb90a063ee",
+    "HCH_OCR_076-100.jsonl": "d8c5e1ca48e20740cd615be5c75212b2620669e2fe3de99a96fe5b117647b45a",
+    "HCH_OCR_101-125.jsonl": "a8031d803dfc482f368d2508866e393979dbddd6e54d242ca345512c9886c6f2",
+    "HCH_OCR_126-150.jsonl": "0880fb37b8449d031eec86ff550d3f2bb14977f87eb19071483c2f63a7da5101",
+    "HCH_OCR_CASE_REVIEW_QUEUE.jsonl": "148393f0fde93c0939432bdbb5ac753bdfee437bfeaf7d7bc803d5090b07c550",
+    "HCH_OCR_LAYER_CUES.jsonl": "939e4dd849648336cac8dc458327cd1efefafad201463ffc85e24067c118973f",
+    "HCH_PAGE_MAP.jsonl": "069c4ea6e4e39aa038d14a369a579a58eff65e04012ee95e848d18d2341f30fa"
+  }
+}
