@@ -1,0 +1,162 @@
+{
+  "book": "WKSY",
+  "title": "外科枢要",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "coverage_commit": "f89de1ddad25fa04c01eff07d35692c820f1ae84",
+  "coverage_blob": "2434d5d06a5e847a9024d50f585daab2965a7dc2",
+  "expected_ids": 277,
+  "unique_ids": 277,
+  "covered": 277,
+  "new_draft_checked": 257,
+  "legacy_reference_checked": 20,
+  "missing": 0,
+  "isolated": 0,
+  "volumes": [
+    {
+      "volume": 1,
+      "total": 39,
+      "covered": 39
+    },
+    {
+      "volume": 2,
+      "total": 118,
+      "covered": 118
+    },
+    {
+      "volume": 3,
+      "total": 120,
+      "covered": 120
+    }
+  ],
+  "reference_files": [
+    {
+      "commit": "363aa28ab3f2fda58e82dc4f6fe8d29cda9b9170",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B001.jsonl",
+      "blob": "72268a51f51862b2f2b8b4ffba45cb7529eab3ae",
+      "cases": 2
+    },
+    {
+      "commit": "1e7aa4fbc7fb88dae401f2c98a3b0d7297393d78",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B020.jsonl",
+      "blob": "323625dcdec28771256126c7f97eae66547006e8",
+      "cases": 20
+    },
+    {
+      "commit": "fbc559edb7e7879c520d9f160af63823fe0655d9",
+      "path": "research/vernacular_reading/batch_13_lzwkfh_wksy_additional_11_v1.jsonl",
+      "blob": "9480b2e4e3cd69d626ad06c048e046f4bb67477a",
+      "cases": 6
+    },
+    {
+      "commit": "9a11e8e7814485e2388d8123c5ac52797b8959c2",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B021.jsonl",
+      "blob": "706f1cc64cf74aa01ddab6f87e1097e9ea15b9fa",
+      "cases": 20
+    },
+    {
+      "commit": "fbc559edb7e7879c520d9f160af63823fe0655d9",
+      "path": "research/vernacular_reading/batch_06_nkzy_wksy_10_v1.jsonl",
+      "blob": "c721c0ba88ad9ae24c59fb151b78ee6602fa012c",
+      "cases": 6
+    },
+    {
+      "commit": "eb18c82974dde15d9f9763876c1b940054bf3b43",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B022.jsonl",
+      "blob": "e3e3d5fc605255a0cf7144b5dd78f7a0ee32931a",
+      "cases": 20
+    },
+    {
+      "commit": "096c88bde4ac7c3e828e90b77bc8221e734064f4",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B023.jsonl",
+      "blob": "2d547ff95ac221aa8cbfe9026cb44cb19b6a4aa5",
+      "cases": 20
+    },
+    {
+      "commit": "029a2b8d25012457fa8239276c293a5ad71165c1",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B024.jsonl",
+      "blob": "4c76cc8c8a45259f79a0bc64d7c49a594f5376d2",
+      "cases": 20
+    },
+    {
+      "commit": "fbc559edb7e7879c520d9f160af63823fe0655d9",
+      "path": "research/vernacular_reading/pilot_24_v1.jsonl",
+      "blob": "70165829b752f9a17ec74556e6ee69c6f656062d",
+      "cases": 3
+    },
+    {
+      "commit": "6f97cbe037633da976a64214eab19bf581b6f93f",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B025.jsonl",
+      "blob": "f06cfbfccb10f4ccd15064033a1fb50abc63110e",
+      "cases": 20
+    },
+    {
+      "commit": "9c4e1834681e1d0870d2bbd15f869d8bbcf447b7",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B026.jsonl",
+      "blob": "ba29171bc30367bf014efab2d9de5fbc728c208a",
+      "cases": 23
+    },
+    {
+      "commit": "330201db34cd3762d22e41dd77c5790bf096c401",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B027.jsonl",
+      "blob": "a8bc60500d250e743b0b3cbc0629611f5a386805",
+      "cases": 20
+    },
+    {
+      "commit": "fbc559edb7e7879c520d9f160af63823fe0655d9",
+      "path": "research/vernacular_reading/batch_11_wksy_fork_5_v1.jsonl",
+      "blob": "a645784817c25dd8e051673a87566f704fd133ad",
+      "cases": 5
+    },
+    {
+      "commit": "836180d088566bdb255e48643936fe9be2206192",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B028.jsonl",
+      "blob": "e9926e7820e0dfbafd9356b7b8788aeeefdac372",
+      "cases": 20
+    },
+    {
+      "commit": "368ca3244fcb6101878e0239cdeefde89d101c5f",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B029.jsonl",
+      "blob": "1ba86b893213477b1c558a8bccab3fc154171157",
+      "cases": 20
+    },
+    {
+      "commit": "589e33cfa74abab30d0a9e32a150f4271eb007f9",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B030.jsonl",
+      "blob": "832aecf7e747d57ea3cb8dc15e246583f2172a82",
+      "cases": 20
+    },
+    {
+      "commit": "93cf8fc2e3cf5cff16a939afc18d975f8ca6b661",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B031.jsonl",
+      "blob": "14f033cfbb5c83e288bab1d4811d4ddbcea8e45c",
+      "cases": 20
+    },
+    {
+      "commit": "a595372fd66fd20d3572d6a54546a2ae269bcaef",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B032.jsonl",
+      "blob": "13f6dd2d6689aa868feabe8d7e16f2081d526df7",
+      "cases": 12
+    }
+  ],
+  "audit_groups": [
+    {
+      "files": "1-9",
+      "new_draft_checked": 102,
+      "legacy_reference_checked": 15,
+      "violations": []
+    },
+    {
+      "files": "10-18",
+      "new_draft_checked": 155,
+      "legacy_reference_checked": 5,
+      "violations": []
+    }
+  ],
+  "violations": [],
+  "limitations": [
+    "New drafts checked against fixed text and source span fields; historical drafts checked for accessible unique case reference, nonempty text, blob, simplified-source alignment and flags, not retranslated.",
+    "No independent expert review or new scan verification; not clinical-use eligible."
+  ]
+}
