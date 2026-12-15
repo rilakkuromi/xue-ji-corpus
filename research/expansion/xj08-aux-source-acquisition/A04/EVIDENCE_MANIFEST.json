@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-15",
+  "aux_baseline": "cbe5054960f05649ecf9a48392a895c0962308e7",
+  "mainline_received_A03": "07957f32b7af578f80c2601809ea289ad2faf737",
+  "archived_transcription": {
+    "path": "XJ-08-AUX/A04/WKXF/jicheng-WKXF-seven-volumes.original.html",
+    "commit": "baa8df76c4626d864a72b176ba8f3b55c641ffa9",
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/baa8df76c4626d864a72b176ba8f3b55c641ffa9/XJ-08-AUX/A04/WKXF/jicheng-WKXF-seven-volumes.original.html",
+    "bytes": 235460,
+    "source_bytes_sha256": "369a6a774584602c680e083813a57b9ca275d6b4a354a9a31e316ccb3d213f6b",
+    "source_blob_sha": "1dc16cffc2d12230f1047c27c77959af817572f6",
+    "upstream_commit": "4e95fff6c57bad2401bff023b64c1d59caa41503",
+    "source_url": "https://gitlab.com/api/v4/projects/jicheng%2Fjc.data/repository/files/pages%2Fbook%2F%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95%2Findex.html/raw?ref=4e95fff6c57bad2401bff023b64c1d59caa41503",
+    "license": "https://jicheng.tw/tcm/copyright.html",
+    "start_lines": [
+      11,
+      157,
+      260,
+      369,
+      466,
+      563,
+      638
+    ],
+    "source_lines": 1010,
+    "scope": "all seven headings in the received HTML; no authenticated independent twenty-formula supplement; scans not obtained",
+    "independent_verify_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49506274898"
+  },
+  "secondary_packet": {
+    "date": "2026-12-15",
+    "kyushu": {
+      "id": "100335648",
+      "shelf": "和漢古医書 キ-175",
+      "digital": "KYUS-00443",
+      "attribution": "九州大学医学図書館 国文学研究資料館",
+      "doi": "https://doi.org/10.20730/100335648",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/deed.ja",
+      "manifest": "https://kokusho.nijl.ac.jp/biblio/100335648/manifest",
+      "manifest_bytes": 480736,
+      "reported_canvas_count": 248,
+      "scope": "four exact original JPEG responses; boundaries of volume five and formula volumes not established",
+      "anchors": {
+        "1": "digitization label",
+        "7": "跋首",
+        "13": "小引首",
+        "49": "卷之上終"
+      }
+    },
+    "jicheng": {
+      "source_ref": "4e95fff6c57bad2401bff023b64c1d59caa41503",
+      "terms": "https://jicheng.tw/tcm/copyright.html",
+      "holder_catalog": "https://catalog.digitalarchives.tw/item/00/08/67/a6.html",
+      "scope": "two online editorial presentations of one stated 1550 witness; not NCL original scans"
+    },
+    "files": [
+      {
+        "n": 1,
+        "bytes": 308498,
+        "sha256": "d4e2542e4a3f5fd5759966053763fe34f3f413838f3ec67793acfdc5c16ef2f7",
+        "path": "XJ-08-AUX/A04/KYUS-00443/k001.jpg",
+        "type": "blob",
+        "mode": "100644",
+        "sha": "74705fe57d91dbfd378cb3b338d368b1b50ae3b1"
+      },
+      {
+        "n": 7,
+        "bytes": 877968,
+        "sha256": "12821b83dc07903f8410a8a85c4f2ae2f2d1d954ed4c3762941b2c1436b5bc58",
+        "path": "XJ-08-AUX/A04/KYUS-00443/k007.jpg",
+        "type": "blob",
+        "mode": "100644",
+        "sha": "333b8fb519f70e78e4dd2f6df5b511360832985f"
+      },
+      {
+        "n": 13,
+        "bytes": 923150,
+        "sha256": "13661ea2cf24585c9dc52d92072e69edeb8ea9c0baa9e383e9566a571d6da59a",
+        "path": "XJ-08-AUX/A04/KYUS-00443/k013.jpg",
+        "type": "blob",
+        "mode": "100644",
+        "sha": "9f8b70e44358741139fdfe009775514abdebb756"
+      },
+      {
+        "n": 49,
+        "bytes": 1038710,
+        "sha256": "559a6d04416ac6b75001573ff6f3fcf3c34d4cd9471655afe5bb478f19387c06",
+        "path": "XJ-08-AUX/A04/KYUS-00443/k049.jpg",
+        "type": "blob",
+        "mode": "100644",
+        "sha": "e0046f924f117d4ffdefde2a58bc251086a81fdb"
+      },
+      {
+        "n": 0,
+        "bytes": 64950,
+        "sha256": "acfbad03d8d8bdf9018bab80484c42cf93b2bc2e0c8977a5a3c6a851c811c509",
+        "path": "XJ-08-AUX/A04/NCL06167/jicheng-commented.original.html",
+        "type": "blob",
+        "mode": "100644",
+        "sha": "92162135334344137c2b145fe121188e89037557"
+      },
+      {
+        "n": 0,
+        "bytes": 64733,
+        "sha256": "65a79a295dc80f4b01652c81680cc3fe522921c6788321cf10d42b3e637ce4e4",
+        "path": "XJ-08-AUX/A04/NCL06167/jicheng-unlabelled.original.html",
+        "type": "blob",
+        "mode": "100644",
+        "sha": "f56f5172666e35b7da5beb9926edd1bef59de437"
+      }
+    ],
+    "commit": "643c0fe04538f0cea37c925a10b091592057f512",
+    "manifest_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/643c0fe04538f0cea37c925a10b091592057f512/XJ-08-AUX/A04/SECOND_ARCHIVE_MANIFEST.json",
+    "independent_verify_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49506636405",
+    "kyushu_iiif_manifest_sha256": "316da2cd285142e4020b3e03d20890f303227d50e853ce30544da164c048be79",
+    "kyushu_attempt": {
+      "distinct_sample_urls": 46,
+      "verified_full_jpeg": 16,
+      "timeouts": 8,
+      "http503": 22,
+      "archived_key_jpegs": 4
+    },
+    "jicheng_fixed_urls": [
+      "https://gitlab.com/api/v4/projects/jicheng%2Fjc.data/repository/files/pages%2Fbook%2F%E9%99%B3%E6%B0%8F%E5%B0%8F%E5%85%92%E7%97%98%E7%96%B9%E6%96%B9%E8%AB%96%2Findex.html/raw?ref=4e95fff6c57bad2401bff023b64c1d59caa41503",
+      "https://gitlab.com/api/v4/projects/jicheng%2Fjc.data/repository/files/pages%2Fbook%2F%E5%B0%8F%E5%85%92%E7%97%98%E7%96%B9%E6%96%B9%E8%AB%96%2Findex.html/raw?ref=4e95fff6c57bad2401bff023b64c1d59caa41503"
+    ]
+  },
+  "rights_unconfirmed_link_only": [
+    "Shidian NGJ89241199901119187985",
+    "Shidian NA06104",
+    "NCL 06167 original images"
+  ],
+  "new_confirmed_case_ids": 0,
+  "new_original_scan_images_count": 4,
+  "new_CC0_source_HTML_count": 3
+}
