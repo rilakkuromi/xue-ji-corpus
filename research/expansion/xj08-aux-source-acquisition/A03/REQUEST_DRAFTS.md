@@ -25,3 +25,6 @@
 ## 首尔奎章阁与龙谷大学
 [奎章阁复制公告](https://kyudb.snu.ac.kr/brd/viewBrd.do?menuId=280&postSeq=21422&siteCd=KYU)：开放图可按规定署名利用；若要原图整套交付，站内检索后用「복제 신청」核高清数字图或微缩片PDF的申请办法，影像窗口 +82-2-880-5316、微缩片 +82-2-880-5317。先问清可交付规格、总页/文件数以及费用，再由用户决定。不要把打印页当原图。
 [龙谷馆页](https://da.library.ryukoku.ac.jp/page/980009)候选明刻本 690.9-352-W-1 可在线浏览，馆方[使用规则](https://da.library.ryukoku.ac.jp/support2.html)要求按规则事先申请方可转载馆藏图像，未取得许可不镜像。非继续在线辨版的前置条件。
+
+## 臺北國家圖書館：05933《外科精要》
+[館方 05933 詳目](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=4d9ca18bf864483ea525ab3bff17b658fDQ4MDUxNg2.XQ9rAfritz1GXnirbOb67lHgpP3HAVxPzetSiEQRnTo_)（304.1 05933／rarecatx0226881）；[古籍服务信箱](https://rbook.ncl.edu.tw/NCLSearch/SiteMap) rbook@ncl.edu.tw，[数位资源授权条款](https://rbook.ncl.edu.tw/NCLSearch/Search/Index/9)。拟询：这件明嘉靖本的卷中、卷下与附录是否分别有可在线浏览图档？如无，是否能先复制各卷首尾及附录标题与尾叶？请先说明报价、非商业研究及在受限项目库供团队阅读的条件；暂不下单。网站公开影像条款不推定适用尚未公开的原图。

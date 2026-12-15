@@ -16,8 +16,10 @@
 2. **1667 胡正心二卷**。早稻田 E1445 按既定安排 12 月 17 日复查，未额外重跑故障入口；神户 Sh-168／169 仍只有目录。另查到[研医会馆方目录](https://ken-i-kai.org/homepage/mokuroku201901.pdf#page=128) 4447–4450 四卷《薛氏痘疹撮要》：寛文七年、胡正心订。四卷记录使其值得和二卷本卷端、刊记对照；不能据同年同校订者说是二卷本或 1632 原本。
 3. **东洋文库魏一元校一卷**。实际打开[识典 NA06104 原图](https://www.shidianguji.com/zh/book/NA06104/chapter/1m7npwi6xysxy)，卷端实见《陳氏小兒痘疹方論》和「江郡魏一元校」，平台元数据标日本内阁文库万历刻本，是魏校比较实证。日本公文书馆[302-0001](https://www.digital.archives.go.jp/file/en/1076589) 册0016、子目0018 为对应候选，尚未完成同物叶图复核；不能当东洋文库原件。平台影像再利用权未查明，未归档图。NA06104 另有题作[保婴撮要卷十七](https://www.shidianguji.com/book/NA06104/chapter/1m7npvwaonvor)的单元，先并列，不以题署定同异。
 
+京都第119幅附录标题与 [CText 对应电子段](https://ctext.org/wiki.pl?chapter=1069914&if=en)一致，可优先进行逐段影文对齐；不能把这项一致当作与臺北或东洋本同版。
+
 ## 下阶段的可执行入口
-- **明刻《外科精要》**：龙谷同版候选 [690.9-352-W-1](https://da.library.ryukoku.ac.jp/page/980009) 及 [IIIF](https://da.library.ryukoku.ac.jp/iiif/980009/1/manifest.json) 已打开；古籍解题指出三卷尚存、序目录及《补录》不足；馆方需要事先申请转载，未上传。臺北05933原物中、下卷和附录仍待，明刻另有中国中医科学院国家珍贵古籍[名录编号01816](https://www.nlc.cn/migrated/pcab.nlc.cn/gjml/gjzggj/201412/P020141217510201045887.pdf#page=172) 可问。
+- **明刻《外科精要》**：龙谷同版候选 [690.9-352-W-1](https://da.library.ryukoku.ac.jp/page/980009) 及 [IIIF](https://da.library.ryukoku.ac.jp/iiif/980009/1/manifest.json) 已打开；古籍解题指出三卷尚存、序目录及《补录》不足；馆方需要事先申请转载，未上传。臺北05933原物中、下卷和附录仍待（[館方 05933 詳目](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=4d9ca18bf864483ea525ab3bff17b658fDQ4MDUxNg2.XQ9rAfritz1GXnirbOb67lHgpP3HAVxPzetSiEQRnTo_)：304.1 05933、登记 rarecatx0226881、三卷附录一卷），明刻另有中国中医科学院国家珍贵古籍[名录编号01816](https://www.nlc.cn/migrated/pcab.nlc.cn/gjml/gjzggj/201412/P020141217510201045887.pdf#page=172) 可问。
 - **汇辑本增量**：[日本国立公文书馆 302-0007](https://www.digital.archives.go.jp/file/en/1084092) 的官方目录明确五册七卷附方二卷；文本端取件尝试 HTTP 403；不把馆目开放状态当作可下载授权。接下来核卷五与附方两卷的具体图件，避开京都和台北已获部分的重复取件。
 - **后出外科汇录**：[东大 V11:1090](https://doi.org/10.20730/100347081) 1714 抄本，153 幅清单可访问；实见第5幅《外科心法奇方序》、第10幅人体图、第151–152幅抄写记（同一记的不同装裱位置）。独立后出材料，优先确认引文和案例性质；不与印本《外科心法》混计。
 - **奎章阁**：馆方开放图可署名利用。八册末端查看标签 057b / 041b / 046b / 064b / 069b / 055b / 067b / 062b，不是实得幅数。继续找完整合法下载与册级清单；若无批量入口，整套复制办法已列申请备忘。
