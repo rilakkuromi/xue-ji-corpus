@@ -1,0 +1,108 @@
+{
+  "batch_id": "VFC-B001",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "legacy_commit": "fbc559edb7e7879c520d9f160af63823fe0655d9",
+  "legacy_core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "legacy_batches_verified_in_prior_read": 15,
+  "legacy_records": 160,
+  "legacy_source_file_individual_refetch": "not repeated; inherited source blob index; fixed corpus identical",
+  "fixed_cases": 1532,
+  "unique_cases": 1532,
+  "new_records": 16,
+  "new_batch_commit": "363aa28ab3f2fda58e82dc4f6fe8d29cda9b9170",
+  "new_batch_blob": "72268a51f51862b2f2b8b4ffba45cb7529eab3ae",
+  "missing": 1356,
+  "isolated_total": 7,
+  "isolated_missing": 4,
+  "scan_manifest_rows": 193,
+  "scan_unique_ids": 160,
+  "scan_missing_before": 0,
+  "simplified_index_count": 160,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 194,
+      "isolated": 7,
+      "isolated_missing": 4
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 163,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 255,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 423,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "violations": [],
+  "checks": [
+    "core file blob identical across fixed commits (prior read)",
+    "old JSONL file blobs match registered assets (prior read)",
+    "legacy case IDs unique and in fixed corpus (prior read)",
+    "legacy source index IDs and exclusion flags match core and simplified roster",
+    "new IDs unique/disjoint",
+    "new text equals frozen structured text",
+    "new offsets/location equal frozen case metadata",
+    "no simplified or scan index entry for new records",
+    "clinical eligibility false for new batch",
+    "missing list is exact set difference"
+  ],
+  "limitations": [
+    "No fresh binary image downloads or collation",
+    "No repeat per-file simplified source fetch of all 160; historical verification inherited",
+    "Model review only; no expert adjudication",
+    "GitHub Actions not yet checked"
+  ]
+}
