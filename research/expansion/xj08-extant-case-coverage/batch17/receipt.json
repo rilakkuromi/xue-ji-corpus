@@ -1,0 +1,62 @@
+{
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "f399c430cad30e42ce843a4aa1a7260d45bf40ce",
+  "lines_scanned": [
+    283,
+    834
+  ],
+  "leaf_range": [
+    "16a",
+    "46b"
+  ],
+  "work_volume": 8,
+  "sections": {
+    "小便不通": 4,
+    "諸淋": 4,
+    "遺尿": 3,
+    "白濁": 7,
+    "疳症": 21,
+    "二便色白": 4
+  },
+  "records": 43,
+  "new_records": 43,
+  "first_person_candidates": 11,
+  "context_candidates": 31,
+  "other_practitioner_candidates": 1,
+  "nonindividual_leads_not_counted": 3,
+  "verified_source_span_records": 43,
+  "verified_lead_spans": 3,
+  "volume_registered_candidates": 82,
+  "whole_work_registered_candidates": 479,
+  "core_plus_myz_plus_bycy20_documentary_records": 2265,
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "pairs": {
+    "CORE": 65876,
+    "MYZ05": 2064,
+    "WYG055": 1634,
+    "WYG056": 1978,
+    "WYG057": 3268,
+    "WYG058": 2666,
+    "WYG059": 3096,
+    "WYG060": 3698,
+    "WYG061_prior": 1677,
+    "WYG061_current": 903
+  },
+  "total_pairs": 86860,
+  "threshold_hits": 41,
+  "reviews": {
+    "weak_overlap_not_merged": 9,
+    "strong_parallel_candidate": 23,
+    "possible_parallel_more_evidence_needed": 6,
+    "attribution_or_identity_conflict_not_merged": 3
+  },
+  "method": "Han-script Unicode codepoint trigram set containment (intersection/min unique trigram count), >=0.30; full multiline CORE prose; no merge",
+  "limitations": [
+    "電子首篩未新圖讀，候選非獨立病例；先兄判斷一案、兩人共治群組另列。",
+    "四庫54、63及其他專項未比；低於閾值重出及異名召回待補；卷八電子首輪完成。",
+    "L0308六味/加減八味、L0591大/九味蘆薈、L0623十全丹/四味肥兒等實質異文，L0604多來源人名衝突待原件。",
+    "附方屬歷史資料，不作現代兒科用藥建議。"
+  ],
+  "next": "四庫62卷首"
+}
