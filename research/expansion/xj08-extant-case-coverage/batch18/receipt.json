@@ -1,0 +1,40 @@
+{
+  "strategy": "V2 extraction first; cross-work comparisons deferred to phase 2",
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "015fed61ceb79e7cf6320f3e07fb4ae093c08081",
+  "lines_scanned": [
+    1,
+    834
+  ],
+  "leaf_range": [
+    "1a",
+    "46b"
+  ],
+  "work_volume": 9,
+  "sections": {
+    "吐血": 10,
+    "虗羸": 15,
+    "胃氣虗寒": 5,
+    "食積寒熱": 8,
+    "腫脹": 4,
+    "蚘蟲": 3,
+    "疝氣": 11,
+    "渇症": 5,
+    "煩躁": 6,
+    "注夏": 6
+  },
+  "records": 73,
+  "attribution": {
+    "context_candidate": 46,
+    "first_person_candidate": 27
+  },
+  "nonindividual_leads_not_counted": 7,
+  "verified_source_span_records": 73,
+  "verified_lead_spans": 7,
+  "whole_work_registered_candidates": 552,
+  "cross_work_screen_status": "pending_phase_2",
+  "limitations": [
+    "電子首篩，未圖讀，未查重、未終審；四人共治群組不計個別數。"
+  ],
+  "next": "四庫63已有三條舊案，先定位舊ID再補全卷"
+}
