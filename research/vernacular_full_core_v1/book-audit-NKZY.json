@@ -1,0 +1,140 @@
+{
+  "audit_id": "NKZY-book-coverage-v1",
+  "as_of": "2026-12-15",
+  "checkpoint": "8c99ea5036885e8034bbfcd887a9a91018d585cd",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "coverage_blob": "e589853173418d9e01b7e2eb5afb5c6015de2aeb",
+  "work_id": "NKZY",
+  "fixed_case_ids": 216,
+  "volume_counts": {
+    "V1": 127,
+    "V2": 89
+  },
+  "references_readback": 216,
+  "legacy": 20,
+  "new_drafts": 196,
+  "isolated": 7,
+  "isolated_missing": 0,
+  "pending": 0,
+  "distinct_files": 15,
+  "checks": [
+    "Frozen core case ID set/order exactly matches coverage for NKZY; 216 unique IDs",
+    "All 15 referenced JSONL files fetched from each pinned commit; each referenced case present exactly once with nonempty translation, matching blob, flags, and line where present",
+    "All 196 new draft frozen texts exactly match fixed CORE case blocks and source_commit/blob/location",
+    "20 legacy translations checked for resolvability and flags, not retranslated or independently semantically reviewed",
+    "P014-1 revised pointer included; original preserved; all seven isolated cases still excluded"
+  ],
+  "errors": [],
+  "files": [
+    {
+      "commit": "363aa28ab3f2fda58e82dc4f6fe8d29cda9b9170",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B001.jsonl",
+      "blob": "72268a51f51862b2f2b8b4ffba45cb7529eab3ae",
+      "verified": 2,
+      "expected": 2
+    },
+    {
+      "commit": "fbc559edb7e7879c520d9f160af63823fe0655d9",
+      "path": "research/vernacular_reading/batch_12_nkzy_additional_13_v1.jsonl",
+      "blob": "e0e668792c9d95fcb1c3e136fcab0138dbf4e03d",
+      "verified": 13,
+      "expected": 13
+    },
+    {
+      "commit": "a4b612250c8fb27f1ba44feeb7321a00e3941233",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B002.jsonl",
+      "blob": "7cf851597f41d5f83f69d3563a818d8004dc17db",
+      "verified": 10,
+      "expected": 10
+    },
+    {
+      "commit": "2d0cda6ebdffa8ef4e6794823f25acdbf921e10c",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B003.jsonl",
+      "blob": "17f892ec396bf1e2bb3c28a118c79560f83164f9",
+      "verified": 20,
+      "expected": 20
+    },
+    {
+      "commit": "fbc559edb7e7879c520d9f160af63823fe0655d9",
+      "path": "research/vernacular_reading/pilot_24_v1.jsonl",
+      "blob": "70165829b752f9a17ec74556e6ee69c6f656062d",
+      "verified": 3,
+      "expected": 3
+    },
+    {
+      "commit": "28f940c41f2b8014f892910048dffa06036a0bda",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B004.jsonl",
+      "blob": "09d6596b31965a01289aa8ed05320c1f36b924d4",
+      "verified": 20,
+      "expected": 20
+    },
+    {
+      "commit": "fbc559edb7e7879c520d9f160af63823fe0655d9",
+      "path": "research/vernacular_reading/batch_06_nkzy_wksy_10_v1.jsonl",
+      "blob": "c721c0ba88ad9ae24c59fb151b78ee6602fa012c",
+      "verified": 4,
+      "expected": 4
+    },
+    {
+      "commit": "0e53848b0701cbf5f1b8ced4a02bed2e26384a13",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B005.jsonl",
+      "blob": "6adfcc7dee5e3d43c46813d3d8469aab9491b23f",
+      "verified": 20,
+      "expected": 20
+    },
+    {
+      "commit": "97a437fc69dffbdfd10b4825d9985e7b97c995cc",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B006.jsonl",
+      "blob": "e914235a85dd1acb49c643dc136b78484bf00d7e",
+      "verified": 20,
+      "expected": 20
+    },
+    {
+      "commit": "a27252da40cd796de3ed827e81c273450b9d592d",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B007.jsonl",
+      "blob": "0748de95bd66a36ce0dd7ae329ec8f781711b36b",
+      "verified": 20,
+      "expected": 20
+    },
+    {
+      "commit": "17e2b7f8ca00f9c1529e0dcf564621d6d5880e27",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B008.jsonl",
+      "blob": "1302d40aab2c06c8172723829952ac9f3b0121d1",
+      "verified": 19,
+      "expected": 19
+    },
+    {
+      "commit": "02b4dc5190c1e2d19d51e78043986a106d8507bc",
+      "path": "research/vernacular_full_core_v1/revisions/VFC-B010-R01.jsonl",
+      "blob": "a290eb8836e7268b0a89b1bbca5491726159f4eb",
+      "verified": 1,
+      "expected": 1
+    },
+    {
+      "commit": "7584f47efe4b47775f95d5d219ba25e4363b4498",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B009.jsonl",
+      "blob": "a8699c27269aa41b071d229d7951abf4847cc170",
+      "verified": 20,
+      "expected": 20
+    },
+    {
+      "commit": "02b4dc5190c1e2d19d51e78043986a106d8507bc",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B010.jsonl",
+      "blob": "6a5ad9064ed331ad4af934b3e646233126f38c6e",
+      "verified": 20,
+      "expected": 20
+    },
+    {
+      "commit": "dbcb579c6b1b101f9638f01e1b3c0356410c6109",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B011.jsonl",
+      "blob": "8b0d714d344d0e626ff117c99b83c7c1713463c2",
+      "verified": 24,
+      "expected": 24
+    }
+  ],
+  "limitations": [
+    "Record coverage and reference integrity, not expert semantic approval or scan verification",
+    "No new full local CI execution; remote CI status tracked independently"
+  ]
+}
