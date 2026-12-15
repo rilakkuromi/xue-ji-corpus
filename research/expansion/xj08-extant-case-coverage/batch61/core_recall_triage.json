@@ -1,0 +1,2015 @@
+{
+  "source_commit": "1828ba8aad31dedb559accfe6b42fe9652a5934e",
+  "core_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_count": 1532,
+  "method": "Han character bigram set Dice on entire recalled window and complete case body; selected glyph aliases; thresholds only triage, not identity. No comparison to expansion cases yet.",
+  "counts": {
+    "moderate_similarity_not_adjudicated": 22,
+    "high_similarity_not_adjudicated": 55,
+    "search_expansion_priority": 14
+  },
+  "rankings": [
+    {
+      "id": "XJ08-MYLA-WYG001-L0212",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P025-1",
+          "dice": 0.4217,
+          "intersection": 70
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P020-1",
+          "dice": 0.269,
+          "intersection": 46
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P027-1",
+          "dice": 0.1005,
+          "intersection": 20
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG001-L0429",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P115-1",
+          "dice": 0.8681,
+          "intersection": 102
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P078-1",
+          "dice": 0.2034,
+          "intersection": 18
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P101-1",
+          "dice": 0.1743,
+          "intersection": 21
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG001-L1685",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V2-P035-1",
+          "dice": 0.7045,
+          "intersection": 31
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P042-1",
+          "dice": 0.1839,
+          "intersection": 8
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P041-1",
+          "dice": 0.1835,
+          "intersection": 10
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG002-L0329",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P007-1",
+          "dice": 0.7485,
+          "intersection": 61
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P120-1",
+          "dice": 0.2121,
+          "intersection": 14
+        },
+        {
+          "id": "XJ-LYJY-C-V2-P023",
+          "dice": 0.1633,
+          "intersection": 12
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG002-L0722",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P056-1",
+          "dice": 0.6901,
+          "intersection": 59
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P018-1",
+          "dice": 0.1826,
+          "intersection": 20
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P052-1",
+          "dice": 0.1767,
+          "intersection": 19
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG002-L1226",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P063-1",
+          "dice": 0.9091,
+          "intersection": 75
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P087-1",
+          "dice": 0.1268,
+          "intersection": 9
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P087",
+          "dice": 0.1241,
+          "intersection": 9
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG003-L0242",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V1-P059-1",
+          "dice": 0.7561,
+          "intersection": 62
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P051-1",
+          "dice": 0.2205,
+          "intersection": 14
+        },
+        {
+          "id": "XJ-KCLY-C-H1-P004-1",
+          "dice": 0.1884,
+          "intersection": 13
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG003-L0706",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P114-1",
+          "dice": 0.8391,
+          "intersection": 73
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P087-1",
+          "dice": 0.1361,
+          "intersection": 10
+        },
+        {
+          "id": "XJ-LZWKFH-C-V1-P079-1",
+          "dice": 0.1343,
+          "intersection": 9
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG003-L1116",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V1-P049-1",
+          "dice": 0.8182,
+          "intersection": 54
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P051-1",
+          "dice": 0.2326,
+          "intersection": 15
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P120-1",
+          "dice": 0.224,
+          "intersection": 14
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG004-L0252",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P082-1",
+          "dice": 0.491,
+          "intersection": 41
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P077-1",
+          "dice": 0.1682,
+          "intersection": 18
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P030-1",
+          "dice": 0.1636,
+          "intersection": 18
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG004-L0271",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P085-1",
+          "dice": 0.8817,
+          "intersection": 41
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P029-1",
+          "dice": 0.1667,
+          "intersection": 9
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P079-1",
+          "dice": 0.1495,
+          "intersection": 8
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG004-L0600",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V2-P095-1",
+          "dice": 0.8309,
+          "intersection": 86
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0231",
+          "dice": 0.1282,
+          "intersection": 10
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P072-1",
+          "dice": 0.125,
+          "intersection": 10
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG004-L0742",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P070-1",
+          "dice": 0.5854,
+          "intersection": 36
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P030-1",
+          "dice": 0.1212,
+          "intersection": 6
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P090-1",
+          "dice": 0.1053,
+          "intersection": 7
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG004-L1037",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P072-1",
+          "dice": 0.6962,
+          "intersection": 55
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P092-1",
+          "dice": 0.1935,
+          "intersection": 15
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P050-1",
+          "dice": 0.1928,
+          "intersection": 16
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG004-L1250",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V2-P053-1",
+          "dice": 0.8681,
+          "intersection": 79
+        },
+        {
+          "id": "XJ-WKSY-C-V1-P047-1",
+          "dice": 0.1528,
+          "intersection": 11
+        },
+        {
+          "id": "XJ-LYJY-C-V2-P023",
+          "dice": 0.1519,
+          "intersection": 12
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG005-L0416",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V2-P015-1",
+          "dice": 0.9449,
+          "intersection": 60
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P017-1",
+          "dice": 0.2041,
+          "intersection": 15
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P052-1",
+          "dice": 0.1714,
+          "intersection": 15
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG005-L0793",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V2-P045-1",
+          "dice": 0.3228,
+          "intersection": 56
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P066-1",
+          "dice": 0.2442,
+          "intersection": 42
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P018-1",
+          "dice": 0.1319,
+          "intersection": 24
+        }
+      ],
+      "priority": "search_expansion_priority"
+    },
+    {
+      "id": "XJ08-MYLA-WYG005-L1046",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P006-1",
+          "dice": 0.8155,
+          "intersection": 84
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P028-1",
+          "dice": 0.1561,
+          "intersection": 16
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P080-1",
+          "dice": 0.1538,
+          "intersection": 12
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG006-L0102",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V2-P036-1",
+          "dice": 0.72,
+          "intersection": 27
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P126-1",
+          "dice": 0.2472,
+          "intersection": 11
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P053-1",
+          "dice": 0.2047,
+          "intersection": 13
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG006-L0595",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P042-1",
+          "dice": 0.8393,
+          "intersection": 47
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P043-1",
+          "dice": 0.2188,
+          "intersection": 14
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P120-1",
+          "dice": 0.2115,
+          "intersection": 11
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG006-L0725",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V1-P048-1",
+          "dice": 0.4966,
+          "intersection": 37
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P146-1",
+          "dice": 0.2371,
+          "intersection": 23
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P012-1",
+          "dice": 0.225,
+          "intersection": 18
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG006-L0959",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V1-P099-1",
+          "dice": 0.6301,
+          "intersection": 23
+        },
+        {
+          "id": "XJ-LZWKFH-C-V5-P108-1",
+          "dice": 0.6301,
+          "intersection": 23
+        },
+        {
+          "id": "XJ-LZWKFH-C-V6-P104-1",
+          "dice": 0.208,
+          "intersection": 13
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG006-L0978",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P108-1",
+          "dice": 0.5962,
+          "intersection": 31
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P011-1",
+          "dice": 0.2083,
+          "intersection": 10
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P060-1",
+          "dice": 0.2018,
+          "intersection": 11
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG006-L1005",
+      "classification": "other_mention",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P118-1",
+          "dice": 0.0979,
+          "intersection": 14
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P110-1",
+          "dice": 0.0976,
+          "intersection": 14
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P119-1",
+          "dice": 0.0946,
+          "intersection": 14
+        }
+      ],
+      "priority": "search_expansion_priority"
+    },
+    {
+      "id": "XJ08-MYLA-WYG007-L0287",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V2-P041-1",
+          "dice": 0.7317,
+          "intersection": 45
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P028-1",
+          "dice": 0.2075,
+          "intersection": 11
+        },
+        {
+          "id": "XJ-LZWKFH-C-V3-P033-1",
+          "dice": 0.198,
+          "intersection": 10
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG007-L0348",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V2-P007-1",
+          "dice": 0.7711,
+          "intersection": 32
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0329",
+          "dice": 0.1842,
+          "intersection": 7
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P011-1",
+          "dice": 0.1839,
+          "intersection": 8
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG007-L0514",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V2-P076-1",
+          "dice": 0.7379,
+          "intersection": 38
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P028-1",
+          "dice": 0.2449,
+          "intersection": 12
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P051-1",
+          "dice": 0.2414,
+          "intersection": 14
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG007-L0769",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V2-P032-1",
+          "dice": 0.5285,
+          "intersection": 65
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P065-1",
+          "dice": 0.1181,
+          "intersection": 14
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P024-1",
+          "dice": 0.1039,
+          "intersection": 12
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG007-L1009",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P021-1",
+          "dice": 0.7879,
+          "intersection": 26
+        },
+        {
+          "id": "XJ-KCLY-C-H4-P012-1",
+          "dice": 0.5,
+          "intersection": 17
+        },
+        {
+          "id": "XJ-KCLY-C-H3-P020-1",
+          "dice": 0.1644,
+          "intersection": 6
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG008-L0221",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V2-P078-1",
+          "dice": 0.7766,
+          "intersection": 113
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P080-1",
+          "dice": 0.086,
+          "intersection": 8
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P027-1",
+          "dice": 0.0842,
+          "intersection": 8
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG008-L0531",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P072-1",
+          "dice": 0.65,
+          "intersection": 39
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P151-1",
+          "dice": 0.2125,
+          "intersection": 17
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P037-1",
+          "dice": 0.1983,
+          "intersection": 12
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG008-L0581",
+      "classification": "other_mention",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P072-1",
+          "dice": 0.1895,
+          "intersection": 18
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P139-1",
+          "dice": 0.125,
+          "intersection": 11
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P066-1",
+          "dice": 0.1222,
+          "intersection": 11
+        }
+      ],
+      "priority": "search_expansion_priority"
+    },
+    {
+      "id": "XJ08-MYLA-WYG008-L0593",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V1-P069-1",
+          "dice": 0.7831,
+          "intersection": 74
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P047-1",
+          "dice": 0.1911,
+          "intersection": 15
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P065-1",
+          "dice": 0.1905,
+          "intersection": 14
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG008-L0651",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P068-1",
+          "dice": 0.6667,
+          "intersection": 35
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P061-1",
+          "dice": 0.1584,
+          "intersection": 8
+        },
+        {
+          "id": "XJ-LZWKFH-C-V5-P020-1",
+          "dice": 0.1277,
+          "intersection": 6
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG008-L0708",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P077-1",
+          "dice": 0.5799,
+          "intersection": 49
+        },
+        {
+          "id": "XJ-KCLY-C-H3-P003-1",
+          "dice": 0.1833,
+          "intersection": 11
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P156-1",
+          "dice": 0.1657,
+          "intersection": 15
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG008-L0721",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P083-1",
+          "dice": 0.6695,
+          "intersection": 78
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P073",
+          "dice": 0.5415,
+          "intersection": 62
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P087-1",
+          "dice": 0.1921,
+          "intersection": 17
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG008-L0828",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V1-P146-1",
+          "dice": 0.7368,
+          "intersection": 63
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P046-1",
+          "dice": 0.3171,
+          "intersection": 26
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P149-1",
+          "dice": 0.2386,
+          "intersection": 21
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG008-L0890",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V2-P054-1",
+          "dice": 0.8,
+          "intersection": 82
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P072-1",
+          "dice": 0.1655,
+          "intersection": 12
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P053-1",
+          "dice": 0.1587,
+          "intersection": 15
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG008-L1003",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V1-P087-1",
+          "dice": 0.6794,
+          "intersection": 71
+        },
+        {
+          "id": "XJ-LYJY-C-V2-P041",
+          "dice": 0.1788,
+          "intersection": 16
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P120-1",
+          "dice": 0.1758,
+          "intersection": 16
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG008-L1134",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P005-1",
+          "dice": 0.658,
+          "intersection": 76
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P100-1",
+          "dice": 0.0887,
+          "intersection": 9
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P146-1",
+          "dice": 0.0791,
+          "intersection": 10
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG009-L0217",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V2-P014-1",
+          "dice": 0.7975,
+          "intersection": 63
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P047-1",
+          "dice": 0.1538,
+          "intersection": 9
+        },
+        {
+          "id": "XJ-LYJY-C-V2-P020",
+          "dice": 0.1463,
+          "intersection": 9
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG009-L0344",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V2-P086-1",
+          "dice": 0.4528,
+          "intersection": 60
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P090-1",
+          "dice": 0.1751,
+          "intersection": 26
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P146-1",
+          "dice": 0.1583,
+          "intersection": 22
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG009-L0373",
+      "classification": "other_mention",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V2-P090-1",
+          "dice": 0.7845,
+          "intersection": 91
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P103-1",
+          "dice": 0.1964,
+          "intersection": 22
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P017-1",
+          "dice": 0.1399,
+          "intersection": 17
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG009-L0680",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V1-P129-1",
+          "dice": 0.8197,
+          "intersection": 50
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P099",
+          "dice": 0.5806,
+          "intersection": 36
+        },
+        {
+          "id": "XJ-LYJY-C-V2-P041",
+          "dice": 0.5,
+          "intersection": 30
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG009-L0884",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P127-1",
+          "dice": 0.6102,
+          "intersection": 36
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P146-1",
+          "dice": 0.1111,
+          "intersection": 8
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P069-1",
+          "dice": 0.1087,
+          "intersection": 5
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG009-L0924",
+      "classification": "other_mention",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P126-1",
+          "dice": 0.7475,
+          "intersection": 37
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P029-1",
+          "dice": 0.2623,
+          "intersection": 16
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P070-1",
+          "dice": 0.2391,
+          "intersection": 11
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG009-L1131",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-KCLY-C-H6-P012-1",
+          "dice": 0.0938,
+          "intersection": 9
+        },
+        {
+          "id": "XJ-KCLY-C-H4-P008-1",
+          "dice": 0.0812,
+          "intersection": 11
+        },
+        {
+          "id": "XJ-LZWKFH-C-V2-P048-1",
+          "dice": 0.0788,
+          "intersection": 8
+        }
+      ],
+      "priority": "search_expansion_priority"
+    },
+    {
+      "id": "XJ08-MYLA-WYG009-L1225",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V2-P162-1",
+          "dice": 0.7297,
+          "intersection": 54
+        },
+        {
+          "id": "XJ-LZWKFH-C-V8-P126-1",
+          "dice": 0.1345,
+          "intersection": 8
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P100",
+          "dice": 0.1333,
+          "intersection": 7
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG009-L1266",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-LZWKFH-C-V8-P034-1",
+          "dice": 0.1038,
+          "intersection": 11
+        },
+        {
+          "id": "XJ-WKSY-C-V1-P098-1",
+          "dice": 0.0909,
+          "intersection": 8
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P041-1",
+          "dice": 0.0886,
+          "intersection": 7
+        }
+      ],
+      "priority": "search_expansion_priority"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L0144",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V1-P033-1",
+          "dice": 0.5229,
+          "intersection": 57
+        },
+        {
+          "id": "XJ-WKSY-C-V1-P085-1",
+          "dice": 0.1,
+          "intersection": 11
+        },
+        {
+          "id": "XJ-ZTLY-C-V1-P033-1",
+          "dice": 0.099,
+          "intersection": 10
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L0486",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V1-P071-1",
+          "dice": 0.859,
+          "intersection": 134
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P164-1",
+          "dice": 0.2963,
+          "intersection": 36
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P151-1",
+          "dice": 0.1888,
+          "intersection": 22
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L0608",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V1-P041-1",
+          "dice": 0.6222,
+          "intersection": 70
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P050-1",
+          "dice": 0.1564,
+          "intersection": 19
+        },
+        {
+          "id": "XJ-LZWKFH-C-V7-P118-1",
+          "dice": 0.1489,
+          "intersection": 14
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L0643",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V2-P157-1",
+          "dice": 0.5714,
+          "intersection": 32
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P038-1",
+          "dice": 0.2,
+          "intersection": 10
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P082-1",
+          "dice": 0.1967,
+          "intersection": 12
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L0659",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V2-P026-1",
+          "dice": 0.642,
+          "intersection": 52
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0021",
+          "dice": 0.5301,
+          "intersection": 44
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0016",
+          "dice": 0.1806,
+          "intersection": 14
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L0728",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V2-P021-1",
+          "dice": 0.6143,
+          "intersection": 43
+        },
+        {
+          "id": "XJ-LZWKFH-C-V7-P063-1",
+          "dice": 0.1895,
+          "intersection": 9
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P059-1",
+          "dice": 0.1695,
+          "intersection": 10
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L0863",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V2-P082-1",
+          "dice": 0.6804,
+          "intersection": 33
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P083-1",
+          "dice": 0.1308,
+          "intersection": 7
+        },
+        {
+          "id": "XJ-LZWKFH-C-V5-P161-1",
+          "dice": 0.1163,
+          "intersection": 5
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L0921",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V2-P088-1",
+          "dice": 0.7895,
+          "intersection": 30
+        },
+        {
+          "id": "XJ-LZWKFH-C-V4-P088-1",
+          "dice": 0.4918,
+          "intersection": 15
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P057-1",
+          "dice": 0.2609,
+          "intersection": 9
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L0959",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P025-1",
+          "dice": 0.6776,
+          "intersection": 62
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P154-1",
+          "dice": 0.2034,
+          "intersection": 18
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P087-1",
+          "dice": 0.1714,
+          "intersection": 15
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L0971",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P033-1",
+          "dice": 0.6133,
+          "intersection": 46
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P164-1",
+          "dice": 0.1911,
+          "intersection": 15
+        },
+        {
+          "id": "XJ-WKSY-C-V1-P071-1",
+          "dice": 0.1681,
+          "intersection": 19
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L0992",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P053-1",
+          "dice": 0.7326,
+          "intersection": 63
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P072-1",
+          "dice": 0.3438,
+          "intersection": 22
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P036-1",
+          "dice": 0.2667,
+          "intersection": 16
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L1013",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V1-P066-1",
+          "dice": 0.6812,
+          "intersection": 156
+        },
+        {
+          "id": "XJ-LZWKFH-C-V2-P113-1",
+          "dice": 0.0599,
+          "intersection": 11
+        },
+        {
+          "id": "XJ-LZWKFH-C-V1-P006-1",
+          "dice": 0.0546,
+          "intersection": 8
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L1049",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V2-P061-1",
+          "dice": 0.7907,
+          "intersection": 68
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P096-1",
+          "dice": 0.2027,
+          "intersection": 15
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P008-1",
+          "dice": 0.2,
+          "intersection": 14
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L1130",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V1-P037-1",
+          "dice": 0.6577,
+          "intersection": 49
+        },
+        {
+          "id": "XJ-ZTLY-C-V1-P040-1",
+          "dice": 0.1486,
+          "intersection": 11
+        },
+        {
+          "id": "XJ-ZTLY-C-V1-P033-1",
+          "dice": 0.1132,
+          "intersection": 9
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L1169",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P015-1",
+          "dice": 0.5483,
+          "intersection": 71
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P053-1",
+          "dice": 0.1502,
+          "intersection": 16
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P140-1",
+          "dice": 0.1468,
+          "intersection": 16
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L1211",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P004-1",
+          "dice": 0.5506,
+          "intersection": 49
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P020-1",
+          "dice": 0.1185,
+          "intersection": 8
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0240",
+          "dice": 0.112,
+          "intersection": 7
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L1236",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V1-P042-1",
+          "dice": 0.716,
+          "intersection": 58
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P147-1",
+          "dice": 0.137,
+          "intersection": 10
+        },
+        {
+          "id": "XJ-LZWKFH-C-V3-P069-1",
+          "dice": 0.1343,
+          "intersection": 9
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG010-L1273",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V3-P095-1",
+          "dice": 0.6296,
+          "intersection": 34
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P104-1",
+          "dice": 0.4248,
+          "intersection": 24
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P071-1",
+          "dice": 0.2472,
+          "intersection": 11
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG011-L0275",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V1-P006-1",
+          "dice": 0.67,
+          "intersection": 68
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P055-1",
+          "dice": 0.181,
+          "intersection": 21
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P051-1",
+          "dice": 0.1693,
+          "intersection": 16
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG011-L0449",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V1-P073-1",
+          "dice": 0.8354,
+          "intersection": 66
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P140-1",
+          "dice": 0.3103,
+          "intersection": 27
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P156-1",
+          "dice": 0.2775,
+          "intersection": 24
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG011-L0561",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V1-P034-1",
+          "dice": 0.8633,
+          "intersection": 60
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P141-1",
+          "dice": 0.1321,
+          "intersection": 7
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P113-1",
+          "dice": 0.1284,
+          "intersection": 7
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG011-L0684",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V1-P055-1",
+          "dice": 0.8848,
+          "intersection": 96
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P062-1",
+          "dice": 0.2211,
+          "intersection": 21
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P045-1",
+          "dice": 0.2167,
+          "intersection": 22
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG011-L0800",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V2-P003-1",
+          "dice": 0.8108,
+          "intersection": 30
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P007-1",
+          "dice": 0.0962,
+          "intersection": 5
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P010-1",
+          "dice": 0.0833,
+          "intersection": 3
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG011-L0838",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V2-P117-1",
+          "dice": 0.1714,
+          "intersection": 6
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P073-1",
+          "dice": 0.1471,
+          "intersection": 5
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0016",
+          "dice": 0.1308,
+          "intersection": 7
+        }
+      ],
+      "priority": "search_expansion_priority"
+    },
+    {
+      "id": "XJ08-MYLA-WYG011-L0935",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V2-P009-1",
+          "dice": 0.8205,
+          "intersection": 32
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P042-1",
+          "dice": 0.1702,
+          "intersection": 8
+        },
+        {
+          "id": "XJ-LYJY-C-V2-P043",
+          "dice": 0.1538,
+          "intersection": 6
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG011-L1036",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V2-P018-1",
+          "dice": 0.7114,
+          "intersection": 53
+        },
+        {
+          "id": "XJ-WKSY-C-V2-P011-1",
+          "dice": 0.1011,
+          "intersection": 9
+        },
+        {
+          "id": "XJ-ZTLY-C-V1-P040-1",
+          "dice": 0.1,
+          "intersection": 8
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG011-L1170",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V2-P034-1",
+          "dice": 0.55,
+          "intersection": 22
+        },
+        {
+          "id": "XJ-KCLY-C-H2-P009-1",
+          "dice": 0.1026,
+          "intersection": 4
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0327",
+          "dice": 0.0845,
+          "intersection": 3
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG011-L1464",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V2-P037-1",
+          "dice": 0.58,
+          "intersection": 29
+        },
+        {
+          "id": "XJ-LYJY-C-V1-P080",
+          "dice": 0.2056,
+          "intersection": 11
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P031-1",
+          "dice": 0.2017,
+          "intersection": 12
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG011-L1613",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKCZ-C-V1-P078-1",
+          "dice": 0.8596,
+          "intersection": 49
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P073-1",
+          "dice": 0.2647,
+          "intersection": 18
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P080-1",
+          "dice": 0.2174,
+          "intersection": 10
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG012-L0064",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-BYCY-C-V5-L0185",
+          "dice": 0.8673,
+          "intersection": 196
+        },
+        {
+          "id": "XJ-ZTLY-C-V1-P035-1",
+          "dice": 0.0678,
+          "intersection": 10
+        },
+        {
+          "id": "XJ-LZWKFH-C-V6-P023-1",
+          "dice": 0.0641,
+          "intersection": 10
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG012-L0176",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-KCLY-C-H4-P003-1",
+          "dice": 0.1224,
+          "intersection": 9
+        },
+        {
+          "id": "XJ-KCLY-C-H6-P013-1",
+          "dice": 0.122,
+          "intersection": 10
+        },
+        {
+          "id": "XJ-LZWKFH-C-V6-P010-1",
+          "dice": 0.1139,
+          "intersection": 9
+        }
+      ],
+      "priority": "search_expansion_priority"
+    },
+    {
+      "id": "XJ08-MYLA-WYG012-L0416",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-LZWKFH-C-V2-P002-1",
+          "dice": 0.1584,
+          "intersection": 8
+        },
+        {
+          "id": "XJ-KCLY-C-H3-P010-1",
+          "dice": 0.1584,
+          "intersection": 8
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0240",
+          "dice": 0.1573,
+          "intersection": 7
+        }
+      ],
+      "priority": "search_expansion_priority"
+    },
+    {
+      "id": "XJ08-MYLA-WYG012-L0442",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-BYCY-C-V5-L0237",
+          "dice": 0.463,
+          "intersection": 25
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P095-1",
+          "dice": 0.1778,
+          "intersection": 8
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0240",
+          "dice": 0.137,
+          "intersection": 5
+        }
+      ],
+      "priority": "moderate_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG012-L0458",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-WKSY-C-V2-P075-1",
+          "dice": 0.0654,
+          "intersection": 7
+        },
+        {
+          "id": "XJ-ZTLY-C-V1-P041-1",
+          "dice": 0.0651,
+          "intersection": 7
+        },
+        {
+          "id": "XJ-NKCZ-C-V1-P045-1",
+          "dice": 0.0591,
+          "intersection": 6
+        }
+      ],
+      "priority": "search_expansion_priority"
+    },
+    {
+      "id": "XJ08-MYLA-WYG012-L0498",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-BYCY-C-V5-L0227",
+          "dice": 0.7582,
+          "intersection": 58
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0240",
+          "dice": 0.1321,
+          "intersection": 7
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0443",
+          "dice": 0.1239,
+          "intersection": 7
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG012-L0516",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V1-P120-1",
+          "dice": 0.1513,
+          "intersection": 9
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P072-1",
+          "dice": 0.1094,
+          "intersection": 7
+        },
+        {
+          "id": "XJ-NKCZ-C-V2-P078-1",
+          "dice": 0.1085,
+          "intersection": 7
+        }
+      ],
+      "priority": "search_expansion_priority"
+    },
+    {
+      "id": "XJ08-MYLA-WYG012-L0566",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-BYCY-C-V5-L0203",
+          "dice": 0.8969,
+          "intersection": 100
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0240",
+          "dice": 0.1449,
+          "intersection": 10
+        },
+        {
+          "id": "XJ-WKSY-C-V3-P112-1",
+          "dice": 0.1354,
+          "intersection": 13
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG012-L0586",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-BYCY-C-V5-L0255",
+          "dice": 0.8764,
+          "intersection": 39
+        },
+        {
+          "id": "XJ-LYJY-C-V2-P016",
+          "dice": 0.2667,
+          "intersection": 16
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P051-1",
+          "dice": 0.2299,
+          "intersection": 10
+        }
+      ],
+      "priority": "high_similarity_not_adjudicated"
+    },
+    {
+      "id": "XJ08-MYLA-WYG012-L0730",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-BYCY-C-V5-L0240",
+          "dice": 0.2222,
+          "intersection": 8
+        },
+        {
+          "id": "XJ-KCLY-C-H3-P019-1",
+          "dice": 0.1707,
+          "intersection": 7
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0562",
+          "dice": 0.1649,
+          "intersection": 8
+        }
+      ],
+      "priority": "search_expansion_priority"
+    },
+    {
+      "id": "XJ08-MYLA-WYG012-L0758",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-BYCY-C-V5-L0297",
+          "dice": 0.1563,
+          "intersection": 5
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0079",
+          "dice": 0.1463,
+          "intersection": 6
+        },
+        {
+          "id": "XJ-LZWKFH-C-V3-P067-1",
+          "dice": 0.1333,
+          "intersection": 5
+        }
+      ],
+      "priority": "search_expansion_priority"
+    },
+    {
+      "id": "XJ08-MYLA-WYG012-L0995",
+      "classification": "explicit_leading",
+      "top3": [
+        {
+          "id": "XJ-NKZY-C-V2-P050-1",
+          "dice": 0.1525,
+          "intersection": 9
+        },
+        {
+          "id": "XJ-NKZY-C-V2-P084-1",
+          "dice": 0.1429,
+          "intersection": 8
+        },
+        {
+          "id": "XJ-BYCY-C-V5-L0562",
+          "dice": 0.1429,
+          "intersection": 9
+        }
+      ],
+      "priority": "search_expansion_priority"
+    },
+    {
+      "id": "XJ08-MYLA-WYG012-L1387",
+      "classification": "other_mention",
+      "top3": [
+        {
+          "id": "XJ-LYJY-C-V2-P055",
+          "dice": 0.0875,
+          "intersection": 14
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P077-1",
+          "dice": 0.0805,
+          "intersection": 14
+        },
+        {
+          "id": "XJ-NKZY-C-V1-P045-1",
+          "dice": 0.0677,
+          "intersection": 15
+        }
+      ],
+      "priority": "search_expansion_priority"
+    }
+  ]
+}
