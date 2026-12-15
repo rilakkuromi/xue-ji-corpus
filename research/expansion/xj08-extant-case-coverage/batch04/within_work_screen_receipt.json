@@ -1,0 +1,93 @@
+{
+  "source_commit": "202c785204625aa5f3fc4b75eb92b4dd96311472",
+  "prior_pool_commit": "f9ac61301a1fcc388b41a05571cf7c3d32a4dee6",
+  "prior_paths": [
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v01_case_candidates.jsonl",
+      "blob_sha": "c1775b243d80671b6d44ead21ebeb35624cc393f",
+      "rows": 52
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v02_s01_cases.jsonl",
+      "blob_sha": "47b6c5e65ebfba144d9b3dd94bc73a7ffb6d0162",
+      "rows": 5
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v02_s02_cases.jsonl",
+      "blob_sha": "79b2a236d1ca03ab365e03b82c026ba697a6a375",
+      "rows": 9
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v02_s03_cases.jsonl",
+      "blob_sha": "b7164fc2e5db0d0dd342e275dc3221f6b28c7029",
+      "rows": 6
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v02_s04_cases.jsonl",
+      "blob_sha": "17e7465742b85f046777f52ad33ce180b6afa2e9",
+      "rows": 14
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v02_s05_cases.jsonl",
+      "blob_sha": "27fcb1b8f6fe36dba6f97d361ee9a1d2319b9cb5",
+      "rows": 13
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v03_s01_b01_cases.jsonl",
+      "blob_sha": "8860a849bf60509a060f8f1fa59ccc3c4f1d9c1d",
+      "rows": 17
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v03_s01_b02_cases.jsonl",
+      "blob_sha": "6c374af41fed1ed3503f82a784a47f98870af434",
+      "rows": 23
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v03_s02_b03_cases.jsonl",
+      "blob_sha": "98b900c60bec964b065a17d63222acba7dd3aba0",
+      "rows": 4
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v03_s03_b04_cases.jsonl",
+      "blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "rows": 0
+    }
+  ],
+  "xj08_paths": [
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch01/candidates.jsonl",
+      "blob_sha": "40b1d2e157c3820be5bd886707905d9869be918c",
+      "rows": 15
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch02/candidates.jsonl",
+      "blob_sha": "42e76285e22105bf8dfe50aa36f52f4ae8376973",
+      "rows": 48
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch03/candidates.jsonl",
+      "blob_sha": "d5986e359e6c2fd1714e002aeba701e6ddc3b9a1",
+      "rows": 6
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch04/candidates.jsonl",
+      "blob_sha": "82ca6935fc05f4e6dfd4980593b06e9fcb3ceab7",
+      "rows": 42
+    }
+  ],
+  "counts": {
+    "current": 48,
+    "prior": 206,
+    "prior_pairs": 9888,
+    "same_volume_unordered_pairs": 1128,
+    "prior_hits": 12,
+    "same_volume_hits": 3
+  },
+  "method": "unique Unicode character trigrams, whitespace/punctuation/symbols removed, limited variant mapping; containment=intersection/minimum set size; Jaccard=intersection/union; threshold 0.30 after rounding, top3 plus all threshold hits retained",
+  "limitations": [
+    "仅明医杂著卷内及前四卷，不含核心八书或其他扩充著作",
+    "短文本及常见方药可能假阳性；低分不证明无重出",
+    "群组另列未参与本次个别记录比较",
+    "未裁定、未合并"
+  ]
+}
