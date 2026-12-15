@@ -1,0 +1,47 @@
+{
+  "schema": "xj08-b53-wkxf-recurrence-screen-v1",
+  "source_ref": "8c0997050d20022730c97ef31e34efb0a0ab488d",
+  "previous_related": 280,
+  "new_related": 75,
+  "comparisons": 23775,
+  "method": "unique Han character bigram Dice, punctuation stripped, no glyph normalization, threshold 0.45; only pairs including newly extracted volume six; not patient identity adjudication",
+  "pairs": [],
+  "manual_links": [
+    {
+      "a": "XJ08-WKXF-JC-L0473-1",
+      "b": "XJ08-WKXF-JC-L0627-2",
+      "note": "劉貫卿足疔、灸五十餘壯，前詳後略，後段增加已十一日等細節",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0361-2",
+      "b": "XJ08-WKXF-JC-L0630-2",
+      "note": "兩條敘述者自身脾胃病；前記吞酸噯腐與理中湯，後記盧丹谷囑服八味丸，不確定同一病程",
+      "status": "possible_link"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0474-3",
+      "b": "XJ08-WKXF-JC-L0634-3",
+      "note": "楊錦衣；前記唇疔死亡，後記足跟病死亡，姓名相同或官銜相同不足以合併",
+      "status": "same_name_only_not_linked"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0532-1",
+      "b": "XJ08-WKXF-JC-L0569-2",
+      "note": "葉巡檢；腿痛與遺精結核病證有別，不合併病程",
+      "status": "same_name_only_not_linked"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0420-1",
+      "b": "XJ08-WKXF-JC-L0633-1",
+      "note": "郭職方，前齒痛後背瘡；病證有別，不合併病程",
+      "status": "same_name_only_not_linked"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0348-1",
+      "b": "XJ08-WKXF-JC-L0627-3",
+      "note": "腿癰膿清相近，丁蘭與黃君不同稱謂，不建立患者合併",
+      "status": "different_name_not_linked"
+    }
+  ]
+}
