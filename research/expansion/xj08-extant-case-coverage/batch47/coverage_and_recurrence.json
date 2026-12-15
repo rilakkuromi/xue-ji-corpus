@@ -1,0 +1,565 @@
+{
+  "schema": "xj08-b47-electronic-coverage-and-recurrence-v1",
+  "date": "2026-12-15",
+  "base": "d1fdb2604db3a58c6f71943c51b121c12abb007e",
+  "scope_decision": "Kyoto direct image retrieval DNS failure and web image unavailable; switch to complete fixed electronic WKJYF reading and targeted recurrence research, no image-review promotion",
+  "electronic_coverage": {
+    "source": {
+      "repo": "rilakkuromi/xue-ji-corpus",
+      "ref": "b927d5317787844793df605e7ebf0b8cfb1588da",
+      "path": "research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/jicheng/WKJYF.html",
+      "blob": "5edbaa8817841c99be226e4325f4e1de403d9148"
+    },
+    "physical_lines": 221,
+    "headings_including_book_title": [
+      {
+        "heading": "外科經驗方",
+        "physical_line": 2
+      },
+      {
+        "heading": "腫瘍",
+        "physical_line": 11
+      },
+      {
+        "heading": "潰瘍",
+        "physical_line": 32
+      },
+      {
+        "heading": "疔瘡",
+        "physical_line": 56
+      },
+      {
+        "heading": "乳癰",
+        "physical_line": 64
+      },
+      {
+        "heading": "瘰癧",
+        "physical_line": 73
+      },
+      {
+        "heading": "囊癰",
+        "physical_line": 121
+      },
+      {
+        "heading": "下疳",
+        "physical_line": 132
+      },
+      {
+        "heading": "痔瘡（附便血）",
+        "physical_line": 139
+      },
+      {
+        "heading": "便癰",
+        "physical_line": 160
+      },
+      {
+        "heading": "懸癰",
+        "physical_line": 176
+      },
+      {
+        "heading": "臁瘡",
+        "physical_line": 189
+      },
+      {
+        "heading": "湯火瘡",
+        "physical_line": 196
+      },
+      {
+        "heading": "破傷風",
+        "physical_line": 206
+      },
+      {
+        "heading": "小兒丹毒",
+        "physical_line": 212
+      }
+    ],
+    "body_sections": 14,
+    "paragraphs": 183,
+    "all_h1_p_nodes": 198,
+    "review_mode": "model sequential reading of complete HTML, electronic only",
+    "existing_units": 16,
+    "new_individual_candidates": 0,
+    "case_mapping": [
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-001",
+        "physical_line": 218,
+        "start_cp": 10579,
+        "end_cp_exclusive": 10626,
+        "disposition": "quarantined_prior_anecdote"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-002",
+        "physical_line": 220,
+        "start_cp": 11185,
+        "end_cp_exclusive": 11201,
+        "disposition": "included_xue_annotation_individual"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-003",
+        "physical_line": 220,
+        "start_cp": 11201,
+        "end_cp_exclusive": 11231,
+        "disposition": "included_xue_annotation_individual"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-004",
+        "physical_line": 220,
+        "start_cp": 11231,
+        "end_cp_exclusive": 11256,
+        "disposition": "included_xue_annotation_individual"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-005",
+        "physical_line": 220,
+        "start_cp": 11256,
+        "end_cp_exclusive": 11267,
+        "disposition": "included_xue_annotation_individual"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-006",
+        "physical_line": 220,
+        "start_cp": 11267,
+        "end_cp_exclusive": 11279,
+        "disposition": "included_xue_annotation_individual"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-007",
+        "physical_line": 220,
+        "start_cp": 11279,
+        "end_cp_exclusive": 11300,
+        "disposition": "included_xue_annotation_individual"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-008",
+        "physical_line": 220,
+        "start_cp": 11300,
+        "end_cp_exclusive": 11308,
+        "disposition": "included_xue_annotation_individual"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-009",
+        "physical_line": 220,
+        "start_cp": 11308,
+        "end_cp_exclusive": 11344,
+        "disposition": "included_xue_annotation_individual"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-010",
+        "physical_line": 220,
+        "start_cp": 11344,
+        "end_cp_exclusive": 11384,
+        "disposition": "included_xue_annotation_individual"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-011",
+        "physical_line": 220,
+        "start_cp": 11384,
+        "end_cp_exclusive": 11427,
+        "disposition": "separate_group_record"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-012",
+        "physical_line": 220,
+        "start_cp": 11427,
+        "end_cp_exclusive": 11438,
+        "disposition": "included_xue_annotation_individual"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-013",
+        "physical_line": 220,
+        "start_cp": 11438,
+        "end_cp_exclusive": 11458,
+        "disposition": "included_xue_annotation_individual"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-014",
+        "physical_line": 220,
+        "start_cp": 11458,
+        "end_cp_exclusive": 11480,
+        "disposition": "included_xue_annotation_individual"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-015",
+        "physical_line": 220,
+        "start_cp": 11480,
+        "end_cp_exclusive": 11528,
+        "disposition": "included_xue_annotation_individual"
+      },
+      {
+        "candidate_id": "XJ07-WKJYF-NAJ-016",
+        "physical_line": 220,
+        "start_cp": 11528,
+        "end_cp_exclusive": 11595,
+        "disposition": "separate_group_record"
+      }
+    ],
+    "exclusion_examples": [
+      {
+        "line": 27,
+        "kind": "general_method_and_cited_Danxi_discourse"
+      },
+      {
+        "line": 67,
+        "kind": "cited_Chen_Liangfu_general_formula_claim"
+      },
+      {
+        "line": 74,
+        "kind": "general_disease_discourse"
+      },
+      {
+        "line": 80,
+        "kind": "conditional_general_treatment_not_identifiable_case"
+      },
+      {
+        "line": 95,
+        "kind": "generalized_first_person_experience_not_individual"
+      },
+      {
+        "line": 218,
+        "kind": "generalized_formula_claims_except_existing_001"
+      },
+      {
+        "line": 220,
+        "kind": "existing_002_to_016_and_generalized_concluding_commentary"
+      }
+    ],
+    "limits": "no new scan reading; does not prove NAJ 27-page witness exhaustively equivalent or no image-only cases"
+  },
+  "targeted_recurrence": {
+    "method": "search previously extracted 保嬰撮要 1523 candidate texts across B07–B30; targeted name and symptom strings, then manually compare clinical sequence; not full pairwise dedup; spelling variants not exhaustively normalized",
+    "batches": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "candidate_total": 1523,
+    "cluster_key": "XJ08-RECURRENCE-SHI-SHAOCAN-GRANDSON",
+    "records": [
+      {
+        "candidate_id": "XJ08-WYG050-L0677",
+        "work": "錢氏小兒直訣",
+        "wyg_volume": 50,
+        "leaf_start": "38b",
+        "leaf_end": "39a",
+        "section": "丹瘤",
+        "prior_data": {
+          "repo": "rilakkuromi/xue-ji-corpus",
+          "ref": "d1fdb2604db3a58c6f71943c51b121c12abb007e",
+          "path": "research/expansion/xj08-extant-case-coverage/batch38/volume50_candidates.json",
+          "blob": "ba336e492a1965fa5e09c9f0ffe8fd9321f7532a"
+        },
+        "source": {
+          "repo": "kanripo/KR3e0070",
+          "ref": "051f31b57f1d75235813ede19ab715293d124598",
+          "path": "KR3e0070_050.txt",
+          "blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7"
+        },
+        "source_spans": [
+          {
+            "line": 677,
+            "leaf": "38b",
+            "start_char": 1,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 678,
+            "leaf": "38b",
+            "start_char": 1,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 679,
+            "leaf": "38b",
+            "start_char": 1,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 680,
+            "leaf": "38b",
+            "start_char": 1,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 681,
+            "leaf": "38b",
+            "start_char": 1,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 682,
+            "leaf": "38b",
+            "start_char": 1,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 683,
+            "leaf": "38b",
+            "start_char": 1,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 684,
+            "leaf": "38b",
+            "start_char": 1,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 686,
+            "leaf": "39a",
+            "start_char": 1,
+            "end_char_exclusive": 16
+          }
+        ],
+        "identity_evidence": "named kinship plus matching distinctive clinical sequence; strong same-patient lead, not final merge"
+      },
+      {
+        "candidate_id": "XJ08-WYG076-L0612",
+        "work": "外科精要",
+        "wyg_volume": 76,
+        "leaf_start": "34b",
+        "leaf_end": "34b",
+        "section": "拾遺",
+        "prior_data": {
+          "repo": "rilakkuromi/xue-ji-corpus",
+          "ref": "d1fdb2604db3a58c6f71943c51b121c12abb007e",
+          "path": "research/expansion/xj08-extant-case-coverage/batch42/volume76_candidates.json",
+          "blob": "390764470b56b2e433c2282efc98ddbb7d3e4d3e"
+        },
+        "source": {
+          "repo": "kanripo/KR3e0070",
+          "ref": "051f31b57f1d75235813ede19ab715293d124598",
+          "path": "KR3e0070_076.txt",
+          "blob": "cd24e20a42ae5ccec96ca79798b2d30836c60afb"
+        },
+        "source_spans": [
+          {
+            "line": 612,
+            "leaf": "34b",
+            "start_char": 13,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 613,
+            "leaf": "34b",
+            "start_char": 1,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 614,
+            "leaf": "34b",
+            "start_char": 1,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 615,
+            "leaf": "34b",
+            "start_char": 1,
+            "end_char_exclusive": 12
+          }
+        ],
+        "identity_evidence": "named kinship plus matching distinctive clinical sequence; strong same-patient lead, not final merge"
+      },
+      {
+        "candidate_id": "XJ08-BYCY20-WYG062-L0568",
+        "work": "保嬰撮要",
+        "wyg_volume": 62,
+        "leaf_start": "32a",
+        "leaf_end": "32a",
+        "section": "疝氣",
+        "prior_data": {
+          "repo": "rilakkuromi/xue-ji-corpus",
+          "ref": "d1fdb2604db3a58c6f71943c51b121c12abb007e",
+          "path": "research/expansion/xj08-extant-case-coverage/batch18/candidates.jsonl",
+          "blob": "fcbe8fd264022e68051ecbd3a07538aca9ee3f3e"
+        },
+        "source": {
+          "repo": "rilakkuromi/xue-ji-corpus",
+          "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+          "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_062.txt",
+          "blob_sha": "015fed61ceb79e7cf6320f3e07fb4ae093c08081",
+          "upstream": "https://github.com/kanripo/KR3e0070/blob/209c8bf77fe33f1e533689e83a73861403d5eb9e/KR3e0070_062.txt",
+          "edition": "WYG 文淵閣四庫全書電子轉錄",
+          "rights": "Kanripo organization CC BY-SA 4.0; retain attribution; see XJ03 RIGHTS.md"
+        },
+        "source_spans": [
+          {
+            "line": 568,
+            "leaf": "32a",
+            "start_char": 1,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 569,
+            "leaf": "32a",
+            "start_char": 1,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 570,
+            "leaf": "32a",
+            "start_char": 1,
+            "end_char_exclusive": 24
+          },
+          {
+            "line": 571,
+            "leaf": "32a",
+            "start_char": 1,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 572,
+            "leaf": "32a",
+            "start_char": 1,
+            "end_char_exclusive": 4
+          }
+        ],
+        "identity_evidence": "unnamed, two early stages closely parallel; pending adjudication"
+      },
+      {
+        "candidate_id": "XJ08-BYCY20-WYG064-L0068",
+        "work": "保嬰撮要",
+        "wyg_volume": 64,
+        "leaf_start": "4a",
+        "leaf_end": "4b",
+        "section": "胎毒發丹",
+        "prior_data": {
+          "repo": "rilakkuromi/xue-ji-corpus",
+          "ref": "d1fdb2604db3a58c6f71943c51b121c12abb007e",
+          "path": "research/expansion/xj08-extant-case-coverage/batch20/candidates.jsonl",
+          "blob": "5ae1759ece4176b6a83139a88ed650b1742ed1ea"
+        },
+        "source": {
+          "repo": "rilakkuromi/xue-ji-corpus",
+          "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+          "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_064.txt",
+          "blob_sha": "57401f07b9a0f546fba866f9993dfba2532ad03b",
+          "upstream": "https://github.com/kanripo/KR3e0070/blob/209c8bf77fe33f1e533689e83a73861403d5eb9e/KR3e0070_064.txt",
+          "edition": "WYG 文淵閣四庫全書電子轉錄",
+          "rights": "Kanripo organization CC BY-SA 4.0; retain attribution; see XJ03 RIGHTS.md"
+        },
+        "source_spans": [
+          {
+            "line": 68,
+            "leaf": "4a",
+            "start_char": 0,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 69,
+            "leaf": "4a",
+            "start_char": 0,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 71,
+            "leaf": "4b",
+            "start_char": 0,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 72,
+            "leaf": "4b",
+            "start_char": 0,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 73,
+            "leaf": "4b",
+            "start_char": 0,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 74,
+            "leaf": "4b",
+            "start_char": 0,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 75,
+            "leaf": "4b",
+            "start_char": 0,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 76,
+            "leaf": "4b",
+            "start_char": 0,
+            "end_char_exclusive": 22
+          },
+          {
+            "line": 77,
+            "leaf": "4b",
+            "start_char": 0,
+            "end_char_exclusive": 21
+          },
+          {
+            "line": 78,
+            "leaf": "4b",
+            "start_char": 0,
+            "end_char_exclusive": 15
+          }
+        ],
+        "identity_evidence": "named kinship plus matching distinctive clinical sequence; strong same-patient lead, not final merge"
+      }
+    ],
+    "episode_comparison": [
+      {
+        "episode": "丙申正月",
+        "evidence": "WYG050/064 explicit year-month, WYG064 age two; WYG076/062 undated early genital swelling and historical胎毒 interpretation."
+      },
+      {
+        "episode": "later fever/phlegm, mother illness",
+        "evidence": "all four mention maternal condition and treatment of mother/child; WYG062 specifies distinct formula names; WYG076 shorter account; retain exact variant rather than reconstruct one text."
+      },
+      {
+        "episode": "六月初",
+        "evidence": "WYG050/064 explicit June; WYG062 mentions later bowel and eye symptoms but not month; WYG076 stops earlier; sequence and diagnosis overlap, details differ."
+      },
+      {
+        "episode": "丁酉正月",
+        "evidence": "WYG050/064 both describe later neck disease and marked facial swelling, WYG064 more detail; numerical and anatomical differences retained, not collapsed."
+      }
+    ],
+    "other_hits": [
+      {
+        "candidate_id": "XJ08-BYCY20-WYG057-L0494",
+        "status": "not_linked",
+        "reason": "史萬湖之孫 with eye disease and age 20; name/kinship alone insufficient."
+      },
+      {
+        "candidate_id": "XJ08-BYCY20-WYG067-L0496",
+        "status": "not_linked",
+        "reason": "similar initial local symptom but different clinical sequence; no demonstrated identity."
+      }
+    ],
+    "status": "three named source occurrences strong candidate link; anonymous fourth probable; no final merge or count subtraction",
+    "review_status": "not_expert_reviewed"
+  },
+  "counts": {
+    "mainline_before": 3620,
+    "mainline_after": 3620,
+    "new_discoveries": 0,
+    "pending_xj04": 182
+  }
+}
