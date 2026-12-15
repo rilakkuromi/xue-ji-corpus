@@ -1,0 +1,34 @@
+{
+  "source_blob": "59cf9bffade3f95aba4e1f69e4fac58030c28927",
+  "source_lines_scanned": [
+    210,
+    708
+  ],
+  "source_leaf_range": [
+    "12a",
+    "39b"
+  ],
+  "source_span_replay": "48/48 exact; Unicode code point line offsets; whitespace and page markers removed",
+  "core_count": 1532,
+  "xj04_rows": 182,
+  "xj08_b01_rows": 15,
+  "comparison_pairs": 82992,
+  "counts": {
+    "records": 48,
+    "first_person_candidates": 27,
+    "context_candidates": 21,
+    "confirmed_xue_ji": null,
+    "confirmed_independent": null,
+    "pending_duplicate_review": 48
+  },
+  "method": "limited glyph mapping + trigram containment/Jaccard; top3 per pool; no adjudication",
+  "boundary_notes": [
+    "line334 陶天爵妾媵 no circle; included independently",
+    "line503 愚治 no circle; included independently",
+    "蒋大用 case ends before 竊謂 line371; separate general commentary",
+    "汪商 case ends before 故内經 line705; following collective/generalized claim not individual case",
+    "9 interlinked 問答 may represent an actual consultation; no independent count until contextual author/patient verification",
+    "remaining formula and general commentary excluded, no extra individually bounded case after line705"
+  ],
+  "next": "卷五 KR3e0070_024.txt line1; complete volume four first-pass, subsequent name/specialty/intravolume matching required"
+}
