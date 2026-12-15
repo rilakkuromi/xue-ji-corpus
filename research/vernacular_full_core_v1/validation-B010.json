@@ -1,0 +1,121 @@
+{
+  "batch_id": "VFC-B010",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "5d5b13bb00907bb32f1132c0a8909515697081a7",
+  "new_batch_commit": "02b4dc5190c1e2d19d51e78043986a106d8507bc",
+  "new_batch_blob": "6a5ad9064ed331ad4af934b3e646233126f38c6e",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 166,
+  "new_records": 20,
+  "cumulative_new_records": 186,
+  "total_translated": 346,
+  "missing": 1186,
+  "isolated_total": 7,
+  "isolated_missing": 1,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 172,
+      "missing": 24,
+      "isolated": 7,
+      "isolated_missing": 1
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 163,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 255,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 423,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B011",
+  "next_pending_case_id": "XJ-NKZY-C-V2-P068-1",
+  "checks": [
+    "20 frozen texts extracted from fixed source; character-span lengths and metadata checked",
+    "20 new records and one revision read back from fixed Git commit",
+    "pending exact ordered set difference checked",
+    "1532 unique case_ids; 325 prior translation references unchanged; one explicit revision pointer advanced; 7 exclusion flags unchanged",
+    "new pointers refer to fixed batch/revision commit/blob/line; clinical and draft flags checked",
+    "P045/P066 similar narratives kept separate with differing formulas; P054 first-person authorship retained; P061 proposed treatment not reported as administered; P063/P064 linked relationship noted"
+  ],
+  "violations": [],
+  "revisions": [
+    {
+      "case_id": "XJ-NKZY-C-V2-P014-1",
+      "status": "model_revision_applied_pending_expert",
+      "old_ref": {
+        "commit": "17e2b7f8ca00f9c1529e0dcf564621d6d5880e27",
+        "path": "research/vernacular_full_core_v1/batches/VFC-B008.jsonl",
+        "line": 13,
+        "blob": "1302d40aab2c06c8172723829952ac9f3b0121d1"
+      },
+      "new_ref": {
+        "commit": "02b4dc5190c1e2d19d51e78043986a106d8507bc",
+        "path": "research/vernacular_full_core_v1/revisions/VFC-B010-R01.jsonl",
+        "line": 1,
+        "blob": "a290eb8836e7268b0a89b1bbca5491726159f4eb"
+      },
+      "reason": "小便如故不宜默认恢复正常；保留原稿及固定引用。",
+      "old_text_retained": true,
+      "coverage_delta": 0
+    }
+  ],
+  "limitations": [
+    "No independent expert review, new scan verification or local full corpus validation.",
+    "20 new model drafts and one revision retain source uncertainties.",
+    "CI requires separate verification."
+  ]
+}
