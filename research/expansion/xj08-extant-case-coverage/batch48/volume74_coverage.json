@@ -1,0 +1,690 @@
+{
+  "schema": "xj08-b48-wyg74-full-electronic-review-v1",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_074.txt",
+    "blob": "4860ebf19c319f249a9b1ae63d5d1ad40a01e9e5",
+    "physical_lines": 679
+  },
+  "prior_intake": {
+    "repo": "rilakkuromi/xue-ji-corpus",
+    "ref": "4bca2466d6d48b2dfdd6310f45f13b1702ccc55a",
+    "path": "research/expansion/xj08-extant-case-coverage/batch46/xj07_intake.json",
+    "blob": "8fd75d49673c71df536a7d581417a9982739f034"
+  },
+  "coverage": {
+    "mode": "complete sequential electronic reading; no new scan review",
+    "header_lines": [
+      1,
+      11
+    ],
+    "chapters": [
+      {
+        "number": 1,
+        "line": 12,
+        "leaf": "1a",
+        "title": "療發背癰疽灸法用藥第一",
+        "end_line": 108,
+        "prior_ids": [
+          "XJ07-WKJY-074-001",
+          "XJ07-WKJY-074-002",
+          "XJ07-WKJY-074-003",
+          "XJ07-WKJY-074-004",
+          "XJ07-WKJY-074-005",
+          "XJ07-WKJY-074-006",
+          "XJ07-WKJY-074-007",
+          "XJ07-WKJY-074-008",
+          "XJ07-WKJY-074-009",
+          "XJ07-WKJY-074-010"
+        ]
+      },
+      {
+        "number": 2,
+        "line": 109,
+        "leaf": "6b",
+        "title": "癰疽備論第二",
+        "end_line": 127,
+        "prior_ids": []
+      },
+      {
+        "number": 3,
+        "line": 128,
+        "leaf": "7b",
+        "title": "癰疽灸法論第三",
+        "end_line": 139,
+        "prior_ids": []
+      },
+      {
+        "number": 4,
+        "line": 140,
+        "leaf": "8a",
+        "title": "騎竹馬灸法第四",
+        "end_line": 184,
+        "prior_ids": []
+      },
+      {
+        "number": 5,
+        "line": 185,
+        "leaf": "11b",
+        "title": "論隔蒜灸得效第五",
+        "end_line": 200,
+        "prior_ids": []
+      },
+      {
+        "number": 6,
+        "line": 201,
+        "leaf": "12a",
+        "title": "背疽腫漫尋頭灸法第六",
+        "end_line": 212,
+        "prior_ids": []
+      },
+      {
+        "number": 7,
+        "line": 213,
+        "leaf": "13a",
+        "title": "蒜餅施用分其輕重第七",
+        "end_line": 221,
+        "prior_ids": []
+      },
+      {
+        "number": 8,
+        "line": 222,
+        "leaf": "13b",
+        "title": "灸法要論第八",
+        "end_line": 250,
+        "prior_ids": [
+          "XJ07-WKJY-074-011",
+          "XJ07-WKJY-074-020"
+        ]
+      },
+      {
+        "number": 9,
+        "line": 251,
+        "leaf": "15a",
+        "title": "癰疽灼艾痛痒論第九",
+        "end_line": 290,
+        "prior_ids": [
+          "XJ07-WKJY-074-012",
+          "XJ07-WKJY-074-013",
+          "XJ07-WKJY-074-014"
+        ]
+      },
+      {
+        "number": 10,
+        "line": 291,
+        "leaf": "17a",
+        "title": "腦疽灸法第十",
+        "end_line": 329,
+        "prior_ids": [
+          "XJ07-WKJY-074-015",
+          "XJ07-WKJY-074-016"
+        ]
+      },
+      {
+        "number": 11,
+        "line": 330,
+        "leaf": "19b",
+        "title": "癰疽既灸服藥䕶臓腑論第十一",
+        "end_line": 463,
+        "prior_ids": [
+          "XJ07-WKJY-074-017",
+          "XJ07-WKJY-074-018",
+          "XJ07-WKJY-074-019",
+          "XJ07-WKJY-074-021"
+        ]
+      },
+      {
+        "number": 12,
+        "line": 464,
+        "leaf": "27a",
+        "title": "馬益卿先生癰疽論第十二",
+        "end_line": 473,
+        "prior_ids": []
+      },
+      {
+        "number": 13,
+        "line": 474,
+        "leaf": "27b",
+        "title": "癰疽敘論第十三",
+        "end_line": 493,
+        "prior_ids": []
+      },
+      {
+        "number": 14,
+        "line": 494,
+        "leaf": "28b",
+        "title": "素問良用要論第十四",
+        "end_line": 504,
+        "prior_ids": []
+      },
+      {
+        "number": 15,
+        "line": 505,
+        "leaf": "29a",
+        "title": "千金良用備要方論第十五",
+        "end_line": 511,
+        "prior_ids": []
+      },
+      {
+        "number": 16,
+        "line": 512,
+        "leaf": "29b",
+        "title": "别脉辨症論第十六",
+        "end_line": 519,
+        "prior_ids": []
+      },
+      {
+        "number": 17,
+        "line": 520,
+        "leaf": "30a",
+        "title": "癰疽脉症第十七",
+        "end_line": 529,
+        "prior_ids": []
+      },
+      {
+        "number": 18,
+        "line": 530,
+        "leaf": "30b",
+        "title": "治癰疽用藥大綱第十八",
+        "end_line": 555,
+        "prior_ids": []
+      },
+      {
+        "number": 19,
+        "line": 556,
+        "leaf": "32a",
+        "title": "論癰疽嘔逆症第十九",
+        "end_line": 566,
+        "prior_ids": [
+          "XJ07-WKJY-074-022"
+        ]
+      },
+      {
+        "number": 20,
+        "line": 567,
+        "leaf": "32b",
+        "title": "論癰疽之源第二十",
+        "end_line": 575,
+        "prior_ids": []
+      },
+      {
+        "number": 21,
+        "line": 576,
+        "leaf": "33a",
+        "title": "華陀論癰疽瘡腫第二十一",
+        "end_line": 593,
+        "prior_ids": []
+      },
+      {
+        "number": 22,
+        "line": 594,
+        "leaf": "34a",
+        "title": "論背疽其源有五第二十二",
+        "end_line": 679,
+        "prior_ids": []
+      }
+    ],
+    "unrepresented_page_marker": "9b not represented in electronic page markers; 10a/11a/26a contain blank blocks; likely figure-related or other omitted layout; actual images not checked",
+    "individual_case_count_confirmed_in_scope": 19,
+    "legacy_units": 22,
+    "new_related_individual_candidates": 0,
+    "legacy_quarantined_parents": 2,
+    "legacy_ambiguous_formula_unit": 1
+  },
+  "legacy_reconciliation": [
+    {
+      "candidate_id": "XJ07-WKJY-074-001",
+      "first_line": 55,
+      "last_line": 65,
+      "leaf_start": "3b",
+      "leaf_end": "4a",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-002",
+      "first_line": 66,
+      "last_line": 76,
+      "leaf_start": "4a",
+      "leaf_end": "4b",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-003",
+      "first_line": 77,
+      "last_line": 81,
+      "leaf_start": "4b",
+      "leaf_end": "5a",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-004",
+      "first_line": 82,
+      "last_line": 84,
+      "leaf_start": "5a",
+      "leaf_end": "5a",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-005",
+      "first_line": 85,
+      "last_line": 87,
+      "leaf_start": "5a",
+      "leaf_end": "5a",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-006",
+      "first_line": 89,
+      "last_line": 91,
+      "leaf_start": "5b",
+      "leaf_end": "5b",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-007",
+      "first_line": 92,
+      "last_line": 94,
+      "leaf_start": "5b",
+      "leaf_end": "5b",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-008",
+      "first_line": 95,
+      "last_line": 96,
+      "leaf_start": "5b",
+      "leaf_end": "5b",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-009",
+      "first_line": 98,
+      "last_line": 101,
+      "leaf_start": "6a",
+      "leaf_end": "6a",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-010",
+      "first_line": 102,
+      "last_line": 108,
+      "leaf_start": "6a",
+      "leaf_end": "6b",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-011",
+      "first_line": 242,
+      "last_line": 250,
+      "leaf_start": "14b",
+      "leaf_end": "15a",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-012",
+      "first_line": 268,
+      "last_line": 273,
+      "leaf_start": "16a",
+      "leaf_end": "16a",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-013",
+      "first_line": 275,
+      "last_line": 284,
+      "leaf_start": "16b",
+      "leaf_end": "17a",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-014",
+      "first_line": 285,
+      "last_line": 290,
+      "leaf_start": "17a",
+      "leaf_end": "17a",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-015",
+      "first_line": 309,
+      "last_line": 313,
+      "leaf_start": "18a",
+      "leaf_end": "18b",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-016",
+      "first_line": 321,
+      "last_line": 329,
+      "leaf_start": "19a",
+      "leaf_end": "19b",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-017",
+      "first_line": 349,
+      "last_line": 351,
+      "leaf_start": "20b",
+      "leaf_end": "20b",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-018",
+      "first_line": 352,
+      "last_line": 356,
+      "leaf_start": "20b",
+      "leaf_end": "21a",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-019",
+      "first_line": 357,
+      "last_line": 368,
+      "leaf_start": "21a",
+      "leaf_end": "21b",
+      "disposition": "included_xue_annotation_individual"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-020",
+      "first_line": 231,
+      "last_line": 237,
+      "leaf_start": "14a",
+      "leaf_end": "14a",
+      "disposition": "quarantined_prior_quotation"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-021",
+      "first_line": 419,
+      "last_line": 421,
+      "leaf_start": "24b",
+      "leaf_end": "24b",
+      "disposition": "nonindividual_formula_experience_and_rule"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-022",
+      "first_line": 558,
+      "last_line": 563,
+      "leaf_start": "32a",
+      "leaf_end": "32b",
+      "disposition": "quarantined_prior_quotation"
+    }
+  ],
+  "subunit_annotations": [
+    {
+      "annotation_id": "XJ07-WKJY-074-020-B48-a",
+      "parent_candidate_id": "XJ07-WKJY-074-020",
+      "kind": "prior_named_case",
+      "note": "史氏母為引案主患者；保留整段父記錄，以下僧人為內嵌自述，不重複累加此段",
+      "source_spans": [
+        {
+          "line": 231,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 21
+        },
+        {
+          "line": 232,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 21
+        },
+        {
+          "line": 233,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 21
+        },
+        {
+          "line": 234,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 21
+        },
+        {
+          "line": 235,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 21
+        },
+        {
+          "line": 236,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 21
+        },
+        {
+          "line": 237,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 17
+        }
+      ],
+      "count_as_new_mainline_case": false,
+      "relationship": "component_of_existing_parent"
+    },
+    {
+      "annotation_id": "XJ07-WKJY-074-020-B48-b",
+      "parent_candidate_id": "XJ07-WKJY-074-020",
+      "kind": "embedded_prior_individual_anecdote",
+      "note": "僧人回述自己曾患瘡；非史氏母病程，亦非薛氏親診",
+      "source_spans": [
+        {
+          "line": 234,
+          "leaf": "14a",
+          "start_char": 3,
+          "end_char_exclusive": 19
+        }
+      ],
+      "count_as_new_mainline_case": false,
+      "relationship": "nested_in_parent_a"
+    },
+    {
+      "annotation_id": "XJ07-WKJY-074-021-B48-a",
+      "parent_candidate_id": "XJ07-WKJY-074-021",
+      "kind": "ambiguous_prior_formula_experience",
+      "note": "泛稱有人，有症與療效但個體性不足，保留待裁定",
+      "source_spans": [
+        {
+          "line": 419,
+          "leaf": "24b",
+          "start_char": 9,
+          "end_char_exclusive": 21
+        },
+        {
+          "line": 420,
+          "leaf": "24b",
+          "start_char": 1,
+          "end_char_exclusive": 4
+        }
+      ],
+      "count_as_new_mainline_case": false,
+      "relationship": "component_of_existing_parent"
+    },
+    {
+      "annotation_id": "XJ07-WKJY-074-021-B48-b",
+      "parent_candidate_id": "XJ07-WKJY-074-021",
+      "kind": "general_formula_comment",
+      "note": "用法及蛇咬泛治，非另一個別案",
+      "source_spans": [
+        {
+          "line": 420,
+          "leaf": "24b",
+          "start_char": 4,
+          "end_char_exclusive": 21
+        },
+        {
+          "line": 421,
+          "leaf": "24b",
+          "start_char": 1,
+          "end_char_exclusive": 13
+        }
+      ],
+      "count_as_new_mainline_case": false,
+      "relationship": "component_of_existing_parent"
+    },
+    {
+      "annotation_id": "XJ07-WKJY-074-022-B48-a",
+      "parent_candidate_id": "XJ07-WKJY-074-022",
+      "kind": "prior_individual_candidate",
+      "note": "鼻衄後背疽，明示病程；前人引案",
+      "source_spans": [
+        {
+          "line": 558,
+          "leaf": "32a",
+          "start_char": 1,
+          "end_char_exclusive": 21
+        },
+        {
+          "line": 559,
+          "leaf": "32a",
+          "start_char": 0,
+          "end_char_exclusive": 21
+        },
+        {
+          "line": 560,
+          "leaf": "32a",
+          "start_char": 0,
+          "end_char_exclusive": 20
+        }
+      ],
+      "count_as_new_mainline_case": false,
+      "relationship": "component_of_existing_parent"
+    },
+    {
+      "annotation_id": "XJ07-WKJY-074-022-B48-b",
+      "parent_candidate_id": "XJ07-WKJY-074-022",
+      "kind": "prior_individual_candidate_boundary_uncertain",
+      "note": "另有患缺字者，痛徹嘔，非首案延續；個體邊界待核",
+      "source_spans": [
+        {
+          "line": 560,
+          "leaf": "32a",
+          "start_char": 20,
+          "end_char_exclusive": 21
+        },
+        {
+          "line": 561,
+          "leaf": "32a",
+          "start_char": 0,
+          "end_char_exclusive": 19
+        }
+      ],
+      "count_as_new_mainline_case": false,
+      "relationship": "component_of_existing_parent"
+    },
+    {
+      "annotation_id": "XJ07-WKJY-074-022-B48-c",
+      "parent_candidate_id": "XJ07-WKJY-074-022",
+      "kind": "general_comment",
+      "note": "引案後解惑評論，非個案",
+      "source_spans": [
+        {
+          "line": 561,
+          "leaf": "32a",
+          "start_char": 19,
+          "end_char_exclusive": 28
+        },
+        {
+          "line": 563,
+          "leaf": "32b",
+          "start_char": 0,
+          "end_char_exclusive": 12
+        }
+      ],
+      "count_as_new_mainline_case": false,
+      "relationship": "component_of_existing_parent"
+    }
+  ],
+  "noncase_examples": [
+    {
+      "start_line": 141,
+      "end_line": 155,
+      "kind": "general_method_and_aggregate_efficacy",
+      "first_leaf": "8a",
+      "last_leaf": "9a"
+    },
+    {
+      "start_line": 194,
+      "end_line": 200,
+      "kind": "generalized_first_person_experience",
+      "first_leaf": "12a",
+      "last_leaf": "12a"
+    },
+    {
+      "start_line": 206,
+      "end_line": 212,
+      "kind": "general_commentary",
+      "first_leaf": "12b",
+      "last_leaf": "13a"
+    },
+    {
+      "start_line": 257,
+      "end_line": 266,
+      "kind": "general_prognostic_discourse",
+      "first_leaf": "15b",
+      "last_leaf": "16a"
+    },
+    {
+      "start_line": 313,
+      "end_line": 320,
+      "kind": "general_comment_after_015",
+      "first_leaf": "18b",
+      "last_leaf": "19a"
+    },
+    {
+      "start_line": 343,
+      "end_line": 347,
+      "kind": "generalized_observed_experience",
+      "first_leaf": "20a",
+      "last_leaf": "20b"
+    },
+    {
+      "start_line": 360,
+      "end_line": 365,
+      "kind": "embedded_discussion_in_019",
+      "first_leaf": "21a",
+      "last_leaf": "21b"
+    },
+    {
+      "start_line": 422,
+      "end_line": 425,
+      "kind": "generalized_first_person_formula_experience",
+      "first_leaf": "24b",
+      "last_leaf": "24b"
+    },
+    {
+      "start_line": 531,
+      "end_line": 555,
+      "kind": "prior_author_general_treatment_outline",
+      "first_leaf": "30b",
+      "last_leaf": "32a"
+    },
+    {
+      "start_line": 564,
+      "end_line": 566,
+      "kind": "general_prevalence_comment",
+      "first_leaf": "32b",
+      "last_leaf": "32b"
+    },
+    {
+      "start_line": 600,
+      "end_line": 666,
+      "kind": "formula_and_procedure_cross_reference_index",
+      "first_leaf": "34b",
+      "last_leaf": "38a"
+    }
+  ],
+  "counts": {
+    "mainline_before": 3620,
+    "mainline_after": 3620,
+    "pending_xj04": 182,
+    "three_volume_related": 58
+  },
+  "limitations": [
+    "existing source redistribution exceptions retained; no new full case text copied",
+    "all scope findings apply to electronic witness only",
+    "prior quoted subunits not counted as new Xue-related individual cases",
+    "no expert adjudication or full cross-work dedup"
+  ]
+}
