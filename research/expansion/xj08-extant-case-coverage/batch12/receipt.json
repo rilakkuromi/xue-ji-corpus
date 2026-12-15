@@ -1,0 +1,63 @@
+{
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "8219bda9614ab26ff945ad877d41ba2dc523d681",
+  "lines_scanned": [
+    1,
+    672
+  ],
+  "leaf_range": [
+    "1a",
+    "37b"
+  ],
+  "work_volume": 5,
+  "sections": {
+    "鶴膝行遲": 3,
+    "齒遲": 2,
+    "咬牙": 10,
+    "語遲": 3,
+    "瘖": 7,
+    "滯頥": 9,
+    "腹痛": 5,
+    "腹脹": 8,
+    "癖塊痞結": 6,
+    "積滯": 9
+  },
+  "records": 62,
+  "new_records": 59,
+  "prior_records_retained": 3,
+  "prior_ids": [
+    "XJ03-WYG058-C001",
+    "XJ03-WYG058-C002",
+    "XJ03-WYG058-C003"
+  ],
+  "first_person_candidates": 19,
+  "context_candidates": 40,
+  "explicit_other_practitioner": 3,
+  "verified_source_span_records": 62,
+  "whole_work_registered_candidates": 239,
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "pairs": {
+    "CORE": 94984,
+    "WYG055": 2356,
+    "MYZ05": 2976,
+    "WYG056": 2852,
+    "WYG057": 4712,
+    "WYG058_current": 1891
+  },
+  "threshold_hits": 27,
+  "reviews": {
+    "strong_parallel_candidate": 15,
+    "possible_parallel_more_evidence_needed": 2,
+    "weak_overlap_not_merged": 7,
+    "attribution_or_identity_conflict_not_merged": 3
+  },
+  "method": "Complete multiline CORE case prose; Unicode Han trigram containment >=0.30; all threshold hits read; no merge",
+  "limitations": [
+    "保留旧XJ03三ID、证据定位及其既有图读状态；本轮未新图读",
+    "L0391余/先君归属冲突；L0606张/姚仪部姓氏冲突；六君/四君及天麻散/天南星散异文待图读",
+    "055 L0314及L0343为源文本实有两处重出，已回读确认",
+    "阈值未命中不能排除重出；54及63既有候选、其余专项尚未全量比对"
+  ],
+  "next": "四库59卷首"
+}
