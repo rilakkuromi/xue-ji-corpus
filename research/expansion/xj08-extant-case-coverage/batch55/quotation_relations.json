@@ -1,0 +1,177 @@
+{
+  "schema": "xj08-b55-quotation-relations-v1",
+  "base": "25b30467055703634574c3c8ceceb0f8489d1279",
+  "records": [
+    {
+      "id": "B55-Q01",
+      "lead": "BIB35-U6",
+      "status": "strong_parallel",
+      "later": {
+        "url": "https://zh.wikisource.org/wiki/續名醫類案_(四庫全書本)/卷60",
+        "section": "蟲獸傷",
+        "locator": "立齋父嘗睡間有蟲入耳"
+      },
+      "targets": [
+        {
+          "id": "XJ08-WKXF-JC-L0590-1",
+          "role": "father_as_patient",
+          "source": "batch53/wkxf_candidates.json"
+        }
+      ],
+      "notes": "先君改稱立齋父；父親是患者，不能從原文認定薛己親診。卷22耳門沒有單獨轉錄父親的個別經歷。"
+    },
+    {
+      "id": "B55-Q02",
+      "lead": "BIB35-U6",
+      "status": "strong_parallel",
+      "later": [
+        {
+          "url": "https://zh.wikisource.org/wiki/續名醫類案_(四庫全書本)/卷60",
+          "section": "蟲獸傷",
+          "locator": "百戶張錦"
+        },
+        {
+          "url": "https://zh.wikisource.org/wiki/續名醫類案_(四庫全書本)/卷22",
+          "section": "耳",
+          "locator": "薛立齋治一人耳內不時作痛"
+        }
+      ],
+      "targets": [
+        {
+          "id": "XJ08-WKXF-JC-L0590-2",
+          "source": "batch53/wkxf_candidates.json"
+        }
+      ],
+      "notes": "卷22匿名、卷60具名百戶張錦；病程、診察、轉歸一致。提要所指重出對應張錦而非父案；卷22另收一般方法。卷60自註承認耳門亦收。保留兩處引案，不新增患者。"
+    },
+    {
+      "id": "B55-Q03",
+      "status": "strong_parallel_name_variant",
+      "later": {
+        "url": "https://zh.wikisource.org/wiki/續名醫類案_(四庫全書本)/卷60",
+        "section": "蟲獸傷",
+        "locator": "立齋治陳鑑居庸闗人"
+      },
+      "targets": [
+        {
+          "id": "XJ08-WKXF-JC-L0579-1",
+          "source": "batch53/wkxf_candidates.json"
+        }
+      ],
+      "notes": "陳鑑／陳鎰姓名異文；籍貫、被螫部位、症候和治療次序及轉歸均一致，需圖校，不改姓名。"
+    },
+    {
+      "id": "B55-Q04",
+      "status": "strong_parallel_group",
+      "later": {
+        "url": "https://zh.wikisource.org/wiki/續名醫類案_(四庫全書本)/卷60",
+        "section": "蟲獸傷",
+        "locator": "薛母及薛皆嘗被螫"
+      },
+      "targets": [
+        {
+          "id": "XJ08-WKXF-JC-L0579-6",
+          "source": "batch53/wkxf_candidates.json",
+          "counted": false
+        }
+      ],
+      "notes": "母與敘述者群組經驗；不拆計個人。"
+    },
+    {
+      "id": "B55-Q05",
+      "status": "strong_parallel",
+      "later": {
+        "url": "https://zh.wikisource.org/wiki/續名醫類案_(四庫全書本)/卷60",
+        "section": "蟲獸傷",
+        "locator": "薛母又嘗為蜈蚣傷指"
+      },
+      "targets": [
+        {
+          "id": "XJ08-WKXF-JC-L0579-2",
+          "source": "batch53/wkxf_candidates.json"
+        }
+      ],
+      "notes": "另一次母親受傷，區別共同受螫，不推定治療者。"
+    },
+    {
+      "id": "B55-Q06",
+      "lead": "BIB35-U3",
+      "status": "strong_parallel_existing_xj04_pending_qa",
+      "later": {
+        "url": "https://zh.wikisource.org/wiki/續名醫類案_(四庫全書本)/卷05",
+        "locator": "四肢不能伸"
+      },
+      "targets": [
+        {
+          "id": "XJ04-WYG27-L0126",
+          "ref": "2a43d4c0e6d3f0a9763737eca510461a3acd8ea2",
+          "path": "research/expansion/xj04-furen-liangfang/batch02/candidate_cases.jsonl",
+          "leaf": "7b",
+          "lines": [
+            126,
+            129
+          ],
+          "url": "https://zh.wikisource.org/wiki/薛氏醫案_(四庫全書本)/卷27"
+        }
+      ],
+      "notes": "半年、脈象、用方次序、四劑及兩月均對應；續本瘲症、原候選瘈症，須原件裁定。原ID不變，QA-01未解除。"
+    },
+    {
+      "id": "B55-Q07",
+      "lead": "BIB35-U5",
+      "status": "strong_parallel_source_id_pending",
+      "later": [
+        {
+          "url": "https://zh.wikisource.org/wiki/續名醫類案_(四庫全書本)/卷27",
+          "locator": "一婦人素清苦因驚而顛"
+        },
+        {
+          "url": "https://zh.wikisource.org/wiki/證治準繩_(四庫全書本)/卷059",
+          "locator": "素清苦因驚而顛"
+        }
+      ],
+      "targets": [
+        {
+          "url": "https://jicheng.tw/tcm/book/%E6%A0%A1%E8%A8%BB%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9/index.html",
+          "locator": "卷三 婦人風邪顛狂方論第十四 附治驗"
+        }
+      ],
+      "notes": "三個文本的誘因、病程與處置、三斤餘結果吻合；校注本另有互見。XJ04三候選文件182條按特徵詞未命中，不等於確認漏案；版本映射、固定底本及QA待核。"
+    },
+    {
+      "id": "B55-Q08",
+      "lead": "BIB35-U1",
+      "status": "possible_parallel_first_stage_only",
+      "later": {
+        "url": "https://zh.wikisource.org/wiki/續名醫類案_(四庫全書本)/卷47",
+        "locator": "小兒腹內結塊或作痛上攻"
+      },
+      "targets": [
+        {
+          "id": "XJ08-BYCY20-WYG061-L0599",
+          "source": "batch17/candidates.jsonl",
+          "leaf": "33b",
+          "lines": [
+            599,
+            600
+          ],
+          "url": "https://zh.wikisource.org/wiki/薛氏醫案_(四庫全書本)/卷61"
+        },
+        {
+          "id": "XJ08-WYG052-L0090",
+          "source": "batch39/volume52_candidates.json",
+          "leaf": "5b",
+          "lines": [
+            90,
+            91
+          ],
+          "url": "https://zh.wikisource.org/wiki/薛氏醫案_(四庫全書本)/卷52"
+        }
+      ],
+      "notes": "兩個原候選與引案首段的腹塊、小便、兩方高度關聯，但引案另載消鑠發熱作渴及第二階段治療，未找到該段原著確切對應；保留可能重出，不合併或新增。"
+    }
+  ],
+  "new_mainline_records": 0,
+  "mainline": 3975,
+  "pending_xj04": 182
+}
