@@ -1,0 +1,173 @@
+{
+  "batch_id": "VFC-B029",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "e718616227b32e57859a7ffdceba56c94b264376",
+  "new_batch_commit": "368ca3244fcb6101878e0239cdeefde89d101c5f",
+  "new_batch_blob": "1ba86b893213477b1c558a8bccab3fc154171157",
+  "index_checkpoint": "ee7b5f07891902e1ca3df6b06c233d73e6f72d25",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 556,
+  "new_records": 20,
+  "cumulative_new_records": 576,
+  "total_translated": 736,
+  "missing": 796,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 205,
+      "missing": 52,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 423,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "wksy_volume_counts": {
+    "1": {
+      "total": 39,
+      "translated": 39,
+      "missing": 0
+    },
+    "2": {
+      "total": 118,
+      "translated": 118,
+      "missing": 0
+    },
+    "3": {
+      "total": 120,
+      "translated": 68,
+      "missing": 52
+    }
+  },
+  "next_batch": "VFC-B030",
+  "next_pending_case_id": "XJ-WKSY-C-V3-P099-1",
+  "prior_ci": [
+    {
+      "batch": "B024",
+      "commit": "6b230a5d29d09f2a798b2291c805daa9341621db",
+      "runs": [
+        {
+          "id": 49488138176,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B025",
+      "commit": "2ac049b2b4a2a9dc9c96d1fb0a75f0efc8c25793",
+      "runs": [
+        {
+          "id": 49488916344,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B026",
+      "commit": "e34cc1eb83b8813e317c2d8a070c3ab523084e54",
+      "runs": [
+        {
+          "id": 49490286206,
+          "status": "queued",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B027",
+      "commit": "4ce1065980469cd219b7419a88c4a0ee49063dd8",
+      "runs": [
+        {
+          "id": 49490774574,
+          "status": "queued",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B028",
+      "commit": "e718616227b32e57859a7ffdceba56c94b264376",
+      "runs": [
+        {
+          "id": 49491327413,
+          "status": "queued",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "20 frozen texts extracted from fixed CORE; blob, source locations and span lengths checked; first 20 prior pending IDs in order; exact batch readback",
+    "1532 unique coverage IDs and 796 ordered pending IDs; all 1512 other coverage lines unchanged, including all 716 previous translation refs; 7 exclusion flags unchanged; new clinical flags false",
+    "Remote coverage and pending exact readback; new references point to fixed batch commit/blob/line",
+    "P062 incomplete recovery; P064 separate time periods; P067 historical dates and terminal statement; P068 advice not actual medication; P073 ambiguous 不起 and counterfactual; P078 安; P089 impending not actual spasm; P097 general commentary; P098 patient expectation versus actual recovery"
+  ],
+  "violations": [],
+  "limitations": [
+    "No independent expert review, new scan verification or local full corpus validation.",
+    "Historical high-risk interventions and dosage retained in frozen source; translation does not repeat operational dosage.",
+    "CI requires separate verification."
+  ]
+}
