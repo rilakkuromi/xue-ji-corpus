@@ -1,0 +1,37 @@
+{
+  "source_blob": "61330db0997a64eff46ca2f96d8531e8b3cad722",
+  "source_ref": "f9ac61301a1fcc388b41a05571cf7c3d32a4dee6",
+  "source_lines_scanned": [
+    186,
+    816
+  ],
+  "source_leaf_range": [
+    "11a",
+    "45b"
+  ],
+  "source_span_replay": "42/42 individual spans and 1/1 group exact; no overlaps; Unicode code point offsets zero based, end exclusive",
+  "counts": {
+    "records": 42,
+    "first_person_judgment_or_management_candidates": 20,
+    "context_candidates": 20,
+    "explicit_other_practitioner": 2,
+    "group_records": 1,
+    "group_mentioned_individuals": 4,
+    "confirmed_xue_ji": null,
+    "confirmed_independent": null
+  },
+  "volume05": {
+    "records": 48,
+    "first_person_judgment_or_management_candidates": 23,
+    "first_person_observation_candidates": 1,
+    "context_candidates": 22,
+    "explicit_other_practitioner": 2,
+    "group_records": 1
+  },
+  "next": "卷五重出筛查与卷六 KR3e0070_025.txt 卷端；卷五首轮已至卷尾",
+  "limitations": [
+    "首轮文献候选，不代表终审独立病例",
+    "未做跨书重出计算及图读",
+    "第665–805行序次丹溪小儿痘疮治法为通论、方治及注层；本次未识别明确个别病例，须第二轮查漏"
+  ]
+}
