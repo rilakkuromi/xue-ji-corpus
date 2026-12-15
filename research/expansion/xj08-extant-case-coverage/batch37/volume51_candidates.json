@@ -6,7 +6,8 @@
     "path": "KR3e0070_051.txt",
     "blob": "0463707a276a625e17f2483237239a771d3d37ae",
     "raw_lines": 241,
-    "source_attribution": "Kanseki Repository KR3e0070, CC BY-SA 4.0 research derivative; source glyphs retained"
+    "source_attribution": "Kanseki Repository KR3e0070, CC BY-SA 4.0 research derivative; source glyphs retained",
+    "offset_convention": "zero-based Unicode code points in each raw physical line before terminal ¶, exclusive end; leading layout spaces excluded by selected span; page markers excluded"
   },
   "coverage": "1–241, entire electronic volume 51",
   "counts": {
@@ -277,14 +278,14 @@
           "line": 87,
           "leaf": "5a",
           "start_char": 1,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "愚治一小兒毎飲食失節或外驚所忤即吐㵼𤼵搐"
         },
         {
           "line": 89,
           "leaf": "5b",
           "start_char": 1,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "服鎮驚化痰等藥而愈後𤼵搐益甚飲食不進雖參"
         },
         {
@@ -434,7 +435,7 @@
           "line": 102,
           "leaf": "6a",
           "start_char": 1,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "一小兒傷食嘔吐𤼵熱面赤服消導之劑飲食已消"
         },
         {
@@ -599,7 +600,7 @@
           "line": 166,
           "leaf": "9b",
           "start_char": 0,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "杜氏子五歳仲冬咳𠻳吐痰此風寒傷肺也用麻黄丸"
         },
         {
@@ -649,7 +650,7 @@
           "line": 171,
           "leaf": "10a",
           "start_char": 0,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "李運使孫八歳咳𠻳胸滿短氣或謂肺經有熱用竹葉"
         },
         {
@@ -699,7 +700,7 @@
           "line": 175,
           "leaf": "10a",
           "start_char": 0,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "張氏孫九歳喘𠻳悶亂飲水不止食不能下或用涼藥"
         },
         {
@@ -742,7 +743,7 @@
           "line": 179,
           "leaf": "10b",
           "start_char": 0,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "段齋郎子四歳病𠻳身熱吐痰數日咯血或用甘桔湯"
         },
         {
@@ -763,7 +764,7 @@
           "line": 182,
           "leaf": "10b",
           "start_char": 0,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "有熱故也况痰實上攻亦使𤼵搐故宜先下其痰隨補"
         },
         {
@@ -834,7 +835,7 @@
           "line": 190,
           "leaf": "11a",
           "start_char": 1,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "𠻳吐痰面赤盜汗此前藥復損腎氣虚火爍肺而為"
         },
         {
@@ -877,7 +878,7 @@
           "line": 193,
           "leaf": "11a",
           "start_char": 1,
-          "end_char_exclusive": 23,
+          "end_char_exclusive": 21,
           "quote": "愚治一小兒感冐咳𠻳𤼵散過度喘促不食痰中有"
         },
         {
@@ -891,7 +892,7 @@
           "line": 195,
           "leaf": "11a",
           "start_char": 1,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "散黄連枳實之𩔖痰喘目劄四肢抽搐變慢脾風而"
         },
         {
@@ -927,7 +928,7 @@
           "line": 198,
           "leaf": "11b",
           "start_char": 1,
-          "end_char_exclusive": 23,
+          "end_char_exclusive": 21,
           "quote": "一小兒傷風咳𠻳𤼵熱服解表之劑加喘促出汗余"
         },
         {
@@ -941,7 +942,7 @@
           "line": 200,
           "leaf": "11b",
           "start_char": 1,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "信乃服二陳桑杏桔梗枳殻前症益甚又加𤼵搐痰"
         },
         {
@@ -977,7 +978,7 @@
           "line": 202,
           "leaf": "11b",
           "start_char": 1,
-          "end_char_exclusive": 23,
+          "end_char_exclusive": 21,
           "quote": "一小兒母有哮病因勞即𤼵兒飲其乳亦𠻳用六君"
         },
         {
@@ -1013,7 +1014,7 @@
           "line": 206,
           "leaf": "12a",
           "start_char": 1,
-          "end_char_exclusive": 23,
+          "end_char_exclusive": 21,
           "quote": "一小兒傷食𤼵熱抽搐嘔吐氣喘痰𠻳屬脾肺氣虚"
         },
         {
@@ -1056,14 +1057,14 @@
           "line": 209,
           "leaf": "12a",
           "start_char": 1,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "一小兒咳𠻳因其母素食膏粱炙煿所致用東垣清"
         },
         {
           "line": 210,
           "leaf": "12a",
           "start_char": 1,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "胃散而愈後其母因怒咳𠻳脇痛其子亦然母服小"
         },
         {
@@ -1099,7 +1100,7 @@
           "line": 212,
           "leaf": "12a",
           "start_char": 1,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "一小兒傷風咳𠻳或行表散化痰反加痰盛肚腹膨"
         },
         {
@@ -1113,7 +1114,7 @@
           "line": 215,
           "leaf": "12b",
           "start_char": 1,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "加桔梗一劑頓愈三日後仍𠻳鼻流清涕此復傷風"
         },
         {
@@ -1149,7 +1150,7 @@
           "line": 217,
           "leaf": "12b",
           "start_char": 1,
-          "end_char_exclusive": 23,
+          "end_char_exclusive": 21,
           "quote": "一小兒咳𠻳痰涎上湧服清氣化痰藥反五更痰𠻳"
         },
         {
@@ -1192,7 +1193,7 @@
           "line": 221,
           "leaf": "12b",
           "start_char": 1,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "一小兒喘𠻳胸腹膨脹泄㵼不食此因飲食傷脾而"
         },
         {
@@ -1228,7 +1229,7 @@
           "line": 224,
           "leaf": "13a",
           "start_char": 1,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "一小兒痰涎上湧則咳𠻳面色黄白服清肺之藥不"
         },
         {
@@ -1286,7 +1287,7 @@
           "line": 63,
           "leaf": "4a",
           "start_char": 1,
-          "end_char_exclusive": 23,
+          "end_char_exclusive": 22,
           "quote": "𤼵熱作渴飲冷者屬陽症宜清凉之劑若手足並冷作"
         },
         {
@@ -1335,7 +1336,7 @@
           "line": 219,
           "leaf": "12b",
           "start_char": 4,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "若因痰積而咳𠻳者但健脾消食其痰自化"
         },
         {
@@ -1356,14 +1357,14 @@
           "line": 226,
           "leaf": "13a",
           "start_char": 17,
-          "end_char_exclusive": 22,
+          "end_char_exclusive": 21,
           "quote": "大抵因𠻳"
         },
         {
           "line": 227,
           "leaf": "13a",
           "start_char": 1,
-          "end_char_exclusive": 20,
+          "end_char_exclusive": 19,
           "quote": "而生痰者當治其肺因痰而致𠻳者當理其脾"
         }
       ],
@@ -1371,11 +1372,13 @@
     }
   ],
   "verification": {
-    "span_replay": "pass",
+    "span_replay": "pass_unicode_code_points",
     "nonoverlap": "pass",
     "case_count": 26,
     "independent_patients": null,
     "scan": "not_started",
-    "cross_work": "pending"
+    "cross_work": "pending",
+    "unicode_offset_adjusted_spans": 26,
+    "covered_code_points": 1781
   }
 }
