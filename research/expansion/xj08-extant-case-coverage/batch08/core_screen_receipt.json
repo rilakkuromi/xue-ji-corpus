@@ -1,0 +1,28 @@
+{
+  "source_commit": "acc1815cf62fbae47a3b26b894cd7812b85fc6df",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "core_rows": 1532,
+  "source_rows": 38,
+  "pairs": 58216,
+  "bycy_pairs": 4522,
+  "threshold_hits": 4,
+  "hits_by_work": {
+    "NKZY": 0,
+    "NKCZ": 0,
+    "WKSY": 0,
+    "LZWKFH": 0,
+    "KCLY": 0,
+    "ZTLY": 0,
+    "LYJY": 0,
+    "BYCY": 4
+  },
+  "method": "actual case prose, Unicode trigrams, limited variant mapping; retain all containment >=0.30 plus overall and BYCY top3",
+  "review_status": "pending_core_hit_reading",
+  "within_work_and_myz_reviews": {
+    "exact_documentary_repeat": 2,
+    "strong_parallel_candidate": 10,
+    "possible_parallel_more_evidence_needed": 1,
+    "weak_overlap_not_merged": 1
+  }
+}
