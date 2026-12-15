@@ -1,0 +1,301 @@
+{
+ "source": "kanripo/KR3e0078",
+ "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+ "range": [
+  15,
+  29
+ ],
+ "method": "Broad explicit aliases including bare 薛, 立齋 and variants; adjacent physical-line join checks (excluding page-marker boundaries); one row per starting physical line, +/-3 physical lines. Not complete cases; attribution and duplicate adjudication required. Expanded regex may yield false positives.",
+ "volumes": [
+  {
+   "volume": 15,
+   "path": "KR3e0078_015.txt",
+   "blob": "bb466334d100aeec863f76251ae1d660acf32cba",
+   "lines": 1374,
+   "hits": 1
+  },
+  {
+   "volume": 16,
+   "path": "KR3e0078_016.txt",
+   "blob": "ea4da1905640898a4411fe31acb563e19dcf1332",
+   "lines": 1140,
+   "hits": 0
+  },
+  {
+   "volume": 17,
+   "path": "KR3e0078_017.txt",
+   "blob": "4c33ec1739797e9cf734d5ce7a1bed39eba01263",
+   "lines": 942,
+   "hits": 8
+  },
+  {
+   "volume": 18,
+   "path": "KR3e0078_018.txt",
+   "blob": "d01d8ce81b942c986f6ef9620536f2dfc6c190d5",
+   "lines": 978,
+   "hits": 0
+  },
+  {
+   "volume": 19,
+   "path": "KR3e0078_019.txt",
+   "blob": "9a188a1a6f6d72ba073f4dbc8aa1f17f6f9c821c",
+   "lines": 1230,
+   "hits": 0
+  },
+  {
+   "volume": 20,
+   "path": "KR3e0078_020.txt",
+   "blob": "f15b222741d610760c209e56289acbe0618263ad",
+   "lines": 1608,
+   "hits": 1
+  },
+  {
+   "volume": 21,
+   "path": "KR3e0078_021.txt",
+   "blob": "ece7b894c6ee72e4ffe66a2361015c20148a72fd",
+   "lines": 888,
+   "hits": 1
+  },
+  {
+   "volume": 22,
+   "path": "KR3e0078_022.txt",
+   "blob": "2de1cbb150b5aa7c22f7323003271f31ff1c2798",
+   "lines": 1338,
+   "hits": 1
+  },
+  {
+   "volume": 23,
+   "path": "KR3e0078_023.txt",
+   "blob": "99c2d75f6e786fa6fc28c669ce4fc9ea39d29d71",
+   "lines": 906,
+   "hits": 0
+  },
+  {
+   "volume": 24,
+   "path": "KR3e0078_024.txt",
+   "blob": "e773b4b02fa378b0b7397a0e051b4056b0837f11",
+   "lines": 1554,
+   "hits": 1
+  },
+  {
+   "volume": 25,
+   "path": "KR3e0078_025.txt",
+   "blob": "09457400d130ce059c8e85ed46a66f0413730ef3",
+   "lines": 1338,
+   "hits": 0
+  },
+  {
+   "volume": 26,
+   "path": "KR3e0078_026.txt",
+   "blob": "fd5b35bb19d1453f206d527b441103904855e829",
+   "lines": 1356,
+   "hits": 0
+  },
+  {
+   "volume": 27,
+   "path": "KR3e0078_027.txt",
+   "blob": "385e2229a78cf09e49c9950aaaf1cbca3419b762",
+   "lines": 996,
+   "hits": 0
+  },
+  {
+   "volume": 28,
+   "path": "KR3e0078_028.txt",
+   "blob": "d83fff68b2e58bb3fd5599391a2dd300fdafc2b8",
+   "lines": 1392,
+   "hits": 1
+  },
+  {
+   "volume": 29,
+   "path": "KR3e0078_029.txt",
+   "blob": "b1bf519d606b826ba429a3e4245e5b7249de5855",
+   "lines": 1266,
+   "hits": 0
+  }
+ ],
+ "mentions": [
+  {
+   "id": "XJ08-ZZZS-WYG015-L0715",
+   "volume": 15,
+   "line": 715,
+   "leaf": "KR3e0078_WYG_015-40a",
+   "terms": [
+    "立齋"
+   ],
+   "context_first_line": 712,
+   "context_last_line": 718,
+   "context": "裏之翳明矣用以治病如鼓應桴也　凡赤脈翳初從¶\n上而下者屬太陽以太陽主表其病必連眉稜骨痛或¶\n腦頂痛或尖邊頭腫痛是也治法宜温之散之温則臘¶\n茶鹽川附等分煎服立愈戴立齋嘗以此證用川附一¶\n錢作一服隨愈一方附子半兩芽茶一大撮白芷一錢¶\n細辛川芎防風羌活荆芥各半錢煎服神效散則簡要¶\n<pb:KR3e0078_WYG_015-40b>¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG017-L0184",
+   "volume": 17,
+   "line": 184,
+   "leaf": "KR3e0078_WYG_017-10b",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 181,
+   "context_last_line": 187,
+   "context": "於耳也若腎虚而鳴者其鳴不甚其人多欲當見勞怯¶\n等證　丹溪云耳鳴因酒過者用大劑通聖散加枳殻¶\n柴胡大黄甘草南星桔梗青皮荆芥如不愈用四物湯¶\n　薛新甫云若血虚有火用四物加山梔柴胡若中氣¶\n虚弱用補中益氣湯若血氣俱虚用八珍湯加柴胡若¶\n怒便聾而或曰耳屬肝膽經氣實用小柴胡加芎歸山¶\n<pb:KR3e0078_WYG_017-11a>¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG017-L0249",
+   "volume": 17,
+   "line": 249,
+   "leaf": "KR3e0078_WYG_017-14a",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 246,
+   "context_last_line": 252,
+   "context": "謙甫云耳内生瘡者為足少隂是腎之經也其氣通於¶\n耳其經虚風熱乗之隨脉入於耳與氣相摶故令耳門¶\n生瘡也曽青散主之黄連散亦可　内服黍粘子湯¶\n薛新甫云耳瘡屬手少陽三焦經或足厥隂肝經血虚¶\n<pb:KR3e0078_WYG_017-14b>¶\n風熱或肝經燥火風熱或腎經風火等因若發熱焮痛¶\n屬少陽厥隂風熱用柴胡梔子散　内熱痒痛屬前二¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG017-L0265",
+   "volume": 17,
+   "line": 265,
+   "leaf": "KR3e0078_WYG_017-15a",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 262,
+   "context_last_line": 268,
+   "context": "鵝翎旋取塗之　又方柏白皮榆白皮桑白皮杏仁(湯/浸)¶\n(去/皮)各二兩甘草一兩羊腦髓半斤右剉以手腦髓煎令¶\n黄濾去滓於磁器盛每用鵝翎蘸藥塗之　蟲入耳¶\n薛新甫云先君嘗睡間有蟲入耳痛瞀將生薑擦猫鼻¶\n其尿自出取尿滴耳内蟲即出而愈又有百户張錦謂¶\n予曰耳内生瘡不時作痛痛而欲死痛止如故診其脉¶\n<pb:KR3e0078_WYG_017-15b>¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG017-L0363",
+   "volume": 17,
+   "line": 363,
+   "leaf": "KR3e0078_WYG_017-20b",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 360,
+   "context_last_line": 366,
+   "context": "審其平素只作肺熱治之清金瀉火清痰或丸藥噙化¶\n或末藥輕調緩服久服無不効矣此予所親見而治驗¶\n者其平素原無鼻塞舊證一時偶感風寒而致窒塞聲¶\n重或流清涕者自作風寒治薛新甫云前證若因饑飽¶\n勞役所傷脾胃發生之氣不能上升邪害空竅故不利¶\n而不聞香臭者宜養脾胃使陽氣上行則鼻通矣補中¶\n益氣湯之類是也　孫氏姑鼻不聞香臭有年矣後因¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG017-L0564",
+   "volume": 17,
+   "line": 564,
+   "leaf": "KR3e0078_WYG_017-31b",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 561,
+   "context_last_line": 567,
+   "context": "食熱物一湧一泄一汗十去其九次服黃連解毒湯十¶\n餘日皆釋(以上治/實熱)　服涼藥不愈者此酒色過度勞役¶\n不睡舌上光滑而無皮或因憂思損傷中氣虚火泛上¶\n無制用理中湯甚者加附子或官桂噙之　薛新甫云¶\n<pb:KR3e0078_WYG_017-32a>¶\n口瘡上焦實熱中焦虚寒下焦隂火各經傳變所致當¶\n分别治之如發熱作湯飲冷實熱也輕則用補中益氣¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG017-L0665",
+   "volume": 17,
+   "line": 665,
+   "leaf": "KR3e0078_WYG_017-37b",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 662,
+   "context_last_line": 668,
+   "context": "冐風寒或口吸寒冷致牙疼者皆外因也實熱隂虚火¶\n動骨蒸所致氣鬰血熱蟲蛀皆内因也硬物所支打擊¶\n<pb:KR3e0078_WYG_017-37b>¶\n等致皆不内外因也　薛新甫云濕熱甚而痛者承氣¶\n湯下之輕者清胃散調之大腸熱而齦腫痛者清胃散¶\n治之重則調胃湯清之六鬱而痛者越鞠丸解之中氣¶\n虚而痛者補中益氣湯補之思慮傷脾而痛者歸脾湯¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG017-L0849",
+   "volume": 17,
+   "line": 849,
+   "leaf": "KR3e0078_WYG_017-47b",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 846,
+   "context_last_line": 852,
+   "context": "漱又醋調五靈脂末烏賊骨真蒲黄末塗之服散肝經¶\n實熱之藥　脾熱則滑而胎脾閉則白胎如雪宜薄荷¶\n汁白蜜薑片揩之肝壅則血上湧宜蒲黄或槐花末摻¶\n之服清肝之藥　薛新甫云如口舌腫痛或狀如無皮¶\n或發熱作渴為中氣虚熱宜清熱補氣湯　若眼如煙¶\n觸體倦少食或午後益甚為隂血虚熱宜清熱補血湯¶\n　若咽痛舌瘡口乾足熱日晡益甚為腎經虚火宜六¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG017-L0904",
+   "volume": 17,
+   "line": 904,
+   "leaf": "KR3e0078_WYG_017-50b",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 901,
+   "context_last_line": 907,
+   "context": "令鋒極尖輕砭之日砭八九次出血約一二盞如此者¶\n三次漸覺血少痛減腫消夫舌者心之外候也心主血¶\n故血出則愈又諸痛痒瘡瘍皆屬心火燔針艾火皆失¶\n此義也　薛新甫云凡舌腫脹甚宜先刺舌尖或舌上¶\n或邊傍出血泄毒以救其急惟舌下亷泉穴此屬腎經¶\n雖宜出血亦當禁針慎之　舌强三因礬石散治風寒¶\n<pb:KR3e0078_WYG_017-51a>¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG020-L0294",
+   "volume": 20,
+   "line": 294,
+   "leaf": "KR3e0078_WYG_020-16b",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 291,
+   "context_last_line": 297,
+   "context": "　　　傷勞倦¶\n補中益氣湯(東/垣)¶\n　　黄蓍(病甚熱甚/者一錢)人參(三分有/嗽去之)甘草(炙五/分)當歸身(酒/製)¶\n　　橘皮　升麻　柴胡(各二/分)白术(三/分)　(薛新甫常用/方蓍參术各)¶\n<pb:KR3e0078_WYG_020-17a>¶\n　　　(一錢半歸一錢橘/七分柴升各五分)¶\n　水二盞煎至一盞量氣弱氣盛臨病斟酌水盞大小¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG021-L0752",
+   "volume": 21,
+   "line": 752,
+   "leaf": "KR3e0078_WYG_021-42a",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 749,
+   "context_last_line": 755,
+   "context": "　　子　山茱萸　山藥　牡丹皮(各一/兩)熟地黄(四兩/□碎)¶\n　　(酒拌/杵膏)¶\n　右為末和地黄煉蜜丸如桐子大毎服七八十丸空¶\n　心白湯下(濟生以附子為君/此薛新甫重定者)¶\n調胃白术澤瀉散(元/戎)　治痰病化為水氣傳為水鼓不¶\n<pb:KR3e0078_WYG_021-42b>¶\n　能食¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG022-L1227",
+   "volume": 22,
+   "line": 1227,
+   "leaf": "KR3e0078_WYG_022-68b",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 1224,
+   "context_last_line": 1230,
+   "context": "　　(研/)葛根　神麯(炒/)麥孽(炒/)山查　香附(各二/兩)¶\n　右為末蒸餅丸桐子大毎服五七十丸臨卧食後茶¶\n　湯下¶\n　薛新甫曰一男子素厚味胸滿痰盛余以膏梁之人¶\n　内多積熱與此丸服之而愈彼見有騐修合餽送脾¶\n　胃虚者無不受害¶\n飛礬丹　化痰神效¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG024-L0878",
+   "volume": 24,
+   "line": 878,
+   "leaf": "KR3e0078_WYG_024-49a",
+   "terms": [
+    "薛"
+   ],
+   "context_first_line": 875,
+   "context_last_line": 881,
+   "context": "治齒縫中血出¶\n　右以紙絍子蘸乾蟾酥少許於血出處按之立止¶\n　　　耳衂¶\n柴胡清肝散(薛/氏)　治肝膽三焦風熱瘡瘍或怒火憎寒¶\n　發熱或瘡毒結於兩耳前後或身外側至足或胸乳¶\n<pb:KR3e0078_WYG_024-49b>¶\n　小腹下或兩股内側至足等證¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG028-L1334",
+   "volume": 28,
+   "line": 1334,
+   "leaf": "KR3e0078_WYG_028-74b",
+   "terms": [
+    "薛"
+   ],
+   "context_first_line": 1331,
+   "context_last_line": 1337,
+   "context": "歸脾湯(濟/生)　治思慮過勞傷心脾健忘怔忡¶\n　　人參　　茯神　　龍眼肉　黄茋　　酸棗仁¶\n　　(炒/研)白术(各二/錢半)木香　　炙甘草(各五/分)¶\n　右水二鍾生薑五片紅棗一枚煎一鍾服無時薛新¶\n　甫加逺志當歸各一錢¶\n加味歸脾湯(即前方加牡丹皮山梔各一/錢治脾經血虚發熱等證)壽星丸(見癎/)¶\n小定志丸　　　　　　寧志膏(見狂/)¶",
+   "status": "mechanical_mention_not_adjudicated"
+  }
+ ],
+ "failures": []
+}
