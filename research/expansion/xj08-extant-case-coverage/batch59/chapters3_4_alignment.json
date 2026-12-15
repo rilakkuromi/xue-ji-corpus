@@ -1,0 +1,225 @@
+{
+  "schema": "xj08-b59-bianshu-chapters3-4-v1",
+  "source": {
+    "url": "https://jicheng.tw/tcm/book/%E8%96%9B%E6%A1%88%E8%BE%A8%E7%96%8F/index.html",
+    "access_date": "2026-12-15",
+    "locator": "retrieved webpage lines",
+    "coverage": [
+      152,
+      197
+    ],
+    "next_line": 198
+  },
+  "parallel_sources": [
+    "https://ctext.org/wiki.pl?chapter=845513&if=en",
+    "https://wk.100ke.info/zh-hant/薛氏醫案_(四庫全書本)/卷20"
+  ],
+  "entries": [
+    {
+      "case_line": 154,
+      "comment_line": 156,
+      "locator": "唐儀部",
+      "target": "XJ-NKZY-C-V1-P042-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "案文強平行；疏者推測無熱便溏，原案無此二項，不補作患者症狀。",
+      "new_case": false,
+      "id": "B59-BS-01"
+    },
+    {
+      "case_line": 158,
+      "comment_line": 159,
+      "locator": "李北川",
+      "target": "XJ-NKZY-C-V1-P043-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "原案同；疏者比較逍遙與補中，區別平素與暴怒病程。明醫雜著C008稱李孟卿、載左金丸三十粒；C038稱李儀部，症候與用方更詳，姓名與劑量不直接合併。",
+      "new_case": false,
+      "id": "B59-BS-02",
+      "other_parallel_candidates": [
+        {
+          "id": "XJ05-MYZ-V01-C008",
+          "ref": "f9ac61301a1fcc388b41a05571cf7c3d32a4dee6",
+          "path": "research/expansion/xj05-mingyi-zazhu/v01_case_candidates.jsonl"
+        },
+        {
+          "id": "XJ05-MYZ-V01-C038",
+          "ref": "f9ac61301a1fcc388b41a05571cf7c3d32a4dee6",
+          "path": "research/expansion/xj05-mingyi-zazhu/v01_case_candidates.jsonl"
+        }
+      ]
+    },
+    {
+      "case_line": 161,
+      "comment_line": 162,
+      "locator": "朱陽山",
+      "target": "XJ-NKZY-C-V1-P044-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "案文強平行；疏者以無黃中見青推論，原案未明記面色，不當作陰性體徵。",
+      "new_case": false,
+      "id": "B59-BS-03"
+    },
+    {
+      "case_line": 164,
+      "comment_line": 165,
+      "locator": "朱陽山之內",
+      "target": "XJ-NKZY-C-V1-P045-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "十餘年及癸卯、乙巳病程一致；外熱如的/如灼；評者從朝夕用方解義，不拆計不同患者。",
+      "new_case": false,
+      "id": "B59-BS-04"
+    },
+    {
+      "case_line": 166,
+      "comment_line": 168,
+      "locator": "沈尼文",
+      "target": "XJ-NKZY-C-V1-P046-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "敝寓/敝止、香附/木香、稍進/少進；明醫雜著C010亦載木香，惟方名與末段療程有差異，待版本校勘。疏者推測脈弱及餘滯，原案未載。",
+      "new_case": false,
+      "id": "B59-BS-05",
+      "other_parallel_candidates": [
+        {
+          "id": "XJ05-MYZ-V01-C010",
+          "ref": "f9ac61301a1fcc388b41a05571cf7c3d32a4dee6",
+          "path": "research/expansion/xj05-mingyi-zazhu/v01_case_candidates.jsonl"
+        }
+      ]
+    },
+    {
+      "case_line": 170,
+      "comment_line": 172,
+      "locator": "鬱結婦人",
+      "target": "XJ-NKZY-C-V1-P048-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "強平行；疏者推斷既往多服香燥理氣，另建議柴胡，並非已實施。",
+      "new_case": false,
+      "id": "B59-BS-06"
+    },
+    {
+      "case_line": 173,
+      "comment_line": 175,
+      "locator": "徐道夫母",
+      "target": "XJ-NKZY-C-V1-P047-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "煎熱/煎熟；案後告誡及疏者列寒熱虛實辨法另層，非患者全部症候。另明醫雜著C011強平行。",
+      "new_case": false,
+      "id": "B59-BS-07",
+      "other_parallel_candidates": [
+        {
+          "id": "XJ05-MYZ-V01-C011",
+          "ref": "f9ac61301a1fcc388b41a05571cf7c3d32a4dee6",
+          "path": "research/expansion/xj05-mingyi-zazhu/v01_case_candidates.jsonl"
+        }
+      ]
+    },
+    {
+      "case_line": 177,
+      "comment_line": 178,
+      "locator": "心腹痛婦人",
+      "target": "XJ05-MYZ-V01-C009",
+      "target_ref": "f9ac61301a1fcc388b41a05571cf7c3d32a4dee6",
+      "target_path": "research/expansion/xj05-mingyi-zazhu/v01_case_candidates.jsonl",
+      "source_lines": [
+        288,
+        290
+      ],
+      "source_leaf": "16b",
+      "status": "strong_parallel",
+      "notes": "CORE1532短錨二元組最高0.428571，非可信全案對應；轉查明醫雜著找到完全對應，評本心疼腹痛/原心腹痛、黑山梔/炒黒山梔。原著第一人稱，疏者鬱火與丹溪法為解釋。不是新增患者。",
+      "new_case": false,
+      "id": "B59-BS-08"
+    },
+    {
+      "case_line": 181,
+      "comment_line": 183,
+      "locator": "譚侍御",
+      "target": "XJ-NKZY-C-V1-P049-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "非頭痛即吐清水/但頭痛即吐清水，語義關係待校，不能擅改。疏者論歸耆功用為解釋。",
+      "new_case": false,
+      "id": "B59-BS-09"
+    },
+    {
+      "case_line": 185,
+      "comment_line": 186,
+      "locator": "喜熱飲食儒者",
+      "target": "XJ-NKZY-C-V1-P050-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "極喜熱飲食/喜極熱飲食；疏據字序作強度解釋，不能直接推定原刻措辭。",
+      "new_case": false,
+      "id": "B59-BS-10"
+    },
+    {
+      "case_line": 188,
+      "comment_line": 190,
+      "locator": "足指濕癢男子",
+      "target": "XJ-NKZY-C-V1-P051-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "強平行；疏者與前案比較，兩人不因症候相近合併。",
+      "new_case": false,
+      "id": "B59-BS-11"
+    },
+    {
+      "case_line": 191,
+      "comment_line": 192,
+      "locator": "食少胸滿男子",
+      "target": "XJ-NKZY-C-V1-P052-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "四物芩連/四苓連，改變前治藥物；疏者以四物芩連解釋寒腎，版本異文需原件裁定。",
+      "new_case": false,
+      "id": "B59-BS-12"
+    },
+    {
+      "case_line": 193,
+      "comment_line": 195,
+      "locator": "每勞肢痛男子",
+      "target": "XJ-NKZY-C-V1-P053-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "劑量與階段強平行；十三斤為歷史案文累計量，不作現代處方建議。",
+      "new_case": false,
+      "id": "B59-BS-13"
+    },
+    {
+      "case_line": 196,
+      "comment_line": 197,
+      "locator": "沈大雅母",
+      "target": "XJ-NKZY-C-V1-P054-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "署名患者家屬敘事；評本省年四十二與嘉靖壬寅七月，保留沈大雅署名；其口氣補接、用藥等均為歷史引述，非現代救治指引。",
+      "new_case": false,
+      "role": "signed_family_testimony",
+      "narrator": "沈大雅",
+      "patient": "沈大雅母",
+      "id": "B59-BS-14"
+    }
+  ],
+  "counts": {
+    "aligned": 14,
+    "core": 13,
+    "mingyi": 1,
+    "new_cases": 0,
+    "commentary_blocks": 14,
+    "additional_parallel_candidates": 4,
+    "cumulative_aligned": 55,
+    "cumulative_core": 52,
+    "cumulative_mingyi": 3
+  },
+  "limits": [
+    "webpage locator not fixed raw snapshot",
+    "no new image verification",
+    "no expert adjudication",
+    "no global deduplication"
+  ]
+}
