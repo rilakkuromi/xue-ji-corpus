@@ -221,3 +221,8 @@
 - [VFC-B036.jsonl](batches/VFC-B036.jsonl)：《立斋外科发挥》卷二发背、脑疽20个缺译案（P053-1至P108-1，按待办顺序）；固定提交 `176613cea6b05b20aa109ae3ec574cd0c4b0b86a`，blob `493129f7a29dd6b48c273bfca002652c3b2a5608`。
 - [validation-B036.json](validation-B036.json)：20案冻结案文、字符跨度及覆盖待办集合检查；848个既有译解引用未改。累计868案，待办664案；立斋外科发挥102/445。P053/P057案末一字、P054共同转归与拟议治法、P059不治亦死歧义、P105初拟与实际治疗均保留或标注。7个隔离案保持排除。未新增书影校勘或专家审定。
 - B033—B035 CI：[{"batch":"B033","commit":"10099bb62f8c55e4d10737c4165d8fd28167b6a7","runs":[{"id":49499471642,"status":"completed","conclusion":"success"}]},{"batch":"B034","commit":"f78d785f23fa3dfe90946046fc4fc00a5d5cc55e","runs":[{"id":49500429239,"status":"completed","conclusion":"success"}]},{"batch":"B035","commit":"0e86ba807e404517bcdc7a7d9f25486b5c66eab7","runs":[{"id":49501402405,"status":"completed","conclusion":"success"}]}]；B036 CI待查询。下一批 VFC-B037，首个待办 `XJ-LZWKFH-C-V2-P109-1`。
+
+## VFC-B037 续接记录
+- [VFC-B037.jsonl](batches/VFC-B037.jsonl)：《立斋外科发挥》卷二脑疽、卷三鬓疽及时毒20个缺译案（V2-P109-1至V3-P028-1，按待办顺序）；固定提交 `f2186ee71968f26507f9c72fce6b160a92dfc5e9`，blob `3e0ce4e2b46fa51cb4336af15bfcd4f0e5c287be`。
+- [validation-B037.json](validation-B037.json)：20案冻结案文、字符跨度及覆盖待办集合检查；868个既有译解引用未改。累计888案，待办644案；立斋外科发挥122/445。V2 P112肿少起、P113分阶段用方及患者自服，V3 P009当归补血原称及并愈共同转归，P005潰之歧义均保留或标注。7个隔离案保持排除。未新增书影校勘或专家审定。
+- B035—B036 CI：[{"batch":"B035","commit":"0e86ba807e404517bcdc7a7d9f25486b5c66eab7","runs":[{"id":49501402405,"status":"completed","conclusion":"success"}]},{"batch":"B036","commit":"e1f41f827d334ee9e9eb3eb906dab13569c3b363","runs":[{"id":49506070870,"status":"in_progress","conclusion":null}]}]；B037 CI待查询。下一批 VFC-B038，首个待办 `XJ-LZWKFH-C-V3-P029-1`。
