@@ -1,0 +1,61 @@
+{
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "c11c0ba5d0a7d104a2bc1ca9005001122a4d03c0",
+  "lines_scanned": [
+    191,
+    1159
+  ],
+  "leaf_range": [
+    "11a",
+    "64b"
+  ],
+  "work_volume": 6,
+  "sections": {
+    "潮熱": 10,
+    "寒熱": 6,
+    "咳嗽": 13,
+    "百晬内嗽": 4,
+    "百晬内嗽附按": 2,
+    "作喘": 6,
+    "黄疸": 5,
+    "嘔吐乳": 6,
+    "吐舌弄舌": 4
+  },
+  "records": 56,
+  "new_records": 56,
+  "first_person_candidates": 21,
+  "context_candidates": 35,
+  "linked_mother_child_episode_included": 1,
+  "group_leads_not_counted": 1,
+  "verified_source_span_records": 56,
+  "whole_volume_registered_candidates": 72,
+  "whole_work_registered_candidates": 311,
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "pairs": {
+    "CORE": 85792,
+    "MYZ05_partial_B04": 2352,
+    "WYG055": 2128,
+    "WYG056": 2576,
+    "WYG057": 4256,
+    "WYG058": 3472,
+    "WYG059_B13": 896,
+    "WYG059_B14_internal": 1540
+  },
+  "total_pairs": 103012,
+  "threshold_hits": 28,
+  "reviews": {
+    "strong_parallel_candidate": 18,
+    "possible_parallel_more_evidence_needed": 5,
+    "weak_overlap_not_merged": 4,
+    "attribution_or_identity_conflict_not_merged": 1
+  },
+  "method": "Complete multiline CORE prose, Han trigram containment >=0.30; review all hits; no merge. Source spans zero-based Unicode codepoints, end exclusive.",
+  "limitations": [
+    "56叙事候选含1母子关联事件；非56独立患者。另人数不明比较群组1条不计数。",
+    "MYZ05仅B04 42条，另6条未比；54、63及其他专项待补，阈值未命中不排除重出。",
+    "本轮未新增书影；史萬言/史木川、五淋/五苓、四君/六君、二分/三分等异文待图读。",
+    "附按药物不良事件为古籍史料，不能视为现代治疗依据。"
+  ],
+  "next": "四库60卷首；另补MYZ05前6条及其他专项比对"
+}
