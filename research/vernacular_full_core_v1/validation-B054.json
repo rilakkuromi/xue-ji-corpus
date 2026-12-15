@@ -1,0 +1,110 @@
+{
+  "batch_id": "VFC-B054",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "2dfd5b53e6415ea5fdbaf0031c97c2d0fb0b3af8",
+  "new_batch_commit": "287dda2243ba0466deef6f1ebf5b1705e7fc738d",
+  "new_batch_blob": "11ba61c5a9382e01d51de1bdc46a795335e50898",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 1051,
+  "new_records": 20,
+  "cumulative_new_records": 1071,
+  "total_translated": 1231,
+  "missing": 301,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 257,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 425,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 22,
+      "missing": 39,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B055",
+  "next_pending_case_id": "XJ-KCLY-C-H3-P013-1",
+  "prior_ci": [
+    {
+      "batch": "B053",
+      "commit": "2dfd5b53e6415ea5fdbaf0031c97c2d0fb0b3af8",
+      "runs": [
+        {
+          "id": 49524987646,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "20 cases matched fixed CORE and character spans; newly committed batch read back byte-for-byte; IDs equal first 20 pending IDs",
+    "1532 unique coverage IDs; 301 missing IDs equal remaining pending IDs in order; 1512 other coverage lines unchanged including 1211 existing translation references; 7 exclusions unchanged; all new clinical flags false",
+    "KCLY H1 P013 proposed treatment not administered; H2 P003 unresolved personal-name punctuation; H2 P014 no invented first-stage outcome; H3 P007 distinguishes patient's and author's explanations; H3 P008 retains ambiguity of 善飲; H3 P011 retains historical formula name without modern use advice."
+  ],
+  "violations": [],
+  "limitations": [
+    "No new scan verification or independent expert review.",
+    "Historical interventions are recorded as historical narrative; frozen original preserved.",
+    "Full CI separately pending; previous LZWKFH independent book audit remains incomplete."
+  ]
+}
