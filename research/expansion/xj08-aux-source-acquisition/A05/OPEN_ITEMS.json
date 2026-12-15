@@ -8,13 +8,7 @@
     "needs_user_assistance": "需要用户协助"
   },
   "verified_see": "EVIDENCE_MANIFEST.json（A05）及../A04/EVIDENCE_MANIFEST.json",
-  "local_unverified": [
-    {
-      "key": "hy1508-archive",
-      "known": "两份PDF本地实得与校验成功；续验检查GitHub Actions和私有Release",
-      "run_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49507953405"
-    }
-  ],
+  "local_unverified": [],
   "outstanding": [
     {
       "key": "pox-1632-exact",
@@ -113,6 +107,14 @@
       "source": "https://ci.nii.ac.jp/ncid/BD03652499",
       "known": "东北大学本馆00237000529。1551只是手抄序日期，非确定刊年；与臺北06167行款不同，无已确认在线图。",
       "resume": "查馆方可用独立影像或影印，不为已经验收的1550/1654件做重复取件。"
+    }
+  ],
+  "verified": [
+    {
+      "key": "hy1508-archive",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a05-hy8486918-20261215-v1",
+      "run_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49507953405",
+      "known": "上下两份 PDF 已从私有 Release 独立重新下载，字节数和 SHA-256 均一致。"
     }
   ]
 }
