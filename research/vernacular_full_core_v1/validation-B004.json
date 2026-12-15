@@ -1,0 +1,99 @@
+{
+  "batch_id": "VFC-B004",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "6926097ade3bb91e1ef85591dd7d8cb8ae4bfe3d",
+  "new_batch_commit": "28f940c41f2b8014f892910048dffa06036a0bda",
+  "new_batch_blob": "09d6596b31965a01289aa8ed05320c1f36b924d4",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 46,
+  "new_records": 20,
+  "cumulative_new_records": 66,
+  "total_translated": 226,
+  "missing": 1306,
+  "isolated_total": 7,
+  "isolated_missing": 2,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 52,
+      "missing": 144,
+      "isolated": 7,
+      "isolated_missing": 2
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 163,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 255,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 423,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B005",
+  "next_pending_case_id": "XJ-NKZY-C-V1-P065-1",
+  "checks": [
+    "20 frozen texts parsed directly from fixed source with character-span lengths checked before batch commit",
+    "20 batch records read back from Git commit",
+    "pending exact order and set difference checked",
+    "1532 unique case_ids; 206 previous coverage entries unchanged; 7 retrieval isolation flags unchanged",
+    "new coverage pointers resolve to fixed batch commit/blob/line; draft and clinical flags checked"
+  ],
+  "violations": [],
+  "limitations": [
+    "No independent expert review, scan verification or local full corpus validation.",
+    "20 new translations are model drafts; source uncertainties retained.",
+    "CI to be verified after branch update."
+  ]
+}
