@@ -1,0 +1,47 @@
+{
+  "strategy": "V2 extraction first",
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "3932a214fa06d7915d865f39ac5cf584d5c66ea4",
+  "lines_scanned": [
+    1,
+    996
+  ],
+  "leaf_range": [
+    "1a",
+    "55b"
+  ],
+  "work_volume_label_transcribed": "十六",
+  "work_volume_parallel_candidate": 18,
+  "sections": {
+    "夾疹痘": 0,
+    "不靨悶亂哽氣腹脹之症": 8,
+    "兩目生翳痕黯凹凸之症": 11,
+    "靨後發熱咽痛不利之症": 7,
+    "頂陷心煩狂躁氣喘之症": 8,
+    "作痒抓破膿水淋漓之症": 14,
+    "風邪摶於肌肉患疳蝕之症": 8,
+    "癍症": 7,
+    "水痘麻痘": 6,
+    "痘瘡生癰毒治之症": 13,
+    "痘疔": 6
+  },
+  "records": 88,
+  "new_records": 88,
+  "attribution": {
+    "other_practitioner_candidate": 7,
+    "first_person_candidate": 16,
+    "context_candidate": 65
+  },
+  "nonindividual_leads_not_counted": 2,
+  "verified_source_span_records": 88,
+  "verified_lead_spans": 2,
+  "whole_work_registered_candidates": 1355,
+  "cross_work_screen_status": "pending_phase_2",
+  "limitations": [
+    "四庫71原題十六，物理第十八冊；保留原題。",
+    "夾疹痘為通論；第408–409行群體敘事和903–904行診療經驗不計個案。",
+    "第20行與四庫70第406行高度相似但治療及先君標記有差異；本冊426/728、732/743、735/746、757/918疑似重出，保留各自文本待集中核定。",
+    "第99行□保留原轉錄缺字；成人個案保留；未新圖讀、未查重。"
+  ],
+  "next": "四庫72"
+}
