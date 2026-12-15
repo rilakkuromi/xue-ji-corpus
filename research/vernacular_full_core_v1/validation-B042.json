@@ -1,0 +1,143 @@
+{
+  "batch_id": "VFC-B042",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "6e48d28d37eee42ef05b13ddcb896cf01c972144",
+  "new_batch_commit": "896fb821bdadac88cd197d9c5b9cb5bcfeeec1e8",
+  "new_batch_blob": "9907aaa4b6968c427173194cadbcdef385022f5c",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 808,
+  "new_records": 20,
+  "cumulative_new_records": 828,
+  "total_translated": 988,
+  "missing": 544,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 257,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 202,
+      "missing": 223,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B043",
+  "next_pending_case_id": "XJ-LZWKFH-C-V5-P013-1",
+  "prior_ci": [
+    {
+      "batch": "B037",
+      "commit": "87547529d806f266bde42034520b560ad39a6dee",
+      "runs": [
+        {
+          "id": 49506684379,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B039",
+      "commit": "3a392b09e4df3caaf52e9b7e879394f89b6cbf1b",
+      "runs": [
+        {
+          "id": 49507752232,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B040",
+      "commit": "ff24195868f637e20b43a53f6c61d5db70e80e7d",
+      "runs": [
+        {
+          "id": 49508162142,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B041",
+      "commit": "6e48d28d37eee42ef05b13ddcb896cf01c972144",
+      "runs": [
+        {
+          "id": 49509484785,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "20 frozen case texts and character spans matched fixed CORE on remote readback; YAML closing fence used to identify source text regardless of optional metadata fields; IDs matched first 20 pending IDs",
+    "1532 unique coverage IDs; 544 pending IDs exactly equal missing coverage IDs in order; 1512 other coverage lines unchanged, including 968 previous translation references; 7 original exclusion flags retained; new clinical flags false",
+    "V4 P035 prior lung abscess distinguished from current not-yet-formed lesion; P085/P089 suspected cross-book repetition flagged without merging; P087 recovery and subsequent adverse outcome retained; P091 縱小便不利 uncertainty noted; V5 P008 結核 not equated with tuberculosis; P009 proposed duration and subsequent patient self-treatment distinguished; hazardous historical treatment details not expanded"
+  ],
+  "violations": [],
+  "limitations": [
+    "No new scan verification, independent expert review, or local full corpus validation.",
+    "High-risk historical procedures are described without operational details in translation; original text preserved.",
+    "Full CI separately pending."
+  ]
+}
