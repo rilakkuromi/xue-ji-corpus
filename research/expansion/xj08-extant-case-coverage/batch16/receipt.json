@@ -1,0 +1,71 @@
+{
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "f399c430cad30e42ce843a4aa1a7260d45bf40ce",
+  "lines_scanned": [
+    1,
+    282
+  ],
+  "leaf_range": [
+    "1a",
+    "16a"
+  ],
+  "work_volume": 8,
+  "sections": {
+    "脱肛": 9,
+    "肛門作痒": 9,
+    "便血尿血": 17,
+    "大便不通": 4
+  },
+  "records": 39,
+  "new_records": 39,
+  "first_person_candidates": 11,
+  "context_candidates": 28,
+  "verified_source_span_records": 39,
+  "whole_work_registered_candidates": 436,
+  "core_plus_myz_plus_bycy20_documentary_records": 2222,
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "pairs": {
+    "CORE": 59748,
+    "MYZ05": 1872,
+    "WYG055": 1482,
+    "WYG056": 1794,
+    "WYG057": 2964,
+    "WYG058": 2418,
+    "WYG059": 2808,
+    "WYG060": 3354,
+    "WYG061_current": 741
+  },
+  "total_pairs": 77181,
+  "threshold_hits": 22,
+  "reviews": {
+    "weak_overlap_not_merged": 10,
+    "strong_parallel_candidate": 6,
+    "possible_parallel_more_evidence_needed": 6
+  },
+  "prior_gap_check": {
+    "scope": "B13 16 x MYZ05 B04 42",
+    "pairs": 672,
+    "hits": 3,
+    "reviews": {
+      "strong_parallel_candidate": 2,
+      "possible_parallel_more_evidence_needed": 1
+    }
+  },
+  "method": "Han-script Unicode codepoint trigram set containment (intersection/min unique trigram count), >=0.30; full multiline CORE prose; no merge",
+  "nonindividual_leads": [
+    {
+      "source_lines": [
+        253,
+        255
+      ],
+      "description": "余嘗治之：概述乳母與稟賦等治療經驗，無可辨獨立人次，不入個別計數。"
+    }
+  ],
+  "limitations": [
+    "電子首篩，未新圖讀；候選不等同獨立病例或薛己親診。",
+    "四庫54、63及其他專項未比；低於閾值重出未排除。",
+    "卷八尚未完成，下一篇小便不通。"
+  ],
+  "next": "四庫61第283行小便不通"
+}
