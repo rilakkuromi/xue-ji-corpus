@@ -1,0 +1,339 @@
+{
+ "source": "kanripo/KR3e0078",
+ "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+ "range": [
+  0,
+  14
+ ],
+ "method": "Explicit name/alias regex plus adjacent physical-line boundary check; one hit row per starting physical line; +/-3 physical lines only, not complete cases. Page markers retained. Bare 薛/立齋 requires attribution adjudication.",
+ "volumes": [
+  {
+   "volume": 0,
+   "path": "KR3e0078_000.txt",
+   "blob": "0e4aa7e9ed349f1d55c99e7ace1eae6fcae44546",
+   "lines": 93,
+   "hits": 0
+  },
+  {
+   "volume": 1,
+   "path": "KR3e0078_001.txt",
+   "blob": "1d8904a862a336a45c704d3d24657c5e176d262c",
+   "lines": 439,
+   "hits": 1
+  },
+  {
+   "volume": 2,
+   "path": "KR3e0078_002.txt",
+   "blob": "4744e589b5b0dd8d82e92224238cca01ff1a6132",
+   "lines": 1297,
+   "hits": 0
+  },
+  {
+   "volume": 3,
+   "path": "KR3e0078_003.txt",
+   "blob": "356b5754b9a9f350a13ddc033334f844b8921d56",
+   "lines": 1267,
+   "hits": 0
+  },
+  {
+   "volume": 4,
+   "path": "KR3e0078_004.txt",
+   "blob": "02d7a8e1b0984d18d9a0998054812826720c47a0",
+   "lines": 1105,
+   "hits": 0
+  },
+  {
+   "volume": 5,
+   "path": "KR3e0078_005.txt",
+   "blob": "5a8546847988c549d007bd5f75ab3fc8a83a2543",
+   "lines": 997,
+   "hits": 1
+  },
+  {
+   "volume": 6,
+   "path": "KR3e0078_006.txt",
+   "blob": "cb0df76bb03211cbb41e9882d7889cc21d3c5840",
+   "lines": 1051,
+   "hits": 1
+  },
+  {
+   "volume": 7,
+   "path": "KR3e0078_007.txt",
+   "blob": "f2d926f2e3463c2fb00f768017589a9392528b42",
+   "lines": 673,
+   "hits": 0
+  },
+  {
+   "volume": 8,
+   "path": "KR3e0078_008.txt",
+   "blob": "35ca2fd8f0a359c886b82287753917cd06e7c12b",
+   "lines": 1321,
+   "hits": 0
+  },
+  {
+   "volume": 9,
+   "path": "KR3e0078_009.txt",
+   "blob": "0f166d0edea33e2b5aba4fb34a4c52b4872b9582",
+   "lines": 745,
+   "hits": 0
+  },
+  {
+   "volume": 10,
+   "path": "KR3e0078_010.txt",
+   "blob": "bdb069647648044dcc739e2d06a2dc98fea52d54",
+   "lines": 907,
+   "hits": 5
+  },
+  {
+   "volume": 11,
+   "path": "KR3e0078_011.txt",
+   "blob": "2306e921f5394eb7eb480cc7d8dca91725dbecc6",
+   "lines": 961,
+   "hits": 1
+  },
+  {
+   "volume": 12,
+   "path": "KR3e0078_012.txt",
+   "blob": "2983e7f6bc0754808f72aec49f34eaba67e56baa",
+   "lines": 1033,
+   "hits": 2
+  },
+  {
+   "volume": 13,
+   "path": "KR3e0078_013.txt",
+   "blob": "5255bd712701489ea94ab2db7c0a83afb76a00cc",
+   "lines": 1267,
+   "hits": 2
+  },
+  {
+   "volume": 14,
+   "path": "KR3e0078_014.txt",
+   "blob": "7d39f01f2f8c0196c489ba6dbb3d0d8536dac842",
+   "lines": 1231,
+   "hits": 4
+  }
+ ],
+ "mentions": [
+  {
+   "id": "XJ08-ZZZS-WYG001-L0334",
+   "volume": 1,
+   "line": 334,
+   "leaf": "KR3e0078_WYG_001-19a",
+   "terms": [
+    "薛氏"
+   ],
+   "context_first_line": 331,
+   "context_last_line": 337,
+   "context": "<pb:KR3e0078_WYG_001-19a>¶\n名曰中熱其病必苦頭疼發躁熱惡熱捫之肌膚大熱¶\n必大渇引飲汗大泄無氣以動乃為中熱外傷肺氣蒼¶\n术白虎湯主之　薛氏云若人元氣不足用前藥不應¶\n宜補中益氣湯主之大抵夏月陽氣浮于外隂氣伏于¶\n内若人飲食勞倦内傷中氣或酷暑勞役外傷陽氣者¶\n多患之法當調補元氣為主而佐以解暑若中暑者乃¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG005-L0380",
+   "volume": 5,
+   "line": 380,
+   "leaf": "KR3e0078_WYG_005-21b",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 377,
+   "context_last_line": 383,
+   "context": "仁前胡細辛　感寒而嗽者惡寒發熱無汗鼻流清涕¶\n其脈𦂳宜杏子湯去乾薑五味加紫蘇乾葛或二陳加¶\n紫蘇葛根杏仁桔梗　暴感風寒不惡寒發熱止是咳¶\n𠻳鼻塞聲重者寧𠻳化痰湯　薛新甫云春月風寒所¶\n傷咳𠻳聲重頭疼用金沸草散咳𠻳聲重身熱頭痛¶\n用局方消風散葢肺主皮毛肺氣虚則腠理不宻風邪¶\n易入治法當解表兼實肺氣肺有火則腠理不閉風邪¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG006-L0733",
+   "volume": 6,
+   "line": 733,
+   "leaf": "KR3e0078_WYG_006-41a",
+   "terms": [
+    "薛氏"
+   ],
+   "context_first_line": 730,
+   "context_last_line": 736,
+   "context": "妊娠霍亂　若先吐或腹痛吐利是因于熱也若頭痛¶\n體疼發熱是挾風邪也若風折皮膚則氣不宣通而風¶\n熱上衝為頭痛若風入腸胃則洩利嘔吐甚則手足逆¶\n冷此陽氣暴竭謂之四逆妊娠患多致損胎也　薛氏¶\n曰若因内傷飲食外感風寒用藿香正氣散若因飲食¶\n停滯用平胃散果脾胃頓傷陽氣虚寒手足厥冷須用¶\n<pb:KR3e0078_WYG_006-41b>¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG010-L0059",
+   "volume": 10,
+   "line": 59,
+   "leaf": "KR3e0078_WYG_010-3b",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 56,
+   "context_last_line": 62,
+   "context": "遂成此方之妙用非他方可企及故丹溪取二方分用¶\n之如破敵之先鋒至於餘邪未除者但調和榮衛藥中¶\n少加驅逐劑耳¶\n薛新甫曰大抵此證多由勞傷氣血腠理不密或醉後¶\n房勞沐浴或登山渉水外邪所乘衛氣相搏濕熱相火¶\n<pb:KR3e0078_WYG_010-4a>¶\n血隨火化而致故淮揚閩廣間多患之眉毛先落者毒¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG010-L0401",
+   "volume": 10,
+   "line": 401,
+   "leaf": "KR3e0078_WYG_010-22b",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 398,
+   "context_last_line": 404,
+   "context": "蘆毒入内煎葱湯解之　服袪風尅伐之藥嘔吐少食¶\n胸膈不利或形氣倦怠等證用六君子湯以補陽氣若¶\n煩躁作渇飲食不思或晡熱内熱面赤發熱用四物湯¶\n加參术以生隂血餘從各門治之薛新甫以邪之所凑¶\n其氣必虚世醫治癘止知攻邪而不知補虚非徒無益¶\n<pb:KR3e0078_WYG_010-23a>¶\n而又害之故作癘瘍機要三卷循其法雖不能去病亦¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG010-L0553",
+   "volume": 10,
+   "line": 553,
+   "leaf": "KR3e0078_WYG_010-31a",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 550,
+   "context_last_line": 556,
+   "context": "多風寒乘虚而感又因痘瘡其氣愈虚當用辛温養血¶\n辛凉散風遂用當歸身&KR0410;藥為君川芎青皮釣籐為臣¶\n白术陳皮甘草為佐桂枝木香黄連為使更加紅花少¶\n許煎十二貼而安　薛新甫云痙病因傷寒汗下過度¶\n與産婦潰瘍等病及因尅伐之劑傷損氣血而變若金¶\n衰木旺先用㵼青丸後用異攻散腎水虚用六味丸肝¶\n<pb:KR3e0078_WYG_010-31b>¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG010-L0586",
+   "volume": 10,
+   "line": 586,
+   "leaf": "KR3e0078_WYG_010-33a",
+   "terms": [
+    "薛氏"
+   ],
+   "context_first_line": 583,
+   "context_last_line": 589,
+   "context": "<pb:KR3e0078_WYG_010-33a>¶\n伏弦者痙(此痙字恐/當作死字)　痙病有灸瘡難治¶\n姙婦痙　多由風寒濕乘虚而感皆從太陽經治之(恐/仍)¶\n(當如前例分/六經表裏)　薛氏云若心肝風熱用鈎籐湯肝脾血¶\n虚加味逍遙散肝脾鬱怒加味歸脾湯氣逆痰滯紫蘇¶\n飲肝火風熱鈎籐散脾鬱痰滯二陳薑汁竹瀝¶\n産後痙　良方云産後汗多變痙因氣血虧損肉理不¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG010-L0597",
+   "volume": 10,
+   "line": 597,
+   "leaf": "KR3e0078_WYG_010-33b",
+   "terms": [
+    "薛氏"
+   ],
+   "context_first_line": 594,
+   "context_last_line": 600,
+   "context": "升分為五服㣲温頻服大効　婁全善云小續命湯舉¶\n卿古拜散大荳紫湯皆治産後痙太陽厥隂藥也邪實¶\n脈浮弦有力者固宜但産後血氣大虚之人不宜輕發¶\n其表苐用防風當歸散治之為妙　薛氏云産後痙由¶\n亡血過多筋無所養與傷寒汗下過多潰痬膿血大泄¶\n皆敗證也急以十全大補湯如不應急加附子亦有六¶\n淫七情所致者(治法/見上)¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG011-L0608",
+   "volume": 11,
+   "line": 608,
+   "leaf": "KR3e0078_WYG_011-34a",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 605,
+   "context_last_line": 611,
+   "context": "方在千金中治中風之要藥但近世少得曾青磁石為¶\n難合耳¶\n産後譫妄　陳氏云産後狂言譫語乃心血虚也用硃¶\n砂末酒調下龍虎丹參丸琥珀地黄丸薛新甫云前證¶\n當固胃氣為主而佐以見證之藥為善若一於攻痰則¶\n<pb:KR3e0078_WYG_011-34b>¶\n誤矣　郭氏論産後乍見鬼神者何答曰心主身之血¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG012-L0382",
+   "volume": 12,
+   "line": 382,
+   "leaf": "KR3e0078_WYG_012-21b",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 379,
+   "context_last_line": 385,
+   "context": "和失布中州不運是致飲食不進胸膈痞塞或不食而¶\n脹滿或食而不消太腑溏泄古人云補腎不如補脾予¶\n謂補脾不如補腎腎氣若壮丹田火盛上蒸脾土脾土¶\n温和中焦自治膈開能食矣　薛新甫云予嘗病脾胃¶\n服補劑及針灸脾俞等穴不應幾殆吾鄉盧丹谷先生¶\n令予服八味丸飲食果進三料而平予兄年踰四十貌¶\n<pb:KR3e0078_WYG_012-22a>¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG012-L0512",
+   "volume": 12,
+   "line": 512,
+   "leaf": "KR3e0078_WYG_012-29a",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 509,
+   "context_last_line": 515,
+   "context": "産後瘖　陳氏云産後不語因心氣虚而不能通於舌¶\n則舌强不能言語者宜服七珍散餘當推其所因而治¶\n<pb:KR3e0078_WYG_012-29a>¶\n之　薛新甫曰經云太陽之脈散舌下又云脾之脈是¶\n動則病舌本强不能言又云腎之别脈上入於心繫舌¶\n本虚則不能言竊謂前證若心腎氣虚用七珍散腎虚¶\n風熱地黄飲大腸風熱加味逍遙散加防風白芷脾經¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG013-L0332",
+   "volume": 13,
+   "line": 332,
+   "leaf": "KR3e0078_WYG_013-19a",
+   "terms": [
+    "薛氏"
+   ],
+   "context_first_line": 329,
+   "context_last_line": 335,
+   "context": "中焦氣弱脾胃受寒冷大便滑泄腹中雷鳴或因悞下¶\n末𫝊寒中復遇時寒四肢厥逆心胃絞痛冷汗不止此¶\n<pb:KR3e0078_WYG_013-19a>¶\n腎之脾胃虚也沉香温胃丸治之薛氏曰前證若脾胃¶\n虚寒下陷者用補中益氣湯加木香肉荳蔲補骨脂若¶\n脾氣虚寒不禁者用六君子湯加炮薑肉桂若命門火¶\n衰脾土虚寒者用八味丸若脾腎氣血俱虛者用十全¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG013-L1084",
+   "volume": 13,
+   "line": 1084,
+   "leaf": "KR3e0078_WYG_013-60b",
+   "terms": [
+    "薛氏"
+   ],
+   "context_first_line": 1081,
+   "context_last_line": 1087,
+   "context": "憂悶性躁食味厚古方用滑利疏導藥鮮效若脬為胎¶\n所墜而不通但升舉其胎胞系踈而小便自行若臍腹¶\n作脹而小便淋閟此脾胃氣虚胎壓尿胞四物二陳參¶\n术空心服後探吐數次自安薛氏云前證亦有脾肺氣¶\n虚不能下輸膀胱者亦有氣熱鬱結膀胱津液不利者¶\n亦有金為火燥脾土濕熱甚而不利者更當詳審施治¶\n<pb:KR3e0078_WYG_013-61a>¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG014-L0107",
+   "volume": 14,
+   "line": 107,
+   "leaf": "KR3e0078_WYG_014-6b",
+   "terms": [
+    "薛氏"
+   ],
+   "context_first_line": 104,
+   "context_last_line": 110,
+   "context": "姙娠尿出不知　用白薇芍藥為末酒調下或白礬牡¶\n蠣為末酒調二錢或雞毛灰末酒服一匕或炙桑螵蛸¶\n<pb:KR3e0078_WYG_014-6b>¶\n益智仁為末米飲下　薛氏云前證若脬中有熱宜加¶\n味逍遥散若脾肺氣虚宜補中益氣湯加益智若肝腎¶\n隂虚宜六味丸¶\n産後小便數　乃氣血不能制故也　薛氏曰若因穏¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG014-L0110",
+   "volume": 14,
+   "line": 110,
+   "leaf": "KR3e0078_WYG_014-6b",
+   "terms": [
+    "薛氏"
+   ],
+   "context_first_line": 107,
+   "context_last_line": 113,
+   "context": "益智仁為末米飲下　薛氏云前證若脬中有熱宜加¶\n味逍遥散若脾肺氣虚宜補中益氣湯加益智若肝腎¶\n隂虚宜六味丸¶\n産後小便數　乃氣血不能制故也　薛氏曰若因穏¶\n婆不慎以致胞損而小便淋瀝者用八珍湯以補氣血¶\n兼進補脬飲若因膀胱氣虚而小便頻數當補脾肺若¶\n膀胱隂虚而小便淋瀝須補肺腎¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG014-L0116",
+   "volume": 14,
+   "line": 116,
+   "leaf": "KR3e0078_WYG_014-7a",
+   "terms": [
+    "薛氏"
+   ],
+   "context_first_line": 113,
+   "context_last_line": 119,
+   "context": "膀胱隂虚而小便淋瀝須補肺腎¶\n婦人産蓐産理不順致傷膀胱遺尿無時宜補脬飲桑¶\n<pb:KR3e0078_WYG_014-7a>¶\n螵蛸散白薇散薛氏曰前證若脾肺陽虚用補中益氣¶\n湯若肝腎隂虚用六味地黄丸若肝腎之氣虚寒用八¶\n味地黄丸若肝脾氣血虚熱用加味逍遥散佐以六味¶\n丸　丹溪云嘗見尿胞因收生者不謹以致破損而得¶",
+   "status": "mechanical_mention_not_adjudicated"
+  },
+  {
+   "id": "XJ08-ZZZS-WYG014-L1094",
+   "volume": 14,
+   "line": 1094,
+   "leaf": "KR3e0078_WYG_014-61a",
+   "terms": [
+    "薛新甫"
+   ],
+   "context_first_line": 1091,
+   "context_last_line": 1097,
+   "context": "痛者非痔漏也秦艽防風湯主之　丹溪専一涼血為¶\n主　人參黄連生地涼血當歸川芎和血槐角涼生血條芩¶\n涼大腸枳殻寛腸升麻提起右煎湯服之外以澀藥蘆甘¶\n石童便煅牡蠣粉龍骨海蛤蜜陀僧之類敷之　薛新甫云¶\n初起焮痛便秘或小便不利者宜清熱涼血潤燥疎風¶\n<pb:KR3e0078_WYG_014-61b>¶\n若氣血虚而寒涼傷損者調養脾胃滋補隂精若破而¶",
+   "status": "mechanical_mention_not_adjudicated"
+  }
+ ]
+}
