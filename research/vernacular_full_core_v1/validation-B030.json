@@ -1,0 +1,184 @@
+{
+  "batch_id": "VFC-B030",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "da447d8102a9a6b1b3fe954213d4f5deb9c84597",
+  "new_batch_commit": "589e33cfa74abab30d0a9e32a150f4271eb007f9",
+  "new_batch_blob": "832aecf7e747d57ea3cb8dc15e246583f2172a82",
+  "index_checkpoint": "c55d136b05217fd5facd2decd3a6bba18a21942f",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 576,
+  "new_records": 20,
+  "cumulative_new_records": 596,
+  "total_translated": 756,
+  "missing": 776,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 225,
+      "missing": 32,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 423,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "wksy_volume_counts": {
+    "1": {
+      "total": 39,
+      "translated": 39,
+      "missing": 0
+    },
+    "2": {
+      "total": 118,
+      "translated": 118,
+      "missing": 0
+    },
+    "3": {
+      "total": 120,
+      "translated": 88,
+      "missing": 32
+    }
+  },
+  "next_batch": "VFC-B031",
+  "next_pending_case_id": "XJ-WKSY-C-V3-P128-1",
+  "prior_ci": [
+    {
+      "batch": "B024",
+      "commit": "6b230a5d29d09f2a798b2291c805daa9341621db",
+      "runs": [
+        {
+          "id": 49488138176,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B025",
+      "commit": "2ac049b2b4a2a9dc9c96d1fb0a75f0efc8c25793",
+      "runs": [
+        {
+          "id": 49488916344,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B026",
+      "commit": "e34cc1eb83b8813e317c2d8a070c3ab523084e54",
+      "runs": [
+        {
+          "id": 49490286206,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B027",
+      "commit": "4ce1065980469cd219b7419a88c4a0ee49063dd8",
+      "runs": [
+        {
+          "id": 49490774574,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B028",
+      "commit": "e718616227b32e57859a7ffdceba56c94b264376",
+      "runs": [
+        {
+          "id": 49491327413,
+          "status": "queued",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B029",
+      "commit": "da447d8102a9a6b1b3fe954213d4f5deb9c84597",
+      "runs": [
+        {
+          "id": 49491772258,
+          "status": "queued",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "20 frozen texts extracted from fixed CORE; blob, source locations and span lengths checked; first 20 prior pending IDs in order; exact batch readback",
+    "1532 unique coverage IDs and 776 ordered pending IDs; all 1512 other coverage lines unchanged, including all 736 previous translation refs; 7 exclusion flags unchanged; new clinical flags false",
+    "Remote coverage and pending exact readback; new references point to fixed batch commit/blob/line",
+    "P099 missing final outcome; P100 distinct episodes and uncertain herb names; P102 theory versus treatment; P114 dream account and actual death; P117 two patients within one fixed record separately translated, no ID split; P118 counterfactual; P124 recurring illness and death; P127 eye opening not vision restoration"
+  ],
+  "violations": [],
+  "limitations": [
+    "No independent expert review, new scan verification or local full corpus validation.",
+    "Historical high-risk interventions and dosage retained in frozen source; translation does not repeat operational dosage.",
+    "CI requires separate verification."
+  ]
+}
