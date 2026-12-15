@@ -1,11 +1,11 @@
 {
-  "page_count": 150,
-  "half_count": 300,
-  "zero_recognized_cjk_half_count": 36,
-  "total_recognized_CJK_glyphs_not_source_count": 26142,
-  "median_ocr_model_conf_of_longer_fragments_not_exactness": 0.8721,
-  "case_review_queue_items_not_patient_counts": 20,
-  "speaker_theory_cue_items_not_attributions": 61,
+  "page_count": 300,
+  "half_count": 600,
+  "zero_recognized_cjk_half_count": 61,
+  "total_recognized_CJK_glyphs_not_source_count": 53839,
+  "median_ocr_model_conf_of_longer_fragments_not_exactness": 0.8708,
+  "case_review_queue_items_not_patient_counts": 40,
+  "speaker_theory_cue_items_not_attributions": 104,
   "engine": "rapidocr_onnxruntime 1.4.4 / bundled ch PP-OCRv4 det+rec; first pass, non-diplomatic",
   "downloaded_book_in_this_run": false,
   "sha256": {
@@ -15,8 +15,14 @@
     "HCH_OCR_076-100.jsonl": "d8c5e1ca48e20740cd615be5c75212b2620669e2fe3de99a96fe5b117647b45a",
     "HCH_OCR_101-125.jsonl": "a8031d803dfc482f368d2508866e393979dbddd6e54d242ca345512c9886c6f2",
     "HCH_OCR_126-150.jsonl": "0880fb37b8449d031eec86ff550d3f2bb14977f87eb19071483c2f63a7da5101",
-    "HCH_OCR_CASE_REVIEW_QUEUE.jsonl": "148393f0fde93c0939432bdbb5ac753bdfee437bfeaf7d7bc803d5090b07c550",
-    "HCH_OCR_LAYER_CUES.jsonl": "939e4dd849648336cac8dc458327cd1efefafad201463ffc85e24067c118973f",
-    "HCH_PAGE_MAP.jsonl": "069c4ea6e4e39aa038d14a369a579a58eff65e04012ee95e848d18d2341f30fa"
+    "HCH_OCR_151-175.jsonl": "1525fb682777eac97c465a361cad9c3a10eb75f7cd7fc8a4974cc540645b0c44",
+    "HCH_OCR_176-200.jsonl": "3f488a910cb45515aac7a6a4433d633fff4b69594694b51ce46299522e70def6",
+    "HCH_OCR_201-225.jsonl": "010d3bb54c7febcf53c4dc7f316e25304b79180b8b36cf6b27353e54be7f3d2d",
+    "HCH_OCR_226-250.jsonl": "6d57d7da8472240ade93ed33a7b19006a60956d34d659281dfbdf79a00f1639b",
+    "HCH_OCR_251-275.jsonl": "a3ac018a5ba38a4e86fdd3caea57098f9e63386a2d0ec5ff872dab5b7295b3da",
+    "HCH_OCR_276-300.jsonl": "857e9336dac704c2846e2761579f00c5183511b673c2343e8978e89e6b86c10d",
+    "HCH_OCR_CASE_REVIEW_QUEUE.jsonl": "59e9028fe1cb672655079fb4a8bb1722877a0ea25dee083cef0d630258544f52",
+    "HCH_OCR_LAYER_CUES.jsonl": "6f284246aa0b2201e44f8980a6f138a1b5cdc15f5ed3a2f0e6a8a5d3c0ce544b",
+    "HCH_PAGE_MAP.jsonl": "eb6d9cbe4f7f68945d7026bc8a11fefee77e1b1ce4369dd60ac3d90435cd2578"
   }
 }
