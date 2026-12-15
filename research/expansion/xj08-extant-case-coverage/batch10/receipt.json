@@ -1,0 +1,53 @@
+{
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "d6dd90e4dc65ca65d11e9e549c4e6c495268d232",
+  "lines_scanned": [
+    297,
+    960
+  ],
+  "leaf_range": [
+    "17a",
+    "53b"
+  ],
+  "work_volume": 3,
+  "sections": {
+    "驚癎": 3,
+    "驚風": 2,
+    "天釣内釣": 9,
+    "盤腸氣痛": 6,
+    "胎驚": 2,
+    "胎風": 0,
+    "五軟": 8,
+    "五硬": 0
+  },
+  "records": 30,
+  "first_person_candidates": 8,
+  "context_candidates": 22,
+  "grouped_narratives": 1,
+  "stated_group_patients": 2,
+  "verified_source_span_records": 31,
+  "volume_total_individual_candidates": 46,
+  "whole_work_registered_candidates": 104,
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "pairs": {
+    "CORE": 45960,
+    "WYG055": 1140,
+    "MYZ05": 1440,
+    "WYG056_prior": 480,
+    "WYG056_current": 435
+  },
+  "threshold_hits": 3,
+  "reviews": {
+    "possible_parallel_more_evidence_needed": 1,
+    "weak_overlap_not_merged": 2
+  },
+  "method": "Complete multiline CORE case prose; Unicode Han trigram containment >=0.30; all threshold hits read; no merge",
+  "limitations": [
+    "群组及母子共治叙事不机械拆为独立医案",
+    "L0336先君和余分阶段诊治",
+    "L0485、L0870案尾附通论保留，L0894含长引精血篇；均不另计案",
+    "未图读；阈值未命中不能排除重出；其他专项未全量比较"
+  ],
+  "next": "四库57卷首"
+}
