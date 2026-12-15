@@ -1,0 +1,954 @@
+{
+  "schema": "xj08-b44-specialist-intake-v1",
+  "old_specialty_commit": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+  "previous_mainline": "674d7f5342daccf159d47c6acffa1e2d353f135c",
+  "original_records": [
+    {
+      "path": "research/expansion/xj06-ophthalmology-diagnostics/cases.jsonl",
+      "blob": "56b52990c78792f69c9b6fa0d2ccf46e35834059"
+    },
+    {
+      "path": "research/expansion/xj06-ophthalmology-diagnostics/shjl_cases.jsonl",
+      "blob": "99816bc9e774723eb7f9c9c34d920b0f641f3633"
+    }
+  ],
+  "electronic_source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "attribution": "Kanseki Repository; source glyphs retained; research derivative; retain attribution; image rights separate",
+    "volumes": [
+      {
+        "n": 7,
+        "blob": "4569397fb8bf5c798b331519b497b74f693b8ea6",
+        "raw_lines": 439,
+        "path": "KR3e0070_007.txt"
+      },
+      {
+        "n": 8,
+        "blob": "0011ba746153c271771e4072448c188bf0e6c1ac",
+        "raw_lines": 655,
+        "path": "KR3e0070_008.txt"
+      },
+      {
+        "n": 9,
+        "blob": "410ad72513860b22bdcf8e9c8a3d769154879422",
+        "raw_lines": 871,
+        "path": "KR3e0070_009.txt"
+      },
+      {
+        "n": 49,
+        "blob": "7c0a0759e5992bd30712cf96595fc4b0e790e11a",
+        "raw_lines": 383,
+        "path": "KR3e0070_049.txt"
+      }
+    ]
+  },
+  "records": [
+    {
+      "candidate_id": "XJ06-YJQW-CAND-001",
+      "original_specialty_ref": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+      "original_record_path": "research/expansion/xj06-ophthalmology-diagnostics/cases.jsonl",
+      "original_source_ref": "XJ06-YJQW-W9-L023",
+      "source_volume": 9,
+      "source_blob": "410ad72513860b22bdcf8e9c8a3d769154879422",
+      "working_text": "魏邦彦夫人目翳從下而上病自陽眀來也緑非五色之正殆肺腎合而為病也乃就畫家以墨調膩粉合成色諦視之與翳色同矣肺腎為病者無疑乃㵼肺腎之邪而以入陽眀之藥為之使既效而他日復病作者三其所從來之經與翳色各異因詢此必經絡不調目病未已問之果然如所論治之疾遂不作",
+      "evidence_spans": [
+        {
+          "line": 130,
+          "leaf": "7b",
+          "start_char": 8,
+          "end_char_exclusive": 21,
+          "quote": "魏邦彦夫人目翳從下而上病自"
+        },
+        {
+          "line": 131,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "陽眀來也緑非五色之正殆肺腎合而為病也乃就"
+        },
+        {
+          "line": 132,
+          "leaf": "7b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "畫家以墨調膩粉合成色諦視之與翳色同矣肺腎"
+        },
+        {
+          "line": 134,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "為病者無疑乃㵼肺腎之邪而以入陽眀之藥為之"
+        },
+        {
+          "line": 135,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "使既效而他日復病作者三其所從來之經與翳色"
+        },
+        {
+          "line": 136,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "各異因詢此必經絡不調目病未已問之果然如所"
+        },
+        {
+          "line": 137,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 8,
+          "quote": "論治之疾遂不作"
+        }
+      ],
+      "role": "quoted_case_in_editorial_note",
+      "treating_person_candidate": "李杲",
+      "prior_parallel": {
+        "location": "元史卷203李杲传；玉機微義卷29 7b–8a",
+        "url": "https://zh.wikisource.org/wiki/玉機㣲義_(四庫全書本)/卷29",
+        "secondary_url": "https://ctext.org/wiki.pl?chapter=6887580&if=en",
+        "finding": "魏邦彦夫人及東垣治例完整叙事在两本对应段落中可读；早刊本在薛校之前，不能计入薛己亲诊",
+        "level": "early_print_parallel_visually_read",
+        "scan_refs": [
+          "XJ06-SCAN-016",
+          "XJ06-SCAN-017"
+        ],
+        "physical_pages": {
+          "YJQW": [
+            75
+          ],
+          "YM": [
+            31
+          ]
+        }
+      },
+      "classification": "prior_physician_quotation_quarantined",
+      "included_in_mainline_documentary_count": false,
+      "scan_status": "whole_quoted_span_visual_read_normalized",
+      "expert_status": "not_reviewed"
+    },
+    {
+      "candidate_id": "XJ06-YJQW-CAND-002",
+      "original_specialty_ref": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+      "original_record_path": "research/expansion/xj06-ophthalmology-diagnostics/cases.jsonl",
+      "original_source_ref": "XJ06-YJQW-W9-L040",
+      "source_volume": 9,
+      "source_blob": "410ad72513860b22bdcf8e9c8a3d769154879422",
+      "working_text": "東垣云戊申六月徐總管患眼疾上眼皮下出黒白翳二㸃癮澁難開两目𦂳縮而不痛两寸脉細𦂳按之洪大而無力乃足太陽膀胱為命門相火煎熬逆行作寒水翳及寒膜遮睛呵欠善悲徤忘啑噴眵淚時淚下面赤而白能食大便難小便數而欠氣上而喘以撥雲湯治之",
+      "evidence_spans": [
+        {
+          "line": 200,
+          "leaf": "11b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "東垣云戊申六月徐總管患眼疾上眼皮下出黒白翳"
+        },
+        {
+          "line": 201,
+          "leaf": "11b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "二㸃癮澁難開两目𦂳縮而不痛两寸脉細𦂳按之洪"
+        },
+        {
+          "line": 202,
+          "leaf": "11b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "大而無力乃足太陽膀胱為命門相火煎熬逆行作寒"
+        },
+        {
+          "line": 203,
+          "leaf": "11b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "水翳及寒膜遮睛呵欠善悲徤忘啑噴眵淚時淚下面"
+        },
+        {
+          "line": 204,
+          "leaf": "11b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "赤而白能食大便難小便數而欠氣上而喘以撥雲湯"
+        },
+        {
+          "line": 206,
+          "leaf": "12a",
+          "start_char": 0,
+          "end_char_exclusive": 2,
+          "quote": "治之"
+        }
+      ],
+      "role": "prior_physician",
+      "treating_person_candidate": "李杲",
+      "prior_parallel": {
+        "location": "古今圖書集成藝術典170引東垣十書",
+        "url": "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第170卷",
+        "secondary_url": null,
+        "finding": "姓名及病程相符；晚出引证，早期原出待核",
+        "level": "electronic_parallel_not_scan"
+      },
+      "classification": "prior_physician_quotation_quarantined",
+      "included_in_mainline_documentary_count": false,
+      "scan_status": "not_started",
+      "expert_status": "not_reviewed"
+    },
+    {
+      "candidate_id": "XJ06-YJQW-CAND-003",
+      "original_specialty_ref": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+      "original_record_path": "research/expansion/xj06-ophthalmology-diagnostics/cases.jsonl",
+      "original_source_ref": "XJ06-YJQW-W9-L042",
+      "source_volume": 9,
+      "source_blob": "410ad72513860b22bdcf8e9c8a3d769154879422",
+      "working_text": "戊戌冬初李叔和至西京朋友待之以猪肉煎餅同蒜醋食之後復飲酒大醉卧扵煖亢翌日病眼两瞳子散大扵黄睛視物無的以小為大以短為長卒然見非常之處行歩踏空多求醫療而莫之愈至己亥春求治扵先師曰内經有云五臓六腑之精氣皆注扵目而為之精精之窠為眼骨之精為瞳子又云筋骨氣血之精而為脉并為系上屬扵腦又瞳子黒眼法扵隂今瞳子散大者由食辛熱之物過多故也所謂辛主散熱則助火上乘扵腦中其精故散精散則視物亦散大也夫精眀者所以視萬物者也今視物不真則精衰矣盖火之與氣勢不两立故經云壯火食氣壯火散氣手少隂足厥隂所主風熱連目系邪之中人各從其類故循此道而來攻頭目腫悶而瞳子散大皆血虛隂弱故也當除風熱凉血益血以收耗散之氣則愈矣滋隂地黄丸(方見/前)内經云熱淫所勝平以鹹寒佐以苦甘酸收之以黄連黄芩大苦寒除邪氣之盛為君當歸身辛温生熟地黄苦甘寒養血凉血為臣五味子酸寒體輕浮上收瞳子之散大人參甘草地骨皮天門冬枳殻苦甘寒㵼熱補氣為佐柴胡引用為使也忌食辛辣物而助火邪及食寒凉物損胃氣藥不能上行也",
+      "evidence_spans": [
+        {
+          "line": 208,
+          "leaf": "12a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "戊戌冬初李叔和至西京朋友待之以猪肉煎餅同蒜"
+        },
+        {
+          "line": 209,
+          "leaf": "12a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "醋食之後復飲酒大醉卧扵煖亢翌日病眼两瞳子散"
+        },
+        {
+          "line": 210,
+          "leaf": "12a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "大扵黄睛視物無的以小為大以短為長卒然見非常"
+        },
+        {
+          "line": 211,
+          "leaf": "12a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "之處行歩踏空多求醫療而莫之愈至己亥春求治扵"
+        },
+        {
+          "line": 212,
+          "leaf": "12a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "先師曰内經有云五臓六腑之精氣皆注扵目而為之"
+        },
+        {
+          "line": 213,
+          "leaf": "12a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "精精之窠為眼骨之精為瞳子又云筋骨氣血之精而"
+        },
+        {
+          "line": 215,
+          "leaf": "12b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "為脉并為系上屬扵腦又瞳子黒眼法扵隂今瞳子散"
+        },
+        {
+          "line": 216,
+          "leaf": "12b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "大者由食辛熱之物過多故也所謂辛主散熱則助火"
+        },
+        {
+          "line": 217,
+          "leaf": "12b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "上乘扵腦中其精故散精散則視物亦散大也夫精眀"
+        },
+        {
+          "line": 218,
+          "leaf": "12b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "者所以視萬物者也今視物不真則精衰矣盖火之與"
+        },
+        {
+          "line": 219,
+          "leaf": "12b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "氣勢不两立故經云壯火食氣壯火散氣手少隂足厥"
+        },
+        {
+          "line": 220,
+          "leaf": "12b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "隂所主風熱連目系邪之中人各從其類故循此道而"
+        },
+        {
+          "line": 221,
+          "leaf": "12b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "來攻頭目腫悶而瞳子散大皆血虛隂弱故也當除風"
+        },
+        {
+          "line": 222,
+          "leaf": "12b",
+          "start_char": 0,
+          "end_char_exclusive": 25,
+          "quote": "熱凉血益血以收耗散之氣則愈矣滋隂地黄丸(方見/前)"
+        },
+        {
+          "line": 224,
+          "leaf": "13a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "内經云熱淫所勝平以鹹寒佐以苦甘酸收之以黄連"
+        },
+        {
+          "line": 225,
+          "leaf": "13a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "黄芩大苦寒除邪氣之盛為君當歸身辛温生熟地黄"
+        },
+        {
+          "line": 226,
+          "leaf": "13a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "苦甘寒養血凉血為臣五味子酸寒體輕浮上收瞳子"
+        },
+        {
+          "line": 227,
+          "leaf": "13a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "之散大人參甘草地骨皮天門冬枳殻苦甘寒㵼熱補"
+        },
+        {
+          "line": 228,
+          "leaf": "13a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "氣為佐柴胡引用為使也忌食辛辣物而助火邪及食"
+        },
+        {
+          "line": 229,
+          "leaf": "13a",
+          "start_char": 0,
+          "end_char_exclusive": 12,
+          "quote": "寒凉物損胃氣藥不能上行也"
+        }
+      ],
+      "role": "prior_physician",
+      "treating_person_candidate": "李杲（先师）",
+      "prior_parallel": {
+        "location": "東垣試効方；名醫類案卷7",
+        "url": "https://jicheng.tw/tcm/book/東垣試效方/index.html",
+        "secondary_url": "https://zh.wikisource.org/wiki/名醫類案_(四庫全書本)/卷07",
+        "finding": "李叔和及发病叙事对应",
+        "level": "electronic_parallel_not_scan"
+      },
+      "classification": "prior_physician_quotation_quarantined",
+      "included_in_mainline_documentary_count": false,
+      "scan_status": "not_started",
+      "expert_status": "not_reviewed"
+    },
+    {
+      "candidate_id": "XJ06-YJQW-CAND-004",
+      "original_specialty_ref": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+      "original_record_path": "research/expansion/xj06-ophthalmology-diagnostics/cases.jsonl",
+      "original_source_ref": "XJ06-YJQW-W9-L043",
+      "source_volume": 9,
+      "source_blob": "410ad72513860b22bdcf8e9c8a3d769154879422",
+      "working_text": "丹溪一壯年人早起忽視物不見就睡片時畧見而不眀食減倦甚脉緩大重則散而無力意其受濕所致詢之果卧濕地半月遂以白术為君黄茋茯苓陳皮為臣附子為使十餘貼而愈",
+      "evidence_spans": [
+        {
+          "line": 230,
+          "leaf": "13a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "丹溪一壯年人早起忽視物不見就睡片時畧見而不"
+        },
+        {
+          "line": 231,
+          "leaf": "13a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "眀食減倦甚脉緩大重則散而無力意其受濕所致詢"
+        },
+        {
+          "line": 233,
+          "leaf": "13b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "之果卧濕地半月遂以白术為君黄茋茯苓陳皮為臣"
+        },
+        {
+          "line": 234,
+          "leaf": "13b",
+          "start_char": 0,
+          "end_char_exclusive": 9,
+          "quote": "附子為使十餘貼而愈"
+        }
+      ],
+      "role": "prior_physician",
+      "treating_person_candidate": "朱震亨",
+      "prior_parallel": {
+        "location": "古今醫案按卷7",
+        "url": "https://ctext.org/wiki.pl?chapter=966251&if=gb",
+        "secondary_url": null,
+        "finding": "原附录注明丹溪纂要；晚出平行，未取得纂要原本",
+        "level": "electronic_parallel_not_scan"
+      },
+      "classification": "prior_physician_quotation_quarantined",
+      "included_in_mainline_documentary_count": false,
+      "scan_status": "not_started",
+      "expert_status": "not_reviewed"
+    },
+    {
+      "candidate_id": "XJ06-YJQW-CAND-005",
+      "original_specialty_ref": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+      "original_record_path": "research/expansion/xj06-ophthalmology-diagnostics/cases.jsonl",
+      "original_source_ref": "XJ06-YJQW-W9-L044",
+      "source_volume": 9,
+      "source_blob": "410ad72513860b22bdcf8e9c8a3d769154879422",
+      "working_text": "丹溪一老人忽盲他無所苦予以大虛治之急煎人參膏二觔服二日一醫與磁石藥予曰今夜死矣果然",
+      "evidence_spans": [
+        {
+          "line": 235,
+          "leaf": "13b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "丹溪一老人忽盲他無所苦予以大虛治之急煎人參"
+        },
+        {
+          "line": 236,
+          "leaf": "13b",
+          "start_char": 0,
+          "end_char_exclusive": 20,
+          "quote": "膏二觔服二日一醫與磁石藥予曰今夜死矣果然"
+        }
+      ],
+      "role": "prior_physician",
+      "treating_person_candidate": "朱震亨",
+      "prior_parallel": {
+        "location": "名醫類案卷7；古今醫案按卷7",
+        "url": "https://zh.wikisource.org/wiki/名醫類案_(四庫全書本)/卷07",
+        "secondary_url": "https://ctext.org/wiki.pl?chapter=966251&if=gb",
+        "finding": "人参膏数量及后用药有异文；不能据此改原文",
+        "level": "electronic_parallel_not_scan"
+      },
+      "classification": "prior_physician_quotation_quarantined",
+      "included_in_mainline_documentary_count": false,
+      "scan_status": "not_started",
+      "expert_status": "not_reviewed"
+    },
+    {
+      "candidate_id": "XJ06-YJQW-CAND-006",
+      "original_specialty_ref": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+      "original_record_path": "research/expansion/xj06-ophthalmology-diagnostics/cases.jsonl",
+      "original_source_ref": "XJ06-YJQW-W9-L044",
+      "source_volume": 9,
+      "source_blob": "410ad72513860b22bdcf8e9c8a3d769154879422",
+      "working_text": "丹溪一人形實好飲熱酒忽目盲脉濇此熱酒所傷胃氣汚濁之血死其内而然以蘇木作湯調人參末服二日鼻及两掌皆紫黒予曰滯血行矣以四物加蘇木桃仁紅花陳皮煎調人參末服數日而愈",
+      "evidence_spans": [
+        {
+          "line": 237,
+          "leaf": "13b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "丹溪一人形實好飲熱酒忽目盲脉濇此熱酒所傷胃"
+        },
+        {
+          "line": 238,
+          "leaf": "13b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "氣汚濁之血死其内而然以蘇木作湯調人參末服二"
+        },
+        {
+          "line": 239,
+          "leaf": "13b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "日鼻及两掌皆紫黒予曰滯血行矣以四物加蘇木桃"
+        },
+        {
+          "line": 240,
+          "leaf": "13b",
+          "start_char": 0,
+          "end_char_exclusive": 15,
+          "quote": "仁紅花陳皮煎調人參末服數日而愈"
+        }
+      ],
+      "role": "prior_physician",
+      "treating_person_candidate": "朱震亨",
+      "prior_parallel": {
+        "location": "古今醫案按卷7",
+        "url": "https://ctext.org/wiki.pl?chapter=966251&if=gb",
+        "secondary_url": null,
+        "finding": "嗜热酒忽盲叙事对应；原附录注明丹溪纂要",
+        "level": "electronic_parallel_not_scan"
+      },
+      "classification": "prior_physician_quotation_quarantined",
+      "included_in_mainline_documentary_count": false,
+      "scan_status": "not_started",
+      "expert_status": "not_reviewed"
+    },
+    {
+      "candidate_id": "XJ06-YJQW-CAND-007",
+      "original_specialty_ref": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+      "original_record_path": "research/expansion/xj06-ophthalmology-diagnostics/cases.jsonl",
+      "original_source_ref": "XJ06-YJQW-W9-L044",
+      "source_volume": 9,
+      "source_blob": "410ad72513860b22bdcf8e9c8a3d769154879422",
+      "working_text": "謙甫云郎中張子敬年六十七嵗病眼目昏暗微黒色皮膚不澤六脉弦細而無力一日出視治眼二方問予曰可服否予曰此二方以黄連大苦之藥為君諸風藥為使且人年五十膽汁減而目不眀内經云土位之主其㵼以苦諸風藥亦能㵼土人年七十脾胃虛而皮肉枯重㵼其土使脾胃虛而不能營運榮衛之氣滋養元氣胃氣不能上行隔氣吐食諸病生矣又况年髙衰弱此藥不服可也只宜慎言語節飲食懲忿窒慾此不治之治也子敬以為眀年春除闗西路按察使三年致仕囬還精神清勝脉遂平和此不可妄服寒涼之劑也内經云征伐無過是謂大惑解之可也",
+      "evidence_spans": [
+        {
+          "line": 242,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "謙甫云郎中張子敬年六十七嵗病眼目昏暗微黒色"
+        },
+        {
+          "line": 243,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "皮膚不澤六脉弦細而無力一日出視治眼二方問予"
+        },
+        {
+          "line": 244,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "曰可服否予曰此二方以黄連大苦之藥為君諸風藥"
+        },
+        {
+          "line": 245,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "為使且人年五十膽汁減而目不眀内經云土位之主"
+        },
+        {
+          "line": 246,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "其㵼以苦諸風藥亦能㵼土人年七十脾胃虛而皮肉"
+        },
+        {
+          "line": 247,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "枯重㵼其土使脾胃虛而不能營運榮衛之氣滋養元"
+        },
+        {
+          "line": 248,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "氣胃氣不能上行隔氣吐食諸病生矣又况年髙衰弱"
+        },
+        {
+          "line": 249,
+          "leaf": "14a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "此藥不服可也只宜慎言語節飲食懲忿窒慾此不治"
+        },
+        {
+          "line": 251,
+          "leaf": "14b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "之治也子敬以為眀年春除闗西路按察使三年致仕"
+        },
+        {
+          "line": 252,
+          "leaf": "14b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "囬還精神清勝脉遂平和此不可妄服寒涼之劑也内"
+        },
+        {
+          "line": 253,
+          "leaf": "14b",
+          "start_char": 0,
+          "end_char_exclusive": 14,
+          "quote": "經云征伐無過是謂大惑解之可也"
+        }
+      ],
+      "role": "prior_physician",
+      "treating_person_candidate": "羅天益（謙甫）",
+      "prior_parallel": {
+        "location": "衛生寶鑑卷24",
+        "url": "https://www.shidianguji.com/zh/book/CADAL02093602/chapter/1l5hpwfmbyu5q",
+        "secondary_url": null,
+        "finding": "同姓名年龄与劝勿服药",
+        "level": "electronic_parallel_not_scan"
+      },
+      "classification": "prior_physician_quotation_quarantined",
+      "included_in_mainline_documentary_count": false,
+      "scan_status": "not_started",
+      "expert_status": "not_reviewed"
+    },
+    {
+      "candidate_id": "XJ06-YJQW-CAND-008",
+      "original_specialty_ref": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+      "original_record_path": "research/expansion/xj06-ophthalmology-diagnostics/cases.jsonl",
+      "original_source_ref": "XJ06-YJQW-W9-L045",
+      "source_volume": 9,
+      "source_blob": "410ad72513860b22bdcf8e9c8a3d769154879422",
+      "working_text": "海蔵妻姪女形肥笄年時得目疾每月或二月一發發則紅腫難開如此者三年服除風散熱等劑左目反有頑翳從鋭眥遮瞳人右目亦有翳從下而上經云從内走外者少陽病從下上者陽眀病予謂此少陽陽明二經有積滯也脉短滑而實鼓晨則似短澁潔古有云短為有積滯遏抑臓腑宜下之遂用温白丸減川芎附子下之二多加龍膽草黄連如東垣五積法從二丸加起每日加一丸如至大利然後減丸又從二丸加起忽一日扵利中下墨血塊若干如黒豆大而硬堅從此漸痊而翳盡去(見醫學/綱目)",
+      "evidence_spans": [
+        {
+          "line": 254,
+          "leaf": "14b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "海蔵妻姪女形肥笄年時得目疾每月或二月一發發"
+        },
+        {
+          "line": 255,
+          "leaf": "14b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "則紅腫難開如此者三年服除風散熱等劑左目反有"
+        },
+        {
+          "line": 256,
+          "leaf": "14b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "頑翳從鋭眥遮瞳人右目亦有翳從下而上經云從内"
+        },
+        {
+          "line": 257,
+          "leaf": "14b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "走外者少陽病從下上者陽眀病予謂此少陽陽明二"
+        },
+        {
+          "line": 258,
+          "leaf": "14b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "經有積滯也脉短滑而實鼓晨則似短澁潔古有云短"
+        },
+        {
+          "line": 260,
+          "leaf": "15a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "為有積滯遏抑臓腑宜下之遂用温白丸減川芎附子"
+        },
+        {
+          "line": 261,
+          "leaf": "15a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "下之二多加龍膽草黄連如東垣五積法從二丸加起"
+        },
+        {
+          "line": 262,
+          "leaf": "15a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "每日加一丸如至大利然後減丸又從二丸加起忽一"
+        },
+        {
+          "line": 263,
+          "leaf": "15a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "日扵利中下墨血塊若干如黒豆大而硬堅從此漸痊"
+        },
+        {
+          "line": 264,
+          "leaf": "15a",
+          "start_char": 0,
+          "end_char_exclusive": 12,
+          "quote": "而翳盡去(見醫學/綱目)"
+        }
+      ],
+      "role": "prior_physician",
+      "treating_person_candidate": "未定（海藏/婁全善异署）",
+      "prior_parallel": {
+        "location": "證治準繩卷15",
+        "url": "https://zh.wikisource.org/zh-hant/證治準繩_(四庫全書本)/卷015",
+        "secondary_url": null,
+        "finding": "平行本文字高度对应，但署名不同，不能确定医生",
+        "level": "parallel_with_conflicting_attribution"
+      },
+      "classification": "prior_physician_quotation_quarantined",
+      "included_in_mainline_documentary_count": false,
+      "scan_status": "not_started",
+      "expert_status": "not_reviewed"
+    },
+    {
+      "candidate_id": "XJ06-YJQW-CAND-009",
+      "original_specialty_ref": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+      "original_record_path": "research/expansion/xj06-ophthalmology-diagnostics/cases.jsonl",
+      "original_source_ref": "XJ06-YJQW-W9-L046",
+      "source_volume": 9,
+      "source_blob": "410ad72513860b22bdcf8e9c8a3d769154879422",
+      "working_text": "予男至夜目珠及連眉稜骨作疼頭半邉腫痛用黄連膏㸃之反大痛百藥不效灸厥隂少陽疼隨止半日又作又灸又止月餘遂以夏枯草二两香附末二两甘草四錢同為細末每服一錢半用清茶調服下咽則疼減大半至四五日良愈",
+      "evidence_spans": [
+        {
+          "line": 271,
+          "leaf": "15b",
+          "start_char": 18,
+          "end_char_exclusive": 21,
+          "quote": "予男至"
+        },
+        {
+          "line": 272,
+          "leaf": "15b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "夜目珠及連眉稜骨作疼頭半邉腫痛用黄連膏㸃之"
+        },
+        {
+          "line": 273,
+          "leaf": "15b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "反大痛百藥不效灸厥隂少陽疼隨止半日又作又灸"
+        },
+        {
+          "line": 274,
+          "leaf": "15b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "又止月餘遂以夏枯草二两香附末二两甘草四錢同"
+        },
+        {
+          "line": 275,
+          "leaf": "15b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "為細末每服一錢半用清茶調服下咽則疼減大半至"
+        },
+        {
+          "line": 276,
+          "leaf": "15b",
+          "start_char": 0,
+          "end_char_exclusive": 5,
+          "quote": "四五日良愈"
+        }
+      ],
+      "role": "prior_physician",
+      "treating_person_candidate": "婁英（全善）",
+      "prior_parallel": {
+        "location": "醫學綱目卷13；續名醫類案",
+        "url": "https://ctext.org/wiki.pl?chapter=356982&if=gb",
+        "secondary_url": "https://ctext.org/wiki.pl?chapter=179478&if=en",
+        "finding": "前代治验；父子关系仍待核原文",
+        "level": "electronic_parallel_not_scan"
+      },
+      "classification": "prior_physician_quotation_quarantined",
+      "included_in_mainline_documentary_count": false,
+      "scan_status": "not_started",
+      "expert_status": "not_reviewed"
+    },
+    {
+      "candidate_id": "XJ06-YJQW-CAND-010",
+      "original_specialty_ref": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+      "original_record_path": "research/expansion/xj06-ophthalmology-diagnostics/cases.jsonl",
+      "original_source_ref": "XJ06-YJQW-W9-L047",
+      "source_volume": 9,
+      "source_blob": "410ad72513860b22bdcf8e9c8a3d769154879422",
+      "working_text": "一男子六十餘嵗所患與前證皆同但黒睛有白翳二㸃諸藥不效亦以此藥與東垣選竒湯加四物湯及黄連煎間服并灸厥隂少陽而安",
+      "evidence_spans": [
+        {
+          "line": 278,
+          "leaf": "16a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "一男子六十餘嵗所患與前證皆同但黒睛有白翳二"
+        },
+        {
+          "line": 279,
+          "leaf": "16a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "㸃諸藥不效亦以此藥與東垣選竒湯加四物湯及黄"
+        },
+        {
+          "line": 280,
+          "leaf": "16a",
+          "start_char": 0,
+          "end_char_exclusive": 12,
+          "quote": "連煎間服并灸厥隂少陽而安"
+        }
+      ],
+      "role": "uncertain_not_xue_ji",
+      "treating_person_candidate": "婁英语境",
+      "prior_parallel": {
+        "location": "醫學綱目卷13；續名醫類案",
+        "url": "https://ctext.org/wiki.pl?chapter=356982&if=gb",
+        "secondary_url": "https://ctext.org/wiki.pl?chapter=179478&if=en",
+        "finding": "六十岁与白翳二点、接续上案对应；排除薛氏亲诊",
+        "level": "electronic_parallel_not_scan"
+      },
+      "classification": "prior_physician_quotation_quarantined",
+      "included_in_mainline_documentary_count": false,
+      "scan_status": "not_started",
+      "expert_status": "not_reviewed"
+    },
+    {
+      "candidate_id": "XJ06-YJQW-CAND-011",
+      "original_specialty_ref": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+      "original_record_path": "research/expansion/xj06-ophthalmology-diagnostics/cases.jsonl",
+      "original_source_ref": "XJ06-YJQW-W9-L293",
+      "source_volume": 9,
+      "source_blob": "410ad72513860b22bdcf8e9c8a3d769154879422",
+      "working_text": "海蔵云東垣先生嘗治癍後風熱毒翳膜氣障遮睛以㵼青丸治之大效初覺易治",
+      "evidence_spans": [
+        {
+          "line": 785,
+          "leaf": "44a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "海蔵云東垣先生嘗治癍後風熱毒翳膜氣障遮睛以"
+        },
+        {
+          "line": 786,
+          "leaf": "44a",
+          "start_char": 0,
+          "end_char_exclusive": 11,
+          "quote": "㵼青丸治之大效初覺易治"
+        }
+      ],
+      "role": "collective_or_unspecified_case",
+      "treating_person_candidate": "李杲",
+      "prior_parallel": {
+        "location": "原附录注明海藏转述东垣、医学纲目",
+        "url": "https://jicheng.tw/tcm/book/原機啟微/index.html",
+        "secondary_url": null,
+        "finding": "原出未单独取得；集合性治验，不作为独立患者",
+        "level": "internal_attribution_only"
+      },
+      "classification": "generalized_experience_not_individual_case",
+      "included_in_mainline_documentary_count": false,
+      "scan_status": "not_started",
+      "expert_status": "not_reviewed"
+    },
+    {
+      "candidate_id": "XJ06-SHJL-CAND-001",
+      "original_specialty_ref": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+      "original_record_path": "research/expansion/xj06-ophthalmology-diagnostics/shjl_cases.jsonl",
+      "source_volume": 49,
+      "source_blob": "7c0a0759e5992bd30712cf96595fc4b0e790e11a",
+      "working_text": "余在留都時地官主事鄭汝東妹婿患傷寒得此舌院内醫士曽禧謂當用附子理中湯人咸驚駭遂止亦莫能療困甚治棺曽與之隣往視之謂用前藥猶有生理其家既待以死&KR0838;從之數劑而愈",
+      "evidence_spans": [
+        {
+          "line": 141,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "余在留都時地官主事鄭汝東妹婿患傷寒得此舌"
+        },
+        {
+          "line": 143,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "院内醫士曽禧謂當用附子理中湯人咸驚駭遂止"
+        },
+        {
+          "line": 144,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "亦莫能療困甚治棺曽與之隣往視之謂用前藥猶"
+        },
+        {
+          "line": 145,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 24,
+          "quote": "有生理其家既待以死&KR0838;從之數劑而愈"
+        }
+      ],
+      "role": "reported_other_physician_case",
+      "treating_person_candidate": "曾禧（四庫作曽禧）",
+      "narrator_status": "Xue attribution remains candidate; two comparison prints may be related; no personal treatment",
+      "classification": "reported_other_physician_in_Xue_editorial_context_pending_witness",
+      "included_in_mainline_documentary_count": true,
+      "include_as_xue_ji_case": false,
+      "scan_status": "positive_witness_not_verified",
+      "comparative_scan_status": "absent_at_expected_position_in_two_ming_witnesses",
+      "expert_status": "not_reviewed"
+    },
+    {
+      "candidate_id": "XJ06-SHJL-CAND-002",
+      "original_specialty_ref": "c9ecd665b62e59da6c8b1f7111671ec8eb3bb290",
+      "original_record_path": "research/expansion/xj06-ophthalmology-diagnostics/shjl_cases.jsonl",
+      "source_volume": 49,
+      "source_blob": "7c0a0759e5992bd30712cf96595fc4b0e790e11a",
+      "working_text": "𢎞治辛酉金臺姜夢輝患傷寒亦得此舌手足厥冷吃逆不止衆醫猶作火治幾致危殆判院吳仁齋用附子理中湯而愈",
+      "evidence_spans": [
+        {
+          "line": 150,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "𢎞治辛酉金臺姜夢輝患傷寒亦得此舌手足厥冷"
+        },
+        {
+          "line": 152,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "吃逆不止衆醫猶作火治幾致危殆判院吳仁齋用"
+        },
+        {
+          "line": 153,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 8,
+          "quote": "附子理中湯而愈"
+        }
+      ],
+      "role": "reported_other_physician_case",
+      "treating_person_candidate": "吳仁齋",
+      "narrator_status": "Xue attribution remains candidate; two comparison prints may be related; no personal treatment",
+      "classification": "reported_other_physician_in_Xue_editorial_context_pending_witness",
+      "included_in_mainline_documentary_count": true,
+      "include_as_xue_ji_case": false,
+      "scan_status": "positive_witness_not_verified",
+      "comparative_scan_status": "absent_at_expected_position_in_two_ming_witnesses",
+      "expert_status": "not_reviewed"
+    }
+  ],
+  "counts": {
+    "old_records": 13,
+    "transferred_to_mainline": 2,
+    "prior_physician_quarantined": 10,
+    "generalized_experience": 1,
+    "newly_discovered": 0,
+    "mainline_before": 3542,
+    "mainline_after": 3544,
+    "other_specialty_pending_before": 277,
+    "other_specialty_pending_after": 264
+  },
+  "verification": {
+    "unique_ids": 13,
+    "nonoverlap": "pass",
+    "codepoints": 1566,
+    "original_case_source_context": "XJ06 prior Wikisource block offsets preserved by reference; new Kanripo physical line anchors are separate, not claimed identical glyphs",
+    "review": "targeted marker rescreen on four raw volumes; XJ06 previously indexed all, no exhaustive new manual read or scan collation"
+  }
+}
