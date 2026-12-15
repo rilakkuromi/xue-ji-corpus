@@ -1,0 +1,52 @@
+{
+  "strategy": "V2 extraction first",
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "c624969e1f0c74d0235f82fcec80aace62447f37",
+  "lines_scanned": [
+    1,
+    690
+  ],
+  "leaf_range": [
+    "1a",
+    "38b"
+  ],
+  "work_volume_label_transcribed": "十七",
+  "work_volume_parallel_candidate": 19,
+  "sections": {
+    "痘稠密": 10,
+    "痘吐瀉": 4,
+    "自汗": 4,
+    "痒塌": 5,
+    "倒靨": 5,
+    "癍爛": 10,
+    "痘癎搐": 7,
+    "痘風": 3,
+    "痘潮熱": 7,
+    "痘吐逆": 6,
+    "咳嗽": 6,
+    "喘症": 12
+  },
+  "records": 79,
+  "new_records": 79,
+  "attribution": {
+    "other_practitioner_candidate": 10,
+    "first_person_candidate": 18,
+    "context_candidate": 51
+  },
+  "other_practitioners": {
+    "先君": 9,
+    "錢密庵": 1
+  },
+  "nonindividual_leads_not_counted": 1,
+  "verified_source_span_records": 79,
+  "verified_lead_spans": 1,
+  "whole_work_registered_candidates": 1434,
+  "cross_work_screen_status": "pending_phase_2",
+  "limitations": [
+    "四庫72原題十七，物理第十九冊；保留原題。",
+    "第188行明載錢密庵判斷；先君標記及成人個案保留；第303行泛論另列。",
+    "本冊203與四庫71第355行、567與四庫70第282行、648與四庫71第227行；本冊630/643及633/651疑似重出，保留原文差異，待集中核定。",
+    "未新圖讀、未查重。"
+  ],
+  "next": "四庫73"
+}
