@@ -1,0 +1,49 @@
+{
+  "strategy": "V2 extraction first",
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "27064e92068975abb296040ce22e949fcd0249f3",
+  "lines_scanned": [
+    1,
+    1176
+  ],
+  "leaf_range": [
+    "1a",
+    "65b"
+  ],
+  "work_volume_label_transcribed": "十三",
+  "work_volume_parallel_candidate": 15,
+  "sections": {
+    "作痛不止": 11,
+    "作嘔不止": 10,
+    "出血不止": 9,
+    "肌肉不生": 8,
+    "發熱不止": 9,
+    "大便不通": 10,
+    "大便不止": 11,
+    "小便不通": 9,
+    "小便不止": 5,
+    "作渴不止": 8,
+    "敷寒涼藥": 8,
+    "服敗毒藥": 5,
+    "用刀針法": 5,
+    "五善七惡": 18
+  },
+  "records": 126,
+  "new_records": 126,
+  "attribution": {
+    "first_person_candidate": 59,
+    "context_candidate": 67
+  },
+  "nonindividual_leads_not_counted": 8,
+  "verified_source_span_records": 126,
+  "verified_lead_spans": 8,
+  "whole_work_registered_candidates": 1121,
+  "cross_work_screen_status": "pending_phase_2",
+  "limitations": [
+    "四庫68原題十三，物理第十五冊；保留原題。",
+    "作渴不止784行又一小兒按字符分列；第69案末群體療效泛論不計。",
+    "出血不止234與五善七惡1068、四庫66腹癰515與本冊1075、四庫67囊癰513與本冊脇癰1121、四庫66臂癰265與本冊955等疑似重出，異文及部位差異待集中核定。",
+    "未新圖讀，未查重。"
+  ],
+  "next": "四庫69"
+}
