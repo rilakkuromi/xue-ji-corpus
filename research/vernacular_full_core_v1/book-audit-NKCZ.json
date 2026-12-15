@@ -1,0 +1,101 @@
+{
+  "book": "NKCZ",
+  "title": "女科撮要",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "coverage_commit": "4447219fa88651f5431c982c2f483b70d63027bb",
+  "coverage_blob": "225c086c09d97795dce7dd28ffb33be4aae092f8",
+  "expected_ids": 185,
+  "unique_ids": 185,
+  "covered": 185,
+  "new_draft_checked": 165,
+  "legacy_reference_checked": 20,
+  "missing": 0,
+  "isolated": 0,
+  "volumes": [
+    {
+      "volume": 1,
+      "total": 123,
+      "covered": 123
+    },
+    {
+      "volume": 2,
+      "total": 62,
+      "covered": 62
+    }
+  ],
+  "reference_files": [
+    {
+      "commit": "363aa28ab3f2fda58e82dc4f6fe8d29cda9b9170",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B001.jsonl",
+      "blob": "72268a51f51862b2f2b8b4ffba45cb7529eab3ae",
+      "cases": 2
+    },
+    {
+      "commit": "5395c951e63cf37dbab1e17d04a5032828b35fb1",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B012.jsonl",
+      "blob": "216ac685980f2757580c9bd7c70b86524b63fd2d",
+      "cases": 20
+    },
+    {
+      "commit": "fbc559edb7e7879c520d9f160af63823fe0655d9",
+      "path": "research/vernacular_reading/pilot_24_v1.jsonl",
+      "blob": "70165829b752f9a17ec74556e6ee69c6f656062d",
+      "cases": 5
+    },
+    {
+      "commit": "fbc559edb7e7879c520d9f160af63823fe0655d9",
+      "path": "research/vernacular_reading/batch_05_nkcz_15_v1.jsonl",
+      "blob": "1003a549d58578da06608a8627e751cf1190ad30",
+      "cases": 15
+    },
+    {
+      "commit": "3fc47cf9d25557dfd31771e8190167da3653bcb4",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B013.jsonl",
+      "blob": "a6a11466625512a0af05d09ca62778c9c81ca807",
+      "cases": 20
+    },
+    {
+      "commit": "e00cbd02ba87ba5445c1f73ee5698a0e03ef4a61",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B014.jsonl",
+      "blob": "ad67cd4b7fc64ca5a459cb22389e9a00f533a386",
+      "cases": 20
+    },
+    {
+      "commit": "0e44189fddb1ae3024e469686599e9e93c9d5279",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B015.jsonl",
+      "blob": "7283a052f120d8cefabe79a797308cea1fefb90d",
+      "cases": 20
+    },
+    {
+      "commit": "0b5ab094de83e54ae36ef0c008992e75efeb714a",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B016.jsonl",
+      "blob": "849e5deccc879d8e4de8608116394c001efcc94c",
+      "cases": 20
+    },
+    {
+      "commit": "382ebb35c78da7cba6036bf091b27406482f1d34",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B017.jsonl",
+      "blob": "0f47389e19b40ec26cb3341a40091999aa124e2e",
+      "cases": 20
+    },
+    {
+      "commit": "07832ecd3d46a988caa27c03caae8db5b60dde89",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B018.jsonl",
+      "blob": "4975673acaca31a7b2014d1e80055aed4fb1c99e",
+      "cases": 20
+    },
+    {
+      "commit": "0e8306a3e62f4838941dff7f0aa6bfff79c82a30",
+      "path": "research/vernacular_full_core_v1/batches/VFC-B019.jsonl",
+      "blob": "6c60d712a17ba63b8a7a035948accaf7604a3110",
+      "cases": 23
+    }
+  ],
+  "violations": [],
+  "limitations": [
+    "New drafts checked against fixed text and spans; historical drafts checked for accessible unique case reference, nonempty text, blob and flags, not retranslated.",
+    "No independent expert review or new scan verification; not clinical-use eligible."
+  ]
+}
