@@ -1,0 +1,100 @@
+{
+  "batch_id": "VFC-B016",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "4c0a77feffa3cc960e2dddccbafca948f4b5d993",
+  "new_batch_commit": "0b5ab094de83e54ae36ef0c008992e75efeb714a",
+  "new_batch_blob": "849e5deccc879d8e4de8608116394c001efcc94c",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 290,
+  "new_records": 20,
+  "cumulative_new_records": 310,
+  "total_translated": 470,
+  "missing": 1062,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 102,
+      "missing": 63,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 255,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 423,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B017",
+  "next_pending_case_id": "XJ-NKCZ-C-V1-P154-1",
+  "checks": [
+    "20 frozen texts extracted from fixed source; character-span lengths and metadata checked",
+    "20 batch records read back from fixed Git commit",
+    "pending exact ordered set difference checked",
+    "1532 unique case_ids; 450 previous translation references unchanged; 7 exclusion flags unchanged",
+    "new pointers refer to fixed batch commit/blob/line; clinical and draft flags checked",
+    "P124 signed testimony narrator identified and author evaluation distinguished; P133 no unsupported first menstruation inference; P139 ambiguous 入朝 retained; P140 bleeding source unspecified; P148 protruding tissue not modern diagnosis; P149 residual symptom retained; P153 circumstances unspecified"
+  ],
+  "violations": [],
+  "limitations": [
+    "No independent expert review, new scan verification or local full corpus validation.",
+    "Historical diagnoses, causal theories and treatments are source records, not modern advice.",
+    "CI requires separate verification."
+  ]
+}
