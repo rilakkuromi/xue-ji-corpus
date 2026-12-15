@@ -266,3 +266,8 @@
 - [VFC-B045.jsonl](batches/VFC-B045.jsonl)：《立斋外科发挥》卷五流注及疮疡作渴20案（P115-1至P165-1，按待办顺序）；固定提交 `0bb238dc701dc2ee1ea0df790b7f71855db64320`，blob `bd457957bfaeff356d085ec69e0215db93b68d03`。
 - [validation-B045.json](validation-B045.json)：20案冻结案文、字符跨度及覆盖待办集合检查；1028个既有译解引用未改。累计1048案，待办484案；立斋外科发挥282/445。P116/117/119拟议及实际治疗、P118僅年、P119木旺之月、P120肿痛亦甚、P152恃壮切喜、P155时序、P158此方均保留或标注。7个隔离案保持排除。未新增书影校勘或专家审定。
 - B042—B044 CI：[{"batch":"B042","commit":"5088a3aa688c959ddae15c742ad4d22998ead48c","runs":[{"id":49510615426,"status":"completed","conclusion":"success"}]},{"batch":"B043","commit":"ce3139d252e0cbbb9427e765f46ddf902ce7cca8","runs":[{"id":49512535169,"status":"in_progress","conclusion":null}]},{"batch":"B044","commit":"47aaf241c02a8a5e48c9b6eaced3cd3a3f73a359","runs":[{"id":49513215321,"status":"in_progress","conclusion":null}]}]；B045 CI待查询。下一批 VFC-B046，首个待办 `XJ-LZWKFH-C-V5-P182-1`。
+
+## VFC-B046 续接记录
+- [VFC-B046.jsonl](batches/VFC-B046.jsonl)：《立斋外科发挥》卷五作呕5案及卷六咽喉15案（按待办顺序）；固定提交 `0ee6de4ac956b105c91462cfd694a146fa11a98f`，blob `71c7661c2201a11f27d09ec5af3adec90daffd16`。
+- [validation-B046.json](validation-B046.json)：20案冻结案文、字符跨度及覆盖待办集合检查；1048个既有译解引用未改。累计1068案，待办464案；立斋外科发挥302/445。P182不从篇题增补呕吐，P185下十余剂及咳逆、卷六P007疑似重录、P008丸剂与剂量单位、P012酒炒修饰范围、P016句读及拟议与实治均保留或标注。7个隔离案保持排除。未新增书影校勘或专家审定。
+- B043—B045 CI：[{"batch":"B043","commit":"ce3139d252e0cbbb9427e765f46ddf902ce7cca8","runs":[{"id":49512535169,"status":"completed","conclusion":"success"}]},{"batch":"B044","commit":"47aaf241c02a8a5e48c9b6eaced3cd3a3f73a359","runs":[{"id":49513215321,"status":"in_progress","conclusion":null}]},{"batch":"B045","commit":"70bd26ddecf36526cfee0b36f28bc303f3e8f294","runs":[{"id":49516119049,"status":"in_progress","conclusion":null}]}]；B046 CI待查询。下一批 VFC-B047，首个待办 `XJ-LZWKFH-C-V6-P017-1`。
