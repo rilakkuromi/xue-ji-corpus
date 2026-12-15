@@ -1,0 +1,53 @@
+{
+  "schema": "xj08-b52-wkxf-recurrence-screen-v1",
+  "source_ref": "9f0bdc643d129b6cd41830c055479121c9d30d4d",
+  "previous_related": 185,
+  "new_related": 95,
+  "comparisons": 22040,
+  "method": "unique Han character bigram Dice, punctuation stripped, no glyph normalization, threshold 0.45; only pairs including newly extracted volume five; not patient identity adjudication",
+  "pairs": [],
+  "manual_links": [
+    {
+      "a": "XJ08-WKXF-JC-L0275-3",
+      "b": "XJ08-WKXF-JC-L0474-2",
+      "note": "胡生耳後患毒，嚴冬拒寒劑後死亡；短長記載強關聯",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0269-3",
+      "b": "XJ08-WKXF-JC-L0514-1",
+      "note": "王汝道腿癰寒痛與膝腿腫痛，方藥不盡相同；同名同部位待考",
+      "status": "possible_link"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0282-1",
+      "b": "XJ08-WKXF-JC-L0475-1",
+      "note": "張都憲夫人；胸前癰與面疔不同病位，不合併病程",
+      "status": "same_name_only_not_linked"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0432-2",
+      "b": "XJ08-WKXF-JC-L0486-2",
+      "note": "楊文魁；頸腫與腹背天泡不同，不合併病程",
+      "status": "same_name_only_not_linked"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0386-2",
+      "b": "XJ08-WKXF-JC-L0524-1",
+      "note": "靳閣老子；胎毒段與玉莖腫痛段不同，不合併病程",
+      "status": "same_name_only_not_linked"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0360-1",
+      "b": "XJ08-WKXF-JC-L0561-1",
+      "note": "王文遠；臂毒與便毒不同，不合併病程",
+      "status": "same_name_only_not_linked"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0410-1",
+      "b": "XJ08-WKXF-JC-L0561-1",
+      "note": "王文遠；咽喉病與便毒不同，不合併病程",
+      "status": "same_name_only_not_linked"
+    }
+  ]
+}
