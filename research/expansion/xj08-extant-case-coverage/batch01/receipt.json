@@ -1,0 +1,49 @@
+{
+  "source_blob": "59cf9bffade3f95aba4e1f69e4fac58030c28927",
+  "source_lines_scanned": [
+    13,
+    209
+  ],
+  "source_leaf_range": [
+    "1a",
+    "12a"
+  ],
+  "source_span_replay": "15/15 exact; Unicode code point line offsets; whitespace and page markers removed",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "core_count": 1532,
+  "core_vol_counts": {
+    "XJ-NKZY:V1": 127,
+    "XJ-NKZY:V2": 89,
+    "XJ-NKCZ:V1": 123,
+    "XJ-NKCZ:V2": 62,
+    "XJ-WKSY:V1": 39,
+    "XJ-WKSY:V2": 118,
+    "XJ-WKSY:V3": 120,
+    "XJ-LZWKFH:V1": 40,
+    "XJ-LZWKFH:V2": 52,
+    "XJ-LZWKFH:V3": 76,
+    "XJ-LZWKFH:V4": 35,
+    "XJ-LZWKFH:V5": 78,
+    "XJ-LZWKFH:V6": 57,
+    "XJ-LZWKFH:V7": 56,
+    "XJ-LZWKFH:V8": 51,
+    "unparsed": 81,
+    "XJ-ZTLY:V1": 84,
+    "XJ-LYJY:V1": 54,
+    "XJ-LYJY:V2": 71,
+    "XJ-BYCY:V5": 119
+  },
+  "xj04_rows": 182,
+  "comparison_pairs": 25710,
+  "method": "limited manually enumerated glyph mapping, punctuation/whitespace removed; character trigram containment and Jaccard; top three each CORE and XJ04; not identity decisions",
+  "not_compared": "other specialties, name-only or full synonym recall",
+  "counts": {
+    "records": 15,
+    "first_person_candidates": 13,
+    "context_candidates": 2,
+    "confirmed_xue_ji": null,
+    "confirmed_independent": null,
+    "pending_duplicate_review": 15
+  },
+  "next": "line 210 / 12a, third 問; rest of volume 4 and volumes 5–6 unprocessed"
+}
