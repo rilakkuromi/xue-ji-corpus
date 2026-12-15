@@ -1,0 +1,125 @@
+{
+  "schema": "xj08-b56-bianshu-pilot-v1",
+  "source": {
+    "url": "https://jicheng.tw/tcm/book/%E8%96%9B%E6%A1%88%E8%BE%A8%E7%96%8F/index.html",
+    "access_date": "2026-12-15",
+    "locator_type": "retrieved webpage line",
+    "coverage": [
+      0,
+      50
+    ],
+    "next_line": 51
+  },
+  "core_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "entries": [
+    {
+      "id": "B56-BS-01",
+      "case_line": 23,
+      "comment_line": 25,
+      "comment_read": true,
+      "target": "XJ-NKZY-C-V1-P001-1",
+      "anchor_recall": 1,
+      "locator": "王用之",
+      "notes": "評本保留案後通論，CORE案ID止即甦；疏者附加脈象條件，非原案已載事實。",
+      "status": "strong_parallel_case_text",
+      "counted_as_new_case": false
+    },
+    {
+      "id": "B56-BS-02",
+      "case_line": 26,
+      "comment_line": 28,
+      "comment_read": true,
+      "target": "XJ-NKZY-C-V1-P002-1",
+      "anchor_recall": 1,
+      "locator": "蔣大用",
+      "notes": "評本增指麻並省虧損字，八味丸/八味地黃；後段預防通論及評者補釋分層。",
+      "status": "strong_parallel_case_text",
+      "counted_as_new_case": false
+    },
+    {
+      "id": "B56-BS-03",
+      "case_line": 29,
+      "comment_line": 31,
+      "comment_read": true,
+      "target": "XJ-NKZY-C-V1-P003-1",
+      "anchor_recall": 1,
+      "locator": "男子卒中",
+      "notes": "評本案後另述舌喑足痿通論；不能納入本患者病程。",
+      "status": "strong_parallel_case_text",
+      "counted_as_new_case": false
+    },
+    {
+      "id": "B56-BS-04",
+      "case_line": 33,
+      "comment_line": 34,
+      "comment_read": true,
+      "target": "XJ-NKZY-C-V1-P004-1",
+      "anchor_recall": 0.7142857142857143,
+      "locator": "男子體肥善飲",
+      "notes": "語言不清與舌本強硬順序/字序不同；以完整症候與用方區別P020-1。",
+      "status": "strong_parallel_case_text",
+      "counted_as_new_case": false
+    },
+    {
+      "id": "B56-BS-05",
+      "case_line": 36,
+      "comment_line": 38,
+      "comment_read": true,
+      "target": "XJ-NKZY-C-V1-P005-1",
+      "anchor_recall": 1,
+      "locator": "高如齋",
+      "notes": "重大異文：CORE說寓邸無醫藥、若服風劑，評本說一服風劑所誤；前治史由假設變實際，須核不同底本。",
+      "status": "strong_parallel_case_text",
+      "counted_as_new_case": false
+    },
+    {
+      "id": "B56-BS-06",
+      "case_line": 39,
+      "comment_line": 41,
+      "comment_read": true,
+      "target": "XJ-NKZY-C-V1-P006-1",
+      "anchor_recall": 0.7,
+      "locator": "劉孟春",
+      "notes": "大戶/大尹，素有疾/素有痰；身份、初始症狀差異。",
+      "status": "strong_parallel_case_text",
+      "counted_as_new_case": false
+    },
+    {
+      "id": "B56-BS-07",
+      "case_line": 43,
+      "comment_line": 44,
+      "comment_read": true,
+      "target": "XJ-NKZY-C-V1-P127-1",
+      "anchor_recall": 0.8333333333333334,
+      "locator": "吳北川",
+      "notes": "另CORE XJ-KCLY-C-H4-P006-1強關聯；疏者以後篇類比補釋方藥，不是本案實際處方。",
+      "status": "strong_parallel_case_text",
+      "counted_as_new_case": false
+    },
+    {
+      "id": "B56-BS-08",
+      "case_line": 46,
+      "comment_line": 48,
+      "comment_read": true,
+      "target": "XJ-NKZY-C-V1-P007-1",
+      "anchor_recall": 1,
+      "locator": "儒者素勤苦",
+      "notes": "疏者由素勤苦推論惡風寒等亦有素；推論與原案分開。",
+      "status": "strong_parallel_case_text",
+      "counted_as_new_case": false
+    },
+    {
+      "id": "B56-BS-09",
+      "case_line": 49,
+      "comment_line": 51,
+      "comment_read": false,
+      "target": "XJ-NKZY-C-V1-P008-1",
+      "anchor_recall": 0.75,
+      "locator": "外舅",
+      "notes": "腿膝俱痛/拘痛、性好飲/素善飲；原案臨床敘事高度平行。末疏行51暫不宣稱已讀，待下一輪。",
+      "status": "strong_parallel_case_text",
+      "counted_as_new_case": false
+    }
+  ],
+  "new_cases": 0
+}

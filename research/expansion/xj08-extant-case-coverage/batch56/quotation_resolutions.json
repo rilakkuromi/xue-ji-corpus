@@ -1,0 +1,37 @@
+{
+  "schema": "xj08-b56-resolutions-v1",
+  "records": [
+    {
+      "lead": "BIB35-U1/B55-Q08",
+      "status": "strong_parallel_exact_full_course",
+      "source": "https://zh.wikisource.org/wiki/續名醫類案_(四庫全書本)/卷47",
+      "target": "XJ08-MYZ-V05-L0604-C07",
+      "target_path": "batch04/candidates.jsonl",
+      "target_locator": "WYG024 34a L604–607",
+      "comparison": "兩階段病程、處置及轉歸吻合；引本省一或字。B55兩短案仍為可能平行，不能直接併入。",
+      "other_possible": [
+        "XJ08-BYCY20-WYG061-L0599",
+        "XJ08-WYG052-L0090"
+      ]
+    },
+    {
+      "lead": "BIB36-08",
+      "status": "strong_parallel_substantive_variant",
+      "source": "https://zh.wikisource.org/wiki/續名醫類案_(四庫全書本)/卷56",
+      "target": "XJ08-WKXF-JC-L0343-1",
+      "target_path": "batch50/wkxf_candidates.json",
+      "target_locator": "L343 3–126 half-open",
+      "other_source": "https://www.shidianguji.com/zh/book/NA07920/chapter/1m8t2held3uve",
+      "comparison": "胸臆腋/胸腋，臍腹作疼/作痛，丹皮香附/牡丹皮香附子，末段白朮/白蘞實質藥名差異；保留原字待圖校。"
+    },
+    {
+      "lead": "B56 follow-on",
+      "status": "strong_parallel",
+      "source": "https://zh.wikisource.org/wiki/續名醫類案_(四庫全書本)/卷56",
+      "target": "XJ08-WKXF-JC-L0425-1",
+      "target_path": "batch51/wkxf_candidates.json",
+      "target_locator": "L425 3–76 half-open",
+      "comparison": "沈氏室瘰癧、自汗惡寒及分階段轉歸一致；堅核雖消/雖散，炙/灸。L0266-1沈氏室乳癰為另一病程線索，不合併。"
+    }
+  ]
+}
