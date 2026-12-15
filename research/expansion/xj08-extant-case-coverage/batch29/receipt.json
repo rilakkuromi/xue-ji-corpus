@@ -1,0 +1,52 @@
+{
+  "strategy": "V2 extraction first",
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "f1fe4bba5c57b06ff9a6ccaea27c27ba4cd245b7",
+  "lines_scanned": [
+    1,
+    672
+  ],
+  "leaf_range": [
+    "1a",
+    "37b"
+  ],
+  "work_volume_label_transcribed": "十八",
+  "work_volume_parallel_candidate": 20,
+  "sections": {
+    "小便不利": 4,
+    "痘便血或黒屎": 7,
+    "痘瘡焮裂出血": 4,
+    "痘䘐血吐血": 9,
+    "痘煩躁": 9,
+    "痘腹痛": 6,
+    "痘腰痛": 7,
+    "痘面青": 5,
+    "痘㾗赤白": 13,
+    "痘瘖": 7,
+    "痘瘡痛": 12,
+    "痘身疼": 6
+  },
+  "records": 89,
+  "new_records": 89,
+  "attribution": {
+    "context_candidate": 44,
+    "first_person_candidate": 24,
+    "other_practitioner_candidate": 21
+  },
+  "other_practitioners": {
+    "先君": 20,
+    "御醫錢春林": 1
+  },
+  "nonindividual_leads_not_counted": 5,
+  "verified_source_span_records": 89,
+  "verified_lead_spans": 5,
+  "whole_work_registered_candidates": 1523,
+  "cross_work_screen_status": "pending_phase_2",
+  "limitations": [
+    "四庫73原題十八，物理第二十冊；保留原題。",
+    "第161案明載御醫錢春林診療；先君標記及成人個案保留；第135行個案、群體敘述、方劑三段分界。",
+    "本冊127/639、401/405、554/568、624/627及四庫72第622行與本冊441行疑似重出，保留原文差異，待集中核定。",
+    "未新圖讀、未查重；四庫54首冊仍局部覆蓋。"
+  ],
+  "next": "四庫54全冊補全"
+}
