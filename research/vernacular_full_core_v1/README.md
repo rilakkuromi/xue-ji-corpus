@@ -155,3 +155,8 @@
 - [VFC-B023.jsonl](batches/VFC-B023.jsonl)：《外科枢要》卷二20个缺译案（P048-1至P075-1，按待办顺序）；固定提交 `096c88bde4ac7c3e828e90b77bc8221e734064f4`，blob `2d547ff95ac221aa8cbfe9026cb44cb19b6a4aa5`。
 - [validation-B023.json](validation-B023.json)：20案冻结文本、跨度及覆盖/待办远端回读；593个既有译解引用未修改。累计613案，待办919案；外科枢要102/277，卷二55/118。P054预测与真实死亡分开、P055患处不起与患者转归区分、P056左右尺脉差异保留、P060五味疑义、P066他人针刺及反事实、P067拟议与实际处置、P071/P062复发、P072善饮、P075安不扩为痊愈。7个隔离案保持排除。未新增书影校勘或专家审定。
 - B021/B022 CI：[{"batch":"B021","commit":"af4e06b3ac7e2f71fff656ef22fa0a002425a5f3","runs":[{"id":49483715487,"status":"in_progress","conclusion":null}]},{"batch":"B022","commit":"d86c8dacd821867a0f2436f2aad4d8caa794982d","runs":[{"id":49485125888,"status":"in_progress","conclusion":null}]}]；B023 CI待查询。下一批 VFC-B024，首个待办 `XJ-WKSY-C-V2-P076-1`。
+
+## VFC-B024 续接记录
+- [VFC-B024.jsonl](batches/VFC-B024.jsonl)：《外科枢要》卷二20个缺译案（P076-1至P106-1，按待办顺序）；固定提交 `029a2b8d25012457fa8239276c293a5ad71165c1`，blob `4c76cc8c8a45259f79a0bc64d7c49a594f5376d2`。
+- [validation-B024.json](validation-B024.json)：20案冻结文本、跨度及覆盖/待办远端回读；613个既有译解引用未修改。累计633案，待办899案；外科枢要122/277，卷二75/118。P077心患疑字、P078否定判断、P079型克疑字及死亡、P084/P092拟议与实际、P088/P092安不扩为痊愈、P093栝子仁汤原名、P099病程与疮敛、P101膿㨮疑义、P102𡠚姻疑字及巫者承诺与真实死亡区分。7个隔离案保持排除。未新增书影校勘或专家审定。
+- B021/B022/B023 CI：[{"batch":"B021","commit":"af4e06b3ac7e2f71fff656ef22fa0a002425a5f3","runs":[{"id":49483715487,"status":"completed","conclusion":"success"}]},{"batch":"B022","commit":"d86c8dacd821867a0f2436f2aad4d8caa794982d","runs":[{"id":49485125888,"status":"in_progress","conclusion":null}]},{"batch":"B023","commit":"b770292fbdc8febe164a62fe2c98f40f9a07751f","runs":[{"id":49486993820,"status":"in_progress","conclusion":null}]}]；B024 CI待查询。下一批 VFC-B025，首个待办 `XJ-WKSY-C-V2-P107-1`。

@@ -1,0 +1,151 @@
+{
+  "batch_id": "VFC-B024",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "b770292fbdc8febe164a62fe2c98f40f9a07751f",
+  "new_batch_commit": "029a2b8d25012457fa8239276c293a5ad71165c1",
+  "new_batch_blob": "4c76cc8c8a45259f79a0bc64d7c49a594f5376d2",
+  "index_checkpoint": "f0638e0b10cab9054642de4df61e377c142e994a",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 453,
+  "new_records": 20,
+  "cumulative_new_records": 473,
+  "total_translated": 633,
+  "missing": 899,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 102,
+      "missing": 155,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 423,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "wksy_volume_counts": {
+    "1": {
+      "total": 39,
+      "translated": 39,
+      "missing": 0
+    },
+    "2": {
+      "total": 118,
+      "translated": 75,
+      "missing": 43
+    },
+    "3": {
+      "total": 120,
+      "translated": 8,
+      "missing": 112
+    }
+  },
+  "next_batch": "VFC-B025",
+  "next_pending_case_id": "XJ-WKSY-C-V2-P107-1",
+  "prior_ci": [
+    {
+      "batch": "B021",
+      "commit": "af4e06b3ac7e2f71fff656ef22fa0a002425a5f3",
+      "runs": [
+        {
+          "id": 49483715487,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B022",
+      "commit": "d86c8dacd821867a0f2436f2aad4d8caa794982d",
+      "runs": [
+        {
+          "id": 49485125888,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B023",
+      "commit": "b770292fbdc8febe164a62fe2c98f40f9a07751f",
+      "runs": [
+        {
+          "id": 49486993820,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "20 frozen texts and source spans read back against fixed CORE; first 20 prior pending IDs in order",
+    "1532 coverage IDs and 899 ordered pending IDs; all 613 previous translation references unchanged; 7 exclusion flags unchanged; all new clinical flags false",
+    "Remote index readback checked all unchanged records and all 20 exact commit/path/blob/line references",
+    "P077 心患疑字 and two phases, P078 explicit negative judgment, P079 型克疑字 and actual death, P084/P092 proposed versus actual, P088/P092 安 not full recovery, P093 栝子仁湯 retained, P099 clinical chronology and wound closure, P101 膿㨮疑義 and delayed treatment, P102 𡠚姻疑字 and shaman's claim distinguished from actual death"
+  ],
+  "violations": [],
+  "limitations": [
+    "No independent expert review, new scan verification or local full corpus validation.",
+    "Historical high-risk interventions and dosage retained in frozen source; translation does not repeat operational dosage.",
+    "CI requires separate verification."
+  ]
+}
