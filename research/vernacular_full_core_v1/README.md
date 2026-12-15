@@ -1,0 +1,33 @@
+# CORE 八书全量白话译解 V1（XJ-VR 扩充）
+ 
+截至 2026-12-15，批次 VFC-B001：固定 1532 案，沿用 160 案，新增模型译解 16 案，待译 1356 案；记录覆盖率 11.49%。隔离 7 案中已有白话 3 案，缺译 4 案。白话不改变原检索准入，未获得专家审定，不作现代临床诊断或治疗建议。
+
+## 固定来源与分支
+- CORE：`ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3`，`outputs/薛己核心医案_结构化样本.md`，Git blob `e8459e27e93711c44357fafcf7d106f97ecaca26`。
+- 历史白话：`fbc559edb7e7879c520d9f160af63823fe0655d9`。本分支由该提交建立，因为其 CORE 文件 blob 与冻结 CORE 完全相同，且已有白话、简体证据均在分支历史中；无需复制或修改历史成品。
+- 独立目录仅为 `research/vernacular_full_core_v1/`。
+
+## 交付及调用
+- [coverage.jsonl](coverage.jsonl)：1532 个唯一 case_id；逐案登记出处、白话定位、隔离状态、简体稿及书影清单位置。已有译文和新增草稿分开标识，不意味着专家审定。
+- [pending.jsonl](pending.jsonl)：1356 个缺译案；顺序承袭冻结语料的案号排列，隔离待核案单独标识。后续可对常见检索主题作优先排序，不删不漏。
+- [VFC-B001.jsonl](batches/VFC-B001.jsonl)：八书各两案的实译（16案），固定提交 `363aa28ab3f2fda58e82dc4f6fe8d29cda9b9170`，blob `72268a51f51862b2f2b8b4ffba45cb7529eab3ae`。
+- [validation-B001.json](validation-B001.json)：实际程序检查结果。覆盖表、待办表与本批全部远端回读；覆盖 1532 条、待办 1356 条、本批 16 条，交叉检查零错误。另实际读取全部旧15批，160条的 source_blob、source_path、批次归属和隔离标记逐一与 case_sources.json 一致，无空译文、无重复、无越界；旧15批 Git blob 均与既有 assets.json 相符。此项并非重新逐个下载160个简体文件或再次审定译意。
+ 
+演示程序加载 coverage.jsonl，按 case_id 查找：
+1. 默认检索先遵循 source_default_retrieval_excluded；true 则不返回给普通演示检索，即使有译文。
+2. translation_ref 为 null 时显示尚无白话；否则读取指定 commit/path 的 JSONL，并依 case_id 匹配唯一记录（新批 line 是从1起算的定位辅助）；展示 translation、translation_uncertainties、source_pending、translation_status。勿将 null 或缺失条目当作译文。
+3. source_location 对应 CORE；新批 source_span 和 frozen_case_text 精确引用固定结构化案文；旧批 source_commit/path/blob 仍为历史简体稿来源，不修改历史字段含义。
+4. simplified_reading_ref 为 null 表示不在固定简体进度索引；否则按固定 commit/path 读取。scan_manifest_lines 为固定 CORE 的 research/scan_images/manifest.jsonl 的1起算行号，逐行可取得 image_path、source_page、column_location、image_status、witness_id 等。图像可用性按 manifest 状态和实际文件访问判断，不将缺图阻断可用译解。
+5. 既有白话、简体稿、书影索引来自固定版；不依赖 main 或旧 ChatGPT 账户。
+
+## 字段契约
+旧白话 JSONL 原样保留。新批使用既有 case_id、work_id、source_repo、source_commit、source_path、source_blob、source_url、translation、translation_uncertainties、source_pending、translation_status、clinical_use_eligible、source_default_retrieval_excluded、model_review_* 等字段。新字段：
+- source_location：固定案出处；source_span：固定来源段落/行及左闭右开偏移和续段；frozen_case_text：冻结结构化案文完整文本。source_blob 指全 CORE 文件 Git blob，结合案号及跨度可确定单案，不冒称逐案 SHA-256。
+- source_retrieval_status：直接继承冻结案元数据；simplified_reading_ref、simplified_reading_status：简体索引状态；scan_refs、scan_status：书影索引状态；batch_id：可恢复批次编号。
+- coverage_state：existing_aligned（旧译案号/核心版本已对齐，不代表专家审核）、new_draft（新增模型译文）、missing（缺译）。隔离是与覆盖状态独立的维度；如后续发现案界或源版本不匹配，改为 existing_needs_review 并注明问题，不覆盖旧稿。
+- translation_ref：固定 commit/path/blob 及 case_id 或行号；scan_manifest_lines：固定清单行号；pending.priority：book_order 或 isolated_manual_review。
+ 
+## 接续
+下批 VFC-B002，从 pending.jsonl 继续。优先临床历史检索常见主题、否定/主体/时序风险，之后按书卷连续处理；4个未译隔离案 XJ-NKZY-C-V1-P022-1、XJ-NKZY-C-V1-P024-1、XJ-NKZY-C-V1-P071-1、XJ-NKZY-C-V2-P083-1 单独标注待核，沿用检索隔离。每批新增独立文件，回读并核对 ID、冻结案文、出处及偏移、旧译不变、隔离不变，更新索引与待办；不修改已完成旧译、不动 main、不合并 PR。
+ 
+本轮新16案均无固定简体/书影条目，直接据冻结案文译解，明确未逐案校勘。模型回读不等于独立专家审核；书影二进制未重验。CI另行确认，不将程序检查冒称全库CI成功。
