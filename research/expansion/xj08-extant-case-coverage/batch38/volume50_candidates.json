@@ -1,0 +1,3491 @@
+{
+  "schema": "xj08-electronic-candidate-b38",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_050.txt",
+    "blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+    "raw_lines": 829,
+    "offset_convention": "zero-based Unicode code points in each physical raw line before terminal ¶; exclusive end; page markers excluded",
+    "source_attribution": "Kanseki Repository KR3e0070; CC BY-SA 4.0 research derivative; source glyphs retained"
+  },
+  "coverage": "1–829 entire electronic volume 50",
+  "counts": {
+    "all_occurrences": 64,
+    "xue_related_candidates": 50,
+    "quarantined": 14,
+    "roles": {
+      "first_person": 30,
+      "observed_case": 1,
+      "annotation_context": 16,
+      "father_and_narrator": 1,
+      "prior_text": 13,
+      "elder_brother": 2,
+      "third_party_danxi": 1
+    },
+    "noncase_notes": 14
+  },
+  "candidates": [
+    {
+      "candidate_id": "XJ08-WYG050-L0111",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L111-L114",
+      "section": "五臟虛實寒熱",
+      "leaf_start": "6b",
+      "leaf_end": "6b",
+      "role": "first_person",
+      "working_text": "愚治沈氏子吐瀉腹痛手足並冷余謂此脾土虛弱寒水所侮先用益黄散一劑諸症頓愈手足稍冷此寒水退而脾土虛弱也用異功散少加木香一劑却去木香再劑而痊",
+      "evidence_spans": [
+        {
+          "line": 111,
+          "leaf": "6b",
+          "start_char": 5,
+          "end_char_exclusive": 21,
+          "quote": "愚治沈氏子吐瀉腹痛手足並冷余謂此"
+        },
+        {
+          "line": 112,
+          "leaf": "6b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "脾土虛弱寒水所侮先用益黄散一劑諸症頓愈手"
+        },
+        {
+          "line": 113,
+          "leaf": "6b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "足稍冷此寒水退而脾土虛弱也用異功散少加木"
+        },
+        {
+          "line": 114,
+          "leaf": "6b",
+          "start_char": 1,
+          "end_char_exclusive": 12,
+          "quote": "香一劑却去木香再劑而痊"
+        }
+      ],
+      "prior_xj02_window_reference": "c281bf68f35d33b758424c758595ffe8fbb6db27:research/expansion/xj02-pediatrics-minor/target_windows.json",
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0116",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L116-L118",
+      "section": "五臟虛實寒熱",
+      "leaf_start": "7a",
+      "leaf_end": "7a",
+      "role": "first_person",
+      "working_text": "一小兒傷食𤼵熱吐瀉腹痛欲服益黄散余曰内有丁香良薑非其所宜前症乃脾胃受傷而無寒症不信仍服前藥其痛益甚二便不通口舌糜爛而歿",
+      "evidence_spans": [
+        {
+          "line": 116,
+          "leaf": "7a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒傷食𤼵熱吐瀉腹痛欲服益黄散余曰内有"
+        },
+        {
+          "line": 117,
+          "leaf": "7a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "丁香良薑非其所宜前症乃脾胃受傷而無寒症不"
+        },
+        {
+          "line": 118,
+          "leaf": "7a",
+          "start_char": 1,
+          "end_char_exclusive": 20,
+          "quote": "信仍服前藥其痛益甚二便不通口舌糜爛而歿"
+        }
+      ],
+      "prior_xj02_window_reference": "c281bf68f35d33b758424c758595ffe8fbb6db27:research/expansion/xj02-pediatrics-minor/target_windows.json",
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0180",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L180-L181",
+      "section": "變蒸",
+      "leaf_start": "10b",
+      "leaf_end": "10b",
+      "role": "observed_case",
+      "working_text": "余嘗見一小兒至二變𤼵熱有痰投以抱龍丸一粒卒至不救",
+      "evidence_spans": [
+        {
+          "line": 180,
+          "leaf": "10b",
+          "start_char": 4,
+          "end_char_exclusive": 21,
+          "quote": "余嘗見一小兒至二變𤼵熱有痰投以抱龍"
+        },
+        {
+          "line": 181,
+          "leaf": "10b",
+          "start_char": 1,
+          "end_char_exclusive": 8,
+          "quote": "丸一粒卒至不救"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0269",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L269-L275",
+      "section": "急驚風症治",
+      "leaf_start": "15b",
+      "leaf_end": "15b",
+      "role": "first_person",
+      "working_text": "愚治一小兒因驚𤼵熱抽搐頓悶咬牙作渴飲冷大便秘結面色青赤然印堂左顋赤甚此心肝二經風熱相摶乃形病俱實之症先用瀉青丸料加炒黄連煎服一劑大便隨利熱搐頓減用抑青丸一服諸症悉退但面色痿黄形氣倦怠飲食少思此病氣去而形氣虛也用補中益氣湯及地黄丸而安",
+      "evidence_spans": [
+        {
+          "line": 269,
+          "leaf": "15b",
+          "start_char": 19,
+          "end_char_exclusive": 21,
+          "quote": "愚治"
+        },
+        {
+          "line": 270,
+          "leaf": "15b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒因驚𤼵熱抽搐頓悶咬牙作渴飲冷大便秘"
+        },
+        {
+          "line": 271,
+          "leaf": "15b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "結面色青赤然印堂左顋赤甚此心肝二經風熱相"
+        },
+        {
+          "line": 272,
+          "leaf": "15b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "摶乃形病俱實之症先用瀉青丸料加炒黄連煎服"
+        },
+        {
+          "line": 273,
+          "leaf": "15b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一劑大便隨利熱搐頓減用抑青丸一服諸症悉退"
+        },
+        {
+          "line": 274,
+          "leaf": "15b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "但面色痿黄形氣倦怠飲食少思此病氣去而形氣"
+        },
+        {
+          "line": 275,
+          "leaf": "15b",
+          "start_char": 1,
+          "end_char_exclusive": 15,
+          "quote": "虛也用補中益氣湯及地黄丸而安"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0276",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L276-L279",
+      "section": "急驚風症治",
+      "leaf_start": "15b",
+      "leaf_end": "16a",
+      "role": "annotation_context",
+      "working_text": "一小兒發熱抽搐口噤痰湧此急驚風也先用瀉青丸一服六味丸二服諸症頓退又用小柴胡湯加芎歸山梔鈎藤鈎而安繼以補中益氣湯而愈",
+      "evidence_spans": [
+        {
+          "line": 276,
+          "leaf": "15b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒發熱抽搐口噤痰湧此急驚風也先用瀉青"
+        },
+        {
+          "line": 278,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "丸一服六味丸二服諸症頓退又用小柴胡湯加芎"
+        },
+        {
+          "line": 279,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 18,
+          "quote": "歸山梔鈎藤鈎而安繼以補中益氣湯而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0280",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L280-L283",
+      "section": "急驚風症治",
+      "leaf_start": "16a",
+      "leaf_end": "16a",
+      "role": "annotation_context",
+      "working_text": "一小兒六嵗忽然𤼵搐目動咬牙或睡中驚搐痰涎湧盛或用化痰祛風面色青黄此肝木尅制脾土不能攝涎而上湧也當滋腎水生肝血則風自息而痰自消用六味丸而愈",
+      "evidence_spans": [
+        {
+          "line": 280,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒六嵗忽然𤼵搐目動咬牙或睡中驚搐痰涎"
+        },
+        {
+          "line": 281,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "湧盛或用化痰祛風面色青黄此肝木尅制脾土不"
+        },
+        {
+          "line": 282,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "能攝涎而上湧也當滋腎水生肝血則風自息而痰"
+        },
+        {
+          "line": 283,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "自消用六味丸而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0284",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L284-L287",
+      "section": "急驚風症治",
+      "leaf_start": "16a",
+      "leaf_end": "16b",
+      "role": "annotation_context",
+      "working_text": "一女子十二嵗善怒睡中驚搐遍身作痒飲食少思此肝火風熱脾土受侮用參术柴苓湯以清肝火涼肝血健脾胃而愈",
+      "evidence_spans": [
+        {
+          "line": 284,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一女子十二嵗善怒睡中驚搐遍身作痒飲食少思"
+        },
+        {
+          "line": 285,
+          "leaf": "16a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "此肝火風熱脾土受侮用參术柴苓湯以清肝火涼"
+        },
+        {
+          "line": 287,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 8,
+          "quote": "肝血健脾胃而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0288",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L288-L291",
+      "section": "急驚風症治",
+      "leaf_start": "16b",
+      "leaf_end": "16b",
+      "role": "father_and_narrator",
+      "working_text": "一小兒三嵗患急驚面赤𤼵熱作渴飲冷先君已用瀉青丸一服𫝑去大半翌早又自用前丸一服即吐瀉𤼵搐面色青白手足指冷余以為脾胃受傷用六君子湯加薑桂升麻柴胡一劑頓安",
+      "evidence_spans": [
+        {
+          "line": 288,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒三嵗患急驚面赤𤼵熱作渴飲冷先君已用"
+        },
+        {
+          "line": 289,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "瀉青丸一服𫝑去大半翌早又自用前丸一服即吐"
+        },
+        {
+          "line": 290,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "瀉𤼵搐面色青白手足指冷余以為脾胃受傷用六"
+        },
+        {
+          "line": 291,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 15,
+          "quote": "君子湯加薑桂升麻柴胡一劑頓安"
+        }
+      ],
+      "prior_xj02_window_reference": "c281bf68f35d33b758424c758595ffe8fbb6db27:research/expansion/xj02-pediatrics-minor/target_windows.json",
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0293",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L293-L296",
+      "section": "急驚風症治",
+      "leaf_start": "16b",
+      "leaf_end": "17a",
+      "role": "annotation_context",
+      "working_text": "一小兒三嵗因驚抽搐𤼵熱痰盛乆用抱龍丸等藥面色或赤或青此肝心二經血虛風熱用六味丸滋養肝腎佐以六君加柴胡升麻調補脾胃而愈",
+      "evidence_spans": [
+        {
+          "line": 293,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒三嵗因驚抽搐𤼵熱痰盛乆用抱龍丸等藥"
+        },
+        {
+          "line": 294,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "面色或赤或青此肝心二經血虛風熱用六味丸滋"
+        },
+        {
+          "line": 296,
+          "leaf": "17a",
+          "start_char": 1,
+          "end_char_exclusive": 19,
+          "quote": "養肝腎佐以六君加柴胡升麻調補脾胃而愈"
+        }
+      ],
+      "prior_xj02_window_reference": "c281bf68f35d33b758424c758595ffe8fbb6db27:research/expansion/xj02-pediatrics-minor/target_windows.json",
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0297",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L297-L300",
+      "section": "急驚風症治",
+      "leaf_start": "17a",
+      "leaf_end": "17a",
+      "role": "first_person",
+      "working_text": "嘉興王舉人女七嵗因跌傷腿膝兩膁腫潰左顋色青左闗脈無余意驚則氣散而風熱鬱滯先用四君子加升麻柴胡鈎藤鈎一劑其脈即見再用四物加柴胡防風鈎藤生血補肝而愈",
+      "evidence_spans": [
+        {
+          "line": 297,
+          "leaf": "17a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "嘉興王舉人女七嵗因跌傷腿膝兩膁腫潰左顋色"
+        },
+        {
+          "line": 298,
+          "leaf": "17a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "青左闗脈無余意驚則氣散而風熱鬱滯先用四君"
+        },
+        {
+          "line": 299,
+          "leaf": "17a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "子加升麻柴胡鈎藤鈎一劑其脈即見再用四物加"
+        },
+        {
+          "line": 300,
+          "leaf": "17a",
+          "start_char": 1,
+          "end_char_exclusive": 13,
+          "quote": "柴胡防風鈎藤生血補肝而愈"
+        }
+      ],
+      "prior_xj02_window_reference": "c281bf68f35d33b758424c758595ffe8fbb6db27:research/expansion/xj02-pediatrics-minor/target_windows.json",
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0316",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L316-L319",
+      "section": "慢驚風症治",
+      "leaf_start": "18a",
+      "leaf_end": "18a",
+      "role": "prior_text",
+      "working_text": "王氏子患吐瀉或用藥下之睡而露睛瘈瘲身冷此慢驚也即用括蔞湯治之而目開身温但二便不利或用八正散身復冷不食即用益黄散史君子丸温補脾胃諸症悉愈後又不語用地黄丸以補腎半月而愈",
+      "evidence_spans": [
+        {
+          "line": 316,
+          "leaf": "18a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "王氏子患吐瀉或用藥下之睡而露睛瘈瘲身冷此慢"
+        },
+        {
+          "line": 317,
+          "leaf": "18a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "驚也即用括蔞湯治之而目開身温但二便不利或用"
+        },
+        {
+          "line": 318,
+          "leaf": "18a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "八正散身復冷不食即用益黄散史君子丸温補脾胃"
+        },
+        {
+          "line": 319,
+          "leaf": "18a",
+          "start_char": 0,
+          "end_char_exclusive": 19,
+          "quote": "諸症悉愈後又不語用地黄丸以補腎半月而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0320",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L320-L324",
+      "section": "慢驚風症治",
+      "leaf_start": "18a",
+      "leaf_end": "18b",
+      "role": "first_person",
+      "working_text": "愚治一小兒停食吐瀉先用尅滯之劑更加咬牙𤼵搐面色青白手足指冷眉唇抽動余以為脾胃虛弱因藥復傷肝木所乘而成慢驚矣遂用六君子加木香柴胡升麻二劑頓安",
+      "evidence_spans": [
+        {
+          "line": 320,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "愚治一小兒停食吐瀉先用尅滯之劑更加咬牙𤼵"
+        },
+        {
+          "line": 321,
+          "leaf": "18a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "搐面色青白手足指冷眉唇抽動余以為脾胃虛弱"
+        },
+        {
+          "line": 323,
+          "leaf": "18b",
+          "start_char": 1,
+          "end_char_exclusive": 22,
+          "quote": "因藥復傷肝木所乘而成慢驚矣遂用六君子加木香"
+        },
+        {
+          "line": 324,
+          "leaf": "18b",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "柴胡升麻二劑頓安"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0327",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L327-L329",
+      "section": "慢驚風症治",
+      "leaf_start": "18b",
+      "leaf_end": "18b",
+      "role": "first_person",
+      "working_text": "舉人余時正子傷食𤼵丹服𤼵表之劑手足抽搐服抱龍丸目瞤痰盛余謂脾胃虧損而變慢驚矣用六君加附子一劑而安再劑而愈",
+      "evidence_spans": [
+        {
+          "line": 327,
+          "leaf": "18b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "舉人余時正子傷食𤼵丹服𤼵表之劑手足抽搐服"
+        },
+        {
+          "line": 328,
+          "leaf": "18b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "抱龍丸目瞤痰盛余謂脾胃虧損而變慢驚矣用六"
+        },
+        {
+          "line": 329,
+          "leaf": "18b",
+          "start_char": 1,
+          "end_char_exclusive": 13,
+          "quote": "君加附子一劑而安再劑而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0330",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L330-L332",
+      "section": "慢驚風症治",
+      "leaf_start": "18b",
+      "leaf_end": "19a",
+      "role": "first_person",
+      "working_text": "一小兒患抽搐痰涎自流或用驚風之藥益甚視其面色黄白余用六君子補中益氣二湯而愈",
+      "evidence_spans": [
+        {
+          "line": 330,
+          "leaf": "18b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒患抽搐痰涎自流或用驚風之藥益甚視其"
+        },
+        {
+          "line": 332,
+          "leaf": "19a",
+          "start_char": 1,
+          "end_char_exclusive": 18,
+          "quote": "面色黄白余用六君子補中益氣二湯而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0350",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L350-L351",
+      "section": "發搐症治",
+      "leaf_start": "20a",
+      "leaf_end": "20a",
+      "role": "prior_text",
+      "working_text": "王駙馬子五嵗目直視而不欲食或以為鬼祟用符水噴之反加𤼵搐此肝經實火之症也用瀉青丸而愈",
+      "evidence_spans": [
+        {
+          "line": 350,
+          "leaf": "20a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "王駙馬子五嵗目直視而不欲食或以為鬼祟用符水"
+        },
+        {
+          "line": 351,
+          "leaf": "20a",
+          "start_char": 0,
+          "end_char_exclusive": 20,
+          "quote": "噴之反加𤼵搐此肝經實火之症也用瀉青丸而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0352",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L352-L355",
+      "section": "發搐症治",
+      "leaf_start": "20a",
+      "leaf_end": "20a",
+      "role": "first_person",
+      "working_text": "愚治少叅王陽湖孫跌傷股骨正體科接之余視其面青而兼黄口角微掣動此肝木侮脾症也且氣血筋骨皆資脾土而生但壯脾氣則所傷自愈遂用六君子加鈎藤鈎當歸三十餘劑諸症悉愈",
+      "evidence_spans": [
+        {
+          "line": 352,
+          "leaf": "20a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "愚治少叅王陽湖孫跌傷股骨正體科接之余視其"
+        },
+        {
+          "line": 353,
+          "leaf": "20a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "面青而兼黄口角微掣動此肝木侮脾症也且氣血"
+        },
+        {
+          "line": 354,
+          "leaf": "20a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "筋骨皆資脾土而生但壯脾氣則所傷自愈遂用六"
+        },
+        {
+          "line": 355,
+          "leaf": "20a",
+          "start_char": 1,
+          "end_char_exclusive": 17,
+          "quote": "君子加鈎藤鈎當歸三十餘劑諸症悉愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0356",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L356-L360",
+      "section": "發搐症治",
+      "leaf_start": "20a",
+      "leaf_end": "20b",
+      "role": "prior_text",
+      "working_text": "李寺丞子三嵗病搐𤼵而目右視大呌哭師曰逆也凡男目右視有聲金木相戰故也當瀉其强而補其弱遂用瀉肺湯肺病退又用地黄丸補腎用涼驚丸瀉青丸瀉心肝而愈",
+      "evidence_spans": [
+        {
+          "line": 356,
+          "leaf": "20a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "李寺丞子三嵗病搐𤼵而目右視大呌哭師曰逆也凡"
+        },
+        {
+          "line": 357,
+          "leaf": "20a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "男目右視有聲金木相戰故也當瀉其强而補其弱遂"
+        },
+        {
+          "line": 359,
+          "leaf": "20b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "用瀉肺湯肺病退又用地黄丸補腎用涼驚丸瀉青丸"
+        },
+        {
+          "line": 360,
+          "leaf": "20b",
+          "start_char": 0,
+          "end_char_exclusive": 5,
+          "quote": "瀉心肝而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0365",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L365-L369",
+      "section": "發搐症治",
+      "leaf_start": "20b",
+      "leaf_end": "21a",
+      "role": "first_person",
+      "working_text": "愚治一小兒兩目連劄手足𤼵搐頻服天麻防風丸之𩔖益甚得飲食則稍愈視其鼻凖及左頰色青黄此肝木制脾土用六君子加升麻柴胡鈎藤鈎二劑而愈又用補中益氣湯而安",
+      "evidence_spans": [
+        {
+          "line": 365,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "愚治一小兒兩目連劄手足𤼵搐頻服天麻防風丸"
+        },
+        {
+          "line": 366,
+          "leaf": "20b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "之𩔖益甚得飲食則稍愈視其鼻凖及左頰色青黄"
+        },
+        {
+          "line": 368,
+          "leaf": "21a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "此肝木制脾土用六君子加升麻柴胡鈎藤鈎二劑"
+        },
+        {
+          "line": 369,
+          "leaf": "21a",
+          "start_char": 1,
+          "end_char_exclusive": 12,
+          "quote": "而愈又用補中益氣湯而安"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0378",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L378-L383",
+      "section": "發搐症治",
+      "leaf_start": "21b",
+      "leaf_end": "21b",
+      "role": "first_person",
+      "working_text": "一小兒寅夘時𤼵熱或兼搐有痰服抱龍瀉青二丸而愈後復患仍用前藥以致咳𠻳氣喘不時𤼵搐面兼赤色或青黄或浮腫或流涎余謂咳𠻳氣喘脾肺氣虛也不時𤼵搐木乘土也面青赤黄肝入心脾也浮腫流涎脾氣虛也用益智丸以補心氣補中益氣湯以養脾肺而愈",
+      "evidence_spans": [
+        {
+          "line": 378,
+          "leaf": "21b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒寅夘時𤼵熱或兼搐有痰服抱龍瀉青二丸"
+        },
+        {
+          "line": 379,
+          "leaf": "21b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "而愈後復患仍用前藥以致咳𠻳氣喘不時𤼵搐面"
+        },
+        {
+          "line": 380,
+          "leaf": "21b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "兼赤色或青黄或浮腫或流涎余謂咳𠻳氣喘脾肺"
+        },
+        {
+          "line": 381,
+          "leaf": "21b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "氣虛也不時𤼵搐木乘土也面青赤黄肝入心脾也"
+        },
+        {
+          "line": 382,
+          "leaf": "21b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "浮腫流涎脾氣虛也用益智丸以補心氣補中益氣"
+        },
+        {
+          "line": 383,
+          "leaf": "21b",
+          "start_char": 1,
+          "end_char_exclusive": 8,
+          "quote": "湯以養脾肺而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0390",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L390-L392",
+      "section": "發搐症治",
+      "leaf_start": "22a",
+      "leaf_end": "22a",
+      "role": "prior_text",
+      "working_text": "廣親七太尉病潮熱師曰七使將安八使預防明午驚搐既而果然遂用藥瀉心肝補腎水而愈蓋見其坐石杌目直視而腮赤乃心肝俱熱午時者心肝用事也",
+      "evidence_spans": [
+        {
+          "line": 390,
+          "leaf": "22a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "廣親七太尉病潮熱師曰七使將安八使預防明午驚"
+        },
+        {
+          "line": 391,
+          "leaf": "22a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "搐既而果然遂用藥瀉心肝補腎水而愈蓋見其坐石"
+        },
+        {
+          "line": 392,
+          "leaf": "22a",
+          "start_char": 0,
+          "end_char_exclusive": 20,
+          "quote": "杌目直視而腮赤乃心肝俱熱午時者心肝用事也"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0393",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L393-L397",
+      "section": "發搐症治",
+      "leaf_start": "22a",
+      "leaf_end": "22b",
+      "role": "first_person",
+      "working_text": "愚治一小兒己午時𤼵熱驚悸等症𤼵時形氣倦怠面黄懶食流涎飲湯余以為心氣不足所致不信反服涼心藥更加吐瀉睡而露睛幾至慢脾風先用六君子加薑桂佐以地黄丸而愈",
+      "evidence_spans": [
+        {
+          "line": 393,
+          "leaf": "22a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "愚治一小兒己午時𤼵熱驚悸等症𤼵時形氣倦怠"
+        },
+        {
+          "line": 395,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "面黄懶食流涎飲湯余以為心氣不足所致不信反"
+        },
+        {
+          "line": 396,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "服涼心藥更加吐瀉睡而露睛幾至慢脾風先用六"
+        },
+        {
+          "line": 397,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 13,
+          "quote": "君子加薑桂佐以地黄丸而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0398",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L398-L405",
+      "section": "發搐症治",
+      "leaf_start": "22b",
+      "leaf_end": "23a",
+      "role": "first_person",
+      "working_text": "一小兒七嵗因驚乆患搐熱後己午未時益甚形氣倦怠熱定飲湯余謂心脾氣虛朝用補中益氣湯加益智仁夕用六君子加當歸釣藤鈎而尋愈後因飲食過多吐瀉或用保和丸治之加寒熱𤼵搐此脾土復傷而肝木所侮余用六君子柴胡治之寒熱止而飲食進但己午未時去後用補中益氣湯加茯苓半夏釣藤鈎而愈",
+      "evidence_spans": [
+        {
+          "line": 398,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒七嵗因驚乆患搐熱後己午未時益甚形氣"
+        },
+        {
+          "line": 399,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "倦怠熱定飲湯余謂心脾氣虛朝用補中益氣湯加"
+        },
+        {
+          "line": 400,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "益智仁夕用六君子加當歸釣藤鈎而尋愈後因飲"
+        },
+        {
+          "line": 401,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "食過多吐瀉或用保和丸治之加寒熱𤼵搐此脾土"
+        },
+        {
+          "line": 402,
+          "leaf": "22b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "復傷而肝木所侮余用六君子柴胡治之寒熱止而"
+        },
+        {
+          "line": 404,
+          "leaf": "23a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "飲食進但己午未時去後用補中益氣湯加茯苓半"
+        },
+        {
+          "line": 405,
+          "leaf": "23a",
+          "start_char": 1,
+          "end_char_exclusive": 7,
+          "quote": "夏釣藤鈎而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0415",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L415-L420",
+      "section": "發搐症治",
+      "leaf_start": "23b",
+      "leaf_end": "23b",
+      "role": "prior_text",
+      "working_text": "徐氏子三嵗日晡𤼵搐身微熱目微斜露睛作喘四肢逆冷大便微黄師曰此肝實𤼵搐也晡熱肺用事也身温肺虛也目斜露睛肝肺相勝也四肢逆冷脾氣虛寒也若脾肺虛而木乘土之症當先用益黄散阿膠散以補脾肺後用瀉青丸導赤散涼驚丸以治心肝如法而愈",
+      "evidence_spans": [
+        {
+          "line": 415,
+          "leaf": "23b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "徐氏子三嵗日晡𤼵搐身微熱目微斜露睛作喘四肢"
+        },
+        {
+          "line": 416,
+          "leaf": "23b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "逆冷大便微黄師曰此肝實𤼵搐也晡熱肺用事也身"
+        },
+        {
+          "line": 417,
+          "leaf": "23b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "温肺虛也目斜露睛肝肺相勝也四肢逆冷脾氣虛寒"
+        },
+        {
+          "line": 418,
+          "leaf": "23b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "也若脾肺虛而木乘土之症當先用益黄散阿膠散以"
+        },
+        {
+          "line": 419,
+          "leaf": "23b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "補脾肺後用瀉青丸導赤散涼驚丸以治心肝如法而"
+        },
+        {
+          "line": 420,
+          "leaf": "23b",
+          "start_char": 0,
+          "end_char_exclusive": 1,
+          "quote": "愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0422",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L422-L427",
+      "section": "發搐症治",
+      "leaf_start": "24a",
+      "leaf_end": "24a",
+      "role": "first_person",
+      "working_text": "一小兒潮熱自申酉時熱至子丑時方止遍身似疥大便秘結小便赤澁熱渴飲冷此脾胃實熱而傳肺大腸也先用清涼飲四劑結熱始退又用四物加柴胡黄連數劑其瘡漸愈彼欲速效另用槐角丸之𩔖諸症益甚遂請施院長治之亦同余藥惟加桃仁赤芍二味至百劑乃愈",
+      "evidence_spans": [
+        {
+          "line": 422,
+          "leaf": "24a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒潮熱自申酉時熱至子丑時方止遍身似疥"
+        },
+        {
+          "line": 423,
+          "leaf": "24a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "大便秘結小便赤澁熱渴飲冷此脾胃實熱而傳肺"
+        },
+        {
+          "line": 424,
+          "leaf": "24a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "大腸也先用清涼飲四劑結熱始退又用四物加柴"
+        },
+        {
+          "line": 425,
+          "leaf": "24a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "胡黄連數劑其瘡漸愈彼欲速效另用槐角丸之𩔖"
+        },
+        {
+          "line": 426,
+          "leaf": "24a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "諸症益甚遂請施院長治之亦同余藥惟加桃仁赤"
+        },
+        {
+          "line": 427,
+          "leaf": "24a",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "芍二味至百劑乃愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0428",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L428-L432",
+      "section": "發搐症治",
+      "leaf_start": "24a",
+      "leaf_end": "24b",
+      "role": "first_person",
+      "working_text": "一小兒先停滯飲食服尅伐之藥致面色痿黄體倦少食申酉時潮熱余欲用調補之藥不信更用清熱消導益加泄瀉余用六君子數劑又用補中益氣湯而愈",
+      "evidence_spans": [
+        {
+          "line": 428,
+          "leaf": "24a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒先停滯飲食服尅伐之藥致面色痿黄體倦"
+        },
+        {
+          "line": 429,
+          "leaf": "24a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "少食申酉時潮熱余欲用調補之藥不信更用清熱"
+        },
+        {
+          "line": 431,
+          "leaf": "24b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "消導益加泄瀉余用六君子數劑又用補中益氣湯"
+        },
+        {
+          "line": 432,
+          "leaf": "24b",
+          "start_char": 1,
+          "end_char_exclusive": 3,
+          "quote": "而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0433",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L433-L436",
+      "section": "發搐症治",
+      "leaf_start": "24b",
+      "leaf_end": "24b",
+      "role": "annotation_context",
+      "working_text": "一小兒酉戍時熱面赤腹中作痛按之益甚服峻厲之劑下五七次𤼵搐吐痰作渴腹痛按之却不痛此脾胃復傷而變症也用七味白术散補中益氣湯頓安",
+      "evidence_spans": [
+        {
+          "line": 433,
+          "leaf": "24b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒酉戍時熱面赤腹中作痛按之益甚服峻厲"
+        },
+        {
+          "line": 434,
+          "leaf": "24b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "之劑下五七次𤼵搐吐痰作渴腹痛按之却不痛此"
+        },
+        {
+          "line": 435,
+          "leaf": "24b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "脾胃復傷而變症也用七味白术散補中益氣湯頓"
+        },
+        {
+          "line": 436,
+          "leaf": "24b",
+          "start_char": 1,
+          "end_char_exclusive": 2,
+          "quote": "安"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0437",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L437-L441",
+      "section": "發搐症治",
+      "leaf_start": "24b",
+      "leaf_end": "25a",
+      "role": "first_person",
+      "working_text": "一小兒飲食停滯服消導之藥余曰此因脾胃虛而食停滯也當補脾為善已而申酉戍時潮熱食少作渴大便不實用四君子湯而飲食進又用補中益氣湯而諸症愈",
+      "evidence_spans": [
+        {
+          "line": 437,
+          "leaf": "24b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒飲食停滯服消導之藥余曰此因脾胃虛而"
+        },
+        {
+          "line": 438,
+          "leaf": "24b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "食停滯也當補脾為善已而申酉戍時潮熱食少作"
+        },
+        {
+          "line": 440,
+          "leaf": "25a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "渴大便不實用四君子湯而飲食進又用補中益氣"
+        },
+        {
+          "line": 441,
+          "leaf": "25a",
+          "start_char": 1,
+          "end_char_exclusive": 6,
+          "quote": "湯而諸症愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0450",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L450-L453",
+      "section": "發搐症治",
+      "leaf_start": "25b",
+      "leaf_end": "25b",
+      "role": "prior_text",
+      "working_text": "朱監簿子五嵗夜半𤼵熱曉則如故用涼藥解之反多涎喜睡大便青白作渇引飲師曰此當健脾胃則諸症退遂用白术散一兩水煎恣飲二劑稍愈三劑渴止涎消又投阿膠散二服而安",
+      "evidence_spans": [
+        {
+          "line": 450,
+          "leaf": "25b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "朱監簿子五嵗夜半𤼵熱曉則如故用涼藥解之反多"
+        },
+        {
+          "line": 451,
+          "leaf": "25b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "涎喜睡大便青白作渇引飲師曰此當健脾胃則諸症"
+        },
+        {
+          "line": 452,
+          "leaf": "25b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "退遂用白术散一兩水煎恣飲二劑稍愈三劑渴止涎"
+        },
+        {
+          "line": 453,
+          "leaf": "25b",
+          "start_char": 0,
+          "end_char_exclusive": 10,
+          "quote": "消又投阿膠散二服而安"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0454",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L454-L458",
+      "section": "發搐症治",
+      "leaf_start": "25b",
+      "leaf_end": "26a",
+      "role": "first_person",
+      "working_text": "愚治一小兒亥子丑時𤼵熱泄瀉用益黄散而愈後復𤼵服前藥嗜卧露睛作渴少食太便頻黄余謂肝勝脾虛元氣下陷用補中益氣湯佐以地黄丸而尋愈",
+      "evidence_spans": [
+        {
+          "line": 454,
+          "leaf": "25b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "愚治一小兒亥子丑時𤼵熱泄瀉用益黄散而愈後"
+        },
+        {
+          "line": 455,
+          "leaf": "25b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "復𤼵服前藥嗜卧露睛作渴少食太便頻黄余謂肝"
+        },
+        {
+          "line": 456,
+          "leaf": "25b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "勝脾虛元氣下陷用補中益氣湯佐以地黄丸而尋"
+        },
+        {
+          "line": 458,
+          "leaf": "26a",
+          "start_char": 1,
+          "end_char_exclusive": 2,
+          "quote": "愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0469",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L469-L471",
+      "section": "發搐症治",
+      "leaf_start": "26b",
+      "leaf_end": "26b",
+      "role": "first_person",
+      "working_text": "一小兒傷風鼻塞流涕服藥過重𤼵搐呵欠頓悶汗出氣喘乆不愈其母因勞役𤼵熱余用補中益氣湯時以五七滴與兒飲之母子並愈",
+      "evidence_spans": [
+        {
+          "line": 469,
+          "leaf": "26b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒傷風鼻塞流涕服藥過重𤼵搐呵欠頓悶汗"
+        },
+        {
+          "line": 470,
+          "leaf": "26b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "出氣喘乆不愈其母因勞役𤼵熱余用補中益氣湯"
+        },
+        {
+          "line": 471,
+          "leaf": "26b",
+          "start_char": 1,
+          "end_char_exclusive": 14,
+          "quote": "時以五七滴與兒飲之母子並愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0472",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L472-L476",
+      "section": "發搐症治",
+      "leaf_start": "26b",
+      "leaf_end": "27a",
+      "role": "first_person",
+      "working_text": "一小兒傷風𤼵搐痰盛喘急余謂此脾肺氣虛腠理不密而外邪所乘用六君加柴胡升麻桑皮杏仁一劑痰喘悉退又一劑去桑杏加釣藤鈎而安乃用異攻散數劑後不復發",
+      "evidence_spans": [
+        {
+          "line": 472,
+          "leaf": "26b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒傷風𤼵搐痰盛喘急余謂此脾肺氣虛腠理"
+        },
+        {
+          "line": 473,
+          "leaf": "26b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "不密而外邪所乘用六君加柴胡升麻桑皮杏仁一"
+        },
+        {
+          "line": 474,
+          "leaf": "26b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "劑痰喘悉退又一劑去桑杏加釣藤鈎而安乃用異"
+        },
+        {
+          "line": 476,
+          "leaf": "27a",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "攻散數劑後不復發"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0486",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L486-L490",
+      "section": "發搐症治",
+      "leaf_start": "27b",
+      "leaf_end": "27b",
+      "role": "elder_brother",
+      "working_text": "一小兒七嵗𤼵熱驚悸服袪風化痰藥更惡寒吐痰喘𠻳腹痛少食又服抱龍丸大便似痢寒熱徃來殊類風症先兄以為脾氣本傷藥復損之諸經無所資養而然也用四君子湯少用升麻柴胡以升補陽氣而愈",
+      "evidence_spans": [
+        {
+          "line": 486,
+          "leaf": "27b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒七嵗𤼵熱驚悸服袪風化痰藥更惡寒吐痰"
+        },
+        {
+          "line": 487,
+          "leaf": "27b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "喘𠻳腹痛少食又服抱龍丸大便似痢寒熱徃來殊"
+        },
+        {
+          "line": 488,
+          "leaf": "27b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "類風症先兄以為脾氣本傷藥復損之諸經無所資"
+        },
+        {
+          "line": 489,
+          "leaf": "27b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "養而然也用四君子湯少用升麻柴胡以升補陽氣"
+        },
+        {
+          "line": 490,
+          "leaf": "27b",
+          "start_char": 1,
+          "end_char_exclusive": 3,
+          "quote": "而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0491",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L491-L492",
+      "section": "發搐症治",
+      "leaf_start": "27b",
+      "leaf_end": "27b",
+      "role": "annotation_context",
+      "working_text": "一小兒傷食𤼵熱抽搐嘔吐氣喘痰𠻳屬脾肺氣虛以六君子加炒黒黄連山梔各二分一劑而頓安",
+      "evidence_spans": [
+        {
+          "line": 491,
+          "leaf": "27b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒傷食𤼵熱抽搐嘔吐氣喘痰𠻳屬脾肺氣虛"
+        },
+        {
+          "line": 492,
+          "leaf": "27b",
+          "start_char": 1,
+          "end_char_exclusive": 20,
+          "quote": "以六君子加炒黒黄連山梔各二分一劑而頓安"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0494",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L494-L497",
+      "section": "發搐症治",
+      "leaf_start": "28a",
+      "leaf_end": "28a",
+      "role": "annotation_context",
+      "working_text": "一小兒三嵗停食吐瀉或用尅滯之劑更咬牙𤼵搐面色青白鼻準青而兼黒手足指冷眉唇搐動此脾胃虛弱而肝木乘之用六君子加木香柴胡升麻二劑頓安",
+      "evidence_spans": [
+        {
+          "line": 494,
+          "leaf": "28a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒三嵗停食吐瀉或用尅滯之劑更咬牙𤼵搐"
+        },
+        {
+          "line": 495,
+          "leaf": "28a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "面色青白鼻準青而兼黒手足指冷眉唇搐動此脾"
+        },
+        {
+          "line": 496,
+          "leaf": "28a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "胃虛弱而肝木乘之用六君子加木香柴胡升麻二"
+        },
+        {
+          "line": 497,
+          "leaf": "28a",
+          "start_char": 1,
+          "end_char_exclusive": 4,
+          "quote": "劑頓安"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0505",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L505-L506",
+      "section": "發搐症治",
+      "leaf_start": "28b",
+      "leaf_end": "28b",
+      "role": "prior_text",
+      "working_text": "李司户孫百日𤼵搐日三五次或作胎驚治之不應即用大青膏豆許并塗𩕄浴體二法三日而愈",
+      "evidence_spans": [
+        {
+          "line": 505,
+          "leaf": "28b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "李司户孫百日𤼵搐日三五次或作胎驚治之不應即"
+        },
+        {
+          "line": 506,
+          "leaf": "28b",
+          "start_char": 0,
+          "end_char_exclusive": 17,
+          "quote": "用大青膏豆許并塗𩕄浴體二法三日而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0509",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L509-L510",
+      "section": "發搐症治",
+      "leaf_start": "28b",
+      "leaf_end": "28b",
+      "role": "first_person",
+      "working_text": "愚治一小兒百日内患抽搐痰涎自流用驚風藥益甚視其面色黄白仍用六君子補中益氣二湯而愈",
+      "evidence_spans": [
+        {
+          "line": 509,
+          "leaf": "28b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "愚治一小兒百日内患抽搐痰涎自流用驚風藥益"
+        },
+        {
+          "line": 510,
+          "leaf": "28b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "甚視其面色黄白仍用六君子補中益氣二湯而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0512",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L512-L513",
+      "section": "發搐症治",
+      "leaf_start": "29a",
+      "leaf_end": "29a",
+      "role": "annotation_context",
+      "working_text": "一小兒面青黒或痿黄審其母素有鬰怒所致用加味逍遥散加味歸脾湯治其母其子亦愈",
+      "evidence_spans": [
+        {
+          "line": 512,
+          "leaf": "29a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒面青黒或痿黄審其母素有鬰怒所致用加"
+        },
+        {
+          "line": 513,
+          "leaf": "29a",
+          "start_char": 1,
+          "end_char_exclusive": 17,
+          "quote": "味逍遥散加味歸脾湯治其母其子亦愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0514",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L514-L516",
+      "section": "發搐症治",
+      "leaf_start": "29a",
+      "leaf_end": "29a",
+      "role": "first_person",
+      "working_text": "一小兒月内𤼵搐鼻塞余以為風邪所傷以六君子加桔梗細辛子母俱服更以葱頭七莖生薑一片細擂攤帛上兩掌䕶温貼子𩕄間半晌鼻利搐止",
+      "evidence_spans": [
+        {
+          "line": 514,
+          "leaf": "29a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒月内𤼵搐鼻塞余以為風邪所傷以六君子"
+        },
+        {
+          "line": 515,
+          "leaf": "29a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "加桔梗細辛子母俱服更以葱頭七莖生薑一片細"
+        },
+        {
+          "line": 516,
+          "leaf": "29a",
+          "start_char": 1,
+          "end_char_exclusive": 19,
+          "quote": "擂攤帛上兩掌䕶温貼子𩕄間半晌鼻利搐止"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0517",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L517-L519",
+      "section": "發搐症治",
+      "leaf_start": "29a",
+      "leaf_end": "29a",
+      "role": "first_person",
+      "working_text": "一小兒未兩月𤼵搐嘔乳腹膨作瀉余以為乳多傷脾胃用五味異功散加漏蘆母服之子服數滴而尋愈",
+      "evidence_spans": [
+        {
+          "line": 517,
+          "leaf": "29a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒未兩月𤼵搐嘔乳腹膨作瀉余以為乳多傷"
+        },
+        {
+          "line": 518,
+          "leaf": "29a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "脾胃用五味異功散加漏蘆母服之子服數滴而尋"
+        },
+        {
+          "line": 519,
+          "leaf": "29a",
+          "start_char": 1,
+          "end_char_exclusive": 2,
+          "quote": "愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0541",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L541-L542",
+      "section": "癲癎症治",
+      "leaf_start": "30b",
+      "leaf_end": "30b",
+      "role": "first_person",
+      "working_text": "愚治一老生子周嵗秋初暴冷勿𤼵搐似癎搐過則氣息淹淹此元氣虛弱所致用補中益氣湯而安",
+      "evidence_spans": [
+        {
+          "line": 541,
+          "leaf": "30b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "愚治一老生子周嵗秋初暴冷勿𤼵搐似癎搐過則"
+        },
+        {
+          "line": 542,
+          "leaf": "30b",
+          "start_char": 1,
+          "end_char_exclusive": 20,
+          "quote": "氣息淹淹此元氣虛弱所致用補中益氣湯而安"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0546",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L546-L550",
+      "section": "癲癎症治",
+      "leaf_start": "30b",
+      "leaf_end": "31a",
+      "role": "annotation_context",
+      "working_text": "一小兒六嵗忽然𤼵癎目動咬牙或睡中驚搐口流涎沫服化痰祛風之藥益甚而面色兼青乃屬肝木尅制脾土而不能攝涎故上湧也當滋腎水生肝血則風自息痰自消矣用六味丸而愈",
+      "evidence_spans": [
+        {
+          "line": 546,
+          "leaf": "30b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒六嵗忽然𤼵癎目動咬牙或睡中驚搐口流"
+        },
+        {
+          "line": 548,
+          "leaf": "31a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "涎沫服化痰祛風之藥益甚而面色兼青乃屬肝木"
+        },
+        {
+          "line": 549,
+          "leaf": "31a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "尅制脾土而不能攝涎故上湧也當滋腎水生肝血"
+        },
+        {
+          "line": 550,
+          "leaf": "31a",
+          "start_char": 1,
+          "end_char_exclusive": 15,
+          "quote": "則風自息痰自消矣用六味丸而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0551",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L551-L557",
+      "section": "癲癎症治",
+      "leaf_start": "31a",
+      "leaf_end": "31b",
+      "role": "first_person",
+      "working_text": "一小兒十三嵗因驚患癎服硃砂丸之類而愈後每𤼵輒服前丸不應或謂風涎内積服藥下之𤼵作日頻略服鎮驚等劑益甚余以為心脾二經氣血虧損而痰涎留滯朝用補中益氣湯夕用㫁癎丹漸愈出痘瘡後其癎復作仍用補中益氣湯為主佐以八珎湯及蟬蜕釣藤飲而愈",
+      "evidence_spans": [
+        {
+          "line": 551,
+          "leaf": "31a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒十三嵗因驚患癎服硃砂丸之類而愈後每"
+        },
+        {
+          "line": 552,
+          "leaf": "31a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "𤼵輒服前丸不應或謂風涎内積服藥下之𤼵作日"
+        },
+        {
+          "line": 553,
+          "leaf": "31a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "頻略服鎮驚等劑益甚余以為心脾二經氣血虧損"
+        },
+        {
+          "line": 554,
+          "leaf": "31a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "而痰涎留滯朝用補中益氣湯夕用㫁癎丹漸愈出"
+        },
+        {
+          "line": 555,
+          "leaf": "31a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "痘瘡後其癎復作仍用補中益氣湯為主佐以八珎"
+        },
+        {
+          "line": 557,
+          "leaf": "31b",
+          "start_char": 1,
+          "end_char_exclusive": 10,
+          "quote": "湯及蟬蜕釣藤飲而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0638",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L638-L639",
+      "section": "五臟瘡疹證治",
+      "leaf_start": "36a",
+      "leaf_end": "36a",
+      "role": "third_party_danxi",
+      "working_text": "昔丹溪嘗治一老人初患痘昏憒不知極用大補四十餘劑遂出痘而愈",
+      "evidence_spans": [
+        {
+          "line": 638,
+          "leaf": "36a",
+          "start_char": 7,
+          "end_char_exclusive": 21,
+          "quote": "昔丹溪嘗治一老人初患痘昏憒不"
+        },
+        {
+          "line": 639,
+          "leaf": "36a",
+          "start_char": 1,
+          "end_char_exclusive": 15,
+          "quote": "知極用大補四十餘劑遂出痘而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0641",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L641-L647",
+      "section": "五臟瘡疹證治",
+      "leaf_start": "36b",
+      "leaf_end": "36b",
+      "role": "prior_text",
+      "working_text": "陸親一大王病瘡疹先用抱龍丸解之彼另用藥下之其疹稠密余曰瘡疹始出未有他症但用平和之藥解之如三日不出或出而不快宜微𤼵之更不出當再𤼵之出而不多脈平和無他症者瘡本稀少不可更𤼵若瘡起𤼵能食者大黄丸下一二行若初起就用下劑則裏虛瘡不能盡出而稠密難治至三日其瘡黒陷喜不寒戰遂用百祥丸牛李膏各一服瘡復紅活而愈",
+      "evidence_spans": [
+        {
+          "line": 641,
+          "leaf": "36b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "陸親一大王病瘡疹先用抱龍丸解之彼另用藥下之"
+        },
+        {
+          "line": 642,
+          "leaf": "36b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "其疹稠密余曰瘡疹始出未有他症但用平和之藥解"
+        },
+        {
+          "line": 643,
+          "leaf": "36b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "之如三日不出或出而不快宜微𤼵之更不出當再𤼵"
+        },
+        {
+          "line": 644,
+          "leaf": "36b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "之出而不多脈平和無他症者瘡本稀少不可更𤼵若"
+        },
+        {
+          "line": 645,
+          "leaf": "36b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "瘡起𤼵能食者大黄丸下一二行若初起就用下劑則"
+        },
+        {
+          "line": 646,
+          "leaf": "36b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "裏虛瘡不能盡出而稠密難治至三日其瘡黒陷喜不"
+        },
+        {
+          "line": 647,
+          "leaf": "36b",
+          "start_char": 0,
+          "end_char_exclusive": 19,
+          "quote": "寒戰遂用百祥丸牛李膏各一服瘡復紅活而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0651",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L651-L654",
+      "section": "五臟瘡疹證治",
+      "leaf_start": "37a",
+      "leaf_end": "37a",
+      "role": "prior_text",
+      "working_text": "五大尉因墜鞦韆患急驚𤼵搐或用表散之藥不愈此急驚當先退其熱以大黄丸玉露散惺惺丸加牛黄丸麝解之至三日肌膚尚熱余曰再二日不愈必𤼵㿀瘡已而果然用必勝散七日而愈",
+      "evidence_spans": [
+        {
+          "line": 651,
+          "leaf": "37a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "五大尉因墜鞦韆患急驚𤼵搐或用表散之藥不愈此"
+        },
+        {
+          "line": 652,
+          "leaf": "37a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "急驚當先退其熱以大黄丸玉露散惺惺丸加牛黄丸"
+        },
+        {
+          "line": 653,
+          "leaf": "37a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "麝解之至三日肌膚尚熱余曰再二日不愈必𤼵㿀瘡"
+        },
+        {
+          "line": 654,
+          "leaf": "37a",
+          "start_char": 0,
+          "end_char_exclusive": 12,
+          "quote": "已而果然用必勝散七日而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0656",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L656-L660",
+      "section": "五臟瘡疹證治",
+      "leaf_start": "37a",
+      "leaf_end": "37b",
+      "role": "prior_text",
+      "working_text": "十太尉瘡疹未出呵欠頓悶驚悸乍涼乍熱手足冷面顋赤咳𠻳時嚏此五臟症具也以其别無他候故未𤼵出若已出則歸一臟也用抱龍丸數服瘡疹出而諸症愈",
+      "evidence_spans": [
+        {
+          "line": 656,
+          "leaf": "37a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "十太尉瘡疹未出呵欠頓悶驚悸乍涼乍熱手足冷面"
+        },
+        {
+          "line": 657,
+          "leaf": "37a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "顋赤咳𠻳時嚏此五臟症具也以其别無他候故未𤼵"
+        },
+        {
+          "line": 659,
+          "leaf": "37b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "出若已出則歸一臟也用抱龍丸數服瘡疹出而諸症"
+        },
+        {
+          "line": 660,
+          "leaf": "37b",
+          "start_char": 0,
+          "end_char_exclusive": 1,
+          "quote": "愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0677",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L677-L686",
+      "section": "丹瘤",
+      "leaf_start": "38b",
+      "leaf_end": "39a",
+      "role": "first_person",
+      "working_text": "愚治史少叅孫丙申正月隂囊赤腫余作胎毒治之而瘥後患𤼵熱痰熱等症診其母有鬱火血熱用解鬱涼血之藥子母俱服而愈至六月初患吐瀉小便赤澁兩眼瞤動投參术之類不應或以為慢驚余視其寅卯闗脈赤當屬風熱用柴胡清肝散加鈎藤鈎木賊草一劑即愈至丁酉正月頸患熱毒潰而膿出感風𤼵熱翌日頭面黯腫如斗急砭出黒血二盞許隨用清熱化毒湯腫退七八翌日又砭各處血不甚黒仍用前藥去牛蒡子加熟地黄而愈",
+      "evidence_spans": [
+        {
+          "line": 677,
+          "leaf": "38b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "愚治史少叅孫丙申正月隂囊赤腫余作胎毒治之"
+        },
+        {
+          "line": 678,
+          "leaf": "38b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "而瘥後患𤼵熱痰熱等症診其母有鬱火血熱用解"
+        },
+        {
+          "line": 679,
+          "leaf": "38b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "鬱涼血之藥子母俱服而愈至六月初患吐瀉小便"
+        },
+        {
+          "line": 680,
+          "leaf": "38b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "赤澁兩眼瞤動投參术之類不應或以為慢驚余視"
+        },
+        {
+          "line": 681,
+          "leaf": "38b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "其寅卯闗脈赤當屬風熱用柴胡清肝散加鈎藤鈎"
+        },
+        {
+          "line": 682,
+          "leaf": "38b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "木賊草一劑即愈至丁酉正月頸患熱毒潰而膿出"
+        },
+        {
+          "line": 683,
+          "leaf": "38b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "感風𤼵熱翌日頭面黯腫如斗急砭出黒血二盞許"
+        },
+        {
+          "line": 684,
+          "leaf": "38b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "隨用清熱化毒湯腫退七八翌日又砭各處血不甚"
+        },
+        {
+          "line": 686,
+          "leaf": "39a",
+          "start_char": 1,
+          "end_char_exclusive": 16,
+          "quote": "黒仍用前藥去牛蒡子加熟地黄而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0688",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L688-L689",
+      "section": "丹瘤",
+      "leaf_start": "39a",
+      "leaf_end": "39a",
+      "role": "annotation_context",
+      "working_text": "一小兒患之外勢雖輕内苦便閉此患在臟也服大連翹飲敷神功散而瘥",
+      "evidence_spans": [
+        {
+          "line": 688,
+          "leaf": "39a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒患之外勢雖輕内苦便閉此患在臟也服大"
+        },
+        {
+          "line": 689,
+          "leaf": "39a",
+          "start_char": 1,
+          "end_char_exclusive": 10,
+          "quote": "連翹飲敷神功散而瘥"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0690",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L690-L696",
+      "section": "丹瘤",
+      "leaf_start": "39a",
+      "leaf_end": "39b",
+      "role": "annotation_context",
+      "working_text": "一小兒臀患之赤暈走徧令人頻吮使其毒各聚一處乃砭出黒血塗以加味神功散時以金銀花甘草節為末人乳汁調服而愈月餘後兩足赤腫仍治以前法而痊數日後兩足復赤或用犀角解毒之𩔖乳食不進肚腹膨脹此復傷脾胃也乃敷前藥服補中益氣湯加茯苓而瘥",
+      "evidence_spans": [
+        {
+          "line": 690,
+          "leaf": "39a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒臀患之赤暈走徧令人頻吮使其毒各聚一"
+        },
+        {
+          "line": 691,
+          "leaf": "39a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "處乃砭出黒血塗以加味神功散時以金銀花甘草"
+        },
+        {
+          "line": 692,
+          "leaf": "39a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "節為末人乳汁調服而愈月餘後兩足赤腫仍治以"
+        },
+        {
+          "line": 693,
+          "leaf": "39a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "前法而痊數日後兩足復赤或用犀角解毒之𩔖乳"
+        },
+        {
+          "line": 695,
+          "leaf": "39b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "食不進肚腹膨脹此復傷脾胃也乃敷前藥服補中"
+        },
+        {
+          "line": 696,
+          "leaf": "39b",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "益氣湯加茯苓而瘥"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0697",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L697-L699",
+      "section": "丹瘤",
+      "leaf_start": "39b",
+      "leaf_end": "39b",
+      "role": "first_person",
+      "working_text": "一小兒腿患之神思如故乳食如常此毒𤼵於肌表余謂宜砭泄其毒不必服藥不信外敷寒涼内服峻厲致腹膨脹乳食不進而歿",
+      "evidence_spans": [
+        {
+          "line": 697,
+          "leaf": "39b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒腿患之神思如故乳食如常此毒𤼵於肌表"
+        },
+        {
+          "line": 698,
+          "leaf": "39b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "余謂宜砭泄其毒不必服藥不信外敷寒涼内服峻"
+        },
+        {
+          "line": 699,
+          "leaf": "39b",
+          "start_char": 1,
+          "end_char_exclusive": 12,
+          "quote": "厲致腹膨脹乳食不進而歿"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0701",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L701-L704",
+      "section": "丹瘤",
+      "leaf_start": "39b",
+      "leaf_end": "40a",
+      "role": "elder_brother",
+      "working_text": "一小兒兩足常患腫似丹毒而不臖𤼵飲水痰盛兩頦赤色先兄以為禀腎經虛火用地黄丸料母子俱服而愈",
+      "evidence_spans": [
+        {
+          "line": 701,
+          "leaf": "39b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒兩足常患腫似丹毒而不臖𤼵飲水痰盛兩"
+        },
+        {
+          "line": 702,
+          "leaf": "39b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "頦赤色先兄以為禀腎經虛火用地黄丸料母子俱"
+        },
+        {
+          "line": 704,
+          "leaf": "40a",
+          "start_char": 1,
+          "end_char_exclusive": 4,
+          "quote": "服而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0704",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L704-L705",
+      "section": "丹瘤",
+      "leaf_start": "40a",
+      "leaf_end": "40a",
+      "role": "annotation_context",
+      "working_text": "一小兒兩足生瘡疥赤暈如丹乆而不愈亦用地黄丸而痊",
+      "evidence_spans": [
+        {
+          "line": 704,
+          "leaf": "40a",
+          "start_char": 5,
+          "end_char_exclusive": 21,
+          "quote": "一小兒兩足生瘡疥赤暈如丹乆而不愈"
+        },
+        {
+          "line": 705,
+          "leaf": "40a",
+          "start_char": 1,
+          "end_char_exclusive": 8,
+          "quote": "亦用地黄丸而痊"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0705",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L705-L707",
+      "section": "丹瘤",
+      "leaf_start": "40a",
+      "leaf_end": "40a",
+      "role": "annotation_context",
+      "working_text": "一小兒腿如霞遊走不定先以麻油塗患處砭出惡血其毒即散更用九味解毒散一劑而安",
+      "evidence_spans": [
+        {
+          "line": 705,
+          "leaf": "40a",
+          "start_char": 9,
+          "end_char_exclusive": 21,
+          "quote": "一小兒腿如霞遊走不定先以"
+        },
+        {
+          "line": 706,
+          "leaf": "40a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "麻油塗患處砭出惡血其毒即散更用九味解毒散"
+        },
+        {
+          "line": 707,
+          "leaf": "40a",
+          "start_char": 1,
+          "end_char_exclusive": 5,
+          "quote": "一劑而安"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0708",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L708-L710",
+      "section": "丹瘤",
+      "leaf_start": "40a",
+      "leaf_end": "40a",
+      "role": "first_person",
+      "working_text": "一小兒因母酒後飲其乳因睡不醒遍身如丹瘤狀余以為酒毒傳兒為患令母子俱服葛根解酲湯而愈",
+      "evidence_spans": [
+        {
+          "line": 708,
+          "leaf": "40a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒因母酒後飲其乳因睡不醒遍身如丹瘤狀"
+        },
+        {
+          "line": 709,
+          "leaf": "40a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "余以為酒毒傳兒為患令母子俱服葛根解酲湯而"
+        },
+        {
+          "line": 710,
+          "leaf": "40a",
+          "start_char": 1,
+          "end_char_exclusive": 2,
+          "quote": "愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0711",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L711-L713",
+      "section": "丹瘤",
+      "leaf_start": "40a",
+      "leaf_end": "40b",
+      "role": "annotation_context",
+      "working_text": "一女子赤暈如霞作痒𤼵熱此肝經血熱用小柴胡加生地連翹丹皮而愈",
+      "evidence_spans": [
+        {
+          "line": 711,
+          "leaf": "40a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一女子赤暈如霞作痒𤼵熱此肝經血熱用小柴胡"
+        },
+        {
+          "line": 713,
+          "leaf": "40b",
+          "start_char": 1,
+          "end_char_exclusive": 10,
+          "quote": "加生地連翹丹皮而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0760",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L760-L763",
+      "section": "傷風兼變症治二",
+      "leaf_start": "43a",
+      "leaf_end": "43a",
+      "role": "annotation_context",
+      "working_text": "呉江史安卿子傷風用表散化痰之藥反痰盛咳𠻳肚腹膨脹面色㿠白此脾肺俱虛用六君子加桔梗一劑頓愈至三日前症又作鼻流清涕此復傷風寒也仍用前藥加桑皮杏仁而愈",
+      "evidence_spans": [
+        {
+          "line": 760,
+          "leaf": "43a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "呉江史安卿子傷風用表散化痰之藥反痰盛咳𠻳"
+        },
+        {
+          "line": 761,
+          "leaf": "43a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "肚腹膨脹面色㿠白此脾肺俱虛用六君子加桔梗"
+        },
+        {
+          "line": 762,
+          "leaf": "43a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一劑頓愈至三日前症又作鼻流清涕此復傷風寒"
+        },
+        {
+          "line": 763,
+          "leaf": "43a",
+          "start_char": 1,
+          "end_char_exclusive": 13,
+          "quote": "也仍用前藥加桑皮杏仁而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0764",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L764-L765",
+      "section": "傷風兼變症治二",
+      "leaf_start": "43a",
+      "leaf_end": "43a",
+      "role": "annotation_context",
+      "working_text": "史𤣥年子喘𠻳胸腹膨脹泄瀉不食此飲食傷脾土而不能生肺金也用六君子湯一劑諸症頓愈",
+      "evidence_spans": [
+        {
+          "line": 764,
+          "leaf": "43a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "史𤣥年子喘𠻳胸腹膨脹泄瀉不食此飲食傷脾土"
+        },
+        {
+          "line": 765,
+          "leaf": "43a",
+          "start_char": 1,
+          "end_char_exclusive": 19,
+          "quote": "而不能生肺金也用六君子湯一劑諸症頓愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0767",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L767-L771",
+      "section": "傷風兼變症治二",
+      "leaf_start": "43b",
+      "leaf_end": "43b",
+      "role": "first_person",
+      "working_text": "史孔修子六嵗感冐咳𠻳𤼵散過度喘促不食痰中有血余曰此成肺癰也次日吐痰而兼膿用桔梗湯而愈後元氣未復大便似痢或以為痢用五苓黄連枳實之類痰喘目劄四肢抽搐此脾敗而變慢脾風也果歿",
+      "evidence_spans": [
+        {
+          "line": 767,
+          "leaf": "43b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "史孔修子六嵗感冐咳𠻳𤼵散過度喘促不食痰中"
+        },
+        {
+          "line": 768,
+          "leaf": "43b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "有血余曰此成肺癰也次日吐痰而兼膿用桔梗湯"
+        },
+        {
+          "line": 769,
+          "leaf": "43b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "而愈後元氣未復大便似痢或以為痢用五苓黄連"
+        },
+        {
+          "line": 770,
+          "leaf": "43b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "枳實之類痰喘目劄四肢抽搐此脾敗而變慢脾風"
+        },
+        {
+          "line": 771,
+          "leaf": "43b",
+          "start_char": 1,
+          "end_char_exclusive": 4,
+          "quote": "也果歿"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0787",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L787-L790",
+      "section": "諸經𤼵熱症治三",
+      "leaf_start": "44b",
+      "leaf_end": "44b",
+      "role": "prior_text",
+      "working_text": "朱監簿子五嵗忽𤼵熱腮唇色赤煩躁飲熱或用牛黄丸及一物瀉心湯加倦怠不食便利黄水師謂心經虛熱而誤下之也先用白术散以生胃中津液後用生犀散以治心經虛熱再與胡黄連丸而愈",
+      "evidence_spans": [
+        {
+          "line": 787,
+          "leaf": "44b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "朱監簿子五嵗忽𤼵熱腮唇色赤煩躁飲熱或用牛黄"
+        },
+        {
+          "line": 788,
+          "leaf": "44b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "丸及一物瀉心湯加倦怠不食便利黄水師謂心經虛"
+        },
+        {
+          "line": 789,
+          "leaf": "44b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "熱而誤下之也先用白术散以生胃中津液後用生犀"
+        },
+        {
+          "line": 790,
+          "leaf": "44b",
+          "start_char": 0,
+          "end_char_exclusive": 15,
+          "quote": "散以治心經虛熱再與胡黄連丸而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0791",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L791-L794",
+      "section": "諸經𤼵熱症治三",
+      "leaf_start": "44b",
+      "leaf_end": "45a",
+      "role": "prior_text",
+      "working_text": "鄭人齊姓者子忽臟熱症自用青金膏三服連瀉五行加困睡𤼵驚再一服又瀉二行益加口乾身熱虚羸師先煎白术散與時時服之後用香𤓰丸而愈",
+      "evidence_spans": [
+        {
+          "line": 791,
+          "leaf": "44b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "鄭人齊姓者子忽臟熱症自用青金膏三服連瀉五行"
+        },
+        {
+          "line": 792,
+          "leaf": "44b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "加困睡𤼵驚再一服又瀉二行益加口乾身熱虚羸師"
+        },
+        {
+          "line": 794,
+          "leaf": "45a",
+          "start_char": 0,
+          "end_char_exclusive": 17,
+          "quote": "先煎白术散與時時服之後用香𤓰丸而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0795",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L795-L797",
+      "section": "諸經𤼵熱症治三",
+      "leaf_start": "45a",
+      "leaf_end": "45a",
+      "role": "prior_text",
+      "working_text": "曹宣徳子三嵗面黄時𤼵寒熱不食飲水或用牛黄麝香二丸不愈用止渴乾葛散反吐師謂食伏於胃脘先以白餅子下之又以消積丸磨之而愈",
+      "evidence_spans": [
+        {
+          "line": 795,
+          "leaf": "45a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "曹宣徳子三嵗面黄時𤼵寒熱不食飲水或用牛黄麝"
+        },
+        {
+          "line": 796,
+          "leaf": "45a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "香二丸不愈用止渴乾葛散反吐師謂食伏於胃脘先"
+        },
+        {
+          "line": 797,
+          "leaf": "45a",
+          "start_char": 0,
+          "end_char_exclusive": 15,
+          "quote": "以白餅子下之又以消積丸磨之而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0798",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L798-L803",
+      "section": "諸經𤼵熱症治三",
+      "leaf_start": "45a",
+      "leaf_end": "45b",
+      "role": "first_person",
+      "working_text": "愚治一小兒先壯熱便秘服清涼飲之類愈而復作服地骨皮散而潮熱不已服四物芩連之𩔖不時而熱甚余曰不時而熱或晝見夜伏晝伏夜見是虛火也當滋化源不信仍服寒涼愈甚余夕用六味丸加五味子朝用補中益氣加山藥山茱萸而瘥",
+      "evidence_spans": [
+        {
+          "line": 798,
+          "leaf": "45a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "愚治一小兒先壯熱便秘服清涼飲之類愈而復作"
+        },
+        {
+          "line": 799,
+          "leaf": "45a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "服地骨皮散而潮熱不已服四物芩連之𩔖不時而"
+        },
+        {
+          "line": 800,
+          "leaf": "45a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "熱甚余曰不時而熱或晝見夜伏晝伏夜見是虛火"
+        },
+        {
+          "line": 801,
+          "leaf": "45a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "也當滋化源不信仍服寒涼愈甚余夕用六味丸加"
+        },
+        {
+          "line": 803,
+          "leaf": "45b",
+          "start_char": 1,
+          "end_char_exclusive": 18,
+          "quote": "五味子朝用補中益氣加山藥山茱萸而瘥"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0804",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L804-L808",
+      "section": "諸經𤼵熱症治三",
+      "leaf_start": "45b",
+      "leaf_end": "45b",
+      "role": "first_person",
+      "working_text": "一小兒五嵗𤼵熱作渴右顋鼻凖微赤或與冷冰涼藥即時嘔吐余曰右顋微赤肺經虛熱也鼻凖微赤胃經虛熱也此胃虛不能生肺耳先用四君子加升麻三分一劑而不吐又用白术散二劑而不渴再用四君子四劑而頓安",
+      "evidence_spans": [
+        {
+          "line": 804,
+          "leaf": "45b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒五嵗𤼵熱作渴右顋鼻凖微赤或與冷冰涼"
+        },
+        {
+          "line": 805,
+          "leaf": "45b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "藥即時嘔吐余曰右顋微赤肺經虛熱也鼻凖微赤"
+        },
+        {
+          "line": 806,
+          "leaf": "45b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "胃經虛熱也此胃虛不能生肺耳先用四君子加升"
+        },
+        {
+          "line": 807,
+          "leaf": "45b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "麻三分一劑而不吐又用白术散二劑而不渴再用"
+        },
+        {
+          "line": 808,
+          "leaf": "45b",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "四君子四劑而頓安"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG050-L0809",
+      "source_ref": "KR3e0070_050.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "b1cae7c02afcc2b17fc52236b1f11594d7b3e5e7",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_050.txt#L809-L817",
+      "section": "諸經𤼵熱症治三",
+      "leaf_start": "45b",
+      "leaf_end": "46a",
+      "role": "first_person",
+      "working_text": "一小兒𤼵熱作渴用瀉黄散大便重墜口角流涎仍欲瀉火余曰鼻凖青白脾虛肝木所侮也口角流涎胃氣不能攝涎也大便重墜脾氣不能升也不信另服涼劑果眉唇微動四肢微抽余曰此元氣虛極而變慢脾風也用六君子加炮薑當歸木香鈎藤鈎二劑益甚彼欲更劑余曰此藥力不及也設藥不對其症禍在反掌仍以前藥加炮附子一片服之即安乃去附子又二劑而愈",
+      "evidence_spans": [
+        {
+          "line": 809,
+          "leaf": "45b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒𤼵熱作渴用瀉黄散大便重墜口角流涎仍"
+        },
+        {
+          "line": 810,
+          "leaf": "45b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "欲瀉火余曰鼻凖青白脾虛肝木所侮也口角流涎"
+        },
+        {
+          "line": 812,
+          "leaf": "46a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "胃氣不能攝涎也大便重墜脾氣不能升也不信另"
+        },
+        {
+          "line": 813,
+          "leaf": "46a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "服涼劑果眉唇微動四肢微抽余曰此元氣虛極而"
+        },
+        {
+          "line": 814,
+          "leaf": "46a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "變慢脾風也用六君子加炮薑當歸木香鈎藤鈎二"
+        },
+        {
+          "line": 815,
+          "leaf": "46a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "劑益甚彼欲更劑余曰此藥力不及也設藥不對其"
+        },
+        {
+          "line": 816,
+          "leaf": "46a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "症禍在反掌仍以前藥加炮附子一片服之即安乃"
+        },
+        {
+          "line": 817,
+          "leaf": "46a",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "去附子又二劑而愈"
+        }
+      ],
+      "prior_xj02_window_reference": null,
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    }
+  ],
+  "noncase_notes": [
+    {
+      "kind": "two_children_shared_treatment_group_not_counted",
+      "evidence_spans": [
+        {
+          "line": 543,
+          "leaf": "30b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "一小兒十嵗一小兒七嵗各有癎症嵗𤼵二次後因"
+        },
+        {
+          "line": 544,
+          "leaf": "30b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "出痘及飲食停滯舉𤼵頻數並用六君子補中益氣"
+        },
+        {
+          "line": 545,
+          "leaf": "30b",
+          "start_char": 1,
+          "end_char_exclusive": 5,
+          "quote": "二湯頓安"
+        }
+      ],
+      "working_text": "一小兒十嵗一小兒七嵗各有癎症嵗𤼵二次後因出痘及飲食停滯舉𤼵頻數並用六君子補中益氣二湯頓安"
+    },
+    {
+      "kind": "general_commentary_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 181,
+          "leaf": "10b",
+          "start_char": 8,
+          "end_char_exclusive": 21,
+          "quote": "觀此可騐矣若不熱不驚畧無症"
+        },
+        {
+          "line": 182,
+          "leaf": "10b",
+          "start_char": 1,
+          "end_char_exclusive": 14,
+          "quote": "候而暗變者蓋受胎氣壯實故也"
+        }
+      ],
+      "working_text": "觀此可騐矣若不熱不驚畧無症候而暗變者蓋受胎氣壯實故也"
+    },
+    {
+      "kind": "general_commentary_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 291,
+          "leaf": "16b",
+          "start_char": 15,
+          "end_char_exclusive": 22,
+          "quote": "前哲謂小兒易為"
+        },
+        {
+          "line": 292,
+          "leaf": "16b",
+          "start_char": 1,
+          "end_char_exclusive": 22,
+          "quote": "虛實攻伐之藥中病即止不可過劑我先君蓋守此法"
+        }
+      ],
+      "working_text": "前哲謂小兒易為虛實攻伐之藥中病即止不可過劑我先君蓋守此法"
+    },
+    {
+      "kind": "general_commentary_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 324,
+          "leaf": "18b",
+          "start_char": 9,
+          "end_char_exclusive": 21,
+          "quote": "大凡傷食停滯雖見𤼵搐等症"
+        },
+        {
+          "line": 325,
+          "leaf": "18b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "且勿用藥待宿食化盡胃氣漸健而自愈設若强與"
+        },
+        {
+          "line": 326,
+          "leaf": "18b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "飲食或誤用藥餌不惟甚其所有而且生其所無矣"
+        }
+      ],
+      "working_text": "大凡傷食停滯雖見𤼵搐等症且勿用藥待宿食化盡胃氣漸健而自愈設若强與飲食或誤用藥餌不惟甚其所有而且生其所無矣"
+    },
+    {
+      "kind": "general_commentary_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 360,
+          "leaf": "20b",
+          "start_char": 5,
+          "end_char_exclusive": 21,
+          "quote": "此症男反女故男易治於女也假令女𤼵"
+        },
+        {
+          "line": 361,
+          "leaf": "20b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "搐目左視肺之勝肝又病在秋即肺旺肝不能任故哭"
+        },
+        {
+          "line": 362,
+          "leaf": "20b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "呌當大瀉其肺然後治心續肝所以言男目右視者木"
+        },
+        {
+          "line": 363,
+          "leaf": "20b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "反侮金肝旺勝肺當瀉其肝若更病在春夏金氣極盛"
+        },
+        {
+          "line": 364,
+          "leaf": "20b",
+          "start_char": 0,
+          "end_char_exclusive": 9,
+          "quote": "又當補其肺慎勿瀉也"
+        }
+      ],
+      "working_text": "此症男反女故男易治於女也假令女𤼵搐目左視肺之勝肝又病在秋即肺旺肝不能任故哭呌當大瀉其肺然後治心續肝所以言男目右視者木反侮金肝旺勝肺當瀉其肝若更病在春夏金氣極盛又當補其肺慎勿瀉也"
+    },
+    {
+      "kind": "general_commentary_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 476,
+          "leaf": "27a",
+          "start_char": 9,
+          "end_char_exclusive": 21,
+          "quote": "此症若不補脾胃腠理專治痰"
+        },
+        {
+          "line": 477,
+          "leaf": "27a",
+          "start_char": 1,
+          "end_char_exclusive": 6,
+          "quote": "邪鮮有不誤"
+        }
+      ],
+      "working_text": "此症若不補脾胃腠理專治痰邪鮮有不誤"
+    },
+    {
+      "kind": "general_commentary_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 506,
+          "leaf": "28b",
+          "start_char": 17,
+          "end_char_exclusive": 21,
+          "quote": "蓋嬰兒血"
+        },
+        {
+          "line": 507,
+          "leaf": "28b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "氣未實不能勝外邪而𤼵搐故用浴體法凡搐頻者風"
+        },
+        {
+          "line": 508,
+          "leaf": "28b",
+          "start_char": 0,
+          "end_char_exclusive": 18,
+          "quote": "在表易治宜𤼵散搐稀者風在臟難治宜補脾"
+        }
+      ],
+      "working_text": "蓋嬰兒血氣未實不能勝外邪而𤼵搐故用浴體法凡搐頻者風在表易治宜𤼵散搐稀者風在臟難治宜補脾"
+    },
+    {
+      "kind": "general_commentary_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 639,
+          "leaf": "36a",
+          "start_char": 15,
+          "end_char_exclusive": 19,
+          "quote": "觀此可見"
+        }
+      ],
+      "working_text": "觀此可見"
+    },
+    {
+      "kind": "general_commentary_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 647,
+          "leaf": "36b",
+          "start_char": 19,
+          "end_char_exclusive": 21,
+          "quote": "蓋黒"
+        },
+        {
+          "line": 648,
+          "leaf": "36b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "者歸腎也腎旺勝脾故脾虛寒戰則難治所用百祥丸"
+        },
+        {
+          "line": 650,
+          "leaf": "37a",
+          "start_char": 0,
+          "end_char_exclusive": 9,
+          "quote": "瀉膀胱之邪自不盛也"
+        }
+      ],
+      "working_text": "蓋黒者歸腎也腎旺勝脾故脾虛寒戰則難治所用百祥丸瀉膀胱之邪自不盛也"
+    },
+    {
+      "kind": "general_commentary_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 654,
+          "leaf": "37a",
+          "start_char": 12,
+          "end_char_exclusive": 21,
+          "quote": "此乃初因誤𤼵其表内"
+        },
+        {
+          "line": 655,
+          "leaf": "37a",
+          "start_char": 0,
+          "end_char_exclusive": 8,
+          "quote": "熱不止而㿀自生也"
+        }
+      ],
+      "working_text": "此乃初因誤𤼵其表内熱不止而㿀自生也"
+    },
+    {
+      "kind": "general_commentary_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 686,
+          "leaf": "39a",
+          "start_char": 16,
+          "end_char_exclusive": 21,
+          "quote": "此症若砭緩"
+        },
+        {
+          "line": 687,
+          "leaf": "39a",
+          "start_char": 1,
+          "end_char_exclusive": 12,
+          "quote": "則血凝滯或為破傷風而死"
+        }
+      ],
+      "working_text": "此症若砭緩則血凝滯或為破傷風而死"
+    },
+    {
+      "kind": "general_commentary_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 696,
+          "leaf": "39b",
+          "start_char": 9,
+          "end_char_exclusive": 28,
+          "quote": "(神功散甚效但砭處/微痛用太乙丹亦效)"
+        }
+      ],
+      "working_text": "(神功散甚效但砭處/微痛用太乙丹亦效)"
+    },
+    {
+      "kind": "general_commentary_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 699,
+          "leaf": "39b",
+          "start_char": 12,
+          "end_char_exclusive": 21,
+          "quote": "夫寒涼外傷脾氣峻劑"
+        },
+        {
+          "line": 700,
+          "leaf": "39b",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "内傷生氣不死何俟"
+        }
+      ],
+      "working_text": "夫寒涼外傷脾氣峻劑内傷生氣不死何俟"
+    },
+    {
+      "kind": "general_commentary_not_individual_case",
+      "evidence_spans": [
+        {
+          "line": 713,
+          "leaf": "40b",
+          "start_char": 10,
+          "end_char_exclusive": 21,
+          "quote": "凡女子天癸將至婦人月經"
+        },
+        {
+          "line": 714,
+          "leaf": "40b",
+          "start_char": 1,
+          "end_char_exclusive": 16,
+          "quote": "不調被驚着惱多有此症亦治以前藥"
+        }
+      ],
+      "working_text": "凡女子天癸將至婦人月經不調被驚着惱多有此症亦治以前藥"
+    }
+  ],
+  "verification": {
+    "nonoverlap": "pass",
+    "covered_code_points": 4777,
+    "scan": "not_started",
+    "cross_work": "pending",
+    "independent_patients": null
+  }
+}
