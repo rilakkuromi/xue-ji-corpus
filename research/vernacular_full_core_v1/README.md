@@ -231,3 +231,8 @@
 - [VFC-B038.jsonl](batches/VFC-B038.jsonl)：《立斋外科发挥》卷三时毒、疔疮、臀痈（附腿痈）20个缺译案（P029-1至P076-2，按待办顺序）；固定提交 `042792a1dcaae91f84d8d452aa2543c17d23fc07`，blob `d4170a64be2d9baab8afe1bccd70df91bb42b7c4`。
 - [validation-B038.json](validation-B038.json)：20案冻结案文、字符跨度及覆盖待办集合检查；888个既有译解引用未改。累计908案，待办624案；立斋外科发挥142/445。P055始痛、肿始起，P056未实施拟议灸法，P075脉诊如丝，P076跨案「一」及苏醒与痊愈区别均保留或标注。7个隔离案保持排除。未新增书影校勘或专家审定。
 - B036—B037 CI：[{"batch":"B036","commit":"e1f41f827d334ee9e9eb3eb906dab13569c3b363","runs":[{"id":49506070870,"status":"in_progress","conclusion":null}]},{"batch":"B037","commit":"87547529d806f266bde42034520b560ad39a6dee","runs":[{"id":49506684379,"status":"in_progress","conclusion":null}]}]；B038 CI待查询。下一批 VFC-B039，首个待办 `XJ-LZWKFH-C-V3-P077-1`。
+
+## VFC-B039 续接记录
+- [VFC-B039.jsonl](batches/VFC-B039.jsonl)：《立斋外科发挥》卷三臀痈附腿痛脚气等20个缺译案（P077-1至P098-1，按待办顺序）；固定提交 `83ac61aabcefe823f54e05152e172dd5402f609e`，blob `fbc9b4e55007432fad4f6625727b942a624a7846`。
+- [validation-B039.json](validation-B039.json)：20案冻结案文、字符跨度及覆盖待办集合检查；908个既有译解引用未改。累计928案，待办604案；立斋外科发挥162/445。P085句读与转归疑义、P086引文与实症区别、P093二便、P098迟而数均保留或标注。7个隔离案保持排除。未新增书影校勘或专家审定。
+- B036—B038 CI：[{"batch":"B036","commit":"e1f41f827d334ee9e9eb3eb906dab13569c3b363","runs":[{"id":49506070870,"status":"in_progress","conclusion":null}]},{"batch":"B037","commit":"87547529d806f266bde42034520b560ad39a6dee","runs":[{"id":49506684379,"status":"in_progress","conclusion":null}]},{"batch":"B038","commit":"80539e59c61bb67bcc1d7aae6633498e3e109d0f","runs":[{"id":49507200416,"status":"in_progress","conclusion":null}]}]；B039 CI待查询。下一批 VFC-B040，首个待办 `XJ-LZWKFH-C-V3-P099-1`。

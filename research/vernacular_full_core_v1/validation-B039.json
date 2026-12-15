@@ -1,0 +1,132 @@
+{
+  "batch_id": "VFC-B039",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "80539e59c61bb67bcc1d7aae6633498e3e109d0f",
+  "new_batch_commit": "83ac61aabcefe823f54e05152e172dd5402f609e",
+  "new_batch_blob": "fbc9b4e55007432fad4f6625727b942a624a7846",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 748,
+  "new_records": 20,
+  "cumulative_new_records": 768,
+  "total_translated": 928,
+  "missing": 604,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 257,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 142,
+      "missing": 283,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B040",
+  "next_pending_case_id": "XJ-LZWKFH-C-V3-P099-1",
+  "prior_ci": [
+    {
+      "batch": "B036",
+      "commit": "e1f41f827d334ee9e9eb3eb906dab13569c3b363",
+      "runs": [
+        {
+          "id": 49506070870,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B037",
+      "commit": "87547529d806f266bde42034520b560ad39a6dee",
+      "runs": [
+        {
+          "id": 49506684379,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B038",
+      "commit": "80539e59c61bb67bcc1d7aae6633498e3e109d0f",
+      "runs": [
+        {
+          "id": 49507200416,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "20 frozen case texts and character lengths matched fixed CORE on remote readback; batch IDs matched first 20 pending IDs",
+    "1532 unique coverage IDs; 604 pending IDs exactly equal missing coverage IDs in order; 1512 other coverage lines unchanged, including 908 previous translation references; 7 original exclusion flags retained; new clinical flags false",
+    "V3 P085 ambiguous punctuation and unspecified prognosis outcome flagged; P086 cited text distinguished from actual symptoms; P093 urinary and bowel symptoms preserved; P098 迟而数 retained as textual uncertainty; hazardous historical therapy details not expanded"
+  ],
+  "violations": [],
+  "limitations": [
+    "No new scan verification, independent expert review, or local full corpus validation.",
+    "High-risk historical procedures are described without operational details in translation; original text preserved.",
+    "Full CI separately pending."
+  ]
+}
