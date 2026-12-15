@@ -1,0 +1,122 @@
+{
+  "batch_id": "VFC-B058",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "05a4a607af9f67d30eb36a2cbcad907a57903a2b",
+  "new_batch_commit": "9777694afc9f38874cbeb5c3bbbdd2efd05aa5d7",
+  "new_batch_blob": "327ef5c9edf4707366ee175aeb46959ff133ddbb",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 1130,
+  "new_records": 20,
+  "cumulative_new_records": 1150,
+  "total_translated": 1310,
+  "missing": 222,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 257,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 425,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 61,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 42,
+      "missing": 22,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B059",
+  "next_pending_case_id": "XJ-ZTLY-C-V1-P080-1",
+  "prior_ci": [
+    {
+      "batch": "B056",
+      "commit": "d42093405b84cca131b9c6db464af9ec620451ae",
+      "runs": [
+        {
+          "id": 49544911049,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B057",
+      "commit": "05a4a607af9f67d30eb36a2cbcad907a57903a2b",
+      "runs": [
+        {
+          "id": 49545720022,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "20 cases matched frozen CORE ID, source location and character spans; batch readback byte-for-byte; IDs equal first 20 pending IDs",
+    "1532 unique coverage IDs; 222 missing IDs match pending order; 1512 other coverage lines unchanged, including 1290 existing translation references; 7 exclusions unchanged; all new clinical flags false",
+    "P051/P053/P075/P079 distinguish proposed from actual treatment; P069/P073 preserve rare character and variant; P064 does not invent fracture healing; P075 leaves final outcome unspecified; P077 preserves recurrence and relative improvement; P079 retains death"
+  ],
+  "violations": [],
+  "limitations": [
+    "No new scan verification or independent expert review.",
+    "KCLY and LZWKFH separate book-wide reference audits remain pending.",
+    "Historical high-risk intervention details and selected dosage schedules retained in frozen source rather than modern directions.",
+    "Full CI pending."
+  ]
+}
