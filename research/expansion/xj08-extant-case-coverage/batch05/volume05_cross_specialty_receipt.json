@@ -1,0 +1,71 @@
+{
+  "source_commit": "64c0a56b382ed6c55c119252031fd0095c43e42b",
+  "source_paths": [
+    {
+      "pool": "XJ02",
+      "ref": "c281bf68f35d33b758424c758595ffe8fbb6db27",
+      "path": "research/expansion/xj02-pediatrics-minor/case_candidates.jsonl",
+      "field": "text_working",
+      "rows": 44,
+      "blob_sha": "47917bd0d04855566213ea2bfe4a7caa22750cf8"
+    },
+    {
+      "pool": "XJ03",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "path": "research/expansion/xj03-baoying-cuoyao/volume054_cases.json",
+      "field": "original_text",
+      "rows": 14,
+      "blob_sha": "b5e52ffc8a47334a0950ae9678cb3549782693a4"
+    },
+    {
+      "pool": "XJ03",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "path": "research/expansion/xj03-baoying-cuoyao/volume058_063_priority_cases_b06.json",
+      "field": "original_text",
+      "rows": 6,
+      "blob_sha": "ccc1e74ed934b90c25f58d31e3eb322d714133d7"
+    },
+    {
+      "pool": "XJ04",
+      "ref": "2a43d4c0e6d3f0a9763737eca510461a3acd8ea2",
+      "path": "research/expansion/xj04-furen-liangfang/candidate_cases.jsonl",
+      "field": "working_text",
+      "rows": 46,
+      "blob_sha": "c54f0719d9308ae25a19f8c7acec04ce08908b2f"
+    },
+    {
+      "pool": "XJ04",
+      "ref": "2a43d4c0e6d3f0a9763737eca510461a3acd8ea2",
+      "path": "research/expansion/xj04-furen-liangfang/batch02/candidate_cases.jsonl",
+      "field": "working_text",
+      "rows": 77,
+      "blob_sha": "81f4e8036e48edfb970a489ed7005303fe2d5b69"
+    },
+    {
+      "pool": "XJ04",
+      "ref": "2a43d4c0e6d3f0a9763737eca510461a3acd8ea2",
+      "path": "research/expansion/xj04-furen-liangfang/batch03/candidate_cases.jsonl",
+      "field": "working_text",
+      "rows": 59,
+      "blob_sha": "fee58be8b871f4789bd06757f9f65bf444b7c667"
+    }
+  ],
+  "counts": {
+    "current": 48,
+    "pools": {
+      "XJ02": 44,
+      "XJ03": 20,
+      "XJ04": 182
+    },
+    "pairs": 11808,
+    "threshold_hits": {
+      "XJ02": 0,
+      "XJ03": 1,
+      "XJ04": 0
+    }
+  },
+  "method": "unique Unicode character trigrams; limited variant mapping; containment intersection/minimum size, Jaccard intersection/union; all rounded >=0.30 and top3 per pool; no adjudication",
+  "limitations": [
+    "只覆盖已登记44+20+182，不外推全书；尚未跑CORE1532或其他专项；不含群组"
+  ]
+}
