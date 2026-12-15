@@ -1,0 +1,25 @@
+{
+  "volume": 4,
+  "documentary_candidates": 63,
+  "batch02": 48,
+  "first_person_candidates": 40,
+  "context_candidates": 23,
+  "confirmed_attributable": null,
+  "confirmed_independent": null,
+  "all_pending_identity_adjudication": 63,
+  "strong_parallel_candidates_batch02": 33,
+  "strong_parallel_candidates_volume4": 42,
+  "conflicting_patient_identity": 2,
+  "other_named_person_links": 5,
+  "question_series_candidate_not_counted": 1,
+  "scanned_lines": [
+    13,
+    708
+  ],
+  "source_leaf_range": [
+    "1a",
+    "39b"
+  ],
+  "scan_collation": "not performed; inherited existing mapping",
+  "next": "KR3e0070_024.txt"
+}
