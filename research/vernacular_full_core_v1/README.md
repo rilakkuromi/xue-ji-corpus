@@ -1,6 +1,6 @@
 # CORE 八书全量白话译解 V1（XJ-VR 扩充）
  
-截至 2026-12-15，批次 VFC-B034：固定 1532 案，沿用 160 案，累计新增模型译解 668 案，待译 704 案；记录覆盖率 54.05%。隔离 7 案均已有白话，缺译 0 案。白话不改变原检索准入，未获得专家审定，不作现代临床诊断或治疗建议。
+截至 2026-12-15，批次 VFC-B035：固定 1532 案，沿用 160 案，累计新增模型译解 688 案，待译 684 案；记录覆盖率 55.35%。隔离 7 案均已有白话，缺译 0 案。白话不改变原检索准入，未获得专家审定，不作现代临床诊断或治疗建议。
 
 ## 固定来源与分支
 - CORE：`ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3`，`outputs/薛己核心医案_结构化样本.md`，Git blob `e8459e27e93711c44357fafcf7d106f97ecaca26`。
@@ -9,7 +9,7 @@
 
 ## 交付及调用
 - [coverage.jsonl](coverage.jsonl)：1532 个唯一 case_id；逐案登记出处、白话定位、隔离状态、简体稿及书影清单位置。已有译文和新增草稿分开标识，不意味着专家审定。
-- [pending.jsonl](pending.jsonl)：704 个缺译案；顺序承袭冻结语料的案号排列，隔离待核案单独标识。后续可对常见检索主题作优先排序，不删不漏。
+- [pending.jsonl](pending.jsonl)：684 个缺译案；顺序承袭冻结语料的案号排列，隔离待核案单独标识。后续可对常见检索主题作优先排序，不删不漏。
 - [VFC-B001.jsonl](batches/VFC-B001.jsonl)：八书各两案的实译（16案），固定提交 `363aa28ab3f2fda58e82dc4f6fe8d29cda9b9170`，blob `72268a51f51862b2f2b8b4ffba45cb7529eab3ae`。
 - [validation-B001.json](validation-B001.json)：实际程序检查结果。覆盖表、待办表与本批全部远端回读；覆盖 1532 条、待办 1356 条、本批 16 条，交叉检查零错误。另实际读取全部旧15批，160条的 source_blob、source_path、批次归属和隔离标记逐一与 case_sources.json 一致，无空译文、无重复、无越界；旧15批 Git blob 均与既有 assets.json 相符。此项并非重新逐个下载160个简体文件或再次审定译意。
  
@@ -28,7 +28,7 @@
 - translation_ref：固定 commit/path/blob 及 case_id 或行号；scan_manifest_lines：固定清单行号；pending.priority：book_order 或 isolated_manual_review。
  
 ## 接续
-下批 VFC-B035，从 pending.jsonl 首项 `XJ-LZWKFH-C-V2-P007-1` 继续。优先临床历史检索常见主题、否定/主体/时序风险，之后按书卷连续处理；7个隔离案均已有白话，但继续保持检索隔离，待源证及专家审定。每批新增独立文件，回读并核对 ID、冻结案文、出处及偏移、旧译不变、隔离不变，更新索引与待办；不修改已完成旧译、不动 main、不合并 PR。
+下批 VFC-B036，从 pending.jsonl 首项 `XJ-LZWKFH-C-V2-P053-1` 继续。优先临床历史检索常见主题、否定/主体/时序风险，之后按书卷连续处理；7个隔离案均已有白话，但继续保持检索隔离，待源证及专家审定。每批新增独立文件，回读并核对 ID、冻结案文、出处及偏移、旧译不变、隔离不变，更新索引与待办；不修改已完成旧译、不动 main、不合并 PR。
  
 首批新16案均无固定简体/书影条目，直接据冻结案文译解，明确未逐案校勘。模型回读不等于独立专家审核；书影二进制未重验。CI另行确认，不将程序检查冒称全库CI成功。
 
@@ -211,3 +211,8 @@
 - [VFC-B034.jsonl](batches/VFC-B034.jsonl)：《立斋外科发挥》20个缺译案（卷一P061-1至卷二P005-1，按待办顺序）；固定提交 `6f4ec3f1167babbe51b6eeb34d4199ee7f933a10`，blob `6630cf4a59cf538df296ee9ff524eb6bb7602fdb`。
 - [validation-B034.json](validation-B034.json)：20案冻结案文、字符跨度及覆盖待办集合检查；808个既有译解引用未改。累计828案，待办704案；立斋外科发挥62/445。P063-1/2原案界问题保留并注记，P065后去二次句读待核，P066区分患者引语、拟议与实治、后附通论，P086区分拟议与实际补法。7个隔离案保持排除。未新增书影校勘或专家审定。
 - B030—B033 CI：[{"batch":"B030","commit":"263eb1c04c7b33e5f213da9a7032dc6da8fe68ec","runs":[{"id":49492647890,"status":"completed","conclusion":"success"}]},{"batch":"B031","commit":"f738cd65b755daa1f316ce9e7c59b0a3ad5b1897","runs":[{"id":49493163900,"status":"in_progress","conclusion":null}]},{"batch":"B032","commit":"7a5afff5186db644e87512159eea61f1ab6cd79d","runs":[{"id":49494593282,"status":"in_progress","conclusion":null}]},{"batch":"B033","commit":"10099bb62f8c55e4d10737c4165d8fd28167b6a7","runs":[{"id":49499471642,"status":"in_progress","conclusion":null}]}]；B034 CI待查询。下一批 VFC-B035，首个待办 `XJ-LZWKFH-C-V2-P007-1`。
+
+## VFC-B035 续接记录
+- [VFC-B035.jsonl](batches/VFC-B035.jsonl)：《立斋外科发挥》卷二20个缺译案（P007-1至P052-1，按待办顺序）；固定提交 `a060921f068fc657a62a485534e6300937a65b2d`，blob `aec6e106eeb56c51dba69d5267c159cb55f7d192`。
+- [validation-B035.json](validation-B035.json)：20案冻结案文、字符跨度及覆盖待办集合检查；828个既有译解引用未改。累计848案，待办684案；立斋外科发挥82/445。P007大料待核，P016有而似无不作无脉，P017热入血室不补月经病史，P050区分已愈与一口不敛，P052一眼依发背语境暂译一个疮口。7个隔离案保持排除。未新增书影校勘或专家审定。
+- B031—B034 CI：[{"batch":"B031","commit":"f738cd65b755daa1f316ce9e7c59b0a3ad5b1897","runs":[{"id":49493163900,"status":"completed","conclusion":"success"}]},{"batch":"B032","commit":"7a5afff5186db644e87512159eea61f1ab6cd79d","runs":[{"id":49494593282,"status":"completed","conclusion":"success"}]},{"batch":"B033","commit":"10099bb62f8c55e4d10737c4165d8fd28167b6a7","runs":[{"id":49499471642,"status":"in_progress","conclusion":null}]},{"batch":"B034","commit":"f78d785f23fa3dfe90946046fc4fc00a5d5cc55e","runs":[{"id":49500429239,"status":"in_progress","conclusion":null}]}]；B035 CI待查询。下一批 VFC-B036，首个待办 `XJ-LZWKFH-C-V2-P053-1`。

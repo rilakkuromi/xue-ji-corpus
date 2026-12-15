@@ -1,0 +1,143 @@
+{
+  "batch_id": "VFC-B035",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "f78d785f23fa3dfe90946046fc4fc00a5d5cc55e",
+  "new_batch_commit": "a060921f068fc657a62a485534e6300937a65b2d",
+  "new_batch_blob": "aec6e106eeb56c51dba69d5267c159cb55f7d192",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 668,
+  "new_records": 20,
+  "cumulative_new_records": 688,
+  "total_translated": 848,
+  "missing": 684,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 257,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 62,
+      "missing": 363,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B036",
+  "next_pending_case_id": "XJ-LZWKFH-C-V2-P053-1",
+  "prior_ci": [
+    {
+      "batch": "B031",
+      "commit": "f738cd65b755daa1f316ce9e7c59b0a3ad5b1897",
+      "runs": [
+        {
+          "id": 49493163900,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B032",
+      "commit": "7a5afff5186db644e87512159eea61f1ab6cd79d",
+      "runs": [
+        {
+          "id": 49494593282,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B033",
+      "commit": "10099bb62f8c55e4d10737c4165d8fd28167b6a7",
+      "runs": [
+        {
+          "id": 49499471642,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B034",
+      "commit": "f78d785f23fa3dfe90946046fc4fc00a5d5cc55e",
+      "runs": [
+        {
+          "id": 49500429239,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "20 frozen source texts and lengths verified against fixed CORE blob before batch write; exact batch remote readback confirmed",
+    "1532 unique coverage IDs; 684 pending IDs exactly equal missing coverage IDs in order; 1512 other coverage lines unchanged, including 828 previous translation references; 7 original exclusion flags retained; new clinical flags false",
+    "P007 大料 ambiguity retained and stages differentiated; P013 托里 not expanded to a specific prescription; P016 有而似無 not translated as absent pulse; P017 熱入血室 retained without invented menstrual history; P043/44 chapter context explicit; P050 residual unclosed wound distinguished; P052 一眼 interpreted provisionally as wound opening in 發背 context"
+  ],
+  "violations": [],
+  "limitations": [
+    "No new scan verification, independent expert review, or local full corpus validation.",
+    "High-risk historical procedures are described without operational details in translation; original text preserved.",
+    "Full CI separately pending."
+  ]
+}
