@@ -1,0 +1,40 @@
+{
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "c11c0ba5d0a7d104a2bc1ca9005001122a4d03c0",
+  "lines_scanned": [
+    1,
+    190
+  ],
+  "leaf_range": [
+    "1a",
+    "11a"
+  ],
+  "work_volume": 6,
+  "section": "發熱症（通論及治驗，附方未掃）",
+  "records": 16,
+  "new_records": 16,
+  "first_person_candidates": 3,
+  "context_candidates": 11,
+  "signed_third_party_testimony": 2,
+  "verified_source_span_records": 16,
+  "whole_work_registered_candidates": 255,
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "pairs": {
+    "CORE": 24512,
+    "WYG058": 992,
+    "WYG059_current": 120
+  },
+  "threshold_hits": 3,
+  "reviews": {
+    "strong_parallel_candidate": 2,
+    "weak_overlap_not_merged": 1
+  },
+  "method": "Complete multiline CORE prose; Unicode Han trigram containment >=0.30; all 3 hits read; no merge",
+  "limitations": [
+    "仅本卷首篇通论及治验，未筛附方",
+    "尚未对WYG054–057、063、MYZ及其余专项全量比对",
+    "未新图读；署名证言需原件复核；候选非独立案"
+  ],
+  "next": "四库59第191行敗毒散（发热症附方）"
+}
