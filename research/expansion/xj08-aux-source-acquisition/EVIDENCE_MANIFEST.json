@@ -36,7 +36,8 @@
         "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-ncl-06023-20261215-v1/NCL-06023_Nuke-Cuoyao.pdf",
         "archive_commit": "caf4d5abcd6c0bf7635c983e7d18fa58849ffcb1",
         "action_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49490184242",
-        "independent_download_sha256_pass": true
+        "independent_download_sha256_pass": true,
+        "receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/cb301fe30469b3afbbbf87e8b85bc58ae60c1b14/XJ-08-AUX/A01_NCL_06023_ACCEPTANCE.json"
       }
     },
     {
@@ -229,5 +230,163 @@
         ]
       ]
     }
-  }
+  },
+  "official_holding_records": [
+    {
+      "id": "XJ08-AUX-P1-03-TOYO-103001261",
+      "status": "official_holding_verified_catalog_not_scans",
+      "institution": "東洋文庫",
+      "shelfmark": "III-6-A-6",
+      "edition_as_catalogued": "明 刊本 漁古山房藏板",
+      "extent_physical_books": 64,
+      "components": 24,
+      "title": "薛氏醫按二十四種",
+      "source_url": "https://kanseki.toyobunko-lab.jp/item/103001261",
+      "source_html_sha256": "18755ca907ed571497b9cc6c44dc0d64c995998ce45b6dc7672adde5e5cd7381",
+      "source_html_bytes": 44476,
+      "observation": "新官方漢籍DB搜索薛氏醫按命中一項；合集頁與目標子目#12詳細頁均未見公開影像或IIIF連結。此非斷言館方從未數字化。",
+      "catalog_titles": [
+        {
+          "index": 1,
+          "title": "十四經發揮三卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001262"
+        },
+        {
+          "index": 2,
+          "title": "難經本義二卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001263"
+        },
+        {
+          "index": 3,
+          "title": "本草發揮四卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001264"
+        },
+        {
+          "index": 4,
+          "title": "平治會萃三卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001265"
+        },
+        {
+          "index": 5,
+          "title": "內科摘要二卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001266"
+        },
+        {
+          "index": 6,
+          "title": "明醫雜著六卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001267"
+        },
+        {
+          "index": 7,
+          "title": "傷寒鈐法一卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001268"
+        },
+        {
+          "index": 8,
+          "title": "敖氏傷寒金鏡錄一卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001269"
+        },
+        {
+          "index": 9,
+          "title": "原機啓微二卷 坿錄一卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001270"
+        },
+        {
+          "index": 10,
+          "title": "保嬰撮要二十卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001271"
+        },
+        {
+          "index": 11,
+          "title": "錢氏小兒直訣四卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001272"
+        },
+        {
+          "index": 12,
+          "title": "陳氏小兒痘疹方論一卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001273"
+        },
+        {
+          "index": 13,
+          "title": "保嬰金鏡一卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001274"
+        },
+        {
+          "index": 14,
+          "title": "婦人良方二十四卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001275"
+        },
+        {
+          "index": 15,
+          "title": "女科撮要二卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001276"
+        },
+        {
+          "index": 16,
+          "title": "立齋外科發揮八卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001277"
+        },
+        {
+          "index": 17,
+          "title": "外科心法七卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001278"
+        },
+        {
+          "index": 18,
+          "title": "外科樞要四卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001279"
+        },
+        {
+          "index": 19,
+          "title": "外科精要三卷 坿續補附錄一卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001280"
+        },
+        {
+          "index": 20,
+          "title": "癰疽神祕驗方一卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001281"
+        },
+        {
+          "index": 21,
+          "title": "外科經驗方一卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001282"
+        },
+        {
+          "index": 22,
+          "title": "正體類要二卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001283"
+        },
+        {
+          "index": 23,
+          "title": "口齒類要一卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001284"
+        },
+        {
+          "index": 24,
+          "title": "癘瘍機要三卷",
+          "url": "https://kanseki.toyobunko-lab.jp/item/103001285"
+        }
+      ],
+      "witness_comparison": {
+        "baseline": "96b6851debd156dab6cb266c7281b78a0c067574",
+        "distinct_from": [
+          [
+            "UTOKYO-BB16937850",
+            "東京大學東洋文化研究所",
+            "子;醫家::9-1至9-80"
+          ],
+          [
+            "NCL-06248",
+            "臺北國家圖書館",
+            "304.9 06248，承應三年"
+          ]
+        ],
+        "edition_identity_pending": true
+      },
+      "not_equivalent_to_p0": [
+        "子目12是一卷、陳文中撰、薛己注、魏一元校，不是早稻田/神戶1667年胡氏二卷本，也不能證明十竹齋四卷的身份。",
+        "子目11著錄薛己注、魏一元校；與識典家居本卷端實讀薛鎧校注分開。"
+      ]
+    }
+  ]
 }
