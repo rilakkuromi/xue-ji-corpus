@@ -1,0 +1,143 @@
+{
+  "batch_id": "VFC-B043",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "5088a3aa688c959ddae15c742ad4d22998ead48c",
+  "new_batch_commit": "20a7a2659258d9aa39985e1032f83b617096de46",
+  "new_batch_blob": "bc09c123a5986d0c14a7c9e156b835fd3b9df8d6",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 828,
+  "new_records": 20,
+  "cumulative_new_records": 848,
+  "total_translated": 1008,
+  "missing": 524,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 257,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 222,
+      "missing": 203,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B044",
+  "next_pending_case_id": "XJ-LZWKFH-C-V5-P029-1",
+  "prior_ci": [
+    {
+      "batch": "B039",
+      "commit": "3a392b09e4df3caaf52e9b7e879394f89b6cbf1b",
+      "runs": [
+        {
+          "id": 49507752232,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B040",
+      "commit": "ff24195868f637e20b43a53f6c61d5db70e80e7d",
+      "runs": [
+        {
+          "id": 49508162142,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "batch": "B041",
+      "commit": "6e48d28d37eee42ef05b13ddcb896cf01c972144",
+      "runs": [
+        {
+          "id": 49509484785,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B042",
+      "commit": "5088a3aa688c959ddae15c742ad4d22998ead48c",
+      "runs": [
+        {
+          "id": 49510615426,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "20 frozen case texts and character spans matched fixed CORE on remote readback; YAML closing fence used to identify source text regardless of optional metadata fields; IDs matched first 20 pending IDs",
+    "1532 unique coverage IDs; 524 pending IDs exactly equal missing coverage IDs in order; 1512 other coverage lines unchanged, including 988 previous translation references; 7 original exclusion flags retained; new clinical flags false",
+    "V5 P015-4 possible cross-book repetition retained without merging; P016-1/2 possible shared outcome annotated; P019/020 unimplemented proposals distinguished from actual patient medication and deaths; P023 饮食少思 and 益养荣汤 retained; P027 recovery, recurrence and death preserved; P028 delayed/scant menstruation distinguished from third-party amenorrhea assessment; hazardous historical interventions not expanded"
+  ],
+  "violations": [],
+  "limitations": [
+    "No new scan verification, independent expert review, or local full corpus validation.",
+    "High-risk historical procedures are described without operational details in translation; original text preserved.",
+    "Full CI separately pending."
+  ]
+}
