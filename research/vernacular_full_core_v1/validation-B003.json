@@ -1,0 +1,103 @@
+{
+  "batch_id": "VFC-B003",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "f4db58d645b913b13a3157d52690ae62943350c4",
+  "new_batch_commit": "2d0cda6ebdffa8ef4e6794823f25acdbf921e10c",
+  "new_batch_blob": "17f892ec396bf1e2bb3c28a118c79560f83164f9",
+  "coverage_blob": "a2575bae88b2ede1542bb6c46f4c6180878ea025",
+  "pending_blob": "86cb5f132f2990d8038ae2c885e0ff31c3ef8c82",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 26,
+  "new_records": 20,
+  "cumulative_new_records": 46,
+  "total_translated": 206,
+  "missing": 1326,
+  "isolated_total": 7,
+  "isolated_missing": 2,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 32,
+      "missing": 164,
+      "isolated": 7,
+      "isolated_missing": 2
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 163,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 255,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 423,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B004",
+  "next_pending_case_id": "XJ-NKZY-C-V1-P040-1",
+  "checks": [
+    "fixed core blob matches",
+    "unique counts",
+    "case ordering and all exclusion flags unchanged",
+    "only 20 new coverage references changed; 186 prior references untouched",
+    "pending exact set difference in original order",
+    "all 20 frozen texts, source offsets, location, draft and clinical flags match",
+    "two isolated drafts retain needs_review and explicitly state absence of documented administration/outcome"
+  ],
+  "violations": [],
+  "limitations": [
+    "Model translation only; no independent expert review or scan verification.",
+    "Prior batch texts not re-reviewed; prior coverage rows unchanged.",
+    "Two newly translated isolated records remain excluded from default retrieval."
+  ]
+}
