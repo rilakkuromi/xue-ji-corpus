@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-15",
+  "institution": "Harvard-Yenching Library",
+  "shelf": "T7939/7905.2",
+  "drs": "8486918",
+  "iiif": "https://iiif.lib.harvard.edu/manifests/view/drs:8486918",
+  "edition": "明正德三年(1508)存德堂，陳文中撰、熊宗立類証、葉顯章校錄",
+  "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "scope": "Harvard digitization in both unchanged Commons PDF containers, both volumes present with damage; no claim later Xue text or exact print master",
+  "files": [
+    {
+      "part": "upper",
+      "bytes": 14793425,
+      "sha256": "b9162a988c0eb4d66c9af79fe74b036cd15785937010b97ab5d9717792e61f50",
+      "pages": 12,
+      "name": "HY8486918-upper.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Harvard_drs_8486918_%E9%A1%9E%E8%A8%BC%E9%99%B3%E6%B0%8F%E5%B0%8F%E5%85%92%E7%97%98%F0%A4%BA%8B%E6%96%B9%E8%AB%96_%E5%8D%B7%E4%B9%8B%E4%B8%8A.pdf",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:Harvard_drs_8486918_%E9%A1%9E%E8%A8%BC%E9%99%B3%E6%B0%8F%E5%B0%8F%E5%85%92%E7%97%98%F0%A4%BA%8B%E6%96%B9%E8%AB%96_%E5%8D%B7%E4%B9%8B%E4%B8%8A.pdf",
+      "asset_id": null
+    },
+    {
+      "part": "lower",
+      "bytes": 14995910,
+      "sha256": "56ee12c529796a363142c8a23f6f279b36953b341d9a46d88157804022cf10d9",
+      "pages": 12,
+      "name": "HY8486918-lower.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Harvard_drs_8486918_%E9%A1%9E%E8%A8%BC%E9%99%B3%E6%B0%8F%E5%B0%8F%E5%85%92%E7%97%98%F0%A4%BA%8B%E6%96%B9%E8%AB%96_%E5%8D%B7%E4%B9%8B%E4%B8%8B.pdf",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:Harvard_drs_8486918_%E9%A1%9E%E8%A8%BC%E9%99%B3%E6%B0%8F%E5%B0%8F%E5%85%92%E7%97%98%F0%A4%BA%8B%E6%96%B9%E8%AB%96_%E5%8D%B7%E4%B9%8B%E4%B8%8B.pdf",
+      "asset_id": null
+    }
+  ],
+  "remote_archive_commit": "c4bbb5e416e92856f288fa5f7ee27e5dceac6925",
+  "run_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49507953405",
+  "release_url": null,
+  "status": "local_verified_remote_verification_pending"
+}

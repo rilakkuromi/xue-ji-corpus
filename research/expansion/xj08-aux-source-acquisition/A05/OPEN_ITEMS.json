@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-15",
+  "known_states": {
+    "verified": "已取得并验收",
+    "local_unverified": "已取得但尚未验收",
+    "active_research": "可继续主动调查",
+    "blocked_until_condition": "暂时阻塞，等待特定条件",
+    "needs_user_assistance": "需要用户协助"
+  },
+  "verified_see": "EVIDENCE_MANIFEST.json（A05）及../A04/EVIDENCE_MANIFEST.json",
+  "local_unverified": [
+    {
+      "key": "hy1508-archive",
+      "known": "两份PDF本地实得与校验成功；续验检查GitHub Actions和私有Release",
+      "run_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49507953405"
+    }
+  ],
+  "outstanding": [
+    {
+      "key": "pox-1632-exact",
+      "priority": "P0",
+      "state": "needs_user_assistance",
+      "source": "https://tsg.cintcm.cn/",
+      "known": "十竹斋崇祯五年四卷原图、独立馆号尚缺。另有九种/十三种双书目题名路线；不能与保嬰撮要末四卷合并。",
+      "resume": "用户选择是否发馆藏查询；先查号与总目，再索四卷卷端末叶及刊记。"
+    },
+    {
+      "key": "pox-1667-waseda-kobe",
+      "priority": "P0",
+      "state": "blocked_until_condition",
+      "known": "E1445 早稻田复查安排12月17日；神户Sh-168/169为目录，无公开扫描；研医会4447–4450是1667胡订四卷候选，不是二卷替代。",
+      "resume": "12月17日早稻田公开影像可正常打开，或用户授权询神户/研医会。"
+    },
+    {
+      "key": "pox-toyo-wei-exact",
+      "priority": "P0",
+      "state": "needs_user_assistance",
+      "source": "https://kanseki.toyobunko-lab.jp/item/103001273",
+      "known": "NA06104万历魏校原图题署已核，电子章525段从卷端至卷末重题皆可在线读取；无完整原图/电子原档下载与再利用授权。NAJ 302-0001册0016子目0018对应待图核；东洋指定原件未取。",
+      "resume": "查许可并核内阁文库具体物理分目；用户决定是否向东洋文库询复制。"
+    },
+    {
+      "key": "poq-ying-last-four",
+      "priority": "comparison",
+      "state": "active_research",
+      "known": "作为独立比较底本；不因题名、有痘疹门或四卷就合并。",
+      "resume": "三种指定本取得原图后，比较卷端末叶、目录、同一段原文。"
+    },
+    {
+      "key": "seoul-full",
+      "priority": "P1",
+      "state": "needs_user_assistance",
+      "source": "https://kyudb.snu.ac.kr/book/view.do?book_cd=GA00143_00",
+      "known": "22卷8册，公开查看可读；已取得第一册4幅；并非全套。",
+      "resume": "官网帮助明确Excel是目录下载，影像仅页/册切换与打印，无公开整册原图入口。已有4图不重复。整套高清应问复制范围、费用与权限；未授权不申请。"
+    },
+    {
+      "key": "ncl-05933-exact",
+      "priority": "P1",
+      "state": "active_research",
+      "known": "LOC仅卷上；京都另有三卷和附录。龙谷明刻近缘本实见第70幅卷下卷端、第107幅附录起、第112幅针治条和第113幅卷下终，与京都/CText附录相应；缺的是书目中独立的《补录》一卷，不能推断其卷末完全没有附录层文字，也不能替代臺北05933原件。龙谷图像转载需按馆方规则申请。",
+      "resume": "以龙谷官网图对读已验收LOC卷上版式、文字及印记；查 NCL 原馆卷中、下与补录。"
+    },
+    {
+      "key": "toyo-other-exact",
+      "priority": "P1",
+      "state": "needs_user_assistance",
+      "known": "精要103001280、外科心法103001278、直诀103001272原图仍缺；不可把京都/北京本当同件。",
+      "resume": "优先与同馆魏校辨版同时询图像可得性。"
+    },
+    {
+      "key": "hch-extended",
+      "priority": "P0",
+      "state": "active_research",
+      "source": "https://www.digital.archives.go.jp/file/en/1084092",
+      "known": "302-0007 的在线目录在云浏览器正式返回403，不重刷。九州医图另元祿七年本248幅，已从16张可解码试件择四幅归档（馆签、跋、小引、卷上终），未确认其卷五及附方存在。东北大学狩9/22099/7与杏雨杏6119实体研究确认七卷附方二卷；东北正式书目无图。",
+      "resume": "优先找独立可用图源或有馆方合规下载的图像接口；同站恢复后仅定位卷五和附方，不重下载已归档四幅；若合适请用户选是否询东北或杏雨关键页报价。"
+    },
+    {
+      "key": "tokyo-V11-1090",
+      "priority": "expansion",
+      "state": "active_research",
+      "source": "https://doi.org/10.20730/100347081",
+      "known": "官方153幅清单能读；A04 p1 原JPEG完整可解码，此幅馆藏辨识图不另归档；p5曾获HTTP200，复取中途 timeout，末幅151–153 HTTP503。此前实见序、图和抄记。",
+      "resume": "视官方图站恢复用少量目标页逐步下载、核题署与落款，不重跑批量503或混为全本。"
+    },
+    {
+      "key": "wkxf-1528-rijin",
+      "priority": "expansion",
+      "state": "active_research",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf#page=77",
+      "known": "善本书目线索：中国中医科学院藏嘉靖七年（1528）日新书堂《新刊太医院外科心法》，两册存卷一、二、六、七；不是已归档1538蔡经五卷本。本轮未见原图。",
+      "resume": "查是否有该早刻残本数字影像和馆号，先对比卷一、二与1538版重合段，避免只因更早就做全量取件；馆内询档需用户决定。"
+    },
+    {
+      "key": "wkxf-electronic",
+      "priority": "P0",
+      "state": "active_research",
+      "known": "七卷笈成CC0原档已经验收；05232五卷识典八入口全可读，有 OCR 错字，原书附录与后跋另需图校；无平台全文归档授权。",
+      "resume": "主线以线上五卷定位、按A02 05232原图校，优先 p19–23 附录；AUX仅维护影文与版本，不做全量提案。"
+    },
+    {
+      "key": "ncl06167-original",
+      "priority": "P0",
+      "state": "active_research",
+      "known": "嘉靖1550吴郡薛氏刊一卷二册已确认馆藏；CC0两种电子呈现已验收，均由整理者标同一馆藏底本；原图未入库。",
+      "resume": "只找馆方公开影像及可用于受限归档许可；不使用 CAPTCHAs 或受限接口绕过访问，不当成万历魏校本。"
+    },
+    {
+      "key": "tohoku-1551-pox",
+      "priority": "P1",
+      "state": "active_research",
+      "source": "https://ci.nii.ac.jp/ncid/BD03652499",
+      "known": "东北大学本馆00237000529。1551只是手抄序日期，非确定刊年；与臺北06167行款不同，无已确认在线图。",
+      "resume": "查馆方可用独立影像或影印，不为已经验收的1550/1654件做重复取件。"
+    }
+  ]
+}
