@@ -1,0 +1,103 @@
+{
+  "schema": "xj08-b50-volume3-recurrence-screen-v1",
+  "source_ref": "cc126b9b771ac349d46a0eff528b48a88a8781a3",
+  "scope": 110,
+  "comparisons": 5995,
+  "method": "unique Han character bigram Dice, punctuation stripped; no glyph normalization; threshold 0.45; not identity adjudication",
+  "pairs": [
+    {
+      "a": "XJ08-WKXF-JC-L0282-1",
+      "b": "XJ08-WKXF-JC-L0317-1",
+      "score": 1
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0283-1",
+      "b": "XJ08-WKXF-JC-L0318-1",
+      "score": 1
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0281-1",
+      "b": "XJ08-WKXF-JC-L0316-1",
+      "score": 0.984496
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0278-6",
+      "b": "XJ08-WKXF-JC-L0313-1",
+      "score": 0.974359
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0286-1",
+      "b": "XJ08-WKXF-JC-L0321-1",
+      "score": 0.786611
+    }
+  ],
+  "manual_links": [
+    {
+      "a": "XJ08-WKXF-JC-L0286-1",
+      "b": "XJ08-WKXF-JC-L0321-1",
+      "note": "同名同齡同症，前段近同，L0286疑有脫誤",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0289-3",
+      "b": "XJ08-WKXF-JC-L0298-3",
+      "note": "張侍御背瘡、外敷涼藥、辛溫托裡；疑同案",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0295-1",
+      "b": "XJ08-WKXF-JC-L0330-1",
+      "note": "山西曹主簿夏患附骨癰秋口舌瘡，短長本",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0266-4",
+      "b": "XJ08-WKXF-JC-L0298-8",
+      "note": "王安人發背，處置及轉歸不同，待核",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0269-5",
+      "b": "XJ08-WKXF-JC-L0348-1",
+      "note": "丁蘭股臀瘡作痛，需比對病位差異",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0269-6",
+      "b": "XJ08-WKXF-JC-L0355-1",
+      "note": "劉貴腹癰，內疏黃連湯，短長記載",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0278-6",
+      "b": "XJ08-WKXF-JC-L0313-1",
+      "note": "張錦衣發背，近同",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0281-1",
+      "b": "XJ08-WKXF-JC-L0316-1",
+      "note": "匿名腹癰，近同",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0282-1",
+      "b": "XJ08-WKXF-JC-L0317-1",
+      "note": "張都憲夫人，近同",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0283-1",
+      "b": "XJ08-WKXF-JC-L0318-1",
+      "note": "趙宜人，近同",
+      "status": "candidate_link_not_merged"
+    }
+  ],
+  "cross_work_lead": [
+    {
+      "a": "XJ08-WKXF-JC-L0362-1",
+      "b": "XJ07-WKJY-074-019",
+      "note": "張承祖 vs 邊雲衢，腋下毒及嘔、攻補問答近同，姓名衝突需核實，非確認同患者"
+    }
+  ]
+}
