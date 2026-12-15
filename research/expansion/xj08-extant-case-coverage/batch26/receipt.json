@@ -1,0 +1,52 @@
+{
+  "strategy": "V2 extraction first",
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "c1177a2d3b11b8e4515f5257443f9c6a82192e89",
+  "lines_scanned": [
+    1,
+    757
+  ],
+  "leaf_range": [
+    "1a",
+    "42b"
+  ],
+  "work_volume_label_transcribed": "十五",
+  "work_volume_parallel_candidate": 17,
+  "sections": {
+    "痘疹受病之由": 0,
+    "痘疹正狀": 0,
+    "痘瘡輕重": 0,
+    "輕變重所犯者七": 0,
+    "重變輕所慎者五": 0,
+    "不治五症": 0,
+    "腹脹氣促根窠不赤之症": 7,
+    "發熱口渇煩躁不止之症": 7,
+    "痘瘡出遲屬各經所主": 4,
+    "泄瀉咬牙作渇之症": 6,
+    "痘瘡發熱屬隂屬陽之異": 4,
+    "痘瘡大便不通之症": 3,
+    "欲靨不靨欲落不落之症": 4,
+    "涕唾稠粘大便堅實之症": 6,
+    "頂陷灰白瀉渇之症": 8,
+    "寒戰咬牙飲水㵼渇之症": 10
+  },
+  "records": 59,
+  "new_records": 59,
+  "attribution": {
+    "context_candidate": 40,
+    "first_person_candidate": 6,
+    "other_practitioner_candidate": 13
+  },
+  "nonindividual_leads_not_counted": 2,
+  "verified_source_span_records": 59,
+  "verified_lead_spans": 2,
+  "whole_work_registered_candidates": 1267,
+  "cross_work_screen_status": "pending_phase_2",
+  "limitations": [
+    "四庫70原題十五，物理第十七冊；保留原題。",
+    "開頭六篇及圖示附近文字為通論，不計個案；圖示空白行須後續書影核實。",
+    "産婦、姙婦、孕婦、男子、婦人均保留原身份，不以兒科書名排除成人個案；先君標記保留待人物歸屬核定。",
+    "京師群體經驗及泛論不計；未新圖讀、未查重。"
+  ],
+  "next": "四庫71"
+}
