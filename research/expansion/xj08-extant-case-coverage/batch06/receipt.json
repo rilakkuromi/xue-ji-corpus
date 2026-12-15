@@ -1,0 +1,35 @@
+{
+  "source_commit": "fe9f6c191a0dd148b2ba13b28c5621d83df88154",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_path": "outputs/薛己核心医案_结构化样本.md",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "core_case_ids": 1532,
+  "core_counts": {
+    "NKZY": 216,
+    "NKCZ": 185,
+    "WKSY": 277,
+    "LZWKFH": 445,
+    "KCLY": 81,
+    "ZTLY": 84,
+    "LYJY": 125,
+    "BYCY": 119
+  },
+  "candidate_count": 48,
+  "pairs": 73536,
+  "bycy_pairs": 5712,
+  "threshold_hits": 29,
+  "hits_by_work": {
+    "NKZY": 0,
+    "NKCZ": 0,
+    "WKSY": 0,
+    "LZWKFH": 2,
+    "KCLY": 1,
+    "ZTLY": 0,
+    "LYJY": 0,
+    "BYCY": 26
+  },
+  "method": "Parse case headings + YAML + following actual prose until next heading; exactly 1532 legal IDs and counts. Unique Unicode character trigrams, limited variant mapping as B04-S1; containment and Jaccard, rounded threshold 0.30; retain overall and BYCY top3 plus all threshold hits.",
+  "limitations": [
+    "No automatic merge; normalization limited; formula/common phrases can dominate short entries; exact textual extraction does not certify source attribution."
+  ]
+}
