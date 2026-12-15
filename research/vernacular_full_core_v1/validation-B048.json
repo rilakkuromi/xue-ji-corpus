@@ -1,0 +1,132 @@
+{
+  "batch_id": "VFC-B048",
+  "as_of": "2026-12-15",
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "prior_checkpoint": "18cb64b1a7ecf114270786df8e36f2b799f6f30d",
+  "new_batch_commit": "5b02e7d98b8d0cfe2c9adb1c0c2101c9f45b138a",
+  "new_batch_blob": "3e5c7ea787389f6347341307b545553012dfe1dc",
+  "fixed_cases": 1532,
+  "legacy_records": 160,
+  "prior_new_records": 928,
+  "new_records": 20,
+  "cumulative_new_records": 948,
+  "total_translated": 1108,
+  "missing": 424,
+  "isolated_total": 7,
+  "isolated_missing": 0,
+  "counts": {
+    "NKZY": {
+      "total": 216,
+      "existing_aligned": 20,
+      "new_draft": 196,
+      "missing": 0,
+      "isolated": 7,
+      "isolated_missing": 0
+    },
+    "NKCZ": {
+      "total": 185,
+      "existing_aligned": 20,
+      "new_draft": 165,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "WKSY": {
+      "total": 277,
+      "existing_aligned": 20,
+      "new_draft": 257,
+      "missing": 0,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LZWKFH": {
+      "total": 445,
+      "existing_aligned": 20,
+      "new_draft": 322,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "KCLY": {
+      "total": 81,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 59,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "ZTLY": {
+      "total": 84,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 62,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "LYJY": {
+      "total": 125,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 103,
+      "isolated": 0,
+      "isolated_missing": 0
+    },
+    "BYCY": {
+      "total": 119,
+      "existing_aligned": 20,
+      "new_draft": 2,
+      "missing": 97,
+      "isolated": 0,
+      "isolated_missing": 0
+    }
+  },
+  "next_batch": "VFC-B049",
+  "next_pending_case_id": "XJ-LZWKFH-C-V6-P104-1",
+  "prior_ci": [
+    {
+      "batch": "B045",
+      "commit": "70bd26ddecf36526cfee0b36f28bc303f3e8f294",
+      "runs": [
+        {
+          "id": 49516119049,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B046",
+      "commit": "12c1366a5dbda2d984b7d842f96303fdfd977341",
+      "runs": [
+        {
+          "id": 49516598945,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "batch": "B047",
+      "commit": "18cb64b1a7ecf114270786df8e36f2b799f6f30d",
+      "runs": [
+        {
+          "id": 49517559417,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "20 frozen case texts, source refs and character spans matched fixed CORE on remote readback; YAML closing fence used to identify source text regardless of optional metadata fields; IDs matched first 20 pending IDs",
+    "1532 unique coverage IDs; 424 pending IDs exactly equal missing coverage IDs in order; 1512 other coverage lines unchanged, including 1088 previous translation references; 7 original exclusion flags retained; new clinical flags false",
+    "V6 P059-1 proposed purgation distinguished from actual treatment; P059-2 vomiting/diarrhea retained, historical interpretation and 七至 distinguished from modern assessment; P064 historical causal attribution qualified; P095 肝木弦數 and P101 皮塌 uncertain readings noted; P101 toxic historical treatment and adverse outcome retained; P102 disease chronology preserved; 1 suspected cross-book repetition retained independently; hazardous pediatric and historical interventions not expanded"
+  ],
+  "violations": [],
+  "limitations": [
+    "No new scan verification, independent expert review, or local full corpus validation.",
+    "High-risk historical procedures are described without operational details in translation; original text preserved.",
+    "Full CI separately pending."
+  ]
+}
