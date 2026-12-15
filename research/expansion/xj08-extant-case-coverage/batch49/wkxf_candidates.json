@@ -1,0 +1,927 @@
+{
+  "schema": "xj08-b49-wkxf-electronic-first-pass-v1",
+  "source": {
+    "repo": "rilakkuromi/xue-ji-corpus-assets",
+    "ref": "baa8df76c4626d864a72b176ba8f3b55c641ffa9",
+    "path": "XJ-08-AUX/A04/WKXF/jicheng-WKXF-seven-volumes.original.html",
+    "blob": "1dc16cffc2d12230f1047c27c77959af817572f6",
+    "upstream": "https://gitlab.com/jicheng/jc.data/-/blob/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/外科心法/index.html",
+    "license": "CC0 per A04 source terms",
+    "physical_lines": 1011,
+    "offset_convention": "0-based Unicode codepoints in raw HTML physical line; half-open; tags excluded from clinical spans"
+  },
+  "coverage": {
+    "volume1": [
+      11,
+      156
+    ],
+    "volume2": [
+      157,
+      259
+    ],
+    "volume3_partial": [
+      260,
+      283
+    ],
+    "next_line": 284,
+    "scope": "full sequential reading vols 1–2 and first six clinical sections vol3; no independent scan reading; remaining vol3+ not screened"
+  },
+  "counts": {
+    "prior_individual_or_ambiguous_occurrences": 19,
+    "related_new": 26,
+    "first_person": 10,
+    "contextual": 16,
+    "groups_or_shared": 4,
+    "codepoints": 4699
+  },
+  "records": [
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0121-1",
+      "volume": 1,
+      "section": "汗之則瘡已",
+      "role": "prior_named_case",
+      "included_in_mainline_count": false,
+      "note": "《衛生寶鑑》牛經歷；第一人稱非薛己",
+      "evidence_span": {
+        "line": 121,
+        "start_char": 3,
+        "end_char_exclusive": 525
+      },
+      "working_text": "丁巳，委予從軍，回住冬於曹州界。以事至州，有趙同知謂予曰：家舅牛經歷病，頭目赤腫，耳前後尤甚，疼痛不可忍，發熱惡寒，牙關緊急，涕唾稠黏，飲食難下，不得安臥。一瘍醫於腫上砭刺四五百餘針，腫赤不減，其痛益甚，不知所由。願請君一見。予遂往診視，其脈浮緊，按之洪緩。此證乃寒覆皮毛，郁遏經絡，熱不得升，聚而益腫。經云：天寒則地凍水冰，人氣在身中，皮膚緻密，腠理閉，汗不出，血氣強，肉堅澀。當是之時，善行水者，不能往冰；善穿地者，不能鑿凍；善用鐵者，亦不得取四厥。必待天溫，冰釋凍解，而後水可行，地可穿。人脈亦猶是也。又云：冬月閉藏，用藥多而少針石也。宜以苦溫之劑，溫經散寒則已。所謂寒致腠理，以苦發之，以辛散之。宜以托裡溫經湯。麻黃苦溫，發之者也，故以為君。防風辛溫，散之者也；升麻苦辛，葛根甘平，解肌出汗，專治陽明經中之邪，故以為臣。血流而不行者則痛，以香白芷辛溫，當歸身辛溫，以和血散滯；濕熱則腫，蒼朮辛甘溫，體浮力雄壯，能泄膚腠間濕熱，人參、甘草甘溫，白芍藥酸微寒，調中益氣，使托其里，故以為佐。依方餌之，以薄衣覆其首，以厚被覆其身，臥於暖處，使經血溫，腠理開，寒乃散，陽氣升，大汗出，後腫減八九分。再服，去麻黃、防風，加連翹、鼠黏子，腫痛悉去。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0127-1",
+      "volume": 1,
+      "section": "凡治病必察其下",
+      "role": "prior_named_case",
+      "included_in_mainline_count": false,
+      "note": "賈倉使父；《衛生寶鑑》",
+      "evidence_span": {
+        "line": 127,
+        "start_char": 3,
+        "end_char_exclusive": 230
+      },
+      "working_text": "戊午冬，予從軍，住冬於成武縣。有賈倉使父，年逾六旬，冬至後數日，疽發於背，五七日，腫勢約七寸許，不任其痛。瘍醫曰：視之膿已成，可開發矣。彼懼不從。越三日，醫曰：不開恐變證生矣。遂以燔針開之，膿泄痛減。以開遲之故，迨二日變症果生，覺重如負石，熱如焫火，痛楚倍常，六脈沉數，按之有力。此膏粱積熱之變也，邪氣酷熱，固宜以寒藥治之。時月嚴凝，復有用寒遠寒之議。急作清涼飲子加黃連，秤一兩五錢，作一服。服之利下，兩行痛減七分。翌日，復進前藥，其證悉除。後月餘平復。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0127-2",
+      "volume": 1,
+      "section": "凡治病必察其下",
+      "role": "prior_named_case",
+      "included_in_mainline_count": false,
+      "note": "陳錄判母；《衛生寶鑑》",
+      "evidence_span": {
+        "line": 127,
+        "start_char": 230,
+        "end_char_exclusive": 411
+      },
+      "working_text": "又陳錄判母，年七十有餘。亦冬至後腦出疽形，可甌面大。命瘍醫診視，俟瘡熟，以針出膿。因怒笞侍女，瘡輒內陷凹，一韭菜許，面色青黃不澤，四肢逆冷，汗出身清，時復嘔吐，脈極沉細而遲。蓋緣衰老之年，嚴寒之時，病中苦楚，飲食淡薄，已滌肥膿之氣，獨存瘦瘁之形，加之暴怒，精神愈損，故有此寒變也，病與時同，與瘍醫議制五香湯一劑，加丁香、附子各五錢。劑盡，瘍復大發，隨證調治而愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0130-1",
+      "volume": 1,
+      "section": "舍時從證",
+      "role": "prior_named_case",
+      "included_in_mainline_count": false,
+      "note": "王伯祿；《衛生寶鑑》",
+      "evidence_span": {
+        "line": 130,
+        "start_char": 3,
+        "end_char_exclusive": 361
+      },
+      "working_text": "至元壬午，五月二十八日，王伯祿年逾五旬有七，右臂膊腫盛，上至肩，下至手，指色變，皮膚涼，六脈沉細而微。此乃脈證俱寒。予舉瘍醫孫彥和視之。曰：此乃附骨癰，開發已遲。以燔針啟之，膿清稀解。次日，肘下再開之，加吃逆不絕。彥和與丁香柿蒂散，兩腿稍緩。次日，吃逆尤甚，自利，臍腹冷痛，腹滿，飲食減少，時發昏憒。於左乳下黑盡處，灸二七壯。又處托裡溫中湯，用乾薑、附子、木香、沉香、茴香、羌活等藥，㕮咀，一兩半，欲與服。或者曰：諸痛癢瘡瘍，皆屬心火，又當暑之盛時，用乾薑附子可乎？予應之曰：理所當然，不得不然。《內經》曰：脈細皮寒，瀉利前後，飲食不入，此謂五虛。況吃逆者，胃中虛寒故也。諸痛癢瘡瘍，皆屬心火，是言其定理也。此證內外相反，須當舍時從證也。非大方辛熱之劑急治之，則不能愈也。遂投之，諸證悉去，飲食倍進，瘡勢溫，膿色變。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0175-1",
+      "volume": 2,
+      "section": "時毒治驗",
+      "role": "prior_named_case",
+      "included_in_mainline_count": false,
+      "note": "羅謙甫記東垣診張縣令侄；非薛親診",
+      "evidence_span": {
+        "line": 175,
+        "start_char": 80,
+        "end_char_exclusive": 365
+      },
+      "working_text": "張縣令侄亦得此病，至五六日，醫以承氣加藍根下之，稍緩。翌日其病如故。下之又緩，終莫能愈，漸至危篤。或曰：李明之存心於醫，可請治之。遂請診視，具說其由。先師曰：夫身半以上，天之氣也。身半以下，地之氣也。此邪熱客於心肺之間，上攻頭目，而為腫盛。以承氣下之，瀉胃中之實熱，是誅罰無過，殊不知適其所至為故。遂處方，用黃芩、黃連，味苦寒，瀉心肺間熱以為君；橘紅苦平，玄參苦寒，生甘草甘寒，瀉火補氣以為臣；連翹、鼠黏子、薄荷葉苦辛平，板藍根味苦寒，馬勃、白殭蠶味苦平，行少陽、陽明二經氣不得伸；桔梗味辛溫，為舟楫，不令下行。共為細末。半用湯調，時時服之。半蜜為丸，噙化之。服盡良愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0206-1",
+      "volume": 2,
+      "section": "論腸癰",
+      "role": "prior_cited_case",
+      "included_in_mainline_count": false,
+      "note": "脈經引案，與L0231重出線索",
+      "evidence_span": {
+        "line": 206,
+        "start_char": 287,
+        "end_char_exclusive": 387
+      },
+      "working_text": "《脈經》引官羽林婦病，醫診之其脈滑而數，滑則為實，數則為熱，滑則為榮，數則為衛，衛數下降，榮滑上升，榮衛相干，血為濁敗，少腹痞堅，小便或澀，或時汗出，或復惡寒，膿為已成。設脈遲緊，即為瘀血，血下即愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0206-2",
+      "volume": 2,
+      "section": "論腸癰",
+      "role": "ambiguous_prior_experience",
+      "included_in_mainline_count": false,
+      "note": "息積二三年後出膿，個體性不確定",
+      "evidence_span": {
+        "line": 206,
+        "start_char": 387,
+        "end_char_exclusive": 430
+      },
+      "working_text": "更《內經》所載，有息積病，此見有得之二三年，遍身微腫，續乃大腸與臍連日出膿，遂致不救。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0211-1",
+      "volume": 2,
+      "section": "論腸癰",
+      "role": "prior_self_account",
+      "included_in_mainline_count": false,
+      "note": "好問記自述，李明之治",
+      "evidence_span": {
+        "line": 211,
+        "start_char": 3,
+        "end_char_exclusive": 611
+      },
+      "working_text": "按：好問記云：素飲酒，於九月中，患腦之下、項之上出小瘡。後數日，腦項麻木，腫勢外焮，瘍醫遂處五香連翹。至八日不下，而云不可速療，十八日得膿，俟膿出用藥；或砭刺，三月乃可平，四月如故。予記《醫經》凡瘡見膿，九死一生。果如醫言，則當有束手待斃之悔矣。乃請明之診視，且謂膏粱之變，不當投五香。五香已無及，當先用火攻之策，然後用藥。以大艾炷，如兩核許者，攻之至百壯，乃痛覺。次為處方，云是足太陽膀胱之經，其脈逆，當反治。脈中得弦緊，按之洪大而數，又且有力，必當仗其所主，而先其所因。其始則同，其終則異。可使破積，可使潰堅，可使氣和，可使必已。必先歲氣，無伐天和。以時言之，可收不可汗，經與病禁下法，當結者散之，咸以軟之，然寒受邪而禁咸。諸苦寒為君為用，甘寒為佐，酒熱為因，用為使。以辛溫和血，大辛以解結為臣。三辛三甘，益元氣而和血脈。淡滲以導酒濕，扶持秋令，以益氣瀉火。以入本經之藥和血，且為引用。既以通經為主用，君以黃芩、連、柏、生地黃、知母，酒製之；本經羌活、獨活、防風、藁木、防己、當歸、連翹以解結；黃耆、人參、甘草，配諸苦寒者三之一多，則滋營氣補土也。生甘草瀉腎之火，補下焦元氣；人參、橘皮以補胃，蘇木、當歸尾去惡血；生地黃補血。酒製防己除膀胱留熱；澤瀉助秋，去酒之濕熱。凡此諸藥，必得桔梗為舟揖，乃不下沉。投劑之後，疽當不痛不折，食進體健。如言服之，投床大鼾，日出乃寤。以手捫瘡腫，減七八。至瘡痂斂，都十四日而已。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0215-1",
+      "volume": 2,
+      "section": "馬益卿先生癰疽論",
+      "role": "prior_case",
+      "included_in_mainline_count": false,
+      "note": "引錄段，具體責任待溯源",
+      "evidence_span": {
+        "line": 215,
+        "start_char": 3,
+        "end_char_exclusive": 45
+      },
+      "working_text": "一人面白神勞，脅下生一紅腫如桃，或教用補劑。不信，乃用流氣飲、十宣散，血氣俱憊而死。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0216-1",
+      "volume": 2,
+      "section": "馬益卿先生癰疽論",
+      "role": "prior_case",
+      "included_in_mainline_count": false,
+      "note": "引錄段",
+      "evidence_span": {
+        "line": 216,
+        "start_char": 3,
+        "end_char_exclusive": 71
+      },
+      "working_text": "一人形瘦膚厚，憂患作勞如色。左腿外側廉上生一紅腫，大如慄。醫以大府實，用承氣湯二貼下之。又一醫與大黃、硃砂、甘草、麒麟竭二貼，大事去矣。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0217-1",
+      "volume": 2,
+      "section": "馬益卿先生癰疽論",
+      "role": "prior_case",
+      "included_in_mainline_count": false,
+      "note": "引錄段，余/予不能默認薛己",
+      "evidence_span": {
+        "line": 217,
+        "start_char": 3,
+        "end_char_exclusive": 99
+      },
+      "working_text": "一士人，於背臀腿，節次生疽，用五香連翹湯、十宣散而愈。後腳弱懶語，肌起白屑，脈洪浮稍鼓。予以極虛處治，作參耆歸術膏，以二陳湯化下。盡藥一斤半，白屑沒大半，呼吸有力。其家嫌緩，自作風病治之而死。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0218-1",
+      "volume": 2,
+      "section": "馬益卿先生癰疽論",
+      "role": "prior_case",
+      "included_in_mainline_count": false,
+      "note": "引錄段",
+      "evidence_span": {
+        "line": 218,
+        "start_char": 3,
+        "end_char_exclusive": 69
+      },
+      "working_text": "一老人，背發疽徑尺，已與五香十宣散數十貼，嘔逆不睡。素有淋病。急以參耆歸術膏，以牛膝湯入竹瀝飲之，止淋思食。盡藥四斤，膿自湧出而愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0219-1",
+      "volume": 2,
+      "section": "馬益卿先生癰疽論",
+      "role": "prior_case",
+      "included_in_mainline_count": false,
+      "note": "同一人復發保留",
+      "evidence_span": {
+        "line": 219,
+        "start_char": 3,
+        "end_char_exclusive": 129
+      },
+      "working_text": "一人發背疽，得內托十宣多矣。見膿，嘔逆發熱，又用嘉禾散加丁香。時天熱，脈洪數有力，此潰瘍尤所忌。然形氣實，只與參膏、竹瀝飲之。盡藥十五六斤，竹百餘竿而安。後不戒口味，夏月醉坐水池中，經年餘，左脅旁生軟塊，二年後成疽。自見脈證，嘔逆如前，仍服參膏等而安。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0224-1",
+      "volume": 2,
+      "section": "馬益卿先生癰疽論",
+      "role": "prior_case",
+      "included_in_mainline_count": false,
+      "note": "引錄段",
+      "evidence_span": {
+        "line": 224,
+        "start_char": 3,
+        "end_char_exclusive": 57
+      },
+      "working_text": "一女，髀樞穴生附骨疽，在外側廉少陽經之分，始未悉用五香湯、十宣散。一日惡寒發熱膈滿，猶大服五香湯，一夕喘死。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0229-1",
+      "volume": 2,
+      "section": "馬益卿先生癰疽論",
+      "role": "prior_case",
+      "included_in_mainline_count": false,
+      "note": "前人個案加編校按語",
+      "evidence_span": {
+        "line": 229,
+        "start_char": 3,
+        "end_char_exclusive": 44
+      },
+      "working_text": "一少婦，胸膺間潰一竅，膿血與口中所咳相應而出。以參、耆、當歸，加退熱排膿等藥而愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0231-1",
+      "volume": 2,
+      "section": "馬益卿先生癰疽論",
+      "role": "prior_cited_case",
+      "included_in_mainline_count": false,
+      "note": "與206羽林婦引案重出線索",
+      "evidence_span": {
+        "line": 231,
+        "start_char": 110,
+        "end_char_exclusive": 208
+      },
+      "working_text": "問曰：羽林婦何以知腸有膿？師曰：脈滑而數，滑則為實，數則為熱；滑則為榮，數則為衛。衛數下降，榮滑上升，榮衛相干，血為敗濁，小腹堅滿，小便或澀，自汗，或惡寒，膿為已成。設脈遲緊，則為瘀血，血下則安。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0233-1",
+      "volume": 2,
+      "section": "馬益卿先生癰疽論",
+      "role": "prior_case",
+      "included_in_mainline_count": false,
+      "note": "丹溪引王氏余話",
+      "evidence_span": {
+        "line": 233,
+        "start_char": 3,
+        "end_char_exclusive": 75
+      },
+      "working_text": "一婦腸中痛甚，大便自小便出。李生診之曰：芤脈見於陽部，此腸癰也。以雲母膏作百十圓，煎黃耆湯吞之，利膿數升而安。李生曰：寸芤積血在胸，關芤為腸癰。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0234-1",
+      "volume": 2,
+      "section": "馬益卿先生癰疽論",
+      "role": "prior_case",
+      "included_in_mainline_count": false,
+      "note": "孫氏診治",
+      "evidence_span": {
+        "line": 234,
+        "start_char": 3,
+        "end_char_exclusive": 84
+      },
+      "working_text": "一女子腹痛，百方不治，脈滑數，時作熱，腹微急。孫曰：痛病脈當沉細，今滑數。此腸癰也。以雲母膏一兩為丸，如梧桐子大，以牛皮膠溶入酒中，並水吞之。餉時服盡，下膿血愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0238-1",
+      "volume": 2,
+      "section": "馬益卿先生癰疽論",
+      "role": "prior_case",
+      "included_in_mainline_count": false,
+      "note": "後有以上見丹溪纂要，歸屬待細核",
+      "evidence_span": {
+        "line": 238,
+        "start_char": 3,
+        "end_char_exclusive": 107
+      },
+      "working_text": "一少年，玉莖挺長，腫而痿，皮塌常潤，磨股難行，兩脅氣衝上，手足倦弱。先以小柴胡加黃連大劑，行其濕熱，少加黃檗，降其逆上之氣，腫漸收，莖中有堅塊未消。以青皮為君，少佐以散風之藥末服之，以絲瓜子汁調五棓子末傅愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0266-1",
+      "volume": 3,
+      "section": "膿潰論",
+      "role": "first_person",
+      "included_in_mainline_count": true,
+      "note": "具名短案",
+      "evidence_span": {
+        "line": 266,
+        "start_char": 356,
+        "end_char_exclusive": 377
+      },
+      "working_text": "如沈氏室乳癰膿成，予為針刺及時，不月而愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0266-2",
+      "volume": 3,
+      "section": "膿潰論",
+      "role": "first_person",
+      "included_in_mainline_count": true,
+      "note": "具名短案",
+      "evidence_span": {
+        "line": 266,
+        "start_char": 377,
+        "end_char_exclusive": 405
+      },
+      "working_text": "黃上舍腿癰膿熟，惡針，幾至危殆，予為刺之，大補三月而愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0266-3",
+      "volume": 3,
+      "section": "膿潰論",
+      "role": "first_person",
+      "included_in_mainline_count": true,
+      "note": "拒針後長期不斂",
+      "evidence_span": {
+        "line": 266,
+        "start_char": 405,
+        "end_char_exclusive": 454
+      },
+      "working_text": "練千兵腿癰，脈證俱弱，亦危甚矣。予治以托裡得膿，急使針刺。彼固不從，致膿水開泄淋漓，不能收斂而久。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0266-4",
+      "volume": 3,
+      "section": "膿潰論",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "後文L0298另記，待重出核對；末句轉歸所指未定",
+      "evidence_span": {
+        "line": 266,
+        "start_char": 454,
+        "end_char_exclusive": 470
+      },
+      "working_text": "王安人發背，待其自破，毒氣內攻。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0266-5",
+      "volume": 3,
+      "section": "膿潰論",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "末句轉歸與前王安人關係待核",
+      "evidence_span": {
+        "line": 266,
+        "start_char": 470,
+        "end_char_exclusive": 497
+      },
+      "working_text": "王貴腹癰，潰透腹脅，穢從瘡口而出。予謂其決不起，果然。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0269-1",
+      "volume": 3,
+      "section": "生肌止痛",
+      "role": "first_person",
+      "included_in_mainline_count": true,
+      "note": "具名短案",
+      "evidence_span": {
+        "line": 269,
+        "start_char": 199,
+        "end_char_exclusive": 231
+      },
+      "working_text": "如黃汝耘背發，毒氣未盡，早用生肌，竟致潰爛，予以解毒藥治之得愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0269-2",
+      "volume": 3,
+      "section": "生肌止痛",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "具名短案",
+      "evidence_span": {
+        "line": 269,
+        "start_char": 231,
+        "end_char_exclusive": 254
+      },
+      "working_text": "許序班患此，毒氣始發，驟用生肌，其毒內攻而死。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0269-3",
+      "volume": 3,
+      "section": "生肌止痛",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "共享結局見本段末",
+      "evidence_span": {
+        "line": 269,
+        "start_char": 254,
+        "end_char_exclusive": 273
+      },
+      "working_text": "王汝道患腿癰，因寒作痛，與乳香定痛丸。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0269-4",
+      "volume": 3,
+      "section": "生肌止痛",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "共享結局見本段末",
+      "evidence_span": {
+        "line": 269,
+        "start_char": 273,
+        "end_char_exclusive": 293
+      },
+      "working_text": "周朝儀母患時毒，因熱作痛，與防風通聖散。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0269-5",
+      "volume": 3,
+      "section": "生肌止痛",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "共享結局見本段末",
+      "evidence_span": {
+        "line": 269,
+        "start_char": 293,
+        "end_char_exclusive": 313
+      },
+      "working_text": "丁蘭患臀癰膿潰，因虛作痛，與益氣養榮湯。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0269-6",
+      "volume": 3,
+      "section": "生肌止痛",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "共享結局見本段末",
+      "evidence_span": {
+        "line": 269,
+        "start_char": 313,
+        "end_char_exclusive": 331
+      },
+      "working_text": "劉貴患腹癰，因實作痛，與黃連內疏湯。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0269-7",
+      "volume": 3,
+      "section": "生肌止痛",
+      "role": "first_person",
+      "included_in_mainline_count": true,
+      "note": "共享結局見本段末",
+      "evidence_span": {
+        "line": 269,
+        "start_char": 331,
+        "end_char_exclusive": 348
+      },
+      "working_text": "王州守患腿癰，膿成作痛，予為刺之。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0269-8",
+      "volume": 3,
+      "section": "生肌止痛",
+      "role": "first_person",
+      "included_in_mainline_count": true,
+      "note": "共享結局見本段末",
+      "evidence_span": {
+        "line": 269,
+        "start_char": 348,
+        "end_char_exclusive": 367
+      },
+      "working_text": "楊千兵母發背，腐肉侵蝕作痛，予為取之，",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0275-1",
+      "volume": 3,
+      "section": "瘡瘍舍時從證",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "稱張通北友人，待核姓名",
+      "evidence_span": {
+        "line": 275,
+        "start_char": 3,
+        "end_char_exclusive": 111
+      },
+      "working_text": "張通北友人，年逾四十，夏月腋下患毒，潰後不斂，膿出清稀，皮寒脈弱，腸鳴切痛，大便溏泄，食下則嘔。此寒變而內陷也，治法宜以大辛溫之劑。遂投以托裡溫中湯二貼，諸證悉退。更以六君子湯加炮乾薑、肉桂數劑，再以十全大補湯而愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0275-2",
+      "volume": 3,
+      "section": "瘡瘍舍時從證",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "具名職銜",
+      "evidence_span": {
+        "line": 275,
+        "start_char": 111,
+        "end_char_exclusive": 183
+      },
+      "working_text": "陳揮使年逾五十，冬月腿患癰，脈數煩躁，引冷便秘，腫痛焮甚。此熱淫於內也，法當以苦寒之藥。投以清涼飲倍加黃芩治之，其勢頓退，更以四物湯加黃芩而痊。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0275-3",
+      "volume": 3,
+      "section": "瘡瘍舍時從證",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "拒服後不起",
+      "evidence_span": {
+        "line": 275,
+        "start_char": 183,
+        "end_char_exclusive": 220
+      },
+      "working_text": "又胡生耳後患毒，脈證俱實，以內疏黃連湯治之。彼以嚴冬，不服寒劑，竟至不起。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0278-1",
+      "volume": 3,
+      "section": "用十宣敗毒流氣宣泄藥",
+      "role": "first_person",
+      "included_in_mainline_count": true,
+      "note": "無明確末次轉歸",
+      "evidence_span": {
+        "line": 278,
+        "start_char": 3,
+        "end_char_exclusive": 227
+      },
+      "working_text": "鄭大理伯興髀骨患疽，背左右各一，竟背重如負石，兩臂如墜，瘡頭皆如大豆許。其隱於皮膚如粟者，不計其數。瘡色黯而不起。已七日，口乾作渴。予診之，脾胃脈甚處。彼云昨日所進粥食，今尚不消作酸。予意此難治之證。因與素善者，籌其治法。以隔蒜灸二十餘壯，其背與臂動覺少便。隨用六君子湯，加薑汁、炒山梔及吳茱萸，連服數劑，吞酸遂止，飲食多進。但口乾，瘡仍不起，色亦不赤，亦無膿。復如前法，灸二十餘壯，背臂頓便，瘡遂發。其時適秋，又投以大補之劑，及生脈散，以代茶飲。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0278-2",
+      "volume": 3,
+      "section": "用十宣敗毒流氣宣泄藥",
+      "role": "first_person",
+      "included_in_mainline_count": true,
+      "note": "僅診察及建議",
+      "evidence_span": {
+        "line": 278,
+        "start_char": 227,
+        "end_char_exclusive": 264
+      },
+      "working_text": "○少宗伯顧東江，腳患疽，色黯，口乾作渴。予曰：此精氣虛，宜預補，以顧收斂。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0278-3",
+      "volume": 3,
+      "section": "用十宣敗毒流氣宣泄藥",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "僅診察及建議",
+      "evidence_span": {
+        "line": 278,
+        "start_char": 264,
+        "end_char_exclusive": 300
+      },
+      "working_text": "○一男子，背疽不起發，脈浮，按之則澀。此血氣俱虛，故不能發，非補劑不愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0278-4",
+      "volume": 3,
+      "section": "用十宣敗毒流氣宣泄藥",
+      "role": "first_person",
+      "included_in_mainline_count": true,
+      "note": "僅診察及建議",
+      "evidence_span": {
+        "line": 278,
+        "start_char": 300,
+        "end_char_exclusive": 336
+      },
+      "working_text": "○一男子，腦疽發而不腐。余曰：此人血氣，止能發出，不能腐潰，須大補乃可。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0278-5",
+      "volume": 3,
+      "section": "用十宣敗毒流氣宣泄藥",
+      "role": "first_person",
+      "included_in_mainline_count": true,
+      "note": "完整敘事",
+      "evidence_span": {
+        "line": 278,
+        "start_char": 336,
+        "end_char_exclusive": 441
+      },
+      "working_text": "○一男子，素嗜欲，且勞神，惡熱喜冷，仲冬始衣綿，乃患瘰癧，脈洪大無力。余曰：此陰氣耗散，陽無所附，陽氣浮散於外，而惡熱也。敗毒散加芩、連、山梔，四劑少愈。再以四物湯加芩、連、白芷、桔梗、甘草、金銀花，數劑而消。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0278-6",
+      "volume": 3,
+      "section": "用十宣敗毒流氣宣泄藥",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "完整敘事",
+      "evidence_span": {
+        "line": 278,
+        "start_char": 441,
+        "end_char_exclusive": 546
+      },
+      "working_text": "○張錦衣，年逾四十，患發背，心脈洪數，勢危劇。經云：心脈洪數，乃心火熾甚。諸痛癢瘡瘍，皆屬心火。心主血，心氣滯則血不行，故生癰也。騎竹馬灸穴，是心脈所由之地，急灸之以瀉心火，隔蒜灸以拔其毒，再以托裡消毒，果愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0272-3",
+      "volume": 3,
+      "section": "惡肉論",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "具名簡短死亡記錄",
+      "evidence_span": {
+        "line": 272,
+        "start_char": 163,
+        "end_char_exclusive": 176
+      },
+      "working_text": "鄭揮使取之失期，大潰而斃。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0281-1",
+      "volume": 3,
+      "section": "潰瘍有餘",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "案後前人通論不納入",
+      "evidence_span": {
+        "line": 281,
+        "start_char": 3,
+        "end_char_exclusive": 168
+      },
+      "working_text": "一男子，年逾三十，腹患癰腫，脈數喜冷。齊氏云：瘡瘍腫起堅硬，瘡疽之實也。河間云：腫硬木悶，煩躁飲冷，邪氣在內也。遂用清涼飲，倍用大黃，三劑稍緩；次以四物湯加芩、連、山梔、木通，四劑而遂潰；更以十宣散去參、耆、肉桂，加金銀花、天花粉，漸愈。彼欲速效，自服溫補藥，遂致肚腹俱腫，小便不利。仍以清涼飲治之，膿潰數碗，再以托裡藥治之而愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0282-1",
+      "volume": 3,
+      "section": "潰瘍有餘",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "案後通論分開",
+      "evidence_span": {
+        "line": 282,
+        "start_char": 3,
+        "end_char_exclusive": 106
+      },
+      "working_text": "張都憲夫人，性剛多怒，胸前作痛，肉色不變，脈數惡寒。經云：洪數之脈，應發熱而反惡寒，瘡疽之謂也。今脈洪數，則膿已成。但體豐厚，故色不變，似乎無膿。以痛極，始肯用針入數寸，膿出數碗。遂以清肝消毒藥，治之而愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0283-1",
+      "volume": 3,
+      "section": "潰瘍有餘",
+      "role": "contextual",
+      "included_in_mainline_count": true,
+      "note": "案後通論分開",
+      "evidence_span": {
+        "line": 283,
+        "start_char": 3,
+        "end_char_exclusive": 89
+      },
+      "working_text": "趙宜人，年逾七十，患鬢疽已潰，焮腫痛甚，喜冷，脈實，大便秘澀。東垣云：煩躁飲冷，身熱脈大，精神昏悶者，皆臟腑之實也。遂以清涼飲，一劑腫痛悉退；更以托裡消毒藥，三十餘劑而平。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0272-1",
+      "volume": 3,
+      "section": "惡肉論",
+      "role": "group_experience",
+      "included_in_mainline_count": false,
+      "note": "兩位具名患者共享簡略過程及全愈結果，不拆計",
+      "evidence_span": {
+        "line": 272,
+        "start_char": 121,
+        "end_char_exclusive": 146
+      },
+      "working_text": "如劉大尹、汪太夫人取之及時，而新肉即生，得以全愈。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0272-2",
+      "volume": 3,
+      "section": "惡肉論",
+      "role": "group_experience",
+      "included_in_mainline_count": false,
+      "note": "兩位具名患者共享簡略過程，未個別交代結局",
+      "evidence_span": {
+        "line": 272,
+        "start_char": 146,
+        "end_char_exclusive": 163
+      },
+      "working_text": "金工部、陸舍人取之稍遲，幾至不救。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0269-9",
+      "volume": 3,
+      "section": "生肌止痛",
+      "role": "shared_outcome",
+      "included_in_mainline_count": false,
+      "note": "連回王汝道至楊千兵母六條；不另計",
+      "evidence_span": {
+        "line": 269,
+        "start_char": 367,
+        "end_char_exclusive": 372
+      },
+      "working_text": "痛各自止。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WKXF-JC-L0237-1",
+      "volume": 2,
+      "section": "馬益卿先生癰疽論",
+      "role": "prior_group_experience",
+      "included_in_mainline_count": false,
+      "note": "數人概括治驗，非獨立病例",
+      "evidence_span": {
+        "line": 237,
+        "start_char": 3,
+        "end_char_exclusive": 47
+      },
+      "working_text": "癰疽入囊者，予嘗治數人，悉以濕熱入肝經施治，而用補陰佐之。雖膿潰皮脫，睪丸懸掛，皆不死。",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    }
+  ],
+  "notes": [
+    "Vols 1–2 explicitly cite prior books; apparent first person is not presumed Xue Ji. Prior individual occurrences quarantined, including uncertain 206b and 231 duplicate quotation.",
+    "Separate named patients in grouped minimal reports are preserved as groups rather than invented full individual records.",
+    "New means first entry into this mainline, not proven unique patients. Cross-work and within-work duplicates remain possible.",
+    "A04 five-volume 05232 corresponds at sampled opening to seven-volume v3–7; don't treat as exact mapping."
+  ]
+}
