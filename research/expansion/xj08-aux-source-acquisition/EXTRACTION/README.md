@@ -6,3 +6,4 @@
 - P1 [《附論嶺南諸病》首录与归属](HCH_LINGNAN.md) · [逐半叶 JSONL](HCH_LINGNAN_VISUAL.jsonl) · [视觉候选 JSONL](HCH_CASES_VISUAL.jsonl)。全书 300 PDF 页第一遍分批 OCR 与人工首筛结果见 [进度及接续](PROGRESS.md)。
 
 - [分批正文机器稿与逐页映射](hch-ocr/HCH_PAGE_MAP.jsonl)。每批25个 PDF 页；正文候选和发声线索必须回图，机器稿不宜进入专家对照或正式语料。
+- [正文逐图首录 B01](HCH_VISUAL_B01.md)：16 个半叶主要栏文与分层候选，和全书机器稿独立保存。
