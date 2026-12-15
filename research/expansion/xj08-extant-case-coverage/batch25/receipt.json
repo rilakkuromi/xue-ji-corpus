@@ -1,0 +1,49 @@
+{
+  "strategy": "V2 extraction first",
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "2516031de3f8abe69873003508de680273a543dc",
+  "lines_scanned": [
+    1,
+    888
+  ],
+  "leaf_range": [
+    "1a",
+    "49b"
+  ],
+  "work_volume_label_transcribed": "十四",
+  "work_volume_parallel_candidate": 16,
+  "sections": {
+    "漆瘡": 0,
+    "跌仆外傷": 19,
+    "跌仆内傷": 8,
+    "舌斷唇傷": 7,
+    "腦骨傷損": 6,
+    "腹破腸出": 5,
+    "隂囊被傷": 6,
+    "金木所傷": 7,
+    "風犬傷": 4,
+    "瘡痬發痙": 6,
+    "破傷風": 7,
+    "瘈瘲": 4,
+    "顫振": 8
+  },
+  "records": 87,
+  "new_records": 87,
+  "attribution": {
+    "context_candidate": 49,
+    "first_person_candidate": 37,
+    "other_practitioner_candidate": 1
+  },
+  "nonindividual_leads_not_counted": 6,
+  "verified_source_span_records": 87,
+  "verified_lead_spans": 6,
+  "whole_work_registered_candidates": 1208,
+  "cross_work_screen_status": "pending_phase_2",
+  "limitations": [
+    "四庫69原題十四，物理第十六冊；保留原題。",
+    "漆瘡篇為通論無個別案；風犬傷582–587群體敘述單列；舌斷唇傷238先君判斷保留。",
+    "跌仆外傷24與跌仆内傷182治療敘述相近但身份及病因不同，待核而不合併；本卷與核心正體類要的跨書比對延至第二階段。",
+    "未新圖讀、未查重；嵌入案中論述暫保留上下文。"
+  ],
+  "next": "四庫70"
+}
