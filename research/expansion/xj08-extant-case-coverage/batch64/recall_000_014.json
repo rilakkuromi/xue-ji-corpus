@@ -1,0 +1,1483 @@
+{
+ "source_ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+ "manifest": [
+  {
+   "v": 0,
+   "path": "KR3e0096_000.txt",
+   "sha": "c1ba2eb22807520a56d0ded49c746e18a37e457e",
+   "lines": 37,
+   "windows": 1,
+   "hit_lines": 1
+  },
+  {
+   "v": 1,
+   "path": "KR3e0096_001.txt",
+   "sha": "063033f3c677ae8d2cafa550703f0a0b4e55d604",
+   "lines": 493,
+   "windows": 0,
+   "hit_lines": 0
+  },
+  {
+   "v": 2,
+   "path": "KR3e0096_002.txt",
+   "sha": "2bab9fbc9d61c7a63dae0a6ee2b48be1486c2be2",
+   "lines": 493,
+   "windows": 1,
+   "hit_lines": 1
+  },
+  {
+   "v": 3,
+   "path": "KR3e0096_003.txt",
+   "sha": "50cf7d413db4d1e6d2069e92b7c6d29599ea2c32",
+   "lines": 457,
+   "windows": 0,
+   "hit_lines": 0
+  },
+  {
+   "v": 4,
+   "path": "KR3e0096_004.txt",
+   "sha": "276a5f34702d2e6990d36a3e44f4c99b2635e899",
+   "lines": 691,
+   "windows": 2,
+   "hit_lines": 2
+  },
+  {
+   "v": 5,
+   "path": "KR3e0096_005.txt",
+   "sha": "f65674c0b890ac42ce86022fa76dcd65ac1543f8",
+   "lines": 691,
+   "windows": 5,
+   "hit_lines": 5
+  },
+  {
+   "v": 6,
+   "path": "KR3e0096_006.txt",
+   "sha": "9781d9578c5e80aff74cc51f420b484bcb5a2ab0",
+   "lines": 763,
+   "windows": 0,
+   "hit_lines": 0
+  },
+  {
+   "v": 7,
+   "path": "KR3e0096_007.txt",
+   "sha": "3c24e9d1bf3c7c0a84e4ac9ea6addab7fbb68069",
+   "lines": 619,
+   "windows": 3,
+   "hit_lines": 3
+  },
+  {
+   "v": 8,
+   "path": "KR3e0096_008.txt",
+   "sha": "5101d89a167029fcc41d15794c32f156439f73e8",
+   "lines": 781,
+   "windows": 4,
+   "hit_lines": 4
+  },
+  {
+   "v": 9,
+   "path": "KR3e0096_009.txt",
+   "sha": "12e1b1dd6346acbaf19958f5ef55d608d7c2aca5",
+   "lines": 547,
+   "windows": 5,
+   "hit_lines": 5
+  },
+  {
+   "v": 10,
+   "path": "KR3e0096_010.txt",
+   "sha": "d4957785470cf5cdb251872283e3b6ed4dedcf33",
+   "lines": 925,
+   "windows": 10,
+   "hit_lines": 10
+  },
+  {
+   "v": 11,
+   "path": "KR3e0096_011.txt",
+   "sha": "3474bb3fa7997afb74aef2b9c3df8ffec6e494f6",
+   "lines": 1393,
+   "windows": 8,
+   "hit_lines": 8
+  },
+  {
+   "v": 12,
+   "path": "KR3e0096_012.txt",
+   "sha": "e7494194e15a5b4acd687ed46286b66ba0a7e957",
+   "lines": 997,
+   "windows": 7,
+   "hit_lines": 8
+  },
+  {
+   "v": 13,
+   "path": "KR3e0096_013.txt",
+   "sha": "1c5e718c5be6a8146da9e5fee6a8dff3d2de0cec",
+   "lines": 475,
+   "windows": 2,
+   "hit_lines": 2
+  },
+  {
+   "v": 14,
+   "path": "KR3e0096_014.txt",
+   "sha": "edc2d4866751ff0f53e017781a4826ab5641eb74",
+   "lines": 997,
+   "windows": 6,
+   "hit_lines": 6
+  }
+ ],
+ "records": [
+  {
+   "id": "XJ08-XMYLA-WYG000-L0008",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_000.txt",
+    "blob": "c1ba2eb22807520a56d0ded49c746e18a37e457e",
+    "first_line": 8,
+    "last_line": 36,
+    "first_leaf": "KR3e0096_WYG_000-1a",
+    "last_leaf": "KR3e0096_WYG_000-2b"
+   },
+   "volume": 0,
+   "hits": [
+    {
+     "line": 24,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "embedded_mention",
+   "source_text": "欽定四庫全書　　　　　子部五¶\n　續名醫類案　　　　　　醫家類¶\n　　提要¶\n　　　　(臣/)等謹案續名醫類案六十卷¶\n　　　國朝魏之琇撰之琇既校刋江瓘名醫類案病¶\n　　　　其尚有未備因續撰此編雜取近代醫書及¶\n　　　　史傳地志文集説部之類分門排纂大抵明¶\n　　　　以來事為多而古事為瓘書所遺者亦間為¶\n<pb:KR3e0096_WYG_000-1b>¶\n　　　　補苴故網羅繁富細大不捐如疫門神人教¶\n　　　　用香蘇散二條猶曰存其方也至脚門載張¶\n　　　　文定患脚疾道人與緑豆兩粒而愈一條是¶\n　　　　斷非常食之緑豆豈可録以為案又如金瘡¶\n　　　　門載薜衣道人接已斷之首使人囘生一條¶\n　　　　無藥無方徒以語怪更與醫學無闗如斯之¶\n　　　　類往往而是殊不免蕪雜义蟲獸傷門於薛¶\n　　　　立齋蚊蟲入耳一條註曰此案耳門亦收之¶\n<pb:KR3e0096_WYG_000-2a>¶\n　　　　非重出也恐患此者不知是蟲便檢閲耳云¶\n　　　　云而腹疾門中載金臺男子誤服乾薑理中¶\n　　　　丸發狂入井一條隔五六頁而重出又是何¶\n　　　　義例乎編次尤未免潦草然採摭既博變證¶\n　　　　咸備實足與江瓘之書互資參考又所附案¶\n　　　　語尤多所發明辨駁較諸空談醫理固有實¶\n　　　　徴虚揣之别焉乾隆四十六年十二月恭校¶\n　　　　上¶\n<pb:KR3e0096_WYG_000-2b>¶\n　　　　　　　總纂官(臣/)紀昀(臣/)陸錫熊(臣/)孫士毅¶\n　　　　　　　　　　總　校　官(臣/)陸　費　墀¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG002-L0451",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_002.txt",
+    "blob": "2bab9fbc9d61c7a63dae0a6ee2b48be1486c2be2",
+    "first_line": 451,
+    "last_line": 459,
+    "first_leaf": "KR3e0096_WYG_002-25b",
+    "last_leaf": "KR3e0096_WYG_002-26a"
+   },
+   "volume": 2,
+   "hits": [
+    {
+     "line": 451,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋云鄭汝東妹壻患傷寒得純黒舌醫士曽禧謂¶\n　當用附子理中湯人咸驚駭遂止迨困甚治棺曽往¶\n　視之謂用前藥猶有生理其家既待以死拚從數劑¶\n　而愈大抵舌黒之症有火極似水者即杜學士所謂¶\n　薪為黒炭之意也宜凉膈散之類以瀉其陽有水來¶\n　克火者即曽所療之人是也宜理中湯以消隂醫又¶\n<pb:KR3e0096_WYG_002-26a>¶\n　須以老生薑切平擦其舌色稍退者可治堅不退者¶\n　不可治(一云以薑切/平蘸蜜擦之)¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG004-L0308",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_004.txt",
+    "blob": "276a5f34702d2e6990d36a3e44f4c99b2635e899",
+    "first_line": 308,
+    "last_line": 311,
+    "first_leaf": "KR3e0096_WYG_004-17b",
+    "last_leaf": "KR3e0096_WYG_004-17b"
+   },
+   "volume": 4,
+   "hits": [
+    {
+     "line": 311,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "embedded_mention",
+   "source_text": "黄履素曰余從弟履中年方强仕以勞心憂鬱忽然昏¶\n　憒痰升遺溺眼斜視逾時不醒竟類中風灌以童便¶\n　而甦此等症候皆火挾痰而作又非三生飲可治者¶\n　并薑湯亦不相宜也(此當與江選薛立齋/治王進士案同參)¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG004-L0571",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_004.txt",
+    "blob": "276a5f34702d2e6990d36a3e44f4c99b2635e899",
+    "first_line": 571,
+    "last_line": 585,
+    "first_leaf": "KR3e0096_WYG_004-32a",
+    "last_leaf": "KR3e0096_WYG_004-33a"
+   },
+   "volume": 4,
+   "hits": [
+    {
+     "line": 571,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治靳閣老夫人先胸脇脹痛後四肢不收自汗¶\n　如雨小便自遺大便不實口緊目瞤飲食頗進十餘¶\n　日或以為中臟甚憂曰非也若風既中臟真氣將脱¶\n<pb:KR3e0096_WYG_004-32b>¶\n　惡症已見禍在反掌安能延至十日乃候其色面目¶\n　俱赤而或青診其脉左三部洪數惟肝尤甚乃知胸¶\n　乳脹痛肝經血虛肝氣否塞也四肢不收肝經血虛¶\n　不能養筋也自汗不止肝經血熱津液妄泄也小便¶\n　自遺肝經熱甚陰挺失職也大便不實肝木熾盛尅¶\n　脾土也遂用犀角散四劑諸症頓愈又用加味逍遥¶\n　散調理而安後因鬱怒前症復作兼發熱嘔吐飲食¶\n　少思月經不止此木盛尅土而脾不能攝血也用加¶\n<pb:KR3e0096_WYG_004-33a>¶\n　味歸脾為主佐以逍遥散而愈後毎遇怒或睡中手¶\n　足搐搦復用前藥愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG005-L0228",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_005.txt",
+    "blob": "f65674c0b890ac42ce86022fa76dcd65ac1543f8",
+    "first_line": 228,
+    "last_line": 232,
+    "first_leaf": "KR3e0096_WYG_005-13a",
+    "last_leaf": "KR3e0096_WYG_005-13b"
+   },
+   "volume": 5,
+   "hits": [
+    {
+     "line": 228,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人因怒發搐嘔吐痰涎口禁昏憒氣口¶\n　脉大于人迎此氣滯而食厥用平胃㪚加茯苓半夏¶\n　木香治之而甦更以六君子湯加木香漸愈乃去木¶\n　香又二十餘劑而痊¶\n<pb:KR3e0096_WYG_005-13b>¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG005-L0379",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_005.txt",
+    "blob": "f65674c0b890ac42ce86022fa76dcd65ac1543f8",
+    "first_line": 379,
+    "last_line": 382,
+    "first_leaf": "KR3e0096_WYG_005-21b",
+    "last_leaf": "KR3e0096_WYG_005-21b"
+   },
+   "volume": 5,
+   "hits": [
+    {
+     "line": 379,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人素有内熱月經不調經行後四肢不¶\n　能伸卧牀半載或用風濕痰火之劑不效其脉浮緩¶\n　按之則濇名曰瘲症屬風寒所乗用加味逍遥散加¶\n　肉桂防風四劑頓愈更以八珍湯調理兩月餘而痊¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG005-L0422",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_005.txt",
+    "blob": "f65674c0b890ac42ce86022fa76dcd65ac1543f8",
+    "first_line": 422,
+    "last_line": 436,
+    "first_leaf": "KR3e0096_WYG_005-24a",
+    "last_leaf": "KR3e0096_WYG_005-24b"
+   },
+   "volume": 5,
+   "hits": [
+    {
+     "line": 422,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "立齋治一人感冒後發痙不醒人事磨傷膂肉三寸許¶\n　一塊此膀胱經必有濕熱診其脉果數謂此死肉最¶\n　毒宜速去之否則延潰良肉多致不救遂取之果不¶\n　知疼痛因痙不止疑為去肉所觸謂此風熱未已彼¶\n　不聽另用乳末之劑愈甚復以祛風消毒藥敷貼查¶\n　春田飲以祛風凉血降火化痰之劑而愈金工部載¶\n　陽傷寒後亦患此甚危亦取去死肉以神效當歸膏¶\n　敷貼以内疎黄連湯飲之狂言愈盛其脉愈大更以¶\n<pb:KR3e0096_WYG_005-24b>¶\n　凉膈散二劑又以四物湯加苓連數劑而愈凡患瘡¶\n　者責效太迫服一二劑未應輒改服他藥反致有誤¶\n　不思病有輕重治有緩急而㮣欲效于一二劑之間¶\n　難矣况瘡瘍一症其所由來固深以久又形症在肌¶\n　肉潰損較之感冒無形之疾不同安可旦夕取效患¶\n　者審之¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG005-L0519",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_005.txt",
+    "blob": "f65674c0b890ac42ce86022fa76dcd65ac1543f8",
+    "first_line": 519,
+    "last_line": 525,
+    "first_leaf": "KR3e0096_WYG_005-29a",
+    "last_leaf": "KR3e0096_WYG_005-29b"
+   },
+   "volume": 5,
+   "hits": [
+    {
+     "line": 519,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人頭暈吐痰用化痰理氣藥肢體痠麻¶\n<pb:KR3e0096_WYG_005-29b>¶\n　服祛風化痰藥肢體常麻手足或冷或熱此脾土虚¶\n　而不能生肺金用補中益氣加花芩半夏炮薑二十¶\n　餘劑而愈後因怒吐痰自服清氣化痰丸飲食不進¶\n　吐痰甚多胸脇脹滿教用六君子倍加參术少加木¶\n　香數劑而愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG005-L0540",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_005.txt",
+    "blob": "f65674c0b890ac42ce86022fa76dcd65ac1543f8",
+    "first_line": 540,
+    "last_line": 547,
+    "first_leaf": "KR3e0096_WYG_005-30b",
+    "last_leaf": "KR3e0096_WYG_005-31a"
+   },
+   "volume": 5,
+   "hits": [
+    {
+     "line": 540,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "立齋云上舎顧桐石㑹飲周上舎第問余曰向孟有涯¶\n　陳東谷俱為無嗣納寵已而得疾皆頭暈吐痰並用¶\n　蘇合香丸惟孟得生何也曰二症因腎虚不能納氣¶\n　而為頭暈不能制水而為痰涎陳専服攻痰行氣孟¶\n　専服益火補氣故耳後余他往桐石房勞過度亦患¶\n　前症或用清氣化痰愈甚顧曰我病是虚氣不能納¶\n　氣歸源治者不悟而殁惜哉¶\n<pb:KR3e0096_WYG_005-31a>¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG007-L0149",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_007.txt",
+    "blob": "3c24e9d1bf3c7c0a84e4ac9ea6addab7fbb68069",
+    "first_line": 149,
+    "last_line": 154,
+    "first_leaf": "KR3e0096_WYG_007-8b",
+    "last_leaf": "KR3e0096_WYG_007-9a"
+   },
+   "volume": 7,
+   "hits": [
+    {
+     "line": 149,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人素清苦勤于女工因感風邪自用表¶\n　散之劑反朝寒暮熱自汗盜汗形氣甚虗其脈或浮¶\n<pb:KR3e0096_WYG_007-9a>¶\n　洪或微細其面或青白或痿黄此邪去而氣血愈虚¶\n　也用十全大補湯三十餘劑漸愈又用加味逍遙散¶\n　兼治半載而痊¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG007-L0485",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_007.txt",
+    "blob": "3c24e9d1bf3c7c0a84e4ac9ea6addab7fbb68069",
+    "first_line": 485,
+    "last_line": 487,
+    "first_leaf": "KR3e0096_WYG_007-27b",
+    "last_leaf": "KR3e0096_WYG_007-27b"
+   },
+   "volume": 7,
+   "hits": [
+    {
+     "line": 485,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人肥胖頭目眩暈肢體麻木腿足痿軟¶\n　自汗身重其脈滑數按之沉緩此濕熱乘虚也用清¶\n　燥羌活二湯漸愈更佐以加味逍遙散全安¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG007-L0549",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_007.txt",
+    "blob": "3c24e9d1bf3c7c0a84e4ac9ea6addab7fbb68069",
+    "first_line": 549,
+    "last_line": 560,
+    "first_leaf": "KR3e0096_WYG_007-31a",
+    "last_leaf": "KR3e0096_WYG_007-31b"
+   },
+   "volume": 7,
+   "hits": [
+    {
+     "line": 549,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "立齋治張縣丞年逾五十兩腿腫脹或生㾦㿔小便¶\n　頻而少聲如甕出服五皮等散不應掌醫院銀臺¶\n　李先生疑為瘡毒令請薛治診其脈右闗沈緩此¶\n　脾氣虚濕氣流注而然非瘡毒也河間云諸濕腫¶\n　滿皆屬於土按之不起皆屬於濕遂投以五苓散¶\n　加木香蒼术亦不應意至隂之地闗節之間濕氣¶\n　凝滯且水性下流脾氣既虚安能運散若非辛温¶\n<pb:KR3e0096_WYG_007-31b>¶\n　之藥開通腠理行經活血則邪氣不能發散遂以¶\n　五積散二劑勢退大半更以六君子湯加木香升¶\n　麻柴胡苡仁兩月餘而愈設使前藥不應更投峻¶\n　劑虚弱之禍不免矣¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG008-L0312",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_008.txt",
+    "blob": "5101d89a167029fcc41d15794c32f156439f73e8",
+    "first_line": 312,
+    "last_line": 315,
+    "first_leaf": "KR3e0096_WYG_008-17b",
+    "last_leaf": "KR3e0096_WYG_008-18a"
+   },
+   "volume": 8,
+   "hits": [
+    {
+     "line": 312,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一男子盛暑發熱胸背皆疼痛飲湯自汗用¶\n<pb:KR3e0096_WYG_008-18a>¶\n　發表之藥憒譫語大便不實吐痰甚多用十全大補¶\n　一劑頓退又用補中氣加炮薑二劑而愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG008-L0476",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_008.txt",
+    "blob": "5101d89a167029fcc41d15794c32f156439f73e8",
+    "first_line": 476,
+    "last_line": 482,
+    "first_leaf": "KR3e0096_WYG_008-27a",
+    "last_leaf": "KR3e0096_WYG_008-27a"
+   },
+   "volume": 8,
+   "hits": [
+    {
+     "line": 476,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治周上舍脾胃虚服養胃湯枳术丸初有效而¶\n　久反虚口舌生瘡勞則愈盛服敗毒藥則嘔吐此中¶\n　氣虚寒也以理中湯治之少愈更以補中益氣湯加¶\n　半夏茯苓月餘而平夫養胃湯香燥之藥也若飲食¶\n　停滯或寒滯中州服則燥開胃氣宿滯消化少為近¶\n　理使久服則津液愈噪胃氣愈虚况胃氣本虚而用¶\n　之豈不反甚其病哉¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG008-L0684",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_008.txt",
+    "blob": "5101d89a167029fcc41d15794c32f156439f73e8",
+    "first_line": 684,
+    "last_line": 686,
+    "first_leaf": "KR3e0096_WYG_008-38b",
+    "last_leaf": "KR3e0096_WYG_008-38b"
+   },
+   "volume": 8,
+   "hits": [
+    {
+     "line": 684,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人口苦脇脹此肝火之症也用小柴胡¶\n　加山巵黄連少愈更以四君子加白芍當歸柴胡調¶\n　補脾胃而痊¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG008-L0729",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_008.txt",
+    "blob": "5101d89a167029fcc41d15794c32f156439f73e8",
+    "first_line": 729,
+    "last_line": 738,
+    "first_leaf": "KR3e0096_WYG_008-41a",
+    "last_leaf": "KR3e0096_WYG_008-41b"
+   },
+   "volume": 8,
+   "hits": [
+    {
+     "line": 729,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治李閣老序菴有門生饋坎離丸喜而服之曰¶\n　前丸乃黄柏知母恐非所宜服者内經有云壯火食¶\n　氣少火生氣今公之肝腎二脈數而無力宜滋化源¶\n　不宜㵼火傷氣也不信服將二月脾氣漸弱發熱愈¶\n　甚小便澁滯两抝腫痛公以為瘡毒曰此肝腎二經¶\n　虧損虛火所致耳當滋補二經為善遂朝用補中益氣¶\n　湯夕用六味地黄丸諸症悉愈嘗見脾胃虚弱肝腎¶\n<pb:KR3e0096_WYG_008-41b>¶\n　陰虚而發熱者悉服十味固本丸與黄柏知母之類¶\n　反泄眞陽令人無子可不慎哉¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG009-L0059",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_009.txt",
+    "blob": "12e1b1dd6346acbaf19958f5ef55d608d7c2aca5",
+    "first_line": 59,
+    "last_line": 62,
+    "first_leaf": "KR3e0096_WYG_009-3b",
+    "last_leaf": "KR3e0096_WYG_009-4a"
+   },
+   "volume": 9,
+   "hits": [
+    {
+     "line": 59,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一人雖盛暑喜擁火四肢常欲沸湯浸之喜¶\n　食辛辣熱湯面赤吐痰一似實火吐甚則宿食亦出¶\n<pb:KR3e0096_WYG_009-4a>¶\n　曰入食反出是脾胃虚寒也用四君子加薑附而愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG009-L0069",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_009.txt",
+    "blob": "12e1b1dd6346acbaf19958f5ef55d608d7c2aca5",
+    "first_line": 69,
+    "last_line": 72,
+    "first_leaf": "KR3e0096_WYG_009-4a",
+    "last_leaf": "KR3e0096_WYG_009-4b"
+   },
+   "volume": 9,
+   "hits": [
+    {
+     "line": 69,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人内熱作渇大便秘結畏惡風寒手足¶\n<pb:KR3e0096_WYG_009-4b>¶\n　逆冷此内眞熱而外假寒先用黄連解毒湯後用六¶\n　味地黄丸而愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG009-L0195",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_009.txt",
+    "blob": "12e1b1dd6346acbaf19958f5ef55d608d7c2aca5",
+    "first_line": 195,
+    "last_line": 199,
+    "first_leaf": "KR3e0096_WYG_009-11a",
+    "last_leaf": "KR3e0096_WYG_009-11b"
+   },
+   "volume": 9,
+   "hits": [
+    {
+     "line": 195,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人因夫久出經商發寒熱月經旬日方¶\n<pb:KR3e0096_WYG_009-11b>¶\n　止服降火涼血藥内熱益甚自汗盜汗月經頻數曰¶\n　内熱自汗乃脾氣虚熱也非血不歸脾也用歸脾湯¶\n　六味丸而愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG009-L0220",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_009.txt",
+    "blob": "12e1b1dd6346acbaf19958f5ef55d608d7c2aca5",
+    "first_line": 220,
+    "last_line": 223,
+    "first_leaf": "KR3e0096_WYG_009-12b",
+    "last_leaf": "KR3e0096_WYG_009-13a"
+   },
+   "volume": 9,
+   "hits": [
+    {
+     "line": 220,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "立齋治一婦人久患寒熱服清脾飲之類胸膈飽脹飲¶\n　食少減用調中益氣加茯苓半夏炮薑各一錢二劑¶\n　而痊¶\n<pb:KR3e0096_WYG_009-13a>¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG009-L0388",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_009.txt",
+    "blob": "12e1b1dd6346acbaf19958f5ef55d608d7c2aca5",
+    "first_line": 388,
+    "last_line": 391,
+    "first_leaf": "KR3e0096_WYG_009-22a",
+    "last_leaf": "KR3e0096_WYG_009-22a"
+   },
+   "volume": 9,
+   "hits": [
+    {
+     "line": 388,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治進士李通甫之内冬間開衣箱其内衣裳乃¶\n　夏月所晒者開時覺為暑氣所侵良久患霍亂足指¶\n　跟俱轉筋甚惡自分必死用香薷飲一劑急煎下咽¶\n　即愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG010-L0039",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_010.txt",
+    "blob": "d4957785470cf5cdb251872283e3b6ed4dedcf33",
+    "first_line": 39,
+    "last_line": 55,
+    "first_leaf": "KR3e0096_WYG_010-2b",
+    "last_leaf": "KR3e0096_WYG_010-3b"
+   },
+   "volume": 10,
+   "hits": [
+    {
+     "line": 39,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治府庠沈姬文母患脾虚中滿痰𠻳發熱又食¶\n　濕麵冷茶吞酸嘔吐絶食誤服芩連青皮等藥益加¶\n　寒熱口亁流涎不收聞食則嘔數日矣迎治曰脾主¶\n　涎以脾虛不能約制也欲用人參安胃散惑於衆論¶\n<pb:KR3e0096_WYG_010-3a>¶\n　以為胃經實火宿食治之病日増劇忽思冬𤓰食如¶\n　指甲一塊頓發嘔吐酸水不止仍服前藥愈劇復邀¶\n　視之則神脱脉絶頻死矣惟目睛尚動曰寒淫於内¶\n　治以辛熱然藥不能下矣急用鹽艾附子炒熱熨臍¶\n　腹以散寒回陽又以口氣補接母口之氣又以附子¶\n　作餅熱貼臍間時許神氣少甦以參术附子為末仍¶\n　以是藥加陳皮煎膏為丸如粟米大入五七粒於口¶\n　隨津液嚥下即不嘔二日後加至十粒諸病少退甘¶\n<pb:KR3e0096_WYG_010-3b>¶\n　涎不止五日後漸服前劑一二匙胃氣少復乃思粥¶\n　飲後投以參术等藥温補脾胃五十餘劑而愈(明醫/襍婦)¶\n　(人良/方)¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG010-L0154",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_010.txt",
+    "blob": "d4957785470cf5cdb251872283e3b6ed4dedcf33",
+    "first_line": 154,
+    "last_line": 156,
+    "first_leaf": "KR3e0096_WYG_010-9a",
+    "last_leaf": "KR3e0096_WYG_010-9a"
+   },
+   "volume": 10,
+   "hits": [
+    {
+     "line": 154,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人少作嘔口吐涎痰面黄腹痛月經不¶\n　調手足逆冷此内外俱寒之症遂以六君加附子木¶\n　香治之而愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG010-L0179",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_010.txt",
+    "blob": "d4957785470cf5cdb251872283e3b6ed4dedcf33",
+    "first_line": 179,
+    "last_line": 182,
+    "first_leaf": "KR3e0096_WYG_010-10b",
+    "last_leaf": "KR3e0096_WYG_010-10b"
+   },
+   "volume": 10,
+   "hits": [
+    {
+     "line": 179,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "立齋治一癧惡心少食服觧毒藥愈嘔此胃氣虚也以¶\n　六君子湯加生薑治之而安戴氏云(元/禮)如惡心者無¶\n　聲無物欲吐不吐欲嘔不嘔雖曰惡心非心經之病¶\n　皆在胃口上宜用生薑葢能開胃豁痰也¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG010-L0256",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_010.txt",
+    "blob": "d4957785470cf5cdb251872283e3b6ed4dedcf33",
+    "first_line": 256,
+    "last_line": 281,
+    "first_leaf": "KR3e0096_WYG_010-14b",
+    "last_leaf": "KR3e0096_WYG_010-16a"
+   },
+   "volume": 10,
+   "hits": [
+    {
+     "line": 264,
+     "terms": [
+      "薛氏"
+     ]
+    }
+   ],
+   "classification": "embedded_mention",
+   "source_text": "鮑緑飲年二十餘以夏月肩輿返歙途次受熱鼻衂盈¶\n　盆愈後偶啖梨遂得吐症葢肝火而胃寒也百治無¶\n　効聞道吐字則應聲而嘔以故家人咸戒之後至呉¶\n<pb:KR3e0096_WYG_010-15a>¶\n　門就葉氏診以其脉沉細令服附子理中湯人參薑¶\n　附俱用三錢服後出門行及半里覺頭重目眩急歸¶\n　寓及門而仆幸其尊人雅諳藥性謂必中附毒亟煎¶\n　甘草湯灌之良久乃甦後去附子仍服三劑吐轉劇¶\n　再往診仍令服前方遂不敢試改就薛氏告以故薛¶\n　用六君子湯服四劑無驗再求診適薛他往薛壻令¶\n　照方加益智仁一錢再服亦不應又求診於孫某其¶\n　方用甘草八錢下咽即吐因不復求治而返偶以冬¶\n<pb:KR3e0096_WYG_010-15b>¶\n　月送殯感寒増咳纒綿至夏余偶訪之則病劇詢知¶\n　為向患吐近復二便俱秘已七八日不食惟渇飲茶¶\n　水更醫數人或令以艾灸臍俱不應請診之見其面¶\n　色青悴脉弦伏而寸上溢謂此緣脾陰大虧木火熾¶\n　甚又因久𠻳肺虚肝無所畏遂下乗脾而上侮胃致¶\n　成闗格幸脉不數易已也宜先平其肝俾不上衝而¶\n　吐止斯肺得下降而便行令以黄連肉桂各五分隔¶\n　湯蒸服飲下覺吐稍止即能食糕數塊然二便脹不¶\n<pb:KR3e0096_WYG_010-16a>¶\n　可支令以大田螺一枚獨蒜一枚搗爛罨於丹田以¶\n　物繫定不逾時二便俱行所下皆青色遂霍然而愈¶\n　時甲戌五月二十七日也後與六味加减入沙參麥¶\n　冬等咳𠻳亦止向後常服養榮之劑吐不作矣¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG010-L0364",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_010.txt",
+    "blob": "d4957785470cf5cdb251872283e3b6ed4dedcf33",
+    "first_line": 364,
+    "last_line": 369,
+    "first_leaf": "KR3e0096_WYG_010-20b",
+    "last_leaf": "KR3e0096_WYG_010-21a"
+   },
+   "volume": 10,
+   "hits": [
+    {
+     "line": 364,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人患反胃胸脇脹悶或小腹不利或時¶\n　作痛小便濇滯曰此肝火血虚也當清肝火生肝血¶\n　養脾土生肺金以薛言為迂别服利氣化痰等劑前¶\n<pb:KR3e0096_WYG_010-21a>¶\n　症益劇虚症蠭起乃用加味逍遥散加味歸脾湯兼¶\n　服尋愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG010-L0408",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_010.txt",
+    "blob": "d4957785470cf5cdb251872283e3b6ed4dedcf33",
+    "first_line": 408,
+    "last_line": 412,
+    "first_leaf": "KR3e0096_WYG_010-23a",
+    "last_leaf": "KR3e0096_WYG_010-23b"
+   },
+   "volume": 10,
+   "hits": [
+    {
+     "line": 408,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人患反胃胸腹痞悶得去後或泄氣稍¶\n　寛此屬脾氣鬱結而虚弱也當調補為善不信乃别¶\n　用二陳枳實黄連之類不應又用香燥破氣(時師類/多出此)¶\n　前症益甚形氣愈虚用歸脾湯調治半載而痊¶\n<pb:KR3e0096_WYG_010-23b>¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG010-L0566",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_010.txt",
+    "blob": "d4957785470cf5cdb251872283e3b6ed4dedcf33",
+    "first_line": 566,
+    "last_line": 567,
+    "first_leaf": "KR3e0096_WYG_010-32a",
+    "last_leaf": "KR3e0096_WYG_010-32a"
+   },
+   "volume": 10,
+   "hits": [
+    {
+     "line": 566,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治侍御沈東江之内停食腹痛作㵼以六君加¶\n　木香炮薑而愈後復作傳為腎㵼用四神丸而安¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG010-L0585",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_010.txt",
+    "blob": "d4957785470cf5cdb251872283e3b6ed4dedcf33",
+    "first_line": 585,
+    "last_line": 590,
+    "first_leaf": "KR3e0096_WYG_010-33a",
+    "last_leaf": "KR3e0096_WYG_010-33a"
+   },
+   "volume": 10,
+   "hits": [
+    {
+     "line": 585,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治沈太尹病㵼五更輙利此腎㵼也用五味子¶\n　散數服而愈因起居不慎㵼復作年餘不瘥此命門¶\n　火虚不能生土法當補其母火者土之母也遂用八¶\n　味丸㵼即止食漸進東垣云脾胃之氣盛則能食而¶\n　肥虚則不能食而瘦全頼命門火為生化之源滋養¶\n　之根也故用八味丸屢効只用六味亦可¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG010-L0761",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_010.txt",
+    "blob": "d4957785470cf5cdb251872283e3b6ed4dedcf33",
+    "first_line": 761,
+    "last_line": 765,
+    "first_leaf": "KR3e0096_WYG_010-42b",
+    "last_leaf": "KR3e0096_WYG_010-43a"
+   },
+   "volume": 10,
+   "hits": [
+    {
+     "line": 761,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "立齋治横金陳子復面帶赤色吐痰口亁或時作㵼或¶\n　用二陳黄連枳實之類不應脉之左闗弦急右闗弦¶\n<pb:KR3e0096_WYG_010-43a>¶\n　大此乃腎水挾肝木之勢而剋勝脾土也不信後交¶\n　夏果患痢而亡¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG010-L0837",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_010.txt",
+    "blob": "d4957785470cf5cdb251872283e3b6ed4dedcf33",
+    "first_line": 837,
+    "last_line": 839,
+    "first_leaf": "KR3e0096_WYG_010-47a",
+    "last_leaf": "KR3e0096_WYG_010-47a"
+   },
+   "volume": 10,
+   "hits": [
+    {
+     "line": 837,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治僉憲髙如齋飲食難化腹痛泄㵼用六君子¶\n　加砂仁木香治之而痊後復作完榖不化腹痛頭疼¶\n　體重困倦以為脾虚受濕用芍藥防風湯而愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG011-L0278",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_011.txt",
+    "blob": "3474bb3fa7997afb74aef2b9c3df8ffec6e494f6",
+    "first_line": 278,
+    "last_line": 291,
+    "first_leaf": "KR3e0096_WYG_011-16a",
+    "last_leaf": "KR3e0096_WYG_011-16b"
+   },
+   "volume": 11,
+   "hits": [
+    {
+     "line": 278,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "embedded_mention",
+   "source_text": "黄履素曰立齋云大凡久瘧乃屬元氣虚寒葢氣虚則¶\n　寒血虚則熱胃虚則惡寒脾虚則發熱陰火下流則¶\n　寒熱交作或涎吐不食泄㵼手足厥冷寒戰如慄若¶\n　誤投以清脾截瘧二飲多致不起按嵐瘧久不止者¶\n　多成壞症想不遵此治法而醫藥亂投之故予表兄¶\n　沈鴻生孝亷精神素王自閩㳺歸患山瘧㡬一載元¶\n　氣都耗後瘧雖止而面黑眼黄見者驚異如是又二¶\n　載卒以鼓脹亡先生指久瘧為元氣虚寒信為確論¶\n<pb:KR3e0096_WYG_011-16b>¶\n　余少時曽患此雖不敢服清脾截瘧等藥而所進皆¶\n　柴胡黄芩之劑十四五發　得止亦甚狼狽矣此病¶\n　最忌生冷葷腥使滋味泊邪氣自衰予病時守戒甚¶\n　嚴瘧止後茹素者半月饞極乃葷是以脾胃頓開飲¶\n　食較未病前培増精神始王¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG011-L0386",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_011.txt",
+    "blob": "3474bb3fa7997afb74aef2b9c3df8ffec6e494f6",
+    "first_line": 386,
+    "last_line": 391,
+    "first_leaf": "KR3e0096_WYG_011-22a",
+    "last_leaf": "KR3e0096_WYG_011-22a"
+   },
+   "volume": 11,
+   "hits": [
+    {
+     "line": 386,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治大尹曺時用患瘧寒熱用止截之劑反發熱¶\n　惡寒飲食少思神思甚倦其脉或浮洪或微細此陽¶\n　氣虚寒用補中益氣内參耆歸术各加三錢甘草一¶\n　錢五分加炮薑附子各一錢一劑而寒熱止數劑而¶\n　元氣復又治東洞庭馬志卿與此同但去附子加炮¶\n　薑一錢¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG011-L0441",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_011.txt",
+    "blob": "3474bb3fa7997afb74aef2b9c3df8ffec6e494f6",
+    "first_line": 441,
+    "last_line": 444,
+    "first_leaf": "KR3e0096_WYG_011-25a",
+    "last_leaf": "KR3e0096_WYG_011-25a"
+   },
+   "volume": 11,
+   "hits": [
+    {
+     "line": 441,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人因怒舉發無期久而不已胸腹不利¶\n　飲食少思吞酸吐痰用六君子加柴胡山梔二十餘¶\n　劑尋愈但晡熱少食又用四君子加柴胡升麻為主¶\n　佐以逍遥散而痊¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG011-L0456",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_011.txt",
+    "blob": "3474bb3fa7997afb74aef2b9c3df8ffec6e494f6",
+    "first_line": 456,
+    "last_line": 460,
+    "first_leaf": "KR3e0096_WYG_011-25b",
+    "last_leaf": "KR3e0096_WYG_011-26a"
+   },
+   "volume": 11,
+   "hits": [
+    {
+     "line": 456,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "立齋治洞庭馬志卿母瘧後形體骨立發熱惡寒自汗¶\n<pb:KR3e0096_WYG_011-26a>¶\n　盗汗胸膈痞滿日飲米飲盞許服參术藥益脹卧床¶\n　半年矣以為陽氣虛寒用大劑補中益氣加附子一¶\n　錢二劑諸症漸退飲食漸進又二劑而愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG011-L0641",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_011.txt",
+    "blob": "3474bb3fa7997afb74aef2b9c3df8ffec6e494f6",
+    "first_line": 641,
+    "last_line": 643,
+    "first_leaf": "KR3e0096_WYG_011-36a",
+    "last_leaf": "KR3e0096_WYG_011-36a"
+   },
+   "volume": 11,
+   "hits": [
+    {
+     "line": 641,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治司馬王荆山患痢後重服枳殻檳榔之類後¶\n　重益甚食少腹痛此脾胃傷而虚寒也用六君子加¶\n　木香炮薑而愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG011-L0711",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_011.txt",
+    "blob": "3474bb3fa7997afb74aef2b9c3df8ffec6e494f6",
+    "first_line": 711,
+    "last_line": 714,
+    "first_leaf": "KR3e0096_WYG_011-40a",
+    "last_leaf": "KR3e0096_WYG_011-40a"
+   },
+   "volume": 11,
+   "hits": [
+    {
+     "line": 711,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一人利後嘔噦脉洪大按之虚細作渇引飲¶\n　諸藥到口不納作脾胃虚寒不能司納以參术炮薑¶\n　等分飯丸米飲不時送下服至三兩聞藥不嘔以六¶\n　君子加炮薑調理而安¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG011-L1088",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_011.txt",
+    "blob": "3474bb3fa7997afb74aef2b9c3df8ffec6e494f6",
+    "first_line": 1088,
+    "last_line": 1091,
+    "first_leaf": "KR3e0096_WYG_011-61a",
+    "last_leaf": "KR3e0096_WYG_011-61a"
+   },
+   "volume": 11,
+   "hits": [
+    {
+     "line": 1088,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治崔司空年踰六旬患痢赤白裏急後重此濕¶\n　熱壅滯用芍藥湯内加大黄二錢一劑减半又劑全¶\n　愈惟急重未止此脾氣下䧟用補中益氣湯送香連¶\n　丸而愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG011-L1160",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_011.txt",
+    "blob": "3474bb3fa7997afb74aef2b9c3df8ffec6e494f6",
+    "first_line": 1160,
+    "last_line": 1166,
+    "first_leaf": "KR3e0096_WYG_011-65a",
+    "last_leaf": "KR3e0096_WYG_011-65a"
+   },
+   "volume": 11,
+   "hits": [
+    {
+     "line": 1160,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "立齋治一老人患痢驟用澁藥致大腸經分作痛此濕¶\n　毒流於隧道而然以四物湯加桃仁酒芩紅花升麻¶\n　枳殻陳皮甘草治漸愈因年髙胃弱竟至不起又一¶\n　患者亦用澁藥環跳穴作痛與前藥去升麻陳皮甘¶\n　草加蒼术黄柏柴胡青皮生薑十餘劑少可更刺委¶\n　中出黑血而愈如手蘸熱水拍腿上有泡起去亦可¶\n　不若刺穴尤速效也(委中在膝腕中央/横紋中動脉便是)¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG012-L0310",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_012.txt",
+    "blob": "e7494194e15a5b4acd687ed46286b66ba0a7e957",
+    "first_line": 310,
+    "last_line": 314,
+    "first_leaf": "KR3e0096_WYG_012-17b",
+    "last_leaf": "KR3e0096_WYG_012-18a"
+   },
+   "volume": 12,
+   "hits": [
+    {
+     "line": 310,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一人食粽煩悶熱渇大便欲去用消𨗳藥不¶\n　應以白酒麵炒為末温酒調服二錢俄頃腹鳴粽下¶\n　而安一人食水晶團子過多肚服脹痛亦治以此方¶\n<pb:KR3e0096_WYG_012-18a>¶\n　而愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG012-L0334",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_012.txt",
+    "blob": "e7494194e15a5b4acd687ed46286b66ba0a7e957",
+    "first_line": 334,
+    "last_line": 335,
+    "first_leaf": "KR3e0096_WYG_012-19a",
+    "last_leaf": "KR3e0096_WYG_012-19a"
+   },
+   "volume": 12,
+   "hits": [
+    {
+     "line": 334,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "立齋治一男夏月入房食冰果腹痛用附子理中湯而¶\n　愈有同患此者不信别用芩連二陳之類而死(即上舎/徐民則)¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG012-L0444",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_012.txt",
+    "blob": "e7494194e15a5b4acd687ed46286b66ba0a7e957",
+    "first_line": 444,
+    "last_line": 445,
+    "first_leaf": "KR3e0096_WYG_012-25a",
+    "last_leaf": "KR3e0096_WYG_012-25a"
+   },
+   "volume": 12,
+   "hits": [
+    {
+     "line": 444,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "立齋治曺銓因飲法酒肛門腫痛便秘脉實服荆防敗¶\n　毒散不應用黄連内疎湯而愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG012-L0522",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_012.txt",
+    "blob": "e7494194e15a5b4acd687ed46286b66ba0a7e957",
+    "first_line": 522,
+    "last_line": 529,
+    "first_leaf": "KR3e0096_WYG_012-29b",
+    "last_leaf": "KR3e0096_WYG_012-30a"
+   },
+   "volume": 12,
+   "hits": [
+    {
+     "line": 522,
+     "terms": [
+      "薛立齋"
+     ]
+    },
+    {
+     "line": 527,
+     "terms": [
+      "薛氏"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一貴人病疽疾未安而渇作一日飲水數升¶\n　教服加减八味丸方諸醫大笑云此藥能止渇我輩¶\n　當不復業醫矣皆用木𤓰紫蘇烏梅人參茯苓百藥¶\n　煎等生津液之藥止之數劑而渇愈甚不得已用前¶\n　方服三劑渇止因相信久服不特渇疾不作氣血亦¶\n　壯飲食加倍强健過於少壯之年薛氏家藏丹方屢¶\n　用有驗¶\n<pb:KR3e0096_WYG_012-30a>¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG012-L0650",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_012.txt",
+    "blob": "e7494194e15a5b4acd687ed46286b66ba0a7e957",
+    "first_line": 650,
+    "last_line": 673,
+    "first_leaf": "KR3e0096_WYG_012-36b",
+    "last_leaf": "KR3e0096_WYG_012-38a"
+   },
+   "volume": 12,
+   "hits": [
+    {
+     "line": 650,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋曰一男子作渇日飲水數碗冬月亦然彼用加¶\n　减八味丸去肉桂服之不應　一男子患此欲治以¶\n　前丸彼謂肉桂性熱乃服知柏等藥渴不止背發疽¶\n　而殁　一男子亦患此症漸消瘦與前丸數服渴减¶\n　半一劑而痊再劑形體復壯夫肉桂腎經藥也前症¶\n<pb:KR3e0096_WYG_012-37a>¶\n　乃腎經虚火炎上無制為患用肉桂𨗳引諸藥以補¶\n　之及引虚火歸原故效　一男子脚面發疽愈而作¶\n　渇以前丸治之而愈　一富商稟賦頗厚素作渇日¶\n　飲水數碗面發一毒用消毒藥潰而雖愈尺脉尚數¶\n　渇亦不止時孟秋謂此火旺水涸之脉也須服加减¶\n　八味丸以補腎水制心火庶免疽毒之患彼不信至¶\n　夏果脚背發疽脉數按之則澁而無力足竟黑腐而¶\n　死　一男子稟頗實乏嗣服附子等藥致作渇左足¶\n<pb:KR3e0096_WYG_012-37b>¶\n　大指患疽色紫不痛脉亦數而澁亦死大抵發背腦¶\n　疽腫痛色赤水衰火旺之色尚可治若黑若紫火極¶\n　似水之象也乃腎水已竭精氣固涸决不治外科精¶\n　要云凡病疽疾之人多有既安之後忽發渴疾而不¶\n　救者十有八九疽疾將安而渴疾已作宜服加减八¶\n　味丸既安之後而渴疾未見宜先服之以防其未然¶\n　薛兒時聞其父云一士夫病渇疾諸醫皆用渴藥累¶\n　載不痊有一名醫教服加减八味丸不半載而愈¶\n<pb:KR3e0096_WYG_012-38a>¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG012-L0876",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_012.txt",
+    "blob": "e7494194e15a5b4acd687ed46286b66ba0a7e957",
+    "first_line": 876,
+    "last_line": 878,
+    "first_leaf": "KR3e0096_WYG_012-49a",
+    "last_leaf": "KR3e0096_WYG_012-49a"
+   },
+   "volume": 12,
+   "hits": [
+    {
+     "line": 876,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治大司徒李蒲汀南吏部少宰時患黄疸當用¶\n　淡滲之劑公尚無嗣猶豫不决曰有是病而用是藥¶\n　以茵陳五苓散加芩連山梔二劑而愈至辛夘得子¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG012-L0963",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_012.txt",
+    "blob": "e7494194e15a5b4acd687ed46286b66ba0a7e957",
+    "first_line": 963,
+    "last_line": 965,
+    "first_leaf": "KR3e0096_WYG_012-54a",
+    "last_leaf": "KR3e0096_WYG_012-54a"
+   },
+   "volume": 12,
+   "hits": [
+    {
+     "line": 963,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人素清苦因鬱怒患遊風晡熱内熱自¶\n　汗盗汗月經不行口亁咽燥此鬱氣傷脾乃以歸脾¶\n　湯數劑諸症稍退後兼逍遥散五十餘劑而愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG013-L0107",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_013.txt",
+    "blob": "1c5e718c5be6a8146da9e5fee6a8dff3d2de0cec",
+    "first_line": 107,
+    "last_line": 110,
+    "first_leaf": "KR3e0096_WYG_013-6b",
+    "last_leaf": "KR3e0096_WYG_013-6b"
+   },
+   "volume": 13,
+   "hits": [
+    {
+     "line": 107,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人月經不調兩拗腫脹小便澁滯腹中¶\n　一塊作痛或上攻脇腹或下攻小腹發熱晡熱惡寒¶\n　肌膚消瘦飲食無味殊類瘵症久而不愈此肝脾血¶\n　氣虧損用八珍湯逍遥散歸脾湯隨症互服而愈¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG013-L0156",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_013.txt",
+    "blob": "1c5e718c5be6a8146da9e5fee6a8dff3d2de0cec",
+    "first_line": 156,
+    "last_line": 161,
+    "first_leaf": "KR3e0096_WYG_013-9a",
+    "last_leaf": "KR3e0096_WYG_013-9b"
+   },
+   "volume": 13,
+   "hits": [
+    {
+     "line": 156,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "立齋治黃㳟人腹内一塊不時作痛痛則人事不知良¶\n　久方蘇諸藥不應診其脈沈細則非瘡毒河間云失¶\n　笑散(五靈脂蒲黃等分為/末醋湯調毎服二錢)治疝氣及婦人血氣痛欲¶\n　死並效與一服痛去六七再服而平此藥治産後心¶\n<pb:KR3e0096_WYG_013-9b>¶\n　腹絞痛及兒枕痛尤妙¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG014-L0127",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_014.txt",
+    "blob": "edc2d4866751ff0f53e017781a4826ab5641eb74",
+    "first_line": 127,
+    "last_line": 144,
+    "first_leaf": "KR3e0096_WYG_014-7b",
+    "last_leaf": "KR3e0096_WYG_014-8b"
+   },
+   "volume": 14,
+   "hits": [
+    {
+     "line": 144,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "embedded_mention",
+   "source_text": "吕東莊治呉弁玉偶患寒熱旋至熱不退胸中作惡診¶\n　之曰此肝鬱而致感也用加減小柴胡湯一劑减半¶\n　次進柴胡地黃飮子呂適他徃後日用六君子湯加¶\n　黃芩且戒之曰明日若尚有微熱在内則後日須再¶\n　用地黃飲子一帖而後用六君子此後皆有次第不¶\n　可亂也因服地黃飮子覺熱已退盡遂竟用補中益¶\n<pb:KR3e0096_WYG_014-8a>¶\n　氣湯一帖是夜卽煩熱不安乃知次第果不可紊仍¶\n　用地黃飮子卽安然後依次服至第三日再用補中¶\n　益氣湯泰然得力矣苐覺病後煩怒易動時體虛劣¶\n　自改用歸脾湯呂歸診之曰今脈已無病但夜寐不¶\n　著耳曰正若此奈何曰當加味歸脾湯曰今已服此¶\n　方而未效曰君試我歸胃自愈矣一劑而鼾睡達旦¶\n　(必去遠志木香而/入地黃麥冬白芍)¶\n　　琇按此等病予惟以地黃飲子令服五七劑永無¶\n<pb:KR3e0096_WYG_014-8b>¶\n　　他患今必用六君補中歸脾以至紛紛此何故耶未¶\n　　免呆守立齋成法之過¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG014-L0256",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_014.txt",
+    "blob": "edc2d4866751ff0f53e017781a4826ab5641eb74",
+    "first_line": 256,
+    "last_line": 259,
+    "first_leaf": "KR3e0096_WYG_014-14b",
+    "last_leaf": "KR3e0096_WYG_014-15a"
+   },
+   "volume": 14,
+   "hits": [
+    {
+     "line": 256,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治一婦人身顫振口妄言諸藥不效薛以為鬱¶\n　怒所致詢其故蓋為素嫌其夫而含怒乆也投以小¶\n　柴胡湯稍可又用加味歸脾湯而愈¶\n<pb:KR3e0096_WYG_014-15a>¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG014-L0662",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_014.txt",
+    "blob": "edc2d4866751ff0f53e017781a4826ab5641eb74",
+    "first_line": 662,
+    "last_line": 674,
+    "first_leaf": "KR3e0096_WYG_014-37a",
+    "last_leaf": "KR3e0096_WYG_014-38a"
+   },
+   "volume": 14,
+   "hits": [
+    {
+     "line": 662,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋云余性愛坐觀書乆則倦怠必服補中益氣加¶\n　麥明五味酒炒黑黃柏少許方覺精神淸妥否則夜間¶\n<pb:KR3e0096_WYG_014-37b>¶\n　少寐足内酸熱若再良乆不寐腿内亦然且兼腿内¶\n　筋自有抽縮意致兩腿左右頻移展轉不安必至倦¶\n　極方寐此勞傷元氣陰火乘虛下注丁酉五十一歲¶\n　齒縫中有如物塞作脹不安甚則口舌如有瘡然日¶\n　晡益甚若睡良乆或服前藥始安至辛丑時五十有¶\n　五晝間齒縫中作脹服補中益氣一劑夜間得寐至¶\n　壬寅内艱之變日間雖服前劑夜間齒縫亦脹每至¶\n　午前諸齒并肢體方得稍健午後仍脹觀此可知氣¶\n<pb:KR3e0096_WYG_014-38a>¶\n　血日衰治法不同¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG014-L0662",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_014.txt",
+    "blob": "edc2d4866751ff0f53e017781a4826ab5641eb74",
+    "first_line": 662,
+    "last_line": 675,
+    "first_leaf": "KR3e0096_WYG_014-37a",
+    "last_leaf": "KR3e0096_WYG_014-38a"
+   },
+   "volume": 14,
+   "hits": [
+    {
+     "line": 675,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋云余性愛坐觀書乆則倦怠必服補中益氣加¶\n　麥明五味酒炒黑黃柏少許方覺精神淸妥否則夜間¶\n<pb:KR3e0096_WYG_014-37b>¶\n　少寐足内酸熱若再良乆不寐腿内亦然且兼腿内¶\n　筋自有抽縮意致兩腿左右頻移展轉不安必至倦¶\n　極方寐此勞傷元氣陰火乘虛下注丁酉五十一歲¶\n　齒縫中有如物塞作脹不安甚則口舌如有瘡然日¶\n　晡益甚若睡良乆或服前藥始安至辛丑時五十有¶\n　五晝間齒縫中作脹服補中益氣一劑夜間得寐至¶\n　壬寅内艱之變日間雖服前劑夜間齒縫亦脹每至¶\n　午前諸齒并肢體方得稍健午後仍脹觀此可知氣¶\n<pb:KR3e0096_WYG_014-38a>¶\n　血日衰治法不同¶\n　　琇按立齋生平善用補中益氣據此病先下盛服¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG014-L0810",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_014.txt",
+    "blob": "edc2d4866751ff0f53e017781a4826ab5641eb74",
+    "first_line": 810,
+    "last_line": 819,
+    "first_leaf": "KR3e0096_WYG_014-45b",
+    "last_leaf": "KR3e0096_WYG_014-46a"
+   },
+   "volume": 14,
+   "hits": [
+    {
+     "line": 810,
+     "terms": [
+      "薛立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "薛立齋治府庠王以道元氣素弱丙午丁未二年以科¶\n　場歲考積勞致疾至十二月間其病盛作大熱淚出¶\n　隨凝目赤面黯楊手露胸氣息沉沉幾絕脈洪大鼓¶\n　指按之如無舌乾捫之如刺此内眞寒而外假熱也¶\n　遂先服十全大補湯曰旣服此湯其脈當收歛為善¶\n　少頃熟睡覺而惡寒增衣脈頓微細如絲此虛寒之¶\n　眞象也以人參一兩加熟附三錢水煎頓服而安夜¶\n<pb:KR3e0096_WYG_014-46a>¶\n　間脈後脱以人參二兩熟附五分仍愈後以大劑參¶\n　术歸身炙草等藥調理而安¶",
+   "review_status": "machine_window_not_adjudicated"
+  },
+  {
+   "id": "XJ08-XMYLA-WYG014-L0903",
+   "source": {
+    "repository": "kanripo/KR3e0096",
+    "ref": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+    "path": "KR3e0096_014.txt",
+    "blob": "edc2d4866751ff0f53e017781a4826ab5641eb74",
+    "first_line": 903,
+    "last_line": 913,
+    "first_leaf": "KR3e0096_WYG_014-50b",
+    "last_leaf": "KR3e0096_WYG_014-51a"
+   },
+   "volume": 14,
+   "hits": [
+    {
+     "line": 903,
+     "terms": [
+      "立齋"
+     ]
+    }
+   ],
+   "classification": "named_leading",
+   "source_text": "立齋治一人因勞倦耳下掀腫惡寒發熱頭疼作渴右¶\n　手脈大而輭此不足症也當服補中益氣湯彼反用¶\n　發表藥遂致嘔吐始悟以六君子湯治之更服補中¶\n　益氣湯而愈大抵内傷者榮衛失守皮膚間無氣以¶\n<pb:KR3e0096_WYG_014-51a>¶\n　養則不能任風寒胃氣下䧟則陰火上冲氣喘發熱¶\n　頭痛發渴而脈大此乃不足之症也大抵飮食失節¶\n　勞役過度則多成傷不足之症若誤以為外感表實¶\n　而反瀉之豈不致虛虛之禍哉東垣曰凡内傷為飮¶\n　食勞役所傷則右手脈大於左手外感風寒則左手¶\n　脈大於右手當以此辨之¶",
+   "review_status": "machine_window_not_adjudicated"
+  }
+ ]
+}
