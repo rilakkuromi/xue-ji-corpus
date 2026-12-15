@@ -1,0 +1,132 @@
+{
+ "source": "kanripo/KR3e0078",
+ "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+ "range": [
+  30,
+  44
+ ],
+ "method": "Broad explicit aliases including bare 薛, 立齋 and variants; adjacent physical-line join checks (excluding page-marker boundaries); one row per starting physical line, +/-3 physical lines. Not complete cases; attribution and duplicate adjudication required. Expanded regex may yield false positives.",
+ "volumes": [
+  {
+   "volume": 30,
+   "path": "KR3e0078_030.txt",
+   "blob": "a214ace99ae49f3e12129f564413fb4f90baa2cb",
+   "lines": 1068,
+   "hits": 0
+  },
+  {
+   "volume": 31,
+   "path": "KR3e0078_031.txt",
+   "blob": "dc8f6a90680f15f15599a184ee24fdd64797d98f",
+   "lines": 1230,
+   "hits": 0
+  },
+  {
+   "volume": 32,
+   "path": "KR3e0078_032.txt",
+   "blob": "cf61ba6c1aa8806639f73c5ee80ba6d93a6f2a1e",
+   "lines": 996,
+   "hits": 0
+  },
+  {
+   "volume": 33,
+   "path": "KR3e0078_033.txt",
+   "blob": "12587b15e8233bd2ea551fd0d02d03177e72720f",
+   "lines": 1446,
+   "hits": 0
+  },
+  {
+   "volume": 34,
+   "path": "KR3e0078_034.txt",
+   "blob": "ec05ee7222bae1fb93a6ddadf34e3b11fe623cbc",
+   "lines": 942,
+   "hits": 0
+  },
+  {
+   "volume": 35,
+   "path": "KR3e0078_035.txt",
+   "blob": "1be6561bef9654f3923bc26b228d6d31e2815f9d",
+   "lines": 960,
+   "hits": 0
+  },
+  {
+   "volume": 36,
+   "path": "KR3e0078_036.txt",
+   "blob": "96a0b5a4df244f5be2c33b4d855f585587cca382",
+   "lines": 1086,
+   "hits": 0
+  },
+  {
+   "volume": 37,
+   "path": "KR3e0078_037.txt",
+   "blob": "c0944b2d1dfe7834ce8d9c69aab9a9b5294d75e0",
+   "lines": 852,
+   "hits": 0
+  },
+  {
+   "volume": 38,
+   "path": "KR3e0078_038.txt",
+   "blob": "b842475237c28b533028f6bb856b73e73f627d8b",
+   "lines": 852,
+   "hits": 0
+  },
+  {
+   "volume": 39,
+   "path": "KR3e0078_039.txt",
+   "blob": "ee60e65deb5d1c8a7a12aa2c1439ae8a10e696fc",
+   "lines": 906,
+   "hits": 0
+  },
+  {
+   "volume": 40,
+   "path": "KR3e0078_040.txt",
+   "blob": "2e5dceba0c4f738f34f97a89ec43bc38d86a201b",
+   "lines": 1050,
+   "hits": 0
+  },
+  {
+   "volume": 41,
+   "path": "KR3e0078_041.txt",
+   "blob": "329d5932937e0854bf8999132533cebe845cd71e",
+   "lines": 1716,
+   "hits": 1
+  },
+  {
+   "volume": 42,
+   "path": "KR3e0078_042.txt",
+   "blob": "c609a0235a14d8f9f2bbf6d610b3e794113e154f",
+   "lines": 1086,
+   "hits": 0
+  },
+  {
+   "volume": 43,
+   "path": "KR3e0078_043.txt",
+   "blob": "c85e2afa52d75ad074aec37333544fb8d8b51057",
+   "lines": 1158,
+   "hits": 0
+  },
+  {
+   "volume": 44,
+   "path": "KR3e0078_044.txt",
+   "blob": "e7813fa3d780060ea0ec957fe589b532cf31dbc7",
+   "lines": 942,
+   "hits": 0
+  }
+ ],
+ "mentions": [
+  {
+   "id": "XJ08-ZZZS-WYG041-L1112",
+   "volume": 41,
+   "line": 1112,
+   "leaf": "KR3e0078_WYG_041-62a",
+   "terms": [
+    "薛"
+   ],
+   "context_first_line": 1109,
+   "context_last_line": 1115,
+   "context": "　劑少加桂附服十餘貼病减十之二三再減桂附加¶\n　芍藥黄芩服十餘貼病者始知身卧于牀足履于地¶\n　喜曰可不死矣服乆果起¶\n　薛院使已治一人年七十九仲冬將出少妾入房致¶\n　頭痛發熱眩暈喘急痰涎壅盛小便頻數口乾引飲¶\n<pb:KR3e0078_WYG_041-62b>¶\n　徧舌生刺縮斂如荔枝然下唇黑裂面目俱赤煩躁¶",
+   "status": "mechanical_mention_not_adjudicated"
+  }
+ ],
+ "failures": []
+}
