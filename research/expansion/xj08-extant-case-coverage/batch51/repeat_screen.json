@@ -1,0 +1,41 @@
+{
+  "schema": "xj08-b51-wkxf-recurrence-screen-v1",
+  "source_ref": "4619c7939430e9785cfde0d2ec266ff4bbd0cbe7",
+  "previous_related": 110,
+  "new_related": 75,
+  "comparisons": 11025,
+  "method": "unique Han character bigram Dice, punctuation stripped, no glyph normalization, threshold 0.45; only pairs including newly extracted volume four; not patient identity adjudication",
+  "pairs": [],
+  "manual_links": [
+    {
+      "a": "XJ08-WKXF-JC-L0298-1",
+      "b": "XJ08-WKXF-JC-L0383-1",
+      "note": "施二守，項部患毒，兩月餘愈；兩記載處置不同，待核",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0269-1",
+      "b": "XJ08-WKXF-JC-L0400-1",
+      "note": "黃汝耘，發背早用生肌藥，長短敘事待比",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0269-2",
+      "b": "XJ08-WKXF-JC-L0400-2",
+      "note": "許序班，發背早用生肌藥後死亡",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0272-3",
+      "b": "XJ08-WKXF-JC-L0391-1",
+      "note": "鄭揮使，腐肉去遲後死亡",
+      "status": "candidate_link_not_merged"
+    },
+    {
+      "a": "XJ08-WKXF-JC-L0360-1",
+      "b": "XJ08-WKXF-JC-L0410-1",
+      "note": "王文遠，同名不同病證，不作同病程合併",
+      "status": "same_name_only_not_linked"
+    }
+  ]
+}
