@@ -1,0 +1,46 @@
+{
+  "strategy": "V2 extraction first",
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "41d2689540a292b3740dab4f1b50e8f7b1e60775",
+  "lines_scanned": [
+    1,
+    870
+  ],
+  "leaf_range": [
+    "1a",
+    "48b"
+  ],
+  "work_volume_label_transcribed": "十",
+  "work_volume_parallel_candidate": 12,
+  "sections": {
+    "疔瘡": 8,
+    "時毒": 5,
+    "流注": 12,
+    "天蛇毒": 12,
+    "天泡瘡": 6,
+    "楊梅瘡": 6,
+    "赤白逰風": 8,
+    "發癍": 8,
+    "黄水粘瘡": 9,
+    "頭面瘡": 21,
+    "眉煉": 7
+  },
+  "records": 102,
+  "new_records": 102,
+  "attribution": {
+    "first_person_candidate": 38,
+    "context_candidate": 62,
+    "other_practitioner_candidate": 2
+  },
+  "nonindividual_leads_not_counted": 7,
+  "verified_source_span_records": 102,
+  "verified_lead_spans": 7,
+  "whole_work_registered_candidates": 815,
+  "cross_work_screen_status": "pending_phase_2",
+  "limitations": [
+    "按四庫物理序號，原題十與物理第十二冊不一致，保留。",
+    "楊梅瘡第418行又一小兒按字符分為獨立個別記錄；發癍癸丑歲群體敘事不計數；頭面瘡兩條先君判斷保留他醫標記。",
+    "未新圖讀，未查重，跨書歸屬及嵌入通論邊界待第二階段。"
+  ],
+  "next": "四庫66"
+}
