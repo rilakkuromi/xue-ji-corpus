@@ -1,0 +1,36 @@
+{
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "b354ed1fbb0112caa471d00372ce88d9fa25761e",
+  "lines_scanned": [
+    324,
+    618
+  ],
+  "leaf_range": [
+    "18b",
+    "34b"
+  ],
+  "records": 20,
+  "first_person_candidates": 9,
+  "context_candidates": 10,
+  "explicit_other_practitioner": 1,
+  "volume_total": 38,
+  "whole_work_registered_candidates": 58,
+  "pairs": {
+    "MYZ05": 960,
+    "WYG055_prior": 360,
+    "WYG055_current": 190
+  },
+  "hits": {
+    "MYZ05": 10,
+    "WYG055_prior": 4,
+    "WYG055_current": 0
+  },
+  "previous_batch_reviews": 6,
+  "next": "四库56卷端；四库55全部38条CORE筛查与B08命中实际对读待做",
+  "limitations": [
+    "电子首轮；不计独立病例；保留卷内重出",
+    "行472–476湯氏治郑都承子为他医",
+    "550–551后群体评语不计；594–598后通论不计；600–608疑文保留",
+    "54、58、63为局部覆盖，不应误标全卷"
+  ]
+}
