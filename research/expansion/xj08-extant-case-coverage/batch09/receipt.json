@@ -1,0 +1,49 @@
+{
+  "source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_blob": "d6dd90e4dc65ca65d11e9e549c4e6c495268d232",
+  "lines_scanned": [
+    1,
+    296
+  ],
+  "leaf_range": [
+    "1a",
+    "17a"
+  ],
+  "work_volume": 3,
+  "sections": {
+    "急驚": 12,
+    "慢驚": 4
+  },
+  "records": 16,
+  "first_person_candidates": 6,
+  "context_candidates": 9,
+  "explicit_other_practitioner": 1,
+  "verified_source_span_records": 16,
+  "whole_work_registered_candidates": 74,
+  "core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "core_pairs": 24512,
+  "cross_pairs": {
+    "WYG055": 608,
+    "MYZ05": 768,
+    "WYG056_current": 120
+  },
+  "threshold_hits": {
+    "CORE": 4,
+    "WYG055": 5,
+    "MYZ05": 6,
+    "WYG056_current": 0
+  },
+  "reviews": {
+    "strong_parallel_candidate": 13,
+    "possible_parallel_more_evidence_needed": 2
+  },
+  "method": "Unicode Han trigram containment >=0.30, complete multiline CORE prose, limited variants; earlier B09 first-line-only output superseded by 30b390f; all threshold matches read, no merging",
+  "limitations": [
+    "电子首轮，未完成书影或独立病例裁定",
+    "L0092 先君治之明确他医",
+    "L0068–74 后附一般性医论随上下文保存，非第二医案",
+    "未覆盖四库56第297行及之后；其他专项未全量对比"
+  ],
+  "next": "四库56第297行驚癎，注意L328–330二人共治需群组处理；继续至卷末。"
+}
