@@ -1,0 +1,177 @@
+{
+  "schema": "xj08-b58-bianshu-chapter2-v1",
+  "source": {
+    "url": "https://jicheng.tw/tcm/book/%E8%96%9B%E6%A1%88%E8%BE%A8%E7%96%8F/index.html",
+    "access_date": "2026-12-15",
+    "locator": "retrieved webpage lines",
+    "coverage": [
+      111,
+      151
+    ],
+    "next_line": 152
+  },
+  "entries": [
+    {
+      "id": "B58-BS-01",
+      "case_line": 113,
+      "comment_line": 114,
+      "locator": "王汝和",
+      "target": "XJ-NKZY-C-V1-P025-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "治療過程吻合；案後廣泛適應證通論另層，疏者限定須有元氣虛之因，非此患者全部症狀。",
+      "new_case": false,
+      "mixed_case_and_general_discussion": true
+    },
+    {
+      "id": "B58-BS-02",
+      "case_line": 116,
+      "comment_line": 117,
+      "locator": "高署丞",
+      "target": "XJ-NKZY-C-V1-P026-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "脈象判語評本縮為浮數與血虛，CORE分浮大血虛、虛浮氣虛；辨證信息有實質刪節。疏者分類治法不是本案用方。",
+      "new_case": false
+    },
+    {
+      "id": "B58-BS-03",
+      "case_line": 118,
+      "comment_line": 119,
+      "locator": "徐克明",
+      "target": "XJ-NKZY-C-V1-P027-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "評本省薛己初用補中益氣及患者自行用四物、黃柏、知母的過程，疏文仍談初方，形成內部證據。案後陰虛論另層。",
+      "new_case": false,
+      "mixed_case_and_general_discussion": true
+    },
+    {
+      "id": "B58-BS-04",
+      "case_line": 120,
+      "comment_line": 122,
+      "locator": "勞役男子",
+      "target": "XJ-NKZY-C-V1-P030-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "無倫次/無倫、麥門/麥冬、全痊/痊痊；疏者另論補後脈斂及脫脈，非患者已見脈象。",
+      "new_case": false
+    },
+    {
+      "id": "B58-BS-05",
+      "case_line": 123,
+      "comment_line": 125,
+      "locator": "劉貫卿",
+      "target": "XJ-NKZY-C-V1-P031-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "疏者推定外感輕、未清及胸斑色紅，原案未載顏色；不得補入症狀字段。",
+      "new_case": false
+    },
+    {
+      "id": "B58-BS-06",
+      "case_line": 127,
+      "comment_line": 128,
+      "locator": "黃武選",
+      "target": "XJ-NKZY-C-V1-P032-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "共同記拒治而歿；疏者建議加附子非實施方，不能從前案移入用藥。",
+      "new_case": false
+    },
+    {
+      "id": "B58-BS-07",
+      "case_line": 130,
+      "comment_line": 132,
+      "locator": "下血儒者",
+      "target": "XJ-NKZY-C-V1-P033-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "案文高度平行；疏者擴展心脾主血解釋，非新增患者。",
+      "new_case": false
+    },
+    {
+      "id": "B58-BS-08",
+      "case_line": 133,
+      "comment_line": 134,
+      "locator": "馬生",
+      "target": "XJ-NKZY-C-V1-P034-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "舍親/令袒、昨服/服；轉述親屬關係異文待校；許梅村轉詢患者，不能推定薛己親自切脈。案後通論另層。",
+      "new_case": false,
+      "mixed_case_and_general_discussion": true
+    },
+    {
+      "id": "B58-BS-09",
+      "case_line": 136,
+      "comment_line": 137,
+      "locator": "目緊澀儒者",
+      "target": "XJ-NKZY-C-V1-P036-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "疏者所擬脈色、食少體倦等為推測，原案未載。",
+      "new_case": false
+    },
+    {
+      "id": "B58-BS-10",
+      "case_line": 139,
+      "comment_line": 141,
+      "locator": "目疾男子",
+      "target": "XJ-NKZY-C-V1-P037-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "與前案相承但不同患者；漸愈/疏述自愈，不能以評語提升轉歸。",
+      "new_case": false
+    },
+    {
+      "id": "B58-BS-11",
+      "case_line": 143,
+      "comment_line": 144,
+      "locator": "銷銀匠",
+      "target": "XJ-NKZY-C-V1-P038-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "梅銀/黴銀、痿黃/萎黃；疏者疑肝腎亦虛，非原案新增辨證。",
+      "new_case": false
+    },
+    {
+      "id": "B58-BS-12",
+      "case_line": 146,
+      "comment_line": 148,
+      "locator": "修足儒者",
+      "target": "XJ-NKZY-C-V1-P039-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "疏者推測所用敗毒劑含寒涼及不須升提原因，原案無具體成分。",
+      "new_case": false
+    },
+    {
+      "id": "B58-BS-13",
+      "case_line": 149,
+      "comment_line": 151,
+      "locator": "薛己自述",
+      "target": "XJ-NKZY-C-V1-P040-1",
+      "target_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+      "status": "strong_parallel",
+      "notes": "CORE P040-1含續段P041；評本合為一段。口舌如有瘡然/口苦如有瘡，壬寅病程省夜間齒脹與午前齒及肢體稍健等信息。疏者建議六味同進，非自述已服。",
+      "new_case": false,
+      "continued_source_ref": "XJ-NKZY-V1-P041",
+      "role": "author_self_case"
+    }
+  ],
+  "counts": {
+    "aligned": 13,
+    "core": 13,
+    "new_cases": 0,
+    "commentary_blocks": 13,
+    "cumulative_aligned": 41,
+    "cumulative_core": 39,
+    "cumulative_mingyi": 2
+  },
+  "limits": [
+    "webpage locator not fixed raw snapshot",
+    "no new image verification",
+    "no expert adjudication"
+  ]
+}
