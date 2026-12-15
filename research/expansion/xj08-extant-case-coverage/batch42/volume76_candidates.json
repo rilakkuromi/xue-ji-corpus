@@ -1,0 +1,688 @@
+{
+  "schema": "xj08-electronic-candidate-b42",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_076.txt",
+    "blob": "cd24e20a42ae5ccec96ca79798b2d30836c60afb",
+    "raw_lines": 835,
+    "offset_convention": "zero-based Unicode code points in each physical raw line before terminal ¶; exclusive end; page markers excluded",
+    "source_attribution": "Kanseki Repository KR3e0070; CC BY-SA 4.0 research derivative; source glyphs retained"
+  },
+  "coverage": "1–835 entire electronic volume 76 外科精要下, including 拾遺 and 附録; not proof of separate edition's 續補附録",
+  "counts": {
+    "all_occurrences": 10,
+    "xue_related_candidates": 4,
+    "quarantined": 6,
+    "roles": {
+      "prior_text_ambiguous": 1,
+      "prior_text": 4,
+      "first_person": 4,
+      "prior_formula_anecdote": 1
+    },
+    "noncase_notes": 6
+  },
+  "candidates": [
+    {
+      "candidate_id": "XJ08-WYG076-L0013",
+      "source_ref": "KR3e0070_076.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "cd24e20a42ae5ccec96ca79798b2d30836c60afb",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_076.txt#L13-L15",
+      "section": "論癰疽用麥飯石膏治效第三十九",
+      "leaf_start": "1a",
+      "leaf_end": "1a",
+      "role": "prior_text_ambiguous",
+      "working_text": "有患者因膿不潰以毒藥罨之其勢益甚毒延咽喉脚膝皆為不治余用此膏一夕頓潰",
+      "evidence_spans": [
+        {
+          "line": 13,
+          "leaf": "1a",
+          "start_char": 18,
+          "end_char_exclusive": 21,
+          "quote": "有患者"
+        },
+        {
+          "line": 14,
+          "leaf": "1a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "因膿不潰以毒藥罨之其勢益甚毒延咽喉脚膝皆為"
+        },
+        {
+          "line": 15,
+          "leaf": "1a",
+          "start_char": 0,
+          "end_char_exclusive": 10,
+          "quote": "不治余用此膏一夕頓潰"
+        }
+      ],
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG076-L0128",
+      "source_ref": "KR3e0070_076.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "cd24e20a42ae5ccec96ca79798b2d30836c60afb",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_076.txt#L128-L129",
+      "section": "論癰疽喉舌生瘡如菌第四十二",
+      "leaf_start": "7b",
+      "leaf_end": "7b",
+      "role": "prior_text",
+      "working_text": "向有患此症者諸法不效余用此藥一日而安",
+      "evidence_spans": [
+        {
+          "line": 128,
+          "leaf": "7b",
+          "start_char": 20,
+          "end_char_exclusive": 21,
+          "quote": "向"
+        },
+        {
+          "line": 129,
+          "leaf": "7b",
+          "start_char": 0,
+          "end_char_exclusive": 17,
+          "quote": "有患此症者諸法不效余用此藥一日而安"
+        }
+      ],
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG076-L0135",
+      "source_ref": "KR3e0070_076.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "cd24e20a42ae5ccec96ca79798b2d30836c60afb",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_076.txt#L135-L140",
+      "section": "論癰疽喉舌生瘡如菌第四十二",
+      "leaf_start": "8a",
+      "leaf_end": "8a",
+      "role": "first_person",
+      "working_text": "大尹王汝鄰兩足發熱吐痰如湧左尺數而無力余謂足三隂虚彼反服四物二陳黄栢知母之類喉舌作痛又服清熱敗毒之劑其舌如赤桃脉洪數而無力此脾肺復傷腎經虧甚虚火上炎水泛而為痰也當滋化源以生腎水遂用補中益氣湯六味地黄丸而愈",
+      "evidence_spans": [
+        {
+          "line": 135,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "大尹王汝鄰兩足發熱吐痰如湧左尺數而無力余"
+        },
+        {
+          "line": 136,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "謂足三隂虚彼反服四物二陳黄栢知母之類喉舌"
+        },
+        {
+          "line": 137,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "作痛又服清熱敗毒之劑其舌如赤桃脉洪數而無"
+        },
+        {
+          "line": 138,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "力此脾肺復傷腎經虧甚虚火上炎水泛而為痰也"
+        },
+        {
+          "line": 139,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "當滋化源以生腎水遂用補中益氣湯六味地黄丸"
+        },
+        {
+          "line": 140,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 3,
+          "quote": "而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG076-L0141",
+      "source_ref": "KR3e0070_076.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "cd24e20a42ae5ccec96ca79798b2d30836c60afb",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_076.txt#L141-L147",
+      "section": "論癰疽喉舌生瘡如菌第四十二",
+      "leaf_start": "8a",
+      "leaf_end": "8b",
+      "role": "first_person",
+      "working_text": "二守韓宗器不慎起居舌脹如菌痰湧便秘服芩連二陳之類脉浮而數欲針出血余謂此足三隂虧損之症且有形而不痛者陽之類也法當峻補其隂母損其血况虚浮之脉乎遂朝補脾肺夕滋腎肝而愈後因大勞面目俱赤遍身搔痒時已仲冬余曰大熱而甚寒之不寒是無水也乃用制火壯水之劑而愈",
+      "evidence_spans": [
+        {
+          "line": 141,
+          "leaf": "8a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "二守韓宗器不慎起居舌脹如菌痰湧便秘服芩連"
+        },
+        {
+          "line": 143,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "二陳之類脉浮而數欲針出血余謂此足三隂虧損"
+        },
+        {
+          "line": 144,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "之症且有形而不痛者陽之類也法當峻補其隂母"
+        },
+        {
+          "line": 145,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "損其血况虚浮之脉乎遂朝補脾肺夕滋腎肝而愈"
+        },
+        {
+          "line": 146,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "後因大勞面目俱赤遍身搔痒時已仲冬余曰大熱"
+        },
+        {
+          "line": 147,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "而甚寒之不寒是無水也乃用制火壯水之劑而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG076-L0148",
+      "source_ref": "KR3e0070_076.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "cd24e20a42ae5ccec96ca79798b2d30836c60afb",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_076.txt#L148-L153",
+      "section": "論癰疽喉舌生瘡如菌第四十二",
+      "leaf_start": "8b",
+      "leaf_end": "9a",
+      "role": "first_person",
+      "working_text": "揺城金允文舌脹吐痰反服降火化痰針刺出血便秘痰甚余診之左尺關洪數右寸關弦數用滋腎水生肝血益脾胃之劑諸症少愈因近火頓面赤身痒六脉弦數余謂此水竭火升之象難免于春二月矣於次年清明日果卒",
+      "evidence_spans": [
+        {
+          "line": 148,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "揺城金允文舌脹吐痰反服降火化痰針刺出血便"
+        },
+        {
+          "line": 149,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "秘痰甚余診之左尺關洪數右寸關弦數用滋腎水"
+        },
+        {
+          "line": 150,
+          "leaf": "8b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "生肝血益脾胃之劑諸症少愈因近火頓面赤身痒"
+        },
+        {
+          "line": 152,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "六脉弦數余謂此水竭火升之象難免于春二月矣"
+        },
+        {
+          "line": 153,
+          "leaf": "9a",
+          "start_char": 1,
+          "end_char_exclusive": 9,
+          "quote": "於次年清明日果卒"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG076-L0274",
+      "source_ref": "KR3e0070_076.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "cd24e20a42ae5ccec96ca79798b2d30836c60afb",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_076.txt#L274-L278",
+      "section": "論癰疽將安發熱作渴第四十八",
+      "leaf_start": "15b",
+      "leaf_end": "16a",
+      "role": "prior_text",
+      "working_text": "李氏云一貴人病疽未安而渴日飲水數升余用前方諸醫云此藥若能止渴我輩當不復業醫矣仍用木瓜烏梅等味渴愈甚用前方三日渴止久服氣血益壯飲食加倍",
+      "evidence_spans": [
+        {
+          "line": 274,
+          "leaf": "15b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "李氏云一貴人病疽未安而渴日飲水數升余用前方"
+        },
+        {
+          "line": 275,
+          "leaf": "15b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "諸醫云此藥若能止渴我輩當不復業醫矣仍用木瓜"
+        },
+        {
+          "line": 276,
+          "leaf": "15b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "烏梅等味渴愈甚用前方三日渴止久服氣血益壯飲"
+        },
+        {
+          "line": 278,
+          "leaf": "16a",
+          "start_char": 0,
+          "end_char_exclusive": 3,
+          "quote": "食加倍"
+        }
+      ],
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG076-L0339",
+      "source_ref": "KR3e0070_076.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "cd24e20a42ae5ccec96ca79798b2d30836c60afb",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_076.txt#L339-L342",
+      "section": "論癰疽服藥㨗徑第五十二",
+      "leaf_start": "19a",
+      "leaf_end": "19b",
+      "role": "prior_text",
+      "working_text": "有一貴人苦疽諸藥無效愚謂服山藥丸於五更初物欲未接之際腎門未開之時如法服三日脉症平復",
+      "evidence_spans": [
+        {
+          "line": 339,
+          "leaf": "19a",
+          "start_char": 4,
+          "end_char_exclusive": 21,
+          "quote": "有一貴人苦疽諸藥無效愚謂服山藥丸於"
+        },
+        {
+          "line": 341,
+          "leaf": "19b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "五更初物欲未接之際腎門未開之時如法服三日脉"
+        },
+        {
+          "line": 342,
+          "leaf": "19b",
+          "start_char": 0,
+          "end_char_exclusive": 3,
+          "quote": "症平復"
+        }
+      ],
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG076-L0396",
+      "source_ref": "KR3e0070_076.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "cd24e20a42ae5ccec96ca79798b2d30836c60afb",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_076.txt#L396-L398",
+      "section": "調節飲食當平胃氣論第五十三",
+      "leaf_start": "22b",
+      "leaf_end": "22b",
+      "role": "prior_text",
+      "working_text": "有一貴人苦疽用藥失序脾虚不食余欲用嘉禾散或云内有丁沉香乃别服藥不效仍用前散飲食頓進",
+      "evidence_spans": [
+        {
+          "line": 396,
+          "leaf": "22b",
+          "start_char": 10,
+          "end_char_exclusive": 21,
+          "quote": "有一貴人苦疽用藥失序脾"
+        },
+        {
+          "line": 397,
+          "leaf": "22b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "虚不食余欲用嘉禾散或云内有丁沉香乃别服藥不"
+        },
+        {
+          "line": 398,
+          "leaf": "22b",
+          "start_char": 0,
+          "end_char_exclusive": 9,
+          "quote": "效仍用前散飲食頓進"
+        }
+      ],
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG076-L0593",
+      "source_ref": "KR3e0070_076.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "cd24e20a42ae5ccec96ca79798b2d30836c60afb",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_076.txt#L593-L594",
+      "section": "癰疽經驗雜方",
+      "leaf_start": "33b",
+      "leaf_end": "33b",
+      "role": "prior_formula_anecdote",
+      "working_text": "有人患此已破服兩劑瘡即合",
+      "evidence_spans": [
+        {
+          "line": 593,
+          "leaf": "33b",
+          "start_char": 14,
+          "end_char_exclusive": 21,
+          "quote": "有人患此已破服"
+        },
+        {
+          "line": 594,
+          "leaf": "33b",
+          "start_char": 0,
+          "end_char_exclusive": 5,
+          "quote": "兩劑瘡即合"
+        }
+      ],
+      "attribution_status": "quarantined_non_xue_clinician",
+      "included_in_xue_related_candidate_count": false,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ08-WYG076-L0612",
+      "source_ref": "KR3e0070_076.txt",
+      "source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+      "source_blob": "cd24e20a42ae5ccec96ca79798b2d30836c60afb",
+      "source_url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_076.txt#L612-L615",
+      "section": "拾遺",
+      "leaf_start": "34b",
+      "leaf_end": "34b",
+      "role": "first_person",
+      "working_text": "嘗治少叅史南湖孫隂囊赤腫余作胎毒治之而瘥後患發熱痰𠻳見症不一難以明狀遂胗其母有鬱火血熱之症乃用解毒消肝等藥子母俱服而愈",
+      "evidence_spans": [
+        {
+          "line": 612,
+          "leaf": "34b",
+          "start_char": 13,
+          "end_char_exclusive": 21,
+          "quote": "嘗治少叅史南湖孫"
+        },
+        {
+          "line": 613,
+          "leaf": "34b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "隂囊赤腫余作胎毒治之而瘥後患發熱痰𠻳見症"
+        },
+        {
+          "line": 614,
+          "leaf": "34b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "不一難以明狀遂胗其母有鬱火血熱之症乃用解"
+        },
+        {
+          "line": 615,
+          "leaf": "34b",
+          "start_char": 1,
+          "end_char_exclusive": 12,
+          "quote": "毒消肝等藥子母俱服而愈"
+        }
+      ],
+      "attribution_status": "Xue_annotation_context_pending_author_adjudication",
+      "included_in_xue_related_candidate_count": true,
+      "case_boundary_status": "electronic_first_pass_pending",
+      "scan_verification_status": "not_started",
+      "cross_work_review": "pending",
+      "expert_review_status": "not_reviewed",
+      "retrieval_status": "needs_review"
+    }
+  ],
+  "noncase_notes": [
+    {
+      "kind": "generalized_experience",
+      "evidence_spans": [
+        {
+          "line": 21,
+          "leaf": "1b",
+          "start_char": 17,
+          "end_char_exclusive": 21,
+          "quote": "余嘗治初"
+        },
+        {
+          "line": 22,
+          "leaf": "1b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "結未成膿者托而散之已成欲作膿者托而腐之膿"
+        },
+        {
+          "line": 23,
+          "leaf": "1b",
+          "start_char": 1,
+          "end_char_exclusive": 17,
+          "quote": "成未潰者托而開之膿已潰者托而斂之"
+        }
+      ],
+      "working_text": "余嘗治初結未成膿者托而散之已成欲作膿者托而腐之膿成未潰者托而開之膿已潰者托而斂之"
+    },
+    {
+      "kind": "prior_text_multiple_patients_group",
+      "evidence_spans": [
+        {
+          "line": 213,
+          "leaf": "12a",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "李氏云近有數人病背疽或先寒後熱先熱後寒或連"
+        },
+        {
+          "line": 215,
+          "leaf": "12b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "日或間日必嘔痰大汗而止皆用柴胡恒山不應余謂"
+        },
+        {
+          "line": 216,
+          "leaf": "12b",
+          "start_char": 0,
+          "end_char_exclusive": 21,
+          "quote": "此因脾氣不正復感寒邪痰盛而作遂先用不換金正"
+        },
+        {
+          "line": 217,
+          "leaf": "12b",
+          "start_char": 0,
+          "end_char_exclusive": 16,
+          "quote": "氣散次用排膿内補散木香湯三日即愈"
+        }
+      ],
+      "working_text": "李氏云近有數人病背疽或先寒後熱先熱後寒或連日或間日必嘔痰大汗而止皆用柴胡恒山不應余謂此因脾氣不正復感寒邪痰盛而作遂先用不換金正氣散次用排膿内補散木香湯三日即愈"
+    },
+    {
+      "kind": "generalized_experience",
+      "evidence_spans": [
+        {
+          "line": 597,
+          "leaf": "33b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "治初起濕熱壅滯未成膿作痛或小便澀滯者用龍"
+        },
+        {
+          "line": 598,
+          "leaf": "33b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "膽㵼肝湯腫痛焮盛仙方活命飲並以製甘草佐之"
+        },
+        {
+          "line": 599,
+          "leaf": "33b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "若不能成膿或不潰者用八珍散主之若膿已成者"
+        },
+        {
+          "line": 600,
+          "leaf": "33b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "急針之欲其生肌收斂腎虚者六味地黄丸血虚者"
+        },
+        {
+          "line": 602,
+          "leaf": "34a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "四物皆參术氣虚者四君加芎歸脾虚者補中益氣"
+        },
+        {
+          "line": 603,
+          "leaf": "34a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "湯氣血俱虚者八珍湯大補湯若用寒涼消毒則誤"
+        },
+        {
+          "line": 604,
+          "leaf": "34a",
+          "start_char": 1,
+          "end_char_exclusive": 12,
+          "quote": "矣(治驗見外/科樞要)"
+        }
+      ],
+      "working_text": "治初起濕熱壅滯未成膿作痛或小便澀滯者用龍膽㵼肝湯腫痛焮盛仙方活命飲並以製甘草佐之若不能成膿或不潰者用八珍散主之若膿已成者急針之欲其生肌收斂腎虚者六味地黄丸血虚者四物皆參术氣虚者四君加芎歸脾虚者補中益氣湯氣血俱虚者八珍湯大補湯若用寒涼消毒則誤矣(治驗見外/科樞要)"
+    },
+    {
+      "kind": "explicit_cross_reference",
+      "evidence_spans": [
+        {
+          "line": 615,
+          "leaf": "34b",
+          "start_char": 12,
+          "end_char_exclusive": 21,
+          "quote": "(詳見保/嬰撮要)"
+        }
+      ],
+      "working_text": "(詳見保/嬰撮要)"
+    },
+    {
+      "kind": "generalized_experience",
+      "evidence_spans": [
+        {
+          "line": 642,
+          "leaf": "36a",
+          "start_char": 13,
+          "end_char_exclusive": 21,
+          "quote": "余嘗以治前症青腫"
+        },
+        {
+          "line": 643,
+          "leaf": "36a",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "不散死肉不潰佐以健脾胃之藥其功尤㨗此内外"
+        },
+        {
+          "line": 644,
+          "leaf": "36a",
+          "start_char": 1,
+          "end_char_exclusive": 6,
+          "quote": "所以合一也"
+        }
+      ],
+      "working_text": "余嘗以治前症青腫不散死肉不潰佐以健脾胃之藥其功尤㨗此内外所以合一也"
+    },
+    {
+      "kind": "multiple_patients_group_not_counted",
+      "evidence_spans": [
+        {
+          "line": 672,
+          "leaf": "37b",
+          "start_char": 1,
+          "end_char_exclusive": 21,
+          "quote": "錦衣楊永興厨下夜間囘禄凡睡此房已死將死者"
+        },
+        {
+          "line": 674,
+          "leaf": "38a",
+          "start_char": 1,
+          "end_char_exclusive": 10,
+          "quote": "灌以蘿蔔汁良久悉愈"
+        }
+      ],
+      "working_text": "錦衣楊永興厨下夜間囘禄凡睡此房已死將死者灌以蘿蔔汁良久悉愈"
+    }
+  ],
+  "verification": {
+    "nonoverlap": "pass",
+    "covered_code_points": 902,
+    "scan": "not_started",
+    "cross_work": "pending",
+    "independent_patients": null
+  }
+}
