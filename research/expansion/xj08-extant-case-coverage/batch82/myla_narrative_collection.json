@@ -1,0 +1,3022 @@
+{
+  "batch": "B82",
+  "work": "名醫類案",
+  "date": "2026-12-16",
+  "source_index_blob": "03d62f5a661396e62a780446c4f41d0cc7e45982",
+  "source_index": "batch61/mingyi_leian_recall.jsonl",
+  "method": "逐一檢視91個既有原文窗口的案首、案尾及署名，按具體文字錨點剝離明顯案尾泛論、篇題或編評；不重做相似比對。坐標為既有窗口對應原始物理行及1-based碼點列（本批未獨立取回上游文件）。原括注保留，不能視為病歷；未做全書匿名承接補漏。",
+  "license": "Kanripo organizational CC BY-SA 4.0; 原源、固定提交及blob沿既有索引",
+  "counts": {
+    "reviewed_windows": 91,
+    "case_bearing_windows": 88,
+    "excluded_other_doctor_theory": 3,
+    "tail_separated": 21,
+    "independent_patients": null
+  },
+  "records": [
+    {
+      "source_window_id": "XJ08-MYLA-WYG001-L0212",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_001.txt",
+        "blob": "a5d2b712a7d3288727de92f3fe8f5226c8f6ddab",
+        "first_line": 212,
+        "last_line": 226,
+        "first_leaf": "KR3e0075_WYG_001-12a",
+        "last_leaf": "KR3e0075_WYG_001-13a"
+      },
+      "record_id": "XJ08-MYLA-WYG001-L0212-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治王進士因勞役失於調養忽然昏憒此元氣虚火妄動挾痰而作急令灌童便(童便/妙)神思漸爽更用參茋各五錢芎歸各三錢元參柴胡山梔炙甘草各一錢服之稍定察其形倦甚又以十全大補加五味麥門冬治之而安(先生得手處在認症/確未到處在不言脈)",
+      "span": {
+        "start": {
+          "line": 212,
+          "column": 1
+        },
+        "end": {
+          "line": 217,
+          "column": 27
+        }
+      },
+      "noncase_tail": {
+        "text": "凡人元氣素弱或因起居失宜或因飲食勞倦或因用心太過致遺精白濁自汗盜汗或内熱晡熱潮熱發熱或口乾作渴喉痛舌裂或胸乳膨脹脇肋作痛或頭頸時痛眩暈目花或心神不寧寤而不寐或小便赤澁莖中作痛或便溺餘滴臍腹隂冷或形容不充肢體畏寒或鼻氣急促或更有一切熱症皆是無根虚火但服前湯固其根本(琇按無外感/者可遵其法)諸証自息若攻其風熱則誤矣",
+        "start": {
+          "line": 217,
+          "column": 28
+        },
+        "end": {
+          "line": 226,
+          "column": 4
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG001-L0429",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_001.txt",
+        "blob": "a5d2b712a7d3288727de92f3fe8f5226c8f6ddab",
+        "first_line": 429,
+        "last_line": 436,
+        "first_leaf": "KR3e0075_WYG_001-24a",
+        "last_leaf": "KR3e0075_WYG_001-24b"
+      },
+      "record_id": "XJ08-MYLA-WYG001-L0429-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治鴻臚蘇龍溪患傷風咳𠻳氣喘鼻塞流涕用參蘇飲一劑以散寒邪更用補中益氣湯以實腠理而愈後因勞怒仍作自用前飲益甚加黄連枳實腹脹不食小便短少服二陳四苓前症愈劇小便不通薛曰脾脹不食脾胃虚也小便短少肺腎虚也悉因攻伐所致投以六君加黄茋炮薑五味二劑諸症頓退再用補中益氣加炮薑五味數劑全愈",
+      "span": {
+        "start": {
+          "line": 429,
+          "column": 1
+        },
+        "end": {
+          "line": 436,
+          "column": 17
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG001-L1685",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_001.txt",
+        "blob": "a5d2b712a7d3288727de92f3fe8f5226c8f6ddab",
+        "first_line": 1685,
+        "last_line": 1687,
+        "first_leaf": "KR3e0075_WYG_001-94a",
+        "last_leaf": "KR3e0075_WYG_001-94a"
+      },
+      "record_id": "XJ08-MYLA-WYG001-L1685-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治少宰李蒲汀誤服發散之藥耗損元氣患處不消體倦惡寒食少口乾薛用補中益氣加桔梗用托裏消毒散而全愈",
+      "span": {
+        "start": {
+          "line": 1685,
+          "column": 1
+        },
+        "end": {
+          "line": 1687,
+          "column": 8
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG002-L0329",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_002.txt",
+        "blob": "4c52e9314da9fbf3d2d5ac0ead70b4dffec302f8",
+        "first_line": 329,
+        "last_line": 334,
+        "first_leaf": "KR3e0075_WYG_002-18b",
+        "last_leaf": "KR3e0075_WYG_002-19a"
+      },
+      "record_id": "XJ08-MYLA-WYG002-L0329-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治一儒者素勤苦惡風寒(表/)鼻流清涕(表/)寒噤(虚/)噴嚏表薛曰此脾肺氣虚不能實腠理彼不信服祛風之藥肢體麻倦(虚/)痰涎自出(寒/)殊類中風薛曰此因風劑耗散元氣隂火乗其土位遂以補中益氣加麥冬五味治之而愈",
+      "span": {
+        "start": {
+          "line": 329,
+          "column": 1
+        },
+        "end": {
+          "line": 334,
+          "column": 9
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG002-L0722",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_002.txt",
+        "blob": "4c52e9314da9fbf3d2d5ac0ead70b4dffec302f8",
+        "first_line": 722,
+        "last_line": 728,
+        "first_leaf": "KR3e0075_WYG_002-40b",
+        "last_leaf": "KR3e0075_WYG_002-41a"
+      },
+      "record_id": "XJ08-MYLA-WYG002-L0722-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治廷評張汝言胸膈作痞飲食難化服枳术丸久而形體消瘦發熱口乾脉浮大而㣲用補中益氣加薑桂諸症悉退惟見脾胃虚寒遂用八味丸補命門火不月而飲食進三月而形充",
+      "span": {
+        "start": {
+          "line": 722,
+          "column": 1
+        },
+        "end": {
+          "line": 725,
+          "column": 14
+        }
+      },
+      "noncase_tail": {
+        "text": "此症若不用前丸多變腹脹喘促腿足浮腫小便淋瀝等症急用加減腎氣丸亦有得生者",
+        "start": {
+          "line": 725,
+          "column": 15
+        },
+        "end": {
+          "line": 728,
+          "column": 9
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG002-L1226",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_002.txt",
+        "blob": "4c52e9314da9fbf3d2d5ac0ead70b4dffec302f8",
+        "first_line": 1226,
+        "last_line": 1231,
+        "first_leaf": "KR3e0075_WYG_002-68b",
+        "last_leaf": "KR3e0075_WYG_002-69a"
+      },
+      "record_id": "XJ08-MYLA-WYG002-L1226-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治大尹沈用之不時發熱日飲冰水數碗寒藥二劑熱渴益甚形體日瘦尺脉洪大而數時或無力王太僕曰熱之不熱責其無火寒之不寒責其無水又云倐熱往来是無火也時作時止是無水也法當補腎用加減八味丸不月而愈",
+      "span": {
+        "start": {
+          "line": 1226,
+          "column": 1
+        },
+        "end": {
+          "line": 1230,
+          "column": 12
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG003-L0242",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_003.txt",
+        "blob": "617503a676fbc42146bb491d706ba691f3901d9e",
+        "first_line": 242,
+        "last_line": 246,
+        "first_leaf": "KR3e0075_WYG_003-14a",
+        "last_leaf": "KR3e0075_WYG_003-14a"
+      },
+      "record_id": "XJ08-MYLA-WYG003-L0242-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治一儒者背腫一塊按之則軟(軟則/非毒)肉色如故飲食如常勞則吐痰體倦此脾虚而痰滯用補中益氣加茯苓半夏少加𦍑活(加𦍑活/㪚鬰妙)外用隂陽㪚以薑汁調搽而消後因勞頭暈作嘔仍以前藥去羗活加蔓荆子而愈",
+      "span": {
+        "start": {
+          "line": 242,
+          "column": 1
+        },
+        "end": {
+          "line": 246,
+          "column": 5
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG003-L0706",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_003.txt",
+        "blob": "617503a676fbc42146bb491d706ba691f3901d9e",
+        "first_line": 706,
+        "last_line": 711,
+        "first_leaf": "KR3e0075_WYG_003-39b",
+        "last_leaf": "KR3e0075_WYG_003-40a"
+      },
+      "record_id": "XJ08-MYLA-WYG003-L0706-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治大參李北泉時吐痰涎内熱作渴肢體倦怠勞而足熱用清氣化痰益甚薛曰此腎水泛而為痰法當補腎不信更進滾痰丸一服吐瀉不止飲食不入頭暈眼閉始信薛言用六君子湯數劑胃氣漸復却用六味丸月餘諸症悉愈",
+      "span": {
+        "start": {
+          "line": 706,
+          "column": 1
+        },
+        "end": {
+          "line": 711,
+          "column": 11
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG003-L1116",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_003.txt",
+        "blob": "617503a676fbc42146bb491d706ba691f3901d9e",
+        "first_line": 1116,
+        "last_line": 1119,
+        "first_leaf": "KR3e0075_WYG_003-62b",
+        "last_leaf": "KR3e0075_WYG_003-62b"
+      },
+      "record_id": "XJ08-MYLA-WYG003-L1116-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治一婦人久瘧形體怯弱内熱晡熱自汗盜汗飲食少思月事不行服通經丸虚症悉具此因虚而致瘧因瘧而致經閉用補中益氣湯及六味丸各百餘劑瘧愈而經行矣",
+      "span": {
+        "start": {
+          "line": 1116,
+          "column": 1
+        },
+        "end": {
+          "line": 1119,
+          "column": 8
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG004-L0252",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_004.txt",
+        "blob": "5ad16562c594f9a3a485cdde36fb3bdbb8819d48",
+        "first_line": 252,
+        "last_line": 259,
+        "first_leaf": "KR3e0075_WYG_004-14b",
+        "last_leaf": "KR3e0075_WYG_004-15a"
+      },
+      "record_id": "XJ08-MYLA-WYG004-L0252-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治進士劉華甫停食腹痛泄黄吐痰服二陳山梔黄連枳實之類其症益甚左闗弦𦂳(諸𦂳/為寒)右闗弦長乃肝木剋脾土用六君加木香治之而愈",
+      "span": {
+        "start": {
+          "line": 252,
+          "column": 1
+        },
+        "end": {
+          "line": 254,
+          "column": 18
+        }
+      },
+      "noncase_tail": {
+        "text": "若食已消而泄未已宜用異功散以補脾胃如不應用補中益氣升發陽氣凡泄利色黄脾土虧損真氣下陷必用前湯加木香豆蔲温補如不應當補其母宜八味丸",
+        "start": {
+          "line": 254,
+          "column": 19
+        },
+        "end": {
+          "line": 258,
+          "column": 2
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG004-L0271",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_004.txt",
+        "blob": "5ad16562c594f9a3a485cdde36fb3bdbb8819d48",
+        "first_line": 271,
+        "last_line": 273,
+        "first_leaf": "KR3e0075_WYG_004-15b",
+        "last_leaf": "KR3e0075_WYG_004-15b"
+      },
+      "record_id": "XJ08-MYLA-WYG004-L0271-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治一儒者善飲便滑溺濇食減胸滿腿足漸腫症屬脾腎虚寒用加減金匱腎氣丸食進腫消更用八味丸胃强脾健而愈",
+      "span": {
+        "start": {
+          "line": 271,
+          "column": 1
+        },
+        "end": {
+          "line": 273,
+          "column": 9
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG004-L0600",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_004.txt",
+        "blob": "5ad16562c594f9a3a485cdde36fb3bdbb8819d48",
+        "first_line": 600,
+        "last_line": 606,
+        "first_leaf": "KR3e0075_WYG_004-33b",
+        "last_leaf": "KR3e0075_WYG_004-34a"
+      },
+      "record_id": "XJ08-MYLA-WYG004-L0600-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治一婦人五月患痢日夜無度(虚/)小腹墜痛發熱悪寒用六君子湯送香連丸二服漸愈仍以前湯送四神丸四服全愈至七月中怠惰嗜臥四肢不収體重節痛口舌乾燥飲食無味大便不實小便頻數灑淅悪寒悽慘不樂此脾肺之虚而陽氣寒不伸也用升陽益胃湯而痊",
+      "span": {
+        "start": {
+          "line": 600,
+          "column": 1
+        },
+        "end": {
+          "line": 606,
+          "column": 8
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG004-L0742",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_004.txt",
+        "blob": "5ad16562c594f9a3a485cdde36fb3bdbb8819d48",
+        "first_line": 742,
+        "last_line": 746,
+        "first_leaf": "KR3e0075_WYG_004-41b",
+        "last_leaf": "KR3e0075_WYG_004-42a"
+      },
+      "record_id": "XJ08-MYLA-WYG004-L0742-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治大司馬王浚川嘔吐宿滯臍腹痛甚手足俱冷脉微細用附子理中丸一服愈甚脉浮大按之而細用參附湯一劑而愈",
+      "span": {
+        "start": {
+          "line": 742,
+          "column": 1
+        },
+        "end": {
+          "line": 744,
+          "column": 9
+        }
+      },
+      "noncase_tail": {
+        "text": "(用而愈甚復投而愈始信藥力/有輕重耳今人用而不愈即不)(肯再投矣欲其/疾之瘳也難哉)",
+        "start": {
+          "line": 744,
+          "column": 10
+        },
+        "end": {
+          "line": 746,
+          "column": 16
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG004-L1037",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_004.txt",
+        "blob": "5ad16562c594f9a3a485cdde36fb3bdbb8819d48",
+        "first_line": 1037,
+        "last_line": 1043,
+        "first_leaf": "KR3e0075_WYG_004-58a",
+        "last_leaf": "KR3e0075_WYG_004-58b"
+      },
+      "record_id": "XJ08-MYLA-WYG004-L1037-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治一儒者面色痿黃胸膈不利吞酸噯腐恪服理氣化痰之藥大便不實食少體倦此脾胃虚寒用六君加炮薑木香漸愈更兼用四神丸而元氣復",
+      "span": {
+        "start": {
+          "line": 1037,
+          "column": 1
+        },
+        "end": {
+          "line": 1039,
+          "column": 19
+        }
+      },
+      "noncase_tail": {
+        "text": "此症若中氣虚弱者用人參理中湯或補中益氣加木香乾薑不應送左金丸或越鞠丸若中氣虚寒必加附子或附子理中湯無有不愈",
+        "start": {
+          "line": 1039,
+          "column": 20
+        },
+        "end": {
+          "line": 1043,
+          "column": 12
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG004-L1250",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_004.txt",
+        "blob": "5ad16562c594f9a3a485cdde36fb3bdbb8819d48",
+        "first_line": 1250,
+        "last_line": 1255,
+        "first_leaf": "KR3e0075_WYG_004-70a",
+        "last_leaf": "KR3e0075_WYG_004-70a"
+      },
+      "record_id": "XJ08-MYLA-WYG004-L1250-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治儒者痢後兩足浮腫胸腹脹滿小便短少用分利之劑遍身腫兼氣喘(非水腫而分利之/則氣愈傷而喘作)薛曰兩足浮腫脾氣下陷也胸腹脹滿脾虚作痞也小便短少肺不能生腎也身腫氣喘脾不能生肺也用補中益氣湯加附子而愈半載後因飲食勞倦兩目浮腫小便短少仍服前藥頓愈",
+      "span": {
+        "start": {
+          "line": 1250,
+          "column": 1
+        },
+        "end": {
+          "line": 1255,
+          "column": 10
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG005-L0416",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_005.txt",
+        "blob": "a0cef82e7f57cbe70699f22199f43d49cb2a35d8",
+        "first_line": 416,
+        "last_line": 419,
+        "first_leaf": "KR3e0075_WYG_005-23b",
+        "last_leaf": "KR3e0075_WYG_005-23b"
+      },
+      "record_id": "XJ08-MYLA-WYG005-L0416-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治州守王用之先因肚腹膨脹飲食少思服二陳枳實之類小便不利大便不實咳嗽腹脹用淡滲破氣之劑手足俱冷此足三陰虚寒之症也用金匱腎氣丸不月而康",
+      "span": {
+        "start": {
+          "line": 416,
+          "column": 1
+        },
+        "end": {
+          "line": 419,
+          "column": 7
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG005-L0793",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_005.txt",
+        "blob": "a0cef82e7f57cbe70699f22199f43d49cb2a35d8",
+        "first_line": 793,
+        "last_line": 811,
+        "first_leaf": "KR3e0075_WYG_005-44b",
+        "last_leaf": "KR3e0075_WYG_005-45b"
+      },
+      "record_id": "XJ08-MYLA-WYG005-L0793-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治大司徒許函谷在南銀臺時因勞發熱小便自遺或時不利薛作肝火陰挺不能約制午前用補中益氣湯加山藥黄柏知母午後服地黄丸月餘諸症悉退",
+      "span": {
+        "start": {
+          "line": 793,
+          "column": 1
+        },
+        "end": {
+          "line": 796,
+          "column": 2
+        }
+      },
+      "noncase_tail": {
+        "text": "此症設服燥劑而頻數或不利用四物麥冬五味甘草若數而黄用四物加山茱萸黄柏知母五味麥冬若肺虚而短少用補中益氣加山藥麥冬若陰挺痿痺而頻數用地黄丸若熱結膀胱而不利用五淋散若脾肺燥不能化生用黄芩清肺飲若膀胱陰虚陽無以生而淋瀝用滋腎丸(博按此叚原刻/脫去二十四字)若膀胱陽虛陰無以化而淋濇用六味丸若轉筋小便不通或喘急欲死不問男女孕婦急用八味丸緩則不救若老人陰痿思色精不出而内敗小便道濇痛如淋用加減八味丸料加車前牛膝若老人精已竭而復耗之大小便道牽痛愈痛愈欲便愈便則愈痛亦治以前藥不應急加附子若喘嗽吐痰腿足冷腫腰骨大痛面目浮腫太陽作痛亦治以前藥若痛愈而小便仍濇宜用加減八味丸以緩治之可也",
+        "start": {
+          "line": 796,
+          "column": 3
+        },
+        "end": {
+          "line": 811,
+          "column": 17
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG005-L1046",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_005.txt",
+        "blob": "a0cef82e7f57cbe70699f22199f43d49cb2a35d8",
+        "first_line": 1046,
+        "last_line": 1052,
+        "first_leaf": "KR3e0075_WYG_005-58b",
+        "last_leaf": "KR3e0075_WYG_005-59a"
+      },
+      "record_id": "XJ08-MYLA-WYG005-L1046-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治大尹劉孟春素有痰兩臂頓麻兩目流泪服祛風化痰藥痰愈甚臂反痛不能伸手指俱攣(琇按火/極似風)(祛之而愈煽火盛生痰/化之而轉劇勢所必然)薛曰麻屬氣虚因前藥而復傷肝火盛而筋攣耳況風自火出當補脾肺滋腎水則風自息熱自退痰自清遂用六味地黄丸補中益氣湯不三月而愈",
+      "span": {
+        "start": {
+          "line": 1046,
+          "column": 1
+        },
+        "end": {
+          "line": 1052,
+          "column": 8
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG006-L0102",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_006.txt",
+        "blob": "2bc24e37360b20dd51bab3a8d0eb8735c695bebd",
+        "first_line": 102,
+        "last_line": 103,
+        "first_leaf": "KR3e0075_WYG_006-6a",
+        "last_leaf": "KR3e0075_WYG_006-6a"
+      },
+      "record_id": "XJ08-MYLA-WYG006-L0102-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治尚寳劉毅齋怒則太陽作痛(虚/)用小柴胡加茯苓山梔以清肝火更用六味以生腎水更不復作",
+      "span": {
+        "start": {
+          "line": 102,
+          "column": 1
+        },
+        "end": {
+          "line": 103,
+          "column": 20
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG006-L0595",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_006.txt",
+        "blob": "2bc24e37360b20dd51bab3a8d0eb8735c695bebd",
+        "first_line": 595,
+        "last_line": 598,
+        "first_leaf": "KR3e0075_WYG_006-33b",
+        "last_leaf": "KR3e0075_WYG_006-33b"
+      },
+      "record_id": "XJ08-MYLA-WYG006-L0595-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治唐儀部胸内作痛月餘腹亦痛左關弦長右關弦𦂳此脾虚肝邪所乗以補中益氣湯加半夏木香二劑而愈又用六君子湯二劑而安此面色黄中見青",
+      "span": {
+        "start": {
+          "line": 595,
+          "column": 1
+        },
+        "end": {
+          "line": 598,
+          "column": 2
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG006-L0725",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_006.txt",
+        "blob": "2bc24e37360b20dd51bab3a8d0eb8735c695bebd",
+        "first_line": 725,
+        "last_line": 731,
+        "first_leaf": "KR3e0075_WYG_006-40b",
+        "last_leaf": "KR3e0075_WYG_006-41a"
+      },
+      "record_id": "XJ08-MYLA-WYG006-L0725-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治一婦人脇下腫痛色赤寒熱用小柴胡加芍藥山梔川芎以清肝火而愈但經行之後患處仍痛用八珍湯以補氣血而安",
+      "span": {
+        "start": {
+          "line": 725,
+          "column": 1
+        },
+        "end": {
+          "line": 728,
+          "column": 10
+        }
+      },
+      "noncase_tail": {
+        "text": "若因肝膽二經血燥所致當用小柴胡加山梔膽草芎歸主之久而脾胃虚弱補中益氣為主若兼氣鬱傷脾間以歸脾湯朝寒暮熱飲食少思須以逍遙散為主",
+        "start": {
+          "line": 728,
+          "column": 11
+        },
+        "end": {
+          "line": 731,
+          "column": 12
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG006-L0959",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_006.txt",
+        "blob": "2bc24e37360b20dd51bab3a8d0eb8735c695bebd",
+        "first_line": 959,
+        "last_line": 961,
+        "first_leaf": "KR3e0075_WYG_006-53b",
+        "last_leaf": "KR3e0075_WYG_006-54a"
+      },
+      "record_id": "XJ08-MYLA-WYG006-L0959-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治一婦人腿患筋攣骨痛諸藥不應脉𦂳用大防風湯二劑(大防風湯八珍加附子/羌防牛膝杜仲黄茋)頓退又二劑而安(汗/)",
+      "span": {
+        "start": {
+          "line": 959,
+          "column": 1
+        },
+        "end": {
+          "line": 960,
+          "column": 36
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG006-L0978",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_006.txt",
+        "blob": "2bc24e37360b20dd51bab3a8d0eb8735c695bebd",
+        "first_line": 978,
+        "last_line": 981,
+        "first_leaf": "KR3e0075_WYG_006-54b",
+        "last_leaf": "KR3e0075_WYG_006-55a"
+      },
+      "record_id": "XJ08-MYLA-WYG006-L0978-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治閣老靳介庵脚指縫作癢出水腫焮脚面敷止癢之藥不應服除溼之藥益甚薛診之曰陰虚溼熱下注也用六味地黄補中益氣而愈",
+      "span": {
+        "start": {
+          "line": 978,
+          "column": 1
+        },
+        "end": {
+          "line": 981,
+          "column": 15
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG006-L1005",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_006.txt",
+        "blob": "2bc24e37360b20dd51bab3a8d0eb8735c695bebd",
+        "first_line": 1005,
+        "last_line": 1019,
+        "first_leaf": "KR3e0075_WYG_006-56a",
+        "last_leaf": "KR3e0075_WYG_006-57a"
+      },
+      "record_id": null,
+      "status": "other_doctor_case_with_xue_theory",
+      "role": "他醫案含薛氏理論",
+      "source_text": null,
+      "span": null,
+      "noncase_tail": null,
+      "review_note": "江應宿治程文學子；薛氏語為通論",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG007-L0287",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_007.txt",
+        "blob": "ed2ce0e1078784b650932b1cf4e34b8f7f735520",
+        "first_line": 287,
+        "last_line": 290,
+        "first_leaf": "KR3e0075_WYG_007-16b",
+        "last_leaf": "KR3e0075_WYG_007-16b"
+      },
+      "record_id": "XJ08-MYLA-WYG007-L0287-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治地官陳用之患痄腮服發散之劑寒熱已退腫毒不消欲作膿也用託裏消毒散而膿成又用託裏散而毒潰但膿清作渴用八珍加麥門五味三十餘劑而愈",
+      "span": {
+        "start": {
+          "line": 287,
+          "column": 1
+        },
+        "end": {
+          "line": 290,
+          "column": 5
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG007-L0348",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_007.txt",
+        "blob": "ed2ce0e1078784b650932b1cf4e34b8f7f735520",
+        "first_line": 348,
+        "last_line": 351,
+        "first_leaf": "KR3e0075_WYG_007-19b",
+        "last_leaf": "KR3e0075_WYG_007-20a"
+      },
+      "record_id": "XJ08-MYLA-WYG007-L0348-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治文選姚海山耳根赤腫寒熱作痛属三焦風熱但中氣素虚以補中益氣加山梔炒芩牛蒡子而愈",
+      "span": {
+        "start": {
+          "line": 348,
+          "column": 1
+        },
+        "end": {
+          "line": 351,
+          "column": 2
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG007-L0514",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_007.txt",
+        "blob": "ed2ce0e1078784b650932b1cf4e34b8f7f735520",
+        "first_line": 514,
+        "last_line": 516,
+        "first_leaf": "KR3e0075_WYG_007-29a",
+        "last_leaf": "KR3e0075_WYG_007-29a"
+      },
+      "record_id": "XJ08-MYLA-WYG007-L0514-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治一儒者因飲食勞役及惱怒髮脱落薛以為勞傷精血隂火上炎所致用補中益氣加麥冬五味及六味地黄丸加五味睂髮頓生如故",
+      "span": {
+        "start": {
+          "line": 514,
+          "column": 1
+        },
+        "end": {
+          "line": 516,
+          "column": 15
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG007-L0769",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_007.txt",
+        "blob": "ed2ce0e1078784b650932b1cf4e34b8f7f735520",
+        "first_line": 769,
+        "last_line": 779,
+        "first_leaf": "KR3e0075_WYG_007-43a",
+        "last_leaf": "KR3e0075_WYG_007-43b"
+      },
+      "record_id": "XJ08-MYLA-WYG007-L0769-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治給事張禹功目赤不明服袪風散熱藥反畏明重聽脉大而虚此因勞心過度飲食失節以補中益氣加茯神酸棗仁山藥山茱萸五味頓愈又勞役復甚用十全大補兼以前藥漸愈却用補中益氣加前藥而痊",
+      "span": {
+        "start": {
+          "line": 769,
+          "column": 1
+        },
+        "end": {
+          "line": 774,
+          "column": 4
+        }
+      },
+      "noncase_tail": {
+        "text": "東垣云諸經脉絡皆走於面而行空竅其清氣散於目而為精走於耳而為聴若心煩事冗飲食失節脾胃虚損心火太甚百脉沸騰邪害孔竅而失明矣况脾為諸隂之首目為血脉之宗脾虚則五蔵之精氣皆失其所若不理脾胃不養神血乃治標而不治本也",
+        "start": {
+          "line": 774,
+          "column": 5
+        },
+        "end": {
+          "line": 779,
+          "column": 5
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG007-L1009",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_007.txt",
+        "blob": "ed2ce0e1078784b650932b1cf4e34b8f7f735520",
+        "first_line": 1009,
+        "last_line": 1010,
+        "first_leaf": "KR3e0075_WYG_007-56b",
+        "last_leaf": "KR3e0075_WYG_007-56b"
+      },
+      "record_id": "XJ08-MYLA-WYG007-L1009-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治一婦人善怒舌本強手臂麻薛曰舌本属土被木剋制故耳用六君加柴胡芍藥治之",
+      "span": {
+        "start": {
+          "line": 1009,
+          "column": 1
+        },
+        "end": {
+          "line": 1010,
+          "column": 16
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG008-L0221",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_008.txt",
+        "blob": "6257828b8ece591b855a5394b696bbd184aa61c7",
+        "first_line": 221,
+        "last_line": 229,
+        "first_leaf": "KR3e0075_WYG_008-12b",
+        "last_leaf": "KR3e0075_WYG_008-13a"
+      },
+      "record_id": "XJ08-MYLA-WYG008-L0221-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治一童子年十四發熱吐血薛謂宜補中益氣以滋化源不信用寒凉降火愈甚始謂薛曰童子未室何腎虚之有參茋補氣奚為用之薛曰丹溪云腎主閉蔵肝主疎泄二蔵俱有相火而其系上属于心心為君火為物所感則易動心心動則相火翕然而隨雖不交㑹其精暗耗矣又精血篇云男子精未滿而御女以通其精則五蔵有不滿之處異日有難狀之疾遂用補中益氣及地黄丸而差",
+      "span": {
+        "start": {
+          "line": 221,
+          "column": 1
+        },
+        "end": {
+          "line": 229,
+          "column": 14
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG008-L0531",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_008.txt",
+        "blob": "6257828b8ece591b855a5394b696bbd184aa61c7",
+        "first_line": 531,
+        "last_line": 534,
+        "first_leaf": "KR3e0075_WYG_008-30a",
+        "last_leaf": "KR3e0075_WYG_008-30a"
+      },
+      "record_id": "XJ08-MYLA-WYG008-L0531-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一儒者素善飲不時便血或在糞前糞後食少體倦面色痿黄此脾氣虚不能統血以補中益氣加吴茱萸黄連各三分神曲一錢五分四劑而血止減去神曲茱萸三十劑而安",
+      "span": {
+        "start": {
+          "line": 531,
+          "column": 1
+        },
+        "end": {
+          "line": 534,
+          "column": 12
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG008-L0581",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_008.txt",
+        "blob": "6257828b8ece591b855a5394b696bbd184aa61c7",
+        "first_line": 581,
+        "last_line": 592,
+        "first_leaf": "KR3e0075_WYG_008-32b",
+        "last_leaf": "KR3e0075_WYG_008-33b"
+      },
+      "record_id": null,
+      "status": "other_doctor_case_with_xue_theory",
+      "role": "他醫案含薛氏理論",
+      "source_text": null,
+      "span": null,
+      "noncase_tail": null,
+      "review_note": "江應宿治朱姓友人；編者援引薛氏諸案",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG008-L0593",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_008.txt",
+        "blob": "6257828b8ece591b855a5394b696bbd184aa61c7",
+        "first_line": 593,
+        "last_line": 598,
+        "first_leaf": "KR3e0075_WYG_008-33b",
+        "last_leaf": "KR3e0075_WYG_008-33b"
+      },
+      "record_id": "XJ08-MYLA-WYG008-L0593-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一婦人小便血因怒氣寒熱或頭痛或脇脹用加味逍遥諸症稍愈惟頭痛此陽氣虚用補中益氣加蔓荆子而痊後鬱怒小腹内㽲痛次日尿痛熱甚仍用前散加龍膽草并歸脾湯將愈因飲食所傷血仍作徹夜不寐怔忡不寜此脾血尚虚用前湯而愈",
+      "span": {
+        "start": {
+          "line": 593,
+          "column": 1
+        },
+        "end": {
+          "line": 598,
+          "column": 2
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG008-L0651",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_008.txt",
+        "blob": "6257828b8ece591b855a5394b696bbd184aa61c7",
+        "first_line": 651,
+        "last_line": 653,
+        "first_leaf": "KR3e0075_WYG_008-36b",
+        "last_leaf": "KR3e0075_WYG_008-36b"
+      },
+      "record_id": "XJ08-MYLA-WYG008-L0651-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治王侍郎之子患痔作渴發熱尺脉洪數按之無力薛曰此肝腎隂精虧損虚火妄動當滋化源彼不信後吐痰聲嘶面赤倦疲而歿",
+      "span": {
+        "start": {
+          "line": 651,
+          "column": 1
+        },
+        "end": {
+          "line": 653,
+          "column": 14
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG008-L0708",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_008.txt",
+        "blob": "6257828b8ece591b855a5394b696bbd184aa61c7",
+        "first_line": 708,
+        "last_line": 713,
+        "first_leaf": "KR3e0075_WYG_008-39b",
+        "last_leaf": "KR3e0075_WYG_008-40a"
+      },
+      "record_id": "XJ08-MYLA-WYG008-L0708-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治舉人余時正素有痔每勞役脱肛腫痛出水此中氣下陷用補中益氣加茯苓芍藥十餘劑中氣漸復痔症悉愈後復脱肛作痛誤服大黄丸以致腹鳴悪食幾殆薛用煎湯加炮薑酒炒芍藥諸症悉除乃去炮薑加熟地五味三十餘劑而脱肛漸上亦愈",
+      "span": {
+        "start": {
+          "line": 708,
+          "column": 1
+        },
+        "end": {
+          "line": 713,
+          "column": 21
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG008-L0721",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_008.txt",
+        "blob": "6257828b8ece591b855a5394b696bbd184aa61c7",
+        "first_line": 721,
+        "last_line": 727,
+        "first_leaf": "KR3e0075_WYG_008-40b",
+        "last_leaf": "KR3e0075_WYG_008-41a"
+      },
+      "record_id": "XJ08-MYLA-WYG008-L0721-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治欽天薛循齋六十有一兩臁如癬搔痒成瘡膿水淋漓發熱吐痰四年矣用六味丸四生散而差年餘復作延及遍體日晡益甚痰渴盜汗唇舌生瘡兩目皆赤此腎經虚火兼水泛為痰用八味加減而愈三年之後小便淋漓莖中濇痛此隂痿思色精不出而内敗用前丸及補中益氣加麥冬五味子而痊",
+      "span": {
+        "start": {
+          "line": 721,
+          "column": 1
+        },
+        "end": {
+          "line": 726,
+          "column": 21
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG008-L0828",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_008.txt",
+        "blob": "6257828b8ece591b855a5394b696bbd184aa61c7",
+        "first_line": 828,
+        "last_line": 832,
+        "first_leaf": "KR3e0075_WYG_008-46b",
+        "last_leaf": "KR3e0075_WYG_008-46b"
+      },
+      "record_id": "XJ08-MYLA-WYG008-L0828-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一婦人胸膈不利内熱作渴飲食不甘肢體倦怠隂中悶痒小便赤濇此鬱怒所致用歸脾加山梔芎歸芍藥而愈但内熱晡熱用逍遥散加山梔亦愈後因勞役發熱患處腫脹小便仍濇用補中益氣加山梔茯苓丹皮而愈",
+      "span": {
+        "start": {
+          "line": 828,
+          "column": 1
+        },
+        "end": {
+          "line": 832,
+          "column": 10
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG008-L0890",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_008.txt",
+        "blob": "6257828b8ece591b855a5394b696bbd184aa61c7",
+        "first_line": 890,
+        "last_line": 895,
+        "first_leaf": "KR3e0075_WYG_008-50a",
+        "last_leaf": "KR3e0075_WYG_008-50a"
+      },
+      "record_id": "XJ08-MYLA-WYG008-L0890-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏自述",
+      "source_text": "薛已曰余奉侍武廟湯藥勞役過甚飲食失節復兼怒氣次年春莖中作痒時出白津時或痛甚急以手𦂳捻方止(虚/)此肝脾之氣虚也服地黄丸及補中益氣加黄栢柴胡山梔茯苓木通而愈丁酉九月又因勞役小便淋&KR0377;莖痒竅痛仍服前湯加木通茯苓膽草澤㵼及地黄丸而愈",
+      "span": {
+        "start": {
+          "line": 890,
+          "column": 1
+        },
+        "end": {
+          "line": 895,
+          "column": 9
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "薛氏自述自身病史，非治他人",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG008-L1003",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_008.txt",
+        "blob": "6257828b8ece591b855a5394b696bbd184aa61c7",
+        "first_line": 1003,
+        "last_line": 1009,
+        "first_leaf": "KR3e0075_WYG_008-56a",
+        "last_leaf": "KR3e0075_WYG_008-56b"
+      },
+      "record_id": "XJ08-MYLA-WYG008-L1003-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一婦人自汗盜汗發熱晡熱體倦少食月經不調吐痰甚多已二年矣遍身作痛天隂風雨益甚用小續命湯而痛止(隂熾而陽鬰耳可見/治病亦先用温散)用補中益氣加味歸脾湯三十餘劑諸症悉愈",
+      "span": {
+        "start": {
+          "line": 1003,
+          "column": 1
+        },
+        "end": {
+          "line": 1007,
+          "column": 15
+        }
+      },
+      "noncase_tail": {
+        "text": "此皆鬱結傷損脾不能輸養諸蔵所致故用前二湯專主脾胃若用寒凉降火理氣化痰復傷生氣多致不起",
+        "start": {
+          "line": 1007,
+          "column": 16
+        },
+        "end": {
+          "line": 1009,
+          "column": 17
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG008-L1134",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_008.txt",
+        "blob": "6257828b8ece591b855a5394b696bbd184aa61c7",
+        "first_line": 1134,
+        "last_line": 1141,
+        "first_leaf": "KR3e0075_WYG_008-63b",
+        "last_leaf": "KR3e0075_WYG_008-64a"
+      },
+      "record_id": "XJ08-MYLA-WYG008-L1134-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治其師僉憲髙如齋自大同回謂己曰余成風病矣兩腿逸則痿軟而無力勞則作痛如鍼刺脉洪數而有力己曰此肝腎隂虚火盛而致痿軟無力真病之形作痛如錐邪火之象也用壯水益腎之劑而愈髙曰向寓宦邸皆以為風(丹溪斷不/肻作風治)恨無醫藥若服風劑豈不殆哉吾之幸也",
+      "span": {
+        "start": {
+          "line": 1134,
+          "column": 1
+        },
+        "end": {
+          "line": 1139,
+          "column": 11
+        }
+      },
+      "noncase_tail": {
+        "text": "竊謂前症往往以為風疾輒用發散而促其危者多矣",
+        "start": {
+          "line": 1139,
+          "column": 12
+        },
+        "end": {
+          "line": 1140,
+          "column": 12
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG009-L0217",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_009.txt",
+        "blob": "bf8fe461a159ba749d13a29d881f7bb9d4a19f4b",
+        "first_line": 217,
+        "last_line": 221,
+        "first_leaf": "KR3e0075_WYG_009-12b",
+        "last_leaf": "KR3e0075_WYG_009-12b"
+      },
+      "record_id": "XJ08-MYLA-WYG009-L0217-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治大尹劉天錫内有溼熱大便滑利小便濇滯服淡滲之劑愈加滴瀝小便腿膝皆腫兩眼脹痛此腎經虚熱在下焦淡滲導損陽氣隂無以化遂用地黄滋腎二丸小便如故更以補中益氣加麥冬五味兼服而康",
+      "span": {
+        "start": {
+          "line": 217,
+          "column": 1
+        },
+        "end": {
+          "line": 221,
+          "column": 5
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG009-L0344",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_009.txt",
+        "blob": "bf8fe461a159ba749d13a29d881f7bb9d4a19f4b",
+        "first_line": 344,
+        "last_line": 355,
+        "first_leaf": "KR3e0075_WYG_009-19b",
+        "last_leaf": "KR3e0075_WYG_009-20a"
+      },
+      "record_id": "XJ08-MYLA-WYG009-L0344-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治一儒者大便素結服搜風順氣丸後胸膈不利飲食善消面𢃄陽色左闗尺脈洪大而虚薛曰此足三隂虚也彼不信乃服潤腸丸大便不實肢體倦怠與補中益氣六味地黄丸月餘而驗年許而安",
+      "span": {
+        "start": {
+          "line": 344,
+          "column": 1
+        },
+        "end": {
+          "line": 347,
+          "column": 19
+        }
+      },
+      "noncase_tail": {
+        "text": "若脾肺氣虚者用補中益氣湯若脾經鬱結者用加味歸脾湯若氣血虚者用八珍湯加肉蓯蓉若脾經津液涸者用六味丸若發熱作渴飲冷者用竹葉黄芩湯若燥在直腸用猪膽汁𨗳之若肝膽邪侮脾者用小柴胡加山梔郁李枳殻若膏粱厚味積熱者用加味清胃散亦有熱燥風燥陽結隂結者當審其因而治之若復傷胃氣多成敗症",
+        "start": {
+          "line": 347,
+          "column": 20
+        },
+        "end": {
+          "line": 355,
+          "column": 11
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG009-L0373",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_009.txt",
+        "blob": "bf8fe461a159ba749d13a29d881f7bb9d4a19f4b",
+        "first_line": 373,
+        "last_line": 379,
+        "first_leaf": "KR3e0075_WYG_009-21a",
+        "last_leaf": "KR3e0075_WYG_009-21b"
+      },
+      "record_id": "XJ08-MYLA-WYG009-L0373-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏原本引文關係待核",
+      "source_text": "一儒者懐抱憂鬱大便秘結食少乃傷脾之變症也(博/按)(薛氏原本云一儒者懐抱鬱結復因塲屋不遂發熱/作渴胸膈不利飲食少思服清熱化痰行氣等劑前)(症益甚肢體倦怠心脾二脈/濇滯乃鬱結傷脾之變症也)遂用加味歸脾湯治之飲食漸進諸症漸退但大便尚濇面顴赤色此肝腎虚火内傷隂血用八珍湯加蓯蓉麥冬五味至三十餘劑大便自潤",
+      "span": {
+        "start": {
+          "line": 373,
+          "column": 1
+        },
+        "end": {
+          "line": 379,
+          "column": 7
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "原案未明署診者，博按引薛氏原本；引文與主案並存，待歸屬核定",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG009-L0680",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_009.txt",
+        "blob": "bf8fe461a159ba749d13a29d881f7bb9d4a19f4b",
+        "first_line": 680,
+        "last_line": 684,
+        "first_leaf": "KR3e0075_WYG_009-38a",
+        "last_leaf": "KR3e0075_WYG_009-38b"
+      },
+      "record_id": "XJ08-MYLA-WYG009-L0680-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一婦人素清苦四肢患血風瘡誤用敗毒寒凉晡熱内熱自汗盗汗月經不行口乾咽燥此鬱結傷脾四肢者脾主之用歸脾湯數劑後兼逍遙散五十餘劑而愈",
+      "span": {
+        "start": {
+          "line": 680,
+          "column": 1
+        },
+        "end": {
+          "line": 684,
+          "column": 6
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG009-L0884",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_009.txt",
+        "blob": "bf8fe461a159ba749d13a29d881f7bb9d4a19f4b",
+        "first_line": 884,
+        "last_line": 886,
+        "first_leaf": "KR3e0075_WYG_009-49b",
+        "last_leaf": "KR3e0075_WYG_009-49b"
+      },
+      "record_id": "XJ08-MYLA-WYG009-L0884-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治一老儒眉間患此二年後其状如紫桃下墜盖目按之如水囊刺出膿血目即開張以炒黑膽草山梔芎歸芍藥柴胡白术茯苓等類而愈",
+      "span": {
+        "start": {
+          "line": 884,
+          "column": 1
+        },
+        "end": {
+          "line": 886,
+          "column": 16
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG009-L0924",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_009.txt",
+        "blob": "bf8fe461a159ba749d13a29d881f7bb9d4a19f4b",
+        "first_line": 924,
+        "last_line": 928,
+        "first_leaf": "KR3e0075_WYG_009-51b",
+        "last_leaf": "KR3e0075_WYG_009-52a"
+      },
+      "record_id": "XJ08-MYLA-WYG009-L0924-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已嘗治一男子小腹患此膿水淋漓用補中益氣加麥冬五味以培脾土六味地黄丸以生腎水更用蘆薈丸以清肝火而斂腫癭",
+      "span": {
+        "start": {
+          "line": 924,
+          "column": 1
+        },
+        "end": {
+          "line": 928,
+          "column": 4
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "薛已嘗治，明示診療敘事，舊分類other_mention不能排除",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG009-L1131",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_009.txt",
+        "blob": "bf8fe461a159ba749d13a29d881f7bb9d4a19f4b",
+        "first_line": 1131,
+        "last_line": 1141,
+        "first_leaf": "KR3e0075_WYG_009-63a",
+        "last_leaf": "KR3e0075_WYG_009-64a"
+      },
+      "record_id": "XJ08-MYLA-WYG009-L1131-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治四明屠夀卿孟夏當門齒如有所擊痛不可忍脉洪大而弦薛曰弦洪相搏欲發瘡毒也先用清胃散加白芷金銀花連翹一劑痛即止至晩鼻上發一瘡面腫黯痛更用前藥加犀角一劑腫至兩額口出穢氣脉益大惡寒内熱此毒熾血瘀藥力不能驟敵乃數砭患處出紫血服犀角解毒之劑翌日腫痛尤甚又砭患處與唇上并刺口内赤脉各出毒血再服前藥至數劑而愈",
+      "span": {
+        "start": {
+          "line": 1131,
+          "column": 1
+        },
+        "end": {
+          "line": 1139,
+          "column": 8
+        }
+      },
+      "noncase_tail": {
+        "text": "若泥凥神不行砭刺或全仗藥刀鮮不誤矣",
+        "start": {
+          "line": 1139,
+          "column": 9
+        },
+        "end": {
+          "line": 1140,
+          "column": 5
+        }
+      },
+      "review_note": "屠夀卿具名引案，舊B62優先補充；尚未獨立判定",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG009-L1225",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_009.txt",
+        "blob": "bf8fe461a159ba749d13a29d881f7bb9d4a19f4b",
+        "first_line": 1225,
+        "last_line": 1228,
+        "first_leaf": "KR3e0075_WYG_009-68b",
+        "last_leaf": "KR3e0075_WYG_009-68b"
+      },
+      "record_id": "XJ08-MYLA-WYG009-L1225-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治判官張承恩内股患癰將愈翻出一肉如菌薛曰此屬肝經風熱血燥當清肝熱養肝血彼不信乃内用降火外用追蝕蝕而復翻翻而復蝕其肉益大元氣益虚始信薛言治之而痊",
+      "span": {
+        "start": {
+          "line": 1225,
+          "column": 1
+        },
+        "end": {
+          "line": 1228,
+          "column": 13
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG009-L1266",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_009.txt",
+        "blob": "bf8fe461a159ba749d13a29d881f7bb9d4a19f4b",
+        "first_line": 1266,
+        "last_line": 1272,
+        "first_leaf": "KR3e0075_WYG_009-70b",
+        "last_leaf": "KR3e0075_WYG_009-71a"
+      },
+      "record_id": "XJ08-MYLA-WYG009-L1266-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治一婦左手指患疔麻痒寒熱惡心左半體皆麻脉數不時見曰凡瘡不宜不痛不可大痛煩悶者不治今作麻木尤其惡也用奪命丹二服不應又用解毒之劑麻痒始去乃作腫痛薛曰勢雖危所喜作痛但毒氣無從而泄乃針之諸症頓退又用解毒之劑而瘥",
+      "span": {
+        "start": {
+          "line": 1266,
+          "column": 1
+        },
+        "end": {
+          "line": 1272,
+          "column": 3
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "左指疔婦人，舊B62優先補充；尚未獨立判定",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L0144",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 144,
+        "last_line": 149,
+        "first_leaf": "KR3e0075_WYG_010-8b",
+        "last_leaf": "KR3e0075_WYG_010-8b"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L0144-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治進士張徳宏背疽微腫微赤飲食少思用托裏藥膿成而潰再用大補湯之類肉生而歛忽寒熱作嘔患處復腫其脈浮大按之若無形氣殊倦薛謂之曰此胃氣虚憊非瘡毒也彼云侵晨登厠觸穢始作仍用補藥而歛",
+      "span": {
+        "start": {
+          "line": 144,
+          "column": 1
+        },
+        "end": {
+          "line": 148,
+          "column": 7
+        }
+      },
+      "noncase_tail": {
+        "text": "(立齋名重一時所治俱膏粱富貴之/家故每以温補取效若執此法以治)(背疽是癡/人説夢)",
+        "start": {
+          "line": 148,
+          "column": 8
+        },
+        "end": {
+          "line": 149,
+          "column": 11
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L0486",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 486,
+        "last_line": 496,
+        "first_leaf": "KR3e0075_WYG_010-27b",
+        "last_leaf": "KR3e0075_WYG_010-28a"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L0486-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治一儒者患流注發熱作渴頭痛自汗脈洪數按之無力此氣血虚也用十全大補加麥冬五味治之益甚仍用前藥加附子一錢四劑諸症悉退却去附子加肉桂二十劑氣血漸復又因勞心發熱惡寒飲食减少此脾胃復傷元氣下陷用補中益氣加附子一錢二劑熱止食進仍用大補元氣而安後因考試不利懐抱不舒更兼勞役飲食日少形氣日衰吐痰作渴頭痛惡寒或熱或止仍用補中益氣數劑諸症漸愈元氣漸復乃去附子再加肉桂五分百餘劑而愈",
+      "span": {
+        "start": {
+          "line": 486,
+          "column": 1
+        },
+        "end": {
+          "line": 496,
+          "column": 2
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L0608",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 608,
+        "last_line": 614,
+        "first_leaf": "KR3e0075_WYG_010-34a",
+        "last_leaf": "KR3e0075_WYG_010-34b"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L0608-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治閣老翟石門子耳中作痛内服外敷皆寒凉敗毒更加項間堅硬肉色如故焮連于胸寒熱欲嘔飲食少思薛視之腫雖堅而脈滑數此膿内潰也雖屬手三陽熱毒之症然其元氣已傷寒凉凝結不能外潰先用六君子湯補中益氣各二劑調補脾胃升發陽氣患處赤軟針出膿穢甚多仍服數劑而愈",
+      "span": {
+        "start": {
+          "line": 608,
+          "column": 1
+        },
+        "end": {
+          "line": 614,
+          "column": 19
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L0643",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 643,
+        "last_line": 646,
+        "first_leaf": "KR3e0075_WYG_010-36a",
+        "last_leaf": "KR3e0075_WYG_010-36b"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L0643-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛巳治一男子年將三十上腭腫硬年餘方潰半載未愈内熱作渴肢體消瘦用補中益氣六味地黄治之元氣漸復出骨一塊仍服前藥諸症悉去瘡口亦斂",
+      "span": {
+        "start": {
+          "line": 643,
+          "column": 1
+        },
+        "end": {
+          "line": 645,
+          "column": 21
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L0659",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 659,
+        "last_line": 662,
+        "first_leaf": "KR3e0075_WYG_010-37a",
+        "last_leaf": "KR3e0075_WYG_010-37a"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L0659-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治閣老楊石齋子年十七發熱作渴日晡頰赤脈數而虚用補隂八珍湯五十餘劑又加參茋歸术為主佐以熟地白芍麥冬五味膿水稠而肌肉生更服必效散一劑癧毒去而斂",
+      "span": {
+        "start": {
+          "line": 659,
+          "column": 1
+        },
+        "end": {
+          "line": 662,
+          "column": 12
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L0728",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 728,
+        "last_line": 731,
+        "first_leaf": "KR3e0075_WYG_010-41a",
+        "last_leaf": "KR3e0075_WYG_010-41a"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L0728-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治侍御朱南臯患鬢疽腫痛發熱日晡尤甚此肝膽二經血虚火燥用四物加元參柴胡桔梗炙草而愈又因勞役發熱畏寒作渴自汗用參茋歸术炙草陳皮五味麥冬炮薑而瘥",
+      "span": {
+        "start": {
+          "line": 728,
+          "column": 1
+        },
+        "end": {
+          "line": 731,
+          "column": 12
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L0863",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 863,
+        "last_line": 865,
+        "first_leaf": "KR3e0075_WYG_010-48b",
+        "last_leaf": "KR3e0075_WYG_010-48b"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L0863-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一膏粱之人寒熱作渴不時咳吐口内血腥又五日吐膿血皮毛錯縱用射干湯四劑膿血已止但氣壅痰多以甘桔湯二三劑而愈",
+      "span": {
+        "start": {
+          "line": 863,
+          "column": 1
+        },
+        "end": {
+          "line": 865,
+          "column": 15
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L0921",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 921,
+        "last_line": 922,
+        "first_leaf": "KR3e0075_WYG_010-51b",
+        "last_leaf": "KR3e0075_WYG_010-51b"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L0921-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛巳治一男子裏急後重下膿脹痛用排膿散蠟礬丸而愈後因勞寒熱體倦用補中益氣而安",
+      "span": {
+        "start": {
+          "line": 921,
+          "column": 1
+        },
+        "end": {
+          "line": 922,
+          "column": 17
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L0959",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 959,
+        "last_line": 964,
+        "first_leaf": "KR3e0075_WYG_010-53b",
+        "last_leaf": "KR3e0075_WYG_010-54a"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L0959-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛巳治趙州守膿多作痛五月餘矣晡熱口乾盗汗食少體倦氣短脈浮數而無力用補中益氣加製甘草五味麥冬三十餘劑食進勢緩又以六味丸料五十餘劑膿潰瘡斂後因怒作痛少食脇痛發熱仍用前湯而安喜其禀實慎疾而得愈",
+      "span": {
+        "start": {
+          "line": 959,
+          "column": 1
+        },
+        "end": {
+          "line": 964,
+          "column": 13
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L0971",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 971,
+        "last_line": 974,
+        "first_leaf": "KR3e0075_WYG_010-54b",
+        "last_leaf": "KR3e0075_WYG_010-54b"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L0971-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一儒者年二十左患便癰用托裏藥潰而將愈入房發熱作痛右邊亦作濃水清稀虚症悉具脈洪大可畏用十全大補加附子一錢脈症頓退繼用大補湯三十劑而斂",
+      "span": {
+        "start": {
+          "line": 971,
+          "column": 1
+        },
+        "end": {
+          "line": 974,
+          "column": 9
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L0992",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 992,
+        "last_line": 997,
+        "first_leaf": "KR3e0075_WYG_010-55b",
+        "last_leaf": "KR3e0075_WYG_010-56a"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L0992-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治庶吉士劉華甫莖中作痛或出白津或小便秘濇先用小柴胡加山梔澤瀉黄連木通膽草茯苓二劑以清肝火導溼熱諸症漸愈因勞倦忽寒熱用補中益氣湯治之而安又用六味丸以生肝血滋腎水諸症全愈",
+      "span": {
+        "start": {
+          "line": 992,
+          "column": 1
+        },
+        "end": {
+          "line": 996,
+          "column": 6
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L1013",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 1013,
+        "last_line": 1027,
+        "first_leaf": "KR3e0075_WYG_010-56b",
+        "last_leaf": "KR3e0075_WYG_010-57b"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L1013-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛巳治一婦卧牀十二年矣遇回禄益加憂鬱甲辰三月右肩下發一塊焮腫如甌中赤外白用凉藥一劑不解次用十宣散四劑(十宣散方人參黄耆當歸甘/草白芷川芎桔梗厚朴防風)(桂/)加痛畧紅迎徐醫視之連投參茋丁桂防風白芷之類膿潰徐云無患矣辭後眩暈嘔逆惡寒戰慄頂䧟膿清其夫檢外科發揮至發背門云若初起一頭如黍不腫不赤煩躁便秘四五日間生頭不計其數瘡口各含一粟名曰蓮蓬發云云始駭為惡症治法雖詳不諳于行迎薛至診云辛凉解散氣血兩虚者忌之連投參茋歸术地黄薑附大劑腫髙膿稠兼絍烏金膏數日果腐落筋如脂膜者數觔仍用前劑每服人參加至八錢日進二服踰二月平復",
+      "span": {
+        "start": {
+          "line": 1013,
+          "column": 1
+        },
+        "end": {
+          "line": 1026,
+          "column": 17
+        }
+      },
+      "noncase_tail": {
+        "text": "乳癰",
+        "start": {
+          "line": 1027,
+          "column": 3
+        },
+        "end": {
+          "line": 1027,
+          "column": 4
+        }
+      },
+      "review_note": "引案涉及徐醫等人，保留不同醫者介入，末尾篇題乳癰剝離",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L1049",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 1049,
+        "last_line": 1054,
+        "first_leaf": "KR3e0075_WYG_010-58b",
+        "last_leaf": "KR3e0075_WYG_010-59a"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L1049-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一儒者兩乳患腫服連翹飲加堅硬食少内熱胸脇作痛日晡頭痛小便赤濇此足三隂虚而兼鬱怒前藥復損脾肺先用六君加芎歸柴梔四十餘劑元氣復而自潰乃作痛惡寒此氣血虚也用十全大補六味地黄而愈",
+      "span": {
+        "start": {
+          "line": 1049,
+          "column": 1
+        },
+        "end": {
+          "line": 1054,
+          "column": 9
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L1130",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 1130,
+        "last_line": 1134,
+        "first_leaf": "KR3e0075_WYG_010-63a",
+        "last_leaf": "KR3e0075_WYG_010-63b"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L1130-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛巳治給事錢南郭腹内患癰已成而不見欲用托裏之藥發之彼用行氣破血以圖内消形體甚倦飲食益少患處頓陷色黯堅硬按之不痛仍用大補之劑色赤腫起膿熱針之再用托裏腫潰漸愈而消",
+      "span": {
+        "start": {
+          "line": 1130,
+          "column": 1
+        },
+        "end": {
+          "line": 1134,
+          "column": 19
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L1169",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 1169,
+        "last_line": 1175,
+        "first_leaf": "KR3e0075_WYG_010-65b",
+        "last_leaf": "KR3e0075_WYG_010-65b"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L1169-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛巳治給事陸貞山腫赤脹痛小便澁滯寒熱作渴法當清肝火除溼毒遂用柴胡炒黑龍膽吳茱炒連當歸銀花角刺赤芍防風木通生草節一劑腫痛頓退三四少加防風木通川芎茯苓作飲下滋腎丸熱腫亦退但内見筋一條不消此當滋腎水養肝血用山茱山藥熟地丹皮澤瀉五味二劑其筋消矣復用補中益氣加茯苓送滋腎丸而愈",
+      "span": {
+        "start": {
+          "line": 1169,
+          "column": 1
+        },
+        "end": {
+          "line": 1175,
+          "column": 13
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L1211",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 1211,
+        "last_line": 1216,
+        "first_leaf": "KR3e0075_WYG_010-67b",
+        "last_leaf": "KR3e0075_WYG_010-68a"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L1211-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛巳治廵撫陳和峰脾胃不健常服消導之劑左腿股及臀患腫薛曰此脾虚下注非瘡毒也當用補中益氣白术倍之(白术夲草消臍/腹水腫脹滿)彼惑于衆論云白术潰膿仍主散腫消毒其腫益甚體益倦始悔前藥用白术一味煎飲而消",
+      "span": {
+        "start": {
+          "line": 1211,
+          "column": 1
+        },
+        "end": {
+          "line": 1216,
+          "column": 8
+        }
+      },
+      "noncase_tail": {
+        "text": "蓋白术腐潰生肌之主藥也",
+        "start": {
+          "line": 1216,
+          "column": 9
+        },
+        "end": {
+          "line": 1216,
+          "column": 19
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L1236",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 1236,
+        "last_line": 1241,
+        "first_leaf": "KR3e0075_WYG_010-69a",
+        "last_leaf": "KR3e0075_WYG_010-69b"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L1236-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛巳治地官李北川腿癰内外用敗毒寒凉因痛極刺出膿瘀方知為癰瘡口開張肉黯冷陷外無腫勢此陽氣虚寒不能少斂用豆豉餅六君加霍香砂仁炮薑飲食進而患處暖再以十全大補湯元氣復而瘡口愈",
+      "span": {
+        "start": {
+          "line": 1236,
+          "column": 1
+        },
+        "end": {
+          "line": 1241,
+          "column": 3
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG010-L1273",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_010.txt",
+        "blob": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+        "first_line": 1273,
+        "last_line": 1276,
+        "first_leaf": "KR3e0075_WYG_010-71a",
+        "last_leaf": "KR3e0075_WYG_010-71b"
+      },
+      "record_id": "XJ08-MYLA-WYG010-L1273-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治大尹陳汝鄰兩腿酸軟足跟腫或赤或白或痛或痒後破而或如無皮或如皴裂日晡至夜脹痛焮熱用補中益氣加減八味丸而愈",
+      "span": {
+        "start": {
+          "line": 1273,
+          "column": 1
+        },
+        "end": {
+          "line": 1275,
+          "column": 15
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG011-L0275",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_011.txt",
+        "blob": "a9a396b6ea035b902f86b2b3276c6609b41185d8",
+        "first_line": 275,
+        "last_line": 282,
+        "first_leaf": "KR3e0075_WYG_011-15b",
+        "last_leaf": "KR3e0075_WYG_011-16a"
+      },
+      "record_id": "XJ08-MYLA-WYG011-L0275-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛巳治一婦人發熱口乾月經不調两腿無力服祛風滲溼之劑腿痛體倦二膝浮腫經事不通薛作肝脾腎三經血虛火燥(妙/斷)症名鶴膝風用六味八味二丸兼服两月形體漸健飲食漸進膝腫漸消不半載而痊",
+      "span": {
+        "start": {
+          "line": 275,
+          "column": 1
+        },
+        "end": {
+          "line": 280,
+          "column": 2
+        }
+      },
+      "noncase_tail": {
+        "text": "前症若脾腎虛寒腿足軟痛或足膝枯細用八味丸若飲食過多腿足或臀内痠脹或浮腫作痛用補中益氣加茯苓半夏主之",
+        "start": {
+          "line": 280,
+          "column": 3
+        },
+        "end": {
+          "line": 282,
+          "column": 11
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG011-L0449",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_011.txt",
+        "blob": "a9a396b6ea035b902f86b2b3276c6609b41185d8",
+        "first_line": 449,
+        "last_line": 453,
+        "first_leaf": "KR3e0075_WYG_011-25b",
+        "last_leaf": "KR3e0075_WYG_011-25b"
+      },
+      "record_id": "XJ08-MYLA-WYG011-L0449-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一婦人經行感冒風寒日間安静至夜譫語用小柴胡加生地治之頓安但内熱頭暈用補中益氣加蔓荆子而愈後因惱怒寒熱譫語胸脇脹痛小便頻數月經先期此是肝火血熱妄行用加味逍遙加生地而愈",
+      "span": {
+        "start": {
+          "line": 449,
+          "column": 1
+        },
+        "end": {
+          "line": 453,
+          "column": 6
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG011-L0561",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_011.txt",
+        "blob": "a9a396b6ea035b902f86b2b3276c6609b41185d8",
+        "first_line": 561,
+        "last_line": 565,
+        "first_leaf": "KR3e0075_WYG_011-31b",
+        "last_leaf": "KR3e0075_WYG_011-32a"
+      },
+      "record_id": "XJ08-MYLA-WYG011-L0561-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治一婦人乆患血崩肢體消痩飲食到口但聞腥臊口出清液強食少許腹中作脹此血枯之症肺肝脾胃虧損之患用八珍湯烏賊魚骨圓兼服兩月而經行百餘劑而康寕如舊矣",
+      "span": {
+        "start": {
+          "line": 561,
+          "column": 1
+        },
+        "end": {
+          "line": 564,
+          "column": 12
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG011-L0684",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_011.txt",
+        "blob": "a9a396b6ea035b902f86b2b3276c6609b41185d8",
+        "first_line": 684,
+        "last_line": 689,
+        "first_leaf": "KR3e0075_WYG_011-38b",
+        "last_leaf": "KR3e0075_WYG_011-38b"
+      },
+      "record_id": "XJ08-MYLA-WYG011-L0684-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一婦人年踰六十内熱口乾勞則頭暈吐痰帶下或用化痰行氣前症益甚飲食愈少肢體或麻恪服祛風化痰散肢體常麻手足或冷或熱日漸消痩薛曰症屬脾氣虛弱而不能生肺祛風之劑復損諸經也當滋化源遂用補中益氣加茯苓半夏炮薑二十餘劑脾氣漸復飲食漸加諸症頓愈",
+      "span": {
+        "start": {
+          "line": 684,
+          "column": 1
+        },
+        "end": {
+          "line": 689,
+          "column": 17
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG011-L0800",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_011.txt",
+        "blob": "a9a396b6ea035b902f86b2b3276c6609b41185d8",
+        "first_line": 800,
+        "last_line": 801,
+        "first_leaf": "KR3e0075_WYG_011-45a",
+        "last_leaf": "KR3e0075_WYG_011-45a"
+      },
+      "record_id": "XJ08-MYLA-WYG011-L0800-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一妊娠三月其經月来三五次但不多飲食精神如故此血盛有餘兒大能飲自不来矣果然",
+      "span": {
+        "start": {
+          "line": 800,
+          "column": 1
+        },
+        "end": {
+          "line": 801,
+          "column": 20
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG011-L0838",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_011.txt",
+        "blob": "a9a396b6ea035b902f86b2b3276c6609b41185d8",
+        "first_line": 838,
+        "last_line": 839,
+        "first_leaf": "KR3e0075_WYG_011-47a",
+        "last_leaf": "KR3e0075_WYG_011-47a"
+      },
+      "record_id": "XJ08-MYLA-WYG011-L0838-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治一妊婦悲哀煩躁用淡竹茹湯為主佐以八珍湯而安",
+      "span": {
+        "start": {
+          "line": 838,
+          "column": 1
+        },
+        "end": {
+          "line": 839,
+          "column": 4
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG011-L0935",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_011.txt",
+        "blob": "a9a396b6ea035b902f86b2b3276c6609b41185d8",
+        "first_line": 935,
+        "last_line": 937,
+        "first_leaf": "KR3e0075_WYG_011-52b",
+        "last_leaf": "KR3e0075_WYG_011-52b"
+      },
+      "record_id": "XJ08-MYLA-WYG011-L0935-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治一婦孕三月嘔吐惡食體倦嗜臥此悪阻之症用人參橘皮湯二劑漸愈又用六君加紫蘇二劑而安",
+      "span": {
+        "start": {
+          "line": 935,
+          "column": 1
+        },
+        "end": {
+          "line": 937,
+          "column": 2
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG011-L1036",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_011.txt",
+        "blob": "a9a396b6ea035b902f86b2b3276c6609b41185d8",
+        "first_line": 1036,
+        "last_line": 1039,
+        "first_leaf": "KR3e0075_WYG_011-58a",
+        "last_leaf": "KR3e0075_WYG_011-58a"
+      },
+      "record_id": "XJ08-MYLA-WYG011-L1036-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一妊娠五月服翦紅丸而墮腹中脹痛服破血之劑益甚以手按之益痛薛曰此峻藥重傷脾胃受患用八珍倍人參黃茋半夏乳香沒藥二劑而痛止數劑全愈(痛以手按之痛不痛分虚實立齋以按/之痛甚竟作大虚治非明眼者不能)",
+      "span": {
+        "start": {
+          "line": 1036,
+          "column": 1
+        },
+        "end": {
+          "line": 1039,
+          "column": 38
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG011-L1170",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_011.txt",
+        "blob": "a9a396b6ea035b902f86b2b3276c6609b41185d8",
+        "first_line": 1170,
+        "last_line": 1171,
+        "first_leaf": "KR3e0075_WYG_011-65b",
+        "last_leaf": "KR3e0075_WYG_011-65b"
+      },
+      "record_id": "XJ08-MYLA-WYG011-L1170-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治地官李孟卿娶繼室年三十五孕慮其難産與加味芎歸湯四劑傋用果産門不開服之乃産",
+      "span": {
+        "start": {
+          "line": 1170,
+          "column": 1
+        },
+        "end": {
+          "line": 1171,
+          "column": 20
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG011-L1464",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_011.txt",
+        "blob": "a9a396b6ea035b902f86b2b3276c6609b41185d8",
+        "first_line": 1464,
+        "last_line": 1469,
+        "first_leaf": "KR3e0075_WYG_011-81b",
+        "last_leaf": "KR3e0075_WYG_011-82a"
+      },
+      "record_id": "XJ08-MYLA-WYG011-L1464-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一産婦陰門不閉發熱悪寒用十全大補加五味子數劑而寒熱悉退又用補中益氣加五味子數劑而歛",
+      "span": {
+        "start": {
+          "line": 1464,
+          "column": 1
+        },
+        "end": {
+          "line": 1467,
+          "column": 5
+        }
+      },
+      "noncase_tail": {
+        "text": "若初産腫脹或焮痛而不閉者當用加味逍遥若腫消而不閉者當用補中益氣湯切忌寒凉之劑",
+        "start": {
+          "line": 1467,
+          "column": 6
+        },
+        "end": {
+          "line": 1469,
+          "column": 3
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG011-L1613",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_011.txt",
+        "blob": "a9a396b6ea035b902f86b2b3276c6609b41185d8",
+        "first_line": 1613,
+        "last_line": 1615,
+        "first_leaf": "KR3e0075_WYG_011-90a",
+        "last_leaf": "KR3e0075_WYG_011-90a"
+      },
+      "record_id": "XJ08-MYLA-WYG011-L1613-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一寡婦因怒致不時寒熱乆而不已肝脉弦𦂳用小柴胡加生地治之而愈但見風寒熱仍作此是脾胃氣虛用加味歸脾補中益氣二湯兼服而止",
+      "span": {
+        "start": {
+          "line": 1613,
+          "column": 1
+        },
+        "end": {
+          "line": 1615,
+          "column": 21
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG012-L0064",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_012.txt",
+        "blob": "6a642bea6f74c646131a84c8ffbdf6ddbfba84f2",
+        "first_line": 64,
+        "last_line": 76,
+        "first_leaf": "KR3e0075_WYG_012-4a",
+        "last_leaf": "KR3e0075_WYG_012-4b"
+      },
+      "record_id": "XJ08-MYLA-WYG012-L0064-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治少𠫭史南湖孫乙未生丙申正月陰囊赤腫薛作胎毒治之而瘥後患發熱痰盛等症診其母有鬱火血熱用解鬱凉血之藥子母俱服而愈至六月初患吐㵼小便赤澁兩眼瞤動投參术之類不應或以為慢驚欲用附子之藥請薛議視其寅卯關脉赤此風熱傷脾用柴胡清肝散加釣藤鈎木賊草一劑即愈至丁酉正月初旬頸患熱毒潰而膿出感風發熱翌日頭面黯腫如斗大兩耳厚寸許此風熱上攻血得熱而然急砭兩額出黒血二盞許次砭面額亦如之隨用清熱化毒湯腫黯十退七八翌日又砭各處血不甚黒乃止仍用前藥去牛蒡子加熟地黃而愈",
+      "span": {
+        "start": {
+          "line": 64,
+          "column": 1
+        },
+        "end": {
+          "line": 75,
+          "column": 21
+        }
+      },
+      "noncase_tail": {
+        "text": "此症若砭緩則血凝滯或為破傷風皆致死",
+        "start": {
+          "line": 76,
+          "column": 2
+        },
+        "end": {
+          "line": 76,
+          "column": 18
+        }
+      },
+      "review_note": "母子俱服與同段後續病程，患者及連帶治療關係待細分",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG012-L0176",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_012.txt",
+        "blob": "6a642bea6f74c646131a84c8ffbdf6ddbfba84f2",
+        "first_line": 176,
+        "last_line": 182,
+        "first_leaf": "KR3e0075_WYG_012-10a",
+        "last_leaf": "KR3e0075_WYG_012-10b"
+      },
+      "record_id": "XJ08-MYLA-WYG012-L0176-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治李閣老子潮熱飲食如故自申酉(膀胱/腎)時甚至子丑時方止遍身似疥(肺主/皮毛)大便秘結小便赤澁熱渴飲冷薛以為脾胃實熱傳於肺與大腸先用清涼飲四劑結熱始退又用四物柴胡黃連數劑其瘡漸愈彼欲速效另用槐角丸之類諸症益甚仍以前藥更加桃仁赤芍至百劑而愈",
+      "span": {
+        "start": {
+          "line": 176,
+          "column": 1
+        },
+        "end": {
+          "line": 182,
+          "column": 12
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG012-L0416",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_012.txt",
+        "blob": "6a642bea6f74c646131a84c8ffbdf6ddbfba84f2",
+        "first_line": 416,
+        "last_line": 419,
+        "first_leaf": "KR3e0075_WYG_012-23b",
+        "last_leaf": "KR3e0075_WYG_012-23b"
+      },
+      "record_id": "XJ08-MYLA-WYG012-L0416-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛已治一小兒周歲従桌上仆地良久復甦發搐吐痰沫服定驚化痰等藥遇驚即復作畢姻後不時發而難愈形氣俱虚面色痿黃服十全大補補中益氣二湯而愈",
+      "span": {
+        "start": {
+          "line": 416,
+          "column": 1
+        },
+        "end": {
+          "line": 419,
+          "column": 4
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG012-L0442",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_012.txt",
+        "blob": "6a642bea6f74c646131a84c8ffbdf6ddbfba84f2",
+        "first_line": 442,
+        "last_line": 444,
+        "first_leaf": "KR3e0075_WYG_012-25a",
+        "last_leaf": "KR3e0075_WYG_012-25a"
+      },
+      "record_id": "XJ08-MYLA-WYG012-L0442-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治一小兒傷寒發斑服發表之劑手足抽搐服抱龍丸目瞤痰盛薛謂脾胃虧損而變慢驚也用六君加附子一劑而愈",
+      "span": {
+        "start": {
+          "line": 442,
+          "column": 1
+        },
+        "end": {
+          "line": 444,
+          "column": 8
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG012-L0458",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_012.txt",
+        "blob": "6a642bea6f74c646131a84c8ffbdf6ddbfba84f2",
+        "first_line": 458,
+        "last_line": 462,
+        "first_leaf": "KR3e0075_WYG_012-26a",
+        "last_leaf": "KR3e0075_WYG_012-26a"
+      },
+      "record_id": "XJ08-MYLA-WYG012-L0458-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治一小兒腹脹面赤痰喘大便秘壯熱飲冷此形病俱實用紫霜丸一服(代赭石赤石脂各一兩杏仁/五十粒巴霜三十粒為末蒸)(餅丸粟/米大)諸症益甚面色頓白飲湯不絶薛以為邪氣退而真氣復傷故面白而喜湯用白术㪚大劑煎湯令恣飲良久而睡翌日而安(博按此案/舊刻脫悮)",
+      "span": {
+        "start": {
+          "line": 458,
+          "column": 1
+        },
+        "end": {
+          "line": 462,
+          "column": 23
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留博按舊刻脫誤提示，非患者病程",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG012-L0498",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_012.txt",
+        "blob": "6a642bea6f74c646131a84c8ffbdf6ddbfba84f2",
+        "first_line": 498,
+        "last_line": 503,
+        "first_leaf": "KR3e0075_WYG_012-28a",
+        "last_leaf": "KR3e0075_WYG_012-28b"
+      },
+      "record_id": "XJ08-MYLA-WYG012-L0498-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛巳治一小兒每停食腹痛發熱赤暈用清中解鬱湯而愈後患揺頭咬牙痰盛發搐吐酸腐待其吐盡翌日少以七味白术散次日又以參苓白术散調理脾胃遂不復患",
+      "span": {
+        "start": {
+          "line": 498,
+          "column": 1
+        },
+        "end": {
+          "line": 501,
+          "column": 6
+        }
+      },
+      "noncase_tail": {
+        "text": "大抵吐後兒安不必更服他藥恐復傷元氣",
+        "start": {
+          "line": 501,
+          "column": 7
+        },
+        "end": {
+          "line": 503,
+          "column": 3
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG012-L0516",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_012.txt",
+        "blob": "6a642bea6f74c646131a84c8ffbdf6ddbfba84f2",
+        "first_line": 516,
+        "last_line": 520,
+        "first_leaf": "KR3e0075_WYG_012-29a",
+        "last_leaf": "KR3e0075_WYG_012-29b"
+      },
+      "record_id": "XJ08-MYLA-WYG012-L0516-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛巳治吴江史安卿子傷風用表散化痰之藥反痰盛咳𠻳肚腹膨脹面色㿠白此脾肺俱虛用六君子加桔梗一劑頓愈過三日前症又作鼻流清涕此復傷風寒也仍用前藥加桑皮杏仁而愈",
+      "span": {
+        "start": {
+          "line": 516,
+          "column": 1
+        },
+        "end": {
+          "line": 519,
+          "column": 15
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG012-L0566",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_012.txt",
+        "blob": "6a642bea6f74c646131a84c8ffbdf6ddbfba84f2",
+        "first_line": 566,
+        "last_line": 571,
+        "first_leaf": "KR3e0075_WYG_012-32a",
+        "last_leaf": "KR3e0075_WYG_012-32a"
+      },
+      "record_id": "XJ08-MYLA-WYG012-L0566-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治一小兒臀患赤暈走徹令人頻吮患處使其毒聚于吮所乃砭出黒血餘暈塗以神功散時以金銀花甘草節為末用人乳汁調服而愈月餘後两足赤腫仍治以前法而痊數日後兩足復赤或用犀角解毒之類乳食不進其腹膨脹此復傷脾胃也仍敷前藥服補中益氣湯加茯苓而瘥",
+      "span": {
+        "start": {
+          "line": 566,
+          "column": 1
+        },
+        "end": {
+          "line": 571,
+          "column": 13
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG012-L0586",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_012.txt",
+        "blob": "6a642bea6f74c646131a84c8ffbdf6ddbfba84f2",
+        "first_line": 586,
+        "last_line": 588,
+        "first_leaf": "KR3e0075_WYG_012-33a",
+        "last_leaf": "KR3e0075_WYG_012-33a"
+      },
+      "record_id": "XJ08-MYLA-WYG012-L0586-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治司廳徐東白子瘙痒發熱體倦少食此脾肺氣虛外邪相搏先用消風散二劑隨用補中益氣湯加茯苓芍藥而愈",
+      "span": {
+        "start": {
+          "line": 586,
+          "column": 1
+        },
+        "end": {
+          "line": 588,
+          "column": 7
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG012-L0730",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_012.txt",
+        "blob": "6a642bea6f74c646131a84c8ffbdf6ddbfba84f2",
+        "first_line": 730,
+        "last_line": 732,
+        "first_leaf": "KR3e0075_WYG_012-41a",
+        "last_leaf": "KR3e0075_WYG_012-41a"
+      },
+      "record_id": "XJ08-MYLA-WYG012-L0730-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治小兒口瘡嘔血便血(俱似/火症)两腮微腫唇白面青此脾土虧損木所乘也朝用補中益氣湯食遠用異功㪚而愈",
+      "span": {
+        "start": {
+          "line": 730,
+          "column": 1
+        },
+        "end": {
+          "line": 732,
+          "column": 5
+        }
+      },
+      "noncase_tail": null,
+      "review_note": "保留完整窗口内的個案敘事及嵌入編評，括注不視為患者實測；需圖校",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG012-L0758",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_012.txt",
+        "blob": "6a642bea6f74c646131a84c8ffbdf6ddbfba84f2",
+        "first_line": 758,
+        "last_line": 760,
+        "first_leaf": "KR3e0075_WYG_012-42b",
+        "last_leaf": "KR3e0075_WYG_012-42b"
+      },
+      "record_id": "XJ08-MYLA-WYG012-L0758-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛立齋治一兒嗜食泥土困睡泄㵼遍身如疥此脾經内外疳也用六君子湯及四味肥兒丸而愈",
+      "span": {
+        "start": {
+          "line": 758,
+          "column": 1
+        },
+        "end": {
+          "line": 759,
+          "column": 18
+        }
+      },
+      "noncase_tail": {
+        "text": "痘瘡",
+        "start": {
+          "line": 760,
+          "column": 3
+        },
+        "end": {
+          "line": 760,
+          "column": 4
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG012-L0995",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_012.txt",
+        "blob": "6a642bea6f74c646131a84c8ffbdf6ddbfba84f2",
+        "first_line": 995,
+        "last_line": 1000,
+        "first_leaf": "KR3e0075_WYG_012-55b",
+        "last_leaf": "KR3e0075_WYG_012-56a"
+      },
+      "record_id": "XJ08-MYLA-WYG012-L0995-N01",
+      "status": "individual_narrative_first_pass",
+      "role": "薛氏署名或明示診療引案（文獻層，未裁親診）",
+      "source_text": "薛己治楊永興子七嵗停食吐㵼後好睡睡中兼驚乆治不愈薛曰好睡是脾氣虛困也善驚是心血虛怯也葢心為母脾為子也此心火不能生脾土用補中益氣湯及六味丸加鹿茸治之而愈",
+      "span": {
+        "start": {
+          "line": 995,
+          "column": 1
+        },
+        "end": {
+          "line": 999,
+          "column": 15
+        }
+      },
+      "noncase_tail": {
+        "text": "異症",
+        "start": {
+          "line": 1000,
+          "column": 3
+        },
+        "end": {
+          "line": 1000,
+          "column": 4
+        }
+      },
+      "review_note": "患者敘事與後接通論、編評或篇題分層",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "source_window_id": "XJ08-MYLA-WYG012-L1387",
+      "source": {
+        "repository": "kanripo/KR3e0075",
+        "ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+        "path": "KR3e0075_012.txt",
+        "blob": "6a642bea6f74c646131a84c8ffbdf6ddbfba84f2",
+        "first_line": 1387,
+        "last_line": 1405,
+        "first_leaf": "KR3e0075_WYG_012-77b",
+        "last_leaf": "KR3e0075_WYG_012-78b"
+      },
+      "record_id": null,
+      "status": "other_doctor_case_with_xue_theory",
+      "role": "他醫案含薛氏理論",
+      "source_text": null,
+      "span": null,
+      "noncase_tail": null,
+      "review_note": "江應宿治蕭氏兒；薛氏語為通論",
+      "original_window_retained_at": "batch61/mingyi_leian_recall.jsonl",
+      "comparison_status": "pending_collection_freeze"
+    }
+  ]
+}
