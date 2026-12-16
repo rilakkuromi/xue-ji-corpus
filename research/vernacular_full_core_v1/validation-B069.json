@@ -87,8 +87,8 @@
   "prior_ci": [
     {
       "id": 49749036952,
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "head_sha": "5440aa5c213109bcd59c1543823d15c4d48f2c56"
     }
   ],
@@ -115,6 +115,6 @@
     "L0137-1, L0137-2, L0138, L0139, L0140 and L0141 contain symptom-only/shared-unit excerpts; no treatment or outcome was inferred.",
     "L0142 and L0152 remain separate case IDs despite possible cross-book textual repeats; same-patient identity is not confirmed.",
     "L0142 '諸症遂可一二' remains semantically uncertain; L0087's historical references to mineral medicines are attributed to the source author, not independently verified.",
-    "B068 and B069 validate-corpus Actions runs were still in progress when this validation record was written."
+    "B068 validate-corpus Actions run completed successfully; B069 run remains in progress at the time of this update."
   ]
 }
