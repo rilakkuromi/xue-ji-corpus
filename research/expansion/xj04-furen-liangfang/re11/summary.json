@@ -1,0 +1,47 @@
+{
+  "batch": "RE11",
+  "date": "2026-12-16",
+  "parent": "f68d68685a49a274ae104420b22252cc58850b00",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_041.txt",
+    "blob_sha": "44c02ce3e1439882666b177f10d4bae555bf259c"
+  },
+  "volume": 41,
+  "physical_lines": 313,
+  "leaf_sides": 34,
+  "sections": 7,
+  "section_record_counts": {
+    "産難論第一": 4,
+    "楊子建十産論第二": 1,
+    "交骨不開産門不閉方論第四(新附/)": 8,
+    "産難子死腹中方論第六": 2
+  },
+  "records": 15,
+  "individual_case_narratives": 15,
+  "editorial_layer_candidates": 11,
+  "isolated_or_non_xue_records": 4,
+  "attribution_counts": {
+    "quoted_other_physician_case": 4,
+    "editorial_first_person_case_candidate": 3,
+    "editorial_added_case_candidate_treating_person_uncertain": 8
+  },
+  "validation": {
+    "source_span_equality": 15,
+    "unique_candidate_ids": 15,
+    "physical_line_coverage": 313,
+    "all_line_characters_partitioned": true,
+    "nonoverlapping_candidate_spans": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "全卷逐行篩查。",
+    "丹溪族妹、穏婆女兒、侍御之室、趙都運恭人四條歷史/轉述記錄隔離。",
+    "荆婦母子視為一次連續診療事件，不重複計數；親診歸屬未確認。",
+    "第44行兩條穏婆敘事以字符區間分割；共同語境保留於註記。",
+    "第182、189行醫案與泛論分離；原文非現代臨床建議。",
+    "未影校、跨書去重或專家終審。"
+  ]
+}
