@@ -8,5 +8,7 @@
 - [《立齋醫案疏》乾隆四十七年刻本书目转录](https://www.guoxuedashi.com/shumu/489153s.html)与[苏州图书馆浣花室主人抄本书目转录](https://m.guoxuedashi.com/shumu/gj-1596204dc.html)：均按四卷另见证处理，钱临疏、钱本瑜辑；未取得可读古籍原影。
 - [中华医学会牛惠生图书馆印《中文醫書目錄》书影第35页](https://upload.wikimedia.org/wikipedia/commons/4/4b/SSID-11254039_%E4%B8%AD%E8%8F%AF%E9%86%AB%E5%AD%B8%E6%9C%83%E7%89%9B%E6%83%A0%E7%94%9F%E5%9C%96%E6%9B%B8%E9%A4%A8%E4%B8%AD%E6%96%87%E9%86%AB%E6%9B%B8%E7%9B%AE%E9%8C%84.pdf#page=35)实见《薛案辨疏》二卷、无名氏、旧钞本二册，只有目录非原书；用户原入口 /489545m.html 返回验证页，未越过访问限制。
 
-## 传输状态（首记）
-[私库取件与回读任务](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49794636359)已触发，等待远端文件归档和实际 SHA-256 验证；此处的 Commons SHA-1 来自原站元数据，不代替独立验收。电子底本已完成，不受此状态影响。
+## 正式私有归档，已回读
+- [私有 Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-xabs-ssid12497958-20261216-v1) · [原始 PDF](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-xabs-ssid12497958-20261216-v1/SSID-12497958.pdf) · [验收运行](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/49794636359)；Asset ID 890352829。正式非草稿，未将大文件写入公开主控。
+- 实际取得源文件 **248页、75,430,002字节**，PyMuPDF打开无修复，卷端及末页抽看通过。源 SHA-1 同 Commons 元数据；源文件实算 SHA-256：`16196e987adbc9b63b944fac84fe7bfcff7809137c3249ff8d8c79d203cf4d50`。
+- 独立运行从 Commons 取件，再由 GitHub Release 下载至新路径，SHA-256与逐字节比较均通过，GitHub登记的 digest 与本机独立下载也一致；最后发布后状态是 isDraft=false。没有覆盖历史资产。
