@@ -1,0 +1,570 @@
+{
+  "batch": "B78",
+  "type": "same_fixed_source_position_reconciliation",
+  "reason": "B77 repeated previously completed B01/B02 first-pass volume four. Preserve previous stable IDs and metadata; B77 is AUX evidence overlay, not collection increment.",
+  "old_source_files": [
+    "batch01/candidates.jsonl",
+    "batch02/candidates.jsonl"
+  ],
+  "b77_fixed_commit": "ce7c4a80ca3ebd764b2e5cdb35bb2b36bbb008fc",
+  "disposition": "exclude all 63 B77 records from independent aggregation; prefer old candidate boundaries, unless later reviewed",
+  "counts": {
+    "b77": 63,
+    "existing_positions": 63,
+    "new_positions": 0,
+    "exact_text": 62,
+    "aux_linked": 11
+  },
+  "mapping": [
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0117-C17",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0117-C16",
+      "exact": true,
+      "aux": null,
+      "old_length": 95,
+      "new_length": 95
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0122-C13",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0122-C12",
+      "exact": true,
+      "aux": null,
+      "old_length": 72,
+      "new_length": 72
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0127-C05",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0127-C04",
+      "exact": true,
+      "aux": null,
+      "old_length": 108,
+      "new_length": 108
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0132-C14",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0132-C13",
+      "exact": true,
+      "aux": null,
+      "old_length": 101,
+      "new_length": 101
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0138-C16",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0138-C15",
+      "exact": true,
+      "aux": null,
+      "old_length": 23,
+      "new_length": 23
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0139-C20",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0139-C19",
+      "exact": true,
+      "aux": null,
+      "old_length": 45,
+      "new_length": 45
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0143-C06",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0143-C05",
+      "exact": true,
+      "aux": null,
+      "old_length": 150,
+      "new_length": 150
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0150-C17",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0150-C16",
+      "exact": true,
+      "aux": null,
+      "old_length": 50,
+      "new_length": 50
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0154-C08",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0154-C07",
+      "exact": true,
+      "aux": null,
+      "old_length": 64,
+      "new_length": 64
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0157-C12",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0157-C11",
+      "exact": true,
+      "aux": null,
+      "old_length": 128,
+      "new_length": 128
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0164-C21",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0164-C20",
+      "exact": true,
+      "aux": null,
+      "old_length": 65,
+      "new_length": 65
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0168-C07",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0168-C06",
+      "exact": true,
+      "aux": null,
+      "old_length": 24,
+      "new_length": 24
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0185-C15",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0185-C14",
+      "exact": true,
+      "aux": null,
+      "old_length": 48,
+      "new_length": 48
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0189-C04",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0189-C03",
+      "exact": true,
+      "aux": null,
+      "old_length": 193,
+      "new_length": 193
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0199-C18",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0199-C17",
+      "exact": true,
+      "aux": null,
+      "old_length": 168,
+      "new_length": 168
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0233-C11",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0233-C10",
+      "exact": true,
+      "aux": null,
+      "old_length": 95,
+      "new_length": 95
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0238-C07",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0238-C06",
+      "exact": true,
+      "aux": null,
+      "old_length": 253,
+      "new_length": 253
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0252-C21",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0252-C20",
+      "exact": true,
+      "aux": null,
+      "old_length": 301,
+      "new_length": 301
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0269-C20",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0269-C19",
+      "exact": true,
+      "aux": null,
+      "old_length": 63,
+      "new_length": 63
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0273-C04",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0273-C03",
+      "exact": true,
+      "aux": null,
+      "old_length": 54,
+      "new_length": 54
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0275-C19",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0275-C18",
+      "exact": true,
+      "aux": null,
+      "old_length": 63,
+      "new_length": 63
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0280-C03",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0280-C02",
+      "exact": true,
+      "aux": null,
+      "old_length": 53,
+      "new_length": 53
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0282-C17",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0282-C16",
+      "exact": true,
+      "aux": null,
+      "old_length": 79,
+      "new_length": 79
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0287-C17",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0287-C16",
+      "exact": true,
+      "aux": null,
+      "old_length": 78,
+      "new_length": 78
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0291-C16",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0291-C15",
+      "exact": true,
+      "aux": null,
+      "old_length": 53,
+      "new_length": 53
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0294-C10",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0294-C09",
+      "exact": true,
+      "aux": null,
+      "old_length": 60,
+      "new_length": 60
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0298-C11",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0298-C10",
+      "exact": true,
+      "aux": null,
+      "old_length": 50,
+      "new_length": 50
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0301-C02",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0301-C01",
+      "exact": true,
+      "aux": null,
+      "old_length": 51,
+      "new_length": 51
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0303-C14",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0303-C13",
+      "exact": true,
+      "aux": null,
+      "old_length": 64,
+      "new_length": 64
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0325-C19",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0325-C18",
+      "exact": true,
+      "aux": null,
+      "old_length": 35,
+      "new_length": 35
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0327-C15",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0327-C14",
+      "exact": true,
+      "aux": null,
+      "old_length": 52,
+      "new_length": 52
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0330-C07",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0330-C06",
+      "exact": true,
+      "aux": null,
+      "old_length": 54,
+      "new_length": 54
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0334-C02",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0334-C01",
+      "exact": true,
+      "aux": null,
+      "old_length": 80,
+      "new_length": 80
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0362-C21",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0362-C20",
+      "exact": false,
+      "aux": null,
+      "old_length": 148,
+      "new_length": 185,
+      "old_text": "州判蒋大用年五十形體魁梧中滿吐痰勞則頭暈所服皆清痰理氣余曰中滿者脾氣虧損也痰盛者脾氣不能運也頭暈者脾氣不能升也指麻者脾氣虚而不能周也遂以補中益氣加茯苓半夏以補脾土八味丸以補脾母而愈乾坤生意方云凢人手指麻軟三年後有中風之疾可服搜風順氣丸天麻丸秦芁湯之類以預防之彼惑此而恪服之以致大便不禁飲食不進而殁",
+      "b77_text": "州判蒋大用年五十形體魁梧中滿吐痰勞則頭暈所服皆清痰理氣余曰中滿者脾氣虧損也痰盛者脾氣不能運也頭暈者脾氣不能升也指麻者脾氣虚而不能周也遂以補中益氣加茯苓半夏以補脾土八味丸以補脾母而愈乾坤生意方云凢人手指麻軟三年後有中風之疾可服搜風順氣丸天麻丸秦芁湯之類以預防之彼惑此而恪服之以致大便不禁飲食不進而殁竊謂預防之理當養氣血節飲食戒七情逺幃幙若服前藥以為預防適所以反招風而取中也"
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0373-C07",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0373-C06",
+      "exact": true,
+      "aux": null,
+      "old_length": 134,
+      "new_length": 134
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0399-C05",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0399-C04",
+      "exact": true,
+      "aux": {
+        "report": "B02_XJ05_INDEX_GAP.md",
+        "anchor": "一儒者脾腎素虚而有痰",
+        "local_reference": "HCH-B02-01"
+      },
+      "old_length": 102,
+      "new_length": 102
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0405-C08",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0405-C07",
+      "exact": true,
+      "aux": {
+        "report": "B02_XJ05_INDEX_GAP.md",
+        "anchor": "一男子素腎虚而咳痰",
+        "local_reference": "HCH-B02-02"
+      },
+      "old_length": 67,
+      "new_length": 67
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0427-C08",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0427-C07",
+      "exact": true,
+      "aux": null,
+      "old_length": 48,
+      "new_length": 48
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0429-C17",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0429-C16",
+      "exact": true,
+      "aux": null,
+      "old_length": 58,
+      "new_length": 58
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0471-C04",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0471-C03",
+      "exact": true,
+      "aux": null,
+      "old_length": 87,
+      "new_length": 87
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0476-C12",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0476-C11",
+      "exact": true,
+      "aux": null,
+      "old_length": 187,
+      "new_length": 187
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0486-C20",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0486-C19",
+      "exact": true,
+      "aux": null,
+      "old_length": 111,
+      "new_length": 111
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0503-C02",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0503-C01",
+      "exact": true,
+      "aux": null,
+      "old_length": 52,
+      "new_length": 52
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0505-C15",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0505-C14",
+      "exact": true,
+      "aux": null,
+      "old_length": 64,
+      "new_length": 64
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0589-C13",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0589-C12",
+      "exact": true,
+      "aux": null,
+      "old_length": 76,
+      "new_length": 76
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0594-C10",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0594-C09",
+      "exact": true,
+      "aux": null,
+      "old_length": 40,
+      "new_length": 40
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0596-C11",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0596-C10",
+      "exact": true,
+      "aux": null,
+      "old_length": 50,
+      "new_length": 50
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0599-C02",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0599-C01",
+      "exact": true,
+      "aux": null,
+      "old_length": 88,
+      "new_length": 88
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0633-C03",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0633-C02",
+      "exact": true,
+      "aux": {
+        "report": "TARGETED_B04.md",
+        "anchor": "儒者王錄之素痰甚",
+        "local_reference": null
+      },
+      "old_length": 59,
+      "new_length": 59
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0636-C03",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0636-C02",
+      "exact": true,
+      "aux": {
+        "report": "TARGETED_B04.md",
+        "anchor": "僉憲高如齋素唾痰",
+        "local_reference": null
+      },
+      "old_length": 65,
+      "new_length": 65
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0640-C09",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0640-C08",
+      "exact": true,
+      "aux": {
+        "report": "TARGETED_B04.md",
+        "anchor": "儒者楊文魁素唾痰",
+        "local_reference": null
+      },
+      "old_length": 79,
+      "new_length": 79
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0644-C09",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0644-C08",
+      "exact": true,
+      "aux": {
+        "report": "TARGETED_B04.md",
+        "anchor": "秋官張碧崖面赤作渴",
+        "local_reference": null
+      },
+      "old_length": 26,
+      "new_length": 26
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0645-C16",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0645-C15",
+      "exact": true,
+      "aux": {
+        "report": "TARGETED_B04.md",
+        "anchor": "儀制賀朝卿吞酸胸滿",
+        "local_reference": null
+      },
+      "old_length": 62,
+      "new_length": 62
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0649-C19",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0649-C18",
+      "exact": true,
+      "aux": null,
+      "old_length": 54,
+      "new_length": 54
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0652-C14",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0652-C13",
+      "exact": true,
+      "aux": null,
+      "old_length": 49,
+      "new_length": 49
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0656-C04",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0656-C03",
+      "exact": true,
+      "aux": null,
+      "old_length": 57,
+      "new_length": 57
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0669-C04",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0669-C03",
+      "exact": true,
+      "aux": null,
+      "old_length": 28,
+      "new_length": 28
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0670-C13",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0670-C12",
+      "exact": true,
+      "aux": {
+        "report": "TARGETED_B04.md",
+        "anchor": "職坊盧抑齊飲食素少",
+        "local_reference": null
+      },
+      "old_length": 68,
+      "new_length": 68
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0675-C02",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0675-C01",
+      "exact": true,
+      "aux": {
+        "report": "TARGETED_B04.md",
+        "anchor": "考功楊朴菴嘔吐痰涎",
+        "local_reference": null
+      },
+      "old_length": 52,
+      "new_length": 52
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0677-C15",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0677-C14",
+      "exact": true,
+      "aux": null,
+      "old_length": 80,
+      "new_length": 80
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0681-C15",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0681-C14",
+      "exact": true,
+      "aux": null,
+      "old_length": 50,
+      "new_length": 50
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0698-C09",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0698-C08",
+      "exact": true,
+      "aux": {
+        "report": "TARGETED_B04.md",
+        "anchor": "二守陳子忠飲食少思",
+        "local_reference": null
+      },
+      "old_length": 81,
+      "new_length": 81
+    },
+    {
+      "b77_id": "XJ08-MYZ-WYG023-L0703-C11",
+      "canonical_existing_id": "XJ08-MYZ-V04-L0703-C10",
+      "exact": true,
+      "aux": {
+        "report": "TARGETED_B04.md",
+        "anchor": "徽州汪商常服",
+        "local_reference": null
+      },
+      "old_length": 39,
+      "new_length": 39
+    }
+  ]
+}
