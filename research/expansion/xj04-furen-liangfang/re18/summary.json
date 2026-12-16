@@ -1,0 +1,57 @@
+{
+  "batch": "RE18",
+  "date": "2026-12-16",
+  "parent": "7443385bce0931890dd00a60bdec7ffb843320f2",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_048.txt",
+    "blob_sha": "da1dbcba5c72b794286f6602bcbca3a87f97b199"
+  },
+  "volume": 48,
+  "physical_lines": 1506,
+  "leaf_sides": 167,
+  "sections": 14,
+  "section_record_counts": {
+    "婦人繭唇方論第一(諸骨木梗等咽/見口齒類要)": 19,
+    "婦人耳聄痛方論第二": 13,
+    "婦人瘰&KR1031;方論第三": 7,
+    "婦人結核方論第四": 13,
+    "婦人流注方論第五": 13,
+    "婦人血風瘡論第六": 6,
+    "婦人赤白遊風方論第七": 8,
+    "婦人&KR3350;痃方論第八(一名便癰一名/便毒俗名㾦子)": 14,
+    "婦人鶴膝風方論第九": 4,
+    "婦人下注膁瘡方論第十": 8,
+    "婦人足跟瘡腫方論第十一": 5,
+    "婦人肺癰方論第十二(仍叅外/科樞要)": 4,
+    "婦人腸癰方論第十三": 6,
+    "乳癰乳巖方論第十四": 15
+  },
+  "records": 135,
+  "individual_case_narratives": 134,
+  "editorial_layer_candidates": 134,
+  "isolated_or_non_xue_records": 1,
+  "attribution_counts": {
+    "editorial_added_case_candidate_treating_person_uncertain": 87,
+    "editorial_first_person_case_candidate": 47,
+    "ambiguous_patient_report_source_uncertain": 1
+  },
+  "cross_volume_reference_mentions": 1,
+  "cross_volume_reference_located": 1,
+  "validation": {
+    "source_span_equality": 135,
+    "unique_candidate_ids": 135,
+    "physical_line_coverage": 1506,
+    "all_line_characters_partitioned": true,
+    "nonoverlapping_candidate_spans": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "全卷分段逐行篩查，保留14篇及全部病例範圍。",
+    "531行短敘事隔離待審；540–541行為指向卷44原病例的短案引用。",
+    "674、875行存在兩患者共行，已按字符分割；873與875兩案共用並殁轉歸，關聯表保存。",
+    "未影校、跨書去重或專家終審；原電子本83b半葉標記未見，保留底本現狀，需原圖查漏。"
+  ]
+}
