@@ -1,0 +1,48 @@
+{
+  "batch": "RE16",
+  "date": "2026-12-16",
+  "parent": "24bdc5df32b770fc1d74f2c863041d842b3a2880",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_046.txt",
+    "blob_sha": "93c06e7de1f91cc15f64a7dde9e9cc5e7ed5f885"
+  },
+  "volume": 46,
+  "physical_lines": 385,
+  "leaf_sides": 42,
+  "sections": 12,
+  "section_record_counts": {
+    "産後頭痛方論第二": 2,
+    "産後咳嗽方論第三": 5,
+    "産後喉中氣急喘促方論第四": 1,
+    "産後血崩方論第七": 2,
+    "産後月水不調方論第八": 1,
+    "産後月水不通方論第九": 1,
+    "産後四肢浮腫方論第十": 2,
+    "産後腹痛㵼利方論第十一": 2,
+    "産後赤白痢方論第十二": 2
+  },
+  "records": 18,
+  "individual_case_narratives": 18,
+  "editorial_layer_candidates": 18,
+  "isolated_or_non_xue_records": 0,
+  "attribution_counts": {
+    "editorial_added_case_candidate_treating_person_uncertain": 8,
+    "editorial_first_person_case_candidate": 10
+  },
+  "validation": {
+    "source_span_equality": 18,
+    "unique_candidate_ids": 18,
+    "physical_line_coverage": 385,
+    "all_line_characters_partitioned": true,
+    "nonoverlapping_candidate_spans": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "全卷逐行篩查；末篇兩個未標附治驗的病例亦已提取。",
+    "卷46 L0085與卷45 L0243高度平行，僅標記，保留兩處文獻記錄，未去重。",
+    "未影校、跨書去重或專家終審。"
+  ]
+}
