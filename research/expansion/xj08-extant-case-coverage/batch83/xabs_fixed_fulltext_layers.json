@@ -22,9 +22,11 @@
     "metadata_and_heading_lines": 32,
     "historical_index_positions": 247,
     "mapped_to_fixed_paragraphs": 247,
-    "anchor_verified_historical_positions": 241,
-    "order_only_pending": 6,
-    "independent_patients": null
+    "anchor_verified_historical_positions": 247,
+    "order_only_pending": 0,
+    "independent_patients": null,
+    "full_text_replay_lines": 517,
+    "compound_patient_paragraphs_with_explicit_spans": 3
   },
   "chapters": [
     {
@@ -3598,7 +3600,29 @@
       "review_note": "同段含先母及石閣老太夫人，後者為他醫比較病例，兩歷史索引保留",
       "case_boundary_status": "paragraph_boundary_fixed_internal_case_and_discourse_separation_pending",
       "attribution_status": "historical_case_layer_not_final_treating_person",
-      "comparison_status": "pending_collection_freeze"
+      "comparison_status": "pending_collection_freeze",
+      "patient_mentions": [
+        {
+          "historical_id": "XJ08-XABS-JC-L0358-01",
+          "role": "main_patient",
+          "source_span": {
+            "line": 234,
+            "start_column": 1,
+            "end_column": 96
+          },
+          "source_text": "先母年八十，仲夏患痢腹痛，作嘔不食，熱渴引湯，手按腹痛稍止，脈鼓指而有力。真氣虛而邪氣實也。急用人參五錢，白朮、茯苓各三錢，陳皮、升麻、製附子、炙甘草各一錢，服之睡覺索食。脈症頓退，再劑而安。"
+        },
+        {
+          "historical_id": "XJ08-XABS-JC-L0358-02",
+          "role": "comparative_other_treatment",
+          "source_span": {
+            "line": 234,
+            "start_column": 118,
+            "end_column": 145
+          },
+          "source_text": "時石閣老太夫人，其年歲脈症皆同，彼乃專治其痢，遂致不起。"
+        }
+      ]
     },
     {
       "record_id": "XJ08-XABS-FIX-L0236",
@@ -5571,8 +5595,8 @@
           "old_batch": "batch81",
           "previous_target": null,
           "notes": "案文與評疏獨立，原文復發及連續診療不拆人",
-          "alignment_status": "chapter_order_and_patient_label_review_pending",
-          "verified_anchor": null
+          "alignment_status": "manual_source_anchor_present",
+          "verified_anchor": "一男子年二十"
         }
       ],
       "commentary_block_ids": [
@@ -7363,8 +7387,8 @@
           "old_batch": "batch81",
           "previous_target": null,
           "notes": "同段明列三男子，共同治療與結局及疏文保留共享關聯",
-          "alignment_status": "chapter_order_and_patient_label_review_pending",
-          "verified_anchor": null
+          "alignment_status": "manual_source_anchor_present",
+          "verified_anchor": "一男子發熱，便血精滑"
         },
         {
           "historical_id": "XJ08-XABS-JC-L0750-02",
@@ -7373,8 +7397,8 @@
           "old_batch": "batch81",
           "previous_target": null,
           "notes": "同段明列三男子，共同治療與結局及疏文保留共享關聯",
-          "alignment_status": "chapter_order_and_patient_label_review_pending",
-          "verified_anchor": null
+          "alignment_status": "manual_source_anchor_present",
+          "verified_anchor": "一男子便血發熱"
         },
         {
           "historical_id": "XJ08-XABS-JC-L0750-03",
@@ -7383,8 +7407,8 @@
           "old_batch": "batch81",
           "previous_target": null,
           "notes": "同段明列三男子，共同治療與結局及疏文保留共享關聯",
-          "alignment_status": "chapter_order_and_patient_label_review_pending",
-          "verified_anchor": null
+          "alignment_status": "manual_source_anchor_present",
+          "verified_anchor": "一男子發熱遺精，或小便不禁"
         }
       ],
       "commentary_block_ids": [
@@ -7394,7 +7418,40 @@
       "review_note": "三男子共用治法及轉歸；不可各自補造症狀",
       "case_boundary_status": "paragraph_boundary_fixed_internal_case_and_discourse_separation_pending",
       "attribution_status": "historical_case_layer_not_final_treating_person",
-      "comparison_status": "pending_collection_freeze"
+      "comparison_status": "pending_collection_freeze",
+      "patient_mentions": [
+        {
+          "historical_id": "XJ08-XABS-JC-L0750-01",
+          "role": "shared_treatment_patient",
+          "source_span": {
+            "line": 480,
+            "start_column": 1,
+            "end_column": 10
+          },
+          "source_text": "一男子發熱，便血精滑"
+        },
+        {
+          "historical_id": "XJ08-XABS-JC-L0750-02",
+          "role": "shared_treatment_patient",
+          "source_span": {
+            "line": 480,
+            "start_column": 12,
+            "end_column": 18
+          },
+          "source_text": "一男子便血發熱"
+        },
+        {
+          "historical_id": "XJ08-XABS-JC-L0750-03",
+          "role": "shared_treatment_patient",
+          "source_span": {
+            "line": 480,
+            "start_column": 20,
+            "end_column": 32
+          },
+          "source_text": "一男子發熱遺精，或小便不禁"
+        }
+      ],
+      "shared_treatment_text": "俱屬腎經虧損，用地黃丸、益氣湯，以滋化源皆得愈。"
     },
     {
       "record_id": "XJ08-XABS-FIX-L0482",
@@ -7703,8 +7760,8 @@
           "old_batch": "batch81",
           "previous_target": null,
           "notes": "同段兩男子，共享治療與評疏",
-          "alignment_status": "chapter_order_and_patient_label_review_pending",
-          "verified_anchor": null
+          "alignment_status": "manual_source_anchor_present",
+          "verified_anchor": "一男子頸間結核，大潰年餘"
         },
         {
           "historical_id": "XJ08-XABS-JC-L0784-02",
@@ -7713,8 +7770,8 @@
           "old_batch": "batch81",
           "previous_target": null,
           "notes": "同段兩男子，共享治療與評疏",
-          "alignment_status": "chapter_order_and_patient_label_review_pending",
-          "verified_anchor": null
+          "alignment_status": "manual_source_anchor_present",
+          "verified_anchor": "一男子眉間一核，初如豆粒二年漸大如桃"
         }
       ],
       "commentary_block_ids": [
@@ -7724,7 +7781,30 @@
       "review_note": "兩男子共享治法及評疏",
       "case_boundary_status": "paragraph_boundary_fixed_internal_case_and_discourse_separation_pending",
       "attribution_status": "historical_case_layer_not_final_treating_person",
-      "comparison_status": "pending_collection_freeze"
+      "comparison_status": "pending_collection_freeze",
+      "patient_mentions": [
+        {
+          "historical_id": "XJ08-XABS-JC-L0784-01",
+          "role": "shared_treatment_patient",
+          "source_span": {
+            "line": 501,
+            "start_column": 1,
+            "end_column": 13
+          },
+          "source_text": "一男子頸間結核，大潰年餘。"
+        },
+        {
+          "historical_id": "XJ08-XABS-JC-L0784-02",
+          "role": "shared_treatment_patient",
+          "source_span": {
+            "line": 501,
+            "start_column": 14,
+            "end_column": 31
+          },
+          "source_text": "一男子眉間一核，初如豆粒二年漸大如桃"
+        }
+      ],
+      "shared_treatment_text": "悉用清肝火、養肝血、益元氣而愈。"
     },
     {
       "record_id": "XJ08-XABS-FIX-L0503",
@@ -12107,5 +12187,12 @@
       "role": "third_party_report",
       "anchor_present": true
     }
-  ]
+  ],
+  "verification": {
+    "method": "independent fetch of pinned AUX TXT, replay 517/517 source lines in sorted physical order; historical index 247/247 mapped, literal labels or manual anchors present; ordinal and lexical validation is not a medical identity decision",
+    "source_commit": "bdb06ebcfec0b2e9bf3c99478737fe4e70167365",
+    "previous_batch_commit": "3bca37679e75ba93e2b269557240b4dcc9b86b8c",
+    "manual_anchor_fixes": 6,
+    "all_text_lines_exact": true
+  }
 }
