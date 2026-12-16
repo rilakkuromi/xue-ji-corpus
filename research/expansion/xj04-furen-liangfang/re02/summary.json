@@ -1,0 +1,96 @@
+{
+  "batch": "RE02",
+  "date": "2026-12-16",
+  "parent": "436fe645c03cdfa51dd1408abeea0b39ea32b36b",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_032.txt",
+    "blob_sha": "940b1f956c00955527a4a3326807531c4d9f49f3"
+  },
+  "volume": 32,
+  "physical_lines": 1105,
+  "leaf_sides": 122,
+  "chapters": 24,
+  "chapter_case_record_counts": {
+    "婦人小便淋瀝不通方論第一": 5,
+    "婦人脬轉小便不利方論第二": 3,
+    "婦人小便數方論第三": 3,
+    "婦人遺尿失禁方論第四": 3,
+    "婦人小便出血方論第五": 3,
+    "婦人大便不通方論第六": 1,
+    "婦人老弱風人便秘戒用利藥方論第七": 2,
+    "婦人泄痢秘結方論第八": 5,
+    "婦人泄瀉方論第九": 5,
+    "婦人脇熱下痢方論第十": 1,
+    "婦人滯下方論第十一": 3,
+    "婦人痢後嘔噦方論第十二": 5,
+    "婦人大便下血方論第十三": 4,
+    "婦人痔瘻方論第十四": 0,
+    "婦人脱肛方論第十五": 1,
+    "婦人隂腫方論第十六": 1,
+    "婦人隂痒方論第十七": 3,
+    "婦人隂冷方論第十八": 3,
+    "婦人隂挺下脱方論第十九": 2,
+    "婦人隂中生瘡方論第二十": 2,
+    "女人交接傷丈夫頭痛方第二十一": 0,
+    "女人交接輒血出痛方第二十二": 1,
+    "婦人交接他物所傷方第二十三": 3,
+    "治小户嫁痛方第二十四": 0
+  },
+  "records": 59,
+  "editorial_layer_candidates": 47,
+  "isolated_or_non_xue_records": 12,
+  "attribution_counts": {
+    "editorial_first_person_case_candidate": 19,
+    "quoted_other_physician_case": 1,
+    "formula_note_case_uncertain": 3,
+    "editorial_added_case_candidate_treating_person_uncertain": 28,
+    "historical_report_not_xue_case": 3,
+    "first_person_source_case_attribution_uncertain": 1,
+    "family_case_report_treating_person_uncertain": 1,
+    "collective_death_report_not_individual_case": 1,
+    "original_source_case_attribution_uncertain": 2
+  },
+  "validation": {
+    "source_span_equality": 59,
+    "unique_candidate_ids": 59,
+    "physical_line_coverage": 1105,
+    "all_line_characters_partitioned": true,
+    "nonoverlapping_candidate_spans": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "b75_parallel_links": [
+    {
+      "candidate_id": "XJ04-WYG32-L0089",
+      "xj08_id": "XJ08-ZZZS-WYG062-L0784-E1",
+      "status": "strong_parallel_original_text_pending_final_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG32-L0091",
+      "xj08_id": "XJ08-ZZZS-WYG062-L0784-E2",
+      "status": "strong_parallel_original_text_pending_final_review"
+    },
+    {
+      "candidate_id": "XJ04-WYG32-L1057",
+      "xj08_id": "XJ08-ZZZS-WYG063-L0839-E1",
+      "status": "strong_parallel_original_text_pending_final_review"
+    }
+  ],
+  "cross_reference_only": [
+    {
+      "line": 807,
+      "leaf": "45a",
+      "text": "一婦人瘀血腹痛便血見前¶",
+      "note": "「見前」為交叉參照，未作新病例重複計數。"
+    }
+  ],
+  "screening_notes": [
+    "卷32完整正文逐行篩查；除明示治驗段，亦納入方後病例、原文引案、歷史敘事及家族病例待定記錄。",
+    "「余／予」第一人稱僅作敘述者線索，不直接等同薛己親診。",
+    "同一患者多階段病程保留為一條記錄；同一行相鄰患者以字元邊界拆分。",
+    "群體性死亡報告單獨隔離，不作獨立患者或薛氏治驗。",
+    "所有候選仍需書影對讀、版本校勘、歸屬裁決及跨書去重。"
+  ]
+}
