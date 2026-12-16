@@ -1,0 +1,52 @@
+{
+  "batch": "RE14",
+  "date": "2026-12-16",
+  "parent": "d048d58fff6437f1e6d12b74e403d659263eb76a",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_044.txt",
+    "blob_sha": "874bbe8a3f7c391c69b7a6063327dcad3b149382"
+  },
+  "volume": 44,
+  "physical_lines": 385,
+  "leaf_sides": 42,
+  "sections": 14,
+  "section_record_counts": {
+    "産後遍身疼痛方論第一": 2,
+    "産後腰痛方論第二": 1,
+    "産後惡露不絶方論第三": 1,
+    "産後惡露不下方論第四": 1,
+    "産後惡露上攻心痛方論第五": 3,
+    "産後惡露腹痛方論第六": 2,
+    "産後兒枕腹痛方論第七": 1,
+    "産後小腹痛方論第八": 1,
+    "産後寒疝腹痛方論第九": 1,
+    "産後兩脇脹痛方論第十": 1,
+    "産後積聚癥塊方論第十一": 2,
+    "産後虚熱發熱方論第十四(原無論/)": 2
+  },
+  "records": 18,
+  "individual_case_narratives": 18,
+  "editorial_layer_candidates": 18,
+  "isolated_or_non_xue_records": 0,
+  "attribution_counts": {
+    "editorial_added_case_candidate_treating_person_uncertain": 10,
+    "editorial_first_person_case_candidate": 8
+  },
+  "validation": {
+    "source_span_equality": 18,
+    "unique_candidate_ids": 18,
+    "physical_line_coverage": 385,
+    "all_line_characters_partitioned": true,
+    "nonoverlapping_candidate_spans": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "全卷逐行篩查；所有18條為附治驗編校層候選。",
+    "兩條僅稱婦人，不推定産後身份。",
+    "第270–272行個案與反事實評論分離；評論仍可由固定底本回查。",
+    "未影校、跨書去重或專家終審。"
+  ]
+}
