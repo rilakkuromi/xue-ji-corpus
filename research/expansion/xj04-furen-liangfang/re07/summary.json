@@ -1,0 +1,53 @@
+{
+  "batch": "RE07",
+  "date": "2026-12-16",
+  "parent": "f0ee4436708931a69be37a7cd7498fc8b9e2bdbd",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_037.txt",
+    "blob_sha": "70f879b517b7a85a9ad884c7046eeb0c352d0bcc"
+  },
+  "volume": 37,
+  "physical_lines": 367,
+  "leaf_sides": 40,
+  "sections": 10,
+  "section_record_counts": {
+    "姙娠數墮胎方論第一": 3,
+    "姙娠不長方論第二": 2,
+    "姙娠胎動不安當下方論第三": 1,
+    "姙娠墮胎後血下方論第四": 1,
+    "姙娠未足月欲産方論第五": 1,
+    "斷産方論第六": 1,
+    "姙娠咳嗽方論第七": 4,
+    "姙娠吐血衂血方論第八": 1,
+    "姙娠子煩方論第九": 1,
+    "姙娠煩躁口乾方論第十": 1
+  },
+  "records": 16,
+  "individual_case_narratives": 15,
+  "editorial_layer_candidates": 14,
+  "isolated_or_non_xue_records": 2,
+  "attribution_counts": {
+    "quoted_other_physician_case": 1,
+    "editorial_first_person_case_candidate": 4,
+    "editorial_added_case_candidate_treating_person_uncertain": 10,
+    "collective_adverse_event_report_not_individual_case": 1
+  },
+  "validation": {
+    "source_span_equality": 16,
+    "unique_candidate_ids": 16,
+    "physical_line_coverage": 367,
+    "all_line_characters_partitioned": true,
+    "nonoverlapping_candidate_spans": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "卷37全文逐行篩查，收錄附治驗及論文正文中的個別患者敘事。",
+    "賈氏婦病例明示出自丹溪先生，單獨隔離為他醫舊案。",
+    "張羅峯、李恒齋服斷產藥後身體怯弱為兩人合併報告，保留群體關聯，不計獨立患者。",
+    "同一患者跨多行連續病程保留一案；一般方劑適應證不轉為病例。",
+    "候選均未完成書影對讀、歸屬裁決、版本校勘及跨書去重。"
+  ]
+}
