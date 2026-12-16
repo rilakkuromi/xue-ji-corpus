@@ -1,0 +1,31 @@
+{
+  "batch": "RE04",
+  "date": "2026-12-16",
+  "parent": "d9b401ce204f2dd0dd966e5a2fbb37c597659430",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_034.txt",
+    "blob_sha": "b257a3230c21d740ec78ac1382d08bc27e489215"
+  },
+  "volume": 34,
+  "physical_lines": 313,
+  "leaf_sides": 34,
+  "sections": 8,
+  "full_narrative_case_candidates": 0,
+  "cross_volume_reference_mentions": 0,
+  "new_independent_cases_confirmed": 0,
+  "validation": {
+    "candidate_records": 0,
+    "physical_line_coverage": 313,
+    "all_line_characters_accounted_for": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "卷34為胎教門，全文由姙娠理論、引經注釋、胎教規範及一般胎兒稟賦論述構成。",
+    "第269–292行談食物禁忌、驚悸、解顱、羸瘦等，均為一般病因/病理論述或引述經典，未形成具體個別患者診療敘事。",
+    "第296–306行為轉女為男法及民俗操作，非個別病例，不轉為醫案。",
+    "全卷未發現需建立個別病例候選或跨卷病例引用的敘事。"
+  ]
+}
