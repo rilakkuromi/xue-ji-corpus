@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-16",
+  "previous_head": "d7cb59eb1133e1faed3c8490f27a8494583e582b",
+  "previous_batch": "batch74/high_priority_unmatched_review.json",
+  "method": "Target all eight weak/no-parallel spans from B74 using distinctive phrase search; read matching original work from fixed Kanripo KR3e0070, then inspect two unresolved adjacent boundaries in fixed KR3e0078. Original-volume evidence is indexed for QA handoff only, not a new XJ04 extraction or permission to bypass QA-01. Web anthology parallels are provisional location evidence; no full anthology text copied.",
+  "counts": {
+    "weak_candidates_reviewed": 8,
+    "strong_original_work_parallels": 6,
+    "strong_anthology_parallels": 2,
+    "adjacent_positions_reviewed": 2,
+    "adjacent_original_work_narratives": 2,
+    "adjacent_other_doctor_narratives_attribution_unresolved": 2,
+    "main_count_before": 3975,
+    "main_count_after": 3975,
+    "xj04_existing_pending": 182,
+    "new_independent_cases_confirmed": 0
+  },
+  "weak_resolutions": [
+    {
+      "candidate_id": "XJ08-ZZZS-WYG062-L0548-E1",
+      "status": "strong_parallel_original_text_pending_XJ04_QA01",
+      "source": {
+        "repo": "kanripo/KR3e0070",
+        "ref": "051f31b57f1d75235813ede19ab715293d124598",
+        "path": "KR3e0070_031.txt",
+        "blob": "98e09c5d8068fbf65b5c8c124d19eeb9cbdfea89",
+        "leaf": "36a",
+        "lines": [
+          642,
+          643
+        ],
+        "url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_031.txt#L642-L643"
+      },
+      "note": "小腹痞脹、白帶、淋瀝、肝經濕熱及轉歸相合；方名寫法不同。附治驗，未確認親診。",
+      "increment_main_count": 0
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG062-L0784-E1",
+      "status": "strong_parallel_original_text_pending_XJ04_QA01",
+      "source": {
+        "repo": "kanripo/KR3e0070",
+        "ref": "051f31b57f1d75235813ede19ab715293d124598",
+        "path": "KR3e0070_032.txt",
+        "blob": "940b1f956c00955527a4a3326807531c4d9f49f3",
+        "leaf": "5b",
+        "lines": [
+          89,
+          90
+        ],
+        "url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_032.txt#L89-L90"
+      },
+      "note": "小便不利、胸滿喘急、轉筋判斷及病情改善相合；原著一服、小便如湧而安，准繩改為煎服、小便即利而痊，不能默改。",
+      "increment_main_count": 0
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG062-L0784-E2",
+      "status": "strong_parallel_original_text_pending_XJ04_QA01",
+      "source": {
+        "repo": "kanripo/KR3e0070",
+        "ref": "051f31b57f1d75235813ede19ab715293d124598",
+        "path": "KR3e0070_032.txt",
+        "blob": "940b1f956c00955527a4a3326807531c4d9f49f3",
+        "leaf": "5b",
+        "lines": [
+          91,
+          92
+        ],
+        "url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_032.txt#L91-L92"
+      },
+      "note": "鬱怒後小便滴瀝、腹腫、痰咳喘促及轉歸相合；與前條為分列患者，不因共同方藥合併。",
+      "increment_main_count": 0
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG063-L0839-E1",
+      "status": "strong_parallel_original_text_pending_XJ04_QA01",
+      "source": {
+        "repo": "kanripo/KR3e0070",
+        "ref": "051f31b57f1d75235813ede19ab715293d124598",
+        "path": "KR3e0070_032.txt",
+        "blob": "940b1f956c00955527a4a3326807531c4d9f49f3",
+        "leaf": "59a–59b",
+        "lines": [
+          1057,
+          1061
+        ],
+        "url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_032.txt#L1057-L1061"
+      },
+      "note": "交接受傷後諸證、前治不效、後續病程相合；原著肝木、准繩肝火；不與同卷1046–1048另一交接出血案混同。",
+      "increment_main_count": 0
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG067-L0355-E1",
+      "status": "strong_parallel_original_text_pending_XJ04_QA01",
+      "source": {
+        "repo": "kanripo/KR3e0070",
+        "ref": "051f31b57f1d75235813ede19ab715293d124598",
+        "path": "KR3e0070_039.txt",
+        "blob": "f26e43a5df7dc58640b36839757c19cde5d35fea",
+        "leaf": "25a",
+        "lines": [
+          440,
+          441
+        ],
+        "url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_039.txt#L440-L441"
+      },
+      "note": "妊婦無故悲傷及復發後調治完整相合；下一段另一妊婦另有案文。",
+      "increment_main_count": 0
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG070-L0442-E1",
+      "status": "strong_parallel_original_text_pending_XJ04_QA01",
+      "source": {
+        "repo": "kanripo/KR3e0070",
+        "ref": "051f31b57f1d75235813ede19ab715293d124598",
+        "path": "KR3e0070_045.txt",
+        "blob": "126064473a6e0bd375a17ccff03d3d42372f3620",
+        "leaf": "16a–16b",
+        "lines": [
+          284,
+          290
+        ],
+        "url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_045.txt#L284-L290"
+      },
+      "note": "產後停食霍亂、再發病程與轉歸相合；原著多出案末反事實評論，不能當成實際發生。",
+      "increment_main_count": 0
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG103-L0906-E1",
+      "status": "strong_parallel_anthology_original_work_unresolved",
+      "source": {
+        "title": "續名醫類案",
+        "volume": 51,
+        "location": "網頁抽取L192",
+        "url": "https://zh.wikisource.org/zh-hant/續名醫類案_(四庫全書本)/卷51"
+      },
+      "note": "縣尹背瘡、腐潰、若負石、飲食與轉歸相合，桃紅/紅桃異文；准繩固定卷103 L906前有薛按、嘗治，屬明示薛氏敘事候選。尚未定位薛氏原著或既有類案ID，不能判為新增獨立患者。",
+      "increment_main_count": 0
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG107-L0371-E1",
+      "status": "strong_parallel_anthology_original_work_unresolved",
+      "source": {
+        "title": "名醫類案",
+        "volume": 10,
+        "location": "網頁抽取L198",
+        "url": "https://zh.wikisource.org/zh-hant/名醫類案_(四庫全書本)/卷10"
+      },
+      "note": "腦疽、此前誤治、請薛治、病情緩解及次年中風後背疽死亡均相合；編者夾注與病案分層。尚未定位原著或既有類案ID。",
+      "increment_main_count": 0
+    }
+  ],
+  "adjacent_boundary_resolutions": [
+    {
+      "mention_id": "XJ08-ZZZS-WYG069-L0951",
+      "source": {
+        "repo": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_069.txt",
+        "blob": "785b37b95b8cb4fb8d1fd3e6e48bcd4180f08d89",
+        "leaf": "53a",
+        "lines": [
+          944,
+          951
+        ]
+      },
+      "status": "two_adjacent_individual_narratives_original_located_pending_XJ04_QA01",
+      "spans": [
+        {
+          "lines": [
+            944,
+            947
+          ],
+          "start_anchor": "一産婦略聞音响",
+          "end_anchor": "却服參附湯而痊",
+          "parallel": {
+            "repo": "kanripo/KR3e0070",
+            "ref": "051f31b57f1d75235813ede19ab715293d124598",
+            "path": "KR3e0070_043.txt",
+            "blob": "c9d6a152b9c879cdcce7836055dfd7876a0a5d0a",
+            "leaf": "10a",
+            "lines": [
+              174,
+              176
+            ],
+            "url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_043.txt#L174-L176"
+          }
+        },
+        {
+          "lines": [
+            947,
+            950
+          ],
+          "start_anchor": "一産婦盗汗不止",
+          "end_anchor": "二劑而愈",
+          "parallel": {
+            "repo": "kanripo/KR3e0070",
+            "ref": "051f31b57f1d75235813ede19ab715293d124598",
+            "path": "KR3e0070_043.txt",
+            "blob": "c9d6a152b9c879cdcce7836055dfd7876a0a5d0a",
+            "leaf": "10a–10b",
+            "lines": [
+              177,
+              180
+            ],
+            "url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_043.txt#L177-L180"
+          }
+        }
+      ],
+      "note": "第947行共享兩案邊界；第950–951行後為通論，不屬前一患者。兩案原著均在未覆蓋婦科卷次，不納入本輪主線。"
+    },
+    {
+      "mention_id": "XJ08-ZZZS-WYG107-L0470",
+      "source": {
+        "repo": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_107.txt",
+        "blob": "d4917ab21bbf53d4167154c6ffc6b521d42074fb",
+        "leaf": "26b",
+        "lines": [
+          468,
+          470
+        ]
+      },
+      "status": "two_adjacent_other_doctor_narratives_not_attributed_to_xue_ji",
+      "spans": [
+        {
+          "lines": [
+            468,
+            469
+          ],
+          "start_anchor": "嘗見一婦人患此證",
+          "end_anchor": "嘔逆不食而死"
+        },
+        {
+          "lines": [
+            469,
+            470
+          ],
+          "start_anchor": "又一人患此",
+          "end_anchor": "吐血痰譫語而死"
+        }
+      ],
+      "note": "第469行共兩案邊界；第470行其後才轉薛氏論述。前二案明示他醫施治，敘述者身份未確定，保留為排除於薛氏主線的待溯源材料。"
+    }
+  ],
+  "limits": [
+    "未核书影、未作完整全库去重、未核定独立患者或亲诊身份。",
+    "8条弱匹配不再作为无来源文本，但两条类案原著及既有ID待追踪；XJ04 QA-01未解除，182旧候选不变。",
+    "仅在XJ08分支持久化坐标与差异；未改main、其他分支、核心数据、计数及妇科专项目录。"
+  ],
+  "next": "B76: trace the two anthology cases to fixed anthology records and original works; then review the remaining B74 possible/strong matches and consult the B73 pool for next highest-value unmatched mentions. Do not bypass XJ04 QA01; inspect latest AUX before duplicating any extraction."
+}
