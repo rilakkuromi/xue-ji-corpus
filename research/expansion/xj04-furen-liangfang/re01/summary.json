@@ -1,0 +1,94 @@
+{
+  "batch": "RE01",
+  "date": "2026-12-16",
+  "parent": "2a43d4c0e6d3f0a9763737eca510461a3acd8ea2",
+  "source_ref": "051f31b57f1d75235813ede19ab715293d124598",
+  "source_blob_sha": "98e09c5d8068fbf65b5c8c124d19eeb9cbdfea89",
+  "volume": 31,
+  "lines": 1051,
+  "leaf_sides": 116,
+  "chapters": 18,
+  "chapter_counts": {
+    "婦人嘔吐方論第一": 5,
+    "婦人霍亂方論第二": 1,
+    "婦人翻胃吐食方論第三(論新増/)": 3,
+    "婦人血膈方論第四": 3,
+    "婦人鼻血方論第五": 6,
+    "婦人吐血方論第六": 7,
+    "婦人痃癖諸氣方論第七": 6,
+    "婦人疝瘕方論第八": 3,
+    "婦人八瘕方論第九": 1,
+    "婦人腹中瘀血方論第十": 2,
+    "婦人癥痞方論第十一": 0,
+    "婦人食癥方論第十二": 0,
+    "婦人積年血癥方論第十三": 0,
+    "婦人血氣心痛方論第十四": 2,
+    "婦人血氣心腹疼痛方論第十五": 3,
+    "婦人血氣小腹疼痛方論第十六": 1,
+    "婦人兩脇脹痛方論第十七": 2,
+    "婦人心腹脹滿方論第十八": 2
+  },
+  "records": 47,
+  "editorial_candidates": 36,
+  "isolated_records": 11,
+  "attribution_counts": {
+    "editorial_first_person_case_candidate": 18,
+    "editorial_added_case_candidate_treating_person_uncertain": 18,
+    "quoted_other_physician_case": 4,
+    "collective_death_report_not_individual_case": 1,
+    "formula_note_case_uncertain": 5,
+    "historical_report_not_xue_case": 1
+  },
+  "validation": {
+    "source_span_equality": 47,
+    "unique_ids": 47,
+    "physical_line_coverage": 1051,
+    "nonoverlap": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "b75_links": [
+    {
+      "candidate_id": "XJ04-WYG31-L0642",
+      "parallel_id": "XJ08-ZZZS-WYG062-L0548-E1",
+      "status": "strong_parallel_prior_resolution_pending_final_review"
+    }
+  ],
+  "excluded_or_context": [
+    {
+      "lines": [
+        37,
+        39
+      ],
+      "note": "泛稱屢效，無具體患者"
+    },
+    {
+      "lines": [
+        460,
+        462
+      ],
+      "note": "泛稱嘗治及治法評論，無具體患者"
+    },
+    {
+      "lines": [
+        494,
+        496
+      ],
+      "note": "屢治有效及愚意按語，無個別患者"
+    },
+    {
+      "lines": [
+        1000,
+        1000
+      ],
+      "note": "跨書參照七卷第一論，非新個案"
+    },
+    {
+      "lines": [
+        1020,
+        1022
+      ],
+      "note": "補遺泛稱得效，無個別患者"
+    }
+  ]
+}
