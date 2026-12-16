@@ -1,0 +1,57 @@
+{
+  "batch": "RE06",
+  "date": "2026-12-16",
+  "parent": "bede24f91812badc7bd3802988aca5598f9f824e",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_036.txt",
+    "blob_sha": "f2aa79ca6b249eaafb26e87fcc5e9e91f3204555"
+  },
+  "volume": 36,
+  "physical_lines": 727,
+  "leaf_sides": 80,
+  "sections": 16,
+  "section_case_record_counts": {
+    "姙娠隨月服藥將息法第一": 1,
+    "姙娠惡阻方論第二": 3,
+    "姙娠痰逆不食方論第三": 3,
+    "胎動不安方論第四": 2,
+    "姙娠漏胎下血方論第五": 2,
+    "姙娠卒然下血方論第六": 2,
+    "姙娠驚胎及僵仆方論第七": 0,
+    "姙娠胎上逼方論第八": 4,
+    "姙娠下如豆汁胎動腹痛方第九": 1,
+    "姙娠誤服毒藥胎動方第十": 0,
+    "姙娠心痛方論第十一": 2,
+    "姙娠心腹痛方論第十二": 1,
+    "姙娠中惡方論第十三": 0,
+    "姙娠腰腹背痛方論第十四": 1,
+    "姙娠小腹痛方論第十五": 1,
+    "姙娠心腹脹滿方論第十六": 1
+  },
+  "records": 24,
+  "editorial_layer_candidates": 22,
+  "isolated_or_source_uncertain_records": 2,
+  "attribution_counts": {
+    "editorial_first_person_case_candidate": 6,
+    "editorial_added_case_candidate_treating_person_uncertain": 16,
+    "formula_note_case_uncertain": 2
+  },
+  "validation": {
+    "source_span_equality": 24,
+    "unique_candidate_ids": 24,
+    "physical_line_coverage": 727,
+    "all_line_characters_partitioned": true,
+    "nonoverlapping_candidate_spans": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "卷36全文逐行篩查，提取具體孕婦診療敘事，包含方後附載的個案，不限「附治驗」欄。",
+    "同一患者因怒、勞役或後續病程反覆發作者，保留為一條連續記錄。",
+    "紫蘇飲方後兩條催生/子懸敘事獨立記錄，但來源作者待核，不直接歸薛己。",
+    "一般方劑適應證、妊娠月份禁忌、病理論述不轉換為病例。",
+    "所有候選均未完成書影對讀、歸屬裁決、版本校勘或跨書去重。"
+  ]
+}
