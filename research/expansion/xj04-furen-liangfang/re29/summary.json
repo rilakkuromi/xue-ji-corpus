@@ -1,0 +1,33 @@
+{
+  "batch": "RE29",
+  "parent": "98445373be2d1ac02605741ee9f2e792ce1ce3a3",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "edition": "1654",
+    "sha256_expected": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c"
+  },
+  "ncl_volume": 8,
+  "wyg_volume": 32,
+  "physical_page_range": [
+    328,
+    387
+  ],
+  "pages_screened": 60,
+  "complete_volume_body_screen": true,
+  "completed_chapters": 24,
+  "existing_records_matched": 59,
+  "editorial_layer_matches": 47,
+  "isolated_matches": 12,
+  "new_case_count": 0,
+  "coverage": {
+    "complete_body_screen": 7,
+    "total": 24,
+    "independent_witness_cumulative_matches": 330
+  },
+  "notes": [
+    "328左卷八首，387右卷八終。",
+    "逐頁目視篩查及患者敘事定位，非逐字校勘。",
+    "保留原隔離及轉引分類；四庫原圖核驗不變。",
+    "RE28–29共117物理頁、42篇、106條既有記錄。"
+  ]
+}
