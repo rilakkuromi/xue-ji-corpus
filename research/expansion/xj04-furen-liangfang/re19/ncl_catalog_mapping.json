@@ -1,0 +1,328 @@
+{
+  "schema": "xj04-re19-ncl-catalog-v1",
+  "source": "NCL-06248-0001.pdf",
+  "source_sha256_expected": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+  "pdf_pages": 784,
+  "actual_visual_catalog_pages": [
+    7,
+    26
+  ],
+  "page_coordinates": "1-based physical PDF page; right/left as viewed; inclusive ranges",
+  "wyg_source_commit": "051f31b57f1d75235813ede19ab715293d124598",
+  "volumes": [
+    {
+      "original_volume": 1,
+      "wyg_collected_volume": 26,
+      "menu": "調經門",
+      "ncl_catalog_pdf_pages_sides": "7左–8左",
+      "ncl_catalog_visible_heading_count": 20,
+      "wyg_heading_count": 20,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷26 L13–875；第二卷於L876開始"
+    },
+    {
+      "original_volume": 2,
+      "wyg_collected_volume": 26,
+      "menu": "衆疾門",
+      "ncl_catalog_pdf_pages_sides": "8左–9右",
+      "ncl_catalog_visible_heading_count": 4,
+      "wyg_heading_count": 4,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷26 L876起，49a"
+    },
+    {
+      "original_volume": 3,
+      "wyg_collected_volume": 27,
+      "menu": "衆疾門",
+      "ncl_catalog_pdf_pages_sides": "9右–10右",
+      "ncl_catalog_visible_heading_count": 15,
+      "wyg_heading_count": 15,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 4,
+      "wyg_collected_volume": 28,
+      "menu": "衆疾門",
+      "ncl_catalog_pdf_pages_sides": "10右–10左",
+      "ncl_catalog_visible_heading_count": 9,
+      "wyg_heading_count": 9,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 5,
+      "wyg_collected_volume": 29,
+      "menu": "衆疾門",
+      "ncl_catalog_pdf_pages_sides": "10左–11右",
+      "ncl_catalog_visible_heading_count": 5,
+      "wyg_heading_count": 5,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "目錄二十四種蒸病論第二新附；四庫L53二十四種蒸病論新附無序號，後骨蒸第二、血風勞氣第三、冷勞第五"
+    },
+    {
+      "original_volume": 6,
+      "wyg_collected_volume": 30,
+      "menu": "衆疾門",
+      "ncl_catalog_pdf_pages_sides": "11右–12右",
+      "ncl_catalog_visible_heading_count": 16,
+      "wyg_heading_count": 16,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 7,
+      "wyg_collected_volume": 31,
+      "menu": "衆疾門",
+      "ncl_catalog_pdf_pages_sides": "12右–13右",
+      "ncl_catalog_visible_heading_count": 18,
+      "wyg_heading_count": 18,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 8,
+      "wyg_collected_volume": 32,
+      "menu": "衆疾門",
+      "ncl_catalog_pdf_pages_sides": "13右–14左",
+      "ncl_catalog_visible_heading_count": 24,
+      "wyg_heading_count": 24,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 9,
+      "wyg_collected_volume": 33,
+      "menu": "求嗣門",
+      "ncl_catalog_pdf_pages_sides": "14左–15右",
+      "ncl_catalog_visible_heading_count": 10,
+      "wyg_heading_count": 10,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 10,
+      "wyg_collected_volume": 34,
+      "menu": "胎教門",
+      "ncl_catalog_pdf_pages_sides": "15右–15左",
+      "ncl_catalog_visible_heading_count": 8,
+      "wyg_heading_count": 8,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 11,
+      "wyg_collected_volume": 35,
+      "menu": "候胎門",
+      "ncl_catalog_pdf_pages_sides": "15左–16右",
+      "ncl_catalog_visible_heading_count": 6,
+      "wyg_heading_count": 6,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 12,
+      "wyg_collected_volume": 36,
+      "menu": "姙娠門",
+      "ncl_catalog_pdf_pages_sides": "16右–17右",
+      "ncl_catalog_visible_heading_count": 16,
+      "wyg_heading_count": 16,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 13,
+      "wyg_collected_volume": 37,
+      "menu": "姙娠門",
+      "ncl_catalog_pdf_pages_sides": "17右–17左",
+      "ncl_catalog_visible_heading_count": 10,
+      "wyg_heading_count": 10,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 14,
+      "wyg_collected_volume": 38,
+      "menu": "姙娠門",
+      "ncl_catalog_pdf_pages_sides": "17左–18左",
+      "ncl_catalog_visible_heading_count": 11,
+      "wyg_heading_count": 11,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 15,
+      "wyg_collected_volume": 39,
+      "menu": "姙娠門",
+      "ncl_catalog_pdf_pages_sides": "18左–19右",
+      "ncl_catalog_visible_heading_count": 13,
+      "wyg_heading_count": 13,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 16,
+      "wyg_collected_volume": 40,
+      "menu": "坐月門",
+      "ncl_catalog_pdf_pages_sides": "19左–20右",
+      "ncl_catalog_visible_heading_count": 10,
+      "wyg_heading_count": 11,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "四庫L327催生靈符第十一；NCL目錄第十入月預備藥物後即卷17，正文待查"
+    },
+    {
+      "original_volume": 17,
+      "wyg_collected_volume": 41,
+      "menu": "産難門",
+      "ncl_catalog_pdf_pages_sides": "20右–20左",
+      "ncl_catalog_visible_heading_count": 7,
+      "wyg_heading_count": 7,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 18,
+      "wyg_collected_volume": 42,
+      "menu": "産後門",
+      "ncl_catalog_pdf_pages_sides": "20左–21右",
+      "ncl_catalog_visible_heading_count": 8,
+      "wyg_heading_count": 8,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 19,
+      "wyg_collected_volume": 43,
+      "menu": "産後門",
+      "ncl_catalog_pdf_pages_sides": "21右–22右",
+      "ncl_catalog_visible_heading_count": 13,
+      "wyg_heading_count": 13,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 20,
+      "wyg_collected_volume": 44,
+      "menu": "産後門",
+      "ncl_catalog_pdf_pages_sides": "22右–22左",
+      "ncl_catalog_visible_heading_count": 14,
+      "wyg_heading_count": 14,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 21,
+      "wyg_collected_volume": 45,
+      "menu": "産後門",
+      "ncl_catalog_pdf_pages_sides": "22左–23左",
+      "ncl_catalog_visible_heading_count": 10,
+      "wyg_heading_count": 10,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 22,
+      "wyg_collected_volume": 46,
+      "menu": "産後門",
+      "ncl_catalog_pdf_pages_sides": "23左–24右",
+      "ncl_catalog_visible_heading_count": 12,
+      "wyg_heading_count": 12,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    },
+    {
+      "original_volume": 23,
+      "wyg_collected_volume": 47,
+      "menu": "産後門",
+      "ncl_catalog_pdf_pages_sides": "24右–25右",
+      "ncl_catalog_visible_heading_count": 13,
+      "wyg_heading_count": 14,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "NCL目錄第十二乳自出方論直接跳第十四妬乳；四庫L364産後吹乳方論第十三，正文待查"
+    },
+    {
+      "original_volume": 24,
+      "wyg_collected_volume": 48,
+      "menu": "瘡瘍門",
+      "ncl_catalog_pdf_pages_sides": "25右–26右",
+      "ncl_catalog_visible_heading_count": 14,
+      "wyg_heading_count": 14,
+      "alignment_status": "catalog_volume_boundary_and_heading_count_preliminary",
+      "full_title_alignment_complete": false,
+      "body_case_comparison_complete": false,
+      "notes": "卷目、首末主題及篇數相容；未逐篇正文核驗"
+    }
+  ],
+  "coverage": {
+    "catalog_volume_boundary": 24,
+    "complete_body_case_comparison": 0,
+    "total": 24
+  },
+  "exceptions": [
+    {
+      "ncl_volume": 5,
+      "wyg_volume": 29,
+      "type": "numbering_difference",
+      "status": "unresolved_body"
+    },
+    {
+      "ncl_volume": 16,
+      "wyg_volume": 40,
+      "type": "extra_wyg_heading_not_in_ncl_catalog",
+      "status": "unresolved_body"
+    },
+    {
+      "ncl_volume": 23,
+      "wyg_volume": 47,
+      "type": "ncl_catalog_skips_13",
+      "status": "unresolved_body"
+    }
+  ],
+  "note": "目錄讀圖及電子篇題檢查，不等於正文讀圖；不因目錄不載即判定正文缺失；保留舊映射文件。"
+}
