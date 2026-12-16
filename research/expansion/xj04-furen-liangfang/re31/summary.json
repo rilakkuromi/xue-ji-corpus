@@ -1,0 +1,46 @@
+{
+  "batch": "RE31",
+  "parent": "e60d244f088b6f20ac3101d74b1fb55b38a1e24c",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "edition": "1654",
+    "sha256_expected": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+    "wyg_ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "wyg_blob_sha": "760f22801113a73a7c957f9e527f5f3bdd6b7994"
+  },
+  "ncl_volume": 3,
+  "wyg_volume": 27,
+  "physical_page_range": [
+    82,
+    151
+  ],
+  "pages_screened": 70,
+  "unique_physical_leaf_spreads": 69,
+  "complete_volume_body_screen": true,
+  "completed_chapters": 15,
+  "existing_records_matched": 46,
+  "additional_records": 3,
+  "additional_isolated_records": 3,
+  "additional_editorial_layer_records": 0,
+  "independent_version_only_new_records": 0,
+  "coverage": {
+    "complete_body_screen": 10,
+    "total": 24,
+    "previous_existing_record_matches": 422,
+    "additional_records_with_independent_witness": 3,
+    "independent_witness_cumulative_matches": 425
+  },
+  "corpus_counts": {
+    "frozen_historical": 182,
+    "post_frozen_existing": 426,
+    "additional_in_this_batch": 3,
+    "total": 611,
+    "editorial": 554,
+    "isolated_other": 57
+  },
+  "notes": [
+    "82左卷三首，151右終；84及85重拍。",
+    "3條補錄均同時見四庫電子底本和獨立本，不是獨立版本新增。",
+    "保留歷史182條原始清單不改；新增記錄採獨立附錄。未進行原圖裁決或終審；本次不將獨立本圖讀計入四庫原圖核驗。"
+  ]
+}

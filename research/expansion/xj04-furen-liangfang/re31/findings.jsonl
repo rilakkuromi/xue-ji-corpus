@@ -1,0 +1,5 @@
+{"finding_id":"NCL1654-V03-S001","pdf_pages":[84,85],"status":"duplicate_capture_same_leaf","note":"84有書題籤遮蔽左半葉部分；85完整重拍，同一書葉不重計。"}
+{"finding_id":"NCL1654-V03-R001","candidate_ids":["XJ04-WYG27-L0274","XJ04-WYG27-L0275"],"relation":"distinct_patients_shared_outcome","shared_outcome_evidence":{"line":276,"leaf":"15b","start_char":3,"end_char_exclusive":7,"quote":"服此悉愈"},"pdf_page":98,"side":"right","note":"武士與馬觀文之內不同人；服此悉愈係共同結局，保留共用證據而不在兩條原文跨度重複收錄。"}
+{"finding_id":"NCL1654-V03-R002","candidate_id":"XJ04-WYG27-L1140","wyg_prior_reference":{"file":"batch02/cross_references.jsonl","line":1143},"status":"retain_formula_reference_and_add_patient_narrative","note":"方名指向原卷第一論之參照與患者敘事分層，不能因方名引用略過患者。"}
+{"finding_id":"NCL1654-V03-A001","pdf_pages":[150],"side":"left","anchor":"嶺外有婦與旅合隂","status":"generic_regional_anecdote_no_individual_closed_case","wyg_lines":[1236,1239],"note":"條件式泛述，不具有明確單一患者完整結局，不新增。"}
+{"finding_id":"NCL1654-V03-XREF-001","pdf_page":92,"side":"left","status":"existing_cross_references_visually_confirmed","wyg_lines":[179,180,181,182],"target_status":"not_resolved_in_this_batch","note":"原卷4、14、19及內科摘要跨卷/跨書指引；保留batch02已登記引用，不重計RE階段引用數。"}
