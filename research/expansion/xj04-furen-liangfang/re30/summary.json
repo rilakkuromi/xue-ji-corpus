@@ -1,0 +1,56 @@
+{
+  "batch": "RE30",
+  "parent": "08521e77054609ce2d7f3b163b6bf9f4b5526a56",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "edition": "1654",
+    "sha256_expected": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c"
+  },
+  "ncl_volumes": [
+    1,
+    2
+  ],
+  "wyg_volume": 26,
+  "physical_page_range": [
+    27,
+    80
+  ],
+  "pages_screened": 54,
+  "complete_volume_body_screen": true,
+  "completed_chapters": 24,
+  "existing_records_matched": 46,
+  "volume_counts": [
+    {
+      "volume": 1,
+      "records": 45,
+      "pages": [
+        27,
+        75
+      ]
+    },
+    {
+      "volume": 2,
+      "records": 1,
+      "pages": [
+        76,
+        80
+      ]
+    }
+  ],
+  "new_case_count": 0,
+  "coverage": {
+    "complete_body_screen": 9,
+    "total": 24,
+    "independent_witness_cumulative_matches": 376
+  },
+  "validation": {
+    "existing_records": 46,
+    "unique_matches": 46,
+    "unmatched": 0
+  },
+  "notes": [
+    "原書卷1首27左終75右，卷2首76左終80左；四庫卷26合二卷。",
+    "全頁實讀及患者敘事對應，非逐字校勘。",
+    "歷史醫業泛述與復發病程未新增獨立病例；原案文、四庫原圖狀態不變。"
+  ]
+}
