@@ -1,0 +1,34 @@
+{
+  "batch": "RE23",
+  "parent": "bb264783d695bf73a67bfd83574f2bd2f357e07e",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "sha256_expected": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+    "edition": "1654",
+    "pdf_pages": 784
+  },
+  "ncl_volume": 24,
+  "wyg_volume": 48,
+  "physical_page_range": [
+    704,
+    729
+  ],
+  "screened_extent": "704–728全部可見半葉，729右；729左第四論正文未納入本批",
+  "complete_volume_body_screen": false,
+  "completed_chapters": 3,
+  "total_chapters": 14,
+  "existing_patient_narratives_matched": 39,
+  "total_wyg_records": 135,
+  "new_case_count": 0,
+  "variants_registered": 1,
+  "coverage": {
+    "complete_body_screen": 2,
+    "total": 24
+  },
+  "next": "PDF729右第四論起至後續各篇；從第四論起繼續，不重覆計數。",
+  "notes": [
+    "卷24前三篇患者敘事39條均對應四庫；保留病例各自頁面位置，非逐字校勘。",
+    "第一論末案疑有電子脫字，需四庫原圖判定是版本差異或轉錄漏字。",
+    "未修改四庫凍結案文、未增加病例、未把獨立本圖讀計作四庫原圖核驗。"
+  ]
+}
