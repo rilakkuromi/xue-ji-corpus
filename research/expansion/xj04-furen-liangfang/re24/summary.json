@@ -1,0 +1,38 @@
+{
+  "batch": "RE24",
+  "parent": "b6b4576bc8bfadb5cef37e2900f3ba126f2473fd",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "sha256_expected": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+    "edition": "1654",
+    "pdf_pages": 784
+  },
+  "ncl_volume": 24,
+  "wyg_volume": 48,
+  "physical_page_range": [
+    729,
+    743
+  ],
+  "screened_extent": "729第四論起至743第五論末；不將第六論計完成",
+  "complete_volume_body_screen": false,
+  "completed_chapters_this_batch": 2,
+  "completed_chapters_cumulative": 5,
+  "total_chapters": 14,
+  "existing_records_matched_this_batch": 26,
+  "editorial_layer_matches": 25,
+  "ambiguous_isolated_matches": 1,
+  "existing_records_matched_cumulative": 65,
+  "total_wyg_records": 135,
+  "new_case_count": 0,
+  "reference_witnesses": 1,
+  "coverage": {
+    "complete_body_screen": 2,
+    "total": 24
+  },
+  "next": "PDF743左婦人血風瘡論第六起",
+  "notes": [
+    "第四論13條（含一條身份及人數待定的隔離敘事）；第五論13條。",
+    "獨立本結核短案援引及流注相鄰兩案界線實見；不將短引用當作新增個案。",
+    "未做逐字校勘，未改凍結案文、未將獨立本圖讀計作四庫原圖核驗。"
+  ]
+}
