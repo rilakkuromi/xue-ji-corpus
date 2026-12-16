@@ -125,3 +125,9 @@
 
 - 实查东洋文库传统图库 [H4「中国古典籍（彩色画像）」的全部清单](https://db4.toyo-bunko.org/gazou/index_img.php?c1=&tg=H4)：当前列四个链接、两部书（《外戚事鑒》《出像楊文公征蛮伝》各两项），无薛氏合册或目标子目。另核查 [K7「名品画像80選」](https://db4.toyo-bunko.org/toyo/meihinten/top_meihinten.html)的四类目录，是江户地图、风俗、美术及世界相关选件，不是汉籍通用单页索引。[H1岩崎善本书名录](https://db4.toyo-bunko.org/zenpon/zenponLst201009.php)为日本奈良至平安时期古写本选择集，亦非明刊渔古山房本获取渠道。不扩大为“馆方没有书影”。
 - 馆方[阅览／复制说明](https://toyo-bunko.or.jp/library/guidelines/)提供邮寄、传真和馆方询问表单等申请途径，珍贵书可能须交[特别复制许可申请书](https://toyo-bunko.or.jp/wp-content/uploads/2025/09/Sp.CopyApplyForm.pdf)；[中文概要](https://toyo-bunko.or.jp/en/library/guidelines-cn/)列复制量限制。该件具体归类、可复制页数、送达形式及费用均待馆方确认，不承诺全卷或可共享。若获用户批准，第一次只询问有无现成公开图像及卷端、序跋（若存）、版心和末叶的小范围复制可行性；报合册 `III-6-A-6`、子目28766和新记录103001273，同时询价并确认能否保存至限授权人员访问的研究资料库。未联系馆方、未提交申请、未付费、未取得书影。
+
+### 12月17日 04:35：追到另一条《薛氏醫案九種》书目原页线索
+
+- [李銳清《〈中國叢書綜錄·子部〉訂補》印刷页110（PDF第20页）](https://nclfile.ncl.edu.tw/files/201511/dfa7455c-2c0b-4db0-ace7-c4d302077788.pdf#page=20)明确指向《中国丛书广录》**印刷页1021**的《薛氏醫案九種》与《薛氏醫案二十種》两条；李文没有在此转录九种本的版次、子目和馆号。找到[南加州大学公开的《广录》扫描摘录](https://scalar.usc.edu/works/chinese-studies-reference-collection/media/Z1033.S5%20Y35%20Zhongguo%20congshu%20guanglu_OCR.pdf)，可核出版为阳海清编、湖北人民出版社1999年。当前网页可读摘录未及印刷页1021；摘录所见“1021”是《畜德十書》的**条目编号**，不是所需页码。下一步仅追查印刷页1021的合法阅览或馆藏借阅，不以文章转引代原件。
+- 排除一个同名误命中：牛惠生图书馆[《中文醫書目錄》印刷页68](https://upload.wikimedia.org/wikipedia/commons/4/4b/SSID-11254039_%E4%B8%AD%E8%8F%AF%E9%86%AB%E5%AD%B8%E6%9C%83%E7%89%9B%E6%83%A0%E7%94%9F%E5%9C%96%E6%9B%B8%E9%A4%A8%E4%B8%AD%E6%96%87%E9%86%AB%E6%9B%B8%E7%9B%AE%E9%8C%84.pdf#page=77)的“二十四種存九種”注明嘉慶十四年書業堂刊、八册，不是1632年十竹斋初刊，暂不纳入所求版本。
+- 顺山东大学图书馆所标[全国古籍普查登记直达入口](http://gjpc.nlc.cn/xlsworkbench/publish)测试，网页检索端未能打开检索表单；[国家图书馆导航](https://www.nlc.cn/pcab/zhgjsmsjk/)只读到馆内/馆外入口文字，未运行馆号及题名查询，不记“无结果”。本轮未取得目标书影或案文、未对外联系。
