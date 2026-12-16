@@ -1,0 +1,65 @@
+{
+  "batch": "RE32",
+  "parent": "b7c2535d7d778c2007883d2a3124733a8f784123",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "edition": "1654",
+    "sha256_expected": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c"
+  },
+  "ncl_volume": 4,
+  "wyg_volume": 28,
+  "physical_page_range": [
+    152,
+    191
+  ],
+  "pages_screened": 40,
+  "complete_volume_body_screen": true,
+  "completed_chapters": 9,
+  "existing_records_matched": 31,
+  "new_case_count": 0,
+  "coverage": {
+    "complete_body_screen": 11,
+    "total": 24,
+    "completed_volumes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      16,
+      23,
+      24
+    ],
+    "independent_witness_cumulative_matches": 456
+  },
+  "corpus_counts": {
+    "total": 611,
+    "editorial": 554,
+    "isolated_other": 57,
+    "frozen_historical": 182,
+    "post_frozen": 429
+  },
+  "validation": {
+    "existing_records": 31,
+    "unique_matches": 31,
+    "unmatched": 0
+  },
+  "round_RE30_RE32": {
+    "volumes": 4,
+    "chapters": 48,
+    "physical_pages": 164,
+    "existing_records": 123,
+    "additional_isolated_records": 3,
+    "total_records_processed": 126,
+    "independent_only_new_records": 0
+  },
+  "notes": [
+    "逐頁目視查漏與敘事定位，非逐字校勘。",
+    "已見三處舊有跨卷引用，未完成其目標裁決。",
+    "L0257為短引用記錄，非完整獨立患者敘事。",
+    "未新增獨立版本特有病例；不改原清單及四庫原圖核驗狀態。"
+  ]
+}
