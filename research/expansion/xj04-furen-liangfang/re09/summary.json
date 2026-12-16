@@ -1,0 +1,53 @@
+{
+  "batch": "RE09",
+  "date": "2026-12-16",
+  "parent": "74c79a26a0a2c51ff604f3c0609b966cb0283314",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_039.txt",
+    "blob_sha": "f26e43a5df7dc58640b36839757c19cde5d35fea"
+  },
+  "volume": 39,
+  "physical_lines": 457,
+  "leaf_sides": 50,
+  "sections": 13,
+  "section_record_counts": {
+    "姙娠泄瀉方論第一": 2,
+    "姙娠下麻黄水方論第二": 1,
+    "姙娠大小便不通方論第三": 2,
+    "姙娠小便不通方論第四": 2,
+    "姙娠子淋方論第五": 2,
+    "姙娠遺尿方論第六": 1,
+    "姙娠尿血方論第七": 1,
+    "姙娠胎水腫滿方論第八": 2,
+    "姙娠傷食方論第十二": 1,
+    "姙娠臟燥悲傷方論第十三": 4
+  },
+  "records": 18,
+  "individual_case_narratives": 18,
+  "editorial_layer_candidates": 15,
+  "isolated_or_non_xue_records": 3,
+  "attribution_counts": {
+    "editorial_first_person_case_candidate": 9,
+    "editorial_added_case_candidate_treating_person_uncertain": 6,
+    "quoted_other_physician_case": 3
+  },
+  "cross_volume_reference_mentions": 1,
+  "validation": {
+    "source_span_equality": 18,
+    "unique_candidate_ids": 18,
+    "physical_line_coverage": 457,
+    "all_line_characters_partitioned": true,
+    "nonoverlapping_candidate_spans": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "全卷逐行篩查；方劑適應證、通論及條件性治法不計個別病例。",
+    "名醫録徐文伯治驗及許學士二案隔離為他醫舊案。",
+    "第435–436行相鄰兩案按字符跨度分離。",
+    "第383行指向二十四卷治驗，另存引用不計新增病例。",
+    "未影校、跨書去重或專家終審。"
+  ]
+}
