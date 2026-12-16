@@ -1,0 +1,31 @@
+{
+  "batch": "RE05",
+  "date": "2026-12-16",
+  "parent": "73f5268d714dd6614b4003843d20233599d2a37b",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_035.txt",
+    "blob_sha": "bd2660882cf847d382b4b02fa60fee2be96d7968"
+  },
+  "volume": 35,
+  "physical_lines": 205,
+  "leaf_sides": 22,
+  "sections": 6,
+  "full_narrative_case_candidates": 0,
+  "cross_volume_reference_mentions": 0,
+  "new_independent_cases_confirmed": 0,
+  "validation": {
+    "candidate_records": 0,
+    "physical_line_coverage": 205,
+    "all_line_characters_accounted_for": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "卷35為候胎門，內容為妊娠脈例、診胎歌訣、驗胎方法、胎殺方位、食忌及孕婦藥忌。",
+    "第117–118行「驗胎法」為一般診斷操作，不含具體患者個案。",
+    "第163–180行食物禁忌及第182–194行藥忌歌均為一般性規範，未形成個別診療敘事。",
+    "全卷未發現需建立個別病例候選或跨卷病例引用的敘事。"
+  ]
+}
