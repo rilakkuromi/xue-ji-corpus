@@ -1,0 +1,32 @@
+{
+  "batch": "RE28",
+  "parent": "f50740b63e5c8c6bd681a2a0ea7e7b72a25b2143",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "edition": "1654",
+    "sha256_expected": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c"
+  },
+  "ncl_volume": 7,
+  "wyg_volume": 31,
+  "physical_page_range": [
+    271,
+    327
+  ],
+  "pages_screened": 57,
+  "complete_volume_body_screen": true,
+  "completed_chapters": 18,
+  "existing_records_matched": 47,
+  "editorial_layer_matches": 36,
+  "isolated_matches": 11,
+  "new_case_count": 0,
+  "coverage": {
+    "complete_body_screen": 6,
+    "total": 24,
+    "independent_witness_cumulative_matches": 271
+  },
+  "notes": [
+    "271左卷七首，327右卷七終。",
+    "逐頁目視篩查與逐案敘事定位；非逐字校勘。",
+    "隔離及轉引仍保留既有分類；四庫原圖核驗不變。"
+  ]
+}
