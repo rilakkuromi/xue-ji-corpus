@@ -1,0 +1,45 @@
+{
+  "batch": "RE12",
+  "date": "2026-12-16",
+  "parent": "d3fe0798e97fefa1d77f0fd2adc5d41dbacb09e1",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_042.txt",
+    "blob_sha": "de40b606df2707304dbcb96a562c1131d09bd404"
+  },
+  "volume": 42,
+  "physical_lines": 241,
+  "leaf_sides": 26,
+  "sections": 8,
+  "section_record_counts": {
+    "胞衣不出論第四": 2,
+    "産後血暈方論第五": 2,
+    "産後顛狂方論第六": 2,
+    "産後狂言譫語方論第七": 1,
+    "産後不語方論第八": 1
+  },
+  "records": 8,
+  "individual_case_narratives": 8,
+  "editorial_layer_candidates": 8,
+  "isolated_or_non_xue_records": 0,
+  "attribution_counts": {
+    "editorial_added_case_candidate_treating_person_uncertain": 6,
+    "editorial_first_person_case_candidate": 2
+  },
+  "validation": {
+    "source_span_equality": 8,
+    "unique_candidate_ids": 8,
+    "physical_line_coverage": 241,
+    "all_line_characters_partitioned": true,
+    "nonoverlapping_candidate_spans": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "全卷逐行篩查；丹溪一般群體觀察及穏婆通論不列個別病例。",
+    "第63、114行分離案文及通論。",
+    "復發及孕期至産後的連續病程保留為一案。",
+    "未影校、跨書去重或專家終審。"
+  ]
+}
