@@ -1,0 +1,46 @@
+{
+  "batch": "RE08",
+  "date": "2026-12-16",
+  "parent": "9f0f9df3e87c9b78957549c5fe76d2b4970ea813",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_038.txt",
+    "blob_sha": "256adeb8ab8a88742bc1df81082854af218871f2"
+  },
+  "volume": 38,
+  "physical_lines": 457,
+  "leaf_sides": 50,
+  "sections": 11,
+  "section_record_counts": {
+    "姙娠風痙方論第二": 2,
+    "姙娠瘈瘲方論第三(新附/)": 1,
+    "姙鬼胎方論第四": 1,
+    "姙娠瘧疾方論第十": 4,
+    "姙娠霍亂方論第十一": 1
+  },
+  "records": 9,
+  "individual_case_narratives": 9,
+  "editorial_layer_candidates": 8,
+  "isolated_or_non_xue_records": 1,
+  "attribution_counts": {
+    "editorial_added_case_candidate_treating_person_uncertain": 5,
+    "editorial_first_person_case_candidate": 3,
+    "formula_annotation_case_source_uncertain": 1
+  },
+  "validation": {
+    "source_span_equality": 9,
+    "unique_candidate_ids": 9,
+    "physical_line_coverage": 457,
+    "all_line_characters_partitioned": true,
+    "nonoverlapping_candidate_spans": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "逐行全文篩查，方劑通用適應證不計病例。",
+    "卷38第324行方後治驗與服法共行，僅截取一姙婦起的實際病例；來源待定。",
+    "第307、311行病例雖在姙娠瘧疾門，原文只稱婦人，未確認孕期。",
+    "未做原圖、跨書去重或專家審核。"
+  ]
+}
