@@ -1,0 +1,543 @@
+{
+  "batch": "B80",
+  "date": "2026-12-16",
+  "source": {
+    "url": "https://jicheng.tw/tcm/book/薛案辨疏/index.html",
+    "edition": "笈成網頁轉錄",
+    "coordinate_note": "本次以813行呈現版本的網頁工具行碼為準；另一次呈現814行，首篇存在+1偏移；以篇名及患者標籤複核，非穩定源文件行號或原葉碼",
+    "read_windows": [
+      {
+        "lines": [
+          397,
+          467
+        ],
+        "total_lines": 813
+      },
+      {
+        "lines": [
+          455,
+          492
+        ],
+        "total_lines": 813
+      },
+      {
+        "lines": [
+          476,
+          536
+        ],
+        "total_lines": 813
+      }
+    ],
+    "aux_handoff_status": "EXTRACTION/XABS/README.md returned 404; AUX PROGRESS.md through S2 B07 did not report XABS complete; no new fixed XABS source accepted",
+    "source_bytes": "not acquired; task delegated to dot previously"
+  },
+  "coverage": {
+    "lines": [
+      398,
+      529
+    ],
+    "sections": [
+      {
+        "title": "脾肺虧損咳嗽痰喘等症",
+        "heading": 398,
+        "end": 466,
+        "main_case_positions": 21
+      },
+      {
+        "title": "脾腎虧損頭眩痰氣等症",
+        "heading": 467,
+        "end": 529,
+        "main_case_positions": 20
+      }
+    ],
+    "main_case_positions": 41,
+    "embedded_positions": 3,
+    "prior_reported_positions": 121,
+    "cumulative_main_index_positions": 162,
+    "prior_count_note": "prior 121 includes L358 separately recorded comparative patient; B80 embedded positions reported separately to avoid silently altering prior metrics",
+    "web_line_progress": 0.6506765067650676,
+    "next_heading_line": 530,
+    "next_heading": "肝脾腎虧損頭目耳鼻等症"
+  },
+  "records": [
+    {
+      "candidate_id": "XJ08-XABS-JC-L0400",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 400,
+      "commentary_line": 402,
+      "patient_label": "男子",
+      "note": "疏中前案互引及替代治法，非本案實施",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0404",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 404,
+      "commentary_line": 405,
+      "patient_label": "蘇龍溪",
+      "note": "復發及前後治療同一患者",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0407",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 407,
+      "commentary_line": 408,
+      "patient_label": "李北川",
+      "note": "案後一般肺癰論不作實際結局；疏者質疑原治",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0410",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 410,
+      "commentary_line": 412,
+      "patient_label": "譚希曾",
+      "note": "疏者及友人推測脈象；同篇後續文獻位置另存",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0414",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 414,
+      "commentary_line": 416,
+      "patient_label": "王用之",
+      "note": "疏中實熱脈象屬推論",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0417",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 417,
+      "commentary_line": 419,
+      "patient_label": "阮君聘",
+      "note": "疏者與友人對原治時序有不同看法",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0421",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 421,
+      "commentary_line": 422,
+      "patient_label": "陳國華",
+      "note": "自知醫而用藥與後來診療分開；原文末為通論",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0424",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 424,
+      "commentary_line": 426,
+      "patient_label": "婦人",
+      "note": "評疏為病機解釋",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0427",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 427,
+      "commentary_line": 429,
+      "patient_label": "李北泉",
+      "note": "不因與李北川近名而合併",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0431",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 431,
+      "commentary_line": 432,
+      "patient_label": "汪用之",
+      "note": "次日病情及轉歸同一案",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0434",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 434,
+      "commentary_line": 436,
+      "patient_label": "鮑希伏",
+      "note": "原案左關、疏文左尺，待固定底本校勘",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0437",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 437,
+      "commentary_line": 438,
+      "patient_label": "李大用",
+      "note": "疏者更正原案病機說法；勿改原文",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0440",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 440,
+      "commentary_line": 441,
+      "patient_label": "姚荃",
+      "note": "不從建議、復發與死亡同一敘事",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0443",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 443,
+      "commentary_line": 444,
+      "patient_label": "史瞻之",
+      "note": "季節性復發同一患者",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0446",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 446,
+      "commentary_line": 447,
+      "patient_label": "張克明",
+      "note": "原案肉桂與疏文肉果待校；大便情況為疏者推論",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0449",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 449,
+      "commentary_line": 450,
+      "patient_label": "男子",
+      "note": "案後一般治法另層",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0452",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 452,
+      "commentary_line": 454,
+      "patient_label": "婦人",
+      "note": "一年後復發不另立新患者",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0455",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 455,
+      "commentary_line": 457,
+      "patient_label": "表弟婦",
+      "note": "親屬稱謂保留，色脈及其餘鑑別為疏者推論",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0459",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 459,
+      "commentary_line": 460,
+      "patient_label": "婦人",
+      "note": "疏中另有評疏者自身診療一案，獨立登記",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0461",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 461,
+      "commentary_line": 463,
+      "patient_label": "婦人",
+      "note": "原案與評疏分開",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0465",
+      "section": "脾肺虧損咳嗽痰喘等症",
+      "case_line": 465,
+      "commentary_line": 466,
+      "patient_label": "陳道復長子",
+      "note": "患者為其子；跨季連續病程，末局保留",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0469",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 469,
+      "commentary_line": 471,
+      "patient_label": "梁厚齋",
+      "note": "案後引仲景及通論分層",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0473",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 473,
+      "commentary_line": 474,
+      "patient_label": "孟有涯",
+      "note": "與L482回述人物同名，僅記來源線索",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0475",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 475,
+      "commentary_line": 476,
+      "patient_label": "孫都憲",
+      "note": "末段一般理論不充作個案病史",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0478",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 478,
+      "commentary_line": 479,
+      "patient_label": "王天成",
+      "note": "勞役後復發同一案；疏文另有推論",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0480",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 480,
+      "commentary_line": 481,
+      "patient_label": "祝支山",
+      "note": "氣虛診斷依據為疏者質疑，不補原案未記載體徵",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0482",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 482,
+      "commentary_line": 484,
+      "patient_label": "顧桐石",
+      "note": "同段另嵌孟有涯及陳東谷比較敘事；分層",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0486",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 486,
+      "commentary_line": 487,
+      "patient_label": "男子",
+      "note": "案末泛稱受害多人不可個體化",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0489",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 489,
+      "commentary_line": 490,
+      "patient_label": "先兄",
+      "note": "敘事者親屬；疏文治療先後是解讀",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0492",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 492,
+      "commentary_line": 493,
+      "patient_label": "王錄之",
+      "note": "原案及疏文分層",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0495",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 495,
+      "commentary_line": 496,
+      "patient_label": "高如齋",
+      "note": "與前案比較不合併",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0498",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 498,
+      "commentary_line": 499,
+      "patient_label": "楊文魁",
+      "note": "評論者的脈義推演非實測",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0501",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 501,
+      "commentary_line": 503,
+      "patient_label": "張碧虛",
+      "note": "與四庫卷23張碧崖字形不同的待核線索，不做身份裁決",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0504",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 504,
+      "commentary_line": 506,
+      "patient_label": "賀朝卿",
+      "note": "作渴等詞待與固定底本核對",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0508",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 508,
+      "commentary_line": 509,
+      "patient_label": "譚希曾",
+      "note": "與L410近似，保留兩個文獻位置",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0511",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 511,
+      "commentary_line": 513,
+      "patient_label": "盧抑齋",
+      "note": "署職及姓名字形待校",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0515",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 515,
+      "commentary_line": 516,
+      "patient_label": "楊樸庵",
+      "note": "與原著異體字待校",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0518",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 518,
+      "commentary_line": 519,
+      "patient_label": "儒者",
+      "note": "疏中脈色及病機分析非原始記載",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0522",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 522,
+      "commentary_line": 523,
+      "patient_label": "陳子忠",
+      "note": "相談建議與實際服用分層",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0525",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 525,
+      "commentary_line": 526,
+      "patient_label": "徽州江商",
+      "note": "四庫卷23作汪商，保留異文；末段泛論不作個案",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0528",
+      "section": "脾腎虧損頭眩痰氣等症",
+      "case_line": 528,
+      "commentary_line": 529,
+      "patient_label": "武職",
+      "note": "病程後一般方論分層",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    }
+  ],
+  "embedded": [
+    {
+      "id": "XJ08-XABS-JC-L0460-SHU01",
+      "line": 460,
+      "role": "疏者自述治驗",
+      "patient_label": "婦人",
+      "note": "另述本人診治、他醫介入及後續轉歸，不歸入L459原案或薛己親診"
+    },
+    {
+      "id": "XJ08-XABS-JC-L0482-EMB01",
+      "line": 482,
+      "role": "患者問答中轉述的比較患者",
+      "patient_label": "孟有涯",
+      "note": "有獨立病事及轉歸；本篇L473另見同名，暫不裁同一事件"
+    },
+    {
+      "id": "XJ08-XABS-JC-L0482-EMB02",
+      "line": 482,
+      "role": "患者問答中轉述的比較患者",
+      "patient_label": "陳東谷",
+      "note": "有病事及轉歸，非顧桐石本人，未明原敘事者實際施治"
+    }
+  ],
+  "limitations": [
+    "本輪未保存完整案文與疏文；底本交付後須重新定位並提取原文",
+    "只做來源位置收集及角色分層，不裁定跨書重出或獨立患者",
+    "前121處為既往統計，本輪不重驗"
+  ]
+}
