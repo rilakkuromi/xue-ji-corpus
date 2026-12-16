@@ -1,0 +1,52 @@
+{
+  "batch": "RE13",
+  "date": "2026-12-16",
+  "parent": "2f46c9aeaede7f07f950341ac226c8ea0bf4eba7",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_043.txt",
+    "blob_sha": "c9d6a152b9c879cdcce7836055dfd7876a0a5d0a"
+  },
+  "volume": 43,
+  "physical_lines": 421,
+  "leaf_sides": 46,
+  "sections": 13,
+  "section_record_counts": {
+    "産後乍見鬼神方論第一": 1,
+    "産後心神驚悸方論第二": 1,
+    "産後中風心驚方論第三": 1,
+    "産後中風恍惚方論第四": 1,
+    "産後虛極生風方論第五": 1,
+    "産後虛汗不止方論第六": 2,
+    "産後汗多變痙方論第八": 2,
+    "産後四肢筋攣方論第十一": 2,
+    "産後瘈瘲方論第十二(新附/)": 4,
+    "産後脚氣方論第十三": 1
+  },
+  "records": 16,
+  "individual_case_narratives": 16,
+  "editorial_layer_candidates": 15,
+  "isolated_or_non_xue_records": 1,
+  "attribution_counts": {
+    "editorial_first_person_case_candidate": 13,
+    "editorial_added_case_candidate_treating_person_uncertain": 2,
+    "quoted_other_physician_case": 1
+  },
+  "xj08_parallel_links": 2,
+  "validation": {
+    "source_span_equality": 16,
+    "unique_candidate_ids": 16,
+    "physical_line_coverage": 421,
+    "all_line_characters_partitioned": true,
+    "nonoverlapping_candidate_spans": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "全卷逐行篩查；第78–80行余常治為一般經驗，非具體個案。",
+    "本事方引案獨立隔離。",
+    "XJ-08 B75兩段原著平行均納入所在卷正常候選，未重計。",
+    "未影校、跨書去重或專家終審。"
+  ]
+}
