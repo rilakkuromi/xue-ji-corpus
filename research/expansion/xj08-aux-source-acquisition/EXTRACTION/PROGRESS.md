@@ -120,3 +120,8 @@
 
 - 馆方[数据库说明](https://toyo-bunko.or.jp/database/)明确区分书目、IIIF影像库、全页JPEG及单页JPEG；当前通用TB-OPAC的移录目标本身注明不包括汉籍，故不以其无结果否定汉籍馆藏。馆方新汉籍[单条记录103001273](https://kanseki.toyobunko-lab.jp/item/103001273)的云端浏览器停留在Cloudflare安全验证阶段；没有读到该条书目正文或图像，未进行挑战交互。
 - 另在馆方独立的[公开IIIF影像库](https://app.toyobunko-lab.jp/s/main/page/home)用公开检索框，按任意字段包含分别查 `薛氏醫按`、`III-6-A-6`、`陳氏小兒痘疹方論`、`薛氏医按`，均明确显示0件。这是影像库的四个实际结果，不能推定未数字化，也不能否定旧目录28766的馆藏。此次未取得书影、正文或新的病例。尚可进一步核对馆方独立列出的全页/单页JPEG清单及馆方阅览复制机制；不重复进入本次验证页。
+
+### 12月17日 03:35：东洋文库传统JPEG清单及合法取件入口
+
+- 实查东洋文库传统图库 [H4「中国古典籍（彩色画像）」的全部清单](https://db4.toyo-bunko.org/gazou/index_img.php?c1=&tg=H4)：当前列四个链接、两部书（《外戚事鑒》《出像楊文公征蛮伝》各两项），无薛氏合册或目标子目。另核查 [K7「名品画像80選」](https://db4.toyo-bunko.org/toyo/meihinten/top_meihinten.html)的四类目录，是江户地图、风俗、美术及世界相关选件，不是汉籍通用单页索引。[H1岩崎善本书名录](https://db4.toyo-bunko.org/zenpon/zenponLst201009.php)为日本奈良至平安时期古写本选择集，亦非明刊渔古山房本获取渠道。不扩大为“馆方没有书影”。
+- 馆方[阅览／复制说明](https://toyo-bunko.or.jp/library/guidelines/)提供邮寄、传真和馆方询问表单等申请途径，珍贵书可能须交[特别复制许可申请书](https://toyo-bunko.or.jp/wp-content/uploads/2025/09/Sp.CopyApplyForm.pdf)；[中文概要](https://toyo-bunko.or.jp/en/library/guidelines-cn/)列复制量限制。该件具体归类、可复制页数、送达形式及费用均待馆方确认，不承诺全卷或可共享。若获用户批准，第一次只询问有无现成公开图像及卷端、序跋（若存）、版心和末叶的小范围复制可行性；报合册 `III-6-A-6`、子目28766和新记录103001273，同时询价并确认能否保存至限授权人员访问的研究资料库。未联系馆方、未提交申请、未付费、未取得书影。
