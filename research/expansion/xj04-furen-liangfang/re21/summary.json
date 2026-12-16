@@ -1,0 +1,39 @@
+{
+  "batch": "RE21",
+  "parent": "7cac9a63da3a46bc0cc8a8e76e5f88392140a084",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "sha256_expected": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+    "edition": "1654",
+    "pdf_pages": 784
+  },
+  "ncl_volume": 16,
+  "wyg_volume": 40,
+  "physical_page_range": [
+    544,
+    563
+  ],
+  "pages_screened": 20,
+  "complete_volume_body_screen": true,
+  "chapter_positions_matched": 11,
+  "existing_patient_narratives": 1,
+  "new_case_count": 0,
+  "coverage": {
+    "complete_body_screen": 1,
+    "total": 24
+  },
+  "case_match": {
+    "candidate_id": "XJ04-WYG40-L0037",
+    "pdf_page": 546,
+    "side": "right",
+    "text": "河陽公主每産累日不下南山道人進此方",
+    "status": "independent_witness_visual_match",
+    "attribution": "quoted_other_physician_case"
+  },
+  "notes": [
+    "PDF543右見卷十五終，544左卷十六首，563右卷十六終。",
+    "11個篇章位置依序相符；催生靈符題號獨立本作第十，四庫作第十一。",
+    "550左方位圖、561左及562右符圖為圖像資料，非病例。",
+    "逐頁篩查未見額外個別患者；未進行逐字校勘，不升級四庫書影核驗。"
+  ]
+}
