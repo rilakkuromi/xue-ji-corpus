@@ -1,0 +1,36 @@
+{
+  "batch": "RE27",
+  "parent": "0536d400ad9019a39f0f0a0352c6120afa452aff",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "edition": "1654",
+    "sha256_expected": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c"
+  },
+  "ncl_volume": 6,
+  "wyg_volume": 30,
+  "physical_page_range": [
+    222,
+    269
+  ],
+  "pages_screened": 48,
+  "complete_volume_body_screen": true,
+  "completed_chapters": 16,
+  "existing_records_matched": 36,
+  "new_case_count": 0,
+  "coverage": {
+    "complete_body_screen": 5,
+    "total": 24,
+    "independent_witness_cumulative_matches": 224
+  },
+  "validation": {
+    "existing_records": 36,
+    "unique_matches": 36,
+    "unmatched": 0
+  },
+  "notes": [
+    "卷首222左、卷終269左，221及270為相鄰空白葉，271左開始卷7。",
+    "逐頁讀圖及逐案起止位置對應；非逐字校勘。",
+    "兩條許學士轉引及卷末短述可核；篇題心胃/心胷異文另登記。",
+    "四庫原圖核驗、既有案文及分類均不變。"
+  ]
+}
