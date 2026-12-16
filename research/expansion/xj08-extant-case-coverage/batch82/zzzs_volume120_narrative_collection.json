@@ -1,0 +1,2193 @@
+{
+  "batch": "B82",
+  "work": "證治準繩",
+  "volume": 120,
+  "section": "外科損傷門",
+  "source_ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+  "source_window_commit": "c58fd1eb04113ee9a2981160effbed238ffe8435",
+  "method": "從已回取的三段原文（15–421、428–518、594–679）依逐段實讀的明確案首和案尾錨點切出個別患者敘事；保留來源行列與原字，去版式空白及¶，剝離通論和方劑；未讀範圍不作全卷覆蓋宣稱。署名角色初分，不作全庫比對。",
+  "counts": {
+    "individual_narrative_positions": 73,
+    "explicit_xue_reference": 35,
+    "first_person_pending": 4,
+    "other_or_context_pending": 34,
+    "prior_local_overlap": 0,
+    "distinct_original_mention_ids": 29,
+    "independent_patients": null
+  },
+  "records": [
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0038-C03",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 38,
+        "last_line": 41
+      },
+      "span": {
+        "start": {
+          "line": 38,
+          "column": 3
+        },
+        "end": {
+          "line": 41,
+          "column": 7
+        }
+      },
+      "source_text": "有一患者杖後服四物紅花桃仁大黄等劑以逐瘀血腹反痛更服一劑痛益甚按其腹不痛薛曰此血虚也故喜按而不痛宜温補之劑遂以歸身白术參茋炙草二劑痛即止",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0039"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0041-C09",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 41,
+        "last_line": 44
+      },
+      "span": {
+        "start": {
+          "line": 41,
+          "column": 9
+        },
+        "end": {
+          "line": 44,
+          "column": 6
+        }
+      },
+      "source_text": "有一患者仲秋夜歸墜馬腹内作痛飲酒數杯翌早大便自下瘀血即安此元氣充實挾酒勢而行散也",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0044-C08",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 44,
+        "last_line": 46
+      },
+      "span": {
+        "start": {
+          "line": 44,
+          "column": 8
+        },
+        "end": {
+          "line": 46,
+          "column": 17
+        }
+      },
+      "source_text": "一男子跌傷腹痛作渇食梨子二枚益甚大便不通血欲逆上用當歸承氣湯加桃仁瘀血下而瘥此因元氣不足瘀血得寒而凝聚也",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0047-C08",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 47,
+        "last_line": 50
+      },
+      "span": {
+        "start": {
+          "line": 47,
+          "column": 8
+        },
+        "end": {
+          "line": 50,
+          "column": 17
+        }
+      },
+      "source_text": "一男子孟秋墜梯腹停瘀血用大黄等藥其血不下反加胸膈脹痛喘促短氣薛用肉桂木香末各二錢熱酒調服即下黒血及前所服之藥而甦此因寒藥凝滯而不行故用辛温之劑散之",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0048"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0050-C19",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 50,
+        "last_line": 54
+      },
+      "span": {
+        "start": {
+          "line": 50,
+          "column": 19
+        },
+        "end": {
+          "line": 54,
+          "column": 20
+        }
+      },
+      "source_text": "陳侍御墜馬腿痛作嘔服下藥一劑胸腹脹痛按之即止惟倦怠少氣診其脈微細而濇予曰非瘀血也乃痛傷氣血復因藥損脾氣而然耳投養脾胃生氣血之藥而愈",
+      "role": "first_person_narrator_identity_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0068-C08",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 68,
+        "last_line": 73
+      },
+      "span": {
+        "start": {
+          "line": 68,
+          "column": 8
+        },
+        "end": {
+          "line": 73,
+          "column": 19
+        }
+      },
+      "source_text": "有一患者瘀血失砭脹痛煩渴縱飲冷童便渇脹頓止以蘿蔔細搗塗之瘀血漸散已而患處作癢仍塗之癢止後口乾作渇小腹引隂莖作痛小便如淋時出白津此肝經鬱火也遂以小柴胡湯加大黄黄連山梔飲之諸證悉退再用養血等藥而安",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0085-C08",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 85,
+        "last_line": 89
+      },
+      "span": {
+        "start": {
+          "line": 85,
+          "column": 8
+        },
+        "end": {
+          "line": 89,
+          "column": 2
+        }
+      },
+      "source_text": "有一患者患處脹痛悲哀忿怒此厥隂之火為七情激之而然耳遂砭去瘀血以小柴胡湯加山梔黄連桔梗而安後用生肝血養脾氣之藥瘡潰而歛",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0089-C04",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 89,
+        "last_line": 91
+      },
+      "span": {
+        "start": {
+          "line": 89,
+          "column": 4
+        },
+        "end": {
+          "line": 91,
+          "column": 14
+        }
+      },
+      "source_text": "戴給事墜馬腿腫痛而難忍食少倦怠此元氣虛弱不能運散瘀血而然耳遂用補中益氣去升麻柴胡加木𤓰茯苓芍藥白术治之而痊",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0091-C16",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 91,
+        "last_line": 95
+      },
+      "span": {
+        "start": {
+          "line": 91,
+          "column": 16
+        },
+        "end": {
+          "line": 95,
+          "column": 11
+        }
+      },
+      "source_text": "儒者王清之跌腰作痛用定痛等藥不愈氣血日衰面目黧色薛曰腰為腎之府雖曰閃傷實腎經虛弱所致遂用杜仲補骨脂五味山茱蓯蓉山藥空心服又以六君當歸白术神麴各二錢食逺服不月而瘥",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0095-C13",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 95,
+        "last_line": 98
+      },
+      "span": {
+        "start": {
+          "line": 95,
+          "column": 13
+        },
+        "end": {
+          "line": 98,
+          "column": 3
+        }
+      },
+      "source_text": "一三歳兒閃腰作痛服流氣等藥半載不愈薛曰此稟腎氣不足不治之證也後果殁",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0096"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0099-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 99,
+        "last_line": 101
+      },
+      "span": {
+        "start": {
+          "line": 99,
+          "column": 5
+        },
+        "end": {
+          "line": 101,
+          "column": 12
+        }
+      },
+      "source_text": "有一患者腫痛發熱作渇汗出薛曰此隂血受傷也先砭去惡穢以通壅塞後用四物柴胡黄芩山梔丹皮骨碎補以清肝火而愈",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0099"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0101-C14",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 101,
+        "last_line": 105
+      },
+      "span": {
+        "start": {
+          "line": 101,
+          "column": 14
+        },
+        "end": {
+          "line": 105,
+          "column": 2
+        }
+      },
+      "source_text": "有一患者傷處揉散惟腫痛不消薛曰此瘀血在内宜急砭之不從薛以蘿蔔自然汁調山梔末傅之破處以當歸膏貼之更服活血之劑而瘥數年之後但遇天隂仍作痒痛始知不砭之失",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0102"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0105-C04",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 105,
+        "last_line": 111
+      },
+      "span": {
+        "start": {
+          "line": 105,
+          "column": 4
+        },
+        "end": {
+          "line": 111,
+          "column": 4
+        }
+      },
+      "source_text": "有一患者臀腿黒腫而皮不破但脹痛重墜皆以為内無瘀血惟傅凉藥可以止痛薛診其尺脈濇而結此因體肥肉厚瘀血蓄深刺去即愈否則内潰有爛筋傷骨之患薛入針四寸漂黒血數尺腫痛遂止是日發熱惡寒煩渇頭痛此氣血俱虛而然也以十全大補之劑遂瘥",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0107",
+        "XJ08-ZZZS-WYG120-L0109",
+        "XJ08-ZZZS-WYG120-L0111"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0111-C06",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 111,
+        "last_line": 114
+      },
+      "span": {
+        "start": {
+          "line": 111,
+          "column": 6
+        },
+        "end": {
+          "line": 114,
+          "column": 15
+        }
+      },
+      "source_text": "一男子閃傷右腿壅腫作痛薛謂急砭去滯血以補元氣庶無後患不信乃外傅大黄等藥内服流氣飲後湧出穢膿數碗許其膿不止乃復請治視其腿細而脈大作渇發熱辭不治後果殁",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0111"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0114-C17",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 114,
+        "last_line": 119
+      },
+      "span": {
+        "start": {
+          "line": 114,
+          "column": 17
+        },
+        "end": {
+          "line": 119,
+          "column": 3
+        }
+      },
+      "source_text": "窻友王汝道環跳穴處閃傷瘀血腫痛發熱作渇遂砭去瘀血知其下焦素有虛火用八珍加黄蘖知母牛膝骨碎補四劑頓止用十全大補湯少加黄蘖知母麥門五味三十餘劑而歛",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0120-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 120,
+        "last_line": 123
+      },
+      "span": {
+        "start": {
+          "line": 120,
+          "column": 5
+        },
+        "end": {
+          "line": 123,
+          "column": 5
+        }
+      },
+      "source_text": "一婦人磕臂出血骨痛熱渴煩悶頭暈日晡益甚此隂虚内熱之證用八珍加丹皮麥門五味骨碎補肉桂及地黄丸治之悉愈却去桂加牛膝續斷二十餘劑而瘡愈",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0125-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 125,
+        "last_line": 127
+      },
+      "span": {
+        "start": {
+          "line": 125,
+          "column": 5
+        },
+        "end": {
+          "line": 127,
+          "column": 13
+        }
+      },
+      "source_text": "一小兒足傷作痛肉色不變傷在骨也頻用炒葱慰之五更用和血定痛丸日間用健髀胃生氣血之劑數日後服地黄丸三月餘而瘥",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0127-C15",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 127,
+        "last_line": 131
+      },
+      "span": {
+        "start": {
+          "line": 127,
+          "column": 15
+        },
+        "end": {
+          "line": 131,
+          "column": 9
+        }
+      },
+      "source_text": "一小兒臂骨出臼接入腫痛發熱服流氣等藥益甚飲食少思薛以葱熨之其痛即止以六君子黄茋柴胡桔梗續斷骨碎補治之飲食進而腫痛消又用補中益氣加麥門五味治之氣血和而熱退愈矣",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0128"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0139-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 139,
+        "last_line": 144
+      },
+      "span": {
+        "start": {
+          "line": 139,
+          "column": 5
+        },
+        "end": {
+          "line": 144,
+          "column": 9
+        }
+      },
+      "source_text": "大宗伯沈立齋孟冬閃腰作痛胸間痰氣不利以枳殻青皮柴胡升麻木香茴香當歸川芎赤&KR0410;神麴紅花四劑而瘥但飲食不甘微有潮熱以參茋白术陳皮白芍各一錢歸身二錢川芎八分軟柴胡地骨炙草各五分十餘劑而康",
+      "role": "patient_title_shen_lizhai_not_xue_ji",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": "沈立齋為患者稱號，非薛己署名。"
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0144-C11",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 144,
+        "last_line": 147
+      },
+      "span": {
+        "start": {
+          "line": 144,
+          "column": 11
+        },
+        "end": {
+          "line": 147,
+          "column": 10
+        }
+      },
+      "source_text": "劉尚寶體肥臂閃作痛服透骨丹反致肢節俱痛下體益甚以二陳南星羌活防風牛膝木𤓰蒼术黄芩黄蘖治之身痛遂安以前藥再加歸尾赤芍桔梗治之而瘥",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0147-C12",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 147,
+        "last_line": 152
+      },
+      "span": {
+        "start": {
+          "line": 147,
+          "column": 12
+        },
+        "end": {
+          "line": 152,
+          "column": 16
+        }
+      },
+      "source_text": "鄭吏部素有濕痰孟冬墜馬服辛熱破血之藥徧身作痛發熱口乾脈大而滑此熱劑激動痰火為患耳治以清燥湯去人參當歸黄茋加黄芩山梔半夏黄蘖熱痛頓去患處少愈更用二陳羌活桔梗蒼术黄蘖薑製生地當歸遂痊",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0153-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 153,
+        "last_line": 155
+      },
+      "span": {
+        "start": {
+          "line": 153,
+          "column": 5
+        },
+        "end": {
+          "line": 155,
+          "column": 20
+        }
+      },
+      "source_text": "楊司天骨已入臼患處仍痛服藥不應肝脈洪大而急薛曰此肝火盛而作痛也用小柴胡湯加山梔黄連二劑痛止用四物山梔黄蘖知母調理而康",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0154"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0156-C01",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 156,
+        "last_line": 158
+      },
+      "span": {
+        "start": {
+          "line": 156,
+          "column": 1
+        },
+        "end": {
+          "line": 158,
+          "column": 15
+        }
+      },
+      "source_text": "有一患者瘀血内脹焮痛發熱口乾作渇飲食不甘四肢倦怠薛曰此肝火熾盛脾土受制故患前證喜其禀實年壯第用降火清肝活血之劑而愈",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0157"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0166-C19",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 166,
+        "last_line": 179
+      },
+      "span": {
+        "start": {
+          "line": 166,
+          "column": 19
+        },
+        "end": {
+          "line": 179,
+          "column": 11
+        }
+      },
+      "source_text": "一婦人閃臂腕腫大已三月手臂日細肌瘦惡寒食少短氣脈息微細屬形病俱虚也遂投補中益氣加肉桂引諸藥以行至臂再加貝母香附以解久病之欝間服和血定痛丸以葱熨之腫消二三因怒患處仍脹胸膈兩脇微痛以前湯更加木香山梔半夏桔梗服之少可復因驚不寐少食盜汗以歸脾湯加五味麥門二十餘劑而安腫消三四手臂漸肥但經水過期而少此心脾之血尚未充足而然也乃用八珍加五味麥門丹皮逺志香附貝母桔梗四十餘劑諸證悉愈後因怒發熱譫語經水如湧此怒動肝火以小柴胡湯加生地黄二錢一劑遂止以四物加柴胡調理而康",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0179-C13",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 179,
+        "last_line": 183
+      },
+      "span": {
+        "start": {
+          "line": 179,
+          "column": 13
+        },
+        "end": {
+          "line": 183,
+          "column": 15
+        }
+      },
+      "source_text": "州守陳克明子閃右臂腕腫痛肉色不變久服流氣等藥加寒熱少食舌乾作渇薛曰傷損等證腫不消色不變此運氣虚而不能愈當助脾胃壯氣血為主遂從薛法治之不二月形氣漸充腫熱漸消半載諸證悉退體臂如常",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0181",
+        "XJ08-ZZZS-WYG120-L0182"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0183-C17",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 183,
+        "last_line": 188
+      },
+      "span": {
+        "start": {
+          "line": 183,
+          "column": 17
+        },
+        "end": {
+          "line": 188,
+          "column": 5
+        }
+      },
+      "source_text": "一小兒閃腿腕壅腫形氣怯弱薛欲治以補氣血為主佐以行散之劑不信乃内服流氣飲外傅寒涼藥加寒熱體倦薛曰惡寒發熱脈息洪大氣血虚極也治之無功後内潰瀝盡氣血而亡",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0184",
+        "XJ08-ZZZS-WYG120-L0185"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0188-C07",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 188,
+        "last_line": 191
+      },
+      "span": {
+        "start": {
+          "line": 188,
+          "column": 7
+        },
+        "end": {
+          "line": 191,
+          "column": 7
+        }
+      },
+      "source_text": "李考功子十四歳脚腕閃傷腫而色夭日出清膿少許肝脈微濇此肝經受傷氣血虚而不能潰難治之證也急止尅伐之劑不信乃雜用流氣等藥後果出爛筋而死",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0197-C08",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 197,
+        "last_line": 201
+      },
+      "span": {
+        "start": {
+          "line": 197,
+          "column": 8
+        },
+        "end": {
+          "line": 201,
+          "column": 12
+        }
+      },
+      "source_text": "有一患者瘀血已去飲食少思死肉不潰又用托裏之藥膿稍潰而清此血氣虚也非大補不可彼不從薛强用大補之劑飲食進而死肉潰但少寐以歸脾湯加山梔二劑而寐因勞心煩躁作渇脈浮洪大以當歸補血湯二劑而安",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0199"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0201-C14",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 201,
+        "last_line": 208
+      },
+      "span": {
+        "start": {
+          "line": 201,
+          "column": 14
+        },
+        "end": {
+          "line": 208,
+          "column": 21
+        }
+      },
+      "source_text": "有一患者受刑太重外皮傷破瘀血如注内肉糜爛黯腫上引胸背下至足指昏憒不食隨以黒羊皮熱貼患處灌以童便酒薄粥更以清肝活血調氣健脾之劑神思稍蘇始言徧身强痛又用大劑養血補氣之藥腫消食進時仲冬瘀血凝結不能潰膿又用大補之劑壯其陽氣其膿方熟遂砭去洞見其骨塗以當歸膏及服前藥百餘劑肌肉漸生",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0209-C02",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 209,
+        "last_line": 213
+      },
+      "span": {
+        "start": {
+          "line": 209,
+          "column": 2
+        },
+        "end": {
+          "line": 213,
+          "column": 19
+        }
+      },
+      "source_text": "少宗伯劉五清膁傷一塊微痛少食用六君子湯倍加當歸黄茋其痛漸止月餘瘀血内涸而不潰公以為痊予曰此陽氣虚極須用調補不從至來春頭暈痰涎壅塞服清氣化痰病勢愈盛脈洪大而微細欲以參茋歸术附子之類補之不信至秋初因怒昏憒而厥",
+      "role": "first_person_narrator_identity_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0225-C07",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 225,
+        "last_line": 228
+      },
+      "span": {
+        "start": {
+          "line": 225,
+          "column": 7
+        },
+        "end": {
+          "line": 228,
+          "column": 15
+        }
+      },
+      "source_text": "有一患者潰而不歛以内有熱毒欲用寒涼之藥薛曰此血氣俱虚而不能歛耳非歸术參茋之類培養脾土則肌肉何由而生豈可復用寒涼尅伐之藥重損氣血耶遂用前藥治之而愈",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0226"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0238-C04",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 238,
+        "last_line": 243
+      },
+      "span": {
+        "start": {
+          "line": 238,
+          "column": 4
+        },
+        "end": {
+          "line": 243,
+          "column": 21
+        }
+      },
+      "source_text": "張地官墜馬傷腿服草烏等藥致衂血欬嗽臂痛目黄口渇齒痛小便短少此因燥劑傷肺與大腸而致薛用生地芩連黄蘖知母山梔山藥甘草以潤肺之燥而生腎水小便頓長諸證並止以山藥五味麥門參茋芎歸黄蘖黄芩知母炙草以滋隂血養元氣而瘡歛",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0240"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0244-C02",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 244,
+        "last_line": 247
+      },
+      "span": {
+        "start": {
+          "line": 244,
+          "column": 2
+        },
+        "end": {
+          "line": 247,
+          "column": 11
+        }
+      },
+      "source_text": "俞進士折腿骨已接三月尚發熱出血不止正體醫治不應左關脈洪數此肝火熾甚血得熱而妄行也遂投小柴胡湯加山梔芍藥生地防風血止熱退又用八珍五味麥門治之瘡口即愈",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0247-C13",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 247,
+        "last_line": 252
+      },
+      "span": {
+        "start": {
+          "line": 247,
+          "column": 13
+        },
+        "end": {
+          "line": 252,
+          "column": 14
+        }
+      },
+      "source_text": "田宗伯姪仲秋因怒跌仆徧身作痛發熱衂血肝脈弦洪薛曰久衂脈弦洪乃肝火盛而制金也至春則肝木茂盛而自焚或戕賊脾土非易治之證當滋腎水以生肝木益脾土以生肺金乃雜用瀉肝火等藥殁於仲春之月",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0252-C16",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 252,
+        "last_line": 254
+      },
+      "span": {
+        "start": {
+          "line": 252,
+          "column": 16
+        },
+        "end": {
+          "line": 254,
+          "column": 5
+        }
+      },
+      "source_text": "大尹劉國信金瘡出血發熱煩躁屬隂虚為患用聖愈湯治之虚火息而血歸經矣",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0254-C07",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 254,
+        "last_line": 256
+      },
+      "span": {
+        "start": {
+          "line": 254,
+          "column": 7
+        },
+        "end": {
+          "line": 256,
+          "column": 9
+        }
+      },
+      "source_text": "梁閣老姪金瘡腫痛出血不止寒熱口乾此氣虚血無所附而血不歸經也用補中益氣五味麥門主之陽氣復而愈",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": "同一親屬稱謂見其他段，保留不同文獻位置，患者關係待裁。"
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0257-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 257,
+        "last_line": 261
+      },
+      "span": {
+        "start": {
+          "line": 257,
+          "column": 5
+        },
+        "end": {
+          "line": 261,
+          "column": 15
+        }
+      },
+      "source_text": "有一患者瘀血流注腰膂兩足俱黑隨飲童便酒砭出瘀血糜肉投以小柴胡湯去半夏加山梔芩連骨碎補以清肝火用八珍茯芩以壯脾胃死肉潰而新肉生後瘡復潰得靜調治年餘而痊",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0261-C17",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 261,
+        "last_line": 265
+      },
+      "span": {
+        "start": {
+          "line": 261,
+          "column": 17
+        },
+        "end": {
+          "line": 265,
+          "column": 7
+        }
+      },
+      "source_text": "有一患者瘀血攻注隂囊潰而成漏膿水清稀所服皆寒涼之劑診其肝脈短濇餘脈浮而無力此肝木受肺金尅制又元氣虚不能收歛遂用壯脾胃生氣血之方元氣少復後終殁於金旺之日",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0272-C16",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 272,
+        "last_line": 278
+      },
+      "span": {
+        "start": {
+          "line": 272,
+          "column": 16
+        },
+        "end": {
+          "line": 278,
+          "column": 8
+        }
+      },
+      "source_text": "一婦人孟冬傷足亡血頭汗内熱作渇短氣煩躁不時昏憒其脈洪大按之微弱此隂血虚於下孤陽炎於上故發厥而頭出汗也以四物合小柴胡湯一劑汗即止以四物去川芎加參茋麥門五味炙草少用肉桂四劑諸證悉去又三十餘劑血氣復而愈",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0279-C01",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 279,
+        "last_line": 284
+      },
+      "span": {
+        "start": {
+          "line": 279,
+          "column": 1
+        },
+        "end": {
+          "line": 284,
+          "column": 3
+        }
+      },
+      "source_text": "男子孟夏折腿出血過多其初眩暈眼花後則昏憒此隂血傷損陽火熾甚制金不能平木木旺生風所致急灌童便更用人參當歸各五錢荆芥川芎柴胡芍藥白术各二錢山梔黄蘖黄芩桔梗各一錢甘草五分服之隨爽又用四物參茋各三錢生地柴胡各一錢四劑煩躁悉去",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0285-C03",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 285,
+        "last_line": 291
+      },
+      "span": {
+        "start": {
+          "line": 285,
+          "column": 3
+        },
+        "end": {
+          "line": 291,
+          "column": 5
+        }
+      },
+      "source_text": "有一患者腹脹嘔吐眩暈用柴胡黄芩山梔紫蘇杏仁枳殻桔梗川芎當歸赤芍紅花桃仁四劑而定後又出血過多昏憒目黒用十全大補等藥而蘇時肌肉潰爛膿水淋漓筋攣骨痛薛切其脈浮而濇沉而弱此因氣血耗損不能養筋筋虛不能束骨遂用養氣血之藥治之而愈",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0289"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0291-C07",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 291,
+        "last_line": 298
+      },
+      "span": {
+        "start": {
+          "line": 291,
+          "column": 7
+        },
+        "end": {
+          "line": 298,
+          "column": 20
+        }
+      },
+      "source_text": "有一患者杖瘡愈後失於調理頭目不清服袪風化痰等藥反眩暈服牛黄清心丸又肚腹疼痛杖痕腫痒發熱作渇飲食不思痰氣上升以為杖瘡餘毒復作診左尺脈洪大按之如無薛曰此腎經不足不能攝氣歸源遂用人參黄茋茯苓陳皮當歸川芎熟地山藥山茱茰五味麥門炙草服之而尋愈後因勞熱渇頭痛倦怠少食用補中益氣湯加麥門五味而痊",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0294"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0299-C03",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 299,
+        "last_line": 308
+      },
+      "span": {
+        "start": {
+          "line": 299,
+          "column": 3
+        },
+        "end": {
+          "line": 308,
+          "column": 15
+        }
+      },
+      "source_text": "有一患者兩脇脹悶欲欬不欬口覺血腥徧身臀腿脹痛倦怠不食煩渴脈大此血脱煩躁也與童便酒及砭患處出死血糜肉甚多忽發熱煩躁汗出投以獨參湯三劑少止又用補氣血清肝火之藥數劑飲食稍進後用獨參湯間服諸證悉退飲食頓加但不能多寐以歸脾湯加山梔竹茹四劑而熟睡因勞心遂煩渇自汗脈大無力以當歸補血湯二劑而安又以十全大補去川芎加麥門五味牡丹地骨麻黄根炒浮麥數劑而汗止死肉且潰又二十餘劑而新肉生",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0308-C17",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 308,
+        "last_line": 311
+      },
+      "span": {
+        "start": {
+          "line": 308,
+          "column": 17
+        },
+        "end": {
+          "line": 311,
+          "column": 18
+        }
+      },
+      "source_text": "有一患者煩躁面赤口乾作渴脈洪大按之如無薛曰此血虚發躁也遂以當歸補血湯二劑即止後日晡發熱更以四物加柴胡牡丹地骨黄蘖知母治之熱退而瘡歛",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0316-C08",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 316,
+        "last_line": 323
+      },
+      "span": {
+        "start": {
+          "line": 316,
+          "column": 8
+        },
+        "end": {
+          "line": 323,
+          "column": 6
+        }
+      },
+      "source_text": "有一患者頭額出汗熱渴氣短煩躁骨痛瘀肉不潰遂割去之出鮮血服芩連之藥益甚其脈洪大而微此氣血俱虚邪火熾盛所致以四物加參茋术炙草少用柴胡炒芩二劑頭汗頓止又加麥門五味肉桂二劑諸證悉退後用參茋歸术炒&KR0410;熟地麥門五味十餘劑瘀血潰而膿水稠矣但新肉不生以前藥倍用白术而歛",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0323-C08",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 323,
+        "last_line": 326
+      },
+      "span": {
+        "start": {
+          "line": 323,
+          "column": 8
+        },
+        "end": {
+          "line": 326,
+          "column": 2
+        }
+      },
+      "source_text": "呉給事墜馬傷首出血過多發熱煩躁肉瞤筋惕或欲投破傷風藥予曰此血虚火動所致當峻補其血為善遂用聖愈湯二劑即安又養氣血而瘡瘥",
+      "role": "first_person_narrator_identity_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0326-C04",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 326,
+        "last_line": 330
+      },
+      "span": {
+        "start": {
+          "line": 326,
+          "column": 4
+        },
+        "end": {
+          "line": 330,
+          "column": 17
+        }
+      },
+      "source_text": "張進士季秋墜馬亡血過多出汗煩躁翌日其汗自止熱躁益甚口噤手顫此隂血虚陽火乗之而汗出為寒氣收歛腠理故汗不得出火不得泄怫欝内甚而益増他證也予用四物加柴胡黄芩山梔四劑少止又用四物參茋軟柴胡五味麥門治之而痊",
+      "role": "first_person_narrator_identity_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0339-C07",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 339,
+        "last_line": 343
+      },
+      "span": {
+        "start": {
+          "line": 339,
+          "column": 7
+        },
+        "end": {
+          "line": 343,
+          "column": 15
+        }
+      },
+      "source_text": "楊進士傷手指焮痛發熱服寒涼之藥致飲食頓減患處不潰薛用托裏養血之藥食進瘡潰後因勞毎日晡發熱此隂虛而内熱也以四物軟柴胡地骨皮乃退更用養氣血之藥而瘡歛",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0341"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0343-C17",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 343,
+        "last_line": 347
+      },
+      "span": {
+        "start": {
+          "line": 343,
+          "column": 17
+        },
+        "end": {
+          "line": 347,
+          "column": 8
+        }
+      },
+      "source_text": "一男子墜馬腹有瘀血服藥下之致發熱盗汗自汗脈浮濇薛以為重劑過傷氣血所致投以十全大補湯益甚時或譫語此血力未及而然也以前藥加炮附子五分服之即睡覺來頓安再劑而痊",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0344"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0347-C10",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 347,
+        "last_line": 351
+      },
+      "span": {
+        "start": {
+          "line": 347,
+          "column": 10
+        },
+        "end": {
+          "line": 351,
+          "column": 3
+        }
+      },
+      "source_text": "舉人余時正金瘡焮痛出血不止惡寒發熱用敗毒等藥愈甚此亡血過多氣無所附而然耳遂以四物黄蘖知母軟柴胡𤣥參五味麥門治之即愈",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0351-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 351,
+        "last_line": 355
+      },
+      "span": {
+        "start": {
+          "line": 351,
+          "column": 5
+        },
+        "end": {
+          "line": 355,
+          "column": 19
+        }
+      },
+      "source_text": "一女子年十七閃右臂微腫作痛寅申時發熱薛决其膽經血虚火盛經水果先期而至先以四物合小柴胡湯四劑熱退更以加味四物湯加香附地骨皮山梔各五分芩連炙草各三分二十餘劑其腫亦消乃去黄連山梔又五十餘劑經水調而元氣充矣",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0352"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0356-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 356,
+        "last_line": 364
+      },
+      "span": {
+        "start": {
+          "line": 356,
+          "column": 5
+        },
+        "end": {
+          "line": 364,
+          "column": 17
+        }
+      },
+      "source_text": "梁閣老姪跌傷腿外敷大黄等藥内服破血之劑遂致内潰薛針出穢膿三椀許虚症悉具用大補之劑兩月餘少能步履因勞心手撒眼閉汗出如水或欲用袪風之劑薛曰此氣血尚未充足而然也急以艾炒熱頻熨肚臍并氣海穴處以人參四兩炮附子五錢煎灌良久臂少動又灌一劑眼開能言但氣不能接續乃以參茋歸术四味共一斤附子五錢水煎徐徐服之元氣漸復飲食已進乃去附子服之而瘡愈",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": "同一親屬稱謂見其他段，保留不同文獻位置，患者關係待裁。"
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0383-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 383,
+        "last_line": 387
+      },
+      "span": {
+        "start": {
+          "line": 383,
+          "column": 5
+        },
+        "end": {
+          "line": 387,
+          "column": 15
+        }
+      },
+      "source_text": "有一患者痛甚發熱嘔吐少食胸膈痞滿用行氣破血之劑益甚口乾作渴大便不調患處色黯薛曰此痛傷胃氣所致遂以四君當歸炒芩軟柴藿香二劑諸證漸愈又用大補之劑潰之而瘳",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0384"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0387-C17",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 387,
+        "last_line": 392
+      },
+      "span": {
+        "start": {
+          "line": 387,
+          "column": 17
+        },
+        "end": {
+          "line": 392,
+          "column": 20
+        }
+      },
+      "source_text": "有一患者發熱焮痛服寒涼藥更加口乾作渇肚腹亦痛自以為瘀血欲下之薛按其肚腹不脹脈微細而遲飲食惡寒此涼藥傷胃而然也急用六君加芍藥當歸炮附子各一錢服之前證益甚反加譫語面赤薛意其藥力未至耳前藥再加附子五分服之即睡覺來諸病頓退而安",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0389"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0393-C01",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 393,
+        "last_line": 397
+      },
+      "span": {
+        "start": {
+          "line": 393,
+          "column": 1
+        },
+        "end": {
+          "line": 397,
+          "column": 19
+        }
+      },
+      "source_text": "一膏粱之人跌腿青腫作痛服辛熱之藥反發熱作喘患處益痛口乾脣掲薛曰膏粱之人内多積熱更服辛熱之劑益其胃火而使然也頻飲童便以清胃散加山梔黄芩甘草治之頓止患處以葱熨之腫即消散",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0397-C21",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 397,
+        "last_line": 401
+      },
+      "span": {
+        "start": {
+          "line": 397,
+          "column": 21
+        },
+        "end": {
+          "line": 401,
+          "column": 1
+        }
+      },
+      "source_text": "一婦人傷指手背俱腫微嘔少食彼以為毒氣内攻診其脈沉細此痛傷胃氣所致也遂刺出膿碗許先以六君藿香當歸而食進繼以八珍黄茋白芷桔梗月餘而瘡愈",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0416-C01",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0015",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 416,
+        "last_line": 418
+      },
+      "span": {
+        "start": {
+          "line": 416,
+          "column": 1
+        },
+        "end": {
+          "line": 418,
+          "column": 17
+        }
+      },
+      "source_text": "舉人杜克𢎞墜馬服下血藥反作喘日晡益甚此血虚所致耳非瘀血為患遂以四物加參茋五味麥門治之其喘頓止又用補中益氣加五味麥門而愈",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0436-C11",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0428",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 436,
+        "last_line": 440
+      },
+      "span": {
+        "start": {
+          "line": 436,
+          "column": 11
+        },
+        "end": {
+          "line": 440,
+          "column": 5
+        }
+      },
+      "source_text": "有一患者瘀血雖去飲食形氣如故但熱渴焮痛膈痞有痰以小柴胡湯加天花粉貝母桔梗山梔二劑少愈又加生地歸尾黄芩柴胡山梔花粉而愈",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0452-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0428",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 452,
+        "last_line": 455
+      },
+      "span": {
+        "start": {
+          "line": 452,
+          "column": 5
+        },
+        "end": {
+          "line": 455,
+          "column": 10
+        }
+      },
+      "source_text": "有一患者愈後腿作痛薛意膿血過多瘡雖愈肝經血氣尚未充實而濕熱乗虚也遂以八珍加牛膝木𤓰蒼术黄蘖防己炙草以袪風熱養隂血痛漸止乃去防己黄蘖服之遂瘳",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0452"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0478-C09",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0428",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 478,
+        "last_line": 480
+      },
+      "span": {
+        "start": {
+          "line": 478,
+          "column": 9
+        },
+        "end": {
+          "line": 480,
+          "column": 2
+        }
+      },
+      "source_text": "有一患者仲夏誤傷手腰背反張牙關緊急脈浮而散此表證也遂用羌活防風湯一劑即解",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0481-C16",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0428",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 481,
+        "last_line": 483
+      },
+      "span": {
+        "start": {
+          "line": 481,
+          "column": 16
+        },
+        "end": {
+          "line": 483,
+          "column": 8
+        }
+      },
+      "source_text": "有一患者杖處畧破而患此脈洪大而實此裏證也用大芎黄湯一劑大便微行一次悉退",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0485-C09",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0428",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 485,
+        "last_line": 492
+      },
+      "span": {
+        "start": {
+          "line": 485,
+          "column": 9
+        },
+        "end": {
+          "line": 492,
+          "column": 1
+        }
+      },
+      "source_text": "有一患者寒熱口乾用四物參茋白术輭柴炒芩麥門五味四劑少退薛欲砭去瘀血不從後怔忡不寐飲食少思牙關牽𦂳頭目疼痛惡寒發熱此膿内焮也遂砭去之即安以八珍棗仁麥門五味二十劑前證漸愈又用前藥及獨參湯瘀肉漸潰後因勞又少寐盜汗以歸脾湯麥門五味逺志而痊後牙關脹悶面目焮赤又似破傷風仍以為虚用八珍等藥亦安",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0486"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0492-C03",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0428",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 492,
+        "last_line": 499
+      },
+      "span": {
+        "start": {
+          "line": 492,
+          "column": 3
+        },
+        "end": {
+          "line": 499,
+          "column": 5
+        }
+      },
+      "source_text": "有一患者腹痛喘促作渇寒熱臀腿糜爛與死血相和如皮囊盛糊用童便煎四物桃仁紅花柴胡黄芩麥門花粉服之頓退彼用黒羊皮貼之益甚後砭去膿血甚多氣息奄奄唇口微動牙關緊急患處色黯或欲用破傷風藥薛曰此氣血虚而變症也用參茋芎歸白术并獨參湯人乳汁元氣復而諸症愈乃用十全大補湯調理而安",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0616-C20",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0594",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 616,
+        "last_line": 621
+      },
+      "span": {
+        "start": {
+          "line": 616,
+          "column": 20
+        },
+        "end": {
+          "line": 621,
+          "column": 2
+        }
+      },
+      "source_text": "有一患者内潰針出膿三五碗遂用大補之劑翌日熱甚汗出足冷口噤腰背反張衆欲投發散之劑薛曰此氣血虚極而變痙也若認作風治則誤矣用十全大補等藥而愈",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0618"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0623-C01",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0594",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 623,
+        "last_line": 625
+      },
+      "span": {
+        "start": {
+          "line": 623,
+          "column": 1
+        },
+        "end": {
+          "line": 625,
+          "column": 9
+        }
+      },
+      "source_text": "有一患者兩月餘矣瘡口未完因怒發痙瘡口出血此怒動肝火而為患耳用柴胡芩連山梔防風桔梗天麻釣藤鈎甘草治之頓愈",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0629-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0594",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 629,
+        "last_line": 632
+      },
+      "span": {
+        "start": {
+          "line": 629,
+          "column": 5
+        },
+        "end": {
+          "line": 632,
+          "column": 8
+        }
+      },
+      "source_text": "有一患者服行氣之劑胸痞氣促食少體倦色黯膿清此形氣俱虚之證也先用六君桔梗二劑胸膈氣和後用補中益氣去升麻加茯苓半夏五味麥門治之元氣漸復而愈",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0633-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0594",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 633,
+        "last_line": 641
+      },
+      "span": {
+        "start": {
+          "line": 633,
+          "column": 5
+        },
+        "end": {
+          "line": 641,
+          "column": 7
+        }
+      },
+      "source_text": "有一患者去其患處瘀血用四物柴胡紅花治之焮痛頓止但寒熱口乾飲食少思用四物白术茯苓柴胡黄芩花粉四劑寒熱即退用六君芎歸藿香而飲食進腐肉雖潰膿水清稀以前藥倍用參茋歸术茯苓二十餘劑腐肉雖潰膿水潮稠悞服下藥一鍾連瀉四次患處色黯喜其脈不洪數乃以十全大補倍加肉桂麥門五味數劑肉色紅活新肉漸生喜在壯年易於調理又月餘而愈",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0645-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0594",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 645,
+        "last_line": 650
+      },
+      "span": {
+        "start": {
+          "line": 645,
+          "column": 5
+        },
+        "end": {
+          "line": 650,
+          "column": 11
+        }
+      },
+      "source_text": "有一患者腫痛敷寒凉之藥欲内消瘀血反致臋腿俱冷瘀血併胸腹痞悶薛急去所敷之藥以熱童便酒洗患處服六君木香當歸傅囘陽膏臋腿漸温又以前藥去木香加川芎藿香肉桂四劑瘀血解乃刺之更以壯脾胃養氣血得痊",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [
+        "XJ08-ZZZS-WYG120-L0647"
+      ],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0652-C10",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0594",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 652,
+        "last_line": 658
+      },
+      "span": {
+        "start": {
+          "line": 652,
+          "column": 10
+        },
+        "end": {
+          "line": 658,
+          "column": 19
+        }
+      },
+      "source_text": "雲間曹子容為室人中風灌藥誤咬去指半節焮痛寒熱外敷大黄等藥内服清熱敗毒患處不痛不潰膿清寒熱愈甚薛曰此因凉藥遏絶隧道而然也遂敷玉龍膏以散寒氣更服六君子湯以壯脾胃數日後患處微痛腫處漸消此陽氣運達患處也果出稠膿不數日半指潰脱更服托裏藥而歛",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0658-C21",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0594",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 658,
+        "last_line": 663
+      },
+      "span": {
+        "start": {
+          "line": 658,
+          "column": 21
+        },
+        "end": {
+          "line": 663,
+          "column": 19
+        }
+      },
+      "source_text": "上舍王天爵傷足焮腫内熱作渴外敷内服皆寒涼敗毒患處益腫而不潰且惡寒少食欲作嘔吐薛曰此氣血俱虚又因寒藥凝結隧道損傷胃氣以致前證耳遂用香砂六君子芎歸炮薑外證悉退惟體倦晡熱飲食不甘以補中益氣湯加地骨皮五味麥門治之而愈",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0663-C21",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0594",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 663,
+        "last_line": 670
+      },
+      "span": {
+        "start": {
+          "line": 663,
+          "column": 21
+        },
+        "end": {
+          "line": 670,
+          "column": 2
+        }
+      },
+      "source_text": "州守王廷用傷指即用帛裹之瘀血内潰焮痛至手薛謂宜解患處以出瘀血更用推陳致新之劑不信乃敷涼藥痛雖少止次日復作又敷之數日後手心背俱潰出瘀穢膿水尚服敗毒之劑氣血益虛色黯膿清飲食少思仍請予治投以壯脾胃生氣血之劑由是膿水漸稠而愈",
+      "role": "explicit_xue_reference_in_case",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0671-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0594",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 671,
+        "last_line": 675
+      },
+      "span": {
+        "start": {
+          "line": 671,
+          "column": 5
+        },
+        "end": {
+          "line": 675,
+          "column": 19
+        }
+      },
+      "source_text": "有一患者發熱煩躁用四物黄芩紅花輭柴山梔花粉煩熱已清瘀血深蓄欲針出之不從忽牙關緊急患處作痛始針去膿血即安用托裏養血新肉漸長忽患處瘙痒此風熱也用袪風消毒之劑而痊",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    },
+    {
+      "candidate_id": "XJ08-ZZZS-WYG120-L0676-C05",
+      "source_window_id": "XJ08-ZZZS-WYG120-W0594",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_120.txt",
+        "blob": "dce5da0f2e5c9446f8a605293ca0bd67ab6d0a8b",
+        "first_line": 676,
+        "last_line": 678
+      },
+      "span": {
+        "start": {
+          "line": 676,
+          "column": 5
+        },
+        "end": {
+          "line": 678,
+          "column": 21
+        }
+      },
+      "source_text": "有一患者臀腿脹痛發熱煩躁刺去死血脹痛少寛熱躁愈甚此血脱邪火旺而然也急用獨參湯補之少愈又以健脾胃養氣血藥治之腐肉漸潰遂愈",
+      "role": "adjacent_context_attribution_pending",
+      "source_mention_ids": [],
+      "prior_local_candidate_overlap": [],
+      "review_status": "first_pass_individual_narrative_boundary",
+      "comparison_status": "pending_collection_freeze",
+      "note": null
+    }
+  ]
+}
