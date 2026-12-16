@@ -1,0 +1,45 @@
+{
+  "batch": "RE25",
+  "parent": "4a618d677635c40102254bb2e2dd5a74e93713cb",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "sha256_expected": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+    "edition": "1654",
+    "pdf_pages": 784
+  },
+  "ncl_volume": 24,
+  "wyg_volume": 48,
+  "physical_page_range": [
+    743,
+    784
+  ],
+  "screened_extent": "第743頁第六論起至784卷終，744–784共41新讀PDF物理頁；743接續範圍。",
+  "complete_volume_body_screen": true,
+  "completed_chapters_this_batch": 9,
+  "completed_chapters_cumulative": 14,
+  "total_chapters": 14,
+  "existing_records_matched_this_batch": 70,
+  "existing_records_matched_cumulative": 135,
+  "total_wyg_records": 135,
+  "new_case_count": 0,
+  "whole_volume_pages": [
+    704,
+    784
+  ],
+  "coverage": {
+    "complete_body_screen": 3,
+    "total": 24
+  },
+  "validation": {
+    "existing_records": 135,
+    "combined_matches": 135,
+    "unique_matches": 135,
+    "unmatched": 0
+  },
+  "notes": [
+    "第六至十四論依次為6、8、14、4、8、5、4、6、15條，共70條。",
+    "PDF783右實見卷末圖，與四庫83b電子標記缺口相鄰；四庫實物尚未核。",
+    "未逐字校勘，未修改凍結案文、未計為四庫原圖核驗。",
+    "全卷首輪患者敘事查漏完成；未發現可確證獨立本新增病例。"
+  ]
+}
