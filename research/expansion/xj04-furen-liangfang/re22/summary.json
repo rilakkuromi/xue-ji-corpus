@@ -1,0 +1,39 @@
+{
+  "batch": "RE22",
+  "parent": "d42c5cb1464d4933f3d6206b71efcd6a8ffaf202",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "sha256_expected": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+    "edition": "1654",
+    "pdf_pages": 784
+  },
+  "ncl_volume": 23,
+  "wyg_volume": 47,
+  "physical_page_range": [
+    682,
+    703
+  ],
+  "pages_screened": 22,
+  "complete_volume_body_screen": true,
+  "chapter_positions_matched": 14,
+  "existing_patient_narratives": 30,
+  "new_case_count": 0,
+  "cross_volume_reference": {
+    "mention_id": "XJ04-WYG47-REF-L0368",
+    "pdf_pages": [
+      701,
+      702
+    ],
+    "status": "independent_witness_reference_visible_target_not_verified"
+  },
+  "coverage": {
+    "complete_body_screen": 2,
+    "total": 24
+  },
+  "notes": [
+    "PDF681右卷二十二終，682左卷二十三首，703右卷二十三終。",
+    "30條四庫候選均找到獨立本對應患者敘事；14篇全部實見，無新增患者敘事。",
+    "獨立本第五、九、十二論及方藥可能存在字詞差異，本批不逐字校勘。",
+    "未升級四庫原圖核驗；同卷與跨卷重出均保持原記錄。"
+  ]
+}
