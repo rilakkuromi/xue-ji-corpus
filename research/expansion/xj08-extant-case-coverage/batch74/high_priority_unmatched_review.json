@@ -1,0 +1,3098 @@
+{
+ "source_commit": "3f4b8519c0766faecf79ebf4219015f959677e9b",
+ "method": "Review all 33 high-patient-marker mentions with weak/no match across the four prior pools. Read expanded source lines for 15 ambiguous/case-bearing positions; use recorded short context for remainder, with scope limited to hit not entire section. Extract 17 completed narrative spans; use full span matching vs 4638 documentary records including anthology recalls, grouped by pool; thresholds are retrieval only. No changes to prior scope/counts; XJ04 stays pending QA. Incomplete adjacent narratives retained as follow-up.",
+ "counts": {
+  "reviewed_mentions": 33,
+  "individual_narrative_positions": 9,
+  "adjacent_boundary_pending": 2,
+  "nonindividual_at_hit": 22,
+  "extracted_narratives": 17,
+  "comparison_pool": {
+   "core": 1532,
+   "expansion": 2443,
+   "xj04_pending_QA": 182,
+   "anthology": 481
+  },
+  "strong": 4,
+  "possible": 5,
+  "weak_or_none": 8,
+  "confirmed_new_cases": 0,
+  "cumulative_reviewed_mentions": 82
+ },
+ "reviewed": [
+  {
+   "mention_id": "XJ08-ZZZS-WYG017-L0184",
+   "leaf": "KR3e0078_WYG_017-10b",
+   "line": 184,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "於耳也若腎虚而鳴者其鳴不甚其人多欲當見勞怯¶\n等證　丹溪云耳鳴因酒過者用大劑通聖散加枳殻¶\n柴胡大黄甘草南星桔梗青皮荆芥如不愈用四物湯¶\n　薛新甫云若血虚有火用四物加山梔柴胡若中氣¶\n虚弱用補中益氣湯若血氣俱虚用八珍湯加柴胡若¶\n怒便聾而或曰耳屬肝膽經氣實用小柴胡加芎歸山¶\n<pb:KR3e0078_WYG_017-11a>¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG059-L0819",
+   "leaf": "KR3e0078_WYG_059-46a",
+   "line": 819,
+   "disposition": "individual_narratives_extracted",
+   "candidate_count": 1,
+   "note": "刘宗厚引论后出现第一人称个案，分开。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG059-L0819",
+    "path": "KR3e0078_059.txt",
+    "blob": "33e0fe0f60e6d0a59165e2b1cf21a68800493b92",
+    "first_line": 816,
+    "last_line": 830,
+    "source_text": "貼煎乳香湯送下以三生飲佐之立愈又一男子亦曽¶\n<pb:KR3e0078_WYG_059-46a>¶\n病此證亦用此藥收効且養正丹與百一方抱膽丸無¶\n異抱膽丸内無硫黄有乳香也　薛劉宗厚先生云有¶\n在母腹中受驚者或有聞犬驚而得者盖驚則神不守¶\n舍舍空則痰涎歸之或飲食失節胃氣有傷痰停胸膈¶\n而作當尋火尋痰固元氣若頑痰膠固上膈必先用吐¶\n法若在腸胃亦須下之竊謂此證若因元氣虛弱或痰¶\n盛發熱等皆是虛象如慢驚證無風可袪無痰可逐但¶\n補脾胃生氣健旺神志自清痰涎自化若誤用辛散袪¶\n<pb:KR3e0078_WYG_059-46b>¶\n逐腦麝之劑必為敗證　一婦人素清苦因驚而顛或¶\n用風痰等藥愈甚余用參芪歸术濃煎佐以薑汁竹&KR0377;¶\n服三斤餘方愈¶\n防風散　治婦人風邪顛狂或啼泣不止或歌笑無度¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG060-L0815",
+   "leaf": "KR3e0078_WYG_060-45b",
+   "line": 815,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG060-L0815",
+    "path": "KR3e0078_060.txt",
+    "blob": "f2d323802a87eecfd0ebadb3ec7fb524f35bd714",
+    "first_line": 812,
+    "last_line": 826,
+    "source_text": "或兩脚痺弱或舉體轉筋目眩心煩見食嘔吐精神昏¶\n憒肢節煩疼小便赤黄大便秘澀如此證候其婦人脚¶\n氣療之與丈夫不同以其氣血不調胎妊産損傷之是¶\n以療寡婦及尼與妻妾殊别即其義也　薛嚴用和先¶\n生云前證初患不覺因他病乃發先從脚起或緩弱痺¶\n<pb:KR3e0078_WYG_060-46a>¶\n痛不能行履或兩脛腫滿或足膝細小或心中怔忡或¶\n小腹不仁或舉體轉筋或見食作嘔或胸滿氣急遍體¶\n酸痛其脈浮而弦者因于風濡而弱者因于濕洪而數¶\n者因于熱遲而濇者因于寒男子由于腎氣虧損女子¶\n血海虛弱七情所致竊謂前證若足三陰虛弱用還少¶\n丹(雜病/虛勞)若脾氣虛寒用八味丸(雜病/虛勞)若飲食停滯臀腿¶\n痠脹浮腫作痛此脾氣下陷用六君子(雜病/虛勞)少加柴胡¶\n升麻不應須用八味丸若發熱口渇月經不調兩腿無¶\n<pb:KR3e0078_WYG_060-46b>¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG062-L0332",
+   "leaf": "KR3e0078_WYG_062-19a",
+   "line": 332,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "於腹中牢固不動有可徴驗故名曰癥氣道壅塞故名¶\n曰痞得冷則發冷入子臓則不孕入胞絡則月水不通¶\n<pb:KR3e0078_WYG_062-19a>¶\n　薛前證若脾胃虚弱用六君子加芎歸(方見雜/病虚勞)若肝¶\n脾虚弱用補中益氣(雜病傷/勞倦)及歸脾湯(雜病/健忘)若肝火鬱¶\n滯佐以蘆薈丸(方見幼/科疳門)地黄丸(即六味丸/雜病虚勞)外貼阿魏膏¶\n(見/前)患者須慎七情六淫飲食起居治者不時審察病機¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG062-L0548",
+   "leaf": "KR3e0078_WYG_062-31a",
+   "line": 548,
+   "disposition": "individual_narratives_extracted",
+   "candidate_count": 3,
+   "note": "子和云属引论，后三案归属需核；不可因连写薛字当人名。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG062-L0548",
+    "path": "KR3e0078_062.txt",
+    "blob": "8ecc4ed5978489436480984960e3930a213076db",
+    "first_line": 545,
+    "last_line": 559,
+    "source_text": "飲食失節多挾於血氣所成也其脈弦急者生虚弱小¶\n者死尺脈濇而浮牢為血實氣虚其發腹痛逆氣上行¶\n<pb:KR3e0078_WYG_062-31a>¶\n此為胞中有惡血久則結成血瘕也　薛子和云遺溺¶\n閉癃隂痿脬痺精滑白淫皆男子之疝也若血涸月事¶\n不行行後小腹有塊或時動移前隂突出後隂痔核皆¶\n女子之疝也但女子不謂之疝而謂之瘕　一婦人小¶\n腹痞脹小便時下白帶小水淋瀝此肝經濕熱下注用¶\n龍膽瀉肝湯而愈　一婦人小腹脹痛小水不利或胸¶\n乳作痛或脇肋作脹或氣逆心吻余以為肝火而血傷¶\n脾用四物柴胡青皮𤣥胡索木香而愈　一婦人小腹¶\n<pb:KR3e0078_WYG_062-31b>¶\n痞悶小便不利内熱體倦嬾食用八珍湯加柴胡山梔¶\n龍膽草治之而安¶\n乾漆散　治婦人疝瘕久不消令人黄瘦尫羸兩脇妨¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG062-L0784",
+   "leaf": "KR3e0078_WYG_062-44a",
+   "line": 784,
+   "disposition": "individual_narratives_extracted",
+   "candidate_count": 2,
+   "note": "所读范围内抽出个别患者叙事，不等于确认新案。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG062-L0784",
+    "path": "KR3e0078_062.txt",
+    "blob": "8ecc4ed5978489436480984960e3930a213076db",
+    "first_line": 781,
+    "last_line": 795,
+    "source_text": "<pb:KR3e0078_WYG_062-44a>¶\n氣迫於脬屈辟不得充張外水應入不得入内溲應出¶\n不得出内外壅滯脹滿不通故為脬轉其狀少隂急痛¶\n不得小便甚者至死不可治也　薛前證不問男女孕¶\n婦轉筋小便不利命在反掌非八味丸不能救餘㕘前¶\n後論主治　一婦人小便淋瀝小腹脹悶胸滿喘急諸¶\n藥不應余視為轉筋之證用八味丸料煎服小便即利¶\n而痊　一婦人因鬱怒小便滴瀝漸至小腹腫脹痰咳¶\n喘促余用八味丸料煎服小便即利而痊¶\n<pb:KR3e0078_WYG_062-44b>¶\n大滑石散(千/金)治婦人丈夫脬轉小便數日不通¶\n　　滑石(一/兩)凝水石(二/兩)葵子(一/合)¶\n　右為末以水一斗煮取五升時時服一升即利¶\n又方¶\n　　亂髮(燒灰/存性)葵子　車前子(各等/分)¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG063-L0839",
+   "leaf": "KR3e0078_WYG_063-47a",
+   "line": 839,
+   "disposition": "individual_narratives_extracted",
+   "candidate_count": 2,
+   "note": "两完整案，另第848行起第三案超出当前窗口，待续读。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG063-L0839",
+    "path": "KR3e0078_063.txt",
+    "blob": "36b7b2859d4a84de2c75b9264d734314fa839da3",
+    "first_line": 836,
+    "last_line": 850,
+    "source_text": "　　黄連(六/分)牛膝　甘草(四/分)¶\n　右三味細切以水四升煮取二升洗日三四度瘥¶\n補遺以熟艾緊裹一團然後以絹裹内隂中¶\n交接他物所傷薛治一婦人交接出血作痛發熱口渴¶\n欲嘔或用寒涼藥前證益甚不時作嘔飲食少思形體¶\n日瘦余曰證屬肝火而藥復傷脾所致也先用六君加¶\n山梔柴胡脾胃健而諸證愈又用加味逍遥散而形氣¶\n復　一婦人隂腫下墜悶痛出水胸腹不利小便頻數¶\n<pb:KR3e0078_WYG_063-47b>¶\n内熱晡熱口苦耳鳴此肝脾火證用小柴胡加車前膽¶\n草苓术升麻二劑稍愈又用加味逍遥加升麻數劑漸¶\n愈乃以加味歸脾加升麻柴胡并補中益氣加山梔數¶\n劑頓愈仍用加味逍遥加味歸脾二藥調理全愈　一¶\n婦人患前證熱痛或用寒涼敗毒藥飲食不入時欲作¶\n嘔小腹重墜余謂此脾胃復損元氣下陷先用補中益¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG065-L0591",
+   "leaf": "KR3e0078_WYG_065-33a",
+   "line": 591,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG065-L0591",
+    "path": "KR3e0078_065.txt",
+    "blob": "b9871fd5748ef0357c7c53402b65329262a2abe2",
+    "first_line": 588,
+    "last_line": 602,
+    "source_text": "藥所害者有因母病而胎動者但治母病其胎自安有¶\n胎不堅固動及母疾但當安胎其母自愈當以母形色察¶\n之若面赤舌青兒死母活面青舌赤口中沫出母死子活¶\n若唇口青兩邊沫出者子母俱死　薛前證胎氣鬱滯者用¶\n<pb:KR3e0078_WYG_065-33b>¶\n紫蘇飲脾氣虛弱者六君子湯加蘇枳鬱結傷脾者歸脾¶\n湯加柴梔鬱怒傷肝脾者四七湯加芎歸怒動肝火者¶\n加味小柴胡湯若胎已死急用平胃散加朴硝腐化之¶\n永固孕湯　地黄　川芎　黄芩(各五/分)歸身尾　人參¶\n　　白&KR0410;藥　陳皮(各一/錢)白术(一錢/半)甘草(三/錢)黄蘖(少/許)桑¶\n　　上羊食藤(圓者/七葉)糯米(十四/粒)¶\n　右㕮咀水煎服¶\n金匱婦人妊娠宜常服當歸散主之¶\n<pb:KR3e0078_WYG_065-34a>¶\n當歸散方　當歸　黄芩　芍藥　芎藭(各四/兩)白术(半/斤)¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG066-L0176",
+   "leaf": "KR3e0078_WYG_066-10a",
+   "line": 176,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG066-L0176",
+    "path": "KR3e0078_066.txt",
+    "blob": "c530fe6db6919a84031b6444a36fc6256d07bf56",
+    "first_line": 173,
+    "last_line": 187,
+    "source_text": "故知墮胎也¶\n　　　跌撲傷胎毒藥傷胎¶\n大妊娠驚胎者乃懷妊將滿胎神已具墜仆傷胎甚至¶\n下血不醒若欲驗其子母安否當㕘第四論治之　薛¶\n愚按前證若因怒跌撲或手足抽搐用鈎藤湯(見/前)若因¶\n<pb:KR3e0078_WYG_066-10b>¶\n氣滯用紫蘇飲(見胎上/逼心)若因脾胃氣虛用六君子加蘇¶\n梗若鬱結傷脾用歸脾湯若鬱怒傷肝脾用四七湯(雜/病)¶\n(氣/)加芎歸若去血過多用佛手散如不應膠艾湯氣¶\n血虛八珍湯加膠艾¶\n催生神妙佛手散　治婦人妊娠五七月因事築磕着¶\n　胎或子死腹中惡露下疼痛不已口噤欲絶用此藥¶\n　探之若不損則痛止子母俱安若胎損立便逐下本¶\n　出徐文仲神驗胎動方云治血上衝心腹滿悶者如¶\n<pb:KR3e0078_WYG_066-11a>¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG067-L0355",
+   "leaf": "KR3e0078_WYG_067-20a",
+   "line": 355,
+   "disposition": "individual_narratives_extracted",
+   "candidate_count": 2,
+   "note": "前陈良甫记管先生案与薛按后两案分开。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG067-L0355",
+    "path": "KR3e0078_067.txt",
+    "blob": "3c381de09e3b17a3ffab61d136d1c0c9fe88babd",
+    "first_line": 352,
+    "last_line": 366,
+    "source_text": "　　　臟躁悲傷¶\n陳良甫記管先生治一妊娠四五箇月臟躁悲傷遇晝¶\n則慘慼淚下數欠象若神靈如有所憑醫與巫皆無益¶\n與仲景大棗湯一投而愈　薛前證或因寒水攻心或¶\n肺有風邪者治當審察　一妊婦無故自悲用大棗湯¶\n二劑而愈後復患又用前湯佐以四君子加山梔而安¶\n<pb:KR3e0078_WYG_067-20b>¶\n　一妊婦悲哀煩躁其夫詢之云我無故但自欲悲耳¶\n用淡竹茹湯為主佐以八珍湯而安¶\n仲景婦人臟躁悲傷欲哭象如神靈所作數欠伸用甘麥¶\n大棗湯主之¶\n甘麥大棗湯方　甘草(三/兩)小麥(一/升)大棗(十/枚)¶\n　右以水六升煮取三升温分三服亦補脾氣¶\n許學士云鄉里有一婦人數次無故悲泣不止或謂之¶\n有祟祈禳請禱備至終不應予忽憶金匱有一證云婦人¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG069-L0215",
+   "leaf": "KR3e0078_WYG_069-12b",
+   "line": 215,
+   "disposition": "individual_narratives_extracted",
+   "candidate_count": 1,
+   "note": "所读范围内抽出个别患者叙事，不等于确认新案。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG069-L0215",
+    "path": "KR3e0078_069.txt",
+    "blob": "785b37b95b8cb4fb8d1fd3e6e48bcd4180f08d89",
+    "first_line": 212,
+    "last_line": 226,
+    "source_text": "以榮血為主因産血下太多氣無所主唇青肉冷汗出¶\n目眩神昏命在須臾者此但虚極生風也如此則急服¶\n<pb:KR3e0078_WYG_069-12b>¶\n濟危上丹若以風藥治之則誤矣　薛前證若心脾血¶\n氣俱虚用千金大補湯如不應加附子釣藤鈎若肝經¶\n血虚用逍遥散加釣藤鈎經云脾之榮在唇心之液為¶\n汗若心脾二藏虚極急用參附湯救之　一婦人患前¶\n證或用諸補劑四肢逆冷自汗泄瀉腸鳴腹痛余以陽¶\n氣虚寒用六君子薑附各加至五錢不應以參附各一¶\n兩始應良久不服仍腸鳴腹痛復灸闗元穴百餘壯及¶\n服十全大補湯方效¶\n<pb:KR3e0078_WYG_069-13a>¶\n濟危上丹¶\n　　乳香　五靈脂　硫黄　元精石(同研/極細)阿膠(炒/脹)卷¶\n　　柏(生/用)桑寄生　陳皮(去白各/等分)¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG069-L0951",
+   "leaf": "KR3e0078_WYG_069-53a",
+   "line": 951,
+   "disposition": "adjacent_narrative_boundary_pending",
+   "candidate_count": 0,
+   "note": "薛按语前有另一患者案末，需回到前条开端复核；本处不能归并为该案。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG069-L0951",
+    "path": "KR3e0078_069.txt",
+    "blob": "785b37b95b8cb4fb8d1fd3e6e48bcd4180f08d89",
+    "first_line": 948,
+    "last_line": 962,
+    "source_text": "疲甚口乾引飲余謂血虛有熱用當歸補血湯以代茶¶\n又以當歸六黄湯内黄芩連蘖炒黑倍加人參五味子¶\n二劑而愈　大凡産後忽冒悶汗出不識人(治用雞子/及竹𤁋二)¶\n(法見前/血暈)薛前證屬太虛宜固元氣為主其汗不止必變¶\n<pb:KR3e0078_WYG_069-53b>¶\n柔痙東垣先生云婦人分娩及半産漏下昏冒目暝葢¶\n因血暴亡而火上熾但補其血則神自昌若常時血下¶\n當補而升舉其氣陽得血而神安則目明矣今立一方¶\n以補手足厥隂之血兼益陽氣名曰全生活血湯¶\n全生活血湯　治發熱自汗盗汗目&KR0835;&KR0835;四肢無力口¶\n　乾頭暈行步欹側¶\n　　升麻　芍藥(炒各/三錢)柴胡　當歸　防風　羌活¶\n　　獨活　葛根　甘草(炒各/二錢)川芎　藁本(各一錢/五分)生¶\n<pb:KR3e0078_WYG_069-54a>¶\n　　地黄　熟地黄(各一/錢)細辛　蔓荆子(各五/分)紅花(三/分)¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG070-L0442",
+   "leaf": "KR3e0078_WYG_070-25a",
+   "line": 442,
+   "disposition": "individual_narratives_extracted",
+   "candidate_count": 2,
+   "note": "所读范围内抽出个别患者叙事，不等于确认新案。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG070-L0442",
+    "path": "KR3e0078_070.txt",
+    "blob": "be7d7fdbcc01ee5670ec560ffac1026090eb2a44",
+    "first_line": 439,
+    "last_line": 453,
+    "source_text": "<pb:KR3e0078_WYG_070-25a>¶\n摶冷熱不調上吐下痢故曰霍亂也經曰渴而飲水者¶\n五苓散寒多不飲水者理中丸大段虚冷者加附子來¶\n復丹亦妙　薛一産婦停食霍亂用藿香正氣散之類¶\n已愈後胸腹膨脹飲食稍過即嘔吐或作㵼余謂此脾¶\n胃俱虚用六君子湯加木香治之漸愈後因飲食失調¶\n兼恚怒患霍亂胸腹大痛手足逆冷用附子散又用八¶\n味丸以補土母而康設泥痛無補法而用辛散或用平¶\n補之劑必致不起　一産婦吐瀉嚥酸靣目浮腫此脾¶\n<pb:KR3e0078_WYG_070-25b>¶\n氣虚寒先用六君加炮薑為主佐以越鞠丸而嚥酸愈¶\n又用補中益氣加茯苓半夏而脾胃康¶\n白术散　治産後霍亂吐痢腹痛煩渴手足逆冷¶\n　　白术　橘紅　麥門冬(去/心)乾薑　人參(各一/兩)甘草¶\n　　(半/兩)¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG070-L0656",
+   "leaf": "KR3e0078_WYG_070-37a",
+   "line": 656,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG070-L0656",
+    "path": "KR3e0078_070.txt",
+    "blob": "be7d7fdbcc01ee5670ec560ffac1026090eb2a44",
+    "first_line": 653,
+    "last_line": 667,
+    "source_text": "肺敗不可治　經驗方云急取緋線一條并産婦頂心¶\n髪兩條緊紥中指節上即止無藥可治亦禳厭之一端¶\n<pb:KR3e0078_WYG_070-37a>¶\n也　薛按胃脈俠口繞承漿葢鼻凖屬脾土鼻孔屬肺¶\n金誠胃虚肺損氣脱血死之證急用二味參蘇飲加附¶\n子五錢亦有得生者　汪一婦産後血逆上行鼻衂口¶\n乾心躁舌黑葢因瘀血上升遂用益母丸二丸童便化¶\n下鼻衂漸止下血漸通¶\n　　　血崩¶\n陳産後血崩者何答曰産卧傷耗經脈未得平復勞役¶\n損動致血暴崩淋瀝不止或因酸鹹不節傷蠧榮衞衰¶\n<pb:KR3e0078_WYG_070-37b>¶\n弱亦變崩中若小腹滿痛肝經已壊為難治急服固經¶\n丸以止之　陳無擇評曰血崩不是輕病况産後有此¶\n是謂重傷恐不止鹹酸不節而能致之多因驚憂恚怒¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG072-L0245",
+   "leaf": "KR3e0078_WYG_072-14a",
+   "line": 245,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "錢木瓜丸¶\n　　木瓜　麝香　膩粉　木香　檳榔(各等/分)¶\n　右同研細末麵糊丸如小黄米大毎服一二丸甘草¶\n　水下無時　薛芽兒初生之患多因乳母不慎七情¶\n　不節厚味傳兒為病當審其因以調治其母前所用¶\n　之藥恐臓腑脆嫩不能勝受用者審之¶\n聖惠藿香散　治兒生至半月嘔逆不止¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG078-L0408",
+   "leaf": "KR3e0078_WYG_078-23a",
+   "line": 408,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "若上焦心肺積熱施注大腸亦令大便下血也亡血脾¶\n弱必渴乆則血虛其人必肌體萎黄頭髪不黒矣　溺¶\n血者盖心主血與小腸相合血之流行週遍經絡循環¶\n臟腑若熱聚膀胱血渗入脬故小便血出也　薛經云¶\n肺朝百脉之氣肝綂諸經之血又云氣主呴之血主濡¶\n之盖榮血為水榖之精氣灌溉五臟六腑四肢百骸若¶\n脾胃有傷榮衞虛弱行失常道故上為衂血吐血下為¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG079-L0938",
+   "leaf": "KR3e0078_WYG_079-52b",
+   "line": 938,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "　　滑石　甘草¶\n　右二味各另為末和勻傅患處如泡挑去水𫝊之加黄¶\n　檗尤好¶\n楊梅瘡薛楊梅瘡乃天行時毒亦有𫝊染而患者或禀¶\n賦所得者受證在肝故多起於下部治失其宜多致蝕¶\n傷眼目腐敗腎莖拳攣肢節初起之時上體多者先用¶\n荆防敗毒散下體多者先用龍膽瀉肝湯大便秘者用¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG079-L1029",
+   "leaf": "KR3e0078_WYG_079-57b",
+   "line": 1029,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "心煎服次用𤣥參飲及牛蒡湯木通散内消丸與之宣¶\n熱化毒洗以槲皮散塗用白芨散二香散使氣血行膿¶\n乾汁盡則自愈矣仍忌臊毒野味其證不致再作¶\n薛胎毒瘰癧者乃稟肝膽二經鬱火氣滯所致盖肝膽¶\n經行人身之側若因肝火動而受患故發於肝膽二經¶\n部分當審其因而藥之或因乳母恚怒或血虚内熱者¶\n當審其所因而調其母不可用峻厲之藥恐傷元氣也¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG080-L0570",
+   "leaf": "KR3e0078_WYG_080-32a",
+   "line": 570,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "　右二味為末頻糝口内愈¶\n斗口瘡服涼藥不愈者此中焦氣不足虚火泛上宜附¶\n子理中湯¶\n腮癰薛腮属足陽明胃經其生瘡者多因兒食甘甜厚¶\n味脾胃積熱所致亦有乳母鬱怒兒受其患者若因熱¶\n積於内二便不通者用涼膈散風邪相搏二便如常者¶\n用漏蘆湯胃經風熱或兼咽㗋腫痛用升麻防風湯若¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG087-L0192",
+   "leaf": "KR3e0078_WYG_087-11a",
+   "line": 192,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "以大㦸為猛而易以其他淡滲之藥反瀉膀胱與腎者¶\n是不刃而殺之矣萬氏以百祥丸下腎中毒氣是猶以¶\n為腎實而瀉其子也毫釐之差千里之謬不可以不辨¶\n瘡痘黑陷分四證詳見起發證治陷伏條　薛云喜熱¶\n飲食手足並冷者乃脾胃虧損陽氣虛寒之證宜用辛¶\n熱之劑補之喜冷飲食手足並熱乃陽氣實熱之證宜¶\n用苦寒之劑瀉之外感風寒者温散之毒入腹者分利¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG089-L0090",
+   "leaf": "KR3e0078_WYG_089-5b",
+   "line": 90,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "　其因而治其母¶\n<pb:KR3e0078_WYG_089-5b>¶\n　　　不乳食¶\n薛經曰胃為水穀之海六腑之大源也人身氣血腑臟¶\n俱由胃氣而生故東垣之法一以脾胃為主所胃補腎¶\n不若補脾正此意也在小兒雖得乳食水穀之氣未全¶\n尤仗胃氣胃氣一虛則四臟俱失所養矣故丹溪謂小¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG095-L1145",
+   "leaf": "KR3e0078_WYG_095-64a",
+   "line": 1145,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "者加山梔黄芩流利之其表裏俱熱者面黄頰赤唇燥¶\n口乾小便赤澀大便焦黄無汗者先解表以柴胡散(傷/寒)¶\n汗之解後大便秘或肚疼者以清涼飲大柴胡湯承氣¶\n湯(並熱/)皆可下之積食者神芎丸尤妙　薛因乳母或¶\n兒膏梁積熱及六淫七情鬱火傳兒為患者用清邪解¶\n鬱之劑禀賦怯弱早近色慾大便難而小便牽痛者用¶\n滋補肺腎之劑褚氏遺書云男子精未滿而御女以通¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG096-L0053",
+   "leaf": "KR3e0078_WYG_096-3b",
+   "line": 53,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "肺虚而有熱者執肺熱還傷肺之說而不用人參則誤¶\n矣仍㕘其證治之¶\n<pb:KR3e0078_WYG_096-3b>¶\n薛肺苦氣上逆急食苦以㵼之訶子皮一作黄芩　肺¶\n欲収急食酸以収之白芍藥　以酸補之五味子　以¶\n辛㵼之桑白皮　肺虚以五味子補之如無他證錢氏¶\n補肺阿膠散主之虚則補其母脾乃肺之母以甘草補¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG096-L0064",
+   "leaf": "KR3e0078_WYG_096-4a",
+   "line": 64,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "<pb:KR3e0078_WYG_096-4a>¶\n　右為末每服一二錢水一盞煎至六分食後温服¶\n　海杏仁本㵼肺非若人參天門冬麥門冬之補也當¶\n　以意消息之　薛前方乃通治肺金之劑經云虚則¶\n　補其母若前藥未應當用五味異功散以補脾¶\n海肺實以桑白皮㵼之如無他證以瀉白散主之實則¶\n瀉其子腎乃肺之子以澤瀉瀉腎¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG097-L1142",
+   "leaf": "KR3e0078_WYG_097-64a",
+   "line": 1142,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "不足故骨縫開解也其䪿不合與䪿陷雖因臟腑有熱¶\n熱氣上衝致䪿或不合或陷然亦本於腎氣不足也¶\n<pb:KR3e0078_WYG_097-64a>¶\n薛腎主骨骨氣實則腦髓充而䪿早合骨脈盛而齒早¶\n合腎氣怯則腦髓虚而䪿不合此由父母精血不足宜¶\n用地黄丸補之若在乳下當兼補其母更以軟帛緊束¶\n其首使其易合皆虚火上衝當調補脾腎為善䪿填䪿¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG101-L0688",
+   "leaf": "KR3e0078_WYG_101-38b",
+   "line": 688,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "宣毒散　治一切毒瘡其功不可盡述¶\n　　大黄(煨/)白芷(各五/錢)¶\n　作一劑水二鍾煎一鍾食前服¶\n　薛按此方乃宣通攻毒之劑若脈沈實便秘者乃毒¶\n　在臟也宜服之以絶病源其功甚大或臟腑調和而¶\n　脈不實恐不可用醫林集要方大黄一斤白芷六兩¶\n<pb:KR3e0078_WYG_101-39a>¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG103-L0906",
+   "leaf": "KR3e0078_WYG_103-50b",
+   "line": 906,
+   "disposition": "individual_narratives_extracted",
+   "candidate_count": 1,
+   "note": "所读范围内抽出个别患者叙事，不等于确认新案。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG103-L0906",
+    "path": "KR3e0078_103.txt",
+    "blob": "c366fc62fa188b8dacdb08e867a41ac896c24222",
+    "first_line": 903,
+    "last_line": 917,
+    "source_text": "　右研為細末糯米糊丸如麥子大若瘡口閉合生膿¶\n　将藥入内仍以膏藥貼之¶\n肉服内追毒丹(方見/前)¶\n　薛按此以毒攻毒之意也嘗治一縣尹背癰竟背腐¶\n<pb:KR3e0078_WYG_103-51a>¶\n　潰色黯重若負石甚危喜飲食頗進用桃紅散色漸¶\n　赤負漸輕再用而肌生更服托裏藥而愈葢此亦大¶\n　毒證非此峻藥莫能治此亦用砒故攻毒有効然有¶\n　氣血虚不能腐潰宜補養氣血常治發背初起未成¶\n　膿先用烏金膏或援生膏㸃患處數㸃以殺其大勢¶\n　更服仙方活命飲如飲食少思或不甘美用六君子¶\n　湯加藿香連進三五劑如外皮腐動用雄黄解毒散¶\n　洗之毎日用烏金膏塗腐處候有瘡口即用紙作撚¶\n<pb:KR3e0078_WYG_103-51b>¶\n　蘸烏金膏絍入瘡内若有膿為筋膜間隔不出致作¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG103-L1144",
+   "leaf": "KR3e0078_WYG_103-64a",
+   "line": 1144,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "<pb:KR3e0078_WYG_103-64a>¶\n　右件各另為細末用猪膽汁拌勻晒乾再研細摻患¶\n　處¶\n　薛按此方乃解毒去腐搜膿之劑非竟自生肌藥也¶\n　葢毒盡則肉自生常見患者徃徃用龍骨血竭之類¶\n　以求生肌殊不知餘毒未盡肌肉何以得生反增潰¶\n　爛耳若此方誠有見也亦有血氣俱虚不能生者當¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG107-L0371",
+   "leaf": "KR3e0078_WYG_107-21a",
+   "line": 371,
+   "disposition": "individual_narratives_extracted",
+   "candidate_count": 3,
+   "note": "三完整案，381行后另一案未完整，待续读。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG107-L0371",
+    "path": "KR3e0078_107.txt",
+    "blob": "d4917ab21bbf53d4167154c6ffc6b521d42074fb",
+    "first_line": 368,
+    "last_line": 382,
+    "source_text": "而歿精要曰患疽雖云有熱皆因虚而得之愈後作渇¶\n或先渇後疽非加减八味丸不能治　一人患腦疽發¶\n熱口渇醫用苦寒藥膿水益多發熱益甚面目赤色唇¶\n舌燥烈小便淋痛晝夜不寐死在反掌請薛治之乃以¶\n加减八味丸料加参茋歸术麥冬甘草煎服之熟睡半¶\n日覺來諸證悉退不數劑而瘡愈薛曰病雖愈當固其¶\n本元彼不經意且不守禁次年患中風後患背疽而歿¶\n一老人膿清兼作渇脉軟而濇予以為氣血俱虛用八¶\n<pb:KR3e0078_WYG_107-21b>¶\n珍湯加黄耆五味彼不信乃服降火之劑果反作嘔少¶\n食始信服香砂六君子湯四劑嘔止食進仍投前湯月¶\n餘而愈　一人未潰兼作渇尺脉大而無力以四物湯¶\n加黄檗知母黄耆麥門四劑而渇減又與加减八味丸¶\n渇止瘡潰更用托裏藥兼前丸而愈　一人頭頂俱痛¶\n雖大潰腫痛益甚兼作瀉煩躁不睡飲食少思其勢可¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG107-L0470",
+   "leaf": "KR3e0078_WYG_107-26b",
+   "line": 470,
+   "disposition": "adjacent_narrative_boundary_pending",
+   "candidate_count": 0,
+   "note": "薛论前两条死亡叙事，明确另一医者施治；记录者及案首待定，不把其归薛亲诊。",
+   "source_context": {
+    "id": "XJ08-ZZZS-WYG107-L0470",
+    "path": "KR3e0078_107.txt",
+    "blob": "d4917ab21bbf53d4167154c6ffc6b521d42074fb",
+    "first_line": 467,
+    "last_line": 481,
+    "source_text": "者十全大補湯黄茋内托散人参養榮湯若治不得法¶\n延及咽嗌潰爛穿口不食者死嘗見一婦人患此證經¶\n水&KR0244;至一醫開之嘔逆不食而死又一人患此醫用㸃¶\n藥潰爛臭穢以致虛火上升吐血痰譫語而死　薛痄¶\n腮屬足陽明胃經或外因風熱所乘或内因積熱所致¶\n若腫痛寒熱者白芷胃風湯内熱腫痛者升麻黄連湯¶\n外腫作痛内熱口乾者犀角升麻湯内傷寒凉不能消¶\n潰者補中益氣湯發熱作渇大便秘結者加味清凉飲¶\n<pb:KR3e0078_WYG_107-27a>¶\n表裏俱解而仍腫痛者欲作膿也托裏散若飲食少思¶\n胃氣虛弱也六君子湯肢體倦怠陽氣虛弱也補中益¶\n氣湯膿毒既潰腫痛不减熱毒未解也托裏消毒散膿¶\n出而反痛氣血虛也人参内托散發熱補熱隂血虛也¶\n八珍湯惡寒發熱氣血俱虚也十全大補湯若腫焮痛¶\n連耳下者屬手足少陽經當清肝火若連頥及耳後者¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG108-L0292",
+   "leaf": "KR3e0078_WYG_108-16b",
+   "line": 292,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "則誤矣葢伐肝則脾土先傷脾傷則損五臟之源矣可¶\n不慎哉　按脉經云人年五六十其脉浮大者痺俠背¶\n行苦腸鳴馬刀俠癭者皆為勞得之可見瘰癧之證多¶\n起於虛也薛氏之論可為典要故詳著之¶\n治療次第初覺増寒壯熱咽項强痛腫結不消者以羌¶\n活連翹湯又宜長服消癧丸却以稜針刺破出血以㧞¶\n<pb:KR3e0078_WYG_108-17a>¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG113-L0077",
+   "leaf": "KR3e0078_WYG_113-4b",
+   "line": 77,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "花赤牛膝　未成欲成若色紫不痛隔蒜灸五十壯尚¶\n不知痛又明灸之　活命飲次以托裏㪚潰脱而愈¶\n未成欲成大痛色赤而腫隔蒜灸至痛止以加味荆芥¶\n敗毒㪚加赤牛膝銀花白芷大黄次以活命飲　薛脱¶\n疽因醇酒炙煿膏粱傷脾或房勞損腎故有先渇而後¶\n<pb:KR3e0078_WYG_113-5a>¶\n患者有先患而後渇者若色赤作痛自潰者可治色黒¶"
+   }
+  },
+  {
+   "mention_id": "XJ08-ZZZS-WYG114-L0854",
+   "leaf": "KR3e0078_WYG_114-48a",
+   "line": 854,
+   "disposition": "nonindividual_at_hit_in_examined_context",
+   "candidate_count": 0,
+   "note": "所读命中上下文为通论、引论、方论或泛指适应证，不作为个案；不等于整段后文或全卷无案。",
+   "source_context": {
+    "context": "宜隨其淺深治之先服消風散毒後服補劑瘡勢盛及¶\n結毒深者必用熏藥後服通聖散以泄火毒後服八珍¶\n<pb:KR3e0078_WYG_114-48a>¶\n湯大補湯之類弱者不宜熏恐不能勝火氣也　薛屬¶\n元氣不足邪氣所乘亦有傳染而患受症在肝腎二經¶\n故多在下體發起有先筋骨痛而後患者有先患而後¶\n痛者初起脉浮數邪在脾肺經也先用荆防敗毒散解¶"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "candidate_id": "XJ08-ZZZS-WYG059-L0819-E1",
+   "mention_id": "XJ08-ZZZS-WYG059-L0819",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_059.txt",
+    "blob": "33e0fe0f60e6d0a59165e2b1cf21a68800493b92",
+    "first_line": 827,
+    "last_line": 829,
+    "start_anchor": "一婦人素清苦",
+    "end_anchor": "服三斤餘方愈"
+   },
+   "role": "context_first_person",
+   "source_text": "一婦人素清苦因驚而顛或¶\n用風痰等藥愈甚余用參芪歸术濃煎佐以薑汁竹&KR0377;¶\n服三斤餘方愈",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-WKSY-C-V3-P039-1",
+      "shared_4grams": 4,
+      "containment": 0.118,
+      "dice": 0.079,
+      "longest_exact": {
+       "length": 7,
+       "text": "一婦人素清苦因"
+      }
+     },
+     {
+      "id": "XJ-LYJY-C-V2-P041",
+      "shared_4grams": 4,
+      "containment": 0.118,
+      "dice": 0.091,
+      "longest_exact": {
+       "length": 7,
+       "text": "一婦人素清苦因"
+      }
+     },
+     {
+      "id": "XJ-NKCZ-C-V1-P129-1",
+      "shared_4grams": 3,
+      "containment": 0.088,
+      "dice": 0.066,
+      "longest_exact": {
+       "length": 6,
+       "text": "一婦人素清苦"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ05-MYZ-V02-C029",
+      "shared_4grams": 3,
+      "containment": 0.088,
+      "dice": 0.048,
+      "longest_exact": {
+       "length": 6,
+       "text": "痰等藥愈甚余"
+      }
+     },
+     {
+      "id": "XJ05-MYZ-V02-C037",
+      "shared_4grams": 2,
+      "containment": 0.059,
+      "dice": 0.047,
+      "longest_exact": {
+       "length": 5,
+       "text": "等藥愈甚余"
+      }
+     },
+     {
+      "id": "XJ08-MYZ-V04-L0287-C16",
+      "shared_4grams": 1,
+      "containment": 0.029,
+      "dice": 0.018,
+      "longest_exact": {
+       "length": 4,
+       "text": "一婦人素"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG27-L1156",
+      "shared_4grams": 24,
+      "containment": 0.706,
+      "dice": 0.716,
+      "longest_exact": {
+       "length": 21,
+       "text": "或用風痰等藥愈甚余用參芪歸术濃煎佐以薑汁竹"
+      }
+     },
+     {
+      "id": "XJ04-WYG29-L0419",
+      "shared_4grams": 3,
+      "containment": 0.088,
+      "dice": 0.053,
+      "longest_exact": {
+       "length": 6,
+       "text": "一婦人素清苦"
+      }
+     },
+     {
+      "id": "XJ04-WYG29-L0263",
+      "shared_4grams": 2,
+      "containment": 0.059,
+      "dice": 0.029,
+      "longest_exact": {
+       "length": 5,
+       "text": "用參芪歸术"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-XMYLA-WYG027-L0332",
+      "shared_4grams": 23,
+      "containment": 0.676,
+      "dice": 0.657,
+      "longest_exact": {
+       "length": 18,
+       "text": "一婦人素清苦因驚而顛或用風痰等藥愈甚"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG012-L0963",
+      "shared_4grams": 4,
+      "containment": 0.118,
+      "dice": 0.091,
+      "longest_exact": {
+       "length": 7,
+       "text": "一婦人素清苦因"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG054-L0303",
+      "shared_4grams": 4,
+      "containment": 0.118,
+      "dice": 0.082,
+      "longest_exact": {
+       "length": 7,
+       "text": "一婦人素清苦因"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ04-WYG27-L1156",
+    "shared_4grams": 24,
+    "containment": 0.706,
+    "dice": 0.716,
+    "longest_exact": {
+     "length": 21,
+     "text": "或用風痰等藥愈甚余用參芪歸术濃煎佐以薑汁竹"
+    },
+    "group": "xj04_pending_QA"
+   },
+   "priority": "possible_text_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG062-L0548-E1",
+   "mention_id": "XJ08-ZZZS-WYG062-L0548",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_062.txt",
+    "blob": "8ecc4ed5978489436480984960e3930a213076db",
+    "first_line": 551,
+    "last_line": 553,
+    "start_anchor": "一婦人小",
+    "end_anchor": "龍膽瀉肝湯而愈"
+   },
+   "role": "context_attribution_pending",
+   "source_text": "一婦人小¶\n腹痞脹小便時下白帶小水淋瀝此肝經濕熱下注用¶\n龍膽瀉肝湯而愈",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-WKSY-C-V3-P043-1",
+      "shared_4grams": 8,
+      "containment": 0.276,
+      "dice": 0.195,
+      "longest_exact": {
+       "length": 7,
+       "text": "小腹痞脹小便時"
+      }
+     },
+     {
+      "id": "XJ-WKSY-C-V3-P019-1",
+      "shared_4grams": 3,
+      "containment": 0.103,
+      "dice": 0.036,
+      "longest_exact": {
+       "length": 6,
+       "text": "用龍膽瀉肝湯"
+      }
+     },
+     {
+      "id": "XJ-WKSY-C-V3-P044-1",
+      "shared_4grams": 3,
+      "containment": 0.103,
+      "dice": 0.063,
+      "longest_exact": {
+       "length": 6,
+       "text": "用龍膽瀉肝湯"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ08-WKXF-JC-L0568-1",
+      "shared_4grams": 5,
+      "containment": 0.172,
+      "dice": 0.164,
+      "longest_exact": {
+       "length": 8,
+       "text": "用龍膽瀉肝湯而愈"
+      }
+     },
+     {
+      "id": "XJ08-BYCY20-WYG061-L0119",
+      "shared_4grams": 4,
+      "containment": 0.138,
+      "dice": 0.133,
+      "longest_exact": {
+       "length": 6,
+       "text": "用龍膽瀉肝湯"
+      }
+     },
+     {
+      "id": "XJ08-BYCY20-WYG061-L0477",
+      "shared_4grams": 4,
+      "containment": 0.138,
+      "dice": 0.116,
+      "longest_exact": {
+       "length": 6,
+       "text": "用龍膽瀉肝湯"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG26-L0769",
+      "shared_4grams": 5,
+      "containment": 0.172,
+      "dice": 0.112,
+      "longest_exact": {
+       "length": 8,
+       "text": "用龍膽瀉肝湯而愈"
+      }
+     },
+     {
+      "id": "XJ04-WYG26-L0242",
+      "shared_4grams": 1,
+      "containment": 0.034,
+      "dice": 0.014,
+      "longest_exact": {
+       "length": 4,
+       "text": "濕熱下注"
+      }
+     },
+     {
+      "id": "XJ04-WYG30-L0274",
+      "shared_4grams": 1,
+      "containment": 0.034,
+      "dice": 0.016,
+      "longest_exact": {
+       "length": 4,
+       "text": "濕熱下注"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-XMYLA-WYG026-L0685",
+      "shared_4grams": 3,
+      "containment": 0.103,
+      "dice": 0.09,
+      "longest_exact": {
+       "length": 6,
+       "text": "一婦人小腹痞"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG054-L0094",
+      "shared_4grams": 3,
+      "containment": 0.103,
+      "dice": 0.054,
+      "longest_exact": {
+       "length": 5,
+       "text": "龍膽瀉肝湯"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG025-L0015",
+      "shared_4grams": 2,
+      "containment": 0.069,
+      "dice": 0.052,
+      "longest_exact": {
+       "length": 5,
+       "text": "一婦人小腹"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ08-WKXF-JC-L0568-1",
+    "shared_4grams": 5,
+    "containment": 0.172,
+    "dice": 0.164,
+    "longest_exact": {
+     "length": 8,
+     "text": "用龍膽瀉肝湯而愈"
+    },
+    "group": "expansion"
+   },
+   "priority": "weak_or_no_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG062-L0548-E2",
+   "mention_id": "XJ08-ZZZS-WYG062-L0548",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_062.txt",
+    "blob": "8ecc4ed5978489436480984960e3930a213076db",
+    "first_line": 553,
+    "last_line": 555,
+    "start_anchor": "一婦人小腹脹痛",
+    "end_anchor": "木香而愈"
+   },
+   "role": "context_first_person",
+   "source_text": "一婦人小腹脹痛小水不利或胸¶\n乳作痛或脇肋作脹或氣逆心吻余以為肝火而血傷¶\n脾用四物柴胡青皮𤣥胡索木香而愈",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-WKSY-C-V2-P089-1",
+      "shared_4grams": 5,
+      "containment": 0.106,
+      "dice": 0.118,
+      "longest_exact": {
+       "length": 8,
+       "text": "一婦人小腹脹痛小"
+      }
+     },
+     {
+      "id": "XJ-WKSY-C-V2-P090-1",
+      "shared_4grams": 4,
+      "containment": 0.085,
+      "dice": 0.094,
+      "longest_exact": {
+       "length": 7,
+       "text": "一婦人小腹脹痛"
+      }
+     },
+     {
+      "id": "XJ-WKSY-C-V2-P091-1",
+      "shared_4grams": 4,
+      "containment": 0.085,
+      "dice": 0.087,
+      "longest_exact": {
+       "length": 7,
+       "text": "一婦人小腹脹痛"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ05-MYZ-V01-C039",
+      "shared_4grams": 3,
+      "containment": 0.064,
+      "dice": 0.042,
+      "longest_exact": {
+       "length": 6,
+       "text": "或胸乳作痛或"
+      }
+     },
+     {
+      "id": "XJ08-MYZ-V04-L0476-C11",
+      "shared_4grams": 2,
+      "containment": 0.043,
+      "dice": 0.018,
+      "longest_exact": {
+       "length": 5,
+       "text": "余以為肝火"
+      }
+     },
+     {
+      "id": "XJ08-MYZ-V05-L0598-C01",
+      "shared_4grams": 2,
+      "containment": 0.043,
+      "dice": 0.048,
+      "longest_exact": {
+       "length": 5,
+       "text": "余以為肝火"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG27-L0161",
+      "shared_4grams": 2,
+      "containment": 0.043,
+      "dice": 0.017,
+      "longest_exact": {
+       "length": 5,
+       "text": "余以為肝火"
+      }
+     },
+     {
+      "id": "XJ04-WYG27-L0935",
+      "shared_4grams": 2,
+      "containment": 0.043,
+      "dice": 0.031,
+      "longest_exact": {
+       "length": 5,
+       "text": "余以為肝火"
+      }
+     },
+     {
+      "id": "XJ04-WYG28-L0558",
+      "shared_4grams": 2,
+      "containment": 0.043,
+      "dice": 0.045,
+      "longest_exact": {
+       "length": 5,
+       "text": "余以為肝火"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-XMYLA-WYG025-L0015",
+      "shared_4grams": 38,
+      "containment": 0.809,
+      "dice": 0.8,
+      "longest_exact": {
+       "length": 26,
+       "text": "一婦人小腹脹痛小水不利或胸乳作痛或脅肋作脹或氣逆心吻"
+      }
+     },
+     {
+      "id": "XJ08-MYLA-WYG012-L0176",
+      "shared_4grams": 2,
+      "containment": 0.043,
+      "dice": 0.025,
+      "longest_exact": {
+       "length": 5,
+       "text": "用四物柴胡"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG026-L0685",
+      "shared_4grams": 2,
+      "containment": 0.043,
+      "dice": 0.047,
+      "longest_exact": {
+       "length": 5,
+       "text": "一婦人小腹"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ08-XMYLA-WYG025-L0015",
+    "shared_4grams": 38,
+    "containment": 0.809,
+    "dice": 0.8,
+    "longest_exact": {
+     "length": 26,
+     "text": "一婦人小腹脹痛小水不利或胸乳作痛或脅肋作脹或氣逆心吻"
+    },
+    "group": "anthology"
+   },
+   "priority": "strong_text_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG062-L0548-E3",
+   "mention_id": "XJ08-ZZZS-WYG062-L0548",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_062.txt",
+    "blob": "8ecc4ed5978489436480984960e3930a213076db",
+    "first_line": 555,
+    "last_line": 558,
+    "start_anchor": "一婦人小腹",
+    "end_anchor": "龍膽草治之而安"
+   },
+   "role": "context_attribution_pending",
+   "source_text": "一婦人小腹¶\n<pb:KR3e0078_WYG_062-31b>¶\n痞悶小便不利内熱體倦嬾食用八珍湯加柴胡山梔¶\n龍膽草治之而安",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-WKSY-C-V3-P048-1",
+      "shared_4grams": 18,
+      "containment": 0.6,
+      "dice": 0.554,
+      "longest_exact": {
+       "length": 15,
+       "text": "一婦人小腹痞悶小便不利內熱體倦"
+      }
+     },
+     {
+      "id": "XJ-WKSY-C-V2-P146-1",
+      "shared_4grams": 6,
+      "containment": 0.2,
+      "dice": 0.075,
+      "longest_exact": {
+       "length": 9,
+       "text": "用八珍湯加柴胡山梔"
+      }
+     },
+     {
+      "id": "XJ-WKSY-C-V3-P019-1",
+      "shared_4grams": 6,
+      "containment": 0.2,
+      "dice": 0.071,
+      "longest_exact": {
+       "length": 8,
+       "text": "八珍湯加柴胡山梔"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ08-BYCY20-WYG062-L0046",
+      "shared_4grams": 4,
+      "containment": 0.133,
+      "dice": 0.101,
+      "longest_exact": {
+       "length": 7,
+       "text": "用八珍湯加柴胡"
+      }
+     },
+     {
+      "id": "XJ08-BYCY20-WYG069-L0433",
+      "shared_4grams": 4,
+      "containment": 0.133,
+      "dice": 0.107,
+      "longest_exact": {
+       "length": 7,
+       "text": "用八珍湯加柴胡"
+      }
+     },
+     {
+      "id": "XJ08-BYCY20-WYG069-L0660",
+      "shared_4grams": 4,
+      "containment": 0.133,
+      "dice": 0.073,
+      "longest_exact": {
+       "length": 7,
+       "text": "用八珍湯加柴胡"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG28-L0198",
+      "shared_4grams": 4,
+      "containment": 0.133,
+      "dice": 0.101,
+      "longest_exact": {
+       "length": 6,
+       "text": "湯加柴胡山梔"
+      }
+     },
+     {
+      "id": "XJ04-WYG28-L0624",
+      "shared_4grams": 3,
+      "containment": 0.1,
+      "dice": 0.072,
+      "longest_exact": {
+       "length": 6,
+       "text": "湯加柴胡山梔"
+      }
+     },
+     {
+      "id": "XJ04-WYG28-L0627",
+      "shared_4grams": 3,
+      "containment": 0.1,
+      "dice": 0.071,
+      "longest_exact": {
+       "length": 6,
+       "text": "湯加柴胡山梔"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-XMYLA-WYG026-L0685",
+      "shared_4grams": 22,
+      "containment": 0.733,
+      "dice": 0.647,
+      "longest_exact": {
+       "length": 15,
+       "text": "一婦人小腹痞悶小便不利內熱體倦"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG055-L0407",
+      "shared_4grams": 5,
+      "containment": 0.167,
+      "dice": 0.071,
+      "longest_exact": {
+       "length": 8,
+       "text": "八珍湯加柴胡山梔"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG016-L1212",
+      "shared_4grams": 4,
+      "containment": 0.133,
+      "dice": 0.085,
+      "longest_exact": {
+       "length": 7,
+       "text": "用八珍湯加柴胡"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ08-XMYLA-WYG026-L0685",
+    "shared_4grams": 22,
+    "containment": 0.733,
+    "dice": 0.647,
+    "longest_exact": {
+     "length": 15,
+     "text": "一婦人小腹痞悶小便不利內熱體倦"
+    },
+    "group": "anthology"
+   },
+   "priority": "possible_text_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG062-L0784-E1",
+   "mention_id": "XJ08-ZZZS-WYG062-L0784",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_062.txt",
+    "blob": "8ecc4ed5978489436480984960e3930a213076db",
+    "first_line": 786,
+    "last_line": 788,
+    "start_anchor": "一婦人小便淋瀝",
+    "end_anchor": "而痊"
+   },
+   "role": "context_first_person",
+   "source_text": "一婦人小便淋瀝小腹脹悶胸滿喘急諸¶\n藥不應余視為轉筋之證用八味丸料煎服小便即利¶\n而痊",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-NKZY-C-V1-P048-1",
+      "shared_4grams": 2,
+      "containment": 0.056,
+      "dice": 0.063,
+      "longest_exact": {
+       "length": 5,
+       "text": "諸藥不應余"
+      }
+     },
+     {
+      "id": "XJ-NKZY-C-V1-P092-1",
+      "shared_4grams": 2,
+      "containment": 0.056,
+      "dice": 0.043,
+      "longest_exact": {
+       "length": 5,
+       "text": "用八味丸料"
+      }
+     },
+     {
+      "id": "XJ-NKZY-C-V2-P002-1",
+      "shared_4grams": 2,
+      "containment": 0.056,
+      "dice": 0.048,
+      "longest_exact": {
+       "length": 5,
+       "text": "用八味丸料"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ07-WKJY-074-001",
+      "shared_4grams": 4,
+      "containment": 0.111,
+      "dice": 0.037,
+      "longest_exact": {
+       "length": 7
+      }
+     },
+     {
+      "id": "XJ05-MYZ-V01-C015",
+      "shared_4grams": 4,
+      "containment": 0.111,
+      "dice": 0.082,
+      "longest_exact": {
+       "length": 7,
+       "text": "用八味丸料煎服"
+      }
+     },
+     {
+      "id": "XJ08-MYZ-V04-L0636-C02",
+      "shared_4grams": 3,
+      "containment": 0.083,
+      "dice": 0.061,
+      "longest_exact": {
+       "length": 6,
+       "text": "八味丸料煎服"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG26-L0716",
+      "shared_4grams": 2,
+      "containment": 0.056,
+      "dice": 0.018,
+      "longest_exact": {
+       "length": 5,
+       "text": "用八味丸料"
+      }
+     },
+     {
+      "id": "XJ04-WYG26-L0534",
+      "shared_4grams": 1,
+      "containment": 0.028,
+      "dice": 0.02,
+      "longest_exact": {
+       "length": 4,
+       "text": "諸藥不應"
+      }
+     },
+     {
+      "id": "XJ04-WYG26-L0654",
+      "shared_4grams": 1,
+      "containment": 0.028,
+      "dice": 0.022,
+      "longest_exact": {
+       "length": 4,
+       "text": "諸藥不應"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-XMYLA-WYG055-L0127",
+      "shared_4grams": 4,
+      "containment": 0.111,
+      "dice": 0.037,
+      "longest_exact": {
+       "length": 7,
+       "text": "用八味丸料煎服"
+      }
+     },
+     {
+      "id": "XJ08-MYLA-WYG008-L0593",
+      "shared_4grams": 2,
+      "containment": 0.056,
+      "dice": 0.03,
+      "longest_exact": {
+       "length": 5,
+       "text": "一婦人小便"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG016-L1179",
+      "shared_4grams": 2,
+      "containment": 0.056,
+      "dice": 0.034,
+      "longest_exact": {
+       "length": 5,
+       "text": "一婦人小便"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ07-WKJY-074-001",
+    "shared_4grams": 4,
+    "containment": 0.111,
+    "dice": 0.037,
+    "longest_exact": {
+     "length": 7
+    },
+    "group": "expansion"
+   },
+   "priority": "weak_or_no_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG062-L0784-E2",
+   "mention_id": "XJ08-ZZZS-WYG062-L0784",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_062.txt",
+    "blob": "8ecc4ed5978489436480984960e3930a213076db",
+    "first_line": 788,
+    "last_line": 789,
+    "start_anchor": "一婦人因鬱怒",
+    "end_anchor": "小便即利而痊"
+   },
+   "role": "context_first_person",
+   "source_text": "一婦人因鬱怒小便滴瀝漸至小腹腫脹痰咳¶\n喘促余用八味丸料煎服小便即利而痊",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-NKZY-C-V1-P092-1",
+      "shared_4grams": 2,
+      "containment": 0.065,
+      "dice": 0.045,
+      "longest_exact": {
+       "length": 5,
+       "text": "用八味丸料"
+      }
+     },
+     {
+      "id": "XJ-NKZY-C-V2-P002-1",
+      "shared_4grams": 2,
+      "containment": 0.065,
+      "dice": 0.051,
+      "longest_exact": {
+       "length": 5,
+       "text": "用八味丸料"
+      }
+     },
+     {
+      "id": "XJ-NKCZ-C-V1-P041-1",
+      "shared_4grams": 2,
+      "containment": 0.065,
+      "dice": 0.015,
+      "longest_exact": {
+       "length": 5,
+       "text": "用八味丸料"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ07-WKJY-074-001",
+      "shared_4grams": 4,
+      "containment": 0.129,
+      "dice": 0.038,
+      "longest_exact": {
+       "length": 7
+      }
+     },
+     {
+      "id": "XJ05-MYZ-V01-C015",
+      "shared_4grams": 4,
+      "containment": 0.129,
+      "dice": 0.087,
+      "longest_exact": {
+       "length": 7,
+       "text": "用八味丸料煎服"
+      }
+     },
+     {
+      "id": "XJ08-MYZ-V04-L0636-C02",
+      "shared_4grams": 3,
+      "containment": 0.097,
+      "dice": 0.065,
+      "longest_exact": {
+       "length": 6,
+       "text": "八味丸料煎服"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG26-L0716",
+      "shared_4grams": 2,
+      "containment": 0.065,
+      "dice": 0.018,
+      "longest_exact": {
+       "length": 5,
+       "text": "用八味丸料"
+      }
+     },
+     {
+      "id": "XJ04-WYG30-L0459",
+      "shared_4grams": 2,
+      "containment": 0.065,
+      "dice": 0.041,
+      "longest_exact": {
+       "length": 5,
+       "text": "余用八味丸"
+      }
+     },
+     {
+      "id": "XJ04-WYG26-L0267",
+      "shared_4grams": 1,
+      "containment": 0.032,
+      "dice": 0.021,
+      "longest_exact": {
+       "length": 4,
+       "text": "一婦人因"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-XMYLA-WYG055-L0127",
+      "shared_4grams": 4,
+      "containment": 0.129,
+      "dice": 0.038,
+      "longest_exact": {
+       "length": 7,
+       "text": "用八味丸料煎服"
+      }
+     },
+     {
+      "id": "XJ08-MYLA-WYG005-L0793",
+      "shared_4grams": 2,
+      "containment": 0.065,
+      "dice": 0.011,
+      "longest_exact": {
+       "length": 4,
+       "text": "用八味丸"
+      }
+     },
+     {
+      "id": "XJ08-MYLA-WYG002-L0722",
+      "shared_4grams": 1,
+      "containment": 0.032,
+      "dice": 0.015,
+      "longest_exact": {
+       "length": 4,
+       "text": "用八味丸"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ07-WKJY-074-001",
+    "shared_4grams": 4,
+    "containment": 0.129,
+    "dice": 0.038,
+    "longest_exact": {
+     "length": 7
+    },
+    "group": "expansion"
+   },
+   "priority": "weak_or_no_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG063-L0839-E1",
+   "mention_id": "XJ08-ZZZS-WYG063-L0839",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_063.txt",
+    "blob": "36b7b2859d4a84de2c75b9264d734314fa839da3",
+    "first_line": 839,
+    "last_line": 843,
+    "start_anchor": "薛治一婦人",
+    "end_anchor": "復"
+   },
+   "role": "explicit_xue",
+   "source_text": "薛治一婦人交接出血作痛發熱口渴¶\n欲嘔或用寒涼藥前證益甚不時作嘔飲食少思形體¶\n日瘦余曰證屬肝火而藥復傷脾所致也先用六君加¶\n山梔柴胡脾胃健而諸證愈又用加味逍遥散而形氣¶\n復",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-NKCZ-C-V2-P065-1",
+      "shared_4grams": 5,
+      "containment": 0.066,
+      "dice": 0.081,
+      "longest_exact": {
+       "length": 8,
+       "text": "用六君加山梔柴胡"
+      }
+     },
+     {
+      "id": "XJ-NKCZ-C-V1-P153-1",
+      "shared_4grams": 14,
+      "containment": 0.184,
+      "dice": 0.197,
+      "longest_exact": {
+       "length": 7,
+       "text": "出血作痛發熱口"
+      }
+     },
+     {
+      "id": "XJ-BYCY-C-V5-L0482",
+      "shared_4grams": 4,
+      "containment": 0.053,
+      "dice": 0.08,
+      "longest_exact": {
+       "length": 7,
+       "text": "用加味逍遥散而"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ08-BYCY20-WYG073-L0558",
+      "shared_4grams": 6,
+      "containment": 0.079,
+      "dice": 0.107,
+      "longest_exact": {
+       "length": 9,
+       "text": "愈又用加味逍遥散而"
+      }
+     },
+     {
+      "id": "XJ08-WYG077-L0155",
+      "shared_4grams": 6,
+      "containment": 0.079,
+      "dice": 0.098,
+      "longest_exact": {
+       "length": 9,
+       "text": "愈又用加味逍遥散而"
+      }
+     },
+     {
+      "id": "XJ08-MYZ-V04-L0238-C06",
+      "shared_4grams": 6,
+      "containment": 0.079,
+      "dice": 0.037,
+      "longest_exact": {
+       "length": 8,
+       "text": "愈又用加味逍遥散"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG28-L0558",
+      "shared_4grams": 6,
+      "containment": 0.079,
+      "dice": 0.102,
+      "longest_exact": {
+       "length": 9,
+       "text": "愈又用加味逍遥散而"
+      }
+     },
+     {
+      "id": "XJ04-WYG27-L0073",
+      "shared_4grams": 6,
+      "containment": 0.079,
+      "dice": 0.036,
+      "longest_exact": {
+       "length": 8,
+       "text": "愈又用加味逍遥散"
+      }
+     },
+     {
+      "id": "XJ04-WYG27-L1026",
+      "shared_4grams": 5,
+      "containment": 0.066,
+      "dice": 0.08,
+      "longest_exact": {
+       "length": 8,
+       "text": "愈又用加味逍遥散"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-XMYLA-WYG004-L0571",
+      "shared_4grams": 7,
+      "containment": 0.092,
+      "dice": 0.044,
+      "longest_exact": {
+       "length": 8,
+       "text": "愈又用加味逍遥散"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG027-L0090",
+      "shared_4grams": 7,
+      "containment": 0.092,
+      "dice": 0.111,
+      "longest_exact": {
+       "length": 8,
+       "text": "愈又用加味逍遥散"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG016-L0815",
+      "shared_4grams": 6,
+      "containment": 0.079,
+      "dice": 0.097,
+      "longest_exact": {
+       "length": 7,
+       "text": "又用加味逍遥散"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ08-BYCY20-WYG073-L0558",
+    "shared_4grams": 6,
+    "containment": 0.079,
+    "dice": 0.107,
+    "longest_exact": {
+     "length": 9,
+     "text": "愈又用加味逍遥散而"
+    },
+    "group": "expansion"
+   },
+   "priority": "weak_or_no_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG063-L0839-E2",
+   "mention_id": "XJ08-ZZZS-WYG063-L0839",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_063.txt",
+    "blob": "36b7b2859d4a84de2c75b9264d734314fa839da3",
+    "first_line": 843,
+    "last_line": 848,
+    "start_anchor": "一婦人隂腫",
+    "end_anchor": "調理全愈"
+   },
+   "role": "context_attribution_pending",
+   "source_text": "一婦人隂腫下墜悶痛出水胸腹不利小便頻數¶\n<pb:KR3e0078_WYG_063-47b>¶\n内熱晡熱口苦耳鳴此肝脾火證用小柴胡加車前膽¶\n草苓术升麻二劑稍愈又用加味逍遥加升麻數劑漸¶\n愈乃以加味歸脾加升麻柴胡并補中益氣加山梔數¶\n劑頓愈仍用加味逍遥加味歸脾二藥調理全愈",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-NKCZ-C-V1-P155-1",
+      "shared_4grams": 56,
+      "containment": 0.596,
+      "dice": 0.605,
+      "longest_exact": {
+       "length": 27,
+       "text": "一婦人陰腫下墜悶痛出水胸腹不利小便頻數內熱晡熱口苦耳鳴"
+      }
+     },
+     {
+      "id": "XJ-NKCZ-C-V1-P147-1",
+      "shared_4grams": 10,
+      "containment": 0.106,
+      "dice": 0.104,
+      "longest_exact": {
+       "length": 8,
+       "text": "小便頻數內熱晡熱"
+      }
+     },
+     {
+      "id": "XJ-NKCZ-C-V1-P146-1",
+      "shared_4grams": 7,
+      "containment": 0.074,
+      "dice": 0.073,
+      "longest_exact": {
+       "length": 7,
+       "text": "補中益氣加山梔"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ08-BYCY20-WYG057-L0418",
+      "shared_4grams": 6,
+      "containment": 0.064,
+      "dice": 0.077,
+      "longest_exact": {
+       "length": 8,
+       "text": "稍愈又用加味逍遥"
+      }
+     },
+     {
+      "id": "XJ08-WYG077-L0155",
+      "shared_4grams": 6,
+      "containment": 0.064,
+      "dice": 0.085,
+      "longest_exact": {
+       "length": 7,
+       "text": "愈又用加味逍遥"
+      }
+     },
+     {
+      "id": "XJ08-MYZ-V04-L0238-C06",
+      "shared_4grams": 5,
+      "containment": 0.053,
+      "dice": 0.029,
+      "longest_exact": {
+       "length": 7,
+       "text": "愈又用加味逍遥"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG27-L0639",
+      "shared_4grams": 7,
+      "containment": 0.074,
+      "dice": 0.051,
+      "longest_exact": {
+       "length": 7,
+       "text": "補中益氣加山梔"
+      }
+     },
+     {
+      "id": "XJ04-WYG30-L0779",
+      "shared_4grams": 6,
+      "containment": 0.064,
+      "dice": 0.054,
+      "longest_exact": {
+       "length": 7,
+       "text": "愈又用加味逍遥"
+      }
+     },
+     {
+      "id": "XJ04-WYG27-L0073",
+      "shared_4grams": 5,
+      "containment": 0.053,
+      "dice": 0.029,
+      "longest_exact": {
+       "length": 7,
+       "text": "愈又用加味逍遥"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-MYLA-WYG008-L0828",
+      "shared_4grams": 5,
+      "containment": 0.053,
+      "dice": 0.056,
+      "longest_exact": {
+       "length": 7,
+       "text": "補中益氣加山梔"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG004-L0571",
+      "shared_4grams": 5,
+      "containment": 0.053,
+      "dice": 0.03,
+      "longest_exact": {
+       "length": 7,
+       "text": "愈又用加味逍遥"
+      }
+     },
+     {
+      "id": "XJ08-MYLA-WYG007-L0348",
+      "shared_4grams": 4,
+      "containment": 0.043,
+      "dice": 0.061,
+      "longest_exact": {
+       "length": 7,
+       "text": "補中益氣加山梔"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ-NKCZ-C-V1-P155-1",
+    "shared_4grams": 56,
+    "containment": 0.596,
+    "dice": 0.605,
+    "longest_exact": {
+     "length": 27,
+     "text": "一婦人陰腫下墜悶痛出水胸腹不利小便頻數內熱晡熱口苦耳鳴"
+    },
+    "group": "core"
+   },
+   "priority": "strong_text_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG067-L0355-E1",
+   "mention_id": "XJ08-ZZZS-WYG067-L0355",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_067.txt",
+    "blob": "3c381de09e3b17a3ffab61d136d1c0c9fe88babd",
+    "first_line": 356,
+    "last_line": 357,
+    "start_anchor": "一妊婦無故自悲",
+    "end_anchor": "加山梔而安"
+   },
+   "role": "context_attribution_pending",
+   "source_text": "一妊婦無故自悲用大棗湯¶\n二劑而愈後復患又用前湯佐以四君子加山梔而安",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-NKZY-C-V1-P135-1",
+      "shared_4grams": 3,
+      "containment": 0.103,
+      "dice": 0.055,
+      "longest_exact": {
+       "length": 6,
+       "text": "二劑而愈後復"
+      }
+     },
+     {
+      "id": "XJ-WKSY-C-V2-P111-1",
+      "shared_4grams": 2,
+      "containment": 0.069,
+      "dice": 0.026,
+      "longest_exact": {
+       "length": 5,
+       "text": "以四君子加"
+      }
+     },
+     {
+      "id": "XJ-LZWKFH-C-V2-P009-1",
+      "shared_4grams": 2,
+      "containment": 0.069,
+      "dice": 0.071,
+      "longest_exact": {
+       "length": 5,
+       "text": "以四君子加"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ08-BYCY20-WYG061-L0473",
+      "shared_4grams": 3,
+      "containment": 0.103,
+      "dice": 0.078,
+      "longest_exact": {
+       "length": 6,
+       "text": "四君子加山梔"
+      }
+     },
+     {
+      "id": "XJ08-WYG052-L0098",
+      "shared_4grams": 3,
+      "containment": 0.103,
+      "dice": 0.073,
+      "longest_exact": {
+       "length": 6,
+       "text": "四君子加山梔"
+      }
+     },
+     {
+      "id": "XJ08-WKXF-JC-L0427-1",
+      "shared_4grams": 3,
+      "containment": 0.103,
+      "dice": 0.029,
+      "longest_exact": {
+       "length": 5,
+       "text": "湯二劑而愈"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG30-L0837",
+      "shared_4grams": 2,
+      "containment": 0.069,
+      "dice": 0.05,
+      "longest_exact": {
+       "length": 5,
+       "text": "君子加山梔"
+      }
+     },
+     {
+      "id": "XJ04-WYG26-L0449",
+      "shared_4grams": 1,
+      "containment": 0.034,
+      "dice": 0.023,
+      "longest_exact": {
+       "length": 4,
+       "text": "劑而愈後"
+      }
+     },
+     {
+      "id": "XJ04-WYG27-L0639",
+      "shared_4grams": 1,
+      "containment": 0.034,
+      "dice": 0.01,
+      "longest_exact": {
+       "length": 4,
+       "text": "劑而愈後"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-XMYLA-WYG047-L0054",
+      "shared_4grams": 3,
+      "containment": 0.103,
+      "dice": 0.073,
+      "longest_exact": {
+       "length": 6,
+       "text": "四君子加山梔"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG033-L0373",
+      "shared_4grams": 5,
+      "containment": 0.172,
+      "dice": 0.182,
+      "longest_exact": {
+       "length": 5,
+       "text": "而愈後復患"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG008-L0684",
+      "shared_4grams": 2,
+      "containment": 0.069,
+      "dice": 0.057,
+      "longest_exact": {
+       "length": 5,
+       "text": "以四君子加"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ-NKZY-C-V1-P135-1",
+    "shared_4grams": 3,
+    "containment": 0.103,
+    "dice": 0.055,
+    "longest_exact": {
+     "length": 6,
+     "text": "二劑而愈後復"
+    },
+    "group": "core"
+   },
+   "priority": "weak_or_no_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG067-L0355-E2",
+   "mention_id": "XJ08-ZZZS-WYG067-L0355",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_067.txt",
+    "blob": "3c381de09e3b17a3ffab61d136d1c0c9fe88babd",
+    "first_line": 359,
+    "last_line": 360,
+    "start_anchor": "一妊婦悲哀煩躁",
+    "end_anchor": "佐以八珍湯而安"
+   },
+   "role": "context_attribution_pending",
+   "source_text": "一妊婦悲哀煩躁其夫詢之云我無故但自欲悲耳¶\n用淡竹茹湯為主佐以八珍湯而安",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-WKSY-C-V2-P117-1",
+      "shared_4grams": 4,
+      "containment": 0.129,
+      "dice": 0.104,
+      "longest_exact": {
+       "length": 7,
+       "text": "為主佐以八珍湯"
+      }
+     },
+     {
+      "id": "XJ-LYJY-C-V2-P031",
+      "shared_4grams": 3,
+      "containment": 0.097,
+      "dice": 0.023,
+      "longest_exact": {
+       "length": 5,
+       "text": "湯為主佐以"
+      }
+     },
+     {
+      "id": "XJ-WKSY-C-V2-P073-1",
+      "shared_4grams": 2,
+      "containment": 0.065,
+      "dice": 0.053,
+      "longest_exact": {
+       "length": 5,
+       "text": "湯為主佐以"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ08-BYCY20-WYG062-L0729",
+      "shared_4grams": 6,
+      "containment": 0.194,
+      "dice": 0.128,
+      "longest_exact": {
+       "length": 9,
+       "text": "為主佐以八珍湯而安"
+      }
+     },
+     {
+      "id": "XJ08-BYCY20-WYG068-L0498",
+      "shared_4grams": 5,
+      "containment": 0.161,
+      "dice": 0.093,
+      "longest_exact": {
+       "length": 8,
+       "text": "湯為主佐以八珍湯"
+      }
+     },
+     {
+      "id": "XJ08-BYCY20-WYG063-L0424",
+      "shared_4grams": 4,
+      "containment": 0.129,
+      "dice": 0.099,
+      "longest_exact": {
+       "length": 7,
+       "text": "為主佐以八珍湯"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG27-L1026",
+      "shared_4grams": 5,
+      "containment": 0.161,
+      "dice": 0.125,
+      "longest_exact": {
+       "length": 8,
+       "text": "湯為主佐以八珍湯"
+      }
+     },
+     {
+      "id": "XJ04-WYG27-L0073",
+      "shared_4grams": 2,
+      "containment": 0.065,
+      "dice": 0.014,
+      "longest_exact": {
+       "length": 5,
+       "text": "湯為主佐以"
+      }
+     },
+     {
+      "id": "XJ04-WYG28-L0554",
+      "shared_4grams": 2,
+      "containment": 0.065,
+      "dice": 0.056,
+      "longest_exact": {
+       "length": 5,
+       "text": "八珍湯而安"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-MYLA-WYG011-L0838",
+      "shared_4grams": 15,
+      "containment": 0.484,
+      "dice": 0.588,
+      "longest_exact": {
+       "length": 14,
+       "text": "用淡竹茹湯為主佐以八珍湯而安"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG027-L0090",
+      "shared_4grams": 5,
+      "containment": 0.161,
+      "dice": 0.123,
+      "longest_exact": {
+       "length": 8,
+       "text": "湯為主佐以八珍湯"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG033-L0153",
+      "shared_4grams": 2,
+      "containment": 0.065,
+      "dice": 0.043,
+      "longest_exact": {
+       "length": 5,
+       "text": "湯為主佐以"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ08-MYLA-WYG011-L0838",
+    "shared_4grams": 15,
+    "containment": 0.484,
+    "dice": 0.588,
+    "longest_exact": {
+     "length": 14,
+     "text": "用淡竹茹湯為主佐以八珍湯而安"
+    },
+    "group": "anthology"
+   },
+   "priority": "possible_text_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG069-L0215-E1",
+   "mention_id": "XJ08-ZZZS-WYG069-L0215",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_069.txt",
+    "blob": "785b37b95b8cb4fb8d1fd3e6e48bcd4180f08d89",
+    "first_line": 218,
+    "last_line": 222,
+    "start_anchor": "一婦人患前",
+    "end_anchor": "服十全大補湯方效"
+   },
+   "role": "context_first_person",
+   "source_text": "一婦人患前¶\n證或用諸補劑四肢逆冷自汗泄瀉腸鳴腹痛余以陽¶\n氣虚寒用六君子薑附各加至五錢不應以參附各一¶\n兩始應良久不服仍腸鳴腹痛復灸闗元穴百餘壯及¶\n服十全大補湯方效",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-NKZY-C-V1-P049-1",
+      "shared_4grams": 3,
+      "containment": 0.042,
+      "dice": 0.054,
+      "longest_exact": {
+       "length": 6,
+       "text": "氣虚寒用六君"
+      }
+     },
+     {
+      "id": "XJ-WKSY-C-V1-P070-1",
+      "shared_4grams": 3,
+      "containment": 0.042,
+      "dice": 0.024,
+      "longest_exact": {
+       "length": 6,
+       "text": "服十全大補湯"
+      }
+     },
+     {
+      "id": "XJ-LYJY-C-V2-P039",
+      "shared_4grams": 5,
+      "containment": 0.069,
+      "dice": 0.045,
+      "longest_exact": {
+       "length": 5,
+       "text": "一婦人患前"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ08-BYCY20-WYG056-L0586",
+      "shared_4grams": 3,
+      "containment": 0.042,
+      "dice": 0.034,
+      "longest_exact": {
+       "length": 6,
+       "text": "氣虚寒用六君"
+      }
+     },
+     {
+      "id": "XJ08-BYCY20-WYG069-L0597",
+      "shared_4grams": 3,
+      "containment": 0.042,
+      "dice": 0.053,
+      "longest_exact": {
+       "length": 6,
+       "text": "服十全大補湯"
+      }
+     },
+     {
+      "id": "XJ08-BYCY20-WYG068-L1068",
+      "shared_4grams": 4,
+      "containment": 0.056,
+      "dice": 0.043,
+      "longest_exact": {
+       "length": 5,
+       "text": "十全大補湯"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG30-L0632",
+      "shared_4grams": 4,
+      "containment": 0.056,
+      "dice": 0.037,
+      "longest_exact": {
+       "length": 5,
+       "text": "一婦人患前"
+      }
+     },
+     {
+      "id": "XJ04-WYG30-L0641",
+      "shared_4grams": 4,
+      "containment": 0.056,
+      "dice": 0.049,
+      "longest_exact": {
+       "length": 5,
+       "text": "一婦人患前"
+      }
+     },
+     {
+      "id": "XJ04-WYG26-L0534",
+      "shared_4grams": 2,
+      "containment": 0.028,
+      "dice": 0.029,
+      "longest_exact": {
+       "length": 5,
+       "text": "十全大補湯"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-XMYLA-WYG036-L0012",
+      "shared_4grams": 50,
+      "containment": 0.694,
+      "dice": 0.68,
+      "longest_exact": {
+       "length": 35,
+       "text": "以陽氣虚寒用六君子薑附各加至五錢不應以參附各一兩始應良久不服仍腸鳴腹痛"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG014-L0810",
+      "shared_4grams": 3,
+      "containment": 0.042,
+      "dice": 0.025,
+      "longest_exact": {
+       "length": 6,
+       "text": "服十全大補湯"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG026-L0947",
+      "shared_4grams": 3,
+      "containment": 0.042,
+      "dice": 0.043,
+      "longest_exact": {
+       "length": 6,
+       "text": "服十全大補湯"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ08-XMYLA-WYG036-L0012",
+    "shared_4grams": 50,
+    "containment": 0.694,
+    "dice": 0.68,
+    "longest_exact": {
+     "length": 35,
+     "text": "以陽氣虚寒用六君子薑附各加至五錢不應以參附各一兩始應良久不服仍腸鳴腹痛"
+    },
+    "group": "anthology"
+   },
+   "priority": "strong_text_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG070-L0442-E1",
+   "mention_id": "XJ08-ZZZS-WYG070-L0442",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_070.txt",
+    "blob": "be7d7fdbcc01ee5670ec560ffac1026090eb2a44",
+    "first_line": 442,
+    "last_line": 446,
+    "start_anchor": "薛一産婦",
+    "end_anchor": "以補土母而康"
+   },
+   "role": "explicit_xue_context",
+   "source_text": "薛一産婦停食霍亂用藿香正氣散之類¶\n已愈後胸腹膨脹飲食稍過即嘔吐或作㵼余謂此脾¶\n胃俱虚用六君子湯加木香治之漸愈後因飲食失調¶\n兼恚怒患霍亂胸腹大痛手足逆冷用附子散又用八¶\n味丸以補土母而康",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-NKZY-C-V1-P129-1",
+      "shared_4grams": 6,
+      "containment": 0.071,
+      "dice": 0.067,
+      "longest_exact": {
+       "length": 9,
+       "text": "用八味丸以補土母而"
+      }
+     },
+     {
+      "id": "XJ-NKZY-C-V2-P029-1",
+      "shared_4grams": 5,
+      "containment": 0.06,
+      "dice": 0.07,
+      "longest_exact": {
+       "length": 8,
+       "text": "用八味丸以補土母"
+      }
+     },
+     {
+      "id": "XJ-LYJY-C-V2-P030",
+      "shared_4grams": 4,
+      "containment": 0.048,
+      "dice": 0.015,
+      "longest_exact": {
+       "length": 6,
+       "text": "用六君子湯加"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ05-MYZ-V02-C028",
+      "shared_4grams": 7,
+      "containment": 0.083,
+      "dice": 0.077,
+      "longest_exact": {
+       "length": 9,
+       "text": "用八味丸以補土母而"
+      }
+     },
+     {
+      "id": "XJ08-BYCY20-WYG056-L0894",
+      "shared_4grams": 5,
+      "containment": 0.06,
+      "dice": 0.025,
+      "longest_exact": {
+       "length": 8,
+       "text": "用六君子湯加木香"
+      }
+     },
+     {
+      "id": "XJ08-BYCY20-WYG057-L0236",
+      "shared_4grams": 5,
+      "containment": 0.06,
+      "dice": 0.076,
+      "longest_exact": {
+       "length": 8,
+       "text": "用六君子湯加木香"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG29-L0240",
+      "shared_4grams": 6,
+      "containment": 0.071,
+      "dice": 0.061,
+      "longest_exact": {
+       "length": 8,
+       "text": "愈後因飲食失調兼"
+      }
+     },
+     {
+      "id": "XJ04-WYG28-L0426",
+      "shared_4grams": 3,
+      "containment": 0.036,
+      "dice": 0.041,
+      "longest_exact": {
+       "length": 6,
+       "text": "用六君子湯加"
+      }
+     },
+     {
+      "id": "XJ04-WYG28-L0624",
+      "shared_4grams": 3,
+      "containment": 0.036,
+      "dice": 0.044,
+      "longest_exact": {
+       "length": 6,
+       "text": "用六君子湯加"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-XMYLA-WYG035-L0343",
+      "shared_4grams": 5,
+      "containment": 0.06,
+      "dice": 0.082,
+      "longest_exact": {
+       "length": 8,
+       "text": "用六君子湯加木香"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG005-L0228",
+      "shared_4grams": 5,
+      "containment": 0.06,
+      "dice": 0.068,
+      "longest_exact": {
+       "length": 7,
+       "text": "六君子湯加木香"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG007-L0549",
+      "shared_4grams": 4,
+      "containment": 0.048,
+      "dice": 0.029,
+      "longest_exact": {
+       "length": 7,
+       "text": "六君子湯加木香"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ05-MYZ-V02-C028",
+    "shared_4grams": 7,
+    "containment": 0.083,
+    "dice": 0.077,
+    "longest_exact": {
+     "length": 9,
+     "text": "用八味丸以補土母而"
+    },
+    "group": "expansion"
+   },
+   "priority": "weak_or_no_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG070-L0442-E2",
+   "mention_id": "XJ08-ZZZS-WYG070-L0442",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_070.txt",
+    "blob": "be7d7fdbcc01ee5670ec560ffac1026090eb2a44",
+    "first_line": 447,
+    "last_line": 450,
+    "start_anchor": "一産婦吐瀉嚥酸",
+    "end_anchor": "而脾胃康"
+   },
+   "role": "context_attribution_pending",
+   "source_text": "一産婦吐瀉嚥酸靣目浮腫此脾¶\n<pb:KR3e0078_WYG_070-25b>¶\n氣虚寒先用六君加炮薑為主佐以越鞠丸而嚥酸愈¶\n又用補中益氣加茯苓半夏而脾胃康",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-NKCZ-C-V2-P092-1",
+      "shared_4grams": 30,
+      "containment": 0.652,
+      "dice": 0.619,
+      "longest_exact": {
+       "length": 17,
+       "text": "酸愈又用補中益氣加茯苓半夏而脾胃康"
+      }
+     },
+     {
+      "id": "XJ-WKSY-C-V3-P112-1",
+      "shared_4grams": 13,
+      "containment": 0.283,
+      "dice": 0.205,
+      "longest_exact": {
+       "length": 13,
+       "text": "用補中益氣加茯苓半夏而脾胃"
+      }
+     },
+     {
+      "id": "XJ-NKZY-C-V1-P051-1",
+      "shared_4grams": 8,
+      "containment": 0.174,
+      "dice": 0.188,
+      "longest_exact": {
+       "length": 11,
+       "text": "用補中益氣加茯苓半夏而"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ05-MYZ-V02-C003",
+      "shared_4grams": 8,
+      "containment": 0.174,
+      "dice": 0.172,
+      "longest_exact": {
+       "length": 10,
+       "text": "用補中益氣加茯苓半夏"
+      }
+     },
+     {
+      "id": "XJ05-MYZ-V03-C030",
+      "shared_4grams": 7,
+      "containment": 0.152,
+      "dice": 0.09,
+      "longest_exact": {
+       "length": 10,
+       "text": "用補中益氣加茯苓半夏"
+      }
+     },
+     {
+      "id": "XJ08-MYZ-V04-L0362-C20",
+      "shared_4grams": 6,
+      "containment": 0.13,
+      "dice": 0.063,
+      "longest_exact": {
+       "length": 9,
+       "text": "補中益氣加茯苓半夏"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG29-L0282",
+      "shared_4grams": 10,
+      "containment": 0.217,
+      "dice": 0.14,
+      "longest_exact": {
+       "length": 12,
+       "text": "愈又用補中益氣加茯苓半夏"
+      }
+     },
+     {
+      "id": "XJ04-WYG26-L0236",
+      "shared_4grams": 7,
+      "containment": 0.152,
+      "dice": 0.101,
+      "longest_exact": {
+       "length": 10,
+       "text": "用補中益氣加茯苓半夏"
+      }
+     },
+     {
+      "id": "XJ04-WYG26-L0651",
+      "shared_4grams": 7,
+      "containment": 0.152,
+      "dice": 0.151,
+      "longest_exact": {
+       "length": 10,
+       "text": "用補中益氣加茯苓半夏"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-MYLA-WYG003-L0242",
+      "shared_4grams": 7,
+      "containment": 0.152,
+      "dice": 0.105,
+      "longest_exact": {
+       "length": 10,
+       "text": "用補中益氣加茯苓半夏"
+      }
+     },
+     {
+      "id": "XJ08-MYLA-WYG011-L0275",
+      "shared_4grams": 7,
+      "containment": 0.152,
+      "dice": 0.08,
+      "longest_exact": {
+       "length": 10,
+       "text": "用補中益氣加茯苓半夏"
+      }
+     },
+     {
+      "id": "XJ08-MYLA-WYG011-L0684",
+      "shared_4grams": 7,
+      "containment": 0.152,
+      "dice": 0.089,
+      "longest_exact": {
+       "length": 10,
+       "text": "用補中益氣加茯苓半夏"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ-NKCZ-C-V2-P092-1",
+    "shared_4grams": 30,
+    "containment": 0.652,
+    "dice": 0.619,
+    "longest_exact": {
+     "length": 17,
+     "text": "酸愈又用補中益氣加茯苓半夏而脾胃康"
+    },
+    "group": "core"
+   },
+   "priority": "possible_text_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG103-L0906-E1",
+   "mention_id": "XJ08-ZZZS-WYG103-L0906",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_103.txt",
+    "blob": "c366fc62fa188b8dacdb08e867a41ac896c24222",
+    "first_line": 906,
+    "last_line": 909,
+    "start_anchor": "嘗治一縣尹",
+    "end_anchor": "更服托裏藥而愈"
+   },
+   "role": "explicit_xue_first_person",
+   "source_text": "嘗治一縣尹背癰竟背腐¶\n<pb:KR3e0078_WYG_103-51a>¶\n　潰色黯重若負石甚危喜飲食頗進用桃紅散色漸¶\n　赤負漸輕再用而肌生更服托裏藥而愈",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-BYCY-C-V5-L0380",
+      "shared_4grams": 2,
+      "containment": 0.047,
+      "dice": 0.046,
+      "longest_exact": {
+       "length": 5,
+       "text": "托裏藥而愈"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ07-WKJY-074-005",
+      "shared_4grams": 1,
+      "containment": 0.023,
+      "dice": 0.022,
+      "longest_exact": {
+       "length": 4
+      }
+     },
+     {
+      "id": "XJ07-WKJY-074-006",
+      "shared_4grams": 1,
+      "containment": 0.023,
+      "dice": 0.024,
+      "longest_exact": {
+       "length": 4
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG27-L0073",
+      "shared_4grams": 1,
+      "containment": 0.023,
+      "dice": 0.007,
+      "longest_exact": {
+       "length": 4,
+       "text": "飲食頗進"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-XMYLA-WYG004-L0571",
+      "shared_4grams": 1,
+      "containment": 0.023,
+      "dice": 0.007,
+      "longest_exact": {
+       "length": 4,
+       "text": "飲食頗進"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG025-L1010",
+      "shared_4grams": 1,
+      "containment": 0.023,
+      "dice": 0.023,
+      "longest_exact": {
+       "length": 4,
+       "text": "服托裏藥"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ-BYCY-C-V5-L0380",
+    "shared_4grams": 2,
+    "containment": 0.047,
+    "dice": 0.046,
+    "longest_exact": {
+     "length": 5,
+     "text": "托裏藥而愈"
+    },
+    "group": "core"
+   },
+   "priority": "weak_or_no_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG107-L0371-E1",
+   "mention_id": "XJ08-ZZZS-WYG107-L0371",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_107.txt",
+    "blob": "d4917ab21bbf53d4167154c6ffc6b521d42074fb",
+    "first_line": 369,
+    "last_line": 374,
+    "start_anchor": "一人患腦疽",
+    "end_anchor": "後患背疽而歿"
+   },
+   "role": "explicit_xue",
+   "source_text": "一人患腦疽發¶\n熱口渇醫用苦寒藥膿水益多發熱益甚面目赤色唇¶\n舌燥烈小便淋痛晝夜不寐死在反掌請薛治之乃以¶\n加减八味丸料加参茋歸术麥冬甘草煎服之熟睡半¶\n日覺來諸證悉退不數劑而瘡愈薛曰病雖愈當固其¶\n本元彼不經意且不守禁次年患中風後患背疽而歿",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-NKZY-C-V1-P092-1",
+      "shared_4grams": 2,
+      "containment": 0.019,
+      "dice": 0.024,
+      "longest_exact": {
+       "length": 5,
+       "text": "八味丸料加"
+      }
+     },
+     {
+      "id": "XJ-WKSY-C-V1-P100-1",
+      "shared_4grams": 2,
+      "containment": 0.019,
+      "dice": 0.012,
+      "longest_exact": {
+       "length": 5,
+       "text": "八味丸料加"
+      }
+     },
+     {
+      "id": "XJ-WKSY-C-V2-P074-1",
+      "shared_4grams": 2,
+      "containment": 0.019,
+      "dice": 0.02,
+      "longest_exact": {
+       "length": 5,
+       "text": "面目赤色唇"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ08-BYCY20-WYG062-L0063",
+      "shared_4grams": 3,
+      "containment": 0.028,
+      "dice": 0.03,
+      "longest_exact": {
+       "length": 6,
+       "text": "加减八味丸料"
+      }
+     },
+     {
+      "id": "XJ08-BYCY20-WYG068-L0139",
+      "shared_4grams": 3,
+      "containment": 0.028,
+      "dice": 0.039,
+      "longest_exact": {
+       "length": 6,
+       "text": "不數劑而瘡愈"
+      }
+     },
+     {
+      "id": "XJ08-BYCY20-WYG073-L0341",
+      "shared_4grams": 3,
+      "containment": 0.028,
+      "dice": 0.035,
+      "longest_exact": {
+       "length": 6,
+       "text": "加减八味丸料"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG26-L0716",
+      "shared_4grams": 1,
+      "containment": 0.009,
+      "dice": 0.007,
+      "longest_exact": {
+       "length": 4,
+       "text": "八味丸料"
+      }
+     },
+     {
+      "id": "XJ04-WYG27-L0541",
+      "shared_4grams": 1,
+      "containment": 0.009,
+      "dice": 0.014,
+      "longest_exact": {
+       "length": 4,
+       "text": "味丸料加"
+      }
+     },
+     {
+      "id": "XJ04-WYG27-L0935",
+      "shared_4grams": 1,
+      "containment": 0.009,
+      "dice": 0.011,
+      "longest_exact": {
+       "length": 4,
+       "text": "面目赤色"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-XMYLA-WYG023-L0066",
+      "shared_4grams": 4,
+      "containment": 0.037,
+      "dice": 0.053,
+      "longest_exact": {
+       "length": 7,
+       "text": "以加减八味丸料"
+      }
+     },
+     {
+      "id": "XJ08-MYLA-WYG005-L0793",
+      "shared_4grams": 2,
+      "containment": 0.019,
+      "dice": 0.009,
+      "longest_exact": {
+       "length": 5,
+       "text": "八味丸料加"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG012-L0522",
+      "shared_4grams": 2,
+      "containment": 0.019,
+      "dice": 0.018,
+      "longest_exact": {
+       "length": 5,
+       "text": "加减八味丸"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ08-XMYLA-WYG023-L0066",
+    "shared_4grams": 4,
+    "containment": 0.037,
+    "dice": 0.053,
+    "longest_exact": {
+     "length": 7,
+     "text": "以加减八味丸料"
+    },
+    "group": "anthology"
+   },
+   "priority": "weak_or_no_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG107-L0371-E2",
+   "mention_id": "XJ08-ZZZS-WYG107-L0371",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_107.txt",
+    "blob": "d4917ab21bbf53d4167154c6ffc6b521d42074fb",
+    "first_line": 375,
+    "last_line": 379,
+    "start_anchor": "一老人膿清",
+    "end_anchor": "餘而愈"
+   },
+   "role": "context_first_person_attribution_pending",
+   "source_text": "一老人膿清兼作渇脉軟而濇予以為氣血俱虛用八¶\n<pb:KR3e0078_WYG_107-21b>¶\n珍湯加黄耆五味彼不信乃服降火之劑果反作嘔少¶\n食始信服香砂六君子湯四劑嘔止食進仍投前湯月¶\n餘而愈",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-LZWKFH-C-V2-P105-1",
+      "shared_4grams": 56,
+      "containment": 0.889,
+      "dice": 0.882,
+      "longest_exact": {
+       "length": 38,
+       "text": "彼不信乃服降火之劑果反作嘔少食始信服香砂六君子湯四劑嘔止食進仍投前湯月餘而愈"
+      }
+     },
+     {
+      "id": "XJ-LZWKFH-C-V3-P009-1",
+      "shared_4grams": 17,
+      "containment": 0.27,
+      "dice": 0.276,
+      "longest_exact": {
+       "length": 11,
+       "text": "六君子湯四劑嘔止食進仍"
+      }
+     },
+     {
+      "id": "XJ-WKSY-C-V2-P028-1",
+      "shared_4grams": 4,
+      "containment": 0.063,
+      "dice": 0.074,
+      "longest_exact": {
+       "length": 7,
+       "text": "氣血俱虚用八珍"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ08-WYG077-L0369",
+      "shared_4grams": 7,
+      "containment": 0.111,
+      "dice": 0.139,
+      "longest_exact": {
+       "length": 10,
+       "text": "以為氣血俱虚用八珍湯"
+      }
+     },
+     {
+      "id": "XJ08-WKXF-JC-L0289-1",
+      "shared_4grams": 5,
+      "containment": 0.079,
+      "dice": 0.038,
+      "longest_exact": {
+       "length": 8,
+       "text": "香砂六君子湯四劑"
+      }
+     },
+     {
+      "id": "XJ08-WKXF-JC-L0289-2",
+      "shared_4grams": 5,
+      "containment": 0.079,
+      "dice": 0.064,
+      "longest_exact": {
+       "length": 8,
+       "text": "香砂六君子湯四劑"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG26-L0573",
+      "shared_4grams": 4,
+      "containment": 0.063,
+      "dice": 0.053,
+      "longest_exact": {
+       "length": 5,
+       "text": "用八珍湯加"
+      }
+     },
+     {
+      "id": "XJ04-WYG27-L0121",
+      "shared_4grams": 2,
+      "containment": 0.032,
+      "dice": 0.029,
+      "longest_exact": {
+       "length": 5,
+       "text": "用八珍湯加"
+      }
+     },
+     {
+      "id": "XJ04-WYG27-L0130",
+      "shared_4grams": 2,
+      "containment": 0.032,
+      "dice": 0.036,
+      "longest_exact": {
+       "length": 5,
+       "text": "用八珍湯加"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-XMYLA-WYG052-L0380",
+      "shared_4grams": 5,
+      "containment": 0.079,
+      "dice": 0.065,
+      "longest_exact": {
+       "length": 8,
+       "text": "香砂六君子湯四劑"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG021-L0433",
+      "shared_4grams": 3,
+      "containment": 0.048,
+      "dice": 0.038,
+      "longest_exact": {
+       "length": 6,
+       "text": "香砂六君子湯"
+      }
+     },
+     {
+      "id": "XJ08-MYLA-WYG009-L0344",
+      "shared_4grams": 4,
+      "containment": 0.063,
+      "dice": 0.03,
+      "longest_exact": {
+       "length": 5,
+       "text": "用八珍湯加"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ-LZWKFH-C-V2-P105-1",
+    "shared_4grams": 56,
+    "containment": 0.889,
+    "dice": 0.882,
+    "longest_exact": {
+     "length": 38,
+     "text": "彼不信乃服降火之劑果反作嘔少食始信服香砂六君子湯四劑嘔止食進仍投前湯月餘而愈"
+    },
+    "group": "core"
+   },
+   "priority": "strong_text_parallel",
+   "independent_new_case_confirmed": false
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG107-L0371-E3",
+   "mention_id": "XJ08-ZZZS-WYG107-L0371",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_107.txt",
+    "blob": "d4917ab21bbf53d4167154c6ffc6b521d42074fb",
+    "first_line": 379,
+    "last_line": 381,
+    "start_anchor": "一人未潰",
+    "end_anchor": "兼前丸而愈"
+   },
+   "role": "context_attribution_pending",
+   "source_text": "一人未潰兼作渇尺脉大而無力以四物湯¶\n加黄檗知母黄耆麥門四劑而渇減又與加减八味丸¶\n渇止瘡潰更用托裏藥兼前丸而愈",
+   "status": "individual_narrative_extracted_pending_full_identity_review",
+   "matches": {
+    "core": [
+     {
+      "id": "XJ-LZWKFH-C-V2-P106-1",
+      "shared_4grams": 29,
+      "containment": 0.592,
+      "dice": 0.58,
+      "longest_exact": {
+       "length": 17,
+       "text": "未潰兼作渴尺脈大而無力以四物湯加黄"
+      }
+     },
+     {
+      "id": "XJ-LZWKFH-C-V2-P111-1",
+      "shared_4grams": 15,
+      "containment": 0.306,
+      "dice": 0.24,
+      "longest_exact": {
+       "length": 8,
+       "text": "八味丸渴止瘡潰更"
+      }
+     },
+     {
+      "id": "XJ-LZWKFH-C-V6-P010-1",
+      "shared_4grams": 5,
+      "containment": 0.102,
+      "dice": 0.109,
+      "longest_exact": {
+       "length": 8,
+       "text": "無力以四物湯加黄"
+      }
+     }
+    ],
+    "expansion": [
+     {
+      "id": "XJ08-WKXF-JC-L0275-2",
+      "shared_4grams": 3,
+      "containment": 0.061,
+      "dice": 0.056,
+      "longest_exact": {
+       "length": 6,
+       "text": "以四物湯加黄"
+      }
+     },
+     {
+      "id": "XJ08-WKXF-JC-L0531-2",
+      "shared_4grams": 3,
+      "containment": 0.061,
+      "dice": 0.064,
+      "longest_exact": {
+       "length": 6,
+       "text": "以四物湯加黄"
+      }
+     },
+     {
+      "id": "XJ08-WKXF-JC-L0532-1",
+      "shared_4grams": 3,
+      "containment": 0.061,
+      "dice": 0.04,
+      "longest_exact": {
+       "length": 6,
+       "text": "以四物湯加黄"
+      }
+     }
+    ],
+    "xj04_pending_QA": [
+     {
+      "id": "XJ04-WYG28-L0198",
+      "shared_4grams": 1,
+      "containment": 0.02,
+      "dice": 0.02,
+      "longest_exact": {
+       "length": 4,
+       "text": "四物湯加"
+      }
+     }
+    ],
+    "anthology": [
+     {
+      "id": "XJ08-XMYLA-WYG019-L0294",
+      "shared_4grams": 3,
+      "containment": 0.061,
+      "dice": 0.047,
+      "longest_exact": {
+       "length": 6,
+       "text": "脈大而無力以"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG031-L0229",
+      "shared_4grams": 3,
+      "containment": 0.061,
+      "dice": 0.038,
+      "longest_exact": {
+       "length": 6,
+       "text": "與加减八味丸"
+      }
+     },
+     {
+      "id": "XJ08-XMYLA-WYG005-L0422",
+      "shared_4grams": 2,
+      "containment": 0.041,
+      "dice": 0.013,
+      "longest_exact": {
+       "length": 5,
+       "text": "以四物湯加"
+      }
+     }
+    ]
+   },
+   "best": {
+    "id": "XJ-LZWKFH-C-V2-P106-1",
+    "shared_4grams": 29,
+    "containment": 0.592,
+    "dice": 0.58,
+    "longest_exact": {
+     "length": 17,
+     "text": "未潰兼作渴尺脈大而無力以四物湯加黄"
+    },
+    "group": "core"
+   },
+   "priority": "possible_text_parallel",
+   "independent_new_case_confirmed": false
+  }
+ ]
+}
