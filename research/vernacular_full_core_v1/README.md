@@ -386,4 +386,4 @@
 ## VFC-B069 续接记录（固定 CORE 初稿覆盖完成）
 - [VFC-B069.jsonl](batches/VFC-B069.jsonl)：《保婴粹要》卷五惊搐瘰癧、流注、鹤膝风最后17个缺译案，固定提交 `c69a32b43e7110452cb04f425eb54ff210150fe8`，blob `fb44828dd221cc7f3ad9811351c75068394c8fee`。
 - [validation-B069.json](validation-B069.json)：17案冻结正文及字符跨度逐案匹配；1532个唯一案号全部有白话，pending.jsonl 为空；8书分别全覆盖；7个隔离案仍保持检索排除。累计新增模型译解1372案，连同旧160案，固定CORE共1532/1532案有对应白话。L0137-1、L0137-2、L0138、L0139、L0140、L0141为症状片段，不补写未载治法或转归；L0142与《外科枢要》候选重出、L0152与《正体类要》候选重出，均未确认同一患者，保留独立案号；L0142「諸症遂可一二」待校。未新增书影校勘或专家审定。
-- GitHub Actions `validate-corpus`：B068 run `49749036952`、B069 run `49750839240` 在记录时均为 in_progress，最终结论待确认。
+- GitHub Actions `validate-corpus`：B068 run `49749036952` 已 completed/success；B069 run `49750839240` 仍为 in_progress，最终结论待确认。
