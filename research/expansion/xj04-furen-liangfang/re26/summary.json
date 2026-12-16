@@ -1,0 +1,30 @@
+{
+  "batch": "RE26",
+  "parent": "1bdec19fd8b126cb61aedae5d194c4c1b633a711",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "edition": "1654",
+    "sha256_expected": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c"
+  },
+  "ncl_volume": 5,
+  "wyg_volume": 29,
+  "physical_page_range": [
+    192,
+    220
+  ],
+  "pages_screened": 29,
+  "complete_volume_body_screen": true,
+  "completed_chapters": 5,
+  "existing_records_matched": 22,
+  "new_case_count": 0,
+  "coverage": {
+    "complete_body_screen": 4,
+    "total": 24
+  },
+  "notes": [
+    "卷4終見191右，卷5首見192左，卷5終見220左。",
+    "五篇正文實見；二十四種蒸病論新附無序號，後續骨蒸第二、血風第三、冷勞第五。",
+    "家族死亡轉述與署名家屬證詞保留既有邊界與歸屬。",
+    "未逐字校勘；未升級四庫原圖核驗。"
+  ]
+}
