@@ -1,0 +1,38 @@
+{
+  "batch": "RE03",
+  "date": "2026-12-16",
+  "parent": "5eedf714b8f7a4d66ff068ea67e3ccd80f0d5853",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_033.txt",
+    "blob_sha": "02b11fce43703d1a3db0dc8f8782e379061a2be9"
+  },
+  "volume": 33,
+  "physical_lines": 295,
+  "leaf_sides": 32,
+  "sections": 10,
+  "full_narrative_case_candidates": 0,
+  "cross_volume_reference_mentions": 7,
+  "reference_target_volume_counts": {
+    "1": 2,
+    "5": 1,
+    "24": 4
+  },
+  "new_independent_cases_confirmed": 0,
+  "validation": {
+    "reference_span_equality": 7,
+    "unique_ids": 7,
+    "physical_line_coverage": 295,
+    "all_line_characters_partitioned": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "卷33為求嗣門，正文以求子論、受胎禁忌、方藥及勸善故事為主。",
+    "卷33未發現新增完整個別診療敘事；治驗欄7條均明確指向卷1、卷5或卷24，作跨卷引用記錄保存。",
+    "第189–284行多為歷史人物求嗣、行善得子故事，未見具體醫療診察及治療，不納入醫案候選。",
+    "卷33方藥條目屬一般方劑，不轉換為患者醫案。",
+    "7條引用尚未回到目標卷核對原案及既有case_id，不計獨立患者。"
+  ]
+}
