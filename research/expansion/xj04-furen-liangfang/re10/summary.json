@@ -1,0 +1,40 @@
+{
+  "batch": "RE10",
+  "date": "2026-12-16",
+  "parent": "f8888f7c5788f7ce8f4bf60eca7ee6d522822e3a",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_040.txt",
+    "blob_sha": "af4dfa7af697303d0f14472c25e57af342e1921b"
+  },
+  "volume": 40,
+  "physical_lines": 367,
+  "leaf_sides": 40,
+  "sections": 11,
+  "section_record_counts": {
+    "滑胎例第三": 1
+  },
+  "records": 1,
+  "individual_case_narratives": 1,
+  "editorial_layer_candidates": 0,
+  "isolated_or_non_xue_records": 1,
+  "attribution_counts": {
+    "quoted_other_physician_case": 1
+  },
+  "validation": {
+    "source_span_equality": 1,
+    "unique_candidate_ids": 1,
+    "physical_line_coverage": 367,
+    "all_line_characters_partitioned": true,
+    "nonoverlapping_candidate_spans": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "全卷逐行篩查；主要內容為坐月、産前備物、方位表與符訣等。",
+    "河陽公主與南山道人短敘事獨立隔離；不推定服方後結局。",
+    "第98–100行假如為假設例證；第111–114行一般性論述；第343–351行屢試有驗為泛稱，均非個別醫案。",
+    "未影校、跨書去重或專家終審。"
+  ]
+}
