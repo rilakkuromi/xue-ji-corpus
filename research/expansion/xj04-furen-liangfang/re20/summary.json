@@ -1,0 +1,34 @@
+{
+  "batch": "RE20",
+  "parent": "dbe2618d9d7f0d2c6f28d7a52a37054c779ba6d7",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "edition": "1654承應三年",
+    "expected_sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+    "pdf_pages": 784,
+    "coordinate_system": "1-based PDF physical page; left/right as viewed"
+  },
+  "directly_read_pages": [
+    195,
+    560,
+    561,
+    562,
+    563,
+    701,
+    702
+  ],
+  "targeted_exceptions_addressed": 3,
+  "new_case_count": 0,
+  "independent_witness_cases_matched": 1,
+  "coverage": {
+    "catalog_volume_boundary": 24,
+    "complete_volume_body_screen": 0,
+    "total": 24
+  },
+  "limitations": [
+    "本批僅查目錄疑點及鄰接一案；未全卷篩查，不能推定沒有其他增補。",
+    "未把不同版本的平行圖讀計為四庫原圖核驗。",
+    "卷16題號依圖讀為第十，與四庫第十一不同；後續可複核。",
+    "未重新發布或複製館藏影像，保留既有原件位置。"
+  ]
+}
