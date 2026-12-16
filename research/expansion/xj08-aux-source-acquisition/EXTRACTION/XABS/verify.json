@@ -1,0 +1,58 @@
+{
+  "html_blocks": 515,
+  "txt_lines": 517,
+  "section_counts": {
+    "書目": 3,
+    "序一": 3,
+    "序二": 3,
+    "卷上": 232,
+    "卷下": 276
+  },
+  "chapter_counts": {
+    "卷上": 9,
+    "卷下": 12
+  },
+  "commentary_marker_counts": {
+    "卷上": 109,
+    "卷下": 129
+  },
+  "all_blocks_mapped": true,
+  "differences": [
+    {
+      "txt_line": 322,
+      "block": 320,
+      "section": "卷下",
+      "chapter": "脾腎虧損頭眩痰氣等症",
+      "kind": "body_unclassified",
+      "git_html_line": 342,
+      "web_html_line": 396,
+      "identical_text": 0,
+      "difference": [
+        {
+          "git_codepoint_column": 4,
+          "web_codepoint_column": 4,
+          "git": "録",
+          "web": "錄"
+        }
+      ]
+    },
+    {
+      "txt_line": 394,
+      "block": 392,
+      "section": "卷下",
+      "chapter": "脾肺腎虧損小便自遺淋澀等症",
+      "kind": "body_unclassified",
+      "git_html_line": 417,
+      "web_html_line": 471,
+      "identical_text": 0,
+      "difference": [
+        {
+          "git_codepoint_column": 17,
+          "web_codepoint_column": 17,
+          "git": "廁",
+          "web": "厠"
+        }
+      ]
+    }
+  ]
+}

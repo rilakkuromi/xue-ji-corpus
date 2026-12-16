@@ -1,0 +1,44 @@
+{
+  "retrieved": "2026-12-16",
+  "official_git_commit": "4e95fff6c57bad2401bff023b64c1d59caa41503",
+  "official_source_blob": "ca02891acb3b96902405dd669bec046c1871c213",
+  "web_etag": "\"6af44958-a7788\"",
+  "files": {
+    "git-source.html": {
+      "bytes": 271938,
+      "sha256": "7da7d6bd131384d5ec7dbb47d5285c1eb180e25abb1e147214370cdae7355699"
+    },
+    "original.html": {
+      "bytes": 685960,
+      "sha256": "8e1dcf70ece088ad3204909b5cff24655bd1b0ed05207b21e1576edf79f14f9e"
+    },
+    "xabs-source.txt": {
+      "bytes": 268067,
+      "sha256": "8c97e6612c31868a217183ba7577c0b601562d60d2189a3f8e8032cf54061ef8"
+    },
+    "xabs-web.txt": {
+      "bytes": 268067,
+      "sha256": "743b8fc7336de24c645618d81a91ded354c0075c7191f36777cc8334024f3953"
+    },
+    "line-map.tsv": {
+      "bytes": 40466,
+      "sha256": "4185c2cda937b8cc5f4dd05b473f702115f3d6dd4c84612f8c6eda57890171c4"
+    },
+    "verify.json": {
+      "bytes": 1204,
+      "sha256": "46af40141bc411b27ecca2d630b315b67ffa7cbd473e5845c3b4299831f71685"
+    },
+    "verify_extract.py": {
+      "bytes": 2988,
+      "sha256": "1c35b8dc48dc374a5d65c087a93c9d8e50b821f656c4da52432a72e96307ebdd"
+    },
+    "README.md": {
+      "bytes": 2508,
+      "sha256": "e27e7b76489ab1f5c6af509f983b133c1b01e7b6e73d8ee76fbab2b3ef2adcb5"
+    },
+    "SHA256SUMS": {
+      "bytes": 640,
+      "sha256": "3febbbebc77c5bc30e19aa2814d9681a7aa436ff5edcd465e3bf993825dbe565"
+    }
+  }
+}
