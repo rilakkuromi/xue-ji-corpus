@@ -1,0 +1,48 @@
+{
+  "batch": "RE15",
+  "date": "2026-12-16",
+  "parent": "2ed008dc795dedbddc325173bbf126c2c302888a",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_045.txt",
+    "blob_sha": "126064473a6e0bd375a17ccff03d3d42372f3620"
+  },
+  "volume": 45,
+  "physical_lines": 349,
+  "leaf_sides": 38,
+  "sections": 10,
+  "section_record_counts": {
+    "産後口乾痞悶方論第一": 2,
+    "産後血渴方論第一": 1,
+    "産後乍寒乍熱方論第三": 2,
+    "産後瘧疾方論第四": 3,
+    "産後腹脹嘔吐方論第八": 1,
+    "産後嘔逆不食方論第九": 1,
+    "産後霍亂方論第十": 2
+  },
+  "records": 12,
+  "individual_case_narratives": 12,
+  "editorial_layer_candidates": 12,
+  "isolated_or_non_xue_records": 0,
+  "attribution_counts": {
+    "editorial_first_person_case_candidate": 7,
+    "editorial_added_case_candidate_treating_person_uncertain": 5
+  },
+  "xj08_parallel_links": 1,
+  "validation": {
+    "source_span_equality": 12,
+    "unique_candidate_ids": 12,
+    "physical_line_coverage": 349,
+    "all_line_characters_partitioned": true,
+    "nonoverlapping_candidate_spans": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "全卷逐行篩查；卷45第二篇原文仍作第一，保留原標題，不默改。",
+    "第137行見小産為主題互參，未見具體患者指向，不列新增病例引用。",
+    "B75原著平行284–290行已納入正常候選；案末反事實評論另存原文跨度，不作已發生病程。",
+    "未影校、跨書去重或專家終審。"
+  ]
+}
