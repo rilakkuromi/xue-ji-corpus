@@ -1,0 +1,479 @@
+{
+  "batch": "B79",
+  "date": "2026-12-16",
+  "source": {
+    "url": "https://jicheng.tw/tcm/book/%E8%96%9B%E6%A1%88%E8%BE%A8%E7%96%8F/index.html",
+    "source_status": "live HTML web reading, no fixed bytes; tool line numbers not printed folios",
+    "attribution": "中醫笈成；頁首薛己撰、錢臨疏；民國序稱無名氏，待版本實證",
+    "copyright_url": "https://jicheng.tw/tcm/copyright.html",
+    "license_findings": "公眾領域文本的網站編輯採CC0；個別頁面聲明優先；原件圖像權利另核",
+    "download_url": "https://jicheng.tw/tcm/download.html",
+    "source_repository": "https://gitlab.com/jicheng",
+    "download_attempt": "container HTTPS DNS resolution failed for jicheng.tw; no byte-level copy or hash",
+    "alternate_catalogue_lead": "https://www.guoxuedashi.com/shumu/489545m.html (search listing only, page inaccessible; no image obtained)"
+  },
+  "coverage": {
+    "lines": [
+      280,
+      397
+    ],
+    "upper_volume_complete": true,
+    "lower_volume_started": 369,
+    "sections": [
+      {
+        "title": "脾胃虧損停食泄瀉等症",
+        "heading": 280,
+        "end": 324,
+        "case_positions": 14,
+        "case_paragraphs": 14
+      },
+      {
+        "title": "脾胃虧損停食痢疾等症",
+        "heading": 325,
+        "end": 368,
+        "case_positions": 15,
+        "case_paragraphs": 14
+      },
+      {
+        "title": "脾胃虧損瘧疾寒熱等症",
+        "heading": 370,
+        "end": 397,
+        "case_positions": 9,
+        "case_paragraphs": 9
+      }
+    ],
+    "records": 38,
+    "case_paragraphs": 37,
+    "commentary_paragraphs": 37,
+    "prior_reported_positions": 83,
+    "cumulative_positions": 121,
+    "progress_by_web_line": 0.4883148831488315,
+    "next_heading_line": 398,
+    "next_heading": "脾肺虧損咳嗽痰喘等症"
+  },
+  "records": [
+    {
+      "candidate_id": "XJ08-XABS-JC-L0282",
+      "section": "脾胃虧損停食泄瀉等症",
+      "case_line": 282,
+      "commentary_line": 284,
+      "patient_label": "劉華甫",
+      "note": "案後通論另層",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0286",
+      "section": "脾胃虧損停食泄瀉等症",
+      "case_line": 286,
+      "commentary_line": 287,
+      "patient_label": "柴黼庵",
+      "note": "案後通論另層",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0289",
+      "section": "脾胃虧損停食泄瀉等症",
+      "case_line": 289,
+      "commentary_line": 290,
+      "patient_label": "錢可久",
+      "note": "疏中脈象為推論",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0292",
+      "section": "脾胃虧損停食泄瀉等症",
+      "case_line": 292,
+      "commentary_line": 293,
+      "patient_label": "儒者",
+      "note": "疏中體徵為推論",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0295",
+      "section": "脾胃虧損停食泄瀉等症",
+      "case_line": 295,
+      "commentary_line": 297,
+      "patient_label": "男子",
+      "note": "疏者懷疑有脫文；不得補造泄瀉症",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0298",
+      "section": "脾胃虧損停食泄瀉等症",
+      "case_line": 298,
+      "commentary_line": 299,
+      "patient_label": "羽士",
+      "note": "先拒從後接受；案後通論另層",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0300",
+      "section": "脾胃虧損停食泄瀉等症",
+      "case_line": 300,
+      "commentary_line": 301,
+      "patient_label": "朱紹",
+      "note": "署名患者證言；三年前與本次病程不拆",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0303",
+      "section": "脾胃虧損停食泄瀉等症",
+      "case_line": 303,
+      "commentary_line": 304,
+      "patient_label": "高如齋",
+      "note": "復發同一敘事",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0306",
+      "section": "脾胃虧損停食泄瀉等症",
+      "case_line": 306,
+      "commentary_line": 308,
+      "patient_label": "楊舉先",
+      "note": "連續三階段",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0309",
+      "section": "脾胃虧損停食泄瀉等症",
+      "case_line": 309,
+      "commentary_line": 311,
+      "patient_label": "楊立之",
+      "note": "案後通論另層",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0313",
+      "section": "脾胃虧損停食泄瀉等症",
+      "case_line": 313,
+      "commentary_line": 315,
+      "patient_label": "沈大尹",
+      "note": "復發同一敘事",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0316",
+      "section": "脾胃虧損停食泄瀉等症",
+      "case_line": 316,
+      "commentary_line": 318,
+      "patient_label": "儒者",
+      "note": "後續問答同一人",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0320",
+      "section": "脾胃虧損停食泄瀉等症",
+      "case_line": 320,
+      "commentary_line": 321,
+      "patient_label": "屠九峰",
+      "note": "拒治死亡；嗜酒為疏者推論",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0322",
+      "section": "脾胃虧損停食泄瀉等症",
+      "case_line": 322,
+      "commentary_line": 324,
+      "patient_label": "儒者",
+      "note": "復發同一敘事；案後通論另層",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0327",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 327,
+      "commentary_line": 329,
+      "patient_label": "崔司空",
+      "note": "後續症狀同一病程",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0331",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 331,
+      "commentary_line": 333,
+      "patient_label": "羅給事",
+      "note": "非明示痢疾；泛稱多人死亡不拆案",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0334",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 334,
+      "commentary_line": 336,
+      "patient_label": "顧東江",
+      "note": "疏文另論治法",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0338",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 338,
+      "commentary_line": 339,
+      "patient_label": "邊華泉",
+      "note": "自服前藥與診療分層",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0341",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 341,
+      "commentary_line": 342,
+      "patient_label": "曲汝為",
+      "note": "疏中舊積為推論",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0344",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 344,
+      "commentary_line": 345,
+      "patient_label": "汪天錫",
+      "note": "疏中推論非實測",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0347",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 347,
+      "commentary_line": 348,
+      "patient_label": "薛允頫",
+      "note": "不可因姓薛混同醫者",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0350",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 350,
+      "commentary_line": 351,
+      "patient_label": "上舍",
+      "note": "疏中前後案互引不另計",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0353",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 353,
+      "commentary_line": 355,
+      "patient_label": "老人",
+      "note": "案中數量疑字待校",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0356",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 356,
+      "commentary_line": 357,
+      "patient_label": "老婦",
+      "note": "多階段同一敘事",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0358-01",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 358,
+      "commentary_line": 360,
+      "patient_label": "敘事者先母",
+      "note": "與下列比較患者同段，分開角色",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0358-02",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 358,
+      "commentary_line": 360,
+      "patient_label": "石閣老太夫人",
+      "note": "同段另一患者；他人診治，記不起，未載詳病程",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0361",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 361,
+      "commentary_line": 362,
+      "patient_label": "陳梓圓",
+      "note": "拒從後死亡；評疏另擬治法",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0364",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 364,
+      "commentary_line": 365,
+      "patient_label": "王荊山",
+      "note": "疏中比較其他病例，非新增症狀",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0367",
+      "section": "脾胃虧損停食痢疾等症",
+      "case_line": 367,
+      "commentary_line": 368,
+      "patient_label": "李宜春",
+      "note": "原案脾／疏文肝之表述待核",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0371",
+      "section": "脾胃虧損瘧疾寒熱等症",
+      "case_line": 371,
+      "commentary_line": 372,
+      "patient_label": "朱省庵",
+      "note": "案後通論另層；疏者明示不同意先補後辨六經之次序",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0374",
+      "section": "脾胃虧損瘧疾寒熱等症",
+      "case_line": 374,
+      "commentary_line": 375,
+      "patient_label": "曹時用",
+      "note": "疏中其他泛論不另計",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0377",
+      "section": "脾胃虧損瘧疾寒熱等症",
+      "case_line": 377,
+      "commentary_line": 378,
+      "patient_label": "儒者後任縣尹",
+      "note": "跨季與任職後復發同一敘事",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0380",
+      "section": "脾胃虧損瘧疾寒熱等症",
+      "case_line": 380,
+      "commentary_line": 381,
+      "patient_label": "上舍",
+      "note": "反覆季節性發作同一敘事",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0383",
+      "section": "脾胃虧損瘧疾寒熱等症",
+      "case_line": 383,
+      "commentary_line": 384,
+      "patient_label": "婦人",
+      "note": "案後泛論另層",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0386",
+      "section": "脾胃虧損瘧疾寒熱等症",
+      "case_line": 386,
+      "commentary_line": 387,
+      "patient_label": "馬志卿",
+      "note": "疏者理論不作實測",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0389",
+      "section": "脾胃虧損瘧疾寒熱等症",
+      "case_line": 389,
+      "commentary_line": 391,
+      "patient_label": "婦人",
+      "note": "疏者對用藥前情況為推論",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0393",
+      "section": "脾胃虧損瘧疾寒熱等症",
+      "case_line": 393,
+      "commentary_line": 394,
+      "patient_label": "婦人",
+      "note": "與上一例分開",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    },
+    {
+      "candidate_id": "XJ08-XABS-JC-L0396",
+      "section": "脾胃虧損瘧疾寒熱等症",
+      "case_line": 396,
+      "commentary_line": 397,
+      "patient_label": "婦人",
+      "note": "復怒後病程不拆，疏中推論分開",
+      "case_text_status": "external_source_located_not_archived",
+      "commentary_status": "separate_editorial_layer",
+      "comparison_status": "pending_collection_freeze"
+    }
+  ],
+  "limitations": [
+    "定位索引，不是完整案文入庫；原始電子源文件尚未下載",
+    "未對圖、未比對全庫、未確認獨立病例或親診",
+    "前批83處是歷史報告數，本輪未重驗其內容"
+  ]
+}
