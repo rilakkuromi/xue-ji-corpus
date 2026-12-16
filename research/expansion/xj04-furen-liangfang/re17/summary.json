@@ -1,0 +1,53 @@
+{
+  "batch": "RE17",
+  "date": "2026-12-16",
+  "parent": "f6a0f171ea5cb3baa3d4d7bb1fa89c957ea4e6c6",
+  "source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "path": "KR3e0070_047.txt",
+    "blob_sha": "188561fb05f17ce1a884bd5c2999a128b49bd776"
+  },
+  "volume": 47,
+  "physical_lines": 403,
+  "leaf_sides": 44,
+  "sections": 14,
+  "section_record_counts": {
+    "産後痢疾作渇方論第一": 2,
+    "産後大便秘澁方論第二": 4,
+    "産後大小便不通方論第三": 1,
+    "産後遺糞方第四": 2,
+    "産後諸淋方論第五": 1,
+    "産後小便頻數方論第六": 2,
+    "産後小便不禁方第七": 1,
+    "産後小便出血方論第八": 5,
+    "産後隂脱玉門不閉方論第九": 9,
+    "婦人隂蝕疳方論第十": 1,
+    "産後乳少或止方論第十一": 1,
+    "産後乳出方論第十二": 1
+  },
+  "records": 30,
+  "individual_case_narratives": 30,
+  "editorial_layer_candidates": 30,
+  "isolated_or_non_xue_records": 0,
+  "attribution_counts": {
+    "editorial_first_person_case_candidate": 7,
+    "editorial_added_case_candidate_treating_person_uncertain": 23
+  },
+  "cross_volume_reference_mentions": 1,
+  "validation": {
+    "source_span_equality": 30,
+    "unique_candidate_ids": 30,
+    "physical_line_coverage": 403,
+    "all_line_characters_partitioned": true,
+    "nonoverlapping_candidate_spans": true,
+    "scan_reviews": 0,
+    "expert_reviews": 0
+  },
+  "screening_notes": [
+    "全卷逐行篩查。",
+    "卷47與卷41五條高度平行，保留兩處文獻位置，僅登記關聯。",
+    "第368行吹乳治驗引用二十四卷，不列新增病例。",
+    "未影校、跨書去重或專家終審。"
+  ]
+}
