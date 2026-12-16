@@ -1,0 +1,420 @@
+{
+  "batch": "B84",
+  "scope": "卷56及63六個原文窗口",
+  "source_commit": "c58fd1eb04113ee9a2981160effbed238ffe8435",
+  "window_ids": [
+    "XJ08-ZZZS-WYG056-W0485",
+    "XJ08-ZZZS-WYG056-W0732",
+    "XJ08-ZZZS-WYG056-W0840",
+    "XJ08-ZZZS-WYG063-W0149",
+    "XJ08-ZZZS-WYG063-W0688",
+    "XJ08-ZZZS-WYG063-W0804"
+  ],
+  "counts": {
+    "windows": 6,
+    "narratives": 16
+  },
+  "records": [
+    {
+      "id": "XJ08-ZZZS-WYG056-L0509-C1",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_056.txt",
+        "blob": "3c2f94ac19c513502f1cb6b4a1ca43812355d6f3",
+        "first_line": 485,
+        "last_line": 541
+      },
+      "window_id": "XJ08-ZZZS-WYG056-W0485",
+      "span": {
+        "start": {
+          "line": 509,
+          "column": 1
+        },
+        "end": {
+          "line": 513,
+          "column": 17
+        }
+      },
+      "source_text": "薛一婦人面黄或赤覺腰間或臍下作痛四肢困倦煩熱不安經行先發寒熱兩肋如束血湧如崩此脾胃虧損元氣下陷與相火溼熱所致用補中益氣加防風芍藥炒黑黄檗間以歸脾湯調補而血始歸經",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG056-L0525-C1",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_056.txt",
+        "blob": "3c2f94ac19c513502f1cb6b4a1ca43812355d6f3",
+        "first_line": 485,
+        "last_line": 541
+      },
+      "window_id": "XJ08-ZZZS-WYG056-W0485",
+      "span": {
+        "start": {
+          "line": 525,
+          "column": 1
+        },
+        "end": {
+          "line": 528,
+          "column": 7
+        }
+      },
+      "source_text": "薛一婦人久患血崩肢體消痩飲食到口但聞腥臊口出津液强食少許腹中作脹此血枯之證肺肝脾胃虧損之患用八珍湯烏賊魚骨圓兼服兩月而經行百餘劑而康寧如舊矣",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG056-L0756-C11",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_056.txt",
+        "blob": "3c2f94ac19c513502f1cb6b4a1ca43812355d6f3",
+        "first_line": 732,
+        "last_line": 788
+      },
+      "window_id": "XJ08-ZZZS-WYG056-W0732",
+      "span": {
+        "start": {
+          "line": 756,
+          "column": 11
+        },
+        "end": {
+          "line": 765,
+          "column": 20
+        }
+      },
+      "source_text": "薛一婦人年將七十素有肝脾之證每作則飲食不進或胸膈不利或中脘作痛或大便作㵼或小便不利余用逍遥散加山梔茯神逺志木香而愈後憂女孀居不時吐紫血其病毎作先倦怠而後發熱經曰積憂傷肺積思傷脾肺布葉舉是令子母俱病不能攝血歸經而致前證遂以前藥加炒黑黄連三分呉茱茰二分頓愈復因怒吐赤血甚多燥渴垂死此血脱也法當補氣乃用人參一兩苓术當歸各三錢陳皮炮黑乾薑各二錢炙草木香各錢一劑頓止",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG056-L0766-C1",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_056.txt",
+        "blob": "3c2f94ac19c513502f1cb6b4a1ca43812355d6f3",
+        "first_line": 732,
+        "last_line": 788
+      },
+      "window_id": "XJ08-ZZZS-WYG056-W0732",
+      "span": {
+        "start": {
+          "line": 766,
+          "column": 1
+        },
+        "end": {
+          "line": 771,
+          "column": 7
+        }
+      },
+      "source_text": "一婦人年六十四久鬱怒頭痛寒熱春間乳内時痛服流氣飲之類益甚不時有血如經行又大驚恐飲食不進夜寐不寧乳腫及兩脇焮痛如炙午後色赤余以為肝脾鬱火血燥先以逍遥散加酒炒黑龍膽一錢山梔一錢半二劑腫痛頓退又二劑而全消再用歸脾加炒梔貝母諸證悉愈",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG056-L0771-C9",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_056.txt",
+        "blob": "3c2f94ac19c513502f1cb6b4a1ca43812355d6f3",
+        "first_line": 732,
+        "last_line": 788
+      },
+      "window_id": "XJ08-ZZZS-WYG056-W0732",
+      "span": {
+        "start": {
+          "line": 771,
+          "column": 9
+        },
+        "end": {
+          "line": 775,
+          "column": 2
+        }
+      },
+      "source_text": "一婦人因怒崩血久不已面青黄而或赤此肝木制脾土而血虚也用小柴胡合四物以清肝火生肝血又用歸脾補中二湯以益脾氣生肝血而瘥",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG056-L0777-C17",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_056.txt",
+        "blob": "3c2f94ac19c513502f1cb6b4a1ca43812355d6f3",
+        "first_line": 732,
+        "last_line": 788
+      },
+      "window_id": "XJ08-ZZZS-WYG056-W0732",
+      "span": {
+        "start": {
+          "line": 777,
+          "column": 17
+        },
+        "end": {
+          "line": 785,
+          "column": 6
+        }
+      },
+      "source_text": "一婦人性急每怒非太陽耳項喉齒胸乳作痛則胸滿吞酸吐㵼少食經行不止此皆肝火之證肝自病則外證見土受尅則内證作若目病見用四物加白术茯苓柴胡炒梔炒龍膽若内證作用四君子加柴胡芍藥神麯呉茱茰炒過黄連諸證漸愈惟月經不止是血分有熱脾氣尚虚以逍遥散倍用白术茯苓陳皮又以補中益氣加酒炒芍藥兼服而調",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG056-L0864-C1",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_056.txt",
+        "blob": "3c2f94ac19c513502f1cb6b4a1ca43812355d6f3",
+        "first_line": 840,
+        "last_line": 896
+      },
+      "window_id": "XJ08-ZZZS-WYG056-W0840",
+      "span": {
+        "start": {
+          "line": 864,
+          "column": 1
+        },
+        "end": {
+          "line": 874,
+          "column": 7
+        }
+      },
+      "source_text": "薛表弟方健甫内五十嵗辛丑患血崩諸藥罔效壬寅八月身熱體痛頭暈涕出吐痰少食衆作火治展轉發熱絶粒數日余診之曰脾胃久虚過服寒藥中病未已寒病復起遂用八味丸料一服翌早遂索粥數匙再服食倍熱減痛止乃服八味丸而愈癸夘秋因勞役憂怒甲辰夏病復作胸飽發熱脊痛腰疼神氣怫鬱或作内傷或作中暑崩血便血煩渴引飲粒米不進昏憒時作脉洪大按之微弱此無根之火内虚寒而外假熱也以十全大補加附子一劑遂食粥三四匙崩血漸減日服八味丸始得全愈",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG056-L0874-C9",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_056.txt",
+        "blob": "3c2f94ac19c513502f1cb6b4a1ca43812355d6f3",
+        "first_line": 840,
+        "last_line": 896
+      },
+      "window_id": "XJ08-ZZZS-WYG056-W0840",
+      "span": {
+        "start": {
+          "line": 874,
+          "column": 9
+        },
+        "end": {
+          "line": 878,
+          "column": 9
+        }
+      },
+      "source_text": "大尹王天成之内久患崩自服四物涼血之劑或作或輟因怒發熱其血不止服前藥不應乃主降火更加腹脇大痛手足俱冷余曰此脾胃虚寒所致先用附子理中湯體熱痛止又用濟生歸脾補中益氣二湯崩血頓愈",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG056-L0878-C20",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_056.txt",
+        "blob": "3c2f94ac19c513502f1cb6b4a1ca43812355d6f3",
+        "first_line": 840,
+        "last_line": 896
+      },
+      "window_id": "XJ08-ZZZS-WYG056-W0840",
+      "span": {
+        "start": {
+          "line": 878,
+          "column": 20
+        },
+        "end": {
+          "line": 884,
+          "column": 5
+        }
+      },
+      "source_text": "錦衣楊永興之内患前證過服寒涼之劑其證益甚更加肚腹痞悶飲食不入發熱煩燥脉洪大而虚余曰此脾經氣血虚而發燥也當急用八珍湯加炮薑以温補之緩則不救不信乃服止血降火之劑虚證蜂起始信余言緩不及治矣",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG063-L0175-C9",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_063.txt",
+        "blob": "36b7b2859d4a84de2c75b9264d734314fa839da3",
+        "first_line": 149,
+        "last_line": 205
+      },
+      "window_id": "XJ08-ZZZS-WYG063-W0149",
+      "span": {
+        "start": {
+          "line": 175,
+          "column": 9
+        },
+        "end": {
+          "line": 181,
+          "column": 15
+        }
+      },
+      "source_text": "一婦人五月間患痢日夜無度小腹墜痛發熱惡寒余以為脾氣虚弱用六君子湯送香連丸二服漸愈仍以前湯送四神丸四服全愈至七月終怠惰嗜臥四肢不收體重節痛口苦乾燥飲食無味大便不實小便頻數灑浙惡寒悽慘不樂此肺熱脾胃虚而陽氣不伸也用升陽益胃湯而痊",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG063-L0714-C11",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_063.txt",
+        "blob": "36b7b2859d4a84de2c75b9264d734314fa839da3",
+        "first_line": 688,
+        "last_line": 744
+      },
+      "window_id": "XJ08-ZZZS-WYG063-W0688",
+      "span": {
+        "start": {
+          "line": 714,
+          "column": 11
+        },
+        "end": {
+          "line": 720,
+          "column": 2
+        }
+      },
+      "source_text": "一婦人隂中突出如菌四圍腫痛小便頻數内熱晡熱似痒似痛小便重墜此肝脾鬱結盖肝火濕熱而腫痛脾虚下陷而重墜也先以補中益氣加山栀茯苓車前子青皮以清肝火升脾氣更以加味歸脾湯調理脾鬱外以生豬脂和藜蘆末塗之而收",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG063-L0720-C4",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_063.txt",
+        "blob": "36b7b2859d4a84de2c75b9264d734314fa839da3",
+        "first_line": 688,
+        "last_line": 744
+      },
+      "window_id": "XJ08-ZZZS-WYG063-W0688",
+      "span": {
+        "start": {
+          "line": 720,
+          "column": 4
+        },
+        "end": {
+          "line": 724,
+          "column": 8
+        }
+      },
+      "source_text": "一婦人隂中挺出五寸許悶痛重墜水出淋漓小便濇滯夕與龍膽瀉肝湯分利濕熱朝與補中益氣湯升補脾氣諸證漸愈再與歸脾湯加山梔茯苓川芎黄蘗間服調理而愈後因勞役或怒氣下部濕痒小水不利仍用前藥即愈",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG063-L0828-C7",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_063.txt",
+        "blob": "36b7b2859d4a84de2c75b9264d734314fa839da3",
+        "first_line": 804,
+        "last_line": 860
+      },
+      "window_id": "XJ08-ZZZS-WYG063-W0804",
+      "span": {
+        "start": {
+          "line": 828,
+          "column": 7
+        },
+        "end": {
+          "line": 829,
+          "column": 19
+        }
+      },
+      "source_text": "薛一婦人每交接出血作痛此肝火動脾而不能攝血用補中益氣濟生歸脾二湯而愈",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG063-L0839-C7",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_063.txt",
+        "blob": "36b7b2859d4a84de2c75b9264d734314fa839da3",
+        "first_line": 804,
+        "last_line": 860
+      },
+      "window_id": "XJ08-ZZZS-WYG063-W0804",
+      "span": {
+        "start": {
+          "line": 839,
+          "column": 7
+        },
+        "end": {
+          "line": 843,
+          "column": 1
+        }
+      },
+      "source_text": "薛治一婦人交接出血作痛發熱口渴欲嘔或用寒涼藥前證益甚不時作嘔飲食少思形體日瘦余曰證屬肝火而藥復傷脾所致也先用六君加山梔柴胡脾胃健而諸證愈又用加味逍遥散而形氣復",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG063-L0843-C3",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_063.txt",
+        "blob": "36b7b2859d4a84de2c75b9264d734314fa839da3",
+        "first_line": 804,
+        "last_line": 860
+      },
+      "window_id": "XJ08-ZZZS-WYG063-W0804",
+      "span": {
+        "start": {
+          "line": 843,
+          "column": 3
+        },
+        "end": {
+          "line": 848,
+          "column": 19
+        }
+      },
+      "source_text": "一婦人隂腫下墜悶痛出水胸腹不利小便頻數内熱晡熱口苦耳鳴此肝脾火證用小柴胡加車前膽草苓术升麻二劑稍愈又用加味逍遥加升麻數劑漸愈乃以加味歸脾加升麻柴胡并補中益氣加山梔數劑頓愈仍用加味逍遥加味歸脾二藥調理全愈",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    },
+    {
+      "id": "XJ08-ZZZS-WYG063-L0848-C21",
+      "source": {
+        "repository": "kanripo/KR3e0078",
+        "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+        "path": "KR3e0078_063.txt",
+        "blob": "36b7b2859d4a84de2c75b9264d734314fa839da3",
+        "first_line": 804,
+        "last_line": 860
+      },
+      "window_id": "XJ08-ZZZS-WYG063-W0804",
+      "span": {
+        "start": {
+          "line": 848,
+          "column": 21
+        },
+        "end": {
+          "line": 852,
+          "column": 21
+        }
+      },
+      "source_text": "一婦人患前證熱痛或用寒涼敗毒藥飲食不入時欲作嘔小腹重墜余謂此脾胃復損元氣下陷先用補中益氣湯加炮薑二劑重墜頓愈又加茯苓半夏二十餘劑而愈乃以歸脾湯少加柴胡升麻并六味地黄丸而康",
+      "role": "薛氏署名或相鄰承接候選，最終歸屬待核",
+      "status": "first_pass_boundary"
+    }
+  ],
+  "limitations": "僅收集薛氏署名及承接案段；他醫案、方論保留於原窗口；不宣稱完整卷或最終歸屬。"
+}
