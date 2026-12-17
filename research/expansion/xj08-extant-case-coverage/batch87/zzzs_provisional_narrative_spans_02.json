@@ -1,0 +1,152 @@
+{
+ "batch": "B87",
+ "description": "Machine candidate spans; selected internal boundary and attribution annotations, all pending final review.",
+ "part": 2,
+ "parts": 2,
+ "records": [
+  {
+   "candidate_id": "XJ08-ZZZS-WYG117-B87-W0413-A001-M",
+   "anchor_id": "XJ08-ZZZS-WYG117-B87-W0413-A001",
+   "window_id": "XJ08-ZZZS-WYG117-B87-W0413",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_117.txt",
+    "blob": "d4d135c0fef1cd7cf35549cd03d01966b09470ec",
+    "first_line": 453,
+    "last_line": 455
+   },
+   "start_column": 13,
+   "end_column_inclusive": 21,
+   "raw_start": 871,
+   "raw_end_exclusive": 925,
+   "normalized_text": "一男子臉患肬初如赤椹雜用敷貼之藥翻張如菌又用腐蝕焮大如瘤此足三隂經虛症悉具始以補脾肺生肝腎等劑而尋愈",
+   "source_text": "一男子臉患肬初如¶\n赤椹雜用敷貼之藥翻張如菌又用腐蝕焮大如瘤此¶\n足三隂經虛症悉具始以補脾肺生肝腎等劑而尋愈",
+   "preceding_anchor_context": "矣乃與六味地黄丸服之二年白點自退肬亦不生",
+   "next_patient_anchor": "一男子",
+   "attribution_status": "unadjudicated_adjacent_candidate",
+   "boundary_status": "mechanical_next_patient_marker_and_terminal_outcome",
+   "identity_status": "not_deduplicated"
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG117-B87-W0413-A002-M",
+   "anchor_id": "XJ08-ZZZS-WYG117-B87-W0413-A002",
+   "window_id": "XJ08-ZZZS-WYG117-B87-W0413",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_117.txt",
+    "blob": "d4d135c0fef1cd7cf35549cd03d01966b09470ec",
+    "first_line": 456,
+    "last_line": 462
+   },
+   "start_column": 2,
+   "end_column_inclusive": 18,
+   "raw_start": 928,
+   "raw_end_exclusive": 1086,
+   "normalized_text": "一男子小腹中一塊不時攻痛或用行氣化痰等藥不應或以為血鼈服行氣逐血之劑後手背結一肬子漸長寸許形如鼈状肢節間如豆大者甚多彼泥鼈子行發於外亦用行血虚證悉至左尺洪數關脉洪數弦余以為腎水不能生肝木以致肝火血燥而筋攣用六味地黄丸生腎水滋肝血三月餘諸症悉愈",
+   "source_text": "一男子小腹中一塊不時攻痛或用行氣化痰等藥¶\n<pb:KR3e0078_WYG_117-26a>¶\n不應或以為血鼈服行氣逐血之劑後手背結一肬子¶\n漸長寸許形如鼈状肢節間如豆大者甚多彼泥鼈¶\n子行發於外亦用行血虚證悉至左尺洪數關脉洪數¶\n弦余以為腎水不能生肝木以致肝火血燥而筋攣用¶\n六味地黄丸生腎水滋肝血三月餘諸症悉愈",
+   "preceding_anchor_context": "三隂經虛症悉具始以補脾肺生肝腎等劑而尋愈",
+   "next_patient_anchor": "一男子",
+   "attribution_status": "unadjudicated_adjacent_candidate",
+   "boundary_status": "mechanical_next_patient_marker_and_terminal_outcome",
+   "identity_status": "not_deduplicated"
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG117-B87-W0673-A001-M",
+   "anchor_id": "XJ08-ZZZS-WYG117-B87-W0673-A001",
+   "window_id": "XJ08-ZZZS-WYG117-B87-W0673",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_117.txt",
+    "blob": "d4d135c0fef1cd7cf35549cd03d01966b09470ec",
+    "first_line": 678,
+    "last_line": 683
+   },
+   "start_column": 11,
+   "end_column_inclusive": 11,
+   "raw_start": 129,
+   "raw_end_exclusive": 248,
+   "normalized_text": "一婦人患繭唇月經先期余以為肝火血熱不信乃泛用降火之劑反致月經過期復因勞怒口噤目張四體不隨六脉洪大面口赤色用八珍加五味山梔丹皮麥門數劑漸愈兼用逍遥散六味丸料各三十餘劑全愈",
+   "source_text": "一婦人患繭唇月經先期余¶\n以為肝火血熱不信乃泛用降火之劑反致月經過期¶\n復因勞怒口噤目張四體不隨六脉洪大面口赤色用¶\n八珍加五味山梔丹皮麥門數劑漸愈兼用逍遥散¶\n<pb:KR3e0078_WYG_117-38b>¶\n六味丸料各三十餘劑全愈",
+   "preceding_anchor_context": "小柴胡湯加生地而愈更以加味逍遥散調理而安",
+   "next_patient_anchor": "一婦人",
+   "attribution_status": "unadjudicated_adjacent_candidate",
+   "boundary_status": "mechanical_next_patient_marker_and_terminal_outcome",
+   "identity_status": "not_deduplicated"
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG117-B87-W0673-A003-M",
+   "anchor_id": "XJ08-ZZZS-WYG117-B87-W0673-A003",
+   "window_id": "XJ08-ZZZS-WYG117-B87-W0673",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_117.txt",
+    "blob": "d4d135c0fef1cd7cf35549cd03d01966b09470ec",
+    "first_line": 686,
+    "last_line": 690
+   },
+   "start_column": 2,
+   "end_column_inclusive": 8,
+   "raw_start": 306,
+   "raw_end_exclusive": 405,
+   "normalized_text": "一婦素隂虚患遍身搔痒誤服袪風之藥口噤抽搐肝脉洪數余曰肝血為隂為水肝氣為陽為火此乃肝經血虚火盛耳宜助隂血清肝火遂用四物麥門五味柴胡山梔生草熱搐頓止又以八珍加黄茋麥門五味釣藤炙草調理而愈",
+   "source_text": "一婦素隂虚患遍身搔痒誤服袪風之藥口噤抽搐¶\n肝脉洪數余曰肝血為隂為水肝氣為陽為火此乃肝¶\n經血虚火盛耳宜助隂血清肝火遂用四物麥門五味¶\n柴胡山梔生草熱搐頓止又以八珍加黄茋麥門五味¶\n釣藤炙草調理而愈",
+   "preceding_anchor_context": "肝火熾甚以小柴胡加熟地黄山梔仁釣藤鈎而愈",
+   "next_patient_anchor": "一婦人",
+   "attribution_status": "unadjudicated_adjacent_candidate",
+   "boundary_status": "mechanical_next_patient_marker_and_terminal_outcome",
+   "identity_status": "not_deduplicated"
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG117-B87-W0673-A005-M",
+   "anchor_id": "XJ08-ZZZS-WYG117-B87-W0673-A005",
+   "window_id": "XJ08-ZZZS-WYG117-B87-W0673",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_117.txt",
+    "blob": "d4d135c0fef1cd7cf35549cd03d01966b09470ec",
+    "first_line": 712,
+    "last_line": 715
+   },
+   "start_column": 2,
+   "end_column_inclusive": 10,
+   "raw_start": 886,
+   "raw_end_exclusive": 963,
+   "normalized_text": "一儒者患腿癰深蓄於内肉色不變乆不穿潰針岀膿瘀五椀許惡症駢臻全類中風此脾胃虚而變症也用六君子加當歸炮薑及聖愈湯各四劑而安又勞心不寐用當歸脚湯而愈",
+   "source_text": "一儒者患腿癰深蓄於内肉色不變乆不穿潰針岀¶\n膿瘀五椀許惡症駢臻全類中風此脾胃虚而變症也¶\n用六君子加當歸炮薑及聖愈湯各四劑而安又勞¶\n心不寐用當歸脚湯而愈",
+   "preceding_anchor_context": "子一錢三劑諸症悉愈乃去附子加肉桂數劑而斂",
+   "next_patient_anchor": "一儒者",
+   "attribution_status": "unadjudicated_adjacent_candidate",
+   "boundary_status": "mechanical_next_patient_marker_and_terminal_outcome",
+   "identity_status": "not_deduplicated"
+  },
+  {
+   "candidate_id": "XJ08-ZZZS-WYG117-B87-W0673-A006-M",
+   "anchor_id": "XJ08-ZZZS-WYG117-B87-W0673-A006",
+   "window_id": "XJ08-ZZZS-WYG117-B87-W0673",
+   "source": {
+    "repository": "kanripo/KR3e0078",
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "path": "KR3e0078_117.txt",
+    "blob": "d4d135c0fef1cd7cf35549cd03d01966b09470ec",
+    "first_line": 715,
+    "last_line": 717
+   },
+   "start_column": 12,
+   "end_column_inclusive": 14,
+   "raw_start": 964,
+   "raw_end_exclusive": 1012,
+   "normalized_text": "一儒者傷寒後患流注腫痛潮濕用十宣散敗毒等藥出稀膿五六碗許發熱惡寒煩躁作渴殊類破傷風症而歿",
+   "source_text": "一儒者傷寒後患流注腫¶\n痛潮濕用十宣散敗毒等藥出稀膿五六碗許發熱¶\n惡寒煩躁作渴殊類破傷風症而歿",
+   "preceding_anchor_context": "聖愈湯各四劑而安又勞心不寐用當歸脚湯而愈",
+   "next_patient_anchor": "一男子",
+   "attribution_status": "unadjudicated_adjacent_candidate",
+   "boundary_status": "mechanical_next_patient_marker_and_terminal_outcome",
+   "identity_status": "not_deduplicated"
+  }
+ ]
+}
