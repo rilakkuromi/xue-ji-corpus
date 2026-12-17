@@ -1,0 +1,78 @@
+{
+  "batch": "RE33",
+  "parent": "9e22cad3c876bb44a169b8a2cc8ff46374326c4b",
+  "date": "2026-12-17",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "edition": "1654",
+    "sha256_verified": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+    "size_bytes": 172033050
+  },
+  "completed_ncl_volumes": [
+    9,
+    10,
+    11
+  ],
+  "wyg_volumes": [
+    33,
+    34,
+    35
+  ],
+  "physical_page_range": [
+    388,
+    433
+  ],
+  "physical_pages_screened": 46,
+  "body_pages": 44,
+  "blank_pages": [
+    404,
+    422
+  ],
+  "chapters": 24,
+  "existing_case_records_matched": 0,
+  "new_case_count": 0,
+  "cross_volume_reference_mentions_located": 7,
+  "electronic_target_links_added": 2,
+  "coverage": {
+    "complete_body_screen": 14,
+    "total": 24,
+    "completed_volumes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      16,
+      23,
+      24
+    ],
+    "independent_witness_cumulative_matches": 456
+  },
+  "corpus_counts": {
+    "total": 611,
+    "editorial": 554,
+    "isolated_other": 57,
+    "frozen_historical": 182,
+    "post_frozen": 429
+  },
+  "next": {
+    "ncl_volume": 12,
+    "pdf_page": 439,
+    "partial_screen": [
+      434,
+      438
+    ],
+    "note": "卷12首章434–438已讀，未計入完整卷；後續整卷統計。"
+  },
+  "notes": [
+    "依先前保存的連續書影與本輪實讀，完成卷9–11患者敘事查漏，非逐字校勘。",
+    "七條引用來源位置全部實見；兩條電子目標已唯一定位，目標位置依RE30既有回圖，不等同四庫原圖核驗。",
+    "原182及新增429條的四庫原圖核驗數不變。"
+  ]
+}
