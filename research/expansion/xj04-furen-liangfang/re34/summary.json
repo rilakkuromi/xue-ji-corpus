@@ -1,0 +1,65 @@
+{
+  "batch": "RE34",
+  "parent": "f21041ff11da82998e03dbb5a8e532cdaa643c11",
+  "date": "2026-12-17",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "edition": "1654",
+    "sha256_verified": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+    "size_bytes": 172033050
+  },
+  "completed_ncl_volumes": [
+    12
+  ],
+  "wyg_volumes": [
+    36
+  ],
+  "physical_page_range": [
+    434,
+    473
+  ],
+  "physical_pages_screened": 40,
+  "chapters": 16,
+  "existing_case_records_matched": 24,
+  "editorial": 22,
+  "formula_note_uncertain": 2,
+  "new_case_count": 0,
+  "coverage": {
+    "complete_body_screen": 15,
+    "total": 24,
+    "completed_volumes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      16,
+      23,
+      24
+    ],
+    "independent_witness_cumulative_matches": 480
+  },
+  "corpus_counts": {
+    "total": 611,
+    "editorial": 554,
+    "isolated_other": 57,
+    "frozen_historical": 182,
+    "post_frozen": 429
+  },
+  "next": {
+    "ncl_volume": 13,
+    "pdf_page": 474,
+    "note": "474–477已初看，未計入全卷統計；下一批以卷13完整篩查為準。"
+  },
+  "notes": [
+    "患者敘事查漏非逐字校勘；匹配為獨立本定位非四庫原圖核驗。",
+    "四庫原圖核驗107/182及0/429不變。"
+  ]
+}
