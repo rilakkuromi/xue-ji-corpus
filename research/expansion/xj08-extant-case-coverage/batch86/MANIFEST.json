@@ -1,0 +1,391 @@
+{
+  "batch": "B86",
+  "date": "2026-12-17",
+  "work": "續名醫類案",
+  "previous_stage": "73cef44772a74dd0efc7a3d0639ea382b36d5b17",
+  "source_volumes": [
+    {
+      "path": "KR3e0096_004.txt",
+      "ok": true,
+      "lines": 691,
+      "sha": "276a5f34702d2e6990d36a3e44f4c99b2635e899"
+    },
+    {
+      "path": "KR3e0096_005.txt",
+      "ok": true,
+      "lines": 691,
+      "sha": "f65674c0b890ac42ce86022fa76dcd65ac1543f8"
+    },
+    {
+      "path": "KR3e0096_007.txt",
+      "ok": true,
+      "lines": 619,
+      "sha": "3c24e9d1bf3c7c0a84e4ac9ea6addab7fbb68069"
+    },
+    {
+      "path": "KR3e0096_008.txt",
+      "ok": true,
+      "lines": 781,
+      "sha": "5101d89a167029fcc41d15794c32f156439f73e8"
+    },
+    {
+      "path": "KR3e0096_009.txt",
+      "ok": true,
+      "lines": 547,
+      "sha": "12e1b1dd6346acbaf19958f5ef55d608d7c2aca5"
+    },
+    {
+      "path": "KR3e0096_010.txt",
+      "ok": true,
+      "lines": 925,
+      "sha": "d4957785470cf5cdb251872283e3b6ed4dedcf33"
+    },
+    {
+      "path": "KR3e0096_011.txt",
+      "ok": true,
+      "lines": 1393,
+      "sha": "3474bb3fa7997afb74aef2b9c3df8ffec6e494f6"
+    },
+    {
+      "path": "KR3e0096_012.txt",
+      "ok": true,
+      "lines": 997,
+      "sha": "e7494194e15a5b4acd687ed46286b66ba0a7e957"
+    },
+    {
+      "path": "KR3e0096_013.txt",
+      "ok": true,
+      "lines": 475,
+      "sha": "1c5e718c5be6a8146da9e5fee6a8dff3d2de0cec"
+    },
+    {
+      "path": "KR3e0096_014.txt",
+      "ok": true,
+      "lines": 997,
+      "sha": "edc2d4866751ff0f53e017781a4826ab5641eb74"
+    },
+    {
+      "path": "KR3e0096_015.txt",
+      "ok": true,
+      "lines": 835,
+      "sha": "7b297f1b654485377618fc1d09d422ea8e9cfd33"
+    },
+    {
+      "path": "KR3e0096_016.txt",
+      "ok": true,
+      "lines": 1267,
+      "sha": "ee9b7ec375c8a518fb3772a665b1de5a48f2042d"
+    },
+    {
+      "path": "KR3e0096_017.txt",
+      "ok": true,
+      "lines": 1015,
+      "sha": "d7f90ac9267bb574ca0559f8728640d62fdd2748"
+    },
+    {
+      "path": "KR3e0096_018.txt",
+      "ok": true,
+      "lines": 1033,
+      "sha": "0579c677fa40f9eeeac7e40b1ce31e0ee31e5704"
+    },
+    {
+      "path": "KR3e0096_019.txt",
+      "ok": true,
+      "lines": 925,
+      "sha": "e7282b13068dbd8c7a909fcbea28a61f72d205e1"
+    },
+    {
+      "path": "KR3e0096_020.txt",
+      "ok": true,
+      "lines": 421,
+      "sha": "b2d8ce23b4aba14dfab8b0bfcbf6e25e7aeb0e0e"
+    },
+    {
+      "path": "KR3e0096_021.txt",
+      "ok": true,
+      "lines": 781,
+      "sha": "90cf449ee1af22acd3547273c290a77cf4bc2d16"
+    },
+    {
+      "path": "KR3e0096_022.txt",
+      "ok": true,
+      "lines": 1069,
+      "sha": "a1d772480385c643a77f6a495fa1c973a67560c4"
+    },
+    {
+      "path": "KR3e0096_023.txt",
+      "ok": true,
+      "lines": 1069,
+      "sha": "9b58262bf71450d9dd3c81229394787d8ce6cb52"
+    },
+    {
+      "path": "KR3e0096_024.txt",
+      "ok": true,
+      "lines": 637,
+      "sha": "7636ed4903219d7796a67af520bcca7a78984ecb"
+    },
+    {
+      "path": "KR3e0096_025.txt",
+      "ok": true,
+      "lines": 1123,
+      "sha": "a3992f25ae51a2fe35d21e169da582a5f115daaa"
+    },
+    {
+      "path": "KR3e0096_026.txt",
+      "ok": true,
+      "lines": 1285,
+      "sha": "5ce45851e52ee667dd9b86126f8312c64fa482a8"
+    },
+    {
+      "path": "KR3e0096_027.txt",
+      "ok": true,
+      "lines": 637,
+      "sha": "67e087820fd54c38dba6cd61fccd99d3aed5a326"
+    },
+    {
+      "path": "KR3e0096_028.txt",
+      "ok": true,
+      "lines": 331,
+      "sha": "15a8ed6afe1abab62824df0bf5d25a7aacecb49d"
+    },
+    {
+      "path": "KR3e0096_029.txt",
+      "ok": true,
+      "lines": 835,
+      "sha": "47dcd2a4ccbe587bb8126667318e0dd8dffadc85"
+    },
+    {
+      "path": "KR3e0096_030.txt",
+      "ok": true,
+      "lines": 600,
+      "sha": "1bee1b2c3d1402315b1029ed77d7cda685519fbd"
+    },
+    {
+      "path": "KR3e0096_031.txt",
+      "ok": true,
+      "lines": 421,
+      "sha": "4db970283fc0468616778d7c0d58382b9d69df91"
+    },
+    {
+      "path": "KR3e0096_032.txt",
+      "ok": true,
+      "lines": 889,
+      "sha": "55d034f6995504f13eb14ccef361c76533322567"
+    },
+    {
+      "path": "KR3e0096_033.txt",
+      "ok": true,
+      "lines": 691,
+      "sha": "0ecd5711ef4f14f2813c56e746e1a2679f2cdb07"
+    },
+    {
+      "path": "KR3e0096_034.txt",
+      "ok": true,
+      "lines": 619,
+      "sha": "2ff98cdb0c67a7e8b74f012fc300953934faa26e"
+    },
+    {
+      "path": "KR3e0096_035.txt",
+      "ok": true,
+      "lines": 493,
+      "sha": "737e5062252736ce8f41135c6c3fbcd80cf1d870"
+    },
+    {
+      "path": "KR3e0096_036.txt",
+      "ok": true,
+      "lines": 529,
+      "sha": "2d47385f8057309fe753d640a145bf6364a3ea6d"
+    },
+    {
+      "path": "KR3e0096_042.txt",
+      "ok": true,
+      "lines": 331,
+      "sha": "36e24f1b22d2b82c99290195baae72c9c0d8c65f"
+    },
+    {
+      "path": "KR3e0096_043.txt",
+      "ok": true,
+      "lines": 277,
+      "sha": "47725420cbcc773b886b71bb5b74cb6b76d63940"
+    },
+    {
+      "path": "KR3e0096_044.txt",
+      "ok": true,
+      "lines": 799,
+      "sha": "0c1ac9c1c390f06f03c7b415e60a1f8faba599d1"
+    },
+    {
+      "path": "KR3e0096_045.txt",
+      "ok": true,
+      "lines": 403,
+      "sha": "94c6da0726aeaedec8201b3bb62de1441b3958e8"
+    },
+    {
+      "path": "KR3e0096_046.txt",
+      "ok": true,
+      "lines": 421,
+      "sha": "545f0ea70a56d01d5df37d712766167e7b065651"
+    },
+    {
+      "path": "KR3e0096_047.txt",
+      "ok": true,
+      "lines": 619,
+      "sha": "470e21137fdc51cefb957bcd24f5e650f67ad15d"
+    },
+    {
+      "path": "KR3e0096_048.txt",
+      "ok": true,
+      "lines": 277,
+      "sha": "4a4a46fc0870abf095411bbcf120ac9d4b3f1d86"
+    },
+    {
+      "path": "KR3e0096_049.txt",
+      "ok": true,
+      "lines": 565,
+      "sha": "06aaebf2d922f8ae8fae0e2df35ce2db297b662c"
+    },
+    {
+      "path": "KR3e0096_050.txt",
+      "ok": true,
+      "lines": 367,
+      "sha": "1ddd5f69bf02d77e6635484fa111b5c9ecc5644a"
+    },
+    {
+      "path": "KR3e0096_051.txt",
+      "ok": true,
+      "lines": 709,
+      "sha": "2100abce94c3c0fe9f704f5c7a63d328a78ea34c"
+    },
+    {
+      "path": "KR3e0096_052.txt",
+      "ok": true,
+      "lines": 403,
+      "sha": "4f5a257642b2f69008e034ecc76364bfaf2ef174"
+    },
+    {
+      "path": "KR3e0096_053.txt",
+      "ok": true,
+      "lines": 493,
+      "sha": "611ab9532ad4f587419f6e4ef226e7a5e1ef662b"
+    },
+    {
+      "path": "KR3e0096_054.txt",
+      "ok": true,
+      "lines": 763,
+      "sha": "32b789cab6774563dc7db08978a4d08a442e0dcf"
+    },
+    {
+      "path": "KR3e0096_055.txt",
+      "ok": true,
+      "lines": 493,
+      "sha": "534cc49d974b4f488ce7908458c83b42153969f7"
+    },
+    {
+      "path": "KR3e0096_056.txt",
+      "ok": true,
+      "lines": 511,
+      "sha": "3cd179e94b5af11678a34f65e6c7353c43841a58"
+    },
+    {
+      "path": "KR3e0096_057.txt",
+      "ok": true,
+      "lines": 457,
+      "sha": "78ad23cf532bf6679b027c3a125fbd86435052ab"
+    },
+    {
+      "path": "KR3e0096_058.txt",
+      "ok": true,
+      "lines": 799,
+      "sha": "e25f3935ead20ff678316c9347b6d1e6acc8c6fa"
+    },
+    {
+      "path": "KR3e0096_060.txt",
+      "ok": true,
+      "lines": 727,
+      "sha": "7f458e1e2d266016204ab748f200c89aa8f4e056"
+    }
+  ],
+  "named_window_review": {
+    "windows": 332,
+    "source_match": 332,
+    "paragraph_boundary": 332,
+    "narrative_spans": 350,
+    "part_roles": {
+      "explicit_heading_narrative_candidate": 328,
+      "editorial_or_source_note": 15,
+      "attached_general_discussion_or_comment": 46,
+      "named_contextual_candidate": 8,
+      "attributed_report_not_confirmed_direct_care": 4,
+      "reported_outcome_treating_role_unclear": 1,
+      "explicit_other_practitioner": 1,
+      "book_metadata": 3,
+      "non_adherence_report_treatment_role_unclear": 3,
+      "comparison_outcome_treating_role_unclear": 2,
+      "reported_family_case_treating_role_unclear": 2,
+      "grouped_self_and_family_report": 1
+    },
+    "extra_context": 4
+  },
+  "adjacent_candidate_collection": {
+    "adjacent_source_paragraphs": 451,
+    "source_volumes": 46,
+    "anchor_windows": 163,
+    "overlap_old_windows": 0,
+    "named_reference": 29,
+    "explicit_xue_context": 28,
+    "self_reference": 1,
+    "anonymous_context_pending": 422
+  },
+  "files": [
+    {
+      "name": "xmyla_named_review_01.json",
+      "count": 166,
+      "len": 254449,
+      "commit_sha": "21911d2b806f13f0fb195aa0bd9c8703b9a1475f",
+      "remote_blob": "bf7983072ae1db10388f24aef4927e77595bcde9",
+      "readback_exact": true
+    },
+    {
+      "name": "xmyla_named_review_02.json",
+      "count": 166,
+      "len": 260236,
+      "commit_sha": "9eb871a8188b5971f29c098ce4051feb0e8cb092",
+      "remote_blob": "ce86664b0340d12f04bbf0e30dc5f99bf28d889a",
+      "readback_exact": true
+    },
+    {
+      "name": "xmyla_adjacent_candidates_01.json",
+      "count": 226,
+      "len": 281145,
+      "commit_sha": "76cb01c4ad4055209595848a603a579fb232371b",
+      "remote_blob": "30210a979e520118db1b251df023c1b2cd2c093c",
+      "readback_exact": true
+    },
+    {
+      "name": "xmyla_adjacent_candidates_02.json",
+      "count": 225,
+      "len": 286569,
+      "commit_sha": "af19db6422db0f009fbe77fbdad9925cd8ed226f",
+      "remote_blob": "13c381d54a3484f989fee19fbdb6e3f0a33cd95b",
+      "readback_exact": true
+    }
+  ],
+  "coverage": {
+    "previous_58_targeted_windows": 58,
+    "this_332_source_verified_windows": 332,
+    "previous_index_total": 390,
+    "first_pass_coverage": 1,
+    "new_adjacent_paragraphs": 451
+  },
+  "rules": [
+    "Source line numbers are 1-based inclusive; source raw offsets are UTF-16 half-open. Normalization removes <pb:...> page marker, whitespace and ¶, no rewriting.",
+    "Named records were compared to original B82 normalized part. Each normalized partition concatenates to the original. Source raw paragraph contains full text including marks and page boundaries.",
+    "Adjacent selection: starting after each B86 anchor skip blank and page-marker lines; accept generic patient-opening unindented paragraphs, stop at any nonmatching or previously indexed start. Extend each paragraph through singly indented continuation and page markers, stop before headings/doubly indented notes or next opening. Keep all accepted paragraphs, including attribution unresolved; no identity merging.",
+    "B86 first-pass is not full book anonymous coverage, not the full source chapter comparison, not expert validation or final deduplication. New adjacent paragraphs have not been systematically split internally."
+  ],
+  "remaining": [
+    "450+ adjacent paragraphs need final case boundaries and role verification; 28 text-explicit Xue references are priority.",
+    "Other anonymous paragraphs not fitting generic start or not immediately after B86 anchors remain uncounted; 58 prior targeted anchor neighborhoods were not processed in this batch.",
+    "Next broad collection: ZZZS remaining 520 signature recall positions."
+  ]
+}
