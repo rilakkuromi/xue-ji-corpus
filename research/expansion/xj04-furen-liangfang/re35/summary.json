@@ -1,0 +1,74 @@
+{
+  "batch": "RE35",
+  "parent": "2cef0f75623b2ddc645de85f76f7e7db71527350",
+  "date": "2026-12-17",
+  "source": {
+    "filename": "NCL-06248-0001.pdf",
+    "edition": "1654",
+    "sha256_verified": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+    "size_bytes": 172033050
+  },
+  "completed_ncl_volumes": [
+    13,
+    14,
+    15
+  ],
+  "wyg_volumes": [
+    37,
+    38,
+    39
+  ],
+  "physical_page_range": [
+    474,
+    543
+  ],
+  "physical_pages_screened": 70,
+  "chapters": 34,
+  "existing_case_records_matched": 43,
+  "editorial": 37,
+  "isolated_other": 6,
+  "new_case_count": 0,
+  "reference_mentions_located": 1,
+  "reference_target_resolved": 0,
+  "coverage": {
+    "complete_body_screen": 18,
+    "total": 24,
+    "completed_volumes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      23,
+      24
+    ],
+    "independent_witness_cumulative_matches": 523
+  },
+  "corpus_counts": {
+    "total": 611,
+    "editorial": 554,
+    "isolated_other": 57,
+    "frozen_historical": 182,
+    "post_frozen": 429
+  },
+  "next": {
+    "ncl_volume": 17,
+    "pdf_page": 564,
+    "note": "卷16已於RE21完成；續卷17起，餘17–22共六卷。"
+  },
+  "notes": [
+    "卷13首4頁由上批初看、本批結合連續讀圖計整卷；定位為獨立版本敘事對應，非四庫原圖核驗。",
+    "四庫原圖核驗107/182及0/429不變。"
+  ]
+}
