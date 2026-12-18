@@ -1,0 +1,14 @@
+#!/bin/zsh
+set -eu
+umask 077
+cd "${0:A:h:h}"
+d="$HOME/Library/Application Support/XJ-OCR-01"
+mkdir -p "$d/inbox" "$d/src"
+cp src/*(.) "$d/src/"
+cp chi_tra_vert.traineddata "$d/"
+for a in core vl PaddleOCR-VL-1.5-4bit; do
+ if [[ -d $a ]]; then mkdir -p "$d/$a"; /usr/bin/rsync -a "$a/" "$d/$a/"; fi
+done
+if [[ ! -f "$d/worker.db" && -f worker.db ]];then sqlite3 worker.db ".backup '$d/worker.db'";fi
+cd "$d"
+src/ocr start

@@ -1,0 +1,33 @@
+#!/bin/zsh
+set -eu
+umask 077
+export PATH=/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin
+cd "${0:A:h:h}"
+id=org.xueji.ocr
+domain=gui/$(id -u)
+plist="$HOME/Library/LaunchAgents/$id.plist"
+case "$1" in
+ install)
+  brew list gh >/dev/null || brew install gh
+  brew list tesseract >/dev/null || brew install tesseract
+  py=${PYTHON312:-$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3.12}
+  [[ -x core/bin/python ]] || "$py" -m venv core
+  core/bin/python -m pip install -r src/requirements.txt
+  mkdir -p inbox
+  [[ -f chi_tra_vert.traineddata ]] || curl -fsSL https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/main/chi_tra_vert.traineddata -o chi_tra_vert.traineddata
+  echo 'bbe518f94b9e3852109113507357bfe7e257834d88d2d1ead44178046bcd2181  chi_tra_vert.traineddata' | shasum -a 256 -c -
+  ;;
+ start)
+  mkdir -p "$HOME/Library/LaunchAgents"
+  core/bin/python - "$plist" <<'PY'
+import sys,plistlib,pathlib
+p=pathlib.Path.cwd()
+with open(sys.argv[1],'wb') as f:plistlib.dump(dict(Label='org.xueji.ocr',ProgramArguments=[str(p/'src/ocr'),'poll'],StartInterval=300,RunAtLoad=True,ProcessType='Background',LowPriorityIO=True),f)
+PY
+  launchctl bootout "$domain/$id" 2>/dev/null || true
+  launchctl bootstrap "$domain" "$plist";;
+ stop) launchctl bootout "$domain/$id" || true; [[ ! -f "$plist" ]] || mv "$plist" "$plist.disabled";;
+ status) launchctl print "$domain/$id" 2>/dev/null|grep -E 'state =|last exit|runs =|interval =' || echo unloaded; core/bin/python src/queue_worker.py status;;
+ poll) exec caffeinate -i core/bin/python src/queue_worker.py once;;
+ *) exec core/bin/python src/queue_worker.py "$@";;
+esac
