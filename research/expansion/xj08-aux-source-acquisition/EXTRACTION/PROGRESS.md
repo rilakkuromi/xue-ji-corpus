@@ -361,3 +361,6 @@
 
 ### 臺北05998｜原PDF私庫正式歸檔並已復取
 - [23頁原件](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl-05998-20261222-v1)，[獨立遠端回讀](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/50905881241)。18,472,873 bytes、SHA-256 和逐字節比對均通過；非草稿。原件及版證接續見[專項頁](AO-JINJING/README.md)。非兩指定痘疹刻本，仍不得關閉該兩處缺口。
+
+### 胡元慶《癰疽神祕灸經》｜189段首篩
+- [卷端、序與經驗敘述定位](JIUJING/README.md)：薛序明分胡氏灸經及陶華驗方；本輪不重做後者。132–133及142段保留經驗／引文定位，不冒認薛己親診。全189段電子首篩無可立薛氏單例，無新增原圖。
