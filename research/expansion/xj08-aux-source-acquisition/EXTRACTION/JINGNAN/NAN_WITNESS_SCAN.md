@@ -12,3 +12,5 @@
 第7頁右首連二欄實見劉序自述患足疾、他醫未瘳、延請伯仁；第8頁見「天台劉仁本敘」落款。前後相照足以確定患者敘述屬序者，不是薛案；未增案。第2–9頁序、凡例若干關鍵葉與上卷尾、兩卷端實看，其餘沒有逐頁校讀。
 
 兩 Commons 條目標 PD-scan／PD-old。鏡像原PDF已本地下載，指定私有庫[歸檔位置](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-nanjing-ssid-20261222-v1)，以[獨立回讀作業](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/50927604260)完成狀態為準。本輪不替代欠取的兩個指定痘疹見證。
+
+**歸檔已驗收**：私庫正式 Release 非草稿；資產 918487796、918487798；從 Release 重新取回兩檔與來源逐字節一致，SHA-256 均通過。非「僅有來源」狀態。
