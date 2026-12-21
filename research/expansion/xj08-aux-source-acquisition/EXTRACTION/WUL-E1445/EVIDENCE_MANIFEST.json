@@ -1,0 +1,33 @@
+{
+  "witness_id": "WUL-bunko31-E1445",
+  "catalog": "https://www.wul.waseda.ac.jp/kotenseki/html/bunko31/bunko31_e1445/index.html",
+  "source": "Wikimedia Commons backup of Waseda scans",
+  "rights_as_listed": "Public Domain (Commons file pages)",
+  "acquired_date": "2026-12-21",
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wul-e1445-20261221-v1",
+  "archive_commit": "821a9f6e6764d10279808a40c3bd2184fcdc8dc5",
+  "verification_run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/50719558261",
+  "verified_remote_redownload": true,
+  "files": [
+    {
+      "filename": "WUL-E1445-1.pdf",
+      "bytes": 24378449,
+      "sha256": "563ca6779f6a5917b4214fb4c3b9994b66f6afcba10f536fe2c301ee885ed443",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/WUL-bunko31_e1445_%E8%96%9B%E6%8C%89%E9%99%B3%E6%B0%8F%E7%97%98%E7%96%B9%E6%96%B9%E8%AB%96_1.pdf",
+      "source_page": "https://commons.wikimedia.org/wiki/File:WUL-bunko31_e1445_%E8%96%9B%E6%8C%89%E9%99%B3%E6%B0%8F%E7%97%98%E7%96%B9%E6%96%B9%E8%AB%96_1.pdf",
+      "pages": 38,
+      "github_asset_id": 913749951,
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-wul-e1445-20261221-v1/WUL-E1445-1.pdf"
+    },
+    {
+      "filename": "WUL-E1445-2.pdf",
+      "bytes": 32202453,
+      "sha256": "919f0d6a0efeaf194e0d5e54847a32ed7e39147c4100f1fe267887fc5c36abef",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/WUL-bunko31_e1445_%E8%96%9B%E6%8C%89%E9%99%B3%E6%B0%8F%E7%97%98%E7%96%B9%E6%96%B9%E8%AB%96_2.pdf",
+      "source_page": "https://commons.wikimedia.org/wiki/File:WUL-bunko31_e1445_%E8%96%9B%E6%8C%89%E9%99%B3%E6%B0%8F%E7%97%98%E7%96%B9%E6%96%B9%E8%AB%96_2.pdf",
+      "pages": 52,
+      "github_asset_id": 913749956,
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-wul-e1445-20261221-v1/WUL-E1445-2.pdf"
+    }
+  ]
+}
