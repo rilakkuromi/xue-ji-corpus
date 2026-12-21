@@ -370,3 +370,6 @@
 
 ### 《錢氏小兒直訣》卷三｜嘉靖本核跨頁案界和「先兄」
 - [五頁對讀與欄位](QIAN-ZHIJUE/KAI_V3_SCAN_CHECK.md)：NA08411卷三46–48確為兩患兒；78段原刻「先兄」不是「先見」，復發仍在同案。用A02原件，不重傳，不新增計數。
+
+### 《難經本義》｜兩卷端核對、兩份原掃PDF遠端復取
+- [卷端實讀與來源](JINGNAN/NAN_WITNESS_SCAN.md)：上卷第40頁、下卷第2頁都實見「薛己校」；閱者欄分別吳玄有／吳中玘。九州石印本「薛鎧校」仍是待圖核的異本獨立記錄，不互填。劉仁本自敘足疾已見原刻，不是薛案。兩個原始鏡像 PDF（138＋148頁；後冊另有其他子目）已入[私庫](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-nanjing-ssid-20261222-v1)並[逐字節復取相同](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/50927604260)。沒有增案、沒有替代待取痘疹刻本。
