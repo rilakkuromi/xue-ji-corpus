@@ -6,8 +6,8 @@
 
 ## 臺北05998：驗到兩個不同年份、同書不同聲部
 
-- [來源及公版標記](https://commons.wikimedia.org/wiki/File:NCL-05998_元敖氏傷寒金鏡錄.pdf)；[原始PDF](https://upload.wikimedia.org/wikipedia/commons/8/89/NCL-05998_%E5%85%83%E6%95%96%E6%B0%8F%E5%82%B7%E5%AF%92%E9%87%91%E9%8F%A1%E9%8C%84.pdf)。完整下載 18,472,873 bytes、23頁，23/23 可渲染，並目核 PDF 1–6、23。SHA-256 `e2575bdda2032d3c11ee4eb74570fffea4670949e32edf80abd1ff93d308191c`。本次不是全書圖校，私庫尚未上載與復取。
+- [來源及公版標記](https://commons.wikimedia.org/wiki/File:NCL-05998_元敖氏傷寒金鏡錄.pdf)；[原始PDF](https://upload.wikimedia.org/wikipedia/commons/8/89/NCL-05998_%E5%85%83%E6%95%96%E6%B0%8F%E5%82%B7%E5%AF%92%E9%87%91%E9%8F%A1%E9%8C%84.pdf)。完整下載 18,472,873 bytes、23頁，23/23 可渲染，並目核 PDF 1–6、23。SHA-256 `e2575bdda2032d3c11ee4eb74570fffea4670949e32edf80abd1ff93d308191c`。本次不是全書圖校。原PDF已入[私有正式 Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl-05998-20261222-v1)（資產ID 918026535），[遠端驗證](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/50905881241) 從 Release 實際重新下載後逐字節一致，且 SHA-256 及大小相符。
 - PDF 1L–2R 為《續刊傷寒金鏡錄序》陳楠書；2L 起《傷寒金鏡錄論》。PDF 5R 中後至 5L 是薛己述正德戊辰（1508）遇善於辨舌的未名醫者，未名者為行醫者，不是患者；序中無特定患者或薛己施治。5L 有嘉靖己丑（1529）、薛己識、馬崇儒校刊。這是書中序的年代，不能取代 PDF 23R 的嘉靖己未（1559）馬崇儒校刊尾記。
 - PDF 6L 另起正文，題杜清碧著。合刻本的丙辰序與 05998 的己丑序是兩份材料；不能把正德戊辰見聞塞回合刻本序，也不能把同一見聞當成兩次。 [臺北本電子入口](https://www.shidianguji.com/zh/book/NCM011X411999031722/chapter/1lon656722al6)可作定位輔助，日期以本次目核 PDF 為準。
 
-續接：先查私有資產有無同一 SHA-256，再歸檔原PDF、實際重新下載比對。只需補錄本書能影響歸屬的定位，不必把三十六舌圖重新數成病例。仍不替代十竹齋或漁古山房的指定痘疹刻本。
+續接：原件歸檔及復取已閉合，不必重傳。只需補錄本書能影響歸屬的定位，不必把三十六舌圖重新數成病例。仍不替代十竹齋或漁古山房的指定痘疹刻本。
