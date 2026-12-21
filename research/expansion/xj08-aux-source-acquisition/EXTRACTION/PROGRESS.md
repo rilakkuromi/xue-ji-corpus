@@ -358,3 +358,6 @@
 ### 《外傷金鏡錄》｜233段電子首篩、臺北05998原件已取
 - [來源、雜湊與回圖座標](AO-JINJING/README.md)：合刻本無可立薛氏個案；臺北本23頁原PDF已下載、全件可渲染，5R–5L正德戊辰是見他醫，非親診；5L嘉靖己丑序與23R嘉靖己未刊記不同。
 - 私庫尚未上載與實際復取，先查同雜湊；不把三十六舌圖當病例，不替代兩指定痘疹刻本。
+
+### 臺北05998｜原PDF私庫正式歸檔並已復取
+- [23頁原件](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl-05998-20261222-v1)，[獨立遠端回讀](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/50905881241)。18,472,873 bytes、SHA-256 和逐字節比對均通過；非草稿。原件及版證接續見[專項頁](AO-JINJING/README.md)。非兩指定痘疹刻本，仍不得關閉該兩處缺口。
