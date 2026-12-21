@@ -21,3 +21,15 @@
 ## 十竹斋1632年本
 
 [明代中医丛书编纂出版考略](https://yizhe.dmu.edu.cn/article/doi/10.12014/j.issn.1002-0772.2026.11.14)表2第33项登记胡正心辑、崇祯五年、十三种。新书目路线为[《新安医籍提要》合法试阅目录](https://e.dangdang.com/pc/reader/index.html?id=1901325460)第300页明确列该丛书；本轮只看到目录，不宣称已读第300页该条，不以之作为原刻证据。沿用[原查档记录](SHIZHUZHAI_1632_UNION_CATALOG.md)中的实际馆藏线索，未取得原书索书号、卷端或书影。不把1667年日本刻本作为替代。
+
+## 接续实查：公开影像末端，及更精确的取件请求（2026-12-21）
+
+- **484 幅公开件**：通过馆方缩略图打开末段，实际看到 [f477](https://gallica.bnf.fr/ark:/12148/btv1b9006121p/f477.item) 的《平治會萃》正文，[f479](https://gallica.bnf.fr/ark:/12148/btv1b9006121p/f479.item) 右半叶明刻「平治會萃第三卷終」，左半叶空白；[f482](https://gallica.bnf.fr/ark:/12148/btv1b9006121p/f482.item) 是无字尾叶。目标《陳氏小兒痘疹方論》是总目第 XII 子目，不是这一公开件的卷末。
+- **501 幅公开件**：已见 f490 为《原機啓微》方条；这次缩略图末排上实见 f489–496 有字，f497–499 无版文、f500–501装帧。单页看到了 f498 无字；f496 卷末标题未能放大确认，不编造终题。复开单页时馆方明确返回 Cloudflare 1015 / HTTP 429，本轮停止请求。这两组母册影像目前都没有目标卷的正面书影证据；抽查边界不等于逐幅证明全无。
+- **东京大学备选**：[东洋文化研究所东溪堂本 BB16937850](https://ci.nii.ac.jp/ncid/BB16937850) 的目标子书在第5帙第43册，**子;醫家::9-43 / 6402680414**，版心题《小兒痘疹方》，一卷。此记录未注明魏一元，故仅可作对照见证；未核得此册公开书影。与东洋文库漁古山房本、京都光華堂本和法国本各立档。
+- **下一步优先走书号，不整套盲翻**：[东洋文库阅览与复制说明](https://toyo-bunko.or.jp/library/guidelines/)；[法国国图非商业复制说明](https://www.bnf.fr/fr/commander-une-reproduction-sans-utilisation-commerciale)。法国国图页明确其通用整卷固定价并非所有文献均适用，不能视为本件报价。当前没有对外询价、申请、承诺付款或复制文件。
+
+### 可直接用于馆方核实的查询内容（草案，未发送）
+
+- **东洋文库**：請求記号 III-6-A-6『薛氏醫按二十四種』（漁古山房藏板）所収『陳氏小兒痘疹方論』一巻（陳文中撰、薛己注、魏一元校）について、オンラインで閲覧できる画像の有無と該当冊・丁数をお教えください。公開画像がない場合、巻首、序跋、刊記、巻末の複製可否・費用、ならびに研究チーム内での非公開保管・閲覧条件をご教示いただけますと幸いです。既存デジタル画像があればその利用を優先します。
+- **法国国图**：Pourriez-vous indiquer si le traité XII « 陳氏小兒痘疹方論 », cote Chinois 5176 (notice cc274362/cd0e352), figure dans les numérisations publiques de Gallica, et à quelles vues ? Si cette partie n’est pas en ligne, serait-il possible de connaître les conditions de reproduction des premiers et derniers feuillets, des préfaces et du colophon, pour un usage de recherche et une consultation limitée à l’équipe ?
