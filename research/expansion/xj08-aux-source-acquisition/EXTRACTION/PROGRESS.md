@@ -440,3 +440,6 @@
 - [本批交接](JIYIN_20261222_B01/README.md)，固定 ece4b9342e6603d6aabaec071caa27d369b722d2。十四卷及卷首4,840段、二輪機篩並額外19段拾漏；158完整來源段（16,721字符）與原HTML逐行核對、遠端逐檔回讀一致。非人工通讀、非新增病例數。
 - 主線B87三個已有定位補齊四庫固定原文及頁葉坐標（卷066 27b–28a、069 6a、070 49a），保留薛氏條下的聲部未決；[機讀正文](JIYIN_20261222_B01/MAINLINE_B87_FULLTEXT.jsonl)。卷十四573原PDF184「餘不信」不是「余不信」，前婦與其餘泛指病人分離；卷七32/35/36各3/2/3人分界，其他醫者與一般醫論隔離。
 - SSID12987009掃描206頁實際下載37,725,581字節、SHA256 8e79c72d9663ca673aaef5b02c10ee5b7461b4643b012d859531ff2758191f74。私庫[工作流](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51008938000)排隊，尚無正式遠端歸檔驗收；後續接續先查該工作流與Release，避免重傳。主線待接收，不改主線或main。下一輪優先未納入的明署/匿名實質患者完整原文和原圖語義疑點，不重跑兩缺本泛搜。
+
+### 2026-12-22 16:30 原件歸檔驗收更新
+[正式私有Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-jiyin-ssid12987009-20261222-v1) 已發布，非草稿；SSID-12987009.pdf，Asset ID 920433209，37,725,581 bytes，SHA256 8e79c72d9663ca673aaef5b02c10ee5b7461b4643b012d859531ff2758191f74；[工作流](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51008938000) success，遠端重下載與原件逐字節比對通過。前批原件歸檔缺口關閉，不重傳。
