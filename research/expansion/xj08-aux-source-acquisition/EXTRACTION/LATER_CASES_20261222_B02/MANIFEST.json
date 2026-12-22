@@ -1,0 +1,175 @@
+{
+  "source_files": [
+    {
+      "name": "xu.html",
+      "size": 7819868,
+      "sha256": "ed42db57b2bedec9439d9e55b2536ed5270c8a6f64556878b5f390e821b0ff0e",
+      "url": "https://jicheng.tw/tcm/book/續名醫類案/index.html"
+    },
+    {
+      "name": "chi.html",
+      "size": 5322406,
+      "sha256": "35e770a988ad572e4c4275abaa9f903d15a61dec0017b6283695dee789fc4a9c",
+      "url": "https://jicheng.tw/tcm/book/赤水玄珠/index.html"
+    },
+    {
+      "name": "ru.html",
+      "size": 7239814,
+      "sha256": "033bf6f23e588d09a041f09b425ce3cbc588f67e93b9264a271204fd121290b1",
+      "url": "https://jicheng.tw/tcm/book/醫學入門/index.html"
+    },
+    {
+      "name": "xu-wyg.zip",
+      "size": 1147158,
+      "sha256": "e675ef123bf5ed2f3e7d1f4a73f8b079341b7b966cf52f5fdbfe1ada9465ffc8",
+      "url": "https://github.com/kanripo/KR3e0096/tree/c2a5a840685320b3d36dd5d5fb31722e736912ed"
+    },
+    {
+      "name": "0785.djvu",
+      "size": 96508196,
+      "sha256": "ace66429be7ace37632dcd46fba2aa377196d0abd861e194787322aad073ece4",
+      "url": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0785冊.djvu"
+    }
+  ],
+  "delivery": [
+    {
+      "name": "CHISHUI.jsonl",
+      "size": 28741,
+      "sha256": "ca41cc1a2f015529b7feb4916ad09b5e52311b98b159a133af5d0a2cfe496317"
+    },
+    {
+      "name": "LOCATORS_001-100.jsonl",
+      "size": 65237,
+      "sha256": "af02e665cc701325afab3116fb64b97ecc72243047db23301e0987e860d7532d"
+    },
+    {
+      "name": "LOCATORS_101-200.jsonl",
+      "size": 65336,
+      "sha256": "51b8c83dd99abc6afb8c1e5cd524641260af3544a9764248b24eb22c0e4b6198"
+    },
+    {
+      "name": "LOCATORS_201-300.jsonl",
+      "size": 68487,
+      "sha256": "564b85c2faba9ca6792945dee6276f3e237f299462aab525de7dd31c5b9658a6"
+    },
+    {
+      "name": "LOCATORS_301-400.jsonl",
+      "size": 65897,
+      "sha256": "9cfeed7a3967afcd9a2cdf8a897e12eb2e46ae95427f73ebaf759f763d5c2a03"
+    },
+    {
+      "name": "LOCATORS_401-500.jsonl",
+      "size": 73251,
+      "sha256": "9fd9e20cce7c2b83ac24883e88f7c277ca39db86f4f9ef7784cee2f5aa3fb22f"
+    },
+    {
+      "name": "LOCATORS_501-600.jsonl",
+      "size": 70414,
+      "sha256": "37713eb5784c7aa2ddac92190e5e45e6ac20d7c25183eb2c336f17034e0825d3"
+    },
+    {
+      "name": "LOCATORS_601-668.jsonl",
+      "size": 44160,
+      "sha256": "7b88b3d60c5c3d62ece237f46422dfcfd0eab44c087b3c4be5224f845e357b86"
+    },
+    {
+      "name": "MANUAL_REVIEW.jsonl",
+      "size": 39320,
+      "sha256": "0c58385b0e40e49c3d8c6931d02345efb623916b0711930d77f7998d73b2012b"
+    },
+    {
+      "name": "README.md",
+      "size": 4686,
+      "sha256": "a159a17024ec92a99060729b11227afbf4b65d9c8d92ed115db410e94a7e1509"
+    },
+    {
+      "name": "SCREENING_SCOPE.json",
+      "size": 816,
+      "sha256": "3e490d8c823111310d5e6316f2bd0b5c98e97082fe502028255d33f8bf17f3f4"
+    },
+    {
+      "name": "WYG_001-065.jsonl",
+      "size": 49640,
+      "sha256": "6856bc6871464b91ecea09a62ef363c516e0127f1ffce3e74ec436ca80b432e3"
+    },
+    {
+      "name": "WYG_066-130.jsonl",
+      "size": 47179,
+      "sha256": "29ab7fc670be5dd0a1f70204b0a6601d32c410990f2d461ef735fefcc52f7594"
+    },
+    {
+      "name": "WYG_131-195.jsonl",
+      "size": 43429,
+      "sha256": "bfadb591cb074a4d3908946ea491e86a7bb01f4c0bdfb92817fdc11413c25d60"
+    },
+    {
+      "name": "WYG_196-260.jsonl",
+      "size": 44064,
+      "sha256": "d81f53e93917bd1b8db8a559bada34bdd2cd8ae501f13b074a901ddd45d53cca"
+    },
+    {
+      "name": "WYG_261-325.jsonl",
+      "size": 49853,
+      "sha256": "4a4d7ce8b75e8f383affeea242d74769886f3b9725ccd57c00236abcc6ba6cd1"
+    },
+    {
+      "name": "WYG_326-390.jsonl",
+      "size": 42497,
+      "sha256": "be984b797d042663f9f127b1ad2b194378092cd313c945d5e8bc1946edf30987"
+    },
+    {
+      "name": "WYG_391-455.jsonl",
+      "size": 50926,
+      "sha256": "b572311a16d2ad59563d0a25bee87e7fdf3ec722fee8e4602652c5be03bbfa65"
+    },
+    {
+      "name": "WYG_456-520.jsonl",
+      "size": 45848,
+      "sha256": "4c81d52243187b6c974357ef797208ed2f0cdf88476c8b367154b7815b817715"
+    },
+    {
+      "name": "WYG_521-585.jsonl",
+      "size": 47323,
+      "sha256": "76c3c91c44cb3895a0f4fe2421b13236c1980eae01d91ef44ca60c271ad54ff6"
+    },
+    {
+      "name": "WYG_586-650.jsonl",
+      "size": 49027,
+      "sha256": "637b6571e90a90fe84095dd033d7bf23e37d00825da8258343170b56a491082f"
+    },
+    {
+      "name": "WYG_651-665.jsonl",
+      "size": 12270,
+      "sha256": "bc279f544163657bf11d916a084fae08d730758d35ac83c8be6d7839fec6f26e"
+    },
+    {
+      "name": "build.py",
+      "size": 8572,
+      "sha256": "41a85b96200cf023742d538791990c3ff7c19f11bd53aa95a1e53baad50832e6"
+    },
+    {
+      "name": "compare.py",
+      "size": 2051,
+      "sha256": "a28471894940ec7ce27d5fc2a60a7758deb7424419cc2a0fed244957c2e2bebb"
+    },
+    {
+      "name": "screen.py",
+      "size": 2408,
+      "sha256": "4d10c877dac204c822ec29b5a1019391daeab4f57d4cf3f02f193003444a893b"
+    },
+    {
+      "name": "wyg.py",
+      "size": 2408,
+      "sha256": "a23f7cfb24ee55f75954e4bd3769f713246259611452dd15effba5948ab12bfb"
+    }
+  ],
+  "scan_pages": 710,
+  "visual_checks": [
+    153,
+    225,
+    282,
+    283
+  ],
+  "archive_workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51012199218",
+  "archive_tag": "xj08-aux-xumyla-wyg0785-20261222-v1"
+}
