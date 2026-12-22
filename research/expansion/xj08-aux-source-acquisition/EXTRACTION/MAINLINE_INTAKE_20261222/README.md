@@ -110,3 +110,7 @@
 
 ### 2026-12-22 21:09｜后世散见 B06 七组回图
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/25435198191d3daf5cb595ae18727cbc252c912e/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_B06_IMAGE_20261222/README.md)：8物理页7组完整案文，靳阁老夫人「飲食難進」与电子「飲食頗進」相反；左□尤甚实为左關尤甚；边华泉「服痛」原字实见，保留异文。其他病例复发病程及案尾均留存。未计净新增，未改主线。
+
+
+## 2026-12-22 21:41｜B07 後世醫籍引案及早期原圖補充
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/456198d778e4b27b4ddd5a1870a526b238ab7934/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261222_B07/README.md)。11書12電子見證58,947段定向機篩、114姓名命中，22個完整引案/短引/隔離跨度共2523字元，29早期電子原段與16固定原始行窗。重點：李時珍《本草綱目》卷十五寒疝、卷52居庸七人受傷引案（原圖確認薛己，早《外科心法》完整病程，群體事件不得拆七案）；黃承昊《折肱漫錄》原圖回接徐克明、王進士王汝和（非王車駕王用之）、李北川、高如齋。王汝和早圖升麻/晚引山梔；四歲兒早《保嬰撮要》服鎮驚藥後益甚，晚書作先愈；《審視瑤函》兩眼症患者早本分開；乾隆十九年同姓薛氏隔離。四原件589頁幅已[正式私庫歸檔](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b07-bencao-zhegong-20261222-v1)，[獨立下載cmp及SHA校驗](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51071260023)通過。11檔逐字回讀相同；不稱新增22個獨立病例，不改主線、main。主線仍B87待接收；後續只在實質性案文／歸屬缺口或新主線接收上推進，不重查此11書。
