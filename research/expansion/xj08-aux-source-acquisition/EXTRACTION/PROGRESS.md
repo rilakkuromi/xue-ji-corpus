@@ -542,3 +542,5 @@ B10全部10件原件已通过三个工作流独立远端重下载校验，共44,
 
 ### 2026-12-23 00:25｜HCH QA07：完整长案、亲属称谓与相邻医论
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/5d202fd4ac4d688e7b9006e96a2b05907047a35d/research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_07_LONG_NARRATIVE_20261223/README.md)，14物理页、11个先前未列入QA01–06源ID，2323字符，4处实际修订（3项B06-04、1项B08-17），另2段相邻评论；三文件远端回读一致。25R父号为葵陽公非蔡陽公；原漏邪氣及一段评论已补，后见假设不能作实际治验。75L「陽山之內」由前段太守朱陽山明确为其妻，非地名或前案本人。沈尼文敝止原字确认；韩用之及陈履贤等完整病程和独立案界、末附评论确认。B06-06此前QA04已有修订，不重复计。累计82个不同HCH源ID（80冻结基表ID、2既有附段），不计为新增医案；QA07新增相邻泛论单独保留，不计入82。下一轮接续仍未覆盖长案，检查主线接收，不泛搜受阻指定本。
+
+[QA01–07机器可读统一接收索引（82个不重复源ID）](https://github.com/rilakkuromi/xue-ji-corpus/blob/7e8b211fdb2f4b0c6d8757477d8935b4255813be/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261222/HCH_OVERLAY_INDEX_20261223.json)：固定路径、行号、优先级与字段名已逐条收集；唯一重叠T14保留双来源，四个null仅案界/角色，不可删除原文；两个基表外源ID保留。该索引远端回读完全一致。主线可直接使用，避免逐批拼接遗漏。
