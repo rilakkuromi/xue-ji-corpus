@@ -1,0 +1,36 @@
+{
+  "repo": "rilakkuromi/xue-ji-corpus-assets",
+  "visibility": "Private verified by workflow",
+  "release_tag": "xj08-aux-wyg0763-0764-20261222-v1",
+  "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wyg0763-0764-20261222-v1",
+  "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51047798418",
+  "workflow_commit": "a6daf8d8634bcc368fd07b20a3633480f3f13e70",
+  "success": true,
+  "remote_download_cmp": true,
+  "draft": false,
+  "assets": [
+    {
+      "name": "WYG0763.djvu",
+      "id": 921283276,
+      "bytes": 104009112,
+      "sha256": "166b02a9e9838a19d7a1212f8ba1fc15c64f391ac476c03af451913d8b159c14",
+      "pages": 992,
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-wyg0763-0764-20261222-v1/WYG0763.djvu",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0763%E5%86%8A.djvu",
+      "rights": "Commons public domain (PDM), source 臺灣商務印書館",
+      "source_catalog": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0763冊.djvu"
+    },
+    {
+      "name": "WYG0764.djvu",
+      "id": 921283275,
+      "bytes": 79484514,
+      "sha256": "eef8b5524ddb52d77c0c9db9be24fbd7f0cfaee6b7733c77d7296e9bc521ffa1",
+      "pages": 660,
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-wyg0763-0764-20261222-v1/WYG0764.djvu",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0764%E5%86%8A.djvu",
+      "rights": "Commons public domain (PDM), source 臺灣商務印書館",
+      "source_catalog": "https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0764冊.djvu"
+    }
+  ],
+  "review_count": 13
+}
