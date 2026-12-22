@@ -1,0 +1,92 @@
+{
+  "checked_at": "2026-12-23T01:43:00+08:00",
+  "files": [
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/NCL06167_FULL_1_24.jsonl",
+      "sha": "ebe8d360ec35267ec3c5b417ded1cb946b3c410f",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/NCL06167_FULL_25_48.jsonl",
+      "sha": "bca9ff81a9c20fb6910489d6cb9626b802cb211c",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/NCL06167_FULL_49_65.jsonl",
+      "sha": "24f0fbeb805e49651fd4e79a4042f3f28e9cafec",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/SIX_WASEDA_TEXT_PARALLELS.jsonl",
+      "sha": "9387b4c8a9a7a349c17cd7ec2296392ad9ac9e8f",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/LINKS_1_50.jsonl",
+      "sha": "4d53f1606c4618e193d0d3c658d5424b06516b6f",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/LINKS_51_100.jsonl",
+      "sha": "125e740742bc09f472873c0b24d5001573a15799",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/LINKS_101_150.jsonl",
+      "sha": "9e0a01faca9cff280af061cb38761171ab9c8cd0",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/LINKS_151_200.jsonl",
+      "sha": "ed8c2e89990d028789ca7fbbaac1f297362cab3b",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/LINKS_201_250.jsonl",
+      "sha": "9c5c5c7604a5854671f7fe77ac5beda48a613a69",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/LINKS_251_300.jsonl",
+      "sha": "5a1c79540e4b8959991d0c10e7d69b719034a007",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/LINKS_301_350.jsonl",
+      "sha": "ff30f0853729ccc70f7401b2a2be3d82f007dafa",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/LINKS_351_388.jsonl",
+      "sha": "0b5c2ded0b5a90e632b52952c66c7b4f9986d9e0",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/match.py",
+      "sha": "d4615f2f6d29e25a6bec9ebd71cfa28bfc134da0",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/match_html.py",
+      "sha": "90f2a9bf4e7b26f9da17c6b6295dbc80a09a29bc",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/WUL_TARGETED_PARALLELS.jsonl",
+      "sha": "326116422d03d661d1e8194097239a5933625cec",
+      "exact": true
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223/README.md",
+      "sha": "59d2da4261e47e230a5165d962d5d6c485906ad8",
+      "exact": true
+    }
+  ],
+  "source_record_counts": {
+    "NCL": 65,
+    "NDL_source_links": 388,
+    "parallel_texts": 6,
+    "WUL_targeted": 13
+  },
+  "all_readback_exact": true
+}
