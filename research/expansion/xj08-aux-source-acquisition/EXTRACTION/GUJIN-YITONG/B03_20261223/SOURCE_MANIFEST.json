@@ -1,0 +1,33 @@
+{
+  "source": {
+    "title": "醫學綱目",
+    "holding": "日本國立公文書館 內閣文庫 漢12491 301-20（23冊之9，封面卷十八）",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NAJDA-301-0020_%E5%8C%BB%E5%AD%A6%E7%B6%B1%E7%9B%AE9.pdf",
+    "rights": "Commons 公有領域標記",
+    "pages": 67,
+    "bytes": 18174135,
+    "sha256": "38facd49c76053ee78380c63990a65fbac0cec73f11c8669b08817661d9b417c",
+    "asset_id": 923404012,
+    "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gangmu-najda-301-0020-09-v1/NAJDA-301-0020-GANGMU-09.pdf",
+    "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51144178743",
+    "remote_readback": "success: byte comparison and SHA-256"
+  },
+  "electronic_sources": [
+    {
+      "url": "https://jicheng.tw/tcm/book/外科理例/index.html",
+      "local_html_sha256": "d0c9a31f263e11a1d637ad32118399bdf903d9b67cac009424aa6b463e741203",
+      "preface": {
+        "volume": "前序",
+        "paragraph": 1,
+        "section": "",
+        "html_line": 66,
+        "text": "外科者。以其癰疽瘡瘍皆見於外。故以外科名之。然外科必本於內。知乎內。以求乎外。其如視諸掌乎。經曰。膏粱之變。足生大疔。由膏粱蘊毒於內而生也。又曰。榮氣不從。逆於肉理。乃生癰腫。是癰腫由榮氣逆於肉理之內而生也。有諸中。然後形諸外。治外遺內。所謂不揣其本而齊其末。殆必己誤於人。己尚不知。人誤於己。人亦不悟。嗚呼。己雖不知。天必知之。人雖不悟。神必識之。異日明受天責。陰獲神譴。不在於身。則在於子孫矣。予於是懼。因輯此書。名曰外科理例。蓋其中古人所論治。無非理也。學者能仿其例而推廣之。於焉而求古人不言之妙旨。庶幾小不誤己。大不誤人。抑亦有補於將來矣。輯已成編。復得新甫薛先生心法發揮讀之。觀其論治。亦皆一本於理。而予竊喜暗與之合。於是復採其說參於其中。庶得以為全書。而學者無復有遺憾矣。是為序。",
+        "text_sha256": "816a48ffe3e15472d0d4bb658d76784103259d4d58bd132b27bc1245f8f1355f"
+      }
+    },
+    {
+      "url": "https://jicheng.tw/tcm/book/醫學綱目/index.html",
+      "local_html_sha256": "eb5f87c04ba6bb975c22800b2b8095e8972e1685951555f6ffffc264d3ef5a50"
+    }
+  ]
+}
