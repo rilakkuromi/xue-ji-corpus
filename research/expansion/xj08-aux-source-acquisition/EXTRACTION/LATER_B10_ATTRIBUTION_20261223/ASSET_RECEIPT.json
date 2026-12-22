@@ -1,6 +1,6 @@
 {
   "batch": "LATER_B10",
-  "checked_at": "2026-12-23T00:19:00+08:00",
+  "checked_at": "2026-12-23T00:22:00+08:00",
   "text_commit": "5a765235622175fae2411812bdc2bb6e0a74471a",
   "text_readback": [
     [
@@ -94,9 +94,10 @@
       "sha256": "6c21fafded93e7a09126de05e1b9d7fe59e5c518d925a4a17d5d79425648f4d3",
       "rights": "PD-old",
       "pages": 91,
-      "status": "LOCAL_ORIGINAL_VERIFIED_REMOTE_WORKFLOW_QUEUED",
+      "status": "REMOTE_REDOWNLOAD_VERIFIED",
       "run": 51106239218,
-      "planned_tag": "xj08-aux-b10-bencao-feng-20261223-v1"
+      "asset_id": 922614228,
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b10-bencao-feng-20261223-v1/CADAL02032781.djvu"
     },
     {
       "key": "feng20",
@@ -107,9 +108,10 @@
       "sha256": "99c0139d14c2c69d5ce358dbc3bbe07118fa844b2fcd2a99520d7b612f168aff",
       "rights": "PD-old",
       "pages": 127,
-      "status": "LOCAL_ORIGINAL_VERIFIED_REMOTE_WORKFLOW_QUEUED",
+      "status": "REMOTE_REDOWNLOAD_VERIFIED",
       "run": 51106239218,
-      "planned_tag": "xj08-aux-b10-bencao-feng-20261223-v1"
+      "asset_id": 922614227,
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b10-bencao-feng-20261223-v1/CADAL02032782.djvu"
     },
     {
       "filename": "UTokyo-B1-33-v3-p01.jpg",
@@ -120,9 +122,10 @@
       "rights": "UTokyo CC BY 4.0-equivalent; source acknowledgement Komaba Library, The University of Tokyo; original IIIF maximum-size JPEG unchanged",
       "catalog": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/ff07b206-4084-30c8-47c6-90c80ce77e29",
       "pages": 1,
-      "status": "LOCAL_ORIGINAL_VERIFIED_REMOTE_WORKFLOW_QUEUED",
+      "status": "REMOTE_REDOWNLOAD_VERIFIED",
       "run": 51106239218,
-      "planned_tag": "xj08-aux-b10-bencao-feng-20261223-v1"
+      "asset_id": 922614231,
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b10-bencao-feng-20261223-v1/UTokyo-B1-33-v3-p01.jpg"
     },
     {
       "filename": "UTokyo-B1-33-v3-p43.jpg",
@@ -133,9 +136,10 @@
       "rights": "UTokyo CC BY 4.0-equivalent; source acknowledgement Komaba Library, The University of Tokyo; original IIIF maximum-size JPEG unchanged",
       "catalog": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/ff07b206-4084-30c8-47c6-90c80ce77e29",
       "pages": 1,
-      "status": "LOCAL_ORIGINAL_VERIFIED_REMOTE_WORKFLOW_QUEUED",
+      "status": "REMOTE_REDOWNLOAD_VERIFIED",
       "run": 51106239218,
-      "planned_tag": "xj08-aux-b10-bencao-feng-20261223-v1"
+      "asset_id": 922614243,
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b10-bencao-feng-20261223-v1/UTokyo-B1-33-v3-p43.jpg"
     },
     {
       "filename": "UTokyo-B1-33-v3-p44.jpg",
@@ -146,9 +150,10 @@
       "rights": "UTokyo CC BY 4.0-equivalent; source acknowledgement Komaba Library, The University of Tokyo; original IIIF maximum-size JPEG unchanged",
       "catalog": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/ff07b206-4084-30c8-47c6-90c80ce77e29",
       "pages": 1,
-      "status": "LOCAL_ORIGINAL_VERIFIED_REMOTE_WORKFLOW_QUEUED",
+      "status": "REMOTE_REDOWNLOAD_VERIFIED",
       "run": 51106239218,
-      "planned_tag": "xj08-aux-b10-bencao-feng-20261223-v1"
+      "asset_id": 922614237,
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b10-bencao-feng-20261223-v1/UTokyo-B1-33-v3-p44.jpg"
     },
     {
       "key": "rumen",
@@ -159,9 +164,10 @@
       "sha256": "ff74fa78d180302af29d789238a4eaf3db05fd3a77dfc4a1d55bee4c49111fe6",
       "rights": "PD-old",
       "pages": 219,
-      "status": "LOCAL_ORIGINAL_VERIFIED_REMOTE_WORKFLOW_QUEUED",
+      "status": "REMOTE_REDOWNLOAD_VERIFIED",
       "run": 51106583394,
-      "planned_tag": "xj08-aux-b10-rumen-20261223-v1"
+      "asset_id": 922623187,
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b10-rumen-20261223-v1/CADAL06048749.djvu"
     }
   ],
   "reused": [
@@ -171,5 +177,5 @@
       "designation": "本草綱目 pp132–133; reused existing archival asset; local source matched previously recorded hash"
     }
   ],
-  "note": "Queued workflow is not proof of completed archive; next round must verify release and successful independent remote download."
+  "note": "All 10 originals independently downloaded from formal private releases by successful workflows; API size and digests equal local source records; reused Bencao Gangmu unchanged."
 }
