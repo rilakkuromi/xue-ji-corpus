@@ -1,0 +1,41 @@
+{
+  "anchors": 562,
+  "provisional": 212,
+  "provisional_exact_source_replay": 212,
+  "primary_status": {
+    "NO_RELIABLE_EARLY_MATCH": 166,
+    "STRONG_TEXT_PARALLEL": 306,
+    "PARTIAL_TEXT_PARALLEL": 86,
+    "LATE_ANCHOR_UNRESOLVED": 3,
+    "TOO_SHORT": 1
+  },
+  "primary_provisional_status": {
+    "STRONG_TEXT_PARALLEL": 188,
+    "NO_RELIABLE_EARLY_MATCH": 16,
+    "PARTIAL_TEXT_PARALLEL": 8
+  },
+  "secondary_checked": 252,
+  "secondary_strong": 87,
+  "secondary_provisional_strong": 12,
+  "manual_review": 65,
+  "four_machine_anchors_resolved_manually": 4,
+  "manual_review_types": {
+    "UNRESOLVED_VOICE": 3,
+    "SPLIT_TWO": 5,
+    "CONTINUATION_OTHER_DOCTOR": 1,
+    "EARLY_PARALLEL": 5,
+    "OTHER_DOCTOR_EXPLICIT": 2,
+    "SPLIT_THREE_MIXED": 3,
+    "WKL_SOURCE_UNCERTAIN": 9,
+    "SPLIT_FOUR": 1,
+    "SPLIT_CASE_DOCTRINE_CASE": 1,
+    "EARLY_PARALLEL_VARIANT": 1,
+    "BROTHER_REPORTED": 1,
+    "FATHER_REPORTED": 6,
+    "FATHER_REPORTED_VARIANT": 1,
+    "OTHER_DOCTOR_OR_NONPATIENT": 22,
+    "AUTHOR_CONTEXT": 2,
+    "NAMED_SOURCE_RECOVERED": 1,
+    "MULTIPLE_EARLY_SOURCES": 1
+  }
+}
