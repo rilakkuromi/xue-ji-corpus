@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23T00:28:00+08:00",
+  "generated": "2026-12-23T00:34:00+08:00",
   "base": "HCH.jsonl (347 source records, frozen)",
-  "distinct_source_ids": 87,
+  "distinct_source_ids": 96,
   "policy": "Sort overlays by priority; retain all old provenance; use newest text when non-null, do not erase text for null or no field (boundary/role only). Adjacent comments separate from patient records; no net new cases claimed.",
   "rows": [
     {
@@ -579,6 +579,76 @@
       ]
     },
     {
+      "source_record_id": "HCH-S2-B12-02",
+      "overlays": [
+        {
+          "priority": 6,
+          "ref": "da79242fe725d835761eb518820713968d53ecba",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_09_SOURCE_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 1,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": null
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B12-12",
+      "overlays": [
+        {
+          "priority": 6,
+          "ref": "da79242fe725d835761eb518820713968d53ecba",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_09_SOURCE_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 2,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": null
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B12-14",
+      "overlays": [
+        {
+          "priority": 6,
+          "ref": "da79242fe725d835761eb518820713968d53ecba",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_09_SOURCE_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 3,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": null
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B12-15",
+      "overlays": [
+        {
+          "priority": 6,
+          "ref": "da79242fe725d835761eb518820713968d53ecba",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_09_SOURCE_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 4,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": null
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B12-16",
+      "overlays": [
+        {
+          "priority": 6,
+          "ref": "da79242fe725d835761eb518820713968d53ecba",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_09_SOURCE_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 5,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": null
+        }
+      ]
+    },
+    {
       "source_record_id": "HCH-S2-B12-19",
       "overlays": [
         {
@@ -607,6 +677,20 @@
       ]
     },
     {
+      "source_record_id": "HCH-S2-B12-23",
+      "overlays": [
+        {
+          "priority": 6,
+          "ref": "da79242fe725d835761eb518820713968d53ecba",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_09_SOURCE_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 6,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": null
+        }
+      ]
+    },
+    {
       "source_record_id": "HCH-S2-B13-01",
       "overlays": [
         {
@@ -631,6 +715,48 @@
           "preferred_text_field": "proposed_text",
           "text_present": true,
           "details_field": "details"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B13-07",
+      "overlays": [
+        {
+          "priority": 6,
+          "ref": "da79242fe725d835761eb518820713968d53ecba",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_09_SOURCE_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 7,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": null
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B13-08",
+      "overlays": [
+        {
+          "priority": 6,
+          "ref": "da79242fe725d835761eb518820713968d53ecba",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_09_SOURCE_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 8,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": null
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B13-09",
+      "overlays": [
+        {
+          "priority": 6,
+          "ref": "da79242fe725d835761eb518820713968d53ecba",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_09_SOURCE_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 9,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": null
         }
       ]
     },
@@ -1236,5 +1362,17 @@
     "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_07_LONG_NARRATIVE_20261223/ADJACENT_COMMENTARY.jsonl",
     "ref": "5d202fd4ac4d688e7b9006e96a2b05907047a35d",
     "role": "non_patient"
-  }
+  },
+  "adjacent_commentary_sources": [
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_07_LONG_NARRATIVE_20261223/ADJACENT_COMMENTARY.jsonl",
+      "ref": "5d202fd4ac4d688e7b9006e96a2b05907047a35d",
+      "role": "non_patient"
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_09_SOURCE_ATTRIBUTION_20261223/ADJACENT_COMMENTARY.jsonl",
+      "ref": "da79242fe725d835761eb518820713968d53ecba",
+      "role": "non_patient"
+    }
+  ]
 }
