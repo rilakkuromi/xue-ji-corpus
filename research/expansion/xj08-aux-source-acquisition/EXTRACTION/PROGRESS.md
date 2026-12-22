@@ -519,3 +519,12 @@
 
 ### 2026-12-22 22:35｜黄承昊本长案完整叙事增补 QA05
 [固定接收入口](https://github.com/rilakkuromi/xue-ji-corpus/blob/bd40ccb14c0da5d83509b8733767f2458383f72c/research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_05_COMPLETE_NARRATIVE_20261222/README.md)。实际回图11个物理页，六个既有源ID完整叙事修订另补一处相邻评段，1685字符（含标点及分层提示）不计净新案。沈察非沈榮（早本同），评者右腎非左腎、补原漏某司理转述及沈孝廉、自身试药比较尾评；梁厚齋重扫及仲景理论与病程分界、小引陈月坡真实建议者、父亲与评者相隔的叙事及通论恢复。修订稿保留旧文和疑读，未改main或主线。主线仍B87待接收。
+
+
+### 2026-12-22 22:39｜《全九集》首筛覆盖欠明确位置补核
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/58a520e4c774c82c3b069b1cbdfd31b55699d5e9/research/expansion/xj08-aux-source-acquisition/EXTRACTION/QJJ_COVERAGE_CLOSURE_20261222/README.md)。17幅旧记录仅标至少一侧，本轮逐幅核读34个半叶，未见独立具体患者叙事，原250幅首筛台账的这17处已补明确；两处旧漫漶继续保留，不重复取图。
+
+### 2026-12-22 23:51｜后世医籍 B09 景岳全书病例语境、署名和完整来源段落
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/b598f24b9adb1f5b6e7e1ea51dcce7040c3d519a/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_B09_JINGYUE_20261222/README.md)。实际收集220个完整来源段落、28221字（含标点），216景岳、3冯氏及1本草。七书45467段完成机器定向筛查，不是全量人工通读。早源相似召回192段，不能据此自动合并；28段未达阈值，也不据此算净新案。四库原图明确卷47耳病儒者及魏生、陈姓、茅姓共四患者为景岳「新按」，与电子版「薛按」不同，隔离为非薛氏亲诊；另五条核实薛按及早书对应。两件原扫476幅、14788944字节，[正式私库](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b09-jingyue-20261222-v1)及[远端重下载比对](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51086433774)成功。35个文本、代码、清单文件从固定提交回读与本机Git内容哈希一致。不改main或主线、不分配正式病例号。
+
+主线截至23:51仍B87（a3d682a79bab272482e6c7911f32aaa41496ac79），未见新回执。请主线优先接收HCH冻结347条及61-ID覆叠、QA05六原ID加一相邻评段；保留两条非基表ID，勿用inner join丢弃，QA05在重叠HCH-S2-B17-T14优先并保留双重来源；四个null文本条目为案界/共享转归，不得抹掉文本。独立复核合计67个源ID（65基表ID、2非基表附段），不是新增67案。待主线输出接受/排除/未决回执；两个指定刻本无新线索时不重复泛搜。
