@@ -1,0 +1,119 @@
+{
+  "sources": {
+    "shenshi": {
+      "book": "審視瑤函",
+      "bytes": 1064765,
+      "sha256": "187aed9f5791f85afde17a98212826de9783d4817cb66898d3d492a6997fea0d",
+      "paragraphs": 1747,
+      "named_paragraphs": 1,
+      "named_or_heading_paragraphs": 1,
+      "candidate_paragraphs": 1
+    },
+    "lenglu": {
+      "book": "冷廬醫話",
+      "bytes": 809325,
+      "sha256": "0bd328259c56d171a84091a294ef32c772458969594f44e26be29e1ed47ecbad",
+      "paragraphs": 483,
+      "named_paragraphs": 7,
+      "named_or_heading_paragraphs": 7,
+      "candidate_paragraphs": 5
+    },
+    "jiayong": {
+      "book": "家用良方",
+      "bytes": 1697355,
+      "sha256": "5ff21866edd9538c9c8e2e9d56fc3ac90ecff3ac8a432a6233b23f51c2b75d03",
+      "paragraphs": 7807,
+      "named_paragraphs": 3,
+      "named_or_heading_paragraphs": 3,
+      "candidate_paragraphs": 0
+    },
+    "zhegong": {
+      "book": "折肱漫錄",
+      "bytes": 316675,
+      "sha256": "68ee331a07250b321e69cfb64c6892ff3a9945dac3f492d9458eceae166d5e0b",
+      "paragraphs": 333,
+      "named_paragraphs": 55,
+      "named_or_heading_paragraphs": 55,
+      "candidate_paragraphs": 5
+    },
+    "guangbiji": {
+      "book": "先醒齋醫學廣筆記",
+      "bytes": 829524,
+      "sha256": "214e16f94228fa1e08e0245213e740e5d1ab6e10e235dd187ec8dda3050d1ee7",
+      "paragraphs": 1560,
+      "named_paragraphs": 0,
+      "named_or_heading_paragraphs": 0,
+      "candidate_paragraphs": 0
+    },
+    "bencao": {
+      "book": "本草綱目",
+      "bytes": 17274872,
+      "sha256": "20bfeca757391475776e91c4356a6bf3c04500959334b9b0f495e0ac61664b09",
+      "paragraphs": 33539,
+      "named_paragraphs": 10,
+      "named_or_heading_paragraphs": 10,
+      "candidate_paragraphs": 1
+    },
+    "jy": {
+      "book": "景岳全書發揮",
+      "bytes": 1315701,
+      "sha256": "ec242cf3c2e47c127c952fa04dad725781feea3ce2aba2bbf4ab3c034dde07c3",
+      "paragraphs": 1321,
+      "named_paragraphs": 35,
+      "named_or_heading_paragraphs": 35,
+      "candidate_paragraphs": 3
+    },
+    "dacheng": {
+      "book": "外科大成",
+      "bytes": 1259316,
+      "sha256": "1bcdb69ca998a858cb6b01782e01951b5720caeaa0c452e2823cbee17aaa2733",
+      "paragraphs": 3171,
+      "named_paragraphs": 0,
+      "named_or_heading_paragraphs": 0,
+      "candidate_paragraphs": 0
+    },
+    "youyou": {
+      "book": "幼幼集成",
+      "bytes": 1473056,
+      "sha256": "bd823dbee10648fc3c43c283dd2db4bfe5a59e96450aaeaf5995cbe6cff98c41",
+      "paragraphs": 3077,
+      "named_paragraphs": 1,
+      "named_or_heading_paragraphs": 1,
+      "candidate_paragraphs": 0
+    },
+    "youke": {
+      "book": "幼科發揮",
+      "bytes": 522498,
+      "sha256": "c47bcb4349ce3dbbf146c52d5c701c6c82f2d0d56a6a0c7215d59344682cb73a",
+      "paragraphs": 945,
+      "named_paragraphs": 0,
+      "named_or_heading_paragraphs": 0,
+      "candidate_paragraphs": 0
+    },
+    "zhengzong": {
+      "book": "外科正宗",
+      "bytes": 1136198,
+      "sha256": "a3d9d0fa25abd38561524112d9fd792fc901964d31af939541e93dd1da5f1290",
+      "paragraphs": 3321,
+      "named_paragraphs": 1,
+      "named_or_heading_paragraphs": 1,
+      "candidate_paragraphs": 0
+    },
+    "shenshi2": {
+      "book": "審視瑤函_1",
+      "bytes": 1122345,
+      "sha256": "976328af1cacd6d98b81a5448d0eea95bf6d1852a75b0dfd0e380caeb949c37f",
+      "paragraphs": 1643,
+      "named_paragraphs": 1,
+      "named_or_heading_paragraphs": 1,
+      "candidate_paragraphs": 1
+    }
+  },
+  "failed": [
+    "醫學六要：中醫笈成指定網址404；未據此判定無存本"
+  ],
+  "total_paragraphs": 58947,
+  "name_pattern_hits": 114,
+  "machine_candidate_paragraphs": 16,
+  "note": "12电子见证＝11种不同书（審視瑤函两电子版）；仅定向机筛和命中复核，不等于全文逐字阅读；另人工收录漏标条。"
+}
