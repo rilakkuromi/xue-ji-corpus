@@ -1,0 +1,63 @@
+{
+  "source_ref": "1fe6b50ec840a3aa0794747fe2a5e2375ef6e982",
+  "osaka_source_rows": 49,
+  "qjj_rows": 4,
+  "hch_visual_correction_rows": 6,
+  "hch_changed_spans": 9,
+  "files": [
+    {
+      "file": "HCH_REPAIR_02.jsonl",
+      "bytes": 6672,
+      "sha256": "24cbec1486dc9414e1e15440cbf99711ef26aa08bde7122ce31172291fb3654f",
+      "records": 6
+    },
+    {
+      "file": "OSAKA_CROSSWALK_01.jsonl",
+      "bytes": 23224,
+      "sha256": "d0896579fa124428b0b5217067b16efbd8955041c85939a1a9335158af45007c",
+      "records": 15
+    },
+    {
+      "file": "OSAKA_CROSSWALK_02.jsonl",
+      "bytes": 23169,
+      "sha256": "c2300af4805a97a7cb3d03f2c9c6dbed8c82fcd67437c3c5305f296afdf2ce5c",
+      "records": 15
+    },
+    {
+      "file": "OSAKA_CROSSWALK_03.jsonl",
+      "bytes": 25216,
+      "sha256": "5b4a336fef40bfcf23982e66290d30ca7012de00a9ba198751c1795582d64552",
+      "records": 15
+    },
+    {
+      "file": "OSAKA_CROSSWALK_04.jsonl",
+      "bytes": 7954,
+      "sha256": "b591fd6d868237fa20728722684f6caccda719a8c45d8a539726fa13207e693e",
+      "records": 4
+    },
+    {
+      "file": "QJJ_COMPLETE_PASSAGES.jsonl",
+      "bytes": 8175,
+      "sha256": "053aeb2c165fd4e29b61ed4e19544291427ec1a045dc3d548072d879baac19f9",
+      "records": 4
+    },
+    {
+      "file": "README.md",
+      "bytes": 2531,
+      "sha256": "9b80de4ab2064661ee6da9f421f3ecddebbff6161983817de32ba787bed06625",
+      "records": null
+    },
+    {
+      "file": "build.py",
+      "bytes": 4448,
+      "sha256": "13dda1ef7482049558e9080c7e4e9bacdedb0cfc7ff17cab97940eb297284b01",
+      "records": null
+    },
+    {
+      "file": "match.py",
+      "bytes": 1327,
+      "sha256": "2e6991801b96c8b854f0eb367c99fad5b60c8b6efb91769f14d0897068572055",
+      "records": null
+    }
+  ]
+}
