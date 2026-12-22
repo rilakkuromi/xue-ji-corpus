@@ -139,3 +139,6 @@
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/b598f24b9adb1f5b6e7e1ea51dcce7040c3d519a/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_B09_JINGYUE_20261222/README.md)。实际收集220个完整来源段落、28221字（含标点），216景岳、3冯氏及1本草。七书45467段完成机器定向筛查，不是全量人工通读。早源相似召回192段，不能据此自动合并；28段未达阈值，也不据此算净新案。四库原图明确卷47耳病儒者及魏生、陈姓、茅姓共四患者为景岳「新按」，与电子版「薛按」不同，隔离为非薛氏亲诊；另五条核实薛按及早书对应。两件原扫476幅、14788944字节，[正式私库](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b09-jingyue-20261222-v1)及[远端重下载比对](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51086433774)成功。35个文本、代码、清单文件从固定提交回读与本机Git内容哈希一致。不改main或主线、不分配正式病例号。
 
 主线截至23:51仍B87（a3d682a79bab272482e6c7911f32aaa41496ac79），未见新回执。请主线优先接收HCH冻结347条及61-ID覆叠、QA05六原ID加一相邻评段；保留两条非基表ID，勿用inner join丢弃，QA05在重叠HCH-S2-B17-T14优先并保留双重来源；四个null文本条目为案界/共享转归，不得抹掉文本。独立复核合计67个源ID（65基表ID、2非基表附段），不是新增67案。待主线输出接受/排除/未决回执；两个指定刻本无新线索时不重复泛搜。
+
+### 2026-12-22 23:55｜B09未强命中段落原图实证补充
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/1119dfb2e4b359af01133adeef7f4670d8760d8f/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_B09_JINGYUE_20261222/SUPPLEMENT_IMAGE/README.md)：原图复查8个来源段，1588字符、13个子跨度（12个具患者/见闻及1个经验合述），不计新增案。206朱宏仁、沈氏、无名男子、妇人4案被电子版连为一段，原图圈号明确分界，且2处「庥」实为「疣」；092太乙膏丸电子少丸；018两件误治死亡未署诊者；199单患儿与经验性合述分层；163虽自分必死但实愈。八源段原文不覆盖，原图位置、异文及子跨度为独立覆叠。无新增原件，无main或主线修改。下一批应优先处理未回图的高价值候选、主线新回执，停止重复检查已确认的文本。
