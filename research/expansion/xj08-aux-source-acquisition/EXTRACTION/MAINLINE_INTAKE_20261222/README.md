@@ -218,3 +218,8 @@ B10全部10件原件已通过三个工作流独立远端重下载校验，共44,
 
 ### 2026-12-23 02:39｜黃承昊本接收包剩餘疑標收斂，QA19
 [固定接收補丁](https://github.com/rilakkuromi/xue-ji-corpus/blob/3f278ce159a0c46a1a7041e5809ecdf23d923080/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261222/HCH_READY_20261223/QA19_README.md)：13源ID（1組同位），12段舊案正文定向回掃及早本對照，18個實見物理頁。姚荃案原圖「單衣亦不敢著肉」訂正舊誤斷「著。內用」，屬鑑別反證；母病原圖心字與朱點、四庫苦水異文並列；斵喪太早原字，非斷喪；楊君爵生發諸經、張東谷嘘血歸源等閉合。徐克明舉沸/舉拂、汪涵齋單解疑形/萆薢早本不強改。50L男子是否承後兩患者共結未定，不自動死亡。25標記既定台賬統一為16閉合、6保留或部分修正、3結構標記；不重複同圖疑字泛查。不新增獨立案，3文件已固定回讀一致。主線HEAD B87仍未見回執，保留待接收。下一步有確切新原件或缺失案文再做，避免低收益覆核。
+
+
+### 2026-12-23 02:40｜兩個婦產未決錨點回接與《醫方類聚》原書題署
+[四錨點直接映射](https://github.com/rilakkuromi/xue-ji-corpus/blob/98095ec7c2cc931e2307376da58e5b3fec875755/research/expansion/xj08-aux-source-acquisition/EXTRACTION/B87_ATTRIBUTION_FINAL_20261222/POSTPARTUM_ANCHOR_LINKS_20261223.jsonl)：此前B03早本匿名八案已回圖，本輪不重做。直接把B87第75（六月產後多汗）和91（產後痢）未決ID與名醫類案卷十一L1381–1382、1371–1373完整早文及已驗原圖765冊876幅相連；另回接第66、85既有爭議，四案均不因較晚署薛而視為親診。識別早本同位、非新增四病人。
+[胎水舊引原始證據](https://github.com/rilakkuromi/xue-ji-corpus/blob/bad485553d8d1384457fc650eb19a75bd5a6ea31/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_WITNESSES_20261223/YIFANG_V224_IMAGE_SOURCE.json)：本輪實取國圖醫方類聚第222冊90頁（實際卷224；識典的「卷八十九」是網站章節序號，已更正），江戶學訓堂1861重刊。原圖第1幅卷端、第46R明標嚴氏濟生方、52L–53R完整胎水案實見；區別OCR反止/原圖反吐、皺脚、分免。原PDF 24,740,425 bytes，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-yifang-v224-nlc-82150-v1)獨立遠端下載cmp及SHA一致（Action 51138080830）。結合宋方書原掃及早期引書證據，主線B87 W0461-A001應保留先代舊引層。1445/1477源書的1861傳本有限制，未聲稱親見1477原刊，宮內廳館藏圖像欄無公開圖。兩新數據文件固定回讀一致。主線仍B87無接收回執；後續不反覆搜尋同一書影，集中真正可解決的源文缺口。
