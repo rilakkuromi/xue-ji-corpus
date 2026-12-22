@@ -1,0 +1,51 @@
+{
+  "private": true,
+  "draft": false,
+  "workflow_commit": "a3ba58511284ef727d473a797ceb48df504c7b3a",
+  "workflow_run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51198582790",
+  "job_id": 158135559080,
+  "conclusion": "success",
+  "assets": [
+    {
+      "name": "SSID-13388055.pdf",
+      "id": 924560032,
+      "pages": 114,
+      "bytes": 31508996,
+      "sha256": "0f2827fc1cd97e64da7ba0bfead37513555c85d3bdebf8819465b129cacec806",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/SSID-13388055_%E8%90%AC%E7%97%85%E5%9B%9E%E6%98%A5_%E5%8D%B75.pdf",
+      "rights": "https://commons.wikimedia.org/wiki/File:SSID-13388055_萬病回春_卷5.pdf",
+      "title": "增補萬病回春原本卷之五",
+      "viewed_pdf_pages": [
+        3,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "rights_label": "Commons PD-scan/PD-old",
+      "archive_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wakan-gong-20261223-v1",
+      "status": "new archive; independently downloaded, cmp and SHA-256 verified",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-wakan-gong-20261223-v1/SSID-13388055.pdf"
+    },
+    {
+      "name": "SSID-12658622.pdf",
+      "id": 924559580,
+      "pages": 100,
+      "bytes": 65478695,
+      "sha256": "c3cdc376253ceb5c215f0c64faa0a8e204023bbe126140ff6bb0d72e982dd1f6",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b2/SSID-12658622_%E7%BA%8C%E5%90%8D%E9%86%AB%E9%A1%9E%E6%A1%88_%E5%8D%B717.pdf",
+      "rights": "https://commons.wikimedia.org/wiki/File:SSID-12658622_續名醫類案_卷17.pdf",
+      "title": "續名醫類案卷十七",
+      "viewed_pdf_pages": [
+        1,
+        3,
+        13
+      ],
+      "rights_label": "Commons PD-scan/PD-old",
+      "archive_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wakan-gong-20261223-v1",
+      "status": "new archive; independently downloaded, cmp and SHA-256 verified",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-wakan-gong-20261223-v1/SSID-12658622.pdf"
+    }
+  ]
+}
