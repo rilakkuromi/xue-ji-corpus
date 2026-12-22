@@ -1,0 +1,71 @@
+[
+  {
+    "id": "GUO-JINHUA-ATTRIBUTION",
+    "later_ids": [
+      "LC-B05-033",
+      "LC-B05-038"
+    ],
+    "conclusion": "北宋郭氏自述病例；排除明代薛己親診，保留後世誤署及原始敘事",
+    "later_scan": {
+      "asset": "SSID-12499116.pdf",
+      "page": 142,
+      "printed": "女科輯要卷下十四",
+      "observed": "薛案郭茂恂嫂金華君產七日不食；抓臂；病減半；痛盡除"
+    },
+    "early_scan": {
+      "asset": "CADAL06045122.djvu",
+      "pages": [
+        114,
+        115,
+        116,
+        117
+      ],
+      "printed": "卷十八十二下至十三下",
+      "observed": [
+        "114末：建中靖國元年五月二十日郭茂恂記，仲氏嫂金華君在秦產七日而不食始言頭痛",
+        "115：心痛作既而目睛痛如割；十指抓壁血流掌；國醫二三輩、郡官中有善醫者亦數人相顧無以為計",
+        "116：黃昏進半粒；午後體方涼氣方屬乃微言索飲自此遂平復",
+        "117：崇寧元年五月五日郭忳序"
+      ],
+      "note": "前郭茂恂記與後郭忳序是同一金華君遭遇的兩個家族見證，不拆為兩人；原圖抓壁，晚本抓臂、抓胸分別保留；七日與十日可能OCR/版本問題。"
+    },
+    "source_url": "https://commons.wikimedia.org/wiki/File:CADAL06045122_婦人大全良方·卷十六~卷十八.djvu",
+    "source_transcription_method": "定點親讀圖，僅錄關鍵段，不稱全篇逐字校清"
+  },
+  {
+    "id": "FETAL-WATER-JISHENG-ATTRIBUTION",
+    "later_ids": [
+      "LC-B05-031",
+      "LC-B05-034"
+    ],
+    "mainline_anchor": "XJ08-ZZZS-WYG066-B87-W0461-A001",
+    "conclusion": "宋代濟生方既有患者舊引，不可因緊接薛氏治驗而自動歸薛。徑交主線作歸屬修訂。",
+    "early": {
+      "book": "嚴氏濟生方",
+      "html_line": 2621,
+      "heading": "冬葵子散",
+      "source_url": "https://jicheng.tw/tcm/book/嚴氏濟生方/index.html",
+      "source_sha256": "ad92746ba28d2346cd78fded44932e08ea71751cf3a8ba868f233955119d47a1",
+      "raw": "上為細末，每服三錢，米飲調服，不拘時候。利則住服，如不通恐是轉胞，加發灰少許，神效。曾有妊婦，腹脹，小便不利。吐逆，諸醫雜進溫脾胃，寬氣去脹等劑，服之反吐，藥物不納，轉加脹滿，揍心驗之，胎死腹中，又服諸下胎藥不能通解。舉家憂惶，因得鯉魚湯，論曰：腳腫，俗呼為皺腳，亦有通身腫滿，心胸急脹，名曰胎水。遂去妊婦心前衣服看之，胸肚不分，急以鯉魚湯三、五服，大、小便皆下惡水，腫消脹去，方得分娩死胎，可謂更生之人矣。此證蓋緣懷身腹大，妊娠不自知覺，人人皆以謂身娠如此，終不以為胎水病。醫人何以得知，故書此諭病家自當覺察。",
+      "license": "CC0",
+      "image_status": "電子原段實取，尚未回圖"
+    },
+    "mainline_source": {
+      "url": "https://github.com/kanripo/KR3e0078/blob/1c2e07fc6926d414b27425a2edc3865776cfc3a4/KR3e0078_066.txt#L491-L498",
+      "raw": "瘥　一妊婦腹脹小便不利吐逆諸醫雜進温胃寛氣¶\n等藥服之反吐轉加脹滿凑心驗之胎死已久服下死¶\n<pb:KR3e0078_WYG_066-28a>¶\n胎藥不能通因得鯉魚湯其論曰妊婦通身腫滿或心¶\n胸急脹名曰胎水遂去妊婦胸前看之胸肚不分急以¶\n鯉魚湯三五服大小便皆下惡水腫消脹去方得分娩¶\n死胎此證盖因懷妊腹大不自知覺人人皆謂妊娠孕¶\n如此終不知胎水之患也¶\n",
+      "source_sha256": "b48c382c03ef720f5e455288852c0c5ffa129a2e4aa8ddf9b0d9b2fd71f5e4dd",
+      "from_character_offset": 2,
+      "note": "491首個瘥字屬上一位孕婦，下一位由一妊婦起；28a。"
+    },
+    "corroboration": [
+      {
+        "url": "https://www.shidianguji.com/zh/book/7589226716518678568/chapter/1lqv8n5ntdn9c",
+        "location": "醫方類聚卷八十九；冬葵子施後，L774–778，成書於1445，早於薛己出生；電子OCR有誤，未回圖"
+      },
+      {
+        "url": "https://www.shidianguji.com/zh/book/NA06109/chapter/1m6q2ec99fk16",
+        "location": "廣嗣紀要卷九，明標濟生方云"
+      }
+    ]
+  }
+]
