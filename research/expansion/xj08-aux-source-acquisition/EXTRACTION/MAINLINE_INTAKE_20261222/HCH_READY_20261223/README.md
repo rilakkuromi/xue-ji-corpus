@@ -6,3 +6,6 @@
 - 指针 `latest_passage=null` 不代表案文缺失或删除旧案；`target_ids` 均可在本包找到。保留2个基表外源及20个早期源的独立角色。
 - [RETAINED_MARKERS.jsonl](RETAINED_MARKERS.jsonl) 登记25条仍有疑字、省略符或编辑提示的记录，不全部等同疑字；主线不得把这些带标记字形当最终校定。原图可核的待后续优先补完，剩47个无定位页尚有定向复读计划（全书已首筛）。
 - 所有14数据文件在固定提交 `c4b41183bf9824c7695d957d8a5e2b9059fde2f1` 重新逐字节读回，369条键唯一，343条基表有文完整保留，所有书影链接及坐标可用；详见清单。源索引固定提交 `e2ca303c118d1261fa3c63a117259c5546a8566d`。仅AUX分支，无主线接收回执，不宣称专家终审。
+
+## 快照后续修正（2026-12-23 01:27）
+先导入14份固定JSONL，再按源ID应用[QA18增量](https://github.com/rilakkuromi/xue-ji-corpus/blob/e6e27100b4fd3274b88e2869c6596f5461706e9d/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261222/HCH_READY_20261223/POST_SNAPSHOT_QA18.jsonl)。9条定点复核，5条正文修订；重点林二守案后接仲景通论不能编码为患者死亡，以及胸發黑癍、炁、喉瘖。保持快照及其清单原样，增量独立固定，不另计新案。
