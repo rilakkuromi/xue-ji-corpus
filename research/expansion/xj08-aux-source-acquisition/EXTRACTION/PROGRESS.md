@@ -638,3 +638,7 @@ B10全部10件原件已通过三个工作流独立远端重下载校验，共44,
 
 ## 2026-12-23 05:06（UTC+8）｜新发现日本医案汇编《松氏暇筆倭漢嬰童醫按會萃》B01
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/2788bfdbec7e63e96040d7be02848056bf8cd2f4/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WAKAN-EIDO/B01_20261223)。新发现日本国立公文书馆元禄本195-0249，樋口好運（玄信）編著，取卷三、八、十实物原PDF共139页，3.2–6幅实际卷端及正文阅读（每卷PDF3–6幅，共12幅）。[私库正式Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wakan-eido-195-0249-v3-v8-v10-v1)三包合43,200,285字节、逐包重新下载cmp及SHA一致（Actions 51169395930，非草稿）。实际提取9条完整相关叙事、保留声部分层及早文。卷十男子臀癰被改小兒、楊啟元變匿名童、另两男子变童子；陈和峰晚本增弱冠，未获早文本支持；臀漫腫脈「有力」与早文無力相反。卷三张氏长子姓名疑字保留，晚本祛風導痰疗效叙事不同；卷八白睛多幼儿回接保婴撮要。不是新独立患者9名。五文件固定回读一致，主线B87等待接收。下轮继续三卷7幅起优先卷十，按实际案文交付，其他低收益电子书机械姓名筛查不再重复。
+
+
+## 2026-12-23｜WAKAN-EIDO B02：卷十定向正文首篩
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/3291f2ff90a34f4b30464d071973e0caa67e3b42/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WAKAN-EIDO/B02_20261223)。本批PDF物理7–47幅（47封底）定向原圖首讀，接B01所讀3–6幅；19個完整來源段，18個取得保嬰撮要早文平行，1個暫未回接。19R–L兩案及20R早本先君、晚本省略；26L、45R晚題薛己治但內文先君；27R–L晚本薛立視之、早本先君，明確歸屬差異。28R晚十歲小兒與早三十歲男子衝突；16L、26L–27R另有男子改童。13R與8L同文重見，不計新增患者。4文件固定回讀完全一致，原PDF沿用已驗私庫。卷十定向首篩完成，非逐字校定或匿名案全量覆蓋；下輪卷三、八由7幅起，主線HEAD仍a3d682a79bab B87待接收。未改main或主線。
