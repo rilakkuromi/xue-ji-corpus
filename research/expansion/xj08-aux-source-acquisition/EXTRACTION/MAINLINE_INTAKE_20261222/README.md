@@ -197,3 +197,7 @@ B10全部10件原件已通过三个工作流独立远端重下载校验，共44,
 
 ## 2026-12-23 01:49 后世《古今醫案按》补强
 [完整交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/eaffe2988d313c5b58810143948ae6d4404ad0de/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GUJIN-AN/FULL_PASSAGES_20261223) 131原段全文（卷一至九姓名及相关承接，包含9个前索引外段、25评议隔离），13段显式患者/评议边界、173早源关联完整段。重点注意卷九115不同版本姓名和叙述施治者，以及九144腹胀痛否定冲突；不得把晚源当作新独立病例或从命中词自动认薛亲诊。
+
+
+## 2026-12-23 01:54 《古今醫案按》卷十补强
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/9511a5bb4188c0e350b3f6a174dc58544ea1138f/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GUJIN-AN/V10_FULL_20261223)。53完整来源段，两个此前未纳入AUX355条的名医类案早源病例全文及原图（卷9 L887–890、L891–893），晚本一条明署薛用、另一条承接，不宣称净新增。乳瘍62早源已定位；尤至英妻来信、李閣老子第二施治者、四岁患儿治疗前后异文都有交接。结合上一轮卷一至九131段，相关源文可直接读取。
