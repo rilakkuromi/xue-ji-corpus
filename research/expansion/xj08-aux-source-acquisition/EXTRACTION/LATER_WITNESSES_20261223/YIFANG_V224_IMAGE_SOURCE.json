@@ -1,0 +1,71 @@
+{
+  "id": "FETAL-WATER-JISHENG-ATTRIBUTION",
+  "mainline_anchor": "XJ08-ZZZS-WYG066-B87-W0461-A001",
+  "previous_source_ref": "https://github.com/rilakkuromi/xue-ji-corpus/blob/cb120f206d8adab0646c05fa87aea646ab97808e/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_WITNESSES_20261223/JISHENG_IMAGE_CORRECTION.json",
+  "new_witness": {
+    "title": "醫方類聚卷之二百二十四，婦人門十九，妊娠四",
+    "physical_file": "NLC892-411999012538-82150 醫方類聚 第222冊.pdf",
+    "holding": "中國國家圖書館",
+    "edition": "江戶學訓堂文久元年1861木活字重刊本",
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/NLC892-411999012538-82150_%E9%86%AB%E6%96%B9%E9%A1%9E%E8%81%9A_%E7%AC%AC222%E5%86%8A.pdf",
+    "rights_url": "https://commons.wikimedia.org/wiki/File:NLC892-411999012538-82150_%E9%86%AB%E6%96%B9%E9%A1%9E%E8%81%9A_%E7%AC%AC222%E5%86%8A.pdf",
+    "rights": "Public domain displayed on Commons",
+    "pages": 90,
+    "bytes": 24740425,
+    "sha256": "24ec77ef11624a91aae324cd472ea4676ec2ac86f901eeb2cbf157436099b441",
+    "asset_id": 923278640,
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-yifang-v224-nlc-82150-v1",
+    "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51138080830",
+    "remote_verified": true,
+    "coords": [
+      {
+        "page": 1,
+        "side": "L",
+        "evidence": "醫方類聚卷之二百二十四 婦人門十九 妊娠四"
+      },
+      {
+        "page": 46,
+        "side": "R",
+        "evidence": "嚴氏濟生方；惡阻起。實見引書題署"
+      },
+      {
+        "page": 52,
+        "side": "L",
+        "evidence": "冬葵子散後，曾有妊婦起，至遂去妊"
+      },
+      {
+        "page": 53,
+        "side": "R",
+        "evidence": "婦心前衣服看之，至書此論病家自當覺察"
+      }
+    ],
+    "image_transcription": [
+      {
+        "page": 52,
+        "side": "L",
+        "text": "曾有妊婦腹脹小便不利吐逆諸醫雜進溫脾胃寬氣去脹等劑服之反吐藥物不納轉加脹滿揍心驗之胎死腹中又服諸下胎藥不能通解舉家憂惶因得鯉魚湯論曰脚腫俗呼爲皺脚亦有通身腫滿心胸急脹名曰胎水遂去妊"
+      },
+      {
+        "page": 53,
+        "side": "R",
+        "text": "婦心前衣服看之胷肚不分急以鯉魚湯參五服大小便皆下惡水腫消脹去方得分免死胎可謂更生之人矣此證蓋緣懷身腹大妊婦不自知覺人人皆以謂身娠如此終不以爲胎水病醫人何以得知故書此論病家自當覺察"
+      }
+    ],
+    "notes": "卷頁1、46—53有實圖核對，引書題署與案段在同一來源組內。 52左『服之反吐』非識典OCR反止；『脚腫』『皺脚』，53右『參五服』『分免』『書此論』原樣保留。前批電子平台標題卷八十九實為站內序號；卷端 224，須更正書目定位。1861實物非1477原刊，不單憑印本日期證明案文早於薛。"
+  },
+  "bibliographic_support": [
+    {
+      "url": "https://www.handokmuseum.com/collection/collection02.php?code=collection02&idx=334&page=1&ptype=view",
+      "note": "韓國韓獨醫藥博物館藏1477卷；1445奉命編成"
+    },
+    {
+      "url": "https://cir.nii.ac.jp/crid/1971716152043049907",
+      "note": "1861學訓堂版著錄刊記及失卷"
+    },
+    {
+      "url": "https://shoryobu.kunaicho.go.jp/Toshoryo/Detail/1000437640000?archive=Toshoryo&hasdetail=True&index=5849&searchtype=Category&sort=Title",
+      "note": "宮內廳館藏著錄有欠，圖像欄無公開圖，不反覆查相同入口"
+    }
+  ],
+  "conclusion": "1445稿/1477刊《醫方類聚》傳本明標嚴氏濟生方，引有完整胎水死胎敘事，與已經保存的濟生方獨立見證和廣嗣紀要明引互補：強烈支持先代舊引，不將此段列薛己親診。未見1477該卷原圖，保留此限制。無新案號。"
+}
