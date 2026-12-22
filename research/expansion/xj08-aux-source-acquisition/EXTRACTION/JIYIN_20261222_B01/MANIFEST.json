@@ -1,0 +1,110 @@
+{
+  "sources": [
+    {
+      "file": "v0.html",
+      "source": "https://jicheng.tw/tcm/book/濟陰綱目/index.html",
+      "byte_count": 2202428,
+      "sha256": "ee44907b8e4001cd9619fa5d04da9b15d4acbb735fdf8e7cd66816dbe401831f"
+    },
+    {
+      "file": "v1.html",
+      "source": "https://jicheng.tw/tcm/book/濟陰綱目_1/index.html",
+      "byte_count": 2182647,
+      "sha256": "4ab2a45735627f50f8886f7bbb78a97210879cec0dd96db95623ccce715f6cfa"
+    },
+    {
+      "file": "12987009.pdf",
+      "source": "https://commons.wikimedia.org/wiki/File:SSID-12987009_濟陰綱目_卷13-14.pdf",
+      "byte_count": 37725581,
+      "sha256": "8e79c72d9663ca673aaef5b02c10ee5b7461b4643b012d859531ff2758191f74"
+    },
+    {
+      "file": "zzzs.zip",
+      "source": "https://github.com/kanripo/KR3e0078/tree/1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+      "byte_count": 3109357,
+      "sha256": "1df2e75ccff955f8610f131dfa0a2f38572af4d9834c4bc47a113b6035ab433c"
+    }
+  ],
+  "delivery_files": [
+    {
+      "file": "MAINLINE_B87_FULLTEXT.jsonl",
+      "byte_count": 5750,
+      "sha256": "a03a192cd18f95514357afbc6ebe049c42813ea404ae3bfb75063126a05e21d8"
+    },
+    {
+      "file": "README.md",
+      "byte_count": 3168,
+      "sha256": "2d8f22d6006fd66af1f192f7654243fc9ac44d181de644b7f8ad0cf34b1ecbf3"
+    },
+    {
+      "file": "SCREENING_SCOPE.json",
+      "byte_count": 1966,
+      "sha256": "e37c5bc6a29d5ec419b5b64bc52d3c3a060b5464b09f07cc2b607484484709ae"
+    },
+    {
+      "file": "build.py",
+      "byte_count": 7015,
+      "sha256": "34dfabb18cfb5bdda9b0936acf0eae4109d1ad8e1144d9a0e3ed12236191c49d"
+    },
+    {
+      "file": "extra.py",
+      "byte_count": 1234,
+      "sha256": "b0a23d8fcb862c3e8e3c3a79e271794f927b0f27d2b262bfa731bb9de6903252"
+    },
+    {
+      "file": "paragraphs_001-020.jsonl",
+      "byte_count": 60369,
+      "sha256": "f2148aa1f542f354c3ef3b91b6f8ef710741a8ba17e58acb6a9b5dbec6e3994b"
+    },
+    {
+      "file": "paragraphs_021-040.jsonl",
+      "byte_count": 67538,
+      "sha256": "849898cac06121ec909345f34d32360c4c33b288dab4fdd8a6bf0d21b6b1ef8b"
+    },
+    {
+      "file": "paragraphs_041-060.jsonl",
+      "byte_count": 43202,
+      "sha256": "a9f2957e54e3eded71b23047a6c3e87d62d4f0c6d102615bcda24f0ace36bf49"
+    },
+    {
+      "file": "paragraphs_061-080.jsonl",
+      "byte_count": 40903,
+      "sha256": "b6737d4c3d632728dec7ef4946a19417eb258a032d23cc8ee6588eb8e2bdee95"
+    },
+    {
+      "file": "paragraphs_081-100.jsonl",
+      "byte_count": 35114,
+      "sha256": "c6c176aa3819a20899acb0d3b006ad1ec0daa1d50dc70aa6000bf63a802dd810"
+    },
+    {
+      "file": "paragraphs_101-120.jsonl",
+      "byte_count": 40368,
+      "sha256": "a3047c0bd5ae4987e3f624ef6a1e727067ca02e212309c205c13681ad0f0fda3"
+    },
+    {
+      "file": "paragraphs_121-140.jsonl",
+      "byte_count": 42136,
+      "sha256": "94c8530073ebaaf8c3e31f5aa3bbaa6db8f343d4c4e3cac0dead84784630450f"
+    },
+    {
+      "file": "paragraphs_141-158.jsonl",
+      "byte_count": 38488,
+      "sha256": "e8a443f862b15cc84f1b24c745bbdd0fa1fa91a9acfae78d7497335c338c9ef6"
+    },
+    {
+      "file": "screen.py",
+      "byte_count": 3890,
+      "sha256": "23d5ac6afc7a5ddfac1944ac885b230aefbc3937f2fd0bf6cc5f933967414526"
+    },
+    {
+      "file": "screen2.py",
+      "byte_count": 4051,
+      "sha256": "6fd62a14975c782c6054b729115108c73dc1340d8b631601b60c1d46ff6452cd"
+    }
+  ],
+  "scan": {
+    "pages": 206,
+    "archive_tag": "xj08-aux-jiyin-ssid12987009-20261222-v1",
+    "archive_workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51008938000"
+  }
+}
