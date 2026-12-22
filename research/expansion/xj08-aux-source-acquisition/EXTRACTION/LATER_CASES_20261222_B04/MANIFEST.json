@@ -1,0 +1,42 @@
+{
+  "files": [
+    {
+      "path": "EARLY_SOURCE_BRIDGES.jsonl",
+      "bytes": 19586,
+      "sha256": "4a039f31ce1312e4aff893f6f5dd2be9625adffab5afc86794b6a540b9d6da41"
+    },
+    {
+      "path": "EXTERNAL_SURGICAL_PARALLELS.jsonl",
+      "bytes": 12187,
+      "sha256": "5b4982e7a199d8d64b0baa8bbc0c3e72ceacb71299721c98876093c2c798f868"
+    },
+    {
+      "path": "GROUP_SOURCE_REVIEW.jsonl",
+      "bytes": 5745,
+      "sha256": "0d48e42aebda8a41be3df38e0f1cf443b19adf497d93095021412ceb923589bb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4063,
+      "sha256": "f22975418769812733418491e6ed7523f204d0ad6b85dbc765c252e3e15e516e"
+    },
+    {
+      "path": "build.py",
+      "bytes": 6886,
+      "sha256": "71911a25447aa5f425c045ac36a165f3c9871fb2632a74d30609f7b26cef18f5"
+    },
+    {
+      "path": "match.py",
+      "bytes": 2373,
+      "sha256": "446d30822f9292f3becf0ffb45cafd79588ad3013bd6b6759ab8aa1e1a0592e1"
+    }
+  ],
+  "archive": {
+    "tag": "xj08-aux-cadal06040593-20261222-v1",
+    "asset_id": 920616432,
+    "bytes": 6075707,
+    "sha256": "b54adbfc0614dca16dad67b31a8b1566ff5417dbdd1c55839c3b1860877c16b7",
+    "run": 51017669960,
+    "verified": true
+  }
+}
