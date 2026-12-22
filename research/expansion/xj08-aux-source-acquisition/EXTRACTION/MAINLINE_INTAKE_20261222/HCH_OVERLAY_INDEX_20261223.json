@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22T16:54:13.400Z",
+  "generated": "2026-12-22T16:56:31.562Z",
   "base": "HCH.jsonl (347 source records, frozen)",
-  "distinct_source_ids": 165,
+  "distinct_source_ids": 176,
   "policy": "Sort overlays by priority; retain all old provenance; use newest text when non-null, do not erase text for null or no field (boundary/role only). Adjacent comments separate from patient records; no net new cases claimed.",
   "rows": [
     {
@@ -2335,6 +2335,160 @@
           "ref": "d66420bbafb77f9d9aedd8bfb09e8cc651691d44",
           "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_12_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
           "line": 24,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B06-13",
+      "overlays": [
+        {
+          "priority": 10,
+          "ref": "f99235aa2e708bed476138c99e6ddd655f560171",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_13_UNLOCATED_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 1,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B06-16",
+      "overlays": [
+        {
+          "priority": 10,
+          "ref": "f99235aa2e708bed476138c99e6ddd655f560171",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_13_UNLOCATED_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 2,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B07-18",
+      "overlays": [
+        {
+          "priority": 10,
+          "ref": "f99235aa2e708bed476138c99e6ddd655f560171",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_13_UNLOCATED_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 3,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B07-26",
+      "overlays": [
+        {
+          "priority": 10,
+          "ref": "f99235aa2e708bed476138c99e6ddd655f560171",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_13_UNLOCATED_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 4,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B09-03",
+      "overlays": [
+        {
+          "priority": 10,
+          "ref": "f99235aa2e708bed476138c99e6ddd655f560171",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_13_UNLOCATED_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 5,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B10-08",
+      "overlays": [
+        {
+          "priority": 10,
+          "ref": "f99235aa2e708bed476138c99e6ddd655f560171",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_13_UNLOCATED_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 6,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B12-05",
+      "overlays": [
+        {
+          "priority": 10,
+          "ref": "f99235aa2e708bed476138c99e6ddd655f560171",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_13_UNLOCATED_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 7,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B14-09",
+      "overlays": [
+        {
+          "priority": 10,
+          "ref": "f99235aa2e708bed476138c99e6ddd655f560171",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_13_UNLOCATED_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 8,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B15-05",
+      "overlays": [
+        {
+          "priority": 10,
+          "ref": "f99235aa2e708bed476138c99e6ddd655f560171",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_13_UNLOCATED_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 9,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B15-08",
+      "overlays": [
+        {
+          "priority": 10,
+          "ref": "f99235aa2e708bed476138c99e6ddd655f560171",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_13_UNLOCATED_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 10,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B15-22",
+      "overlays": [
+        {
+          "priority": 10,
+          "ref": "f99235aa2e708bed476138c99e6ddd655f560171",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_13_UNLOCATED_ATTRIBUTION_20261223/FULL_PASSAGES.jsonl",
+          "line": 11,
           "preferred_text_field": "revised_full_passage",
           "text_present": true,
           "details_field": "corrections"
