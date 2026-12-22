@@ -1,0 +1,175 @@
+{
+  "batch": "LATER_B10",
+  "checked_at": "2026-12-23T00:19:00+08:00",
+  "text_commit": "5a765235622175fae2411812bdc2bb6e0a74471a",
+  "text_readback": [
+    [
+      "BENCAO_FENG_ATTRIBUTION.jsonl",
+      "77767581e0d7faae48aafad7909e9ab981104133"
+    ],
+    [
+      "JINGYUE_SOURCE_AND_SPANS.jsonl",
+      "6274ccb1f8e8371f42850d65c608f5056bdfda77"
+    ],
+    [
+      "README.md",
+      "ea0ad67bae16e1a844f25fcc28aa3df3c74fbb4e"
+    ],
+    [
+      "build.py",
+      "3bb642e0f94ec6a472e7ff7762e0c6d92a76ef22"
+    ],
+    [
+      "other.py",
+      "81604ff1aaa423a9dcac95a268c56fa5abe63441"
+    ],
+    [
+      "sweep.py",
+      "19104fd53caf87ba23958187e43e79dc0d8a4cd6"
+    ]
+  ],
+  "assets": [
+    {
+      "key": "jy28",
+      "filename": "CADAL06055397.djvu",
+      "catalog": "https://commons.wikimedia.org/wiki/File:CADAL06055397_%E6%99%AF%E5%B2%B3%E5%85%A8%E6%9B%B8%C2%B7%E5%8D%B7%E4%BA%8C%E5%8D%81%E4%B8%83~%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%85%AB.djvu",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/CADAL06055397_%E6%99%AF%E5%B2%B3%E5%85%A8%E6%9B%B8%C2%B7%E5%8D%B7%E4%BA%8C%E5%8D%81%E4%B8%83~%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%85%AB.djvu",
+      "bytes": 5998332,
+      "sha256": "1a38853f17a4622cf958bd28266a93cf1eb9e2cefd55b7556293c9d8599f82cd",
+      "rights": "PD-old",
+      "pages": 157,
+      "asset_id": 922537169,
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b10-jingyue-20261223-v1/CADAL06055397.djvu",
+      "status": "REMOTE_REDOWNLOAD_VERIFIED",
+      "run": 51103771751
+    },
+    {
+      "key": "jy32",
+      "filename": "CADAL06055399.djvu",
+      "catalog": "https://commons.wikimedia.org/wiki/File:CADAL06055399_%E6%99%AF%E5%B2%B3%E5%85%A8%E6%9B%B8%C2%B7%E5%8D%B7%E4%B8%89%E5%8D%81%E4%B8%80~%E5%8D%B7%E4%B8%89%E5%8D%81%E4%BA%8C.djvu",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/CADAL06055399_%E6%99%AF%E5%B2%B3%E5%85%A8%E6%9B%B8%C2%B7%E5%8D%B7%E4%B8%89%E5%8D%81%E4%B8%80~%E5%8D%B7%E4%B8%89%E5%8D%81%E4%BA%8C.djvu",
+      "bytes": 6461079,
+      "sha256": "d3cb0fea2a536e17127a4fcdc7c0a7521119bb4288a5b5b18632362bc49414f9",
+      "rights": "PD-old",
+      "pages": 163,
+      "asset_id": 922537173,
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b10-jingyue-20261223-v1/CADAL06055399.djvu",
+      "status": "REMOTE_REDOWNLOAD_VERIFIED",
+      "run": 51103771751
+    },
+    {
+      "key": "jy39",
+      "filename": "CADAL06055404.djvu",
+      "catalog": "https://commons.wikimedia.org/wiki/File:CADAL06055404_%E6%99%AF%E5%B2%B3%E5%85%A8%E6%9B%B8%C2%B7%E5%8D%B7%E4%B8%89%E5%8D%81%E4%B9%9D.djvu",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/CADAL06055404_%E6%99%AF%E5%B2%B3%E5%85%A8%E6%9B%B8%C2%B7%E5%8D%B7%E4%B8%89%E5%8D%81%E4%B9%9D.djvu",
+      "bytes": 5044387,
+      "sha256": "a126d36c023a0b467f3cb6d3e9fa1b1b62ebbaf50f638d567c0c5b479ffd06a7",
+      "rights": "PD-old",
+      "pages": 170,
+      "asset_id": 922537167,
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b10-jingyue-20261223-v1/CADAL06055404.djvu",
+      "status": "REMOTE_REDOWNLOAD_VERIFIED",
+      "run": 51103771751
+    },
+    {
+      "key": "jy41",
+      "filename": "CADAL06055405.djvu",
+      "catalog": "https://commons.wikimedia.org/wiki/File:CADAL06055405_%E6%99%AF%E5%B2%B3%E5%85%A8%E6%9B%B8%C2%B7%E5%8D%B7%E5%9B%9B%E5%8D%81~%E5%8D%B7%E5%9B%9B%E5%8D%81%E4%B8%80.djvu",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/CADAL06055405_%E6%99%AF%E5%B2%B3%E5%85%A8%E6%9B%B8%C2%B7%E5%8D%B7%E5%9B%9B%E5%8D%81~%E5%8D%B7%E5%9B%9B%E5%8D%81%E4%B8%80.djvu",
+      "bytes": 4738676,
+      "sha256": "222292e932a9ddeef498133a7b92a66cccb07731fee907c7d4283d77b1780cf1",
+      "rights": "PD-old",
+      "pages": 155,
+      "asset_id": 922537168,
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b10-jingyue-20261223-v1/CADAL06055405.djvu",
+      "status": "REMOTE_REDOWNLOAD_VERIFIED",
+      "run": 51103771751
+    },
+    {
+      "key": "feng19",
+      "filename": "CADAL02032781.djvu",
+      "catalog": "https://commons.wikimedia.org/wiki/File:CADAL02032781_%E9%A6%AE%E6%B0%8F%E9%8C%A6%E5%9B%8A%E7%A7%98%E9%8C%84%E9%9B%9C%E7%97%87%E5%A4%A7%E5%B0%8F%E5%90%88%E5%8F%83%EF%BC%88%E5%8D%81%E4%B9%9D%EF%BC%89.djvu",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/CADAL02032781_%E9%A6%AE%E6%B0%8F%E9%8C%A6%E5%9B%8A%E7%A7%98%E9%8C%84%E9%9B%9C%E7%97%87%E5%A4%A7%E5%B0%8F%E5%90%88%E5%8F%83%EF%BC%88%E5%8D%81%E4%B9%9D%EF%BC%89.djvu",
+      "bytes": 1829617,
+      "sha256": "6c21fafded93e7a09126de05e1b9d7fe59e5c518d925a4a17d5d79425648f4d3",
+      "rights": "PD-old",
+      "pages": 91,
+      "status": "LOCAL_ORIGINAL_VERIFIED_REMOTE_WORKFLOW_QUEUED",
+      "run": 51106239218,
+      "planned_tag": "xj08-aux-b10-bencao-feng-20261223-v1"
+    },
+    {
+      "key": "feng20",
+      "filename": "CADAL02032782.djvu",
+      "catalog": "https://commons.wikimedia.org/wiki/File:CADAL02032782_%E9%A6%AE%E6%B0%8F%E9%8C%A6%E5%9B%8A%E7%A7%98%E9%8C%84%E9%9B%9C%E7%97%87%E5%A4%A7%E5%B0%8F%E5%90%88%E5%8F%83%EF%BC%88%E4%BA%8C%E5%8D%81%EF%BC%89.djvu",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/CADAL02032782_%E9%A6%AE%E6%B0%8F%E9%8C%A6%E5%9B%8A%E7%A7%98%E9%8C%84%E9%9B%9C%E7%97%87%E5%A4%A7%E5%B0%8F%E5%90%88%E5%8F%83%EF%BC%88%E4%BA%8C%E5%8D%81%EF%BC%89.djvu",
+      "bytes": 2530617,
+      "sha256": "99c0139d14c2c69d5ce358dbc3bbe07118fa844b2fcd2a99520d7b612f168aff",
+      "rights": "PD-old",
+      "pages": 127,
+      "status": "LOCAL_ORIGINAL_VERIFIED_REMOTE_WORKFLOW_QUEUED",
+      "run": 51106239218,
+      "planned_tag": "xj08-aux-b10-bencao-feng-20261223-v1"
+    },
+    {
+      "filename": "UTokyo-B1-33-v3-p01.jpg",
+      "canvas": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/ff07b206-4084-30c8-47c6-90c80ce77e29/canvas/p1",
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/komaba_honzosho/B1_33/B1_033_0198.tif/full/max/0/default.jpg",
+      "bytes": 1870636,
+      "sha256": "d7de5c19cfbd27c0731a84334b43badce40b474dfee1000962243efb02d1d9fb",
+      "rights": "UTokyo CC BY 4.0-equivalent; source acknowledgement Komaba Library, The University of Tokyo; original IIIF maximum-size JPEG unchanged",
+      "catalog": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/ff07b206-4084-30c8-47c6-90c80ce77e29",
+      "pages": 1,
+      "status": "LOCAL_ORIGINAL_VERIFIED_REMOTE_WORKFLOW_QUEUED",
+      "run": 51106239218,
+      "planned_tag": "xj08-aux-b10-bencao-feng-20261223-v1"
+    },
+    {
+      "filename": "UTokyo-B1-33-v3-p43.jpg",
+      "canvas": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/ff07b206-4084-30c8-47c6-90c80ce77e29/canvas/p43",
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/komaba_honzosho/B1_33/B1_033_0240.tif/full/max/0/default.jpg",
+      "bytes": 2684985,
+      "sha256": "520f640d6af7277be0ff07ff08e9f6a8d5508765b71c7f1475a1813c641e4b55",
+      "rights": "UTokyo CC BY 4.0-equivalent; source acknowledgement Komaba Library, The University of Tokyo; original IIIF maximum-size JPEG unchanged",
+      "catalog": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/ff07b206-4084-30c8-47c6-90c80ce77e29",
+      "pages": 1,
+      "status": "LOCAL_ORIGINAL_VERIFIED_REMOTE_WORKFLOW_QUEUED",
+      "run": 51106239218,
+      "planned_tag": "xj08-aux-b10-bencao-feng-20261223-v1"
+    },
+    {
+      "filename": "UTokyo-B1-33-v3-p44.jpg",
+      "canvas": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/ff07b206-4084-30c8-47c6-90c80ce77e29/canvas/p44",
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/komaba_honzosho/B1_33/B1_033_0241.tif/full/max/0/default.jpg",
+      "bytes": 2838004,
+      "sha256": "aa51a6b8cb00df5441499111bddd9c76b26e50f18ac201b4c0b221377f9f216f",
+      "rights": "UTokyo CC BY 4.0-equivalent; source acknowledgement Komaba Library, The University of Tokyo; original IIIF maximum-size JPEG unchanged",
+      "catalog": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/ff07b206-4084-30c8-47c6-90c80ce77e29",
+      "pages": 1,
+      "status": "LOCAL_ORIGINAL_VERIFIED_REMOTE_WORKFLOW_QUEUED",
+      "run": 51106239218,
+      "planned_tag": "xj08-aux-b10-bencao-feng-20261223-v1"
+    },
+    {
+      "key": "rumen",
+      "filename": "CADAL06048749.djvu",
+      "catalog": "https://commons.wikimedia.org/wiki/File:CADAL06048749_%E5%84%92%E9%96%80%E4%BA%8B%E8%A6%AA%C2%B7%E5%8D%B7%E4%B8%80~%E5%8D%B7%E4%BA%8C.djvu",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/CADAL06048749_%E5%84%92%E9%96%80%E4%BA%8B%E8%A6%AA%C2%B7%E5%8D%B7%E4%B8%80~%E5%8D%B7%E4%BA%8C.djvu",
+      "bytes": 10720280,
+      "sha256": "ff74fa78d180302af29d789238a4eaf3db05fd3a77dfc4a1d55bee4c49111fe6",
+      "rights": "PD-old",
+      "pages": 219,
+      "status": "LOCAL_ORIGINAL_VERIFIED_REMOTE_WORKFLOW_QUEUED",
+      "run": 51106583394,
+      "planned_tag": "xj08-aux-b10-rumen-20261223-v1"
+    }
+  ],
+  "reused": [
+    {
+      "filename": "CADAL06048796.djvu",
+      "asset_id": 921824754,
+      "designation": "本草綱目 pp132–133; reused existing archival asset; local source matched previously recorded hash"
+    }
+  ],
+  "note": "Queued workflow is not proof of completed archive; next round must verify release and successful independent remote download."
+}
