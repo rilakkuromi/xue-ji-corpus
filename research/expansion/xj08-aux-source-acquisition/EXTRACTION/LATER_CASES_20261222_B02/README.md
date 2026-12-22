@@ -20,3 +20,5 @@
 - [Commons文淵閣0785冊](https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0785冊.djvu)實見公開領域PD-scan，原始710幅全檔96,508,196字節，SHA256 ace66429be7ace37632dcd46fba2aa377196d0abd861e194787322aad073ece4。用原檔實際渲染檢查上述四幅，非全冊閱讀。私庫[歸檔工作流](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51012199218)已提交，排隊中，驗收後補回執。
 - WYG_*.jsonl 為四庫原排版完整段，不是人工分案。LOCATORS_*.jsonl 為現代底本索引與對應關係，MANUAL_REVIEW.jsonl 為優先可用的審讀結論及平行文本；CHISHUI.jsonl 為完整來源段。源段逐一與固定ZIP內容行重放一致，赤水玄珠逐行與原HTML一致。腳本保留查詢與比對可復現方法。
 - 不修改主線/main，不宣稱上述資料為全庫淨新增病例或專家校定。
+
+2026-12-22 16:44補記：文淵閣0785冊710幅原件已[正式私庫歸檔](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-xumyla-wyg0785-20261222-v1)，[工作流遠端復取及逐字節比對通過](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51012199218)，Asset 920506090、96,508,196 bytes，SHA256與本地一致。
