@@ -515,3 +515,7 @@
 
 ### 2026-12-22 22:18｜HCH四層勘誤機讀接收總入口
 [固定總索引](https://github.com/rilakkuromi/xue-ji-corpus/blob/33811c9cd6722d6f532aa029e7df9221d2a2f4f8/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261222/HCH_CORRECTIONS_20261222/README.md)，61不重複source_record_id（其中60出自B05–B17，1為早批舊定位補全文），含4批來源資訊、原首錄、修訂稿、案界與共享結語，全部有文字前提之覆蓋項與原首錄完全匹配，未發現衝突。三分片加說明4檔均從固定SHA逐字回讀一致。這是主線直接聯接HCH.jsonl的接收層，不改原稿、不算61新增醫案，尤須注意馬生案錯認邵春人、先母、藥物及病情差異等修訂。主線B87尚未回執。
+
+
+### 2026-12-22 22:35｜黄承昊本长案完整叙事增补 QA05
+[固定接收入口](https://github.com/rilakkuromi/xue-ji-corpus/blob/bd40ccb14c0da5d83509b8733767f2458383f72c/research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_05_COMPLETE_NARRATIVE_20261222/README.md)。实际回图11个物理页，六个既有源ID完整叙事修订另补一处相邻评段，1685字符（含标点及分层提示）不计净新案。沈察非沈榮（早本同），评者右腎非左腎、补原漏某司理转述及沈孝廉、自身试药比较尾评；梁厚齋重扫及仲景理论与病程分界、小引陈月坡真实建议者、父亲与评者相隔的叙事及通论恢复。修订稿保留旧文和疑读，未改main或主线。主线仍B87待接收。
