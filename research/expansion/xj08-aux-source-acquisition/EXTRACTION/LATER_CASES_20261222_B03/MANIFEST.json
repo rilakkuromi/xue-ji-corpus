@@ -1,0 +1,64 @@
+{
+  "source_scans": [
+    {
+      "filename": "cadal-10.djvu",
+      "bytes": 2123410,
+      "sha256": "0fa0f93b14f8bcb721929ec3abf8df85688b9b9fb73a2e4303571ead567391d2",
+      "pages": 97,
+      "source_url": "https://commons.wikimedia.org/wiki/File:CADAL02055082_證治大還六種（十）.djvu"
+    },
+    {
+      "filename": "wyg0765.djvu",
+      "bytes": 126309474,
+      "sha256": "310a6b2eb4e2bd97b363469374dd7e53cedddbffdf1658aa068caf5321e613ce",
+      "visual_page": 876
+    }
+  ],
+  "shidian_page": {
+    "filename": "shidian-3.html",
+    "bytes": 639344,
+    "sha256": "977e9272e6970df2ba07c153e580da6b00499ae780ea8fd345c52a6fe69b4087"
+  },
+  "delivery": [
+    {
+      "filename": "B87_FULLTEXT_BRIDGE.jsonl",
+      "bytes": 5622,
+      "sha256": "c9619d159f040e1ce34777a7c0d5478a26c99ad9b2ed3034666e30e768b32ccc"
+    },
+    {
+      "filename": "JY_GJYA_CONTEXT.jsonl",
+      "bytes": 7293,
+      "sha256": "3b2e8d39f7652b1e4479d90bc01bcbfac963c4731bd8efc1e465ae6d5c1f7023"
+    },
+    {
+      "filename": "MYLA_11_POSTPARTUM_GROUP.jsonl",
+      "bytes": 7651,
+      "sha256": "97d8635c8c66a8c14b9baff2802835e3dc46810b13b921239feac0e3d346d4ea"
+    },
+    {
+      "filename": "README.md",
+      "bytes": 4486,
+      "sha256": "d47537074f6cc29727e71e3d0a00c036c1c0521acae5e7e26d647ef11bbf238e"
+    },
+    {
+      "filename": "SHIDIAN_WITNESS.json",
+      "bytes": 1171,
+      "sha256": "dc3229b9ebe4c1f174686b36b47b5a784b54c2619722a96053cba6af59925cb4"
+    },
+    {
+      "filename": "XUMYLA_REFERENCE_SPANS.jsonl",
+      "bytes": 3117,
+      "sha256": "9c4c0d36b5f36accf6ad208e2ef90e418ee9add395f601740cbcbd0edf293350"
+    },
+    {
+      "filename": "ZZDH_ORIGINAL_CASES.jsonl",
+      "bytes": 1722,
+      "sha256": "ef1f23478808c61627c2826c69182fc1daeb76d2c8f98cb79d5bedac1e45bb8f"
+    },
+    {
+      "filename": "build.py",
+      "bytes": 6914,
+      "sha256": "b0988d08bce6c8df00edcd3b7399f8deee280e2410303f22dff1d87ddb073921"
+    }
+  ]
+}
