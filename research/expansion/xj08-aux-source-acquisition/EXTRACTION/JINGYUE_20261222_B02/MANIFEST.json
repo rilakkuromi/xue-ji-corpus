@@ -1,0 +1,114 @@
+{
+  "fixed_kanripo_ref": "16e9b585de51c9395c610262d86d9eb71cc0b7fb",
+  "source_html_sha256": "d3d94b362454670f45af71d23893d12f36bbdad6d38c65d00c680604c18dfece",
+  "source_html_bytes": 8272837,
+  "source_volumes": [
+    {
+      "volume": 7,
+      "blob": "b29ec97d87adc3102826bf6bee971441ed334ca6"
+    },
+    {
+      "volume": 16,
+      "blob": "3dad4d4d66981a8800ace15139f62da15c4cef85"
+    },
+    {
+      "volume": 26,
+      "blob": "dbc0b7aa2b00301d3b98b626368fb96cdd3238a4"
+    },
+    {
+      "volume": 28,
+      "blob": "14d6cdfb24cff91cc3212f76d14fcb422eb5a89b"
+    },
+    {
+      "volume": 30,
+      "blob": "4eeb314a8decb0c5d5d868cff14e3be631063ed8"
+    },
+    {
+      "volume": 32,
+      "blob": "2f34cfd77b5b407fd493271c390a6b1ce6ef44f5"
+    },
+    {
+      "volume": 39,
+      "blob": "11b211228f5fc25bbef7b79998aa34def88685d5"
+    },
+    {
+      "volume": 41,
+      "blob": "f9a9ac9405fff6387bde94b52a103dd86c190f9a"
+    },
+    {
+      "volume": 46,
+      "blob": "9fe15cb8d793342c3aff0c17bba8c796ec7c193e"
+    },
+    {
+      "volume": 47,
+      "blob": "ffc95005b33a39cb23e230420afa70eb5a4525fc"
+    },
+    {
+      "volume": 64,
+      "blob": "8482aaf16aae8bf950ece75c56e375881280704a"
+    }
+  ],
+  "outside_46_47_machine_screen_paragraphs": 12354,
+  "outside_46_47_named_hits": 127,
+  "outside_46_47_captured_paragraphs": 19,
+  "role_counts": {
+    "reported_other_doctor": 2,
+    "xue_explicit": 7,
+    "xue_context": 5,
+    "xue_explicit_mixed": 1,
+    "reported_midwife": 1,
+    "generalized_reference": 1,
+    "group_not_individual": 1,
+    "xue_reported_observation": 1
+  },
+  "case_or_reported_spans": 31,
+  "old_overlay": 193,
+  "old_overlay_roles": {
+    "matched_location": 187,
+    "exclude_jingyue_own": 4,
+    "reading_correction": 1,
+    "group_marker_verified": 1
+  },
+  "files": [
+    {
+      "file": "OTHER_VOLUMES_CASES.jsonl",
+      "rows": 19,
+      "bytes": 77791,
+      "sha256": "b7b5d5f648bd10dd28c4407e880c319f991babfacdcd63bf27352f8fb4b9ff11"
+    },
+    {
+      "file": "EXPLICIT_REFERENCE_SCREEN.jsonl",
+      "rows": 127,
+      "bytes": 58950,
+      "sha256": "4e884cee55c041677e5cd1c600485e702adb967f4d359d3be7974315cc5f10d9"
+    },
+    {
+      "file": "WYG_LOCATION_OVERLAY_01.jsonl",
+      "rows": 65,
+      "bytes": 37018,
+      "sha256": "d14aeea19caabe4c4877ee680cb934f9d5d0537fcf93739d94e01271dfdebf80"
+    },
+    {
+      "file": "WYG_LOCATION_OVERLAY_02.jsonl",
+      "rows": 65,
+      "bytes": 39085,
+      "sha256": "106aa6e258ee7ce05ec640ee7fd5de33a13940df5e528c55fb0bb10400009d19"
+    },
+    {
+      "file": "WYG_LOCATION_OVERLAY_03.jsonl",
+      "rows": 63,
+      "bytes": 34972,
+      "sha256": "2aaacdde5e387ab9c06f74652519e888df6c2dda317e74274e8ecb6eb2a06d9d"
+    }
+  ],
+  "whole_book_machine_screen_paragraphs": 12853,
+  "archive": {
+    "tag": "xj08-aux-jingyue-wyg0778-20261222-v1",
+    "asset_id": 920231066,
+    "pages": 893,
+    "bytes": 92063634,
+    "sha256": "d69d3e2a059e5c0274b9953b21862c295039bbf890f9e3a0fec5b91b4de5afe2",
+    "remote_retrieval_verified": true,
+    "workflow_run": 51001086549
+  }
+}
