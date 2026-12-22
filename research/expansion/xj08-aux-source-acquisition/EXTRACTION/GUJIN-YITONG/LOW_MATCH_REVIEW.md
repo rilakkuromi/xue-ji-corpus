@@ -25,3 +25,5 @@
 |[080 原檔](https://commons.wikimedia.org/wiki/File:NCL-06047_080_古今醫統大全.pdf)|71|50186087|`8fd96dc8d1d369e03828f121c93b3c320108331f1512464e7190077d429a54d3`|
 
 Commons 兩件均標 PD-scan／PD-old。保留原 PDF 和水印，不把頁面無差別視為不同影像見證。私有[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-gjyt-ncl06047-20261222-v1)以[重下載驗證](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/50937188788)的狀態為準。兩個指定痘疹原件並未由此取得。下一輪只追能新增歸屬或案界證據的頁，不無差別搬整部百卷。
+
+**远端验收通过**：正式非草稿 Release，079资产918699347、080资产918699346。分别从 Release 取回，均与来源逐字节一致。
