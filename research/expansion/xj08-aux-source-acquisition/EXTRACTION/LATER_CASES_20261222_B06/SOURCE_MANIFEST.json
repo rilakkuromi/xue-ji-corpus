@@ -1,0 +1,79 @@
+{
+  "sources": {
+    "yizong": {
+      "book": "醫宗必讀",
+      "source_url": "https://jicheng.tw/tcm/book/醫宗必讀/index.html",
+      "rights": "https://jicheng.tw/tcm/copyright.html",
+      "bytes": 1872419,
+      "sha256": "4e128290bb7b15be03d4d8825905d180459c2cab44585b0f0d045c854c4b5f14",
+      "paragraphs": 3846,
+      "direct_markers": 7,
+      "heading_markers": 0
+    },
+    "huibu": {
+      "book": "證治彙補",
+      "source_url": "https://jicheng.tw/tcm/book/證治彙補/index.html",
+      "rights": "https://jicheng.tw/tcm/copyright.html",
+      "bytes": 1428409,
+      "sha256": "8e8ca50d048adf80f681bd69f5301fef3bf7af003e6b790dbc53ebb76284157a",
+      "paragraphs": 4506,
+      "direct_markers": 16,
+      "heading_markers": 0
+    },
+    "dasheng": {
+      "book": "達生編",
+      "source_url": "https://jicheng.tw/tcm/book/達生編/index.html",
+      "rights": "https://jicheng.tw/tcm/copyright.html",
+      "bytes": 223637,
+      "sha256": "b4e18ff0ca48b373fcfdb7136f3618e9f77644b83156b34e1452303fbc2fe080",
+      "paragraphs": 292,
+      "direct_markers": 1,
+      "heading_markers": 17
+    },
+    "shen": {
+      "book": "沈氏女科輯要箋疏",
+      "source_url": "https://jicheng.tw/tcm/book/沈氏女科輯要箋疏/index.html",
+      "rights": "https://jicheng.tw/tcm/copyright.html",
+      "bytes": 286985,
+      "sha256": "3356f54df80f0162198f671dd09d976e32281e3831e5926ae69bbf2546516559",
+      "paragraphs": 844,
+      "direct_markers": 33,
+      "heading_markers": 1
+    },
+    "leizheng": {
+      "book": "類證治裁",
+      "source_url": "https://jicheng.tw/tcm/book/類證治裁/index.html",
+      "rights": "https://jicheng.tw/tcm/copyright.html",
+      "bytes": 2895450,
+      "sha256": "deb078138b3ed1683ccd30f74c6e0606a344252c2f488493a4c59ed688048b2a",
+      "paragraphs": 4597,
+      "direct_markers": 29,
+      "heading_markers": 0
+    },
+    "yishu": {
+      "book": "醫述",
+      "source_url": "https://jicheng.tw/tcm/book/醫述/index.html",
+      "rights": "https://jicheng.tw/tcm/copyright.html",
+      "bytes": 6656598,
+      "sha256": "9ad1850aa8ea7af661050dcc9640e78ba48667060504ec2e64f121bd481db699",
+      "paragraphs": 5461,
+      "direct_markers": 79,
+      "heading_markers": 0
+    },
+    "yiguan": {
+      "book": "醫貫",
+      "source_url": "https://jicheng.tw/tcm/book/醫貫/index.html",
+      "rights": "https://jicheng.tw/tcm/copyright.html",
+      "bytes": 601242,
+      "sha256": "b19cecf6f7d2b4c8eb369b2ed0fe71784929d920db9ba7a11ec11eafd82c0c98",
+      "paragraphs": 465,
+      "direct_markers": 17,
+      "heading_markers": 0
+    }
+  },
+  "unique_paragraphs": 23,
+  "spans": 27,
+  "characters": 2726,
+  "all_spans_exact": true,
+  "method": "Seven HTML files named-marker scan and targeted reading; no claim of complete manual review. Four newly read handwritten cases and two printed page records. Wang title HTTP404, not included. No added case IDs."
+}
