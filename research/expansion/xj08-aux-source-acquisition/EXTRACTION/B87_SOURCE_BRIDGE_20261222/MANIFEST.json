@@ -1,0 +1,137 @@
+[
+  {
+    "name": "ARCHIVE_RECEIPT.json",
+    "bytes": 518,
+    "sha256": "67cb3e26ffe3b9c09fd141f32c03f8ddb74310cd09cd2c69e03b34cd5266d789"
+  },
+  {
+    "name": "BRIDGE_01.jsonl",
+    "bytes": 87240,
+    "sha256": "8d4abc780dd5f763d3331edc49750264def752ed13c6d9d96c9314158f9eb777"
+  },
+  {
+    "name": "BRIDGE_02.jsonl",
+    "bytes": 90615,
+    "sha256": "3691f7fd65652c20fc4a2942d66cd830dd631b4b4d49af38ca793fff81b11be8"
+  },
+  {
+    "name": "BRIDGE_03.jsonl",
+    "bytes": 89097,
+    "sha256": "1f441621ca8fa7a5ef6739b06deb13de84915b65b77aa0865fcbccb3dc29b8f4"
+  },
+  {
+    "name": "BRIDGE_04.jsonl",
+    "bytes": 90948,
+    "sha256": "13064b46c94aa06c71da4b12632d1b68095e89ff0435a58b47a3ea64a7b41e78"
+  },
+  {
+    "name": "BRIDGE_05.jsonl",
+    "bytes": 87028,
+    "sha256": "140f830726f162cbb1c6f7e9685da1aea10a7e2e6144bee01fbc71cfdce708a8"
+  },
+  {
+    "name": "BRIDGE_06.jsonl",
+    "bytes": 103433,
+    "sha256": "144d877388757f6d16535704143c9d45a2b80d83a2c900b620df61f2eb595bfa"
+  },
+  {
+    "name": "BRIDGE_07.jsonl",
+    "bytes": 91292,
+    "sha256": "bce5569d09164593f8cc3939512f2440682c173f19dd9cabefba2324bad2c7c8"
+  },
+  {
+    "name": "BRIDGE_08.jsonl",
+    "bytes": 96563,
+    "sha256": "1198076693d96fe2f57c61cf34ef86e4a9b2c9c7e4c89629582674caa72c5fa4"
+  },
+  {
+    "name": "BRIDGE_09.jsonl",
+    "bytes": 99233,
+    "sha256": "6901cf7e9ed9b1eaf822185898fa5648aba31bb1e1aea5700235ca852a1a3698"
+  },
+  {
+    "name": "BRIDGE_10.jsonl",
+    "bytes": 88117,
+    "sha256": "fbfb73c029e80762e8577366413bb663482fbfd4fe87d73ae7be17fc360a8876"
+  },
+  {
+    "name": "BRIDGE_11.jsonl",
+    "bytes": 86762,
+    "sha256": "cd5faf34b102f4f892cd021ac9bf6bfa2702500be6fc6d1643583f72605141e4"
+  },
+  {
+    "name": "BRIDGE_12.jsonl",
+    "bytes": 77341,
+    "sha256": "bba2316f9a59d6882c44993c76a249e029519bb337d9cd96f5bc062e18874107"
+  },
+  {
+    "name": "BRIDGE_13.jsonl",
+    "bytes": 79623,
+    "sha256": "810588ef9d76e5704a9a440bb21c2320a644fabebf11bd2eb65736b8826b0c88"
+  },
+  {
+    "name": "BRIDGE_14.jsonl",
+    "bytes": 91285,
+    "sha256": "79d8ea1a0788cbf9d369bf8fca99422b39168e6fa1803be2aec9cac9974ac762"
+  },
+  {
+    "name": "BRIDGE_15.jsonl",
+    "bytes": 72911,
+    "sha256": "07cfd81e76313e33410113a80199b1b5fdd4e20cee97a53e56654a88e87eaa99"
+  },
+  {
+    "name": "BRIDGE_16.jsonl",
+    "bytes": 76345,
+    "sha256": "ae7dc96a430f3d4c136a44385e4881c12d6f249e930249fd98e90b81b16c4941"
+  },
+  {
+    "name": "BRIDGE_17.jsonl",
+    "bytes": 5517,
+    "sha256": "d350c8dafe4061f7dc663936af6047af58fd3fc65fce93ba94f7923515aef474"
+  },
+  {
+    "name": "MANUAL_REVIEW_01.jsonl",
+    "bytes": 61608,
+    "sha256": "f9c92a2d0885acb2fb602314c13afe79f010c138ac5f76398e3de15ab665766a"
+  },
+  {
+    "name": "MANUAL_REVIEW_02.jsonl",
+    "bytes": 40389,
+    "sha256": "49794c0832b5b566407e90567ab210b2637eca008efe8fa6db944cc1707d5295"
+  },
+  {
+    "name": "MANUAL_REVIEW_03.jsonl",
+    "bytes": 46195,
+    "sha256": "2bf99afd4f3741b5abebd25f20d0b474ba619e904cfb80cb4dae24c7a4518389"
+  },
+  {
+    "name": "MANUAL_REVIEW_04.jsonl",
+    "bytes": 8898,
+    "sha256": "0546873437e803a01f071f421f0775215540670643bbc65b3614a77599f9f81c"
+  },
+  {
+    "name": "README.md",
+    "bytes": 5681,
+    "sha256": "c04765575d116b65e0e1694bcc286ed218f58fbb4ff478d7be4ebed62bbe453f"
+  },
+  {
+    "name": "STATS.json",
+    "bytes": 1101,
+    "sha256": "df0cca9eb1a046fd7e2f42d0791b10bae4d48fd10a5605cfded367d4604ec4df"
+  },
+  {
+    "name": "bridge.py",
+    "bytes": 5342,
+    "sha256": "ab1f3f77b42c6aa0b5793c1c24378647ae2185d71ba5fbde3d1878bcbd5282fa"
+  },
+  {
+    "name": "deliver.py",
+    "bytes": 14687,
+    "sha256": "0b8bb6c91fdae42bb515b5cbeecca25e54b9cf7ba431feda7f24646d5ebe4f69"
+  },
+  {
+    "name": "secondary.py",
+    "bytes": 2922,
+    "sha256": "6c09fa3faa6b7129ccf09799279d77a8add00cd388348f2fce49c40bc2b323f0"
+  }
+]
