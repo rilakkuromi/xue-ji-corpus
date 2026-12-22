@@ -66,3 +66,7 @@
 
 ### 2026-12-22 17:00 原件驗收補記
 《證治大還六種（十）》97幅原件已[正式私庫歸檔](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zzdh-cadal02055082-20261222-v1)，Asset 920565541，2123410 bytes，SHA256 0fa0f93b14f8bcb721929ec3abf8df85688b9b9fb73a2e4303571ead567391d2；[工作流](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51014685652) 完成，私庫檢查、重新下載及 cmp 逐字節比對均成功。非草稿；前批此原件缺口正式關閉，不重傳。
+
+
+## 2026-12-22 17:06｜四庫薛氏醫案早期原文、聲部及案界再補收
+[固定交接](../LATER_CASES_20261222_B04/README.md) ba8770aa9f81ce6fc89fdf8ab8940b393c642177。固定77卷加提要定向檢索前批低匹配明署引案，補13組早晚完整原文（11直接平行、2差異待決）、14個外科原段、4組特別追源，非新增病例數。**陳國信原案**回接外科精要中卷75 13b–14a，CADAL原圖28–29確認余曰、辭不治後果歿；琇按是魏氏另層。卷76第102–103幅貴人疽渴案明李氏云，後另起愚按；不能自行稱薛親診。蔣大用服其他藥而歿與黃履素自述存活分開；兩源腎虛／胃虛、白术／柴胡及治方差異保留；錢氏小兒直訣四條原案、婦人良方三卷、明醫雜著原文案界補足。新書影CADAL06040593 164幅已[正式私庫歸檔](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-cadal06040593-20261222-v1)，[重新下載cmp驗收](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51017669960)成功。7個文件遠端逐字回讀一致。前批97幅亦已正式入庫。主線仍B87待接收，食粽及水晶團子、子腫早出處未決，不反覆泛搜兩指定刻本。下輪優先真正未收的案文或歸屬缺口、已有候選全文完整性，不重作本批77卷定向比對。
