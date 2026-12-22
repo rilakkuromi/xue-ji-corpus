@@ -1,0 +1,128 @@
+{
+  "reviewed": 17,
+  "categories": {
+    "EARLIER_NON_XUE": 7,
+    "LATE_SOURCE_ATTRIBUTION_LEAD": 1,
+    "CROSS_REFERENCE_RESOLVED": 1,
+    "OLDER_SUPPLEMENT_NOT_XUE": 1,
+    "PRESCRIPTION_ONLY_UNRESOLVED": 1,
+    "LATE_XUE_ATTRIBUTION_UNRESOLVED": 2,
+    "UNRESOLVED": 1,
+    "ATTRIBUTION_CONFLICT": 1,
+    "OLDER_FORMULA_NARRATIVE": 1,
+    "UNRESOLVED_NON_XUE_SECTION": 1
+  },
+  "local_exact_electronic_blocks": 34,
+  "fixed_raw_blocks": 7,
+  "raw_source_replay_passed": true,
+  "downloaded_texts": [
+    {
+      "title": "普濟本事方",
+      "url": "https://jicheng.tw/tcm/book/%E6%99%AE%E6%BF%9F%E6%9C%AC%E4%BA%8B%E6%96%B9/index.html",
+      "bytes": 594075,
+      "sha256": "33fb3e7fb37b3eeb14f62273d5a8e37cd31fdfe3708108169f0b9076ff39ea20",
+      "paragraphs": 1210
+    },
+    {
+      "title": "醫學綱目",
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E7%B6%B1%E7%9B%AE/index.html",
+      "bytes": 9605453,
+      "sha256": "eb5f87c04ba6bb975c22800b2b8095e8972e1685951555f6ffffc264d3ef5a50",
+      "paragraphs": 18468
+    },
+    {
+      "title": "婦人大全良方",
+      "url": "https://jicheng.tw/tcm/book/%E5%A9%A6%E4%BA%BA%E5%A4%A7%E5%85%A8%E8%89%AF%E6%96%B9/index.html",
+      "bytes": 1846088,
+      "sha256": "f78da81bba63b1e7bf1e82f237150767fe95d5a22098acddb8322b67ada7ff38",
+      "paragraphs": 4669
+    },
+    {
+      "title": "世醫得效方",
+      "url": "https://jicheng.tw/tcm/book/%E4%B8%96%E9%86%AB%E5%BE%97%E6%95%88%E6%96%B9/index.html",
+      "bytes": 3216108,
+      "sha256": "162f3415e44a8dd1a7b3e59f511609513c6e4fbfd3213180a7f2e6e2878c141f",
+      "paragraphs": 9945
+    },
+    {
+      "title": "續名醫類案",
+      "url": "https://jicheng.tw/tcm/book/%E7%BA%8C%E5%90%8D%E9%86%AB%E9%A1%9E%E6%A1%88/index.html",
+      "bytes": 7819868,
+      "sha256": "ed42db57b2bedec9439d9e55b2536ed5270c8a6f64556878b5f390e821b0ff0e",
+      "paragraphs": 6177
+    },
+    {
+      "title": "奇效良方",
+      "url": "https://jicheng.tw/tcm/book/%E5%A5%87%E6%95%88%E8%89%AF%E6%96%B9/index.html",
+      "bytes": 6063337,
+      "sha256": "97d3ee9a778a012f7038a91b1f261b0df07d40f9929e66f243a5f8aad8116228",
+      "paragraphs": 16289
+    },
+    {
+      "title": "古今醫統大全",
+      "url": "https://jicheng.tw/tcm/book/%E5%8F%A4%E4%BB%8A%E9%86%AB%E7%B5%B1%E5%A4%A7%E5%85%A8/index.html",
+      "bytes": 12463734,
+      "sha256": "139c334cd788dca0d5c864749fc7daab3c5eb3ea8d04175ecb63babd8668c2b9",
+      "paragraphs": 27212
+    },
+    {
+      "title": "古今醫案按",
+      "url": "https://jicheng.tw/tcm/book/%E5%8F%A4%E4%BB%8A%E9%86%AB%E6%A1%88%E6%8C%89/index.html",
+      "bytes": 2314097,
+      "sha256": "8385e69798960777bd169cf0b0828ed8cfac34784339817ef2289cfd82b7d4a8",
+      "paragraphs": 1684
+    },
+    {
+      "title": "濟陰綱目",
+      "url": "https://jicheng.tw/tcm/book/%E6%BF%9F%E9%99%B0%E7%B6%B1%E7%9B%AE/index.html",
+      "bytes": 2202428,
+      "sha256": "ee44907b8e4001cd9619fa5d04da9b15d4acbb735fdf8e7cd66816dbe401831f",
+      "paragraphs": 4840
+    },
+    {
+      "title": "證治準繩/女科",
+      "url": "https://jicheng.tw/tcm/book/%E8%AD%89%E6%B2%BB%E6%BA%96%E7%B9%A9/%E5%A5%B3%E7%A7%91/index.html",
+      "bytes": 2704695,
+      "sha256": "738968a44398bbbf8ec7d311317be73e157ce93e38f63304031d413d93352beb",
+      "paragraphs": 5918
+    },
+    {
+      "title": "證治準繩/瘍醫",
+      "url": "https://jicheng.tw/tcm/book/%E8%AD%89%E6%B2%BB%E6%BA%96%E7%B9%A9/%E7%98%8D%E9%86%AB/index.html",
+      "bytes": 2990419,
+      "sha256": "272780afa4a160b64904bafb9a07d44166b34babd29f8c6dc718dfd032ce5754",
+      "paragraphs": 5568
+    },
+    {
+      "title": "丹溪心法",
+      "url": "https://jicheng.tw/tcm/book/%E4%B8%B9%E6%BA%AA%E5%BF%83%E6%B3%95/index.html",
+      "bytes": 1243305,
+      "sha256": "d37f5696ebbd026836c047607325e4a74cd462633811bb42df17979d30228a9b",
+      "paragraphs": 3870
+    },
+    {
+      "title": "丹溪治法心要",
+      "url": "https://jicheng.tw/tcm/book/%E4%B8%B9%E6%BA%AA%E6%B2%BB%E6%B3%95%E5%BF%83%E8%A6%81/index.html",
+      "bytes": 733901,
+      "sha256": "3a32ba266f276dda73a301297e792ec67fd5876c816fa0a49a44445a5d980c4f",
+      "paragraphs": 163
+    },
+    {
+      "title": "外科理例",
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E7%90%86%E4%BE%8B/index.html",
+      "bytes": 1086960,
+      "sha256": "d0c9a31f263e11a1d637ad32118399bdf903d9b67cac009424aa6b463e741203",
+      "paragraphs": 2203
+    },
+    {
+      "title": "醫說",
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E8%AA%AA/index.html",
+      "bytes": 397867,
+      "sha256": "90e70a2a2a64385529b4b0fdca21eb1b3851cf87306b790804e44231abb32229",
+      "paragraphs": 945
+    }
+  ],
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "new_images": 0,
+  "new_formal_cases": 0
+}
