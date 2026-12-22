@@ -1,0 +1,136 @@
+{
+  "fixed_source_ref": "65c9674c2703f87b676a01e40e089a83c618d048",
+  "license": "Kanripo CC BY-SA 4.0 (organization repository notice); Jicheng public-domain editorial CC0 where applicable; parallel pointers are not substitute for witness",
+  "scope": "12 vols; source chunks outside B82 91 windows and prior AUX v1 L227-293; all surname hits or anonymous high textual similarity, not exhaustive case adjudication",
+  "screened_source_spans": 2303,
+  "records": 355,
+  "counts": {
+    "unnamed_text_parallel_candidate": 189,
+    "mixed_or_source_role_review": 5,
+    "source_surname_explicit_clinical_context": 128,
+    "exclude_other_clinician": 13,
+    "compiled_work_parallel_attribution_open": 20
+  },
+  "source_volumes": [
+    {
+      "v": 1,
+      "sha": "a5d2b712a7d3288727de92f3fe8f5226c8f6ddab",
+      "path": "KR3e0075_001.txt"
+    },
+    {
+      "v": 2,
+      "sha": "4c52e9314da9fbf3d2d5ac0ead70b4dffec302f8",
+      "path": "KR3e0075_002.txt"
+    },
+    {
+      "v": 3,
+      "sha": "617503a676fbc42146bb491d706ba691f3901d9e",
+      "path": "KR3e0075_003.txt"
+    },
+    {
+      "v": 4,
+      "sha": "5ad16562c594f9a3a485cdde36fb3bdbb8819d48",
+      "path": "KR3e0075_004.txt"
+    },
+    {
+      "v": 5,
+      "sha": "a0cef82e7f57cbe70699f22199f43d49cb2a35d8",
+      "path": "KR3e0075_005.txt"
+    },
+    {
+      "v": 6,
+      "sha": "2bc24e37360b20dd51bab3a8d0eb8735c695bebd",
+      "path": "KR3e0075_006.txt"
+    },
+    {
+      "v": 7,
+      "sha": "ed2ce0e1078784b650932b1cf4e34b8f7f735520",
+      "path": "KR3e0075_007.txt"
+    },
+    {
+      "v": 8,
+      "sha": "6257828b8ece591b855a5394b696bbd184aa61c7",
+      "path": "KR3e0075_008.txt"
+    },
+    {
+      "v": 9,
+      "sha": "bf8fe461a159ba749d13a29d881f7bb9d4a19f4b",
+      "path": "KR3e0075_009.txt"
+    },
+    {
+      "v": 10,
+      "sha": "542c6fdc8ce3bab2405ffec0c614a288ca259dbf",
+      "path": "KR3e0075_010.txt"
+    },
+    {
+      "v": 11,
+      "sha": "a9a396b6ea035b902f86b2b3276c6609b41185d8",
+      "path": "KR3e0075_011.txt"
+    },
+    {
+      "v": 12,
+      "sha": "6a642bea6f74c646131a84c8ffbdf6ddbfba84f2",
+      "path": "KR3e0075_012.txt"
+    }
+  ],
+  "physical_image_checked_records": 20,
+  "files": [
+    {
+      "path": "PART01.jsonl",
+      "rows": 51,
+      "bytes": 113900,
+      "sha256": "a3fa107ace0f6f760beca1a6a1727d6562e8b1ac9877670c89316bec89f817a0"
+    },
+    {
+      "path": "PART02.jsonl",
+      "rows": 52,
+      "bytes": 114264,
+      "sha256": "a11b00c9205d5c54f96258c00cd2ea4a3ce38ed90b6e725c4ef183151f93f1da"
+    },
+    {
+      "path": "PART03.jsonl",
+      "rows": 52,
+      "bytes": 114022,
+      "sha256": "6d5aab8d0366eb060a99b2c1a3171c08763a40652b0eca048f5b3ed7a0303bbf"
+    },
+    {
+      "path": "PART04.jsonl",
+      "rows": 55,
+      "bytes": 112951,
+      "sha256": "a022df38c3307d04f786cd902ef367ebdfca4700d1234ab87ef2a9caedb8de07"
+    },
+    {
+      "path": "PART05.jsonl",
+      "rows": 53,
+      "bytes": 112423,
+      "sha256": "1ea5f5c208f63dadf234d093b316a1c44538798a62a21b96f6de3dd132706fcd"
+    },
+    {
+      "path": "PART06.jsonl",
+      "rows": 48,
+      "bytes": 113180,
+      "sha256": "8682026d8260c73001cffb92c44b250771fc729598d6018faffd0fb5ce35618b"
+    },
+    {
+      "path": "PART07.jsonl",
+      "rows": 44,
+      "bytes": 95726,
+      "sha256": "fe62c05a9d4c77accea86ec25d915277621c2219c54ba98a416f32d107652ddc"
+    }
+  ],
+  "comparison_basis": {
+    "立齋外科發揮": "4524454a98502644ce78fc82045b63021618f6b38a6618ca1cee3648668bbc38",
+    "外科心法": "89f680aa345acc6305ffa123f0cc36061db4fd2f68fd282492df3af856295de1",
+    "外科理例": "d0c9a31f263e11a1d637ad32118399bdf903d9b67cac009424aa6b463e741203",
+    "外科樞要": "04d44eb68934fe9ede8d412abce4e7d2504f5dff5978048673bfb5d951235d5c",
+    "保嬰撮要": "c8a9fbdb9b2cca24c13e31b1d5d6d74e9cfef4a9532c9ab27161db25468949f4",
+    "內科摘要": "7079bbe19a87e732af4ee3f7e0fad030c1f66955de5a88f11e84e336f980035c",
+    "女科撮要": "fb9fbd4fcb005e226aabbaddf8384d3dd7db338fee48f85f3ca57717dd320357",
+    "明醫雜著": "919df0752f5daf8ada9287a27370ee35fa06f63175e71f1baa7229c512da02f1",
+    "口齒類要": "e39fe79303b059b3e4e2c5e490726492f8edf4ff8fc1de2d6389bdf20dc4e48e",
+    "癘瘍機要": "25e9191b70de670ef9e03cfa6ad63216bc006327950adaedb4caead3f223a24b",
+    "正體類要": "a9e003b524110962353e5112339b023f9ebe047322b7c4531af39510089019f5",
+    "校註婦人良方": "75d3f5b0fe68d97cc040ed47ba177f0a74cc5e1668b3f7f25c786d97eaa3cf8f",
+    "古今醫案按": "8385e69798960777bd169cf0b0828ed8cfac34784339817ef2289cfd82b7d4a8"
+  }
+}
