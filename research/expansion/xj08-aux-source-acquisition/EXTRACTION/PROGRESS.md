@@ -495,3 +495,7 @@
 ### 2026-12-22 21:06｜B86 末批四组原图补证
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/bba7a3c6610f7e1cb87812e5654bfcc5cb5ccfb5/research/expansion/xj08-aux-source-acquisition/EXTRACTION/B86_FINAL_IMAGE_20261222/README.md)：102、160、233、351 联接早本实物，5个物理页；四条均为既有主线候选，非净新增独立案。102臂/背异文，160个案与后续通论界限，351两位不同患者及原早本病程，233原图具名薛立齋连续案组（末案未独立署名）。
 - 新归档 CADAL02055080 原始104幅，资产921677176，Action 51064853693 远端复取cmp与SHA通过；其余资产复用。未改主线或main。
+
+
+### 2026-12-22 21:09｜后世散见 B06 七组回图
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/25435198191d3daf5cb595ae18727cbc252c912e/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_B06_IMAGE_20261222/README.md)：8物理页7组完整案文，靳阁老夫人「飲食難進」与电子「飲食頗進」相反；左□尤甚实为左關尤甚；边华泉「服痛」原字实见，保留异文。其他病例复发病程及案尾均留存。未计净新增，未改主线。
