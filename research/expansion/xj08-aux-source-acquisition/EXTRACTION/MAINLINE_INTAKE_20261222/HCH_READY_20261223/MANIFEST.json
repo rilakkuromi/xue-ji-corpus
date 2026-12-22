@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-23",
+  "witness": "HCH-06024",
+  "source_roots": [
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261222/HCH.jsonl",
+      "ref": "c4b41183bf9824c7695d957d8a5e2b9059fde2f1",
+      "blob": "be2c94216be82f196edb92266abeefa7713cbc5f",
+      "records": 347
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261222/HCH_EARLY.jsonl",
+      "ref": "c4b41183bf9824c7695d957d8a5e2b9059fde2f1",
+      "blob": "076392aed2473c2e3e9a67f96674c601a1588bb3",
+      "records": 20
+    }
+  ],
+  "overlay_index": {
+    "ref": "e2ca303c118d1261fa3c63a117259c5546a8566d",
+    "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261222/HCH_OVERLAY_INDEX_20261223.json",
+    "resolved_overlay_files": 18
+  },
+  "data_ref": "c4b41183bf9824c7695d957d8a5e2b9059fde2f1",
+  "counts": {
+    "frozen_base": 347,
+    "early": 20,
+    "auxiliary": 2,
+    "text_changed": 148,
+    "text_unchanged": 217,
+    "pointer": 4,
+    "early_unreviewed": 20,
+    "total": 369,
+    "all_frozen_ids_indexed": 347,
+    "full_text_or_commentary": 365,
+    "base_text": 343,
+    "base_text_changed": 146,
+    "base_text_unchanged": 197,
+    "marked_passages": 25,
+    "early_source_locator_count": 272
+  },
+  "scope": "Frozen-source intake materialization, not unique case counts or expert final collation",
+  "parts": [
+    {
+      "file": "HCH_READY_01.jsonl",
+      "records": 27,
+      "start": 1,
+      "end": 27,
+      "first_id": "HCH-S2-B05-01",
+      "last_id": "HCH-S2-B05-27",
+      "blob": "8be73fbf6bc711bb07191586ec2f12abde1ab3c4",
+      "fixed_readback_exact": true
+    },
+    {
+      "file": "HCH_READY_02.jsonl",
+      "records": 26,
+      "start": 28,
+      "end": 53,
+      "first_id": "HCH-S2-B05-28",
+      "last_id": "HCH-S2-B07-05",
+      "blob": "e8f582efc38895c323ffc7d5d2fe98cfd0554cf3",
+      "fixed_readback_exact": true
+    },
+    {
+      "file": "HCH_READY_03.jsonl",
+      "records": 28,
+      "start": 54,
+      "end": 81,
+      "first_id": "HCH-S2-B07-06",
+      "last_id": "HCH-S2-B08-06",
+      "blob": "9b0302d9c719d5b6b5b9faf026c859e47a69a488",
+      "fixed_readback_exact": true
+    },
+    {
+      "file": "HCH_READY_04.jsonl",
+      "records": 25,
+      "start": 82,
+      "end": 106,
+      "first_id": "HCH-S2-B08-07",
+      "last_id": "HCH-S2-B09-07",
+      "blob": "a98d17dcf6324f8999774e83cd692e17e7b7ac9e",
+      "fixed_readback_exact": true
+    },
+    {
+      "file": "HCH_READY_05.jsonl",
+      "records": 25,
+      "start": 107,
+      "end": 131,
+      "first_id": "HCH-S2-B09-08",
+      "last_id": "HCH-S2-B10-11",
+      "blob": "145e70f0a1aaa706a16d25aec6ffb997b2599314",
+      "fixed_readback_exact": true
+    },
+    {
+      "file": "HCH_READY_06.jsonl",
+      "records": 27,
+      "start": 132,
+      "end": 158,
+      "first_id": "HCH-S2-B10-12",
+      "last_id": "HCH-S2-B11-16",
+      "blob": "807ca3185b12d6d7b96eeb6987bfb44439725c11",
+      "fixed_readback_exact": true
+    },
+    {
+      "file": "HCH_READY_07.jsonl",
+      "records": 26,
+      "start": 159,
+      "end": 184,
+      "first_id": "HCH-S2-B11-17",
+      "last_id": "HCH-S2-B12-15",
+      "blob": "e52110bafc7b18316810291a3bbc14dec530f953",
+      "fixed_readback_exact": true
+    },
+    {
+      "file": "HCH_READY_08.jsonl",
+      "records": 25,
+      "start": 185,
+      "end": 209,
+      "first_id": "HCH-S2-B12-16",
+      "last_id": "HCH-S2-B13-17",
+      "blob": "a1f15d96ab03b1975d8cd08fed8d1f221a406e72",
+      "fixed_readback_exact": true
+    },
+    {
+      "file": "HCH_READY_09.jsonl",
+      "records": 27,
+      "start": 210,
+      "end": 236,
+      "first_id": "HCH-S2-B13-18",
+      "last_id": "HCH-S2-B14-10",
+      "blob": "f0a55839d28b28e56b6b47167f6800ee03873477",
+      "fixed_readback_exact": true
+    },
+    {
+      "file": "HCH_READY_10.jsonl",
+      "records": 27,
+      "start": 237,
+      "end": 263,
+      "first_id": "HCH-S2-B14-11",
+      "last_id": "HCH-S2-B15-03",
+      "blob": "0fdf3e4d9ae079c630b86148a565cacd63c07f0a",
+      "fixed_readback_exact": true
+    },
+    {
+      "file": "HCH_READY_11.jsonl",
+      "records": 28,
+      "start": 264,
+      "end": 291,
+      "first_id": "HCH-S2-B15-04",
+      "last_id": "HCH-S2-B15-31",
+      "blob": "fc4b9570dcebe7e1a304884cba6ed61a8473bbc4",
+      "fixed_readback_exact": true
+    },
+    {
+      "file": "HCH_READY_12.jsonl",
+      "records": 26,
+      "start": 292,
+      "end": 317,
+      "first_id": "HCH-S2-B15-32",
+      "last_id": "HCH-S2-B17-T03",
+      "blob": "8246420d44d72a4be15aaf39a1213573d01dbe68",
+      "fixed_readback_exact": true
+    },
+    {
+      "file": "HCH_READY_13.jsonl",
+      "records": 26,
+      "start": 318,
+      "end": 343,
+      "first_id": "HCH-S2-B17-T04",
+      "last_id": "HCH-S2-B17-T29",
+      "blob": "6e66c49fcb4e48ee1274427724d574f93358e42d",
+      "fixed_readback_exact": true
+    },
+    {
+      "file": "HCH_READY_14.jsonl",
+      "records": 26,
+      "start": 344,
+      "end": 369,
+      "first_id": "HCH-S2-B17-T30",
+      "last_id": "HCH-S2-B09-21-AFTER",
+      "blob": "a5be005d9f30f3bf05fe1d6f568326fd93be1949",
+      "fixed_readback_exact": true
+    }
+  ],
+  "unresolved_markers": "RETAINED_MARKERS.jsonl",
+  "pointer_targets_resolve": true,
+  "all_location_and_pdf_present": true
+}
