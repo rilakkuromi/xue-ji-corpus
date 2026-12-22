@@ -1,0 +1,26 @@
+{
+  "remaining_total": 150,
+  "previous_manual_review_excluded": 19,
+  "early_source_blocks": 88,
+  "new_source_block_replay": 238,
+  "status_counts": {
+    "OTHER_DOCTOR_CONTEXT": 4,
+    "OTHER_DOCTOR": 24,
+    "UNRESOLVED": 15,
+    "OTHER_SOURCE": 2,
+    "EARLY_FULL_NARRATIVE": 83,
+    "MULTIPLE_VOICES_EARLY": 1,
+    "CROSS_REFERENCE_ONLY": 1,
+    "REPORTED": 2,
+    "NONPATIENT_MARKER": 5,
+    "NONPATIENT_MARKER_WITH_COMPLETE_CASE": 1,
+    "ATTRIBUTION_CONFLICT": 1,
+    "REPORTED_OTHER_DOCTOR": 1,
+    "REPORTED_EARLY_WITH_DOCTRINE": 1,
+    "OTHER_DOCTOR_EARLY": 1,
+    "ANONYMOUS_WKL": 8
+  },
+  "image_review_rows": 14,
+  "unique_specific_anchor_image_reviews": 13,
+  "not_new_cases": true
+}
