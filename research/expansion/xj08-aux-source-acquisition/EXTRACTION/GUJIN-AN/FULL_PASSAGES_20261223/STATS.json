@@ -1,0 +1,96 @@
+{
+  "rows": 131,
+  "chars": 14257,
+  "layers": {
+    "explicit_late_attribution_or_named_mention_not_early_adjudicated": 61,
+    "unsigned_parallel_or_context_narrative": 39,
+    "editor_or_medical_discussion_not_individual_case": 25,
+    "multiple_patient_container_shared_or_separate_outcomes": 2,
+    "other_clinician_or_uncertain_attribution": 2,
+    "explicit_self_illness": 1,
+    "individual_narrative_attribution_unresolved": 1
+  },
+  "context_additions": 9,
+  "early_source_rows": 104,
+  "early_blocks": 173,
+  "sources": {
+    "an": {
+      "work": "古今醫案按",
+      "url": "https://jicheng.tw/tcm/book/%E5%8F%A4%E4%BB%8A%E9%86%AB%E6%A1%88%E6%8C%89/index.html",
+      "sha256": "8385e69798960777bd169cf0b0828ed8cfac34784339817ef2289cfd82b7d4a8",
+      "bytes": 2314097
+    },
+    "fy": {
+      "work": "立齋外科發揮",
+      "url": "https://jicheng.tw/tcm/book/%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E7%99%BC%E6%8F%AE/index.html",
+      "sha256": "4524454a98502644ce78fc82045b63021618f6b38a6618ca1cee3648668bbc38",
+      "bytes": 615625
+    },
+    "xf": {
+      "work": "外科心法",
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95/index.html",
+      "sha256": "89f680aa345acc6305ffa123f0cc36061db4fd2f68fd282492df3af856295de1",
+      "bytes": 632923
+    },
+    "ll": {
+      "work": "外科理例",
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E7%90%86%E4%BE%8B/index.html",
+      "sha256": "d0c9a31f263e11a1d637ad32118399bdf903d9b67cac009424aa6b463e741203",
+      "bytes": 1086960
+    },
+    "sy": {
+      "work": "外科樞要",
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81/index.html",
+      "sha256": "04d44eb68934fe9ede8d412abce4e7d2504f5dff5978048673bfb5d951235d5c",
+      "bytes": 562539
+    },
+    "by": {
+      "work": "保嬰撮要",
+      "url": "https://jicheng.tw/tcm/book/%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81/index.html",
+      "sha256": "c8a9fbdb9b2cca24c13e31b1d5d6d74e9cfef4a9532c9ab27161db25468949f4",
+      "bytes": 2248465
+    },
+    "nk": {
+      "work": "內科摘要",
+      "url": "https://jicheng.tw/tcm/book/%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81/index.html",
+      "sha256": "7079bbe19a87e732af4ee3f7e0fad030c1f66955de5a88f11e84e336f980035c",
+      "bytes": 295520
+    },
+    "nv": {
+      "work": "女科撮要",
+      "url": "https://jicheng.tw/tcm/book/%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81/index.html",
+      "sha256": "fb9fbd4fcb005e226aabbaddf8384d3dd7db338fee48f85f3ca57717dd320357",
+      "bytes": 320088
+    },
+    "my": {
+      "work": "明醫雜著",
+      "url": "https://jicheng.tw/tcm/book/%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97/index.html",
+      "sha256": "919df0752f5daf8ada9287a27370ee35fa06f63175e71f1baa7229c512da02f1",
+      "bytes": 883708
+    },
+    "kc": {
+      "work": "口齒類要",
+      "url": "https://jicheng.tw/tcm/book/%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81/index.html",
+      "sha256": "e39fe79303b059b3e4e2c5e490726492f8edf4ff8fc1de2d6389bdf20dc4e48e",
+      "bytes": 120790
+    },
+    "ly": {
+      "work": "癘瘍機要",
+      "url": "https://jicheng.tw/tcm/book/%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81/index.html",
+      "sha256": "25e9191b70de670ef9e03cfa6ad63216bc006327950adaedb4caead3f223a24b",
+      "bytes": 262527
+    },
+    "zt": {
+      "work": "正體類要",
+      "url": "https://jicheng.tw/tcm/book/%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81/index.html",
+      "sha256": "a9e003b524110962353e5112339b023f9ebe047322b7c4531af39510089019f5",
+      "bytes": 180876
+    },
+    "fl": {
+      "work": "校註婦人良方",
+      "url": "https://jicheng.tw/tcm/book/%E6%A0%A1%E8%A8%BB%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9/index.html",
+      "sha256": "75d3f5b0fe68d97cc040ed47ba177f0a74cc5e1668b3f7f25c786d97eaa3cf8f",
+      "bytes": 1777398
+    }
+  }
+}
