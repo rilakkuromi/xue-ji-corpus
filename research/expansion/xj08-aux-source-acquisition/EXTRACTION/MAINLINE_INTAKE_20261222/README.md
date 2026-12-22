@@ -142,3 +142,7 @@
 
 ### 2026-12-22 23:55｜B09未强命中段落原图实证补充
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/1119dfb2e4b359af01133adeef7f4670d8760d8f/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_B09_JINGYUE_20261222/SUPPLEMENT_IMAGE/README.md)：原图复查8个来源段，1588字符、13个子跨度（12个具患者/见闻及1个经验合述），不计新增案。206朱宏仁、沈氏、无名男子、妇人4案被电子版连为一段，原图圈号明确分界，且2处「庥」实为「疣」；092太乙膏丸电子少丸；018两件误治死亡未署诊者；199单患儿与经验性合述分层；163虽自分必死但实愈。八源段原文不覆盖，原图位置、异文及子跨度为独立覆叠。无新增原件，无main或主线修改。下一批应优先处理未回图的高价值候选、主线新回执，停止重复检查已确认的文本。
+
+
+### 2026-12-23 00:19｜B10 后世医籍完整叙事与误署溯源
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/00548e08bd08628708ed928bc501f7b82b732678/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_B10_ATTRIBUTION_20261223/README.md)；[资产及回读凭证](https://github.com/rilakkuromi/xue-ji-corpus/blob/00548e08bd08628708ed928bc501f7b82b732678/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_B10_ATTRIBUTION_20261223/ASSET_RECEIPT.json)。13个完整来源段、2436字符、37个子跨度（27具体患者或具象事件、10泛述），景岳10段中补齐B09遗漏3段；原图区分多人混段、医者与见闻，纠正药名字形。东京大学本草彙言原图明列薛立斋曰两案；本草纲目原图注明张子和，儒门事亲原图实见早文苦苣及患者自思食，后世变为胡卢巴及一医教服，眼案不可直接归薛己。寒疝系既有明刻外科心法所见，不重计。冯氏实际卷16/17三患者补完整原段。六个正文/程序文件固定SHA回读逐一一致。景岳四件645页、22242474字节私库[远端复验](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51103771751)通过；冯氏两件、东京三幅及儒门事亲原件已本地取得、归档工作流51106239218/51106583394尚排队，不报告已经远端归档。下一轮先复核这两项工作流，再接续HCH QA06长案（124–128、212–214页）原图，主线B87仍待接收。无净新增医案计数、未改main/主线。
