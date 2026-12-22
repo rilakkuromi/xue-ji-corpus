@@ -122,3 +122,7 @@
 
 ## 2026-12-22 22:17｜HCH 疑字及歸屬二次續批
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/893a25a667e232f594badedda98a5330c4386722/research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_04_20261222/README.md)：26個既有源ID、27個物理頁（含278前批重用），28項字／疑讀／標點修訂及19組早期固定原行窗。最重大修正70R馬生案：『癸卯春人日』是日期不是『父邵春人曰』；下堡顧氏會間梅村（早文許梅村）傳問，患者馬生，舊人物署名不再沿用。151L明先母而非先姊，石閣老太夫人另一病例且不治。顏僉憲非夏某；牙病八個短記獨立子跨度，沈大尹B15-18既有，不重收。李序菴、機房蔡一素、僉憲高如齋等辨名及多項案尾/評語分離；汪涵齋藥名、盧氏穴名及部分漫漶仍疑，不補造。全5檔逐字讀回一致，無新增原件、複用既有私庫。主線未回執，不改main/主線、不增案號。此批與22:10批合計46個既有源ID定點核對，成果為修訂及歸屬，不是46新增患者。
+
+
+### 2026-12-22 22:18｜HCH四層勘誤機讀接收總入口
+[固定總索引](https://github.com/rilakkuromi/xue-ji-corpus/blob/33811c9cd6722d6f532aa029e7df9221d2a2f4f8/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261222/HCH_CORRECTIONS_20261222/README.md)，61不重複source_record_id（其中60出自B05–B17，1為早批舊定位補全文），含4批來源資訊、原首錄、修訂稿、案界與共享結語，全部有文字前提之覆蓋項與原首錄完全匹配，未發現衝突。三分片加說明4檔均從固定SHA逐字回讀一致。這是主線直接聯接HCH.jsonl的接收層，不改原稿、不算61新增醫案，尤須注意馬生案錯認邵春人、先母、藥物及病情差異等修訂。主線B87尚未回執。
