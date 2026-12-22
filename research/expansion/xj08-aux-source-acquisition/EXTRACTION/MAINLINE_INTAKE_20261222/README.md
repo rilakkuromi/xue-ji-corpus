@@ -193,3 +193,7 @@ B10全部10件原件已通过三个工作流独立远端重下载校验，共44,
 
 ## 2026-12-23 01:43 痘疹源案接收补强
 [固定完整交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/2f1728567f4308e7a82107eeca8233363e120d3a/research/expansion/xj08-aux-source-acquisition/EXTRACTION/DOU_READY_20261223)。65条嘉靖NCL06167候选从既有锚点升级为附图栏坐标的完整叙事；388条NDL冻结记录皆有双电子源候选定位状态；六条四库范围未定位的案文在早稻田底本完整电子文中实见；WUL E1445 13组原图对读，分开保留版本异文与疑读，不新增正式案号。主线可直接读取本包，勿以定位数替代净新病例数。
+
+
+## 2026-12-23 01:49 后世《古今醫案按》补强
+[完整交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/eaffe2988d313c5b58810143948ae6d4404ad0de/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GUJIN-AN/FULL_PASSAGES_20261223) 131原段全文（卷一至九姓名及相关承接，包含9个前索引外段、25评议隔离），13段显式患者/评议边界、173早源关联完整段。重点注意卷九115不同版本姓名和叙述施治者，以及九144腹胀痛否定冲突；不得把晚源当作新独立病例或从命中词自动认薛亲诊。
