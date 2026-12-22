@@ -1,0 +1,110 @@
+{
+  "source_url": "https://jicheng.tw/tcm/book/景岳全書/index.html",
+  "source_gitlab": "https://gitlab.com/jicheng/jc.data/-/blob/master/pages/book/景岳全書/index.html",
+  "source_html_bytes": 8272837,
+  "source_html_sha256": "d3d94b362454670f45af71d23893d12f36bbdad6d38c65d00c680604c18dfece",
+  "source_license": "公有領域古籍，笈成編輯CC0 https://jicheng.tw/tcm/copyright.html；底本標漢リポ文淵閣本，研究衍生並保留漢籍リポCC BY-SA 4.0署名。",
+  "counts": {
+    "explicit_heading": 2,
+    "retrospective_group": 168,
+    "explicit_end": 7,
+    "prospective_group": 5,
+    "mixed_speaker_hold": 1,
+    "ambiguous_end_tag_hold": 3,
+    "mixed_formula_and_group": 3,
+    "explicit_heading_following": 3,
+    "explicit_end_multi_patient": 1
+  },
+  "volume_scope": {
+    "卷之四十六聖集·外科鈐（上）": 218,
+    "卷之四十七賢集·外科鈐（下）": 281
+  },
+  "files": [
+    {
+      "file": "JYQS_V46_PART01.jsonl",
+      "rows": 43,
+      "bytes": 47761,
+      "sha256": "b1d7cc4b7306cfe07d3ae22717e174993830ef6a22ea70021f6232a11e6b3292"
+    },
+    {
+      "file": "JYQS_V47_PART01.jsonl",
+      "rows": 50,
+      "bytes": 54276,
+      "sha256": "1dd12bbcee30c344141f316f27f31ac9b4d18b33972fabdb3acfa021c7a441c4"
+    },
+    {
+      "file": "JYQS_V47_PART02.jsonl",
+      "rows": 50,
+      "bytes": 51280,
+      "sha256": "ce5344591cfe8b8f0f386f8727ee82ed7b75c31d2918e4e2b64e6db0adbac287"
+    },
+    {
+      "file": "JYQS_V47_PART03.jsonl",
+      "rows": 50,
+      "bytes": 52066,
+      "sha256": "69a911f1e9dccb658693027df86810abcac52b702e477ab8bcac08c055d0206f"
+    },
+    {
+      "file": "MYLA_TARGETED_ROLE_REVIEW.jsonl",
+      "rows": 25,
+      "bytes": 37585,
+      "sha256": "c50f888fb727025948f2b42163405ab384901914b59201c94fea80e4650f5984"
+    }
+  ],
+  "myla_targeted": 25,
+  "other_source_html_sha256": {
+    "外科精要": "faf5c82a4bb08c31af5b13cc1148e4bd5b841463e6aba89e2c66c95d6f126920",
+    "外科經驗方": "99e21704ff4d3a7e1ee6e60fa161b2a0af5caeb1af6c9f5aececfbd8f4e88077"
+  },
+  "fixed_html_slices": [
+    {
+      "file": "SOURCE_HTML_01.txt",
+      "physical_first_line": 7067,
+      "physical_last_line": 7154,
+      "bytes": 95916,
+      "sha256": "ff5bb96a7d7d17c6919a4b83385d1dd3a3f576535c013b726dae4347098da550"
+    },
+    {
+      "file": "SOURCE_HTML_02.txt",
+      "physical_first_line": 7155,
+      "physical_last_line": 7237,
+      "bytes": 98662,
+      "sha256": "6d30620885c948269321aa080121a4d4432c0864d73ef6d2d0faed0623bb00e6"
+    },
+    {
+      "file": "SOURCE_HTML_03.txt",
+      "physical_first_line": 7238,
+      "physical_last_line": 7342,
+      "bytes": 99092,
+      "sha256": "1aad8ae70c5602f5401e48f8e131182d84a5facbd98d2be42406fd279d24491a"
+    },
+    {
+      "file": "SOURCE_HTML_04.txt",
+      "physical_first_line": 7343,
+      "physical_last_line": 7446,
+      "bytes": 99549,
+      "sha256": "2049c590e11733577f83e975d72e8855a8dffb912aea19014b4a81ba3355b767"
+    },
+    {
+      "file": "SOURCE_HTML_05.txt",
+      "physical_first_line": 7447,
+      "physical_last_line": 7543,
+      "bytes": 98172,
+      "sha256": "45da2ba0ec2135c6cd197e7c1f3278aa97dbb83e5982fc7834aec3bcf1a96b1b"
+    },
+    {
+      "file": "SOURCE_HTML_06.txt",
+      "physical_first_line": 7544,
+      "physical_last_line": 7647,
+      "bytes": 97115,
+      "sha256": "876476bde77520c1c0b93e741b9e5f9809ab85dfe41e7a37dc580ebcb682ca64"
+    },
+    {
+      "file": "SOURCE_HTML_07.txt",
+      "physical_first_line": 7648,
+      "physical_last_line": 7745,
+      "bytes": 86844,
+      "sha256": "e1ea370989ee43b71a3ff48c029228914a2cffe959b3a2dc631a7195e4411aeb"
+    }
+  ]
+}
