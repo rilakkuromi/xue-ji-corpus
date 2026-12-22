@@ -20,3 +20,7 @@
 - 同套34冊其中20冊已下載檢查卷端作定向定位，非20冊已完成正文；其他未閱讀冊不列為新增文獻成果，不重複歸檔。後半部分多數原圖入口返回HTTP429，停止對同入口重複請求。濟陰近編卷三目前已取得識典對應位置、可讀電子識別，待館方限流解除或合法替代見證後補圖，不阻塞正文交接。
 - 前批文淵閣0785冊710幅已[正式歸檔](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-xumyla-wyg0785-20261222-v1)，工作流51012199218成功，與本地逐字節復驗。765冊原件此前已完成入庫，無需重傳。
 - 四庫固定Kanripo文本採CC BY-SA 4.0；笈成對公有領域文本自行編輯內容CC0；[著作權聲明](https://jicheng.tw/tcm/copyright.html)；識典第三方OCR僅記位置及哈希，不把現代編輯內容大量重發。圖錄改字待專家終審。
+
+
+### 2026-12-22 17:00 原件驗收補記
+《證治大還六種（十）》97幅原件已[正式私庫歸檔](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zzdh-cadal02055082-20261222-v1)，Asset 920565541，2123410 bytes，SHA256 0fa0f93b14f8bcb721929ec3abf8df85688b9b9fb73a2e4303571ead567391d2；[工作流](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51014685652) 完成，私庫檢查、重新下載及 cmp 逐字節比對均成功。非草稿；前批此原件缺口正式關閉，不重傳。
