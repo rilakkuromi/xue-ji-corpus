@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23T00:47:00+08:00",
+  "generated": "2026-12-22T16:51:41.259Z",
   "base": "HCH.jsonl (347 source records, frozen)",
-  "distinct_source_ids": 121,
+  "distinct_source_ids": 142,
   "policy": "Sort overlays by priority; retain all old provenance; use newest text when non-null, do not erase text for null or no field (boundary/role only). Adjacent comments separate from patient records; no net new cases claimed.",
   "rows": [
     {
@@ -1715,6 +1715,300 @@
           "details_field": "details"
         }
       ]
+    },
+    {
+      "source_record_id": "HCH-S2-B07-05",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 1,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B10-07",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 2,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B15-03",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 3,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B15-25",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 4,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B16-18",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 5,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B14-20",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 6,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B11-18",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 7,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B11-16",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 8,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B10-10",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 9,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B10-19",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 10,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B09-06",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 11,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B09-07",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 12,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B09-08",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 13,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B16-13",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 14,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B16-15",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 15,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B08-14",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 16,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B13-17",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 17,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B09-14",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 18,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B08-23",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 19,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B11-27",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 20,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B13-14",
+      "overlays": [
+        {
+          "priority": 8,
+          "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+          "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/FULL_PASSAGES.jsonl",
+          "line": 21,
+          "preferred_text_field": "revised_full_passage",
+          "text_present": true,
+          "details_field": "corrections"
+        }
+      ]
     }
   ],
   "adjacent_commentary": {
@@ -1737,6 +2031,16 @@
       "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_10_TARGETED_DIFFERENCES_20261223/ADJACENT_COMMENTARY.jsonl",
       "ref": "d367a5eb2915d145e9a9e6d20d95a656ec75ecaf",
       "role": "commentary_and_relationship_note"
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_11_TARGETED_DIFFERENCES_20261223/ADJACENT_COMMENTARY.jsonl",
+      "ref": "2bb32057924712f5d1de11a7f20c51f66849c623",
+      "role": "non_patient"
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_GAP_BODY_REVIEW_20261223/SELF_EXPERIENCE_NOTE.jsonl",
+      "ref": "0f99099b13cd057a845a1833668429dfa2f14ef6",
+      "role": "non_patient"
     }
   ]
 }
