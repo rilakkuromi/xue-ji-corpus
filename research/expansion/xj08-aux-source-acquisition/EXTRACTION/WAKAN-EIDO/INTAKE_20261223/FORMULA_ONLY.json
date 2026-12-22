@@ -1,0 +1,47 @@
+{
+  "source_record_id": "AUX-WAKAN-B03-10",
+  "finding": "五利大黄汤成分和主治与《立齋外科發揮》L362–363、《外科理例》L2673–2676对应；不能因此确认冬月童子诊疗叙事是薛己亲诊。",
+  "source_context": [
+    {
+      "book": "立齋外科發揮",
+      "book_url": "https://jicheng.tw/tcm/book/立齋外科發揮/index.html",
+      "physical_html_line": 362,
+      "text": "五利大黃湯　治時毒焮腫赤痛，煩渴便秘，脈實數。",
+      "sha256": "38eeb6516ce285a57e093ec27e92af81eebeda3b21add83f512ddbd150055072",
+      "verification": "电子文本实读；未在此轮复核早期原图"
+    },
+    {
+      "book": "立齋外科發揮",
+      "book_url": "https://jicheng.tw/tcm/book/立齋外科發揮/index.html",
+      "physical_html_line": 363,
+      "text": "大黃（煨）　黃芩　升麻（各二錢）　芒硝　梔子（各一錢二分）　作一劑，水一鍾半，煎六分，空心熱服。",
+      "sha256": "a7ecc0ee947b4e4472717a0e1841b9d5c3456d38c77f49ff14a467cc4dbe9d05",
+      "verification": "电子文本实读；未在此轮复核早期原图"
+    },
+    {
+      "book": "外科理例",
+      "book_url": "https://jicheng.tw/tcm/book/外科理例/index.html",
+      "physical_html_line": 2674,
+      "text": "治時毒焮腫赤痛。煩渴便秘。脈數。",
+      "sha256": "417c4e00f07dae9c213dde25d66172fe3570937f38a42bf203f865bffb48e245",
+      "verification": "电子文本实读；未在此轮复核早期原图"
+    },
+    {
+      "book": "外科理例",
+      "book_url": "https://jicheng.tw/tcm/book/外科理例/index.html",
+      "physical_html_line": 2675,
+      "text": "大黃（煨）　黃芩　升麻（各二錢）　芒硝　梔子（各一錢二分）",
+      "sha256": "aa7340c8e304583fa71f813b9e81884e919d159f7abd0b93fbaca539bdd27761",
+      "verification": "电子文本实读；未在此轮复核早期原图"
+    },
+    {
+      "book": "外科理例",
+      "book_url": "https://jicheng.tw/tcm/book/外科理例/index.html",
+      "physical_html_line": 2676,
+      "text": "作一帖。水鍾半。煎六分。空心熱服。",
+      "sha256": "410509b3400671d6acc3bacdfb7c7b0072e2d15bb893000d4c4288a55a54f4db",
+      "verification": "电子文本实读；未在此轮复核早期原图"
+    }
+  ],
+  "patient_match": false
+}
