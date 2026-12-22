@@ -1,0 +1,68 @@
+{
+  "screen": {
+    "bj": {
+      "book": "不居集",
+      "bytes": 2801505,
+      "sha256": "390221a1cce228f9aa66f249c83d36340f0fb19a684691119979791e7e0b3df1",
+      "paragraphs": 5244,
+      "named_paragraphs": 50,
+      "named_or_heading_paragraphs": 84,
+      "candidate_paragraphs": 22
+    },
+    "zy": {
+      "book": "張氏醫通",
+      "bytes": 4816801,
+      "sha256": "96c309fe5078469e22678cd40a94bd9a0bc5af01d5d1bc99f40e7d2954c6f227",
+      "paragraphs": 5098,
+      "named_paragraphs": 35,
+      "named_or_heading_paragraphs": 36,
+      "candidate_paragraphs": 14
+    },
+    "nj": {
+      "book": "女科經綸",
+      "bytes": 1060617,
+      "sha256": "88d99973d39a0ecded00664f109384e4b2dbcfdec2c4d2fb7c43a3108f7c119b",
+      "paragraphs": 1027,
+      "named_paragraphs": 153,
+      "named_or_heading_paragraphs": 153,
+      "candidate_paragraphs": 4
+    }
+  },
+  "actual_captured": 48,
+  "roles": {
+    "explicit_xue": 26,
+    "context_xue": 10,
+    "reference_short": 2,
+    "third_party_letter": 1,
+    "other_doctor": 1,
+    "indirect_consultation": 1,
+    "mixed_case": 2,
+    "other_doctor_embedded": 1,
+    "multi_narrative": 1,
+    "group_or_general": 1,
+    "editorial_short_quote": 1,
+    "general_theory": 1
+  },
+  "fulltext_chars": 6126,
+  "files": [
+    {
+      "file": "PASSAGES_01.jsonl",
+      "records": 16,
+      "bytes": 23184,
+      "sha256": "004780baed5e174c297153d5e59a2b4a1314646440324322a6da1970bfc9a659"
+    },
+    {
+      "file": "PASSAGES_02.jsonl",
+      "records": 16,
+      "bytes": 23895,
+      "sha256": "ef293bb4bd172fdacc4921ac25be9b0e4fe7f6f0bddda910bf686955aaaa0269"
+    },
+    {
+      "file": "PASSAGES_03.jsonl",
+      "records": 16,
+      "bytes": 21417,
+      "sha256": "c1f5840da49c636a17d1aa958c8c32971a4c340dace5702415e24712d49ccb60"
+    }
+  ],
+  "not_claim": "source records not individual patients or new corpus IDs"
+}
