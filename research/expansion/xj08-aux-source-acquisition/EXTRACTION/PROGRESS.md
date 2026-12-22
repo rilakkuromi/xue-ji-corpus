@@ -507,3 +507,7 @@
 
 ## 2026-12-22 22:10｜B08 後世原刻查證及HCH疑字案界覆蓋層
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/49c3e6325392b1b3b14d5e29e4d72232423db420/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_B08_IMAGE_HCH_QA_20261222/README.md)。8組後世原刻與早本、20個HCH既有源ID的定點校核（19實圖頁、22處文本／疑字／標點操作，包含同見證重複ID修訂及保留疑字）。《景岳全書發揮》原刻確記鎮驚藥而愈後復搐，早《保嬰撮要》為服藥後患益甚，電子未獨自誤錄；附按小字評疏與患者案文拆分。《審視瑤函》原刻確寫日晡，早本兩位患者各自成案。冷廬原刻頭偏非顧偏、遂非逐；右脇痛晚書略去死亡轉歸，WYG 0763 p494與HCH 177L–178R（絲客姚〔荃？〕）復得完整病程。HCH 73歲婦、痰喘昏憒、發癍、口噤、導濕臂痛漫腫、肝火血燥、亡陽、山茱山藥等實圖訂正並保留疑讀；不默補版本差異。五份公版原掃494頁幅、83443839字節已[私庫正式歸檔](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b08-jingyue-lenglu-shenshi-20261222-v1)並[遠端重下載cmp及SHA](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51077124692)成功。五檔遠端逐字回讀一致。主線仍B87待接收；不改main/主線，不增正式病例號。下一輪優先主線新回執或其餘HCH實質疑字，避免已完成引案重查和兩受阻刻本泛搜。
+
+
+## 2026-12-22 22:17｜HCH 疑字及歸屬二次續批
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/893a25a667e232f594badedda98a5330c4386722/research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_QA_04_20261222/README.md)：26個既有源ID、27個物理頁（含278前批重用），28項字／疑讀／標點修訂及19組早期固定原行窗。最重大修正70R馬生案：『癸卯春人日』是日期不是『父邵春人曰』；下堡顧氏會間梅村（早文許梅村）傳問，患者馬生，舊人物署名不再沿用。151L明先母而非先姊，石閣老太夫人另一病例且不治。顏僉憲非夏某；牙病八個短記獨立子跨度，沈大尹B15-18既有，不重收。李序菴、機房蔡一素、僉憲高如齋等辨名及多項案尾/評語分離；汪涵齋藥名、盧氏穴名及部分漫漶仍疑，不補造。全5檔逐字讀回一致，無新增原件、複用既有私庫。主線未回執，不改main/主線、不增案號。此批與22:10批合計46個既有源ID定點核對，成果為修訂及歸屬，不是46新增患者。
