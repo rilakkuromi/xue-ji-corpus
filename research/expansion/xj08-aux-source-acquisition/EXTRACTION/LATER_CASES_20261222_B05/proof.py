@@ -1,0 +1,10 @@
+from pathlib import Path
+from lxml import html
+import json,hashlib,zipfile
+D=Path('follow-b05'); O=D/'delivery'
+J=D/'jisheng.html'; b=J.read_bytes(); e=next(x for x in html.fromstring(b).xpath('//main')[0] if '胸肚不分' in x.text_content())
+Z=zipfile.ZipFile('jiyin-b01/zzzs.zip'); f=next(x for x in Z.namelist() if x.endswith('_066.txt'));s=Z.read(f)
+raw='\n'.join(s.decode().splitlines()[490:498])+'\n'
+r1=dict(id='GUO-JINHUA-ATTRIBUTION',later_ids=['LC-B05-033','LC-B05-038'],conclusion='北宋郭氏自述病例；排除明代薛己親診，保留後世誤署及原始敘事',later_scan=dict(asset='SSID-12499116.pdf',page=142,printed='女科輯要卷下十四',observed='薛案郭茂恂嫂金華君產七日不食；抓臂；病減半；痛盡除'),early_scan=dict(asset='CADAL06045122.djvu',pages=[114,115,116,117],printed='卷十八十二下至十三下',observed=['114末：建中靖國元年五月二十日郭茂恂記，仲氏嫂金華君在秦產七日而不食始言頭痛','115：心痛作既而目睛痛如割；十指抓壁血流掌；國醫二三輩、郡官中有善醫者亦數人相顧無以為計','116：黃昏進半粒；午後體方涼氣方屬乃微言索飲自此遂平復','117：崇寧元年五月五日郭忳序'],note='前郭茂恂記與後郭忳序是同一金華君遭遇的兩個家族見證，不拆為兩人；原圖抓壁，晚本抓臂、抓胸分別保留；七日與十日可能OCR/版本問題。'),source_url='https://commons.wikimedia.org/wiki/File:CADAL06045122_婦人大全良方·卷十六~卷十八.djvu',source_transcription_method='定點親讀圖，僅錄關鍵段，不稱全篇逐字校清')
+r2=dict(id='FETAL-WATER-JISHENG-ATTRIBUTION',later_ids=['LC-B05-031','LC-B05-034'],mainline_anchor='XJ08-ZZZS-WYG066-B87-W0461-A001',conclusion='宋代濟生方既有患者舊引，不可因緊接薛氏治驗而自動歸薛。徑交主線作歸屬修訂。',early=dict(book='嚴氏濟生方',html_line=e.sourceline,heading='冬葵子散',source_url='https://jicheng.tw/tcm/book/嚴氏濟生方/index.html',source_sha256=hashlib.sha256(b).hexdigest(),raw=e.text_content(),license='CC0',image_status='電子原段實取，尚未回圖'),mainline_source=dict(url='https://github.com/kanripo/KR3e0078/blob/1c2e07fc6926d414b27425a2edc3865776cfc3a4/KR3e0078_066.txt#L491-L498',raw=raw,source_sha256=hashlib.sha256(s).hexdigest(),from_character_offset=s.decode().splitlines()[490].index('一妊婦'),note='491首個瘥字屬上一位孕婦，下一位由一妊婦起；28a。'),corroboration=[dict(url='https://www.shidianguji.com/zh/book/7589226716518678568/chapter/1lqv8n5ntdn9c',location='醫方類聚卷八十九；冬葵子施後，L774–778，成書於1445，早於薛己出生；電子OCR有誤，未回圖'),dict(url='https://www.shidianguji.com/zh/book/NA06109/chapter/1m6q2ec99fk16',location='廣嗣紀要卷九，明標濟生方云')])
+(O/'ATTRIBUTION_CORRECTIONS.json').write_text(json.dumps([r1,r2],ensure_ascii=False,indent=2)+'\n')
