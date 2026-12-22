@@ -19,3 +19,6 @@
 - [Commons原始卷十三至十四掃描](https://commons.wikimedia.org/wiki/File:SSID-12987009_濟陰綱目_卷13-14.pdf)，206頁；PD-scan/PD-old。私庫正式歸檔由本次工作流執行，遠端驗收狀態見後續台帳。
 - 12種早期文本的固定字節哈希見 SCREENING_SCOPE.json。腳本重現機篩與交付生成；需從相應站點取得所列電子文件（檔名參見腳本），網站可能更新。完整候選段已可獨立讀取。
 - 每段原字和標點均與實際下載HTML該行核對；案界標註只覆蓋確有關鍵問題的段落，其餘保留候選性質。尚需主線按患者、診療主體和版本集中去重。 
+
+### 2026-12-22 16:30 原件歸檔驗收更新
+[正式私有Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-jiyin-ssid12987009-20261222-v1) 已發布，非草稿；SSID-12987009.pdf，Asset ID 920433209，37,725,581 bytes，SHA256 8e79c72d9663ca673aaef5b02c10ee5b7461b4643b012d859531ff2758191f74；[工作流](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51008938000) success，遠端重下載與原件逐字節比對通過。前批原件歸檔缺口關閉，不重傳。
