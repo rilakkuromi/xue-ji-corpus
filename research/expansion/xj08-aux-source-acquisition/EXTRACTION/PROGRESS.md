@@ -740,3 +740,7 @@ B10全部10件原件已通过三个工作流独立远端重下载校验，共44,
 
 ## 2026-12-23 16:10即時輪｜B28：保嬰粹要完整原件及前四門案文
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/d375c8bb8635b8344fd50ac6b9c4333bd21938b7/research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING-CUIYAO/NLC2_B28)。國圖家居醫錄二種第二冊109頁37,627,803字節原PDF正式私庫[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b28-20261223-v1)，asset926692862、SHA f9ecf908080702d66e024b5356722aff9b31890b2ce809d1157c637fda4f2060，Action51283772573獨立重下載cmp與SHA一致，來源Commons公有領域。全冊概覽定位卷四方論及保嬰粹要，52L卷端明署「吳郡立齋薛己著」，與前冊薛鎧校註有別。52L–60L高分辨率17半葉篩查，29來源敘事（其中一群體泛述）2122字；含寒熱瘰癧、驚搐瘰癧、流注、鶴膝風。張羅峯孫與嗣中書分辨死亡病程、六匿名兒不同結核部位保留共同治法、賈學士子後段遠醫失治及辭治死亡。史籍薛居正暴卒非薛己治驗。不確認獨立新增患者、不重計全庫；四文件固定回讀一致。主線仍B87待接收；下一輪61R胎毒發丹續至正文末，必要時重審卷四實際患者敘事而非方論。
+
+
+## 2026-12-23 16:18即時輪｜B29：保嬰粹要第五至十門
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/f6b8b636ddb7f6ea6efca6b327461fcaef9a4ad9/research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING-CUIYAO/NLC2_B29)。61R–70L共20半葉高分辨率逐圖首篩；44條來源敘事2291字（含一群體泛述），累計73條（非新增獨立病例）。六門胎毒發丹、傷食發丹、斑疹、五臟疳瘡、口瘡、瘡瘍治驗提取。史南湖孫乙未至丁酉同一患兒；62R相鄰兩匿名兒分為一愈一死；張掌科子後由異醫治至瞽；王涵峯幼子不從余言而歿。疑字明示，未進行專家終校。四文件固定遠端回讀均一致，原PDF復用B28已驗私庫資產。接收仍待主線確認。下輪從71R起續讀至治理正文末，附方另篩實際患者，不以公式方論充案。
