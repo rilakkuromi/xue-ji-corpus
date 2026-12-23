@@ -1,0 +1,41 @@
+{
+  "batch": "B52",
+  "date": "2026-12-24",
+  "original": {
+    "book": "松氏暇筆倭漢嬰童醫按會萃卷七",
+    "archive_number": "NAJDA-195-0249",
+    "physical_file_number": 6,
+    "actual_volume": 7,
+    "author": "樋口好運",
+    "pages": 49,
+    "bytes": 15232413,
+    "sha256": "5a6f46a11a30be2c4afccd2df989e5c81e2eac296564e4f1b46be4c99730213b",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/ff/NAJDA-195-0249_%E6%9D%BE%E6%B0%8F%E6%9A%87%E7%AD%86%E5%80%AD%E6%BC%A2%E5%AC%B0%E7%AB%A5%E5%8C%BB%E6%8C%89%E4%BC%9A%E8%90%836.pdf",
+    "commons_metadata": "https://commons.wikimedia.org/wiki/File:NAJDA-195-0249_松氏暇筆倭漢嬰童医按会萃6.pdf",
+    "rights": "Commons API LicenseShortName Public domain, Copyrighted False, Credit National Archives of Japan",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b52-20261224-v1",
+    "asset_id": 928997645,
+    "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b52-20261224-v1/NAJDA-195-0249-WAKAN-V07.pdf",
+    "workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51376945997",
+    "verification": "private check, source and independent download SHA match and cmp success; draft false"
+  },
+  "reused_early_image": {
+    "witness": "NCL-06248-0008 內科摘要",
+    "physical_pdf_page_side": "28R",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf#page=28",
+    "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+    "archive_evidence": "https://github.com/rilakkuromi/xue-ji-corpus/blob/69268b5907fc8a451d6b42fc268fdbb66a611333/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B49/SOURCE_MANIFEST.json",
+    "text": "趙吏部文卿患吐不止吐出皆酸味氣口脈大於人迎二三倍速予投劑予曰此食鬱上宜吐不須用藥乃候其吐清水無酸氣寸脈漸減尺脈漸復翌早吐止至午脈俱平復勿藥自安後撫陝右過蘇顧訪傾蓋清談厚過於昔且念余在林下頻以言慰之"
+  },
+  "coverage": {
+    "physical_pages_screened": "2–48, p49 back cover",
+    "selected_records": 24,
+    "patient_narrative": 23,
+    "theory": 1,
+    "early_parallel": 24,
+    "confirmed_new_independent_cases": 0,
+    "notes": "定向逐頁檢視非全卷逐字校定；卷六原件本輪只核目錄，不宣稱完成；檔名7實是卷八已驗收，未重傳。"
+  },
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "mainline_acceptance": "pending"
+}
