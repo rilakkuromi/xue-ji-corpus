@@ -1,0 +1,55 @@
+{
+  "source_asset": {
+    "asset_id": 926023048,
+    "name": "NLC-411999029543-v1.pdf",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b22-20261223-v1",
+    "sha256": "ffa8debb508a274660dcf2cfa9e5bee03e2acdf12f187ec8b1b3cd078842c914",
+    "bytes": 28951221,
+    "pages": 84,
+    "prior_remote_acceptance": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51257683437",
+    "new_upload": false,
+    "actual_work": "本地復用已驗原件，不重複歸檔",
+    "high_resolution_read_pages": [
+      "15R",
+      "19L",
+      "20R",
+      "20L",
+      "21R",
+      "21L",
+      "22R",
+      "22L",
+      "23R",
+      "23L",
+      "24R",
+      "24L",
+      "25R",
+      "25L",
+      "26R",
+      "26L",
+      "27R",
+      "27L",
+      "28R",
+      "28L",
+      "29R",
+      "29L",
+      "30R",
+      "30L",
+      "31R",
+      "31L",
+      "32R",
+      "32L"
+    ]
+  },
+  "parallel_sources": [
+    {
+      "url": "https://www.shidianguji.com/zh/book/NA08411/chapter/1m5862kfsulga",
+      "local_sha256": "4ad25d986e52ddad00bbf7b95349a1d2a478a64080c85d49a1f34f084b1de0f8",
+      "use": "比較電子段序及原圖異文；不傳現代平台HTML及其OCR全文"
+    },
+    {
+      "url": "https://jicheng.tw/tcm/book/小兒藥證直訣/index.html",
+      "local_sha256": "af4a8c5202e0595c30577bae3332b1a9b35c77c32d1f63ab5359b43232698d0c",
+      "use": "早期錢氏醫案文本、六條對照，並非此次早書影驗收"
+    }
+  ]
+}
