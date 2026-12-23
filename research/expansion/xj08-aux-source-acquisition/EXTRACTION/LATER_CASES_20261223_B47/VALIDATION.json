@@ -1,0 +1,23 @@
+{
+  "fixed_core_sha": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "scope": "fixed case headings reached 1532 unique IDs; quote test and markers only, not full semantic QA",
+  "full_case_extraction": {
+    "unique_cases": 1532,
+    "duplicate_ids": 0,
+    "qualifying_quote_fields": 6614,
+    "quote_fields_present_in_case_body": 6614,
+    "fullwidth_single_character_tail": 9,
+    "shared_outcome_quote_prefix_hits": 7,
+    "broader_group_word_marker_hits": 58,
+    "explicit_internal_second_patient_marker_hits": 1
+  },
+  "local_python_focused_fixture": {
+    "cases": 29,
+    "qualifying_quotes": 114,
+    "unmatched_quotes": 0,
+    "wrong_boundary_tails": 9,
+    "verified_new_and_old_exact_slices": 16,
+    "verified_shared_source_quotes": 7
+  },
+  "result": "All 16 old/new offsets reproduce from fetched text with only nine explicit ideographic separator positions left out. All seven shared outcome anchors reproduce from source. Manual review of relevant print locations confirms clinical grouping and two specific letter differences; not entire case text character-by-character."
+}
