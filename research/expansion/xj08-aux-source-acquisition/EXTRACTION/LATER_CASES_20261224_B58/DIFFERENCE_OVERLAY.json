@@ -1,0 +1,42 @@
+[
+  {
+    "source_id": "YZCJ-B58-01",
+    "hch_id": "HCH-S2-B09-21",
+    "current_HCH": "右腎不時覺熱；賀立藩",
+    "alternate_reading": "左腎不時覺熱；賀立菴",
+    "risk": "laterality and cited clinician",
+    "recommended_handling": "keep conflicting witnesses; do not assign laterality to combined record until HCH original glyph checked; distinct unnamed official death vs narrator recovery"
+  },
+  {
+    "source_id": "YZCJ-B58-02",
+    "hch_id": "HCH-S2-B10-07",
+    "current_HCH": "吐苦〔心？〕，脈益洪大",
+    "alternate_reading": "吐苦心脈益洪大",
+    "risk": "punctuation, narrator identity",
+    "recommended_handling": "clear 心 on this witness; retain 四庫水 variant and unresolved punctuation, explicit commentary 非先生為子 proves this is Xue mother, not Huang mother"
+  },
+  {
+    "source_id": "YZCJ-B58-05",
+    "hch_id": "HCH-S2-B11-13",
+    "current_HCH": "喪子乳房脹痛",
+    "alternate_reading": "喪於乳房脹痛",
+    "risk": "prior child loss not corroborated in this witness",
+    "recommended_handling": "retain exact witness texts; no automatic harmonization"
+  },
+  {
+    "source_id": "YZCJ-B58-11",
+    "hch_id": "HCH-S2-B13-05",
+    "current_HCH": "脾胃腎虛",
+    "alternate_reading": "脾胃甚虛",
+    "risk": "kidney finding may be differing text; near-identical adjacent case B13-06",
+    "recommended_handling": "preserve distinct narrative units and diagnostic variant; identity unresolved, no net-new case count"
+  },
+  {
+    "source_id": "YZCJ-B58-09",
+    "hch_id": "HCH-S2-B12-13/B12-14",
+    "current_HCH": "李北泉不嗽；予往時曾咳嗽多痰",
+    "alternate_reading": "頂格李北泉與低格黃氏自病",
+    "risk": "negation and narrator conflation",
+    "recommended_handling": "do not assign cough to Li; existing classification supported"
+  }
+]
