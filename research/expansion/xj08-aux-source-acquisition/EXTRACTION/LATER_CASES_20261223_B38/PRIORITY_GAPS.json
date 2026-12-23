@@ -1,0 +1,38 @@
+[
+  {
+    "id": "B38-GAP-01",
+    "late_id": "ZZYK-P1038-01",
+    "early_book": "保嬰撮要卷三·癇證治驗",
+    "early_wyg": "https://github.com/kanripo/KR3e0070/blob/WYG/KR3e0070_056.txt#L328-L330",
+    "early_blob_sha": "d6dd90e4dc65ca65d11e9e549c4e6c495268d232",
+    "wyg_text": "一小兒十嵗一小兒七嵗各有癎症嵗發二次後因出痘及飲食停滯舉發頻數用六君子補中益氣二湯而愈",
+    "early_witness_url": "https://jicheng.tw/tcm/book/保嬰撮要/index.html",
+    "early_witness_paragraph": 516,
+    "early_witness_html_line": 636,
+    "early_etranscript": "一小兒十歲，一小兒七歲各有癇症，歲發二次，後因出痘及飲食停滯，舉發頻數。用六君子、補中益氣二湯而愈。",
+    "scan_pdf": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b38-20261223-v1/WUL-ya09-00584-0009-02.pdf",
+    "scan_locations": [
+      "PDF 12左半葉末欄",
+      "PDF 13右半葉首欄"
+    ],
+    "scan_text": "一小兒十歲一小兒七歲各有癎症歲發二次後因出痘及飲食停滯舉發頻數用六君子補中益氣二湯而愈",
+    "judgment": "兩位患兒共享敘事及轉歸；四庫見證確有而既有固定候選文件未匹配，交主線核對既有ID與補登。"
+  },
+  {
+    "id": "B38-GAP-02",
+    "late_id": "ZZYK-P2799-02",
+    "early_book": "保嬰撮要卷十一·胎毒瘰癧",
+    "early_wyg_context": "https://github.com/kanripo/KR3e0070/blob/WYG/KR3e0070_064.txt#L460-L468",
+    "early_blob_sha": "57401f07b9a0f546fba866f9993dfba2532ad03b",
+    "early_witness_url": "https://jicheng.tw/tcm/book/保嬰撮要/index.html",
+    "early_witness_paragraph": 3076,
+    "early_witness_html_line": 3380,
+    "early_etranscript": "一小兒因乳母肝經有熱，耳前後患之，用加味逍遙散治其母，其兒自愈。",
+    "scan_pdf": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b38-20261223-v1/WUL-ya09-00584-0009-06.pdf",
+    "scan_locations": [
+      "PDF 17右半葉右起第4–5欄"
+    ],
+    "scan_text": "一小兒因乳母肝經有熱耳前後患之用加味逍遙散治其母其兒自愈",
+    "judgment": "東溪堂原圖和後出幼科準繩同見，四庫同一段群中缺此短案；確有版本覆蓋缺口，並非確證新增獨立病例。"
+  }
+]
