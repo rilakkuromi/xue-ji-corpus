@@ -1,0 +1,23 @@
+{
+  "batch": "B53",
+  "source_title": "松氏暇筆倭漢嬰童醫按會萃卷六",
+  "holding": "日本国立公文书馆195-0249",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/NAJDA-195-0249_%E6%9D%BE%E6%B0%8F%E6%9A%87%E7%AD%86%E5%80%AD%E6%BC%A2%E5%AC%B0%E7%AB%A5%E5%8C%BB%E6%8C%89%E4%BC%9A%E8%90%835.pdf",
+  "catalog_url": "https://commons.wikimedia.org/wiki/File:NAJDA-195-0249_松氏暇筆倭漢嬰童医按会萃5.pdf",
+  "rights": "Commons该文件页标示PD-old/Public domain；仅归入项目私库",
+  "source_filename": "NAJDA-195-0249-WAKAN-V06.pdf",
+  "pdf_pages": 53,
+  "bytes": 17152005,
+  "sha256": "587662777d30399c158760b4bff1c7251a513b30a9b5e58a02bfd82eea4e4253",
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b53-20261224-v1",
+  "asset_id": 929144036,
+  "independent_download_run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51383213014",
+  "verification": "Actions origin and independently downloaded verification both SHA-256 OK; cmp passed; non-draft",
+  "extraction": {
+    "screened_physical_pages": "3–52（50幅首筛；非逐字通录）",
+    "records": 18,
+    "known_independent_new_cases": 0,
+    "early_source": "中醫笈成既有電子正文，段號1-based，原文、HTML SHA内嵌",
+    "case_file_sha256": "4f4b17654bc6c7cdd206b601dd2589711b730ffb24ab62f41ab75d3accb8c2c1"
+  }
+}
