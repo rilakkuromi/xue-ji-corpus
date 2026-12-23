@@ -1,0 +1,59 @@
+{
+  "as_of": "2026-12-23 11:20 UTC+08",
+  "sources": [
+    {
+      "file": "Shanghai-Waike-Shuyao-4.pdf",
+      "title": "外科樞要四卷（上海藏本）",
+      "pages": 199,
+      "bytes": 12096602,
+      "sha256": "13a7c23d29f8a786803aff2b5241ad81ea2a858f1928bafdd6d94677a792da59",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Shanghai_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81%E5%9B%9B%E5%8D%B7.pdf",
+      "license": "Commons PD; 具体刊年未确认",
+      "asset_id": 925445047,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wei-zhuangqu-20261223-v1",
+      "run_id": 51235242571,
+      "status": "remote_redownload_cmp_sha256_verified",
+      "reviewed_pages": "48–49"
+    },
+    {
+      "file": "Tianmu-Xiansheng-Ji-6.pdf",
+      "title": "天目先生集 第6册",
+      "pages": 59,
+      "bytes": 18603487,
+      "sha256": "9eb4bd2b07e53ef3cc0fd18b0c1e5ba57c05f8027a372ed7ab3136509a9aa408",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/NLC892-411999016218-36060_%E5%A4%A9%E7%9B%AE%E5%85%88%E7%94%9F%E9%9B%86_%E7%AC%AC6%E5%86%8A.pdf",
+      "license": "Commons PD",
+      "asset_id": 925445309,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wei-zhuangqu-20261223-v1",
+      "run_id": 51235242571,
+      "status": "remote_redownload_cmp_sha256_verified",
+      "reviewed_pages": "2L,35L–38L relevant text"
+    },
+    {
+      "file": "NCL-02476.07 皇明名臣墓銘.pdf",
+      "title": "皇明名臣墓銘（朱大韶輯，明藍格鈔本）",
+      "pages": 826,
+      "bytes": 234078792,
+      "sha256": "242d46354215b733d4eb02a5aec8161f9a4403d121cff4ea80c1f21e1ec78d57",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/NCL-02476.07_%E7%9A%87%E6%98%8E%E5%90%8D%E8%87%A3%E5%A2%93%E9%8A%98.pdf",
+      "catalog": "https://catalog.digitalarchives.tw/item/00/08/3c/25.html",
+      "license": "Commons PD; NCL目录元数据 CC BY-NC-ND, 保留水印、私有研究归档",
+      "asset_id": null,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wei-zhuangqu-20261223-v1",
+      "run_id": 51236045845,
+      "status": "source_downloaded_and_hashed; private_archive_workflow_queued_not_yet_verified",
+      "reviewed_pages": "598L目录定位，644L–653R行状相关页；非全书逐读"
+    },
+    {
+      "file": "NCL-06248-0005",
+      "title": "承應三年 外科樞要",
+      "pages": 201,
+      "bytes": 50231558,
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "status": "existing_previously_verified_asset_reuse",
+      "reviewed_pages": "49–50",
+      "note": "见此前B87跟进登记，本轮未重复上传"
+    }
+  ],
+  "note": "第三件已实际取得完整原件，远端任务仍排队。下轮首要检查 Action 51236045845 并更新本文件和接收台账；不把预期上传当作完成。"
+}
