@@ -1,0 +1,39 @@
+{
+  "original": {
+    "title": "證治理會卷六",
+    "pages": 203,
+    "bytes": 25624685,
+    "sha256": "77b639b5adfd6c3658d2728caf67c2ae89da2fc4b7c22f02269367c54b23c909",
+    "source": "https://commons.wikimedia.org/wiki/File:SSID-12755015_%E8%AD%89%E6%B2%BB%E7%90%86%E6%9C%83_%E5%8D%B76.pdf",
+    "rights": "Commons標示Public domain / PDM；PDF抄本年代未定",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b35-20261223-v1/SSID-12755015-Zhengzhi-lihui-v6.pdf",
+    "asset_id": 927141486,
+    "action_run": 51302059473,
+    "independent_restore": "GitHub Actions from public source, SHA size compare local, gh release download cmp and sha256 passed",
+    "acquired": "2026-12-23",
+    "image_ranges": {
+      "overview": "1–203 physical pages overview",
+      "read": "3, 5–40, 104, 114–120, 140, 147, 169, 189, 201–203; 12,16,18–19,27–28,31–32,34–35,40,115–118 selected high resolution",
+      "patient_screen_complete_ranges": "5–40,114–119 targeted heading and case screening; rest not screened at readable resolution"
+    }
+  },
+  "previous_batch": "68b2e10674f8bc3137486a7eed93685bba7b84a2",
+  "current_batch": {
+    "pages_screened": 157,
+    "ranges": [
+      "41–113",
+      "120–203"
+    ],
+    "cases": 27,
+    "characters": 1269,
+    "status_counts": {
+      "explicit_or_continuation_with_parallel": 18,
+      "late_attribution_unresolved": 4,
+      "anonymous_separate": 1,
+      "conflicting_early_attribution": 2,
+      "other_physician_explicit": 1,
+      "explicit_late_no_direct_early_match": 1
+    },
+    "method": "可讀原圖六頁拼圖定向逐頁定位醫案及署名；抽取跨頁、重看單頁，標記疑字；電子定向比對非全庫去重"
+  }
+}
