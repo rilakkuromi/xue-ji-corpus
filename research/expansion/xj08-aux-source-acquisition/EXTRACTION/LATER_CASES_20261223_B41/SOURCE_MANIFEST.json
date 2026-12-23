@@ -1,0 +1,57 @@
+{
+  "archive_commit": "b4a37d48d7bb96a7c43e26dc9d096adbba3338a9",
+  "action_run": 51320378366,
+  "job_id": 158541780458,
+  "verification": "Successful independent GitHub remote download SHA-256 and cmp for both original PDFs; draft=false.",
+  "release": {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b41-20261223-v1/WUL-ya09-00584-0009-04.pdf",
+        "digest": "sha256:92bf484300da6a0122b1fd40f65601bf94ba445f1412c256e292b9e06c7d0cd4",
+        "id": 927608868,
+        "name": "WUL-ya09-00584-0009-04.pdf",
+        "size": 27153411,
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_04.pdf",
+        "description_url": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_04.pdf",
+        "page_count": 60,
+        "rights": "Public domain",
+        "source_sha1": "4540ea9725a51c538e157f0a943f3519eb8fc6d1",
+        "local_sha256": "92bf484300da6a0122b1fd40f65601bf94ba445f1412c256e292b9e06c7d0cd4"
+      },
+      {
+        "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b41-20261223-v1/WUL-ya09-00584-0009-10.pdf",
+        "digest": "sha256:49d1b53770f0638e88690307f56a1c6d4f6caae7421c7c258defdb4ae0595d51",
+        "id": 927609800,
+        "name": "WUL-ya09-00584-0009-10.pdf",
+        "size": 33170938,
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_10.pdf",
+        "description_url": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_10.pdf",
+        "page_count": 77,
+        "rights": "Public domain",
+        "source_sha1": "3b58c8a335db11ebe47ab64eb55d102865737362",
+        "local_sha256": "49d1b53770f0638e88690307f56a1c6d4f6caae7421c7c258defdb4ae0595d51"
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b41-20261223-v1"
+  },
+  "reused_originals": [
+    {
+      "pdf": "WUL-ya09-00584-0009-02.pdf",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b38-20261223-v1"
+    },
+    {
+      "pdf": "WUL-ya09-00584-0009-05.pdf",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b40-20261223-v1"
+    },
+    {
+      "pdf": "WUL-ya09-00584-0009-06.pdf",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b38-20261223-v1"
+    }
+  ],
+  "source_text": {
+    "url": "https://jicheng.tw/tcm/book/保嬰撮要/index.html",
+    "sha256": "c8a9fbdb9b2cca24c13e31b1d5d6d74e9cfef4a9532c9ab27161db25468949f4",
+    "copyright": "https://jicheng.tw/tcm/copyright.html"
+  }
+}
