@@ -12,4 +12,4 @@
 - [識典古籍卷十一](https://www.shidianguji.com/zh/book/NGJ892412000002240150402/chapter/1lqmutd6t7vgg) 為輔助定位電子文本，圖文不同以原圖為准。
 - SOURCE_TRANSCRIPTION.md：全文原圖初錄，附錄定位；CANDIDATES.jsonl：分層資料；ASSET_SOURCE.json：原始來源、完整性及授權。
 
-原PDF尚待指定私庫Release寫入/遠端驗收，不以公開下載路徑冒稱私庫完成。後續更新同目錄資產驗收憑證。
+原PDF已正式归档至[私库Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-loushang-20261223-v1)，非草稿，原文件与独立下载副本逐字节cmp及SHA一致；[验收凭证](ASSET_RECEIPT.json)，[成功Actions](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51229195390)。主线可直接下载原件。
