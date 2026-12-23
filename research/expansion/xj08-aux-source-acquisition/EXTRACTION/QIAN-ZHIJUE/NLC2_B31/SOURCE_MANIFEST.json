@@ -1,0 +1,107 @@
+{
+  "source_asset_id": 926692862,
+  "source_sha256": "f9ecf908080702d66e024b5356722aff9b31890b2ce809d1157c637fda4f2060",
+  "source_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b28-20261223-v1",
+  "current_screen": "2L–51R,98半葉;49L放大3000px",
+  "volume4_new_specific_patient_count": 0,
+  "previous_batches": [
+    {
+      "batch": 22,
+      "commit": "2b29173d804f92ae87707a9e1bf82611efaa508e",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B22/CASE_EVIDENCE.jsonl",
+      "sha256": "a6589e617ee623bdc39f4e88e457e40d5024c498d0d334d1746c6a67bfc08454",
+      "included_record_count": 2,
+      "source_file_total_records": 9,
+      "source_file_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2b29173d804f92ae87707a9e1bf82611efaa508e/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B22/CASE_EVIDENCE.jsonl",
+      "filter": "B22-01, B22-02 only"
+    },
+    {
+      "batch": 23,
+      "commit": "1ca31dccb81fdc0ee1f573ea006839e5002c2158",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/QIAN-ZHIJUE/NLC1_B23/CASE_TEXTS.jsonl",
+      "sha256": "08e4fddd7edb5e2dd4b51a03b8eb11f16be83e8fec4b01a08088eb5338d1b98a",
+      "included_record_count": 37,
+      "source_file_total_records": 37,
+      "source_file_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/1ca31dccb81fdc0ee1f573ea006839e5002c2158/research/expansion/xj08-aux-source-acquisition/EXTRACTION/QIAN-ZHIJUE/NLC1_B23/CASE_TEXTS.jsonl",
+      "filter": "all"
+    },
+    {
+      "batch": 24,
+      "commit": "293b10a51d7b28a88ab69a51c55090c82f913360",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/QIAN-ZHIJUE/NLC1_B24/CASE_TEXTS.jsonl",
+      "sha256": "0bb6470d2dfd2f5f335a9a281ebbefbcd637b501973ccec4fc4c63b32e96cd76",
+      "included_record_count": 26,
+      "source_file_total_records": 26,
+      "source_file_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/293b10a51d7b28a88ab69a51c55090c82f913360/research/expansion/xj08-aux-source-acquisition/EXTRACTION/QIAN-ZHIJUE/NLC1_B24/CASE_TEXTS.jsonl",
+      "filter": "all"
+    },
+    {
+      "batch": 25,
+      "commit": "296fbcdfba04993a2dfdbf33ca69ca2b15d7d39f",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/QIAN-ZHIJUE/NLC1_B25/CASE_TEXTS.jsonl",
+      "sha256": "1c5fa2ba7e9f709d0156288dbe1a0f7dc7bdcc419d9e6690e35872a8ad62d484",
+      "included_record_count": 26,
+      "source_file_total_records": 26,
+      "source_file_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/296fbcdfba04993a2dfdbf33ca69ca2b15d7d39f/research/expansion/xj08-aux-source-acquisition/EXTRACTION/QIAN-ZHIJUE/NLC1_B25/CASE_TEXTS.jsonl",
+      "filter": "all"
+    },
+    {
+      "batch": 26,
+      "commit": "71064744bc66fe0012bc6606d19c5be3496497c1",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/QIAN-ZHIJUE/NLC1_B26/CASE_TEXTS.jsonl",
+      "sha256": "a1b3ed53d3fdc9c3db69c484c16f5badc84fd8ec95664b40eb0c069f1993400f",
+      "included_record_count": 38,
+      "source_file_total_records": 38,
+      "source_file_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/71064744bc66fe0012bc6606d19c5be3496497c1/research/expansion/xj08-aux-source-acquisition/EXTRACTION/QIAN-ZHIJUE/NLC1_B26/CASE_TEXTS.jsonl",
+      "filter": "all"
+    },
+    {
+      "batch": 27,
+      "commit": "32d41e6e6caa275d4fb669ab4b8af72924578dc9",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/QIAN-ZHIJUE/NLC1_B27/CASE_TEXTS.jsonl",
+      "sha256": "243a71ab17a27c144ce6b16659498d7a89eadcae489ee300d8458ce4028e9632",
+      "included_record_count": 22,
+      "source_file_total_records": 22,
+      "source_file_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/32d41e6e6caa275d4fb669ab4b8af72924578dc9/research/expansion/xj08-aux-source-acquisition/EXTRACTION/QIAN-ZHIJUE/NLC1_B27/CASE_TEXTS.jsonl",
+      "filter": "all"
+    },
+    {
+      "batch": 28,
+      "commit": "d375c8bb8635b8344fd50ac6b9c4333bd21938b7",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING-CUIYAO/NLC2_B28/CASE_TEXTS.jsonl",
+      "sha256": "4d74419ff9905d86cfff0ab8fc02e807655b7ba5aa0700cdf93f4bd6c7d4954e",
+      "included_record_count": 29,
+      "source_file_total_records": 29,
+      "source_file_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/d375c8bb8635b8344fd50ac6b9c4333bd21938b7/research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING-CUIYAO/NLC2_B28/CASE_TEXTS.jsonl",
+      "filter": "all"
+    },
+    {
+      "batch": 29,
+      "commit": "f6b8b636ddb7f6ea6efca6b327461fcaef9a4ad9",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING-CUIYAO/NLC2_B29/CASE_TEXTS.jsonl",
+      "sha256": "45bfab5b082894e5c80175ab40848f5584e7153466a114f3c42787c5c8ddc39d",
+      "included_record_count": 44,
+      "source_file_total_records": 44,
+      "source_file_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/f6b8b636ddb7f6ea6efca6b327461fcaef9a4ad9/research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING-CUIYAO/NLC2_B29/CASE_TEXTS.jsonl",
+      "filter": "all"
+    },
+    {
+      "batch": 30,
+      "commit": "82da6f326ed22a17fd3ee295d812ad515974e706",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING-CUIYAO/NLC2_B30/CASE_TEXTS.jsonl",
+      "sha256": "7c1f34785632053ba688729959a0268b928a233806b578a5bedd583d994a8b72",
+      "included_record_count": 37,
+      "source_file_total_records": 37,
+      "source_file_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/82da6f326ed22a17fd3ee295d812ad515974e706/research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING-CUIYAO/NLC2_B30/CASE_TEXTS.jsonl",
+      "filter": "all"
+    }
+  ],
+  "source_narrative_records": 261,
+  "mainline_head_observed": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "accepted_by_mainline": false,
+  "files": {
+    "V4_GENERALIZED_NOTE.jsonl": "b8dca5c6e61d4a43a08794fb4e3f0947e15cf54d1cc72f7638fbde50e3e648dc",
+    "INTAKE_INDEX.jsonl": "c388c26ac21dc457b018050a69954955a3bfb578ad0c07acffde9234b4c2e307",
+    "V4_COVERAGE.jsonl": "8d7624b0659bb516f8c21984435763f2ccab8827074a0ed4c589834fd4d64fdc"
+  }
+}
