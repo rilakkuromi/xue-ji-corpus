@@ -407,3 +407,7 @@ B10全部10件原件已通过三个工作流独立远端重下载校验，共44,
 
 ## B50：晚出痘疹引案的实质差文、父亲归属与乳母角色
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/6b4f09e4a18b239226331dd51233f97734edcafe/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B50)。8组源段（其中5个直接图证定位），晚本便血/吐血、早本14岁/晚本13岁及方名差异，先君明确署名；另晚本20余岁承接引案未确切对应早源，保留待审。母子黄疸原图明确乳母，另幼科证治大全嗜食泥土对应QZJ-NLC1-B26-015；太宜人援引及秦昌遇治验避免误归薛己。新独立患者数待主线归并，原件3册均复用已验私库版本，不重传。5文件固定读回一致。主线B87尚未确认接收。
+
+
+## 2026-12-23 23:30自動輪｜B51：徐靈胎《女科醫案》晚引差異與完整疑案
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/dfe52defe4eafe1579e63d3ea8a6df69bb707254/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B51)。取得56頁公領域原PDF，34,633,513 bytes，私庫asset928831692，[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b51-20261223-v1)，[Actions 51370050807](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51370050807)遠端重下載SHA及cmp成功。p2–56定向逐頁檢視，9頁高分辨率再讀，15完整來源段1934字（14有早本電子平行，1明薛診而未見確切早源；p2–3/p14重收，非獨立新增）。七十歲婦晚本崩下紫黑血、早本吐紫血及後續急性出血；同書同案半年/年餘；方健甫妻即方乾書信錢氏，不是方乾本人；何恭人晚本季秋厥脫、早本季冬卒；史仲子室年甫二十因疫墮胎明請薛診；穩婆之女P026-1母活，非P023-2死亡患者；王天成/王大成差文、楊永興未明言終末死。40餘歲血崩婦晚本明見薛診、百餘劑結局，列待核引案，不以歸脾湯方論當早源；140個本地HTML檔名集合短語查找与定向外網未定位直接早證，不反復泛搜。14电子书8417段12姓名命中无直接新增患者。4檔固定回讀一致，主線HEAD a3d682a79bab仍B87未見接收。下一輪僅接續確有高價值未取正文或實質歸屬線索，不重做本書已核案、HCH已覆疊全部347源ID及兩受阻指定本。
