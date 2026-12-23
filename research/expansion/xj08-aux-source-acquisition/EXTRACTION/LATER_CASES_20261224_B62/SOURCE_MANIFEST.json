@@ -1,0 +1,38 @@
+{
+  "workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51443269547",
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b62-20261224-v1",
+  "independent_remote_download_sha_cmp": "success",
+  "assets": [
+    {
+      "id": "B62-QIAN-1800",
+      "description": "嘉慶五年《嘉興府志》冊檔名卷五十四，實圖版心卷五十一列傳二",
+      "pdf_page": 64,
+      "half": "R右起第4–5主欄",
+      "reading": "錢臨字準可國學生〔中間一字待校〕棄舉子業終身不娶精醫術專以濟人為急遠近稱良醫纂有立齋醫案疏",
+      "uncertain": "姓名、書名及纂有清楚；生平一字不清，不補定；細注續梅里詩輯為引據，不是書名連文。",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/NLC403-312001079971-79721_%E5%98%89%E8%88%88%E5%BA%9C%E5%BF%97_%E6%B8%85%E5%98%89%E6%85%B65%E5%B9%B4%281800%29_%E5%8D%B7%E4%BA%94%E5%8D%81%E5%9B%9B.pdf",
+      "asset_id": 930580959,
+      "bytes": 8624872,
+      "pages": 75,
+      "sha256": "fd1e83949348ec5a608ad84a5a73fde93a596dfb10e3088fc24b178225d4bb41",
+      "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b62-20261224-v1/NLC403-312001079971-79721-JXFZ1800.pdf",
+      "rights": "Commons API Public domain"
+    },
+    {
+      "id": "B62-QIAN-1879",
+      "description": "光緒五年《嘉興府志》冊檔名卷八十三，實圖版心卷八十一經籍二葉十",
+      "pdf_page": 10,
+      "half": "L右起第四主欄（錢臨條）",
+      "reading": "錢臨薛立齋醫案疏六卷",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/NLC403-312001079979-62191_%E5%98%89%E8%88%88%E5%BA%9C%E5%BF%97_%E6%B8%85%E5%85%89%E7%B7%925%E5%B9%B4%281879%29_%E5%8D%B7%E5%85%AB%E5%8D%81%E4%B8%89.pdf",
+      "asset_id": 930581279,
+      "bytes": 11276822,
+      "pages": 96,
+      "sha256": "be6436d41c50142b21ee6c62b22495579a26751e1bc1f8a8a8cf9fc0d8146cbc",
+      "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b62-20261224-v1/NLC403-312001079979-62191-JXFZ1879.pdf",
+      "rights": "Commons original file PD-scan / PD-old-100-expired",
+      "rights_url": "https://commons.wikimedia.org/wiki/File:NLC403-312001079979-62191_嘉興府志_清光緒5年(1879)_卷八十三.pdf",
+      "judgment": "地方志明著六卷，但不等於六卷今存；與1782四卷及現行二卷可能是不同編排/總計，待實物。本輪未取得原疏。"
+    }
+  ]
+}
