@@ -1,0 +1,41 @@
+{
+  "private_verified": true,
+  "release_tag": "xj08-aux-gjts-med-20261223-v1",
+  "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-gjts-med-20261223-v1",
+  "draft": false,
+  "workflow_run": 51233580188,
+  "workflow_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51233580188",
+  "workflow_conclusion": "success",
+  "verified_remote_download_cmp_sha256": true,
+  "assets": [
+    {
+      "vol": 453,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Gujin_Tushu_Jicheng%2C_Volume_453_%281700-1725%29.djvu",
+      "bytes": 23366248,
+      "pages": 137,
+      "sha256": "b6eb7cf94dd5ef541abb5ce79bad15f41a9b5f4136c095d7b3738c77f447ba85",
+      "license": "Public domain",
+      "read_pages": [
+        63,
+        75
+      ],
+      "asset_id": 925413392,
+      "name": "GJTS-volume-453.djvu",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gjts-med-20261223-v1/GJTS-volume-453.djvu"
+    },
+    {
+      "vol": 446,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Gujin_Tushu_Jicheng%2C_Volume_446_%281700-1725%29.djvu",
+      "bytes": 22026813,
+      "pages": 127,
+      "sha256": "dee72bf8bb2d5272eed0855989647bc7fc493c5a9aeac90c8129e070826e2f01",
+      "license": "Public domain",
+      "read_pages": [
+        82
+      ],
+      "asset_id": 925413024,
+      "name": "GJTS-volume-446.djvu",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gjts-med-20261223-v1/GJTS-volume-446.djvu"
+    }
+  ]
+}
