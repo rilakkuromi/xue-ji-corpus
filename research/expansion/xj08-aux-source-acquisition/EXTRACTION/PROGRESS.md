@@ -772,3 +772,7 @@ B10全部10件原件已通过三个工作流独立远端重下载校验，共44,
 
 ## 2026-12-23 18:00即時輪｜B36：卷六剩餘正文首篩
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/bb43d573b7824927a2e1e47f89e4e0fc9e0b8080/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B36)。卷六41–113及120–203共157頁完成定向讀圖首篩；前批5–40及114–119合計42頁，正文區5–203物理頁199/199均完成首輪定向篩查（封面/目錄1–4概覽，非全冊逐字校訂）。本輪27段完整患者敘事原圖初錄1269字符，18有平行、4晚署待核、2有歸屬衝突、1其他醫者、1另起匿名、1明署未回接。142頁匿名案回接司空何燕泉；130頁地膚草案《名醫類案》卷九明署虞恒德；131頁老人用利藥案晚署薛群、馮氏錦囊明署丹溪，另夏月案明署程仁甫。156頁兩個交腸案初治先後不能混合。165–166頁大小便不通明署薛而尚無確切早源。4檔固定回讀一致，前批私庫原件復用。主線HEAD a3d682a79bab272482e6c7911f32aaa41496ac79，未見接收，不計獨立新增。下一輪定向補B36疑難早源，尤其165–166頁及99、130–131頁，不重掃已完成全卷或泛搜受阻刻本。
+
+
+## 2026-12-23 18:23即時輪｜B37：11條疑難案回接與醫者校核
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/9d0f3f24fc4d5102b3e8acd3025e1f58d9c2dfe4/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B37)。B36的11段完整晚本患者敘事定向尋早源：4組實質補證（虞摶長兄非薛親診、八旬患者丹溪與王肯堂歸屬衝突、程仁甫汪尚新父非薛親診、轉脬兩婦分案），1組後出平行，6組未獲直接早源。名醫類案卷9–10原PDF109頁、公領域54,790,167 bytes，私庫asset927300635，[正式Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b37-20261223-v1)，[Actions 51308323443](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51308323443)原件及遠端下載SHA與cmp全過。實見PDF6、9–12頁。3檔固定回讀一致，主線實際接收未確認，未計獨立新增。下一輪優先新完整患者案文或尚待主線使用的實質來源缺口；不重掃已完成卷六，不泛搜受阻刻本。
