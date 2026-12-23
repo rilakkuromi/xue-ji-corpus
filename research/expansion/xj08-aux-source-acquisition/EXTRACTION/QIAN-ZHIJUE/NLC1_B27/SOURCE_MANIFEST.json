@@ -1,0 +1,25 @@
+{
+  "original_asset_id": 926023048,
+  "original_asset": "NLC-411999029543-v1.pdf",
+  "sha256": "ffa8debb508a274660dcf2cfa9e5bee03e2acdf12f187ec8b1b3cd078842c914",
+  "bytes": 28951221,
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b22-20261223-v1",
+  "prior_remote_verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51257683437",
+  "reused_not_reuploaded": true,
+  "scope": "73R–83R, 21 textual half leaves; 83L–84L nontext endmatter",
+  "parallel_edition": "https://www.shidianguji.com/zh/book/NA08411/chapter/1m5862mcw5pgy",
+  "parallel_html_sha256": "54de83383b98bd2468fe6f343fd3ac8746e77686d8d292a5a309d89f1034095b",
+  "parallel_paragraphs_screened": "53–100",
+  "record_count": 22,
+  "characters": 1165,
+  "files": {
+    "CASE_TEXTS.jsonl": {
+      "bytes": 24330,
+      "sha256": "243a71ab17a27c144ce6b16659498d7a89eadcae489ee300d8458ce4028e9632"
+    },
+    "V3_PART2_COVERAGE.jsonl": {
+      "bytes": 2226,
+      "sha256": "cf967c9dee6cb66d79d05966fd707563b2874f857ee8316bc6d20727b35a89e7"
+    }
+  }
+}
