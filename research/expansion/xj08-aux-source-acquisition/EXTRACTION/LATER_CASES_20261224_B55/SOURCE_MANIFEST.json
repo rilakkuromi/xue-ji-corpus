@@ -1,0 +1,40 @@
+{
+  "batch": "B55",
+  "asset": {
+    "title": "瘍醫準繩卷一後冊",
+    "holding": "日本國立公文書館301-0061",
+    "pages": 98,
+    "bytes": 31520775,
+    "sha256": "e42d56bbba22746e9ef8be0f49a6ecdc78fd37805aea6a8abbe3df67d07bbac3",
+    "asset_id": 929446876,
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b55-20261224-v1",
+    "actions": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51395642625",
+    "verified": "origin and remote download both SHA OK, cmp passed, release not draft",
+    "commons_title": "File:NAJDA-301-0061 痬医準縄1の下.pdf",
+    "rights": {
+      "LicenseShortName": "Public domain",
+      "Copyrighted": "False"
+    },
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/NAJDA-301-0061_%E7%97%AC%E5%8C%BB%E6%BA%96%E7%B8%841%E3%81%AE%E4%B8%8B.pdf",
+    "inspected_key_pages": [
+      2,
+      21,
+      25,
+      26
+    ]
+  },
+  "scope": {
+    "fixed_source_files": 121,
+    "previous_b82_b87_windows": 335,
+    "uncovered_explicit_marker_hits": 6,
+    "early_case_corrections": 2,
+    "existing_core_links": 9,
+    "image_corroborations": 4,
+    "new_independent_cases_confirmed": 0
+  },
+  "files": {
+    "SOURCE_CORRECTIONS.jsonl": "6eb250eec56bedc763ba74b38cbc97beccf2ff98999605ad78cb3cabcfe7f8e0",
+    "CORE_BRIDGE.jsonl": "4a81ae02bbac9af2efc9904cd62b7c3be3617f14afc74667edc1664c149b2b76",
+    "IMAGE_CORROBORATION.jsonl": "3e4aeb8f534120188219581548834afde6ff9d4d09bb30e42659cb4e6ddcebe7"
+  }
+}
