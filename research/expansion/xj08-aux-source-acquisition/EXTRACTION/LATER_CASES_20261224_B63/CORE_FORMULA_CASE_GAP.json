@@ -1,0 +1,20 @@
+{
+  "source_record": "TOKY01752-095R",
+  "fixed_core_commit": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "core_path": "outputs/薛己核心医案_结构化样本.md",
+  "core_location": "卷七・下疳・正文段落77",
+  "core_source_ref": "XJ-LZWKFH-V7-P077",
+  "existing_text_unit_id": "XJ-LZWKFH-U-V7-P077",
+  "existing_formula_id": "XJ-LZWKFH-F-V7-P076",
+  "current_unit_kind": "formula_text",
+  "source_start_char": 67,
+  "source_end_char_exclusive": 114,
+  "case_text": "魏戶部邦寧子，年十六，鼻目蝕爛，肝脈弦長，恚怒不息，三年不愈，諸藥不應，服半劑頓退，一劑而痊。",
+  "evidence_lines": [
+    78549,
+    79729
+  ],
+  "finding": "CORE固定底稿明文說該具名患者軼事保留在方劑單元中、未獨立析出case_id。此處是既有原文但未形成醫案結構化條目，非新增原文或獨立患者數。",
+  "recommendation": "由總控核其他專項是否已補建該案；若沒有，按來源精確區間拆出47字符患者敘事，保留原方劑單元關係及東京抄本/《續名醫類案》回接；不由AUX自行建立正式案號。"
+}
