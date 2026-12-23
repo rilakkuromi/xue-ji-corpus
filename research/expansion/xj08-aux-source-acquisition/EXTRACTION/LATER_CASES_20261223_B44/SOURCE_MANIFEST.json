@@ -1,0 +1,55 @@
+{
+  "electronic": [
+    {
+      "name": "外科經驗方",
+      "url": "https://jicheng.tw/tcm/book/外科經驗方/index.html",
+      "bytes": 77345,
+      "sha256": "99e21704ff4d3a7e1ee6e60fa161b2a0af5caeb1af6c9f5aececfbd8f4e88077"
+    },
+    {
+      "name": "證治準繩·女科",
+      "url": "https://jicheng.tw/tcm/book/證治準繩/女科/index.html",
+      "bytes": 2704695,
+      "sha256": "738968a44398bbbf8ec7d311317be73e157ce93e38f63304031d413d93352beb"
+    },
+    {
+      "name": "證治準繩·瘍醫",
+      "url": "https://jicheng.tw/tcm/book/證治準繩/瘍醫/index.html",
+      "bytes": 2990419,
+      "sha256": "272780afa4a160b64904bafb9a07d44166b34babd29f8c6dc718dfd032ce5754"
+    },
+    {
+      "name": "證治準繩·雜病",
+      "url": "https://jicheng.tw/tcm/book/證治準繩/雜病/index.html",
+      "bytes": 3298960,
+      "sha256": "a51f81d286d7321dc5e3ec391ad8948ac494109049dc7bfae3d4084f2ffcc1b3"
+    },
+    {
+      "name": "續名醫類案",
+      "url": "https://jicheng.tw/tcm/book/續名醫類案/index.html",
+      "bytes": 7819868,
+      "sha256": "ed42db57b2bedec9439d9e55b2536ed5270c8a6f64556878b5f390e821b0ff0e"
+    }
+  ],
+  "license": "中醫笈成古籍公有領域編輯CC0 https://jicheng.tw/tcm/copyright.html",
+  "original": {
+    "catalogue": "https://www.wul.waseda.ac.jp/kotenseki/html/ya09/ya09_00584_0039/index.html",
+    "commons": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0039_癰疽神祕驗方.pdf",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/a0/WUL-ya09_00584_0039_%E7%99%B0%E7%96%BD%E7%A5%9E%E7%A5%95%E9%A9%97%E6%96%B9.pdf",
+    "source_sha1": "3ee4ecfcf9c95e5f9ce5b1f4b6958d0d6ad4591a",
+    "sha256": "8a5d502aa719bdfba6e8ff1b7ac9ab47b61b1918afb849a3edaf68761af6d254",
+    "bytes": 18674832,
+    "pages": 43,
+    "wxjy_source_span": "25L–42R",
+    "license": "Public domain",
+    "archive_commit": "3c292f99dc6206be0dc96edb5848aa7891ac83b8",
+    "action_run": 51326530249,
+    "job_id": 158562730757,
+    "asset_id": 927767891,
+    "official_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b44-20261223-v1",
+    "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b44-20261223-v1/WUL-ya09-00584-0039.pdf",
+    "verification": "source and independently downloaded GitHub asset SHA256 and cmp pass; release draft false"
+  },
+  "fixed_mainline": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "source_note": "早稻田館方網頁503，Commons鏡像及封面、內題、原頁直接實見；未確定刻印年月。京都外科精要非此書；早已驗收五卷外科心法附錄非此獨立卷。"
+}
