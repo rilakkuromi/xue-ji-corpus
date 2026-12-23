@@ -878,3 +878,5 @@ B10全部10件原件已通过三个工作流独立远端重下载校验，共44,
 
 ## 2026-12-24 06:30自動輪｜B63：東京大學1714年外科奇方抄本取得、兩個實際敘事歸屬分層
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/69a7339299428f23312d8b831f197eda0e07334c/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B63)。A04待取精確實物 V11:1090、DIGTOKY01752、DOI10.20730/100347081；153幅官方取閱衍生圖實取、逐一驗圖，24,405,239 bytes；原尺寸官供JPEG [Actions51454004527](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51454004527)下載歸檔、獨立校驗進行中，尚未驗收。35L「外科群書拔萃集相傳誓詞之案」、151R正德四甲午年六月五日寫終，明為日本傳承拔萃抄本而非整本薛著。88–153連續細讀66幅、前段定向讀；95R魏戶部16歲子鼻目蝕爛三年病實例，醫者未明；132R陶節庵月經不行腹結塊案，明署他醫且《攝生眾妙方》《醫便》平行，隔離不計薛案。兩完整敘事初錄及官方圖定位、疑字均入庫，非獨立新增薛案。下輪驗收原尺寸Release，補39–87未細讀之正文，再僅查95R源頭。主線B87仍未接收。
+
+B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkuromi/xue-ji-corpus/tree/c1d9bf8fb4dab93d6c0615796ab944cdc9aa62c7/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B63)（39–150），未見第三則具體患者。33–38及151–153亦細看；8–32圖版總覽，非全文逐字轉錄。原尺寸初次工作流51454004527下載8幅後連接超時而失敗，尚未發布；本地第9、10幅原尺寸HTTP200已實取。已改成每8幅獨立發布及遠端校驗可接續工作流 `d5f5cf0d2b422c354aabc92461d0bdda7318a9fa`，Actions 51455313538，下輪交接以實際遠端完成分包為準；正文不再重抄。
