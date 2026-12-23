@@ -1,0 +1,49 @@
+{
+  "originals": [
+    {
+      "asset_id": 927663402,
+      "previous_action_run": 51322518098,
+      "local_source_sha256": "6b9f2666925542c15ce717c96f9c1c0f48e6dd81fb94428fc6e9b17b44f06f23",
+      "bytes": 26705277,
+      "status": "reused_previous_independently_verified_release",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b43-20261223-v1",
+      "pages_checked": [
+        "53L"
+      ]
+    },
+    {
+      "asset_id": 927580186,
+      "previous_action_run": 51319109364,
+      "local_source_sha256": "0339c9768068c8ae50412d2cdb1525ca15dc2dd6037605c85b20d81fdfe0a00d",
+      "bytes": 26349489,
+      "status": "reused_previous_independently_verified_release",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b40-20261223-v1",
+      "pages_checked": [
+        "44L",
+        "46R",
+        "46L"
+      ]
+    },
+    {
+      "asset_id": 927609800,
+      "previous_action_run": 51320378366,
+      "local_source_sha256": "49d1b53770f0638e88690307f56a1c6d4f6caae7421c7c258defdb4ae0595d51",
+      "bytes": 33170938,
+      "status": "reused_previous_independently_verified_release",
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b41-20261223-v1",
+      "pages_checked": [
+        "56L"
+      ]
+    }
+  ],
+  "as_of": "2026-12-23",
+  "electronic_source_license": "https://jicheng.tw/tcm/copyright.html",
+  "data": {
+    "case_groups": 8,
+    "text_characters": 1167,
+    "direct_image_anchors": 5,
+    "confirmed_new_independent_cases": 0
+  },
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "mainline_receipt_confirmed": false
+}
