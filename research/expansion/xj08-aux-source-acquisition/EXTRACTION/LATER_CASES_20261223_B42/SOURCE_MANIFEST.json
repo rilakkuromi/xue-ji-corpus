@@ -1,0 +1,53 @@
+{
+  "later": {
+    "url": "https://jicheng.tw/tcm/book/證治準繩/幼科/index.html",
+    "sha256": "8b8647404affc01273092621d4584ee4dca35d0376281d36a7fe9f415ffb27e9",
+    "paragraph_count": 9706,
+    "previous_batch": "345945a07821d371ad415cd3605f76228ff75345"
+  },
+  "earlier": {
+    "url": "https://jicheng.tw/tcm/book/保嬰撮要/index.html",
+    "sha256": "c8a9fbdb9b2cca24c13e31b1d5d6d74e9cfef4a9532c9ab27161db25468949f4",
+    "paragraph_count": 6056
+  },
+  "wyg": {
+    "file": "KR3e0070_056.txt",
+    "sha256": "8e599fb8adb4415626d3de437679d8fe484d1da85d76b189ff77f920cf2b9eda",
+    "source": "https://github.com/kanripo/KR3e0070/blob/master/KR3e0070_056.txt",
+    "positions": "48b–51b"
+  },
+  "image": {
+    "book": "保嬰撮要東溪堂本",
+    "institution": "早稻田大学圖書館",
+    "archive_id": "ya09_00584_0009",
+    "filename": "WUL-ya09-00584-0009-02.pdf",
+    "source": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_保嬰撮要_02.pdf",
+    "catalogue": "https://www.wul.waseda.ac.jp/kotenseki/html/ya09/ya09_00584_0009/index.html",
+    "pages": 62,
+    "bytes": 27334060,
+    "sha256": "0309e5041af8b01b1b9e4f65da47837c0e253a7e44eee8c8801316465a9d71ef",
+    "asset_id": 927368588,
+    "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b38-20261223-v1/WUL-ya09-00584-0009-02.pdf",
+    "rights": "Commons imageinfo Public domain; Copyrighted=False",
+    "checked_image": "12L–13R"
+  },
+  "baseline": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "coverage": {
+    "new_late_blocks": 7,
+    "candidate_spans": 38,
+    "prior_candidate_links": 38,
+    "image_reviewed_spans": 8,
+    "image_reviewed_physical_pages": [
+      29,
+      30,
+      31,
+      32
+    ],
+    "not_full_human_screen": true,
+    "mainline_receipt_confirmed": false
+  },
+  "exclusion": {
+    "later_paragraph": 1824,
+    "reason": "〔錢〕朱監簿子五歲，錢乙治驗；該段機器近似不能作薛氏案。"
+  }
+}
