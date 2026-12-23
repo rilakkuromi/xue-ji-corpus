@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "asset_id": 927949832,
+      "name": "WUL-ya09-00584-0019.pdf",
+      "pages": 85,
+      "bytes": 37904695,
+      "sha256": "7085b4ba1d8a145ca68096cb4d9dba65761300ab684810dd281184884498b260",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/26/WUL-ya09_00584_0019_%E9%8C%A2%E6%B0%8F%E5%B0%8F%E5%85%92%E7%9B%B4%E8%A8%A3.pdf",
+      "catalog": "https://commons.wikimedia.org/wiki/Special:Redirect/page/99015500",
+      "license": "Public domain, Commons API extmetadata Copyrighted=False",
+      "read_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        84,
+        85
+      ],
+      "scope": "targeted images; 84R last formula, 85 back cover; no assertion complete text collation",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b45-20261223-v1",
+      "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b45-20261223-v1/WUL-ya09-00584-0019.pdf",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51333866831",
+      "remote_sha_cmp": "passed",
+      "new_upload": true
+    },
+    {
+      "asset_id": 927950263,
+      "name": "WUL-ya09-01108-01.pdf",
+      "pages": 42,
+      "bytes": 21777358,
+      "sha256": "7e5d029b31854113966b6b432bab7215d20968a4b6876e3fe6e57f7424f8cf62",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/54/WUL-ya09_01108_%E9%8C%A2%E6%B0%8F%E5%B0%8F%E5%85%92%E7%9B%B4%E8%A8%A3_1.pdf",
+      "catalog": "https://commons.wikimedia.org/wiki/File:WUL-ya09_01108_%E9%8C%A2%E6%B0%8F%E5%B0%8F%E5%85%92%E7%9B%B4%E8%A8%A3_1.pdf",
+      "license": "Public domain mark",
+      "read_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scope": "volume 1 only, not whole work",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b45-20261223-v1",
+      "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b45-20261223-v1/WUL-ya09-01108-01.pdf",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51333866831",
+      "remote_sha_cmp": "passed",
+      "new_upload": true
+    }
+  ],
+  "prior_reused": {
+    "asset_id": 927767891,
+    "sha256": "8a5d502aa719bdfba6e8ff1b7ac9ab47b61b1918afb849a3edaf68761af6d254",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b44-20261223-v1",
+    "scope": "34 half leaves physical 25L–42R"
+  },
+  "counts": {
+    "xue_first_person_annotation_supported": 63,
+    "first_person_assessment_only": 3,
+    "observation_not_treatment": 1,
+    "annotation_context_individual_unresolved": 56,
+    "father_then_son": 1,
+    "qian_prior_case_exclude": 21,
+    "multi_physician": 2,
+    "brother_treatment_recount": 3,
+    "other_earlier_case_exclude": 1
+  },
+  "original_records": 151,
+  "actual_parallel_image_records": 14
+}
