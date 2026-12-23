@@ -1,0 +1,66 @@
+{
+  "electronic": [
+    {
+      "book": "醫碥",
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E7%A2%A5/index.html",
+      "bytes": 2344679,
+      "sha256": "94006555a4f9f12d40f9091f01fc4cc1c29a601071f7e56d5946b32164f2403d",
+      "paragraphs": 1972,
+      "name_hit_paragraphs": [
+        80,
+        166,
+        167,
+        514,
+        549,
+        628,
+        909,
+        941,
+        1255
+      ],
+      "rights": "古籍公有領域；中醫笈成編輯CC0，依 https://jicheng.tw/tcm/copyright.html；電子本非紙本原圖"
+    },
+    {
+      "book": "醫宗己任編",
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AE%97%E5%B7%B1%E4%BB%BB%E7%B7%A8/index.html",
+      "bytes": 700827,
+      "sha256": "c3d9f630ab77ca8176bb63b2f1561b2aa8af60cf90971420a4fc731f072b886e",
+      "paragraphs": 848,
+      "name_hit_paragraphs": [
+        7,
+        207,
+        208,
+        217,
+        229,
+        231,
+        233,
+        245,
+        280,
+        313,
+        326,
+        393,
+        442,
+        836,
+        847
+      ],
+      "rights": "古籍公有領域；中醫笈成編輯CC0，依 https://jicheng.tw/tcm/copyright.html；電子本非紙本原圖"
+    }
+  ],
+  "original": {
+    "title": "證治理會卷六",
+    "pages": 203,
+    "bytes": 25624685,
+    "sha256": "77b639b5adfd6c3658d2728caf67c2ae89da2fc4b7c22f02269367c54b23c909",
+    "source": "https://commons.wikimedia.org/wiki/File:SSID-12755015_%E8%AD%89%E6%B2%BB%E7%90%86%E6%9C%83_%E5%8D%B76.pdf",
+    "rights": "Commons標示Public domain / PDM；PDF抄本年代未定",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b35-20261223-v1/SSID-12755015-Zhengzhi-lihui-v6.pdf",
+    "asset_id": 927141486,
+    "action_run": 51302059473,
+    "independent_restore": "GitHub Actions from public source, SHA size compare local, gh release download cmp and sha256 passed",
+    "acquired": "2026-12-23",
+    "image_ranges": {
+      "overview": "1–203 physical pages overview",
+      "read": "3, 5–40, 104, 114–120, 140, 147, 169, 189, 201–203; 12,16,18–19,27–28,31–32,34–35,40,115–118 selected high resolution",
+      "patient_screen_complete_ranges": "5–40,114–119 targeted heading and case screening; rest not screened at readable resolution"
+    }
+  }
+}
