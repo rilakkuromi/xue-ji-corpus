@@ -1,0 +1,35 @@
+[
+  {
+    "id": "B62-XABS-L0273-274",
+    "source": "2016校注本公開試閱（現代編輯本，非清抄原件）",
+    "source_url": "https://www.megbook.com.tw/mall/detail.jsp?proID=2934714",
+    "xabs_fixed": "https://github.com/rilakkuromi/xue-ji-corpus/blob/20d89caa397a044a085ecb679a9e70f3876c1bba/research/expansion/xj08-extant-case-coverage/batch83/xabs_fixed_fulltext_layers.json",
+    "xabs_ids": [
+      "XJ08-XABS-FIX-L0273",
+      "XJ08-XABS-FIX-L0274"
+    ],
+    "earlier": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_001.txt#L711-L713",
+    "earlier_patient": "僉憲阮君聘",
+    "finding": "葉本試閱明標崧疏曰，舉蟬璜之說；XABS同段改作一友曰、匿名疏。關於藥後時序的數字不同，屬後評建議而非阮氏實際病史。顯示評疏直接平行，不能把XABS所有疏語確定為錢臨親撰。",
+    "new_patient": false
+  },
+  {
+    "id": "B62-XABS-L0275-276",
+    "source": "2016校注本公開試閱（現代編輯本，非清抄原件）",
+    "source_url": "https://www.megbook.com.tw/mall/detail.jsp?proID=2934714",
+    "xabs_ids": [
+      "XJ08-XABS-FIX-L0275",
+      "XJ08-XABS-FIX-L0276"
+    ],
+    "hch_id": "HCH-S2-B12-21",
+    "hch_location": "PDF174R–174L",
+    "early_sources": [
+      "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_001.txt#L714-L721",
+      "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_021.txt#L552-L557"
+    ],
+    "early_patient": "司廳陳國華",
+    "xabs_historical_id": "XJ08-XABS-JC-L0421",
+    "finding": "完整患者段在葉本試閱與XABS及內科摘要近同；明醫雜著略去足三陰及案末通論。兩本疏評同論脾腎陰虛與脾肺關係，葉本署崧疏、XABS不具名。僅證平行，不判早晚依承或自撰歸屬。",
+    "new_patient": false
+  }
+]
