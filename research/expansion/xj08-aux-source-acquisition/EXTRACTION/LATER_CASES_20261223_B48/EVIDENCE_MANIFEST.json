@@ -1,0 +1,54 @@
+{
+  "batch": "B48",
+  "retrieved_at": "2026-12-23T22:10:00+08:00",
+  "scan_numbering": "physical PDF page, one-based",
+  "originals": [
+    {
+      "witness": "NCL-06159",
+      "name": "NCL-06159-benshi-fang.pdf",
+      "pages": 328,
+      "bytes": 43174048,
+      "sha256": "15de3b874d8b5a698ec27d17ffbbf5aa5aba25305a0b2bb7c4f2d28e1ce148c2",
+      "asset_id": 928398079,
+      "run": 51351864118,
+      "source": "https://commons.wikimedia.org/wiki/File:NCL-06159_普濟本事方.pdf",
+      "rights": "PD-scan/public domain mark, 1736 日本刊本；臺北國圖藏",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b48-20261223-v1",
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b48-20261223-v1/NCL-06159-benshi-fang.pdf"
+    },
+    {
+      "witness": "TY-330000-1705-0004187",
+      "name": "TY-0004187-gezhi-yulun.pdf",
+      "pages": 57,
+      "bytes": 45537001,
+      "sha256": "3fa7dd5225d70c7f59b9f89629cdaf802fcc861cfe4777f592ae59188f9dfe38",
+      "asset_id": 928407395,
+      "run": 51352201196,
+      "source": "https://commons.wikimedia.org/wiki/File:Tianyige-330000-1705-0004187_格致餘論_元朱震亨撰_明嘉靖刻本.pdf",
+      "rights": "PD-scan/public domain mark, 天一閣明嘉靖本；書格整理發布的完整原PDF",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b48-20261223-v1",
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b48-20261223-v1/TY-0004187-gezhi-yulun.pdf"
+    },
+    {
+      "witness": "A01-NKCZ嘉靖本",
+      "pages": 110,
+      "bytes": 33659884,
+      "sha256": "cb716698c064f60a172be13bc5212e9559c2bfc0e6ea530aa85fb10dde072e57",
+      "reuse": "A01原件，B46復取校驗",
+      "source": "https://github.com/rilakkuromi/xue-ji-corpus/tree/c34a3e596f1623a95ca1b26cd9bc05eb4c2a4364/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B46"
+    },
+    {
+      "witness": "NCL-06248-0008",
+      "pages": 106,
+      "bytes": 26304363,
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "reuse": "CORE既有原件，與固定manifest SHA一致",
+      "source": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3/research/scan_images/manifest.jsonl",
+      "source_pdf": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf"
+    }
+  ],
+  "source_text_rights": "中醫笈成公有領域古籍編輯文本；原文電子轉錄與原圖核校區分。",
+  "rights_url": "https://jicheng.tw/tcm/copyright.html",
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "independent_case_count": null
+}
