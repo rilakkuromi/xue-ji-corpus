@@ -1,0 +1,25 @@
+{
+  "witness_manifest": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7d86b8b893d6a5eadd411153916b81c7e4d59ac5/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B56/EVIDENCE_MANIFEST.json",
+  "archive_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-yizong-20261224-v1",
+  "rendered_pdf_pages": 494,
+  "layout_montage_only": {
+    "vol1": "33–140",
+    "vol3": "17–96",
+    "vol4": "17–80",
+    "limitation": "縮略圖裁取上端，非全文首篩，不能推論下端沒有病例"
+  },
+  "targeted_full_size_inspection": {
+    "vol1": "23–25, 68–70, 76–77, 94–96, 105–106, 112–116, 135–139",
+    "vol3": "41–42, 57, 71–72, 74–77",
+    "vol4": "29–38"
+  },
+  "appendix": {
+    "range": "卷四p29末–38中",
+    "finding": "附論嶺南諸病各門以一般醫論、方論、條件性症狀為主；p37–38甲申春南都大疫及普濟老幼是群體疫病記述，無可分辨的逐一患者，不列新個案。p29陳某齋案在附論前，p38附方起首，不將其串接為患者病程。"
+  },
+  "case_groups": 14,
+  "hch_source_ids": 22,
+  "new_independent_cases": 0,
+  "final_dedup": false,
+  "new_original_archives": 0
+}
