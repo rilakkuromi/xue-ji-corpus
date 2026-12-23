@@ -339,3 +339,5 @@ B10全部10件原件已通过三个工作流独立远端重下载校验，共44,
 
 ## 2026-12-23 16:28即時／16:30接續輪｜B31：家居醫錄二種全冊候選首篩閉合
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/84d7b30ff2f77518ea8aa5eb381bc1abad3629e5/research/expansion/xj08-aux-source-acquisition/EXTRACTION/QIAN-ZHIJUE/NLC2_B31)。第二冊2L–51R卷四共98半葉逐幅1500px候選篩查；2L題署薛鎧校註、51R卷四末；49L放大回讀「余每以…諸病自退…治驗見前」屬一般臨床經驗，引前卷不重立案。0個具體患者新增候選，既有卷四電子本首篩結論獲原圖支持。兩冊來源敘事261條（151+110）統一建成261行固定版本ID/原始檔行號指針，9個批次文件標明SHA；不重複存正文或宣稱261新增薛己病例。5新文件固定遠端回讀一致。主線HEAD a3d682a79bab272482e6c7911f32aaa41496ac79，接收仍待確認。此次兩冊首篩收束；下輪轉其他高價值尚未覆蓋患者案文，優先核對主線書目及其未處理的原件，不泛搜已阻塞兩指定本，不接管XJ02等分支。
+
+- 2026-12-23 B32：[《保嬰金鏡錄》魏校本44個既有ID書影案文及差文](https://github.com/rilakkuromi/xue-ji-corpus/tree/a5e1163e31b909cc7533600207d3c902de5e0405/research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING-JINJING/WUL_B32)（24個B45無舊圖讀記錄；另3條通論）。不是新增病例，待接收；先前261家居醫錄案文保持原樣。
