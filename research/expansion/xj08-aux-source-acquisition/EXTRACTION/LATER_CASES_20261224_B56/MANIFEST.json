@@ -1,0 +1,65 @@
+{
+  "batch": "B56",
+  "witness": "醫宗撮精四卷，清乾隆三十三年（1768）白鍾麟序本",
+  "source_title_warning": "Commons四文件名均作折肱漫錄，原卷端、目錄和序明實為醫宗撮精；兩書合刊，不把同名誤當不同作品。",
+  "archive_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-yizong-20261224-v1",
+  "archive_run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51402717490",
+  "workflow_commit": "28585e031df0bad98170f83cee820fe81834a5a8",
+  "verified": true,
+  "private": true,
+  "files": [
+    {
+      "filename": "SSID-13376267-YIZONG-CUIJING-V1.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/SSID-13376267_%E6%8A%98%E8%82%B1%E6%BC%AB%E9%8C%84_%E5%8D%B71.pdf",
+      "size": 28896799,
+      "sha256": "e5a2670b81086c60804bc05d5f385cdeb4588c4a965b3b9dc98b227786b94c03",
+      "pages": 140,
+      "asset_id": 929615896,
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376267-YIZONG-CUIJING-V1.pdf",
+      "license": "Public domain (Commons imageinfo LicenseShortName)",
+      "remote_size": 28896799,
+      "remote_sha256": "e5a2670b81086c60804bc05d5f385cdeb4588c4a965b3b9dc98b227786b94c03",
+      "remote_sha256_and_cmp_passed": true
+    },
+    {
+      "filename": "SSID-13376268-YIZONG-CUIJING-V2.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/SSID-13376268_%E6%8A%98%E8%82%B1%E6%BC%AB%E9%8C%84_%E5%8D%B72.pdf",
+      "size": 25435651,
+      "sha256": "356e0edb98bd59c825df2949c04c3dbe492192790b90615cc882b19d977ace84",
+      "pages": 118,
+      "asset_id": 929616349,
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376268-YIZONG-CUIJING-V2.pdf",
+      "license": "Public domain (Commons imageinfo LicenseShortName)",
+      "remote_size": 25435651,
+      "remote_sha256": "356e0edb98bd59c825df2949c04c3dbe492192790b90615cc882b19d977ace84",
+      "remote_sha256_and_cmp_passed": true
+    },
+    {
+      "filename": "SSID-13376269-YIZONG-CUIJING-V3.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/SSID-13376269_%E6%8A%98%E8%82%B1%E6%BC%AB%E9%8C%84_%E5%8D%B73.pdf",
+      "size": 23312107,
+      "sha256": "32231fa2839732081356ff423e83e6d4760e160c4c977a02f137ee6e3ec98ecc",
+      "pages": 108,
+      "asset_id": 929616886,
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376269-YIZONG-CUIJING-V3.pdf",
+      "license": "Public domain (Commons imageinfo LicenseShortName)",
+      "remote_size": 23312107,
+      "remote_sha256": "32231fa2839732081356ff423e83e6d4760e160c4c977a02f137ee6e3ec98ecc",
+      "remote_sha256_and_cmp_passed": true
+    },
+    {
+      "filename": "SSID-13376270-YIZONG-CUIJING-V4.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/SSID-13376270_%E6%8A%98%E8%82%B1%E6%BC%AB%E9%8C%84_%E5%8D%B74.pdf",
+      "size": 25698341,
+      "sha256": "e1c742e83ba2cc6c6283adcde6c6b9a31b91520baa4e6f3ac2b8ef9162e70024",
+      "pages": 128,
+      "asset_id": 929617408,
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376270-YIZONG-CUIJING-V4.pdf",
+      "license": "Public domain (Commons imageinfo LicenseShortName)",
+      "remote_size": 25698341,
+      "remote_sha256": "e1c742e83ba2cc6c6283adcde6c6b9a31b91520baa4e6f3ac2b8ef9162e70024",
+      "remote_sha256_and_cmp_passed": true
+    }
+  ],
+  "scope": "卷一序、凡例、目錄與卷端；卷二至四各第3–7頁定向讀（並非逐頁整卷轉錄），各冊末5頁目覽；494 PDF pages archived, not 494 pages transcribed."
+}
