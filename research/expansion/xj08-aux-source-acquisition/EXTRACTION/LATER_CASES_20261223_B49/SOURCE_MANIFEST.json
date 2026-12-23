@@ -1,0 +1,247 @@
+{
+  "batch": "B49",
+  "time_utc": "2026-12-23T14:30:00Z",
+  "baseline_core": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "original_images_reused": [
+    {
+      "witness": "A01-NKCZ嘉靖本",
+      "pages": 110,
+      "bytes": 33659884,
+      "sha256": "cb716698c064f60a172be13bc5212e9559c2bfc0e6ea530aa85fb10dde072e57",
+      "archive_evidence": "https://github.com/rilakkuromi/xue-ji-corpus/tree/c34a3e596f1623a95ca1b26cd9bc05eb4c2a4364/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B46"
+    },
+    {
+      "witness": "NCL-06248-0008",
+      "pages": 106,
+      "bytes": 26304363,
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "archive_evidence": "https://github.com/rilakkuromi/xue-ji-corpus/tree/9579d7a336c557732bea7a8729a3d3d0cdb3c34b/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B48"
+    },
+    {
+      "witness": "NCL-06248-0005",
+      "pages": 201,
+      "bytes": 50231558,
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "asset_id": 866037026,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/wksy-ncl-0005.pdf"
+    }
+  ],
+  "new_originals": 0,
+  "rights_url": "https://jicheng.tw/tcm/copyright.html",
+  "electronic_witnesses": [
+    {
+      "book": "兒科要略",
+      "url": "https://jicheng.tw/tcm/book/%E5%85%92%E7%A7%91%E8%A6%81%E7%95%A5/index.html",
+      "bytes": 897636,
+      "sha256": "cb88ddc2b999fc0fcdc5e3405bc0cb3fa1356add5c4987095fc6e8602e71e7c1",
+      "paragraphs": 1881,
+      "name_hits": 0,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "外科全生集",
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E5%85%A8%E7%94%9F%E9%9B%86/index.html",
+      "bytes": 417200,
+      "sha256": "fd39670f3a7690983c25963d14a0a6ce48910315c25fe8cc64c2a7e1e1bbe696",
+      "paragraphs": 888,
+      "name_hits": 0,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "外科大成_1",
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E5%A4%A7%E6%88%90_1/index.html",
+      "bytes": 1409694,
+      "sha256": "f58a30ffead3d5836f2ec9efa593d7b16493acff099dd939e5ac128e873bb0dc",
+      "paragraphs": 3542,
+      "name_hits": 0,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "外科正宗_1",
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E6%AD%A3%E5%AE%97_1/index.html",
+      "bytes": 1075204,
+      "sha256": "f928dda303738f31bc7cebf4d3758975b237267d9f27aa102c3850571beaf6f4",
+      "paragraphs": 376,
+      "name_hits": 1,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "外科證治全書",
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E8%AD%89%E6%B2%BB%E5%85%A8%E6%9B%B8/index.html",
+      "bytes": 906736,
+      "sha256": "00684bf369c1d4ec43f299a71a9ad56aee3836018194ad2ce8be729ca350990d",
+      "paragraphs": 2340,
+      "name_hits": 0,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "外科集驗方",
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E9%9B%86%E9%A9%97%E6%96%B9/index.html",
+      "bytes": 331688,
+      "sha256": "6dd452231438d541f99fc71ba9bdb42c808df9c94abbbd269c522d5d07245aaa",
+      "paragraphs": 1205,
+      "name_hits": 0,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "小兒衛生總微論方",
+      "url": "https://jicheng.tw/tcm/book/%E5%B0%8F%E5%85%92%E8%A1%9B%E7%94%9F%E7%B8%BD%E5%BE%AE%E8%AB%96%E6%96%B9/index.html",
+      "bytes": 1497228,
+      "sha256": "03f42f6a7a8ac1653cabf0ddf32a8c6eaea04da91820b432adbc3ff6e8cb32f1",
+      "paragraphs": 5126,
+      "name_hits": 0,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "幼科指南",
+      "url": "https://jicheng.tw/tcm/book/%E5%B9%BC%E7%A7%91%E6%8C%87%E5%8D%97/index.html",
+      "bytes": 322964,
+      "sha256": "5308772df0b5b7004e8ae80db6492f3c0db6adb753c1d3cb95318bd06d42f1c8",
+      "paragraphs": 694,
+      "name_hits": 0,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "幼科釋謎",
+      "url": "https://jicheng.tw/tcm/book/%E5%B9%BC%E7%A7%91%E9%87%8B%E8%AC%8E/index.html",
+      "bytes": 749965,
+      "sha256": "b6d56bb427a87f98b3f782dae213455ad77f313f0f45fedaa5f9070483bba225",
+      "paragraphs": 1436,
+      "name_hits": 22,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "本草乘雅半偈",
+      "url": "https://jicheng.tw/tcm/book/%E6%9C%AC%E8%8D%89%E4%B9%98%E9%9B%85%E5%8D%8A%E5%81%88/index.html",
+      "bytes": 2458828,
+      "sha256": "7ab9d5ba57524068c476a3fb6293ee4743ead9dffa6dd6f4f7e2511f8133f58e",
+      "paragraphs": 3006,
+      "name_hits": 0,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "本草備要",
+      "url": "https://jicheng.tw/tcm/book/%E6%9C%AC%E8%8D%89%E5%82%99%E8%A6%81/index.html",
+      "bytes": 1168449,
+      "sha256": "b88b8568605d4b4bf229b756972e4249faa86b73b4a1224c4bced2e9babd8c2c",
+      "paragraphs": 1591,
+      "name_hits": 1,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "本草求真",
+      "url": "https://jicheng.tw/tcm/book/%E6%9C%AC%E8%8D%89%E6%B1%82%E7%9C%9F/index.html",
+      "bytes": 1902856,
+      "sha256": "7f21d0cfd13c80403b22cea119672d4652a68feb463a3d2d98ff2eaa44185581",
+      "paragraphs": 1849,
+      "name_hits": 2,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "醫學傳心錄",
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E5%82%B3%E5%BF%83%E9%8C%84/index.html",
+      "bytes": 359859,
+      "sha256": "57c13e8ec28a3c5a34b77a73d715d53573fd11c855c009c8f51f681b8a1a1bc4",
+      "paragraphs": 822,
+      "name_hits": 0,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "醫學原理",
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E5%8E%9F%E7%90%86/index.html",
+      "bytes": 2068681,
+      "sha256": "72d9442937194daa1b6e8323d6a74f53e7c77418232b5056fc70f293bcbd388b",
+      "paragraphs": 4095,
+      "name_hits": 0,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "醫學啟源",
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E5%95%9F%E6%BA%90/index.html",
+      "bytes": 457514,
+      "sha256": "8f22a851a7b262a15854ea4f3f8d72eb9b41b38abcc380f53f14d81bba723e74",
+      "paragraphs": 673,
+      "name_hits": 0,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "醫學摘粹",
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E6%91%98%E7%B2%B9/index.html",
+      "bytes": 1085504,
+      "sha256": "7b67f60b3755387e7cda81527dfc8e67bcd1db2c85735331e7f358a654955e6e",
+      "paragraphs": 2691,
+      "name_hits": 0,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "醫學真傳",
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E7%9C%9F%E5%82%B3/index.html",
+      "bytes": 310750,
+      "sha256": "5ecb9d0c1f37645b96aa374c4eec12ddb870f81bc9bfa4cf4819ac552a5df3ba",
+      "paragraphs": 130,
+      "name_hits": 1,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "醫學衷中參西錄",
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E8%A1%B7%E4%B8%AD%E5%8F%83%E8%A5%BF%E9%8C%84/index.html",
+      "bytes": 3990326,
+      "sha256": "fb23beb0d368a3e36a014924ebe5525b9e7bbe364fee41e677ec61feca405462",
+      "paragraphs": 4346,
+      "name_hits": 4,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "醫學集成",
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E9%9B%86%E6%88%90/index.html",
+      "bytes": 1344049,
+      "sha256": "ef22e91d1ce56531dc40226a00441cd86c351065b6f6365e44f28f4def33d128",
+      "paragraphs": 2573,
+      "name_hits": 2,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    },
+    {
+      "book": "醫宗金鑑",
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AE%97%E9%87%91%E9%91%91/index.html",
+      "bytes": 6749,
+      "sha256": "d3d3351578e1c39084f3a0d712b9e96d3d4e7ed218b6cb8d620f0c9524c3cfd8",
+      "paragraphs": 0,
+      "name_hits": 0,
+      "status": "index_only_not_fulltext"
+    },
+    {
+      "book": "類證治裁",
+      "url": "https://jicheng.tw/tcm/book/%E9%A1%9E%E8%AD%89%E6%B2%BB%E8%A3%81/index.html",
+      "bytes": 2895450,
+      "sha256": "deb078138b3ed1683ccd30f74c6e0606a344252c2f488493a4c59ed688048b2a",
+      "paragraphs": 4597,
+      "name_hits": 27,
+      "status": "parsed_paragraphs_not_whole_book_manual_read"
+    }
+  ],
+  "unavailable_title_urls_404": [
+    "外科秘錄",
+    "外科證治",
+    "醫學六要",
+    "醫林繩墨",
+    "本草述",
+    "醫案類編",
+    "醫案偶記",
+    "痘疹心法要訣"
+  ],
+  "new_screen_count_actual_parsed_books": 20,
+  "paragraph_count": 43861,
+  "name_hits": 60,
+  "patient_marker_context_unique": 24,
+  "primary_comparison": {
+    "six_books_case_ids": 968,
+    "flagged_groups": 16,
+    "visually_checked_groups": 16,
+    "witness_overlay_records": 3,
+    "witness_overlay_field_replacements": 4,
+    "note": "高相似完整段落候選，非全書逐字比對或全語料校定"
+  },
+  "new_distinct_case_count": null
+}
