@@ -1,0 +1,62 @@
+{
+  "assets": [
+    {
+      "id": 883931036,
+      "name": "NCL-06023_Nuke-Cuoyao.pdf",
+      "pages": 110,
+      "bytes": 33659884,
+      "sha256": "cb716698c064f60a172be13bc5212e9559c2bfc0e6ea530aa85fb10dde072e57",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl-06023-20261215-v1",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/NCL-06023_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "status": "A01_REUSED_MATCHED_SHA",
+      "pages_used": [
+        73
+      ],
+      "rights": "A01 Commons PD-scan/PDM"
+    },
+    {
+      "id": 928118167,
+      "name": "SSID-12153265-Leifang-02.pdf",
+      "pages": 99,
+      "bytes": 53678391,
+      "sha256": "0357daa8e4d1d4bace6ee656637c69cc0f442c2a0cc66d571b391dc2c262cda5",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b46-20261223-v1",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0f/SSID-12153265_%E5%85%AD%E7%A7%91%E6%BA%96%E7%B9%A9%EF%BC%9A%E9%A1%9E%E6%96%B9_%E5%8D%B72.pdf",
+      "commons_pageid": 127473050,
+      "status": "new_remote_redownload_sha_cmp_pass",
+      "pages_used": [
+        8,
+        69
+      ],
+      "rights": "Commons API PD-scan (PD-old), public domain"
+    },
+    {
+      "id": 928118630,
+      "name": "NLC416-18jh000972-104746-Lenglu.pdf",
+      "pages": 250,
+      "bytes": 10179850,
+      "sha256": "01e06e1d9931a019f64f196b576d16d858c642fec72b690417597b2ccca50fb9",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b46-20261223-v1",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/NLC416-18jh000972-104746_%E5%86%B7%E5%BB%AC%E9%86%AB%E8%A9%B1.pdf",
+      "commons_pageid": 131027773,
+      "status": "new_remote_redownload_sha_cmp_pass",
+      "pages_used": [
+        36,
+        46,
+        69,
+        70
+      ],
+      "rights": "Commons API PD-scan (PD-China), public domain"
+    }
+  ],
+  "workflow": {
+    "commit": "c50e09d002dcd497b6b805897050eed04e397595",
+    "run_id": 51340683845,
+    "job_id": 158610859045,
+    "conclusion": "success",
+    "release_draft": false,
+    "verification": "original download, byte count, source SHA, independent release download SHA, cmp"
+  },
+  "new_total_pages": 349,
+  "new_total_bytes": 63858241
+}
