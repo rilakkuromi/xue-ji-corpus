@@ -1,0 +1,91 @@
+{
+  "batch": "B18",
+  "archive_action": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51239651976",
+  "files": [
+    {
+      "key": "hz30",
+      "name": "Wanli-Hangzhou-Fuzhi-30.pdf",
+      "sha256": "13a57d607c8df8c613b08216d595ba26274812faefc8b87da456d36eb899c413",
+      "bytes": 23748752,
+      "pages": 77,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/NLC892-411999018699-14719_%E8%90%AC%E6%9B%86%E6%9D%AD%E5%B7%9E%E5%BA%9C%E5%BF%97_%E7%AC%AC30%E5%86%8A.pdf",
+      "license": "Public domain",
+      "source_record": "https://commons.wikimedia.org/wiki/File:NLC892-411999018699-14719_%E8%90%AC%E6%9B%86%E6%9D%AD%E5%B7%9E%E5%BA%9C%E5%BF%97_%E7%AC%AC30%E5%86%8A.pdf",
+      "asset_id": 925550676,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-nanxun-20261223-v1",
+      "remote_asset_name": "Wanli-Hangzhou-Fuzhi-30.pdf",
+      "status": "remote_retrieval_cmp_sha256_verified",
+      "run_id": 51239651976,
+      "read_pages": "31L"
+    },
+    {
+      "key": "shilu",
+      "name": "SSID-12446646-Ming-Wuzong-Shilu-152-197.pdf",
+      "sha256": "18446455950b4a4ae19325dca9af00d25e0b1598a0843fe73bc5d8ab13b17fac",
+      "bytes": 120674348,
+      "pages": 759,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/SSID-12446646_%E6%98%8E%E5%AF%A6%E9%8C%84_%E6%98%8E%E6%AD%A6%E5%AE%97%E5%AF%A6%E9%8C%84_%E5%8D%B7152-197.pdf",
+      "license": "Public domain",
+      "source_record": "https://commons.wikimedia.org/wiki/File:SSID-12446646_%E6%98%8E%E5%AF%A6%E9%8C%84_%E6%98%8E%E6%AD%A6%E5%AE%97%E5%AF%A6%E9%8C%84_%E5%8D%B7152-197.pdf",
+      "asset_id": 925551254,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-nanxun-20261223-v1",
+      "remote_asset_name": "SSID-12446646-Ming-Wuzong-Shilu-152-197.pdf",
+      "status": "remote_retrieval_cmp_sha256_verified",
+      "run_id": 51239651976,
+      "read_pages": "397,403,406,412 (printed 3332,3338,3341,3347)"
+    },
+    {
+      "key": "nan",
+      "name": "NLC-Gujin-Tushu-Jicheng-2431.pdf",
+      "sha256": "a411c6e74edf50b32df084aaa7ccc4d9e850fe97e5a0139bc25671ed2bce393e",
+      "bytes": 35281206,
+      "pages": 92,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/NLC892-411999021002-92666_%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90_%E7%AC%AC2431%E5%86%8A.pdf",
+      "license": "Public domain",
+      "source_record": "https://commons.wikimedia.org/wiki/File:NLC892-411999021002-92666_%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90_%E7%AC%AC2431%E5%86%8A.pdf",
+      "asset_id": 925552180,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-nanxun-20261223-v1",
+      "remote_asset_name": "NLC-Gujin-Tushu-Jicheng-2431.pdf",
+      "status": "remote_retrieval_cmp_sha256_verified",
+      "run_id": 51239651976,
+      "read_pages": "16L"
+    },
+    {
+      "key": "wu",
+      "name": "NJlib-Kangxi-Wujiang-Xianzhi-7.pdf",
+      "sha256": "24d662d2e25e06ff8072604ac3cacb1982c440ee14b586ba34b1531cce4171a4",
+      "bytes": 13049238,
+      "pages": 122,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/NJlib-2001007-0007_%E5%BA%B7%E7%86%99%E5%90%B4%E6%B1%9F%E7%B8%A3%E5%BF%97%E5%9B%9B%E5%8D%81%E5%85%AD%E5%8D%B7%E9%A6%96%E4%B8%80%E5%8D%B7.pdf",
+      "license": "Public domain",
+      "source_record": "https://commons.wikimedia.org/wiki/File:NJlib-2001007-0007_%E5%BA%B7%E7%86%99%E5%90%B4%E6%B1%9F%E7%B8%A3%E5%BF%97%E5%9B%9B%E5%8D%81%E5%85%AD%E5%8D%B7%E9%A6%96%E4%B8%80%E5%8D%B7.pdf",
+      "asset_id": 925552593,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-nanxun-20261223-v1",
+      "remote_asset_name": "NJlib-Kangxi-Wujiang-Xianzhi-7.pdf",
+      "status": "remote_retrieval_cmp_sha256_verified",
+      "run_id": 51239651976,
+      "read_pages": "110"
+    }
+  ],
+  "existing": [
+    {
+      "file": "WKXF-3.pdf",
+      "asset_id": 884019975,
+      "bytes": 6779803,
+      "pages": 19,
+      "sha256": "27736ad3c0ce956f85751cc18fec7abe3af89491c85c5d340a8c09fb12844dd5",
+      "status": "reuse_previous_verified",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a02-20261215-v1",
+      "read_pages": "2L,3R–L,4R"
+    },
+    {
+      "file": "NCL06028.pdf",
+      "pages": 313,
+      "bytes": 113125465,
+      "sha256": "127849a80b5ce7b6b4ec95405ef1a4c4c35f59073830073d877df471e6cce0cd",
+      "status": "existing previously archived witness",
+      "read_pages": "204L–206L"
+    }
+  ],
+  "previous_batch_B17_verification": "https://github.com/rilakkuromi/xue-ji-corpus/blob/4c72944c3f266e56693ff2da5c15b3a8d75b2/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B17/SOURCE_MANIFEST.json"
+}
