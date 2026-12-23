@@ -1,0 +1,31 @@
+{
+  "original_asset_id": 926023048,
+  "original_asset": "NLC-411999029543-v1.pdf",
+  "sha256": "ffa8debb508a274660dcf2cfa9e5bee03e2acdf12f187ec8b1b3cd078842c914",
+  "bytes": 28951221,
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b22-20261223-v1",
+  "prior_remote_verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51257683437",
+  "reused_not_reuploaded": true,
+  "scope": "48L–59R, 22 half leaves; volume 3 begins 59L",
+  "parallel_edition": "https://www.shidianguji.com/zh/book/NA08411/chapter/1m5862lia52xn",
+  "parallel_html_sha256": "7aa2839c5f031b47a7a1e44dd5e812845f5a185fe28cb0bb0e17b581f4e3efab",
+  "parallel_paragraph_count": 48,
+  "song_base": "https://jicheng.tw/tcm/book/小兒藥證直訣/index.html",
+  "record_count": 26,
+  "characters": 1710,
+  "song_records": 7,
+  "files": {
+    "CASE_TEXTS.jsonl": {
+      "bytes": 30645,
+      "sha256": "1c5fa2ba7e9f709d0156288dbe1a0f7dc7bdcc419d9e6690e35872a8ad62d484"
+    },
+    "SONG_BASE_PARALLELS.jsonl": {
+      "bytes": 7432,
+      "sha256": "dd56b5221ef84a29428196e52bc1da30614f4771965b20d554c4800c07f45e38"
+    },
+    "V2_COVERAGE.jsonl": {
+      "bytes": 3718,
+      "sha256": "e7475de0ea57866eafbc4daa12db56af7261503b232877e83e0eee012db7cd66"
+    }
+  }
+}
