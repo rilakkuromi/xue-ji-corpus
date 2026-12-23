@@ -1,0 +1,77 @@
+[
+  {
+    "vol": 459,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Gujin_Tushu_Jicheng%2C_Volume_459_%281700-1725%29.djvu",
+    "bytes": 20176132,
+    "pages": 125,
+    "sha256": "e6f6e9aeb9c842603bfa41b8955c4c7a7adc6a73d096eb1d9e9d7df35ae86e82",
+    "license": "Public domain",
+    "read_pages": [
+      64,
+      89,
+      90,
+      91,
+      124
+    ],
+    "name": "gjts-459.djvu",
+    "asset_id": 926022136,
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b22-20261223-v1",
+    "remote_independent_cmp_sha256": "passed",
+    "reused": false,
+    "action": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51257683437"
+  },
+  {
+    "vol": 444,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Gujin_Tushu_Jicheng%2C_Volume_444_%281700-1725%29.djvu",
+    "bytes": 24176822,
+    "pages": 137,
+    "sha256": "fcf4374ab86b176e974b810dcf4f26876057ce86981ccdf78b58b0c945d2b0eb",
+    "license": "Public domain",
+    "read_pages": [
+      17,
+      67,
+      135
+    ],
+    "name": "gjts-444.djvu",
+    "asset_id": 926022392,
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b22-20261223-v1",
+    "remote_independent_cmp_sha256": "passed",
+    "reused": false,
+    "action": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51257683437"
+  },
+  {
+    "vol": 448,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Gujin_Tushu_Jicheng%2C_Volume_448_%281700-1725%29.djvu",
+    "bytes": 21882300,
+    "pages": 125,
+    "sha256": "9c547be76e184ffc6de1477e4ed8a692ef0a082202bc900ba4a3cb3186e3c7b3",
+    "license": "Public domain",
+    "read_pages": [
+      42,
+      43
+    ],
+    "name": "gjts-448.djvu",
+    "asset_id": 926022706,
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b22-20261223-v1",
+    "remote_independent_cmp_sha256": "passed",
+    "reused": false,
+    "action": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51257683437"
+  },
+  {
+    "name": "NLC-411999029543-v1.pdf",
+    "bytes": 28951221,
+    "pages": 84,
+    "sha256": "ffa8debb508a274660dcf2cfa9e5bee03e2acdf12f187ec8b1b3cd078842c914",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/NLC892-411999029543-161018_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_%E7%AC%AC1%E5%86%8A.pdf",
+    "license": "Public domain",
+    "read_pages": [
+      6,
+      11
+    ],
+    "asset_id": 926023048,
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b22-20261223-v1",
+    "remote_independent_cmp_sha256": "passed",
+    "reused": false,
+    "action": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51257683437"
+  }
+]
