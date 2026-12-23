@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23 11:20 UTC+08",
+  "as_of": "2026-12-23 11:30 UTC+08",
   "sources": [
     {
       "file": "Shanghai-Waike-Shuyao-4.pdf",
@@ -30,7 +30,7 @@
       "reviewed_pages": "2L,35L–38L relevant text"
     },
     {
-      "file": "NCL-02476.07 皇明名臣墓銘.pdf",
+      "file": "NCL-02476.07-Huangming-Mingchen-Muming.pdf",
       "title": "皇明名臣墓銘（朱大韶輯，明藍格鈔本）",
       "pages": 826,
       "bytes": 234078792,
@@ -38,10 +38,10 @@
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/NCL-02476.07_%E7%9A%87%E6%98%8E%E5%90%8D%E8%87%A3%E5%A2%93%E9%8A%98.pdf",
       "catalog": "https://catalog.digitalarchives.tw/item/00/08/3c/25.html",
       "license": "Commons PD; NCL目录元数据 CC BY-NC-ND, 保留水印、私有研究归档",
-      "asset_id": null,
+      "asset_id": 925475820,
       "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wei-zhuangqu-20261223-v1",
       "run_id": 51236045845,
-      "status": "source_downloaded_and_hashed; private_archive_workflow_queued_not_yet_verified",
+      "status": "remote_redownload_cmp_sha256_verified",
       "reviewed_pages": "598L目录定位，644L–653R行状相关页；非全书逐读"
     },
     {
@@ -55,5 +55,5 @@
       "note": "见此前B87跟进登记，本轮未重复上传"
     }
   ],
-  "note": "第三件已实际取得完整原件，远端任务仍排队。下轮首要检查 Action 51236045845 并更新本文件和接收台账；不把预期上传当作完成。"
+  "note": "三份新增原件均从私有正式Release远端重新下载，cmp、SHA256与原始字节一致；承应本复用。"
 }
