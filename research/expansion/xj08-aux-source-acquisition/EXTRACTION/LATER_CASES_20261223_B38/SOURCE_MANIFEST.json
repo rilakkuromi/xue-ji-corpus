@@ -1,0 +1,52 @@
+{
+  "originals": [
+    {
+      "book": "保嬰撮要東溪堂本",
+      "institution": "早稻田大学圖書館",
+      "archive_id": "ya09_00584_0009",
+      "filename": "WUL-ya09-00584-0009-02.pdf",
+      "source": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_保嬰撮要_02.pdf",
+      "catalogue": "https://www.wul.waseda.ac.jp/kotenseki/html/ya09/ya09_00584_0009/index.html",
+      "pages": 62,
+      "bytes": 27334060,
+      "sha256": "0309e5041af8b01b1b9e4f65da47837c0e253a7e44eee8c8801316465a9d71ef",
+      "asset_id": 927368588,
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b38-20261223-v1/WUL-ya09-00584-0009-02.pdf",
+      "rights": "Commons imageinfo Public domain; Copyrighted=False",
+      "checked_image": "12L–13R"
+    },
+    {
+      "book": "保嬰撮要東溪堂本",
+      "institution": "早稻田大学圖書館",
+      "archive_id": "ya09_00584_0009",
+      "filename": "WUL-ya09-00584-0009-06.pdf",
+      "source": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_保嬰撮要_06.pdf",
+      "catalogue": "https://www.wul.waseda.ac.jp/kotenseki/html/ya09/ya09_00584_0009/index.html",
+      "pages": 64,
+      "bytes": 29570041,
+      "sha256": "2770a1bf61c75ba80130f449ce37173016940fc9118dedb84cd3de40d8792184",
+      "asset_id": 927369157,
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b38-20261223-v1/WUL-ya09-00584-0009-06.pdf",
+      "rights": "Commons imageinfo Public domain; Copyrighted=False",
+      "checked_image": "17R"
+    }
+  ],
+  "electronic": {
+    "book": "證治準繩·幼科",
+    "source_url": "https://jicheng.tw/tcm/book/證治準繩/幼科/index.html",
+    "source_sha256": "8b8647404affc01273092621d4584ee4dca35d0376281d36a7fe9f415ffb27e9",
+    "bytes": 4497735,
+    "rights": "公領域典籍的編輯與標點按中醫笈成網站CC0，https://jicheng.tw/tcm/copyright.html；保存所交原段及字符坐標，不視電子正文為紙本書影",
+    "paragraphs": 9706,
+    "source_edition_as_listed": "明萬曆間刻本（美國國會圖書館藏本）；四庫全書卷七十一至九十九漢リポ掃描及文字化本",
+    "metadata": "王肯堂 明 1602"
+  },
+  "by_electronic_reference": {
+    "source_url": "https://jicheng.tw/tcm/book/保嬰撮要/index.html",
+    "source_sha256": "c8a9fbdb9b2cca24c13e31b1d5d6d74e9cfef4a9532c9ab27161db25468949f4",
+    "bytes": 2248465,
+    "source_edition_as_listed": "早稻田大学図書館掃描本"
+  },
+  "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51310957471",
+  "remote_validation": "successful; private=true, sha256 and cmp independently checked, draft=false"
+}
