@@ -1,0 +1,29 @@
+{
+  "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51209012203",
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-gong-shoushi-20261223-v1",
+  "verified": "two PDFs independently re-downloaded, cmp and SHA confirmed, non-draft",
+  "assets": [
+    {
+      "id": 924794131,
+      "name": "SSID-13388099.pdf",
+      "pages": 156,
+      "bytes": 37379277,
+      "sha256": "1ee381ba3470670369aca843d725b35cf6ad6f2fb70a519d890cecf77548de14",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gong-shoushi-20261223-v1/SSID-13388099.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/SSID-13388099_%E5%A3%BD%E4%B8%96%E4%BF%9D%E5%85%83_%E6%88%8A%E9%9B%865%E5%8D%B7.pdf",
+      "rights": "Wikimedia Commons PD-scan/PD-old",
+      "rights_page_sha256": "72c71d0e2d1d5c524545c6e39951c9c07968b1fa04a24e4f6d97543378b593eb"
+    },
+    {
+      "id": 924793681,
+      "name": "SSID-12152200.pdf",
+      "pages": 92,
+      "bytes": 49283198,
+      "sha256": "b9fa1100b514d608a7bb1d827a48e74f79f7b5275373929e561869a36dc4180c",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gong-shoushi-20261223-v1/SSID-12152200.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/SSID-12152200_%E5%A3%BD%E5%A3%AB%E4%BF%9D%E5%85%83_%E5%8D%B77.pdf",
+      "rights": "Wikimedia Commons PD-scan/PD-old",
+      "rights_page_sha256": "ba898d2d76621b1df1208517f59276cea49a7b769b591c3a18bf50477ebe0bcd"
+    }
+  ]
+}
