@@ -1,0 +1,32 @@
+{
+  "batch": "B54",
+  "asset": {
+    "title": "瘍醫準繩卷之二",
+    "holding": "國立公文書館 301-0064",
+    "pages": 62,
+    "bytes": 21728107,
+    "sha256": "921afd220c1af98979e4b0907c2a4d289f5f3c7e393f4e276a2e8ddf5d2553bf",
+    "asset_id": 929318649,
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b54-20261224-v1",
+    "actions": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51390306549",
+    "verified": "origin、遠端重下SHA OK、cmp一致、非草稿",
+    "commons_titlename": "File:NAJDA-301-0064 痬医準縄2-1.pdf",
+    "rights": {
+      "LicenseShortName": "Public domain",
+      "Copyrighted": "False"
+    },
+    "original_source": "https://upload.wikimedia.org/wikipedia/commons/5/50/NAJDA-301-0064_%E7%97%AC%E5%8C%BB%E6%BA%96%E7%B8%842-1.pdf#page=46",
+    "inspected_pages": [
+      2,
+      46
+    ]
+  },
+  "new_candidate_records": 1,
+  "other_attribution_boundary_overlays": 4,
+  "existing_b44_to_b82_links": 10,
+  "search_scope": "7部可讀電子全文定向召回；3個準繩分科先前B44已做機篩，本輪非新增12k段閱讀。針對原機器案首可能漏標之薛按、嘗治及多聲部；比對固定78個早期薛氏醫案電子文件六短語、120本既有本地電子來源名稱；非全庫終去重。",
+  "files": {
+    "EVIDENCE_ROWS.jsonl": "26f2bed6790e6e9d211ec88585a2a7fae8dfe680131b7f9ecf1889a8c8f4f9f4",
+    "B82_B44_CROSSWALK.jsonl": "ce1b87cafac7aca8adc8ddbbde0040bab8c80b540d7263f42dd0a2341ec7ff03"
+  }
+}
