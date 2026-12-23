@@ -8,3 +8,7 @@
 - 原始62页PDF正式归入[私库](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b54-20261224-v1)；[独立复验](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51390306549)下载与源SHA及cmp同一。 [完整来源、许可与哈希](SOURCE_MANIFEST.json)。
 
 范围说明：三部準繩分科过去B44已作机筛，今天不是重复首筛成果。只重访可改变归属的非典型案首和实际旧窗口；本轮无新独立医案确认。两指定受阻刻本不泛搜，主线接收仍待确认。
+
+
+## 2026-12-24 B55 更正（保留上方历史记录）
+县尹背疮案的早源实际已在12月16日 B19《癰疽神秘驗方》回图，ID **OUT-YJ-B19-10**（上海石印第17页、万历第55–56幅）。B54只增加《瘍醫準繩》明确薛按的晚出独立见证，并未发现一个此前未收录的患者。请以 [B55 更正及全来源对应](https://github.com/rilakkuromi/xue-ji-corpus/blob/5f143f7d656bb67936217dd48fa2c32a4c433b53/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B55/SOURCE_CORRECTIONS.jsonl) 为准。原B54固定记录保留，不隐藏先前漏检。
