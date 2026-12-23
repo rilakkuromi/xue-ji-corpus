@@ -449,3 +449,7 @@ B10全部10件原件已通过三个工作流独立远端重下载校验，共44,
 
 ## 2026-12-24 04:30自動輪｜B61：57組優先正文與來源修訂統一接收包
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/0e07d9c7892e3539f99d005d344a1a58e5d23d5a/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261222/B38_B60_READY_20261224)。實際逐文件讀取B38–60固定AUX資料，30份結構化來源檔共500條來源/覆疊/回接記錄（含151注者歸屬，非病例數）。合併優先57組完整來源資料：保嬰撮要44組（B38 2、B39 10、B40 26、B41 6）、外科經驗方11組（逐條綁定B45/B55原圖修訂及B54主線窗口回接）、兩條晚出明署而早源未定候選。三份JSONL保留原來源欄位、固定blob/行碼與關聯修訂；餘全索引可直接定位。五文件固定遠端回讀一致。本輪不是新增案文或原件，目的為主線直接接收，避免多批拼裝漏項。主線B87 HEAD仍a3d682a79bab272482e6c7911f32aaa41496ac79（compare identical），待接收。勿把所有來源記錄作新病例、勿重複搜索受阻版本；只有可改變語料覆蓋/歸屬的確定缺口再續，否則停止低收益重複。
+
+
+## 2026-12-24 05:30自動輪｜B62：葉崧案疏補遺與錢臨六卷著錄、兩組評語歸屬補證
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/e0459af85b7d8c634cb2cefa457e1a8c85108235/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B62)。新定向取件對象清抄《蓮齋醫意立齋案疏》二卷補遺一卷（中國中醫科學院，兩冊；2009影印ISBN9787801747068，2016校注ISBN9787513233675，出版目錄稱256則，不能直接與B83段數相減）；乾隆四十七年錢臨/錢本瑜四卷《立齋醫案疏》。實圖1800嘉興府志卷51 PDF64R確見纂書、1879卷81 PDF10L明著「薛立齋醫案疏六卷」，非證六卷今存。2016公開試閱阮君聘後評、陳國華患者及後評，回接XABS B83 L0273–276、四庫001/021、HCH B12-21，葉本明具崧疏署名且與XABS匿名疏高度平行，不能一概歸錢臨。兩地方志原PDF（非目標案疏原件）171頁19,901,694 bytes，asset930580959/930581279，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b62-20261224-v1)、[Actions51443269547](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51443269547)遠端獨立SHA及cmp成功，Commons公領域。三檔固定回讀一致。兩目標案疏未取得全本，依法取得補遺/影印本或館方授權才續，不重複泛搜、不冒稱新增病例。主線仍B87待接收。
