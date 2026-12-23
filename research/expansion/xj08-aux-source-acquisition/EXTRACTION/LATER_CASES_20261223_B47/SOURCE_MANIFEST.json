@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-23T21:42:00+08:00",
+  "archive_commit": "643915e39c6fa55f311ef385bac39e62ca55a148",
+  "run_id": 51345837077,
+  "job_id": 158628513986,
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b47-20261223-v1",
+  "draft": false,
+  "new_assets": [
+    {
+      "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b47-20261223-v1/WUL-ya09-00584-0031-1.pdf",
+      "digest": "sha256:c86680c944a0a3a82bc6533cc6c79b47cde17e95eba0501a3e4776c9c1894549",
+      "id": 928245020,
+      "name": "WUL-ya09-00584-0031-1.pdf",
+      "size": 25571744,
+      "pdf_pages": 60,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/WUL-ya09_00584_0031_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E7%99%BC%E6%8F%AE_1.pdf",
+      "commons_page_id": 99010325,
+      "rights": "Commons API: Public domain",
+      "reviewed_locations": [
+        "11L",
+        "24L",
+        "25R–25L",
+        "27R",
+        "37L–38R",
+        "46L",
+        "50L",
+        "51R"
+      ],
+      "status": "source_and_independent_remote_download_SHA_cmp_verified"
+    },
+    {
+      "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b47-20261223-v1/WUL-ya09-00584-0031-2.pdf",
+      "digest": "sha256:4daed714f0f811ede4a2c5ad7c5b8f59ea2f60551a3c1b8482afe93b18bfb2b5",
+      "id": 928245557,
+      "name": "WUL-ya09-00584-0031-2.pdf",
+      "size": 18154884,
+      "pdf_pages": 44,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/WUL-ya09_00584_0031_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E7%99%BC%E6%8F%AE_2.pdf",
+      "commons_page_id": 99017317,
+      "rights": "Commons API: Public domain",
+      "reviewed_locations": [
+        "5L",
+        "18R"
+      ],
+      "status": "source_and_independent_remote_download_SHA_cmp_verified"
+    },
+    {
+      "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b47-20261223-v1/WUL-ya09-00584-0031-3.pdf",
+      "digest": "sha256:7bbbf7d999294ed21c16ea08c31066ad7ea651e36248d55212e37ffe65aa0f31",
+      "id": 928246013,
+      "name": "WUL-ya09-00584-0031-3.pdf",
+      "size": 20889240,
+      "pdf_pages": 49,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/WUL-ya09_00584_0031_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E7%99%BC%E6%8F%AE_3.pdf",
+      "commons_page_id": 99011973,
+      "rights": "Commons API: Public domain",
+      "reviewed_locations": [
+        "4R",
+        "5R",
+        "20R–20L"
+      ],
+      "status": "source_and_independent_remote_download_SHA_cmp_verified"
+    }
+  ],
+  "reused_assets": [
+    {
+      "name": "lyjy-ncl-0010.pdf",
+      "id": 866037020,
+      "pages": 101,
+      "size": 24917861,
+      "sha256": "84a610feb50cc53112acf51a15dccf67c14cc400fa257176c1951741c9cb52a2",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/lyjy-ncl-0010.pdf",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+      "reviewed_locations": [
+        "58L–59R"
+      ],
+      "status": "CORE archived exact bytes; current public source reread SHA matches fixed PROJECT_ASSETS; not reuploaded",
+      "fixed_index": "https://github.com/rilakkuromi/xue-ji-corpus/blob/c62597eddb215328325bc9840b3db33bd54a92aa/PROJECT_ASSETS.json"
+    },
+    {
+      "name": "wksy-ncl-0005.pdf",
+      "id": 866037026,
+      "pages": 201,
+      "size": 50231558,
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/wksy-ncl-0005.pdf",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "reviewed_locations": [
+        "85L–86R"
+      ],
+      "status": "CORE archived exact bytes; current public source reread SHA matches fixed PROJECT_ASSETS; not reuploaded",
+      "fixed_index": "https://github.com/rilakkuromi/xue-ji-corpus/blob/c62597eddb215328325bc9840b3db33bd54a92aa/PROJECT_ASSETS.json"
+    },
+    {
+      "name": "bycy-ncl-0013.pdf",
+      "pages": 72,
+      "size": 17041014,
+      "sha256": "6ad34811aff376298258f8b5c6ee358ef4259805c7cc575cd1b069000218ab0c",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-20261211-v1/bycy-ncl-0013.pdf",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/NCL-06248-0013_%E4%BF%9D%E5%AC%B0%E7%B2%B9%E8%A6%81.pdf",
+      "reviewed_locations": [
+        "26L",
+        "28L"
+      ],
+      "status": "CORE archived exact bytes; current public source reread SHA matches fixed PROJECT_ASSETS; not reuploaded",
+      "fixed_index": "https://github.com/rilakkuromi/xue-ji-corpus/blob/c62597eddb215328325bc9840b3db33bd54a92aa/PROJECT_ASSETS.json"
+    }
+  ],
+  "new_pages": 153,
+  "new_bytes": 64615868,
+  "source_electronic": [
+    {
+      "file": "wkfh.html",
+      "bytes": 615625,
+      "sha256": "4524454a98502644ce78fc82045b63021618f6b38a6618ca1cee3648668bbc38",
+      "url": "https://jicheng.tw/tcm/book/立齋外科發揮/index.html"
+    },
+    {
+      "file": "lyjy.html",
+      "bytes": 262527,
+      "sha256": "25e9191b70de670ef9e03cfa6ad63216bc006327950adaedb4caead3f223a24b",
+      "url": "https://jicheng.tw/tcm/book/癘瘍機要/index.html"
+    },
+    {
+      "file": "wksy.html",
+      "bytes": 562539,
+      "sha256": "04d44eb68934fe9ede8d412abce4e7d2504f5dff5978048673bfb5d951235d5c",
+      "url": "https://jicheng.tw/tcm/book/外科樞要/index.html"
+    },
+    {
+      "file": "bycy.txt",
+      "bytes": 66568,
+      "sha256": "b982c9002432898bb4ad7e5c8a145a0147cbc3c5359626b97f2ace05594801ab",
+      "url": "https://raw.githubusercontent.com/kanripo/KR3e0070/master/KR3e0070_005.txt"
+    }
+  ]
+}
