@@ -1,0 +1,43 @@
+{
+  "batch": "B60",
+  "description": "兩種《明醫雜著》分冊，僅以指定原圖核對三案，非全書完成",
+  "private_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b60-20261224-v1",
+  "workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51426759405",
+  "workflow_commit": "19312cad08296e978faf30bc8267a10751c79bc9",
+  "files": [
+    {
+      "asset_id": 930181574,
+      "name": "NLC892-411999012192-87145-MYZZ-V2.pdf",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b0/NLC892-411999012192-87145_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97_%E7%AC%AC2%E5%86%8A.pdf",
+      "pages": 31,
+      "size": 8960714,
+      "sha256": "c5228bb869603c0e6a80715abc38c001a2b915c971ccdc1556eb334b28543f71",
+      "rights": "Commons API LicenseShortName Public domain",
+      "checked_pages": [
+        1,
+        26,
+        31
+      ],
+      "scope": "文件名第2冊，首末均為正文；內卷一，非整書或卷二",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b60-20261224-v1/NLC892-411999012192-87145-MYZZ-V2.pdf",
+      "remote_sha256_size_and_cmp": "PASS; private release published; no same SHA detected on preceding release inventory"
+    },
+    {
+      "asset_id": 930181811,
+      "name": "NAJDA-301-0067-MYZZ-V1.pdf",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/61/NAJDA-301-0067_%E6%98%8E%E5%8C%BB%E9%9B%91%E8%91%971.pdf",
+      "pages": 64,
+      "size": 14825721,
+      "sha256": "9001861f42afc39ef142bea107fac038c7b89d3dc958f2c5d37d174b65fb93b5",
+      "rights": "Commons API LicenseShortName Public domain",
+      "checked_pages": [
+        1,
+        57,
+        64
+      ],
+      "scope": "首冊內閣文庫301-67，封面和封底實見",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b60-20261224-v1/NAJDA-301-0067-MYZZ-V1.pdf",
+      "remote_sha256_size_and_cmp": "PASS; private release published; no same SHA detected on preceding release inventory"
+    }
+  ]
+}
