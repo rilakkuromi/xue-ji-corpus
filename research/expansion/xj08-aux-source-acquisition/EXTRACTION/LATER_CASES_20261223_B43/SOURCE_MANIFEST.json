@@ -1,0 +1,31 @@
+{
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_03.pdf",
+  "source_description": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_保嬰撮要_03.pdf",
+  "catalogue": "https://www.wul.waseda.ac.jp/kotenseki/html/ya09/ya09_00584_0009/index.html",
+  "source_sha1": "60652318da080c49f8ae64a0c8fc0df0481056d2",
+  "sha256": "6b9f2666925542c15ce717c96f9c1c0f48e6dd81fb94428fc6e9b17b44f06f23",
+  "bytes": 26705277,
+  "physical_pages": 59,
+  "license": "Public domain; metadata wul03-rights.json",
+  "archive_commit": "d738c4c507f17dda05c182649dc94aa9102af059",
+  "action_run": 51322518098,
+  "job_id": 158549037617,
+  "asset_id": 927663402,
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b43-20261223-v1",
+  "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b43-20261223-v1/WUL-ya09-00584-0009-03.pdf",
+  "verification": "source SHA1 and size match Commons, local SHA256; Actions origin and independent GitHub download sha256 both OK, cmp succeeded, draft false",
+  "reused": [
+    "B40 asset 927579010",
+    "B38 asset 927369157"
+  ],
+  "electronic": "https://jicheng.tw/tcm/book/保嬰撮要/index.html",
+  "electronic_sha256": "c8a9fbdb9b2cca24c13e31b1d5d6d74e9cfef4a9532c9ab27161db25468949f4",
+  "fixed_mainline": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "screened": 236,
+  "strong_match": 30,
+  "weak_match": 206,
+  "bounded_low_recall_real_occurrences": 6,
+  "new_independent_cases_confirmed": 0,
+  "image_checked_occurrence_records": 10,
+  "mainline_receipt_confirmed": false
+}
