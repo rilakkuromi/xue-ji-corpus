@@ -1,0 +1,60 @@
+{
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-gjts-med-20261223-v1",
+  "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51231992990",
+  "private": true,
+  "isDraft": false,
+  "remote_download_cmp_sha256": "passed each 2026-12-23 10:51 CST",
+  "images": [
+    {
+      "vol": 436,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Gujin_Tushu_Jicheng%2C_Volume_436_%281700-1725%29.djvu",
+      "bytes": 41985033,
+      "pages": 137,
+      "sha256": "439054b3159349b55c1bff994bbc9c22e194a89f2988d2d5bf63e308c53138c2",
+      "license": "Public domain",
+      "read_pages": [
+        94
+      ],
+      "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gjts-med-20261223-v1/GJTS-volume-436.djvu",
+      "digest": "sha256:439054b3159349b55c1bff994bbc9c22e194a89f2988d2d5bf63e308c53138c2",
+      "id": 925362247,
+      "name": "GJTS-volume-436.djvu",
+      "size": 41985033
+    },
+    {
+      "vol": 435,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Gujin_Tushu_Jicheng%2C_Volume_435_%281700-1725%29.djvu",
+      "bytes": 39102675,
+      "pages": 133,
+      "sha256": "2840dc779a06562fc2c08a105cfd777bfd763437b65138b5acd74ae20ee9a001",
+      "license": "Public domain",
+      "read_pages": [
+        27,
+        65,
+        66
+      ],
+      "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gjts-med-20261223-v1/GJTS-volume-435.djvu",
+      "digest": "sha256:2840dc779a06562fc2c08a105cfd777bfd763437b65138b5acd74ae20ee9a001",
+      "id": 925362742,
+      "name": "GJTS-volume-435.djvu",
+      "size": 39102675
+    },
+    {
+      "vol": 438,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Gujin_Tushu_Jicheng%2C_Volume_438_%281700-1725%29.djvu",
+      "bytes": 22933190,
+      "pages": 137,
+      "sha256": "d2134bdd9235abd70c369dd25d145c3822f0721453507e3d5f2599c689af2917",
+      "license": "Public domain",
+      "read_pages": [
+        17,
+        18
+      ],
+      "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gjts-med-20261223-v1/GJTS-volume-438.djvu",
+      "digest": "sha256:d2134bdd9235abd70c369dd25d145c3822f0721453507e3d5f2599c689af2917",
+      "id": 925363071,
+      "name": "GJTS-volume-438.djvu",
+      "size": 22933190
+    }
+  ]
+}
