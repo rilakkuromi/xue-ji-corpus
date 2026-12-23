@@ -1,0 +1,70 @@
+{
+  "archive_commit": "243baa7c51df44ae79233f5c0df9f0318a779501",
+  "action_run": 51319109364,
+  "job_id": 158537459870,
+  "verification": "Successful origin and independent download SHA-256/cmp for all four originals; all release assets unique by digest check; draft=false",
+  "release": {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b40-20261223-v1/WUL-ya09-00584-0009-05.pdf",
+        "digest": "sha256:572cd8a6d51d4dee88fc28aed56e59236d9a5e1709e2063fbf7109c8c6249a1d",
+        "id": 927579010,
+        "name": "WUL-ya09-00584-0009-05.pdf",
+        "size": 22404041,
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_05.pdf",
+        "description_url": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_05.pdf",
+        "page_count": 50,
+        "rights": "Public domain",
+        "source_sha1": "11156fb77317c52a0b71495cdb55d7094e1dc643",
+        "local_sha256": "572cd8a6d51d4dee88fc28aed56e59236d9a5e1709e2063fbf7109c8c6249a1d"
+      },
+      {
+        "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b40-20261223-v1/WUL-ya09-00584-0009-07.pdf",
+        "digest": "sha256:bf3914791988888c49dd1f1677ddcbf34f2fab7a2f24069bb95a2a4aa9704b03",
+        "id": 927579406,
+        "name": "WUL-ya09-00584-0009-07.pdf",
+        "size": 24673943,
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_07.pdf",
+        "description_url": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_07.pdf",
+        "page_count": 58,
+        "rights": "Public domain",
+        "source_sha1": "fc9aa7e96c340e08e0bfed5b5d8be30066a033fa",
+        "local_sha256": "bf3914791988888c49dd1f1677ddcbf34f2fab7a2f24069bb95a2a4aa9704b03"
+      },
+      {
+        "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b40-20261223-v1/WUL-ya09-00584-0009-08.pdf",
+        "digest": "sha256:4e1e8d31ef1e77687d6686bdb72eff7c556dff36329d9e17b22e75e01d48ce4a",
+        "id": 927579797,
+        "name": "WUL-ya09-00584-0009-08.pdf",
+        "size": 17652826,
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_08.pdf",
+        "description_url": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_08.pdf",
+        "page_count": 41,
+        "rights": "Public domain",
+        "source_sha1": "8eeef4aec29e6c8426639cc3e9cfa8dbdfa8a60e",
+        "local_sha256": "4e1e8d31ef1e77687d6686bdb72eff7c556dff36329d9e17b22e75e01d48ce4a"
+      },
+      {
+        "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b40-20261223-v1/WUL-ya09-00584-0009-09.pdf",
+        "digest": "sha256:0339c9768068c8ae50412d2cdb1525ca15dc2dd6037605c85b20d81fdfe0a00d",
+        "id": 927580186,
+        "name": "WUL-ya09-00584-0009-09.pdf",
+        "size": 26349489,
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_09.pdf",
+        "description_url": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0009_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81_09.pdf",
+        "page_count": 59,
+        "rights": "Public domain",
+        "source_sha1": "770450fca589c2f301d8dde6c069c7408b62a6e4",
+        "local_sha256": "0339c9768068c8ae50412d2cdb1525ca15dc2dd6037605c85b20d81fdfe0a00d"
+      }
+    ],
+    "draft": false,
+    "html_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b40-20261223-v1"
+  },
+  "source_text": {
+    "url": "https://jicheng.tw/tcm/book/保嬰撮要/index.html",
+    "sha256": "c8a9fbdb9b2cca24c13e31b1d5d6d74e9cfef4a9532c9ab27161db25468949f4",
+    "copyright": "https://jicheng.tw/tcm/copyright.html",
+    "basis": "B39 frozen electronic text; four WYG 063/067/068/069 context files re-used."
+  }
+}
