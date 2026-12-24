@@ -537,3 +537,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-24 15:30自動輪｜B80 醫述轉引失真定向補證
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/d7bf29fb1d81aec57ae7be98c3cff97edd5a12e3/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B80/)。實取八種電子正文共15745段、姓名變體召回121段，核9原段，非全書匿名患者逐段閱讀。中醫笈成《醫述》1570類中條蒸臍法源於《醫宗己任編》244括注，實際源案沈氏家母脾胃病誤治後神脫，CORE P054-1，勿將晚書章目類中當作初發或新案。王用之條件性不治非患者實際轉歸；劉允功晚省復患；腳氣三人、七歲至二十三歲同一癇患者仍保持原界，晚漏八味丸。其餘文獻以通論或重出為主，無新獨立患者、無新原圖，僅保存有用的原段、来源及下载SHA，不把全部電子頁重傳。三文件固定讀回一致，主線仍B87待接收。八文本姓名首篩已做，不反覆重查；後續有新具體原文、獨立證言或主線回執時才推進。
+
+
+## 2026-12-24 16:00自動輪｜B81 《證治大還》陳治三農原書兩冊定向回圖
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/0ca1cd7f2c011e73fbc17806a8a44e177cde31ee/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B81/)。取得CADAL02055076《醫學近編》卷五、02055098《濟陰近編》卷三兩份原DJVU，166幅3,775,720 bytes，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b81-20261224-v1)、[Actions51541879724](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51541879724)獨立遠端下載、SHA256和cmp一致。卷端原印陳治三農甫，34幅陳三農云，37–38幅醫按貴婦咳嗽泄瀉明見炒松花、破故紙、八劑又八劑，確立B78-04早書陳氏來源；另一冊7–8幅妊娠五月二便不通，原印腿足及小腹，續名明署陳三農。19–20、20、43幅另外三條晚出薛署/承接見證：一明署、兩未重署，保持待判，不計正式獨立新案。五完整來源段與圖定位入庫；Commons逐頁500px實見，非整書通讀，DJVU二件原格式歸檔非衍生圖。三文件固定逐字回讀一致。主線HEAD仍B87待接收，停止本五條重查。下一輪只追實質新線索或主線接收。
