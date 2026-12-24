@@ -1,0 +1,39 @@
+{
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b70-20261224-v1",
+  "archive_commit": "b00a23e84469aafad3cde6c4a88aa6a7d32b6266",
+  "actions": 51489365899,
+  "verified": "2026-12-24T02:13:18Z",
+  "rights": "Commons API Public domain (NAJDA-301-0031)",
+  "assets": [
+    {
+      "file": "ZFH-4.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/NAJDA-301-0031_%E6%B2%BB%E6%B3%95%E5%BD%99%E5%B7%BB4.pdf",
+      "bytes": 25048272,
+      "sha256": "3141add7b1c49603394b312c9c6be64f8c9d78335d924d54af07c33827380c8c",
+      "pages": 97,
+      "asset_id": 931776750
+    },
+    {
+      "file": "ZFH-7-lower.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/NAJDA-301-0031_%E6%B2%BB%E6%B3%95%E5%BD%99%E5%B7%BB7%E4%B8%8B.pdf",
+      "bytes": 17551349,
+      "sha256": "c4ef926239c9a3296255f666f8dd8b059b64be2a27fbf262cdbee491e38c0e2b",
+      "pages": 66,
+      "asset_id": 931777024
+    },
+    {
+      "file": "ZFH-8-upper.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/NAJDA-301-0031_%E6%B2%BB%E6%B3%95%E5%BD%99%E5%B7%BB8%E4%B8%8A.pdf",
+      "bytes": 21000019,
+      "sha256": "1804a1b4c11d8ad7e5252111830ec99f70c14c24fcde37942b3e1d79c6ab3ce7",
+      "pages": 79,
+      "asset_id": 931777220
+    }
+  ],
+  "reused": {
+    "file": "ZFH-3-lower.pdf",
+    "asset": 931737099,
+    "sha256": "2e45bb35faa3d50e39db566cc8b247e64bb99c85684b94c4920b2225c01ba9b5",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b69-20261224-v1"
+  }
+}
