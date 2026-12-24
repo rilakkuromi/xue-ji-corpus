@@ -1,0 +1,132 @@
+[
+  {
+    "batch": 62,
+    "source": {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B62/CROSSWALK.json",
+      "ref": "0e5a0c99a0655a5e6642c47d159400eca21ae65f",
+      "blob_sha": "0a811554203d4626e964227c6e5f250ebf7e3f50"
+    },
+    "characters": 1514,
+    "kind": "CROSSWALK.json"
+  },
+  {
+    "batch": 63,
+    "source": {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B63/CORE_FORMULA_CASE_GAP.json",
+      "ref": "0e5a0c99a0655a5e6642c47d159400eca21ae65f",
+      "blob_sha": "d686ac4cc411bd5f3ea7268bd976b26db1548ae4"
+    },
+    "characters": 787,
+    "kind": "CORE_FORMULA_CASE_GAP.json"
+  },
+  {
+    "batch": 63,
+    "source": {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B63/FULL_RESOLUTION_READBACK.json",
+      "ref": "0e5a0c99a0655a5e6642c47d159400eca21ae65f",
+      "blob_sha": "43c66e4482c9ba514d72f0a40285121f13042e29"
+    },
+    "characters": 781,
+    "kind": "FULL_RESOLUTION_READBACK.json"
+  },
+  {
+    "batch": 63,
+    "source": {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B63/ATTRIBUTION_UPDATE.json",
+      "ref": "0e5a0c99a0655a5e6642c47d159400eca21ae65f",
+      "blob_sha": "be0bebe505374c2cbac2b001d25d3c55f1afe149"
+    },
+    "characters": 953,
+    "kind": "ATTRIBUTION_UPDATE.json"
+  },
+  {
+    "batch": 64,
+    "source": {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B64/CORE_GAP_OVERLAYS.jsonl",
+      "ref": "0e5a0c99a0655a5e6642c47d159400eca21ae65f",
+      "blob_sha": "8a5ca93cda07c31fcf02fa7b00aa379a588fb67d"
+    },
+    "characters": 6669,
+    "kind": "CORE_GAP_OVERLAYS.jsonl"
+  },
+  {
+    "batch": 65,
+    "source": {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B65/ATTRIBUTION.jsonl",
+      "ref": "0e5a0c99a0655a5e6642c47d159400eca21ae65f",
+      "blob_sha": "47ed6bf3bf25e7907bf9899163e03be397a0152c"
+    },
+    "characters": 27592,
+    "kind": "ATTRIBUTION.jsonl"
+  },
+  {
+    "batch": 66,
+    "source": {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B66/B87_OVERLAYS.jsonl",
+      "ref": "0e5a0c99a0655a5e6642c47d159400eca21ae65f",
+      "blob_sha": "453c8189137f0e111b6700e68d33b5050999c357"
+    },
+    "characters": 15279,
+    "kind": "B87_OVERLAYS.jsonl"
+  },
+  {
+    "batch": 67,
+    "source": {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B67/B87_FINAL_OVERLAY.jsonl",
+      "ref": "0e5a0c99a0655a5e6642c47d159400eca21ae65f",
+      "blob_sha": "7fce0742410ac96317a5bda23e2139a7eaaec3ed"
+    },
+    "characters": 988,
+    "kind": "B87_FINAL_OVERLAY.jsonl"
+  },
+  {
+    "batch": 68,
+    "source": {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B68/B86_FINAL_OVERLAYS.jsonl",
+      "ref": "0e5a0c99a0655a5e6642c47d159400eca21ae65f",
+      "blob_sha": "3dc2c5ddc7df29fbef146491035971d4c6a029b5"
+    },
+    "characters": 1469,
+    "kind": "B86_FINAL_OVERLAYS.jsonl"
+  },
+  {
+    "batch": 68,
+    "source": {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B68/README.md",
+      "ref": "0e5a0c99a0655a5e6642c47d159400eca21ae65f",
+      "blob_sha": "a11904964ccabe7c499e2b4e9c1962139ee42361"
+    },
+    "characters": 1340,
+    "kind": "README.md"
+  },
+  {
+    "batch": 69,
+    "source": {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B69/CASES.jsonl",
+      "ref": "0e5a0c99a0655a5e6642c47d159400eca21ae65f",
+      "blob_sha": "25f1fde476f4a55ba5cc48f875819972782e20d4"
+    },
+    "characters": 2135,
+    "kind": "CASES.jsonl"
+  },
+  {
+    "batch": 70,
+    "source": {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B70/IMAGE_OVERLAYS.jsonl",
+      "ref": "0e5a0c99a0655a5e6642c47d159400eca21ae65f",
+      "blob_sha": "c4d796d0a133c88e4a70b594264e06d0ad52cd05"
+    },
+    "characters": 3814,
+    "kind": "IMAGE_OVERLAYS.jsonl"
+  },
+  {
+    "batch": 70,
+    "source": {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B70/SOURCE_BRIDGES.jsonl",
+      "ref": "0e5a0c99a0655a5e6642c47d159400eca21ae65f",
+      "blob_sha": "65808c15110736ae72af396a37a3987df6b2f809"
+    },
+    "characters": 3687,
+    "kind": "SOURCE_BRIDGES.jsonl"
+  }
+]
