@@ -926,3 +926,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-24 11:00自動輪｜B72：中年腫脹案兩版原圖證實一人、二神丹
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/78374cf1bf771388fee7a276756bffe57dabc828/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B72/)。實取SSID12764251第36–37幅與NAJDA301-0031卷3第83幅，兩本原印「立齋先師治一中年人」及方題「二神丹」與B69 0030第33L一致；網路OCR的二中年人／三神丹非版本實讀；案末而愈，後大抵老人脾瀉為一般方論。兩件163頁44,070,393 bytes，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b72-20261224-v1) [Actions51496561340](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51496561340)獨立遠端下載cmp、SHA一致，資產931981372/931981591。三檔固定回讀一致。另實讀主線B87、VR 811db105、XJ07 26b2cde3、外科發揮固定十案55e7c3d7的CORE原位置，魏戶部邦寧子仍是同blob方劑單元，無該位置已拆案證據；未全面核其他專項候選ID。P0待主線接收決定，不建正式案號。無新獨立病例，不重査已核此案、受阻版本；主線仍B87。
+
+
+## 2026-12-24 11:30自動輪｜B73：找到B69中年腫脹案高度可能早源
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/0155c7c789ff7289aa711e7deb62c537525e7e67/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B73/)。實際分23窗口回讀CORE固定229,434行（結構與原文重出在內），35定向命中逐讀，找出《外科發揮》卷五P204李驗封邦秀童僮年逾四十案，原文在公式單元、未獨立析出case_id，B64已原圖補證。B69晚本「立齋先師治一中年人」與早本諸藥不應、數服、腫漸消、兼補脾而愈、同方組成與配製、方論開頭一致；極可能為同一案節錄，之前僅病例子庫未召回造成早源漏檢。B69/71/72 README均附更正，保留歷史；建議主線把其與P204置於同一強候選重出組，不新增第二患者，核已建候選ID後再析方後案。早原圖飲食頓進/電子漸進並存。魏戶部邦寧子仍方後P077，正式ID同樣待主線。三文件固定回讀一致，無新原件、未改main/主線、主線仍B87待接收。此二精確線索已實查，不再重做相同回接；有新具體正文、館藏入口或主線反饋再續。
