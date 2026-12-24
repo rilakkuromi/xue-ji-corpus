@@ -553,3 +553,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-24 17:00自動輪｜B84 天一閣抄本父子注層新證據
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/1233ebe51f3c5d351c7fff923a341ec702ca1cf3/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B84/)。孫星衍《平津館鑒藏記書籍續編》書頁91／PDF94明載其得天一閣抄本四卷，書題薛鎧校注、無署名序；解題判薛按屬薛鎧、愚治為薛己所補。原圖核實，清人考證非明代個案親署，與B45嘉靖1551薛己自述補自身治驗互證，不能籠統定全部薛按或余曰。凍結六個來源文件逐條讀回151行，26條字面實有愚治（25在63個第一人稱候選、1多醫者），其餘38個第一人稱候選不由此特定字眼判定；151行保留舊ID、原圖位置。少參王陽湖孫另有正體科接骨，不歸薛己；史孔修子卷一具名及卷二匿名愚治案強平行，不雙計。原PDF96頁39,617,023 bytes，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b84-20261224-v1)，asset933459639、[Actions51551737628](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51551737628)獨立復取SHA256/cmp一致。三文件固定回讀一致。無獨立新病例；主線仍B87待接收。壽世秘典32頁見概括性見聞，一二人無可單獨辨識，不重追異本。後續有新具體原文或主線回執才做有效增量，不重做已封閉首篩。
+
+
+## 2026-12-24 17:30自動輪｜B85 B72–B84優先接收索引及實際下載鏈接修正
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/e612359055c82ca973167598cdd4d4da7a57adc2/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261222/B72_B84_READY_20261224)。從13批固定提交逐檔讀回15個結構化來源檔、231條來源／覆疊（非新病例），按方後未析案、早源排除、案界／文字、父子注者歸屬、晚出見證安排接收順序。B81五條資料的兩個私庫資產下載URL缺斜線，實讀正式Release資產清單確認ID及摘要，已修正並保留歷史，修正版b2ee69682e99ab63b2c855bef73a23e2643c2ffc遠端全文一致。索引和README固定回讀一致；本輪無新增原件／患者，不重傳既有資料。瘍科選粹、雜病廣要定向查詢未找到明確新患者案文，只見通論／方論，不稱全書篩畢。主線HEAD a3d682a79bab272482e6c7911f32aaa41496ac79仍B87待接收。當前已交付可執行優先缺口，後續僅在主線回執或新具體正文／合法取件入口出現時做實質新增，停止無新線索的重複檢索。
