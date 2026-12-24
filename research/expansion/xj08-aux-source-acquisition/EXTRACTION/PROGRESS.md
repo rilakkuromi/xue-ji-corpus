@@ -938,3 +938,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-24 13:00自動輪｜B75：卷五石瘕案晚本誤署風險，實圖確見青林
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/5f94fdef7db6f92ed6f5bee6540abe4479f3c690/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B75/)。新實取《證治理會》卷四216頁、卷五198頁及《夷門廣牘》第5冊66頁，原件合69,774,312 bytes，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b75-20261224-v1)，[Actions51514083043](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51514083043)和[51514634981](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51514634981)獨立下載cmp/SHA成功。卷五19–50縮圖定向篩，原圖初錄8完整患者敘事。第39頁石瘕明薛署，但《名醫類案》卷八、《古今醫統大全》卷92電子及《怪病單》63L–64R實圖皆青林，完整產後子死、半年經斷、硬物、同方二劑愈；晚抄刪人名病程且改薛署，建議隔離。餘7段早本強平行或待回接（羅安人方後具名案、可能錢思習子室等），不計新病例。《證治大還》卷一電子正文多段同系，可供下一輪定向召回；非獨立歸屬證據。兩卷OCR410頁手寫效果低，僅機試，非全卷已讀；六個B37未決用78固定四庫文件無實質早源，停止重複。四檔固定遠端讀回一致。主線B87仍未接收；下一輪從卷五未篩醫案段及卷四重點開始，勿再驗已入庫原件。
+
+
+## 2026-12-24 13:30自動輪｜B76：證治理會卷五剩餘頁段首篩
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/bebe0f0b863db34c80c9cb4e0fc4001b1b59af5a/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B76/)。復用B75已驗ZLH5，新增164頁（3–18、51–198）縮圖定向首篩，全卷累計196/198正文頁縮圖覆蓋，21頁放大讀取，19條完整患者段初錄（15強早本平行，4早源未定）；非逐字通讀、非19個新病例。最關鍵145–146頁許學士一案晚抄把早本許學士引案與薛附治驗復患內容合併，保留歸屬沖突；172頁紫蘇飲方後案早本036:487–488已載，晚本明薛署，待主線核既有ID。196頁死胎兩婦分開，早本第一婦為穩婆之女，非與B46死亡敘事按稱謂合併。版本差異（半夏／歸脾、滾湯／滾酒、二劑愈／數劑全愈）保存。三檔固定回讀一致，無新資產、不重新驗收舊原件，主線HEAD仍B87待接收。下一輪優先卷四實質正文，縮圖只是召回，不重掃卷五已篩段；兩指定本無新取件線索不泛搜。
