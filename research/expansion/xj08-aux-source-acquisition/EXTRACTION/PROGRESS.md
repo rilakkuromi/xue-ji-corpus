@@ -894,3 +894,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-24 08:00自動輪｜B64：CORE明示方後、通論中未析患者敘事的精確補漏
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/d45cdd786779013fe6fa599f1c1a5507c1fdabe7/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B64)。承接B63，定向查固定CORE L1–140000章節結案明示未析患者、未拆案標記，7個對應源段及兩個平行ID，回既有正式歸檔早稻田、國圖原圖確認。5條精確覆疊：卷三P104薛己本人三年服藥自述，非婦人案及無治癒結局；卷四P107一婦經閉腹塊案，早稻田「予嘗用」並無署名但東京132R、《攝生眾妙方》明署陶節庵，不能將旁證作薛氏親診；卷五P204李驗封邦秀童僮年逾40，原印飲食「頓進」而CORE「漸進」；卷七P091盧武選封君兩次病程同一患者與段首弱人分開；癘瘍P025另有不從而死患者，外科樞要P142-1/2已獨立拆案，承應本49L「出而死」缺血字、樞要87L有血，保留差文。2具名患者候選、1自述、1歸屬修正、1跨書回接；非5新案、不重做B47 P049或B63魏戶案。三份成果固定讀回驗證。原件已B47/B63及CORE私庫驗收，本輪無重傳。主線仍B87待接收；顯式標記查漏結項，不再重跑，轉真正缺原文文獻。
+
+
+## 2026-12-24 08:30自動輪｜B65：三項外圍編校本首篩，早源歸屬及年齡異文
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/24c559ce0239ae2c9549c31f8160d1e297c83b20/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B65/)。《平治會萃》三卷674正文段全量機篩、逐讀11命中（9組患者/群體、2醫論），均有丹溪系早源對應，不能計薛己親診。早稻田冊1 PDF40L原印「年三歲」，金匱鉤玄三十歲、丹溪心法二十三歲，勿擅改；冊2 PDF2L明薛校、PDF24L另起內科摘要，不能以合裝文件名混作新增案。食粽案與B04 XU-JC-043晚出段不強認同一人。《本草發揮》序及四卷994段、3命中無薛氏患者，序證薛鎧校、薛己梓。《傷寒鈐法》識典正文0–453行，題吳玄有校、假設演算非真案。三種已取得電子見證首篩結項，非全版本或逐字校訂。兩原PDF99頁、兩原HTML44,641,169 bytes，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b65-20261224-v1)、[Actions51474701922](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51474701922)獨立下載cmp、SHA成功，四檔固定回讀一致。主線仍B87待接收，未計新獨立案。接續僅對可改變主線結果的正文缺口，不重複泛搜已阻塞指定本。
