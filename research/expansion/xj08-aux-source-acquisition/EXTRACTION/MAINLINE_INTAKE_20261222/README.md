@@ -513,3 +513,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-24 12:00 B74 二卷本早源更正
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/dadfc9ef5b581185fe9e1bb8a5a61b53474aeaea/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B74/)：B50-04已找到NDL85156-B02-07及四庫077 L213–216同齡同病程早源，極可能晚本節錄，首方/出血差文分存，不列新患者。B50-02二卷早本已有年將三十，B50-03早二卷12歲、四卷14歲、晚13歲且先君層。NDL85156-B02-09第22L第5欄實印「二觔」，初錄二劑為誤字，按固定覆疊更正，凍結記錄不覆寫。B51晚本四十餘歲血崩案仍無早期具體患者原文；同系重印不算突破。待主線接收。
+
+
+## 2026-12-24 13:00｜B75重要歸屬反證
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/5f94fdef7db6f92ed6f5bee6540abe4479f3c690/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B75/)。ZLH5-B75-06晚抄明薛立齋治石瘕，名醫類案、古今醫統大全及怪病單63L–64R實印青林，具產後子死、半年經閉及同方，應隔離薛親診，非新增薛案。餘7條完整敘事、差文保存；羅安人早源為四庫031 L599–600方後案，請核既有候選ID。主線B87待接收。
