@@ -922,3 +922,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-24 10:30自動輪｜B71：B62–70主線接收補包及既有正文入口補查
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/d7c2add583daef97112d70e653044c227a458708/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261222/B62_B70_READY_20261224/)。從AUX固定0e5a0c99逐檔讀13份原資料，統一2項P0（魏戶部邦寧子CORE方劑單元未析案、治法彙明立齋先師治腫脹案）及22條P1（B64五項、B66–67七項、B68兩項、B70八項）；B68-336保留B70更正，第一人稱不能確定張氏親診。原圖路徑、舊ID及固定原文保留，4文件遠端讀回一致，非24名新增患者。B61的57組包仍獨立待接收。新取此前入口無正文的《御纂醫宗金鑑》KR3e0090固定91卷文件150375物理行機篩，15薛氏標記實讀皆題署/通論，無單獨患者。另《醫宗撮精》低分定點9頁為已知案例或方論。本輪無新原始書影或新增正式醫案；主線HEAD仍B87未接收。現有高優先級交付已具可直接接收入口，後續僅追實質新正文缺口、合法取件新入口及主線回執，不重複低收益搜索。
+
+
+## 2026-12-24 11:00自動輪｜B72：中年腫脹案兩版原圖證實一人、二神丹
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/78374cf1bf771388fee7a276756bffe57dabc828/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B72/)。實取SSID12764251第36–37幅與NAJDA301-0031卷3第83幅，兩本原印「立齋先師治一中年人」及方題「二神丹」與B69 0030第33L一致；網路OCR的二中年人／三神丹非版本實讀；案末而愈，後大抵老人脾瀉為一般方論。兩件163頁44,070,393 bytes，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b72-20261224-v1) [Actions51496561340](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51496561340)獨立遠端下載cmp、SHA一致，資產931981372/931981591。三檔固定回讀一致。另實讀主線B87、VR 811db105、XJ07 26b2cde3、外科發揮固定十案55e7c3d7的CORE原位置，魏戶部邦寧子仍是同blob方劑單元，無該位置已拆案證據；未全面核其他專項候選ID。P0待主線接收決定，不建正式案號。無新獨立病例，不重査已核此案、受阻版本；主線仍B87。
