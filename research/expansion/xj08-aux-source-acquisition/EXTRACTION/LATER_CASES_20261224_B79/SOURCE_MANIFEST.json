@@ -1,0 +1,340 @@
+{
+  "scope": "35 B75–77 late-record texts; 28 KR3e0038 files and 10 KR3e0032 files obtained; 011/012 of KR3e0032 no content; no claim complete whole corpus. 3/5 Han-character ngrams for retrieval only; human/model context review of candidate excerpts, no auto attribution. XJ04 fixed branch read re01,02,06–18 candidate files; other paths returned no content; eight exact IDs audited.",
+  "sources": [
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_001.txt",
+      "blob_sha": "43facb5c20c144c64f405a6ed9193ba69b216eb3",
+      "physical_lines": 169
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_002.txt",
+      "blob_sha": "0df8942f0d126780b52d9b0e5512483f0a351248",
+      "physical_lines": 232
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_003.txt",
+      "blob_sha": "b47d9421d82ff01f23cd9b3712138af1ca1d6a0b",
+      "physical_lines": 30
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_004.txt",
+      "blob_sha": "174a02c9e8770ef0fbc8a05b05910c12840a0679",
+      "physical_lines": 187
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_005.txt",
+      "blob_sha": "ddeb918752578d9c787f35cc7dcb4e6a23a5babd",
+      "physical_lines": 997
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_006.txt",
+      "blob_sha": "b8233843dc65b0ba861aff4223112660231ce11f",
+      "physical_lines": 349
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_007.txt",
+      "blob_sha": "1705769fbb8dda483f486c4838df6217b21d1496",
+      "physical_lines": 547
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_008.txt",
+      "blob_sha": "72a5e5911b2256b74d683ba08a21201d6414f2d0",
+      "physical_lines": 475
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_009.txt",
+      "blob_sha": "926541362fa6a3f301ac94e4bbdeae6eaaf81ac6",
+      "physical_lines": 601
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_010.txt",
+      "blob_sha": "0715c4f37b912ae6450d60045d6c95974f4e7b04",
+      "physical_lines": 652
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_011.txt",
+      "blob_sha": "1a172c5f1050efc142c549e2790eb33e8aa17380",
+      "physical_lines": 763
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_012.txt",
+      "blob_sha": "af05651c8b58a7d3a79891417217c955e76ca0ff",
+      "physical_lines": 824
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_013.txt",
+      "blob_sha": "8b7696b89ac304007ff57fb35ddd070d1ca78477",
+      "physical_lines": 313
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_014.txt",
+      "blob_sha": "56b7a283c7cdf876f2c4a70b571b3ef59bce01de",
+      "physical_lines": 230
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_015.txt",
+      "blob_sha": "8ee6426dcd370733599acf8731990a0d0976188c",
+      "physical_lines": 133
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_016.txt",
+      "blob_sha": "b1ca5facd2c813ce0169e0edd09188cc33302827",
+      "physical_lines": 871
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_017.txt",
+      "blob_sha": "20ce470e92967ee41ef1a68c2caa7835412a8fe8",
+      "physical_lines": 349
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_018.txt",
+      "blob_sha": "d1dac1ff58f4f26d0042668aa186c9bba9495e75",
+      "physical_lines": 457
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_019.txt",
+      "blob_sha": "c8dbd523fd76eb1f84e829d7603fe3a42d5f7818",
+      "physical_lines": 421
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_020.txt",
+      "blob_sha": "a9778af1646d0eaa9f4064dfa2ece4623e208d1b",
+      "physical_lines": 278
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_021.txt",
+      "blob_sha": "ff134235ae7dfe87f37928be3188fc94f7e49fde",
+      "physical_lines": 493
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_022.txt",
+      "blob_sha": "b36831f646aca1173d11cd67d45478108da460cd",
+      "physical_lines": 637
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_023.txt",
+      "blob_sha": "5e4878f86f15ff3957adc9972c9420e5ad8e5339",
+      "physical_lines": 421
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_024.txt",
+      "blob_sha": "093ed4555d62cf455f957d2facb2dc8f112b1511",
+      "physical_lines": 565
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_025.txt",
+      "blob_sha": "5891c2e8fa554eadadebb4e6411a95a8dca9fc23",
+      "physical_lines": 493
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_026.txt",
+      "blob_sha": "014876ab2ee662c760b3eaefba5ffa61fad5d3a9",
+      "physical_lines": 583
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_027.txt",
+      "blob_sha": "006a89c9ea2042bb80ec4263b8059a8d6f27e3e0",
+      "physical_lines": 637
+    },
+    {
+      "repository": "kanripo/KR3e0038",
+      "ref": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "path": "KR3e0038_028.txt",
+      "blob_sha": "ae5ba14bcc5f9d6bd7f9e48ee28802ad239166dd",
+      "physical_lines": 187
+    },
+    {
+      "repository": "kanripo/KR3e0032",
+      "ref": "272cbb5dc111ff3985b723551f7a4a9feadd36b5",
+      "path": "KR3e0032_001.txt",
+      "blob_sha": "7ba21271ab1aee469817c8de76f27a58e69c9c37",
+      "physical_lines": 277
+    },
+    {
+      "repository": "kanripo/KR3e0032",
+      "ref": "272cbb5dc111ff3985b723551f7a4a9feadd36b5",
+      "path": "KR3e0032_002.txt",
+      "blob_sha": "bdf4e716406b2b81609d9aa58c851d978e170e55",
+      "physical_lines": 367
+    },
+    {
+      "repository": "kanripo/KR3e0032",
+      "ref": "272cbb5dc111ff3985b723551f7a4a9feadd36b5",
+      "path": "KR3e0032_003.txt",
+      "blob_sha": "cf579dff64ffdaaf392f0c1f6161fef3fc3f97fd",
+      "physical_lines": 385
+    },
+    {
+      "repository": "kanripo/KR3e0032",
+      "ref": "272cbb5dc111ff3985b723551f7a4a9feadd36b5",
+      "path": "KR3e0032_004.txt",
+      "blob_sha": "5dd2ba87c3cd2b0935246a3c0e1741e12b3f5a9a",
+      "physical_lines": 367
+    },
+    {
+      "repository": "kanripo/KR3e0032",
+      "ref": "272cbb5dc111ff3985b723551f7a4a9feadd36b5",
+      "path": "KR3e0032_005.txt",
+      "blob_sha": "efd33dfd23bbd6ebbc35ab072b82411ae035a172",
+      "physical_lines": 277
+    },
+    {
+      "repository": "kanripo/KR3e0032",
+      "ref": "272cbb5dc111ff3985b723551f7a4a9feadd36b5",
+      "path": "KR3e0032_006.txt",
+      "blob_sha": "8204e38ab026585c1ef8ade438bcaaae12a85c95",
+      "physical_lines": 259
+    },
+    {
+      "repository": "kanripo/KR3e0032",
+      "ref": "272cbb5dc111ff3985b723551f7a4a9feadd36b5",
+      "path": "KR3e0032_007.txt",
+      "blob_sha": "bb965e6a5a3dd70491f6b425667247557351dd72",
+      "physical_lines": 241
+    },
+    {
+      "repository": "kanripo/KR3e0032",
+      "ref": "272cbb5dc111ff3985b723551f7a4a9feadd36b5",
+      "path": "KR3e0032_008.txt",
+      "blob_sha": "13eb4a85dc04d4a60dfb53fa63e538aa1c0ec2e8",
+      "physical_lines": 367
+    },
+    {
+      "repository": "kanripo/KR3e0032",
+      "ref": "272cbb5dc111ff3985b723551f7a4a9feadd36b5",
+      "path": "KR3e0032_009.txt",
+      "blob_sha": "a0acc1f71584cbe185451fb6bc4929cd16e12e12",
+      "physical_lines": 385
+    },
+    {
+      "repository": "kanripo/KR3e0032",
+      "ref": "272cbb5dc111ff3985b723551f7a4a9feadd36b5",
+      "path": "KR3e0032_010.txt",
+      "blob_sha": "3b0b3961218283cedf04006b5d4257350a5ef3e3",
+      "physical_lines": 364
+    }
+  ],
+  "xj04_ref": "f12f3d1f225336c576fce03026c8b88e6089d687",
+  "xj04_read": [
+    {
+      "path": "PROGRESS.md",
+      "blob_sha": "fcce139a02d45a865f025c97c949aa2aeb3a369e"
+    },
+    {
+      "path": "re01/candidate_cases.jsonl",
+      "blob_sha": "3b50b8b6946c1c61201eb0e338ded5c367b47af8"
+    },
+    {
+      "path": "re02/candidate_cases.jsonl",
+      "blob_sha": "b3244bfbbffaae8362680fc3cae6925fa2db486d"
+    },
+    {
+      "path": "re06/candidate_cases.jsonl",
+      "blob_sha": "0893e7fd2002507f4c8e3eb9a562d0b4915c2b43"
+    },
+    {
+      "path": "re07/candidate_cases.jsonl",
+      "blob_sha": "0f31dbe292423fa9554a11abcf13708cf6bab46a"
+    },
+    {
+      "path": "re08/candidate_cases.jsonl",
+      "blob_sha": "29c0455bea3961dbe211ac257b802dcde9853c71"
+    },
+    {
+      "path": "re09/candidate_cases.jsonl",
+      "blob_sha": "2be3896436b18a04bf0d837ef35a0595a91231a7"
+    },
+    {
+      "path": "re10/candidate_cases.jsonl",
+      "blob_sha": "5d59092e8e4691c91d8f55be02c585d35137636f"
+    },
+    {
+      "path": "re11/candidate_cases.jsonl",
+      "blob_sha": "1032e6abe23c8379cb4b6ecf78b2c458fb6b3323"
+    },
+    {
+      "path": "re12/candidate_cases.jsonl",
+      "blob_sha": "8509d41713c49f7302b97f95da1ad0c1c17bd2ac"
+    },
+    {
+      "path": "re13/candidate_cases.jsonl",
+      "blob_sha": "05683608c1046483144e2b49bf22fe946f307c40"
+    },
+    {
+      "path": "re14/candidate_cases.jsonl",
+      "blob_sha": "fff57e46794d7754f544a73993f4083059f2bceb"
+    },
+    {
+      "path": "re15/candidate_cases.jsonl",
+      "blob_sha": "67264abf42eb26d8ca407036acedf47a6f47ea8d"
+    },
+    {
+      "path": "re16/candidate_cases.jsonl",
+      "blob_sha": "e4cfb960c134ebee2b14cf532c94d0cff660ae06"
+    },
+    {
+      "path": "re17/candidate_cases.jsonl",
+      "blob_sha": "c95cd177940ec93d0d3ef3302c32c0d313853b81"
+    },
+    {
+      "path": "re18/candidate_cases.jsonl",
+      "blob_sha": "fec7e30b2523f6901ac89097eb3d9fd91ae8a0a3"
+    }
+  ],
+  "mainline_ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "new_independent_patients": 0
+}
