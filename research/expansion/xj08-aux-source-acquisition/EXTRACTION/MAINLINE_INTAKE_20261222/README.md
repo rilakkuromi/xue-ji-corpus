@@ -549,3 +549,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-24 16:35手動接續｜B83 B37六案相鄰證據
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/daa2d0fba7540e3b529e28366df077b4c3294dc4/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B83/)。復用已驗B35晚抄和B82陳治原件；回圖晚本7頁、陳本39/51幅。兩個案件處於陳本同序相鄰文本的插入位置：B37-07合目汗出骨疼，陳本婦人盜汗後直接孫尚小兒；B37-12刑非其罪惡寒案，陳本一士人惡寒後直接大建中湯。兩案不由相鄰薛署確定親診；不推定插入來源/方向。原圖核陳本前案一劑，識典OCR二劑。B37-14前婦與四庫032 L89–90對應，本案非後續兩婦；餘三案保留跨頁/患者界限、醫者不明。六完整案文覆疊、兩文件固定回讀一致；無新資料包、無獨立新案，六案直接早源仍未解。精確章節檢索已做，不再無新線索重查。主線B87仍待接收。
+
+
+## 2026-12-24 17:00自動輪｜B84 天一閣抄本父子注層新證據
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/1233ebe51f3c5d351c7fff923a341ec702ca1cf3/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B84/)。孫星衍《平津館鑒藏記書籍續編》書頁91／PDF94明載其得天一閣抄本四卷，書題薛鎧校注、無署名序；解題判薛按屬薛鎧、愚治為薛己所補。原圖核實，清人考證非明代個案親署，與B45嘉靖1551薛己自述補自身治驗互證，不能籠統定全部薛按或余曰。凍結六個來源文件逐條讀回151行，26條字面實有愚治（25在63個第一人稱候選、1多醫者），其餘38個第一人稱候選不由此特定字眼判定；151行保留舊ID、原圖位置。少參王陽湖孫另有正體科接骨，不歸薛己；史孔修子卷一具名及卷二匿名愚治案強平行，不雙計。原PDF96頁39,617,023 bytes，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b84-20261224-v1)，asset933459639、[Actions51551737628](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51551737628)獨立復取SHA256/cmp一致。三文件固定回讀一致。無獨立新病例；主線仍B87待接收。壽世秘典32頁見概括性見聞，一二人無可單獨辨識，不重追異本。後續有新具體原文或主線回執才做有效增量，不重做已封閉首篩。
