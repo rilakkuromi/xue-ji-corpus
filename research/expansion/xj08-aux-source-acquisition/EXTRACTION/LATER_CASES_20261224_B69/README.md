@@ -7,3 +7,7 @@ B68證明一則張氏第一人稱案不能誤掛前條薛署，故轉查本書�
 原件71頁，正式私庫Release asset931737099，21567106 bytes，Actions51487876436已從Release獨立下載比對原件及SHA，非草稿。詳見SOURCE_MANIFEST.json。
 
 主線HEAD仍a3d682a79bab272482e6c7911f32aaa41496ac79（B87），無新增接收。其餘一般論述不重抄，後續僅處理新取得的完整患者敘事或確有必要的卷二缺口；不重跑本輪正文，不泛搜已受阻刻本。
+
+
+## 2026-12-24 11:30 B73 重要早源更正
+[固定早晚原文回接](https://github.com/rilakkuromi/xue-ji-corpus/tree/0155c7c789ff7289aa711e7deb62c537525e7e67/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B73/)：B69 AUX-B69-ZFH-001高度可能是CORE《外科發揮》卷五・作嘔・二神丸 XJ-LZWKFH-V5-P204 李驗封邦秀童僮年逾四十案的縮引。B64已有早圖和完整案文。方、症、數服、腫漸消、兼補脾而愈均一致，晚本明署立齋先師。合為同一疑似重出組待總控決定；不將B69作未見早源的新患者。早文「飲食頓進」原圖與電子漸進分存。B72原圖及第一人稱歸屬更正仍有效。原始凍結紀錄保留。
