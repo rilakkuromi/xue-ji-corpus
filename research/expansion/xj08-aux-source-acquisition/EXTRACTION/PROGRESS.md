@@ -966,3 +966,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-24 16:30自動輪｜B82 寅卯泄瀉疑案取得精確早一層見證
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/5bea644e06214344337803433bda675df186c161/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B82/)。B81陳治原書新入口，定向查泄瀉門確認B77-03此前未定位案：CADAL02055080《陳氏醫學近編》卷九86–87幅同寅卯一婦完整案及前木香散案次序，原圖實見前案明薛、後案治一婦未重署，晚抄改又治。B78/79已證前案原屬宋陳自明，因此陳本與晚抄不能作獨立薛署證據，後婦醫者仍待判，與前案不同人。回圖確認睡、曉、煨芍藥（B77誤煨茱萸），陳本茴香、晚抄面裹，腎/腎肝及胃不要/胃關不要分存；2完整段覆疊非新增獨立病例。新原DJVU104幅2,297,738 bytes，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b82-20261224-v1)，[Actions51546333915](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51546333915)成功，獨立遠端SHA256/cmp一致，3文件固定逐字回讀一致。只檢視15幅定點非全書。B37六條新書系檢索無確切同文，不重複同法。主線B87未接收；B77-03來源回接已結項，親診待判，不重複本案查找。
+
+
+## 2026-12-24 16:35手動接續｜B83 B37六案相鄰證據
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/daa2d0fba7540e3b529e28366df077b4c3294dc4/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B83/)。復用已驗B35晚抄和B82陳治原件；回圖晚本7頁、陳本39/51幅。兩個案件處於陳本同序相鄰文本的插入位置：B37-07合目汗出骨疼，陳本婦人盜汗後直接孫尚小兒；B37-12刑非其罪惡寒案，陳本一士人惡寒後直接大建中湯。兩案不由相鄰薛署確定親診；不推定插入來源/方向。原圖核陳本前案一劑，識典OCR二劑。B37-14前婦與四庫032 L89–90對應，本案非後續兩婦；餘三案保留跨頁/患者界限、醫者不明。六完整案文覆疊、兩文件固定回讀一致；無新資料包、無獨立新案，六案直接早源仍未解。精確章節檢索已做，不再無新線索重查。主線B87仍待接收。
