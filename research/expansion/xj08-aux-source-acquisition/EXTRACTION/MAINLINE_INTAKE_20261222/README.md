@@ -505,3 +505,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-24 11:00｜B72 P0候選補證
 [固定接收](../LATER_CASES_20261224_B72/README.md)，固定 78374cf1bf771388fee7a276756bffe57dabc828。B69中年腫脹案兩個新增原圖見證均確認「一中年人」「二神丹」，OCR非異文，同一案。魏戶部邦寧子在B87及3個相關專項HEAD的CORE相同blob仍為方劑單元；待總控核其餘候選ID及拆案決策。B68-336醫者未知。尚未接收。
+
+
+## 2026-12-24 11:30 B73 重要早源更正
+[固定早晚原文回接](https://github.com/rilakkuromi/xue-ji-corpus/tree/0155c7c789ff7289aa711e7deb62c537525e7e67/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B73/)：B69 AUX-B69-ZFH-001高度可能是CORE《外科發揮》卷五・作嘔・二神丸 XJ-LZWKFH-V5-P204 李驗封邦秀童僮年逾四十案的縮引。B64已有早圖和完整案文。方、症、數服、腫漸消、兼補脾而愈均一致，晚本明署立齋先師。合為同一疑似重出組待總控決定；不將B69作未見早源的新患者。早文「飲食頓進」原圖與電子漸進分存。B72原圖及第一人稱歸屬更正仍有效。原始凍結紀錄保留。
