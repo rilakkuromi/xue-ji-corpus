@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-24",
+  "existing_image_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b75-20261224-v1",
+  "new_original_image_count": 0,
+  "fixed_sources": [
+    {
+      "repo": "kanripo/KR3e0038",
+      "sha": "baca0c6b052285eab2e3370a204096a69659fd8a",
+      "scope": "文件001–024，定向檢索；011,012,016摘錄"
+    },
+    {
+      "repo": "kanripo/KR3e0032",
+      "sha": "272cbb5dc111ff3985b723551f7a4a9feadd36b5",
+      "scope": "卷010方後案"
+    },
+    {
+      "repo": "kanripo/KR3e0096",
+      "sha": "c2a5a840685320b3d36dd5d5fb31722e736912ed",
+      "scope": "文件001–036定向召回，10/15/32/33/34摘錄"
+    }
+  ],
+  "notes": "摘錄公版古籍文字，行號與原始標記保留；不冒稱已取得四庫原圖。識典同系文本只作輔助定位。"
+}
