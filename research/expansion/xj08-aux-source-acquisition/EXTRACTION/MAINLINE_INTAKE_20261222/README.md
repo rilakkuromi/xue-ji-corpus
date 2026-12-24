@@ -509,3 +509,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-24 11:30 B73 重要早源更正
 [固定早晚原文回接](https://github.com/rilakkuromi/xue-ji-corpus/tree/0155c7c789ff7289aa711e7deb62c537525e7e67/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B73/)：B69 AUX-B69-ZFH-001高度可能是CORE《外科發揮》卷五・作嘔・二神丸 XJ-LZWKFH-V5-P204 李驗封邦秀童僮年逾四十案的縮引。B64已有早圖和完整案文。方、症、數服、腫漸消、兼補脾而愈均一致，晚本明署立齋先師。合為同一疑似重出組待總控決定；不將B69作未見早源的新患者。早文「飲食頓進」原圖與電子漸進分存。B72原圖及第一人稱歸屬更正仍有效。原始凍結紀錄保留。
+
+
+## 2026-12-24 12:00 B74 二卷本早源更正
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/dadfc9ef5b581185fe9e1bb8a5a61b53474aeaea/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B74/)：B50-04已找到NDL85156-B02-07及四庫077 L213–216同齡同病程早源，極可能晚本節錄，首方/出血差文分存，不列新患者。B50-02二卷早本已有年將三十，B50-03早二卷12歲、四卷14歲、晚13歲且先君層。NDL85156-B02-09第22L第5欄實印「二觔」，初錄二劑為誤字，按固定覆疊更正，凍結記錄不覆寫。B51晚本四十餘歲血崩案仍無早期具體患者原文；同系重印不算突破。待主線接收。
