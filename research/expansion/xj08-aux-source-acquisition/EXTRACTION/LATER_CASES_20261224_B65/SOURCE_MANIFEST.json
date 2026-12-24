@@ -1,0 +1,100 @@
+{
+  "acquired_at": "2026-12-24T08:36:00+08:00",
+  "archive_commit": "a6b7333f2ec913aefee147fb80e09a235145259c",
+  "workflow_run": 51474701922,
+  "workflow_job": 159072348454,
+  "archive_verified": "Local bytes hash matched original URLs copied independently in GitHub Actions, each formal release downloaded again, cmp + SHA-256 equality; private repo guard checked.",
+  "rights": {
+    "pdf": "Commons file API returned Public domain for all three names; selected two downloaded, exact source bytes",
+    "html": "https://jicheng.tw/tcm/copyright.html; CC0 public-domain ancient-text editing, no separate per-book notice found"
+  },
+  "sources": [
+    {
+      "name": "PZHC-WUL-1.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/WUL-ya09_00584_0005_%E5%B9%B3%E6%B2%BB%E6%9C%83%E8%90%83_1.pdf",
+      "bytes": 19168722,
+      "sha256": "4242340bc0d8f255b847160e5361920334d3d8491db82ccda0336461d04e64bd",
+      "pages": 45,
+      "asset": {
+        "apiUrl": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/931389557",
+        "contentType": "application/pdf",
+        "createdAt": "2026-12-24T00:37:49Z",
+        "digest": "sha256:4242340bc0d8f255b847160e5361920334d3d8491db82ccda0336461d04e64bd",
+        "downloadCount": 0,
+        "id": "RA_kwDOWO-xjs43g-B1",
+        "label": "",
+        "name": "PZHC-WUL-1.pdf",
+        "size": 19168722,
+        "state": "uploaded",
+        "updatedAt": "2026-12-24T00:37:50Z",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b65-20261224-v1/PZHC-WUL-1.pdf"
+      }
+    },
+    {
+      "name": "PZHC-WUL-2.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/WUL-ya09_00584_0005_%E5%B9%B3%E6%B2%BB%E6%9C%83%E8%90%83_2.pdf",
+      "bytes": 24701573,
+      "sha256": "4ea04de15d84f9dcc2a5c3afd203d5d33c21e5414a4b857c712b591c525b674d",
+      "pages": 54,
+      "asset": {
+        "apiUrl": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/931389807",
+        "contentType": "application/pdf",
+        "createdAt": "2026-12-24T00:37:52Z",
+        "digest": "sha256:4ea04de15d84f9dcc2a5c3afd203d5d33c21e5414a4b857c712b591c525b674d",
+        "downloadCount": 0,
+        "id": "RA_kwDOWO-xjs43g-Fv",
+        "label": "",
+        "name": "PZHC-WUL-2.pdf",
+        "size": 24701573,
+        "state": "uploaded",
+        "updatedAt": "2026-12-24T00:37:54Z",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b65-20261224-v1/PZHC-WUL-2.pdf"
+      }
+    },
+    {
+      "name": "PZHC-jicheng.html",
+      "url": "https://jicheng.tw/tcm/book/%E5%B9%B3%E6%B2%BB%E6%9C%83%E8%90%83/index.html",
+      "bytes": 255301,
+      "sha256": "f9f3921f5bca3e815589084d293a33920cff58088bfeb50de86a8ea02a81f9ea",
+      "pages": null,
+      "asset": {
+        "apiUrl": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/931390092",
+        "contentType": "text/html; charset=utf-8",
+        "createdAt": "2026-12-24T00:37:55Z",
+        "digest": "sha256:f9f3921f5bca3e815589084d293a33920cff58088bfeb50de86a8ea02a81f9ea",
+        "downloadCount": 0,
+        "id": "RA_kwDOWO-xjs43g-KM",
+        "label": "",
+        "name": "PZHC-jicheng.html",
+        "size": 255301,
+        "state": "uploaded",
+        "updatedAt": "2026-12-24T00:37:56Z",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b65-20261224-v1/PZHC-jicheng.html"
+      }
+    },
+    {
+      "name": "BCFH-jicheng.html",
+      "url": "https://jicheng.tw/tcm/book/%E6%9C%AC%E8%8D%89%E7%99%BC%E6%8F%AE/index.html",
+      "bytes": 515573,
+      "sha256": "b0c1173ec0ef1de607b9dd25b40923aec07b58a38ed187ee2df4e105efae2bf1",
+      "pages": null,
+      "asset": {
+        "apiUrl": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/931389349",
+        "contentType": "text/html; charset=utf-8",
+        "createdAt": "2026-12-24T00:37:46Z",
+        "digest": "sha256:b0c1173ec0ef1de607b9dd25b40923aec07b58a38ed187ee2df4e105efae2bf1",
+        "downloadCount": 0,
+        "id": "RA_kwDOWO-xjs43g9-l",
+        "label": "",
+        "name": "BCFH-jicheng.html",
+        "size": 515573,
+        "state": "uploaded",
+        "updatedAt": "2026-12-24T00:37:47Z",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b65-20261224-v1/BCFH-jicheng.html"
+      }
+    }
+  ],
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b65-20261224-v1",
+  "isDraft": false,
+  "scope_note": "Two PDFs: volume 1–3 of PZHC inspected on electronic source, PDF2 includes separate NKSY upper volume from p24L. Third composite PDF not acquired; do not claim complete collection or full image-text collated."
+}
