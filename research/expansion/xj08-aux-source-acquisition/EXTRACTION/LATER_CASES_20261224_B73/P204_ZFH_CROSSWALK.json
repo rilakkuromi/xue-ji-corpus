@@ -1,0 +1,61 @@
+{
+  "candidate_id": "AUX-B69-ZFH-001",
+  "disposition": "strong_earlier_parallel_probable_abridgement_pending_mainline_identity_review",
+  "supersedes": "B69/71 no earlier source recognised; B72 confirmed printed witness but not source identity",
+  "earlier": {
+    "core_fixed": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+    "blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+    "source_ref": "XJ-LZWKFH-V5-P204",
+    "source_unit": "XJ-LZWKFH-U-V5-P204",
+    "formula_id": "XJ-LZWKFH-F-V5-P204",
+    "case_span": [
+      74,
+      132
+    ],
+    "raw_text": "李驗封邦秀童僮年逾四十，遍身發腫，腹脹如鼓，甚危，諸藥不應，用此丸數服，飲食漸進，其腫漸消，兼以除濕健脾之劑，而愈。",
+    "formula_context": "二神丸　治一切脾腎俱虛，侵晨作瀉，或飲食少思，或食而不化，或作嘔，或作瀉，或久瀉不止。如脾經有濕，大便不實者，神效。常治一切脾腎不足之證，無不效也。李驗封邦秀童僮年逾四十，遍身發腫，腹脹如鼓，甚危，諸藥不應，用此丸數服，飲食漸進，其腫漸消，兼以除濕健脾之劑，而愈。",
+    "core_lines": [
+      74028,
+      74052,
+      175424
+    ],
+    "file": "outputs/薛己核心医案_结构化样本.md",
+    "image": {
+      "asset": 928245557,
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b47-20261223-v1/WUL-ya09-00584-0031-2.pdf#page=42",
+      "location": "卷五，42R最左行末至42L右兩行，首行印本較淡",
+      "reading": "李驗封邦秀童僮年逾四十遍身發腫腹脹如鼓甚危諸藥不應用此丸數服飲食頓進其腫漸消兼以除濕健脾之劑而愈",
+      "variant": "印本飲食頓進，電子與CORE飲食漸進；保留病情改善速度差文，不改原稿。"
+    },
+    "b64_fixed": "d45cdd786779013fe6fa599f1c1a5507c1fdabe7",
+    "b64_path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B64/CORE_GAP_OVERLAYS.jsonl"
+  },
+  "late": {
+    "text": "立齋先師治一中年人遍身腫脹諸藥不應進數服腫勢漸消兼補脾而愈",
+    "heading": "二神丹",
+    "b69_fixed": "c4d6eac438fa1bf2fa1d7e6872d904936811af84",
+    "b72_fixed": "78374cf1bf771388fee7a276756bffe57dabc828",
+    "witnesses": [
+      "NAJDA-301-0030 PDF33L",
+      "SSID-12764251 p37",
+      "NAJDA-301-0031 p83"
+    ],
+    "attribution": "late witness explicit attribution 立齋先師"
+  },
+  "strong_matches": [
+    "年逾四十/中年人",
+    "遍身發腫及腹脹/遍身腫脹",
+    "諸藥不應",
+    "用此丸數服/進數服",
+    "其腫漸消/腫勢漸消",
+    "兼以除濕健脾之劑而愈/兼補脾而愈",
+    "同方破故紙、肉豆蔻、大紅棗、生薑，晚稱丹早稱丸；方論起首同樣為脾腎俱虛、侵晨作瀉"
+  ],
+  "differences": [
+    "晚本刪具名患者的身份、腹脹如鼓、甚危、飲食改善；保留年齡大概",
+    "不應據晚引將早案患者作李驗封本人或添加泄瀉",
+    "早文本早期版僅方劑後未另署名，晚本明稱立齋先師，增強此患者關聯的歸屬證據，尚非獨立原始親診確證",
+    "早原圖飲食頓進、電子漸進；保留來源差文"
+  ],
+  "recommendation": "將B69候選與B64 P204原段放入同一疑似重出組，優先用既有完整具名患者原文及早晚影像，暫不新增第二個患者ID；主線先核其他專項既有ID再決定。非全庫最終去重。"
+}
