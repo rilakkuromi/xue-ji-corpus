@@ -497,3 +497,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-24 10:07即時輪｜B70：《治法彙》匿名引案回接、第一人稱歸屬糾偏
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/4e848209ca61802ae5a75fdf7479387d9bf1f2c4/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B70/)。B69之外1806未署名段與1413既有CORE快照五字窗比對、逐讀15命中段16既有ID；原圖初錄8個完整患者段。張氏書保留薛氏早案「余謂」「余與」「余曰」，**第一人稱不等於張氏親診**，B68 README補明腰冷案實際醫者仍未知。八十婦早本為先母，晚本匿名，與邊華泉不是同一人；韓用之晚本真印兩舌燥裂/方痊、早本兩唇/方應；少年失明晚數劑/早一劑；足指縫晚圖與CORE一致，識典絳為誤字。新增三原PDF242頁63,599,640 bytes，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b70-20261224-v1) [Actions51489365899](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51489365899)獨立下載cmp及SHA成功。B69卷二異本716段一姓名命中為泛論；東醫寶鑑四個可解析電子頁5440長段無直接薛署/強相似CORE案，官供原文服務實際暫停，未做全書原圖，不認定無引案。四文件固定讀回一致。主線仍B87待接收。此輪不計新獨立病例，停止重掃《治法彙》已完成段及無新線索的兩指定本。
+
+
+## 2026-12-24 10:30｜B62–70補包（B71）
+[固定接收入口](B62_B70_READY_20261224/README.md)，固定 d7c2add583daef97112d70e653044c227a458708。P0兩項優先候選（魏戶部邦寧子CORE未析案、治法彙明署中年腫脹案）和P1 22條原圖覆疊；B68-336醫者未定，須以B70更正為準。13源檔固定回讀，並非淨新增24病例。B61的57組包仍優先接收。主線B87 HEAD未變，未見回執。
