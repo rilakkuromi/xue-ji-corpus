@@ -1,0 +1,43 @@
+{
+  "record_id": "ZLH5-B75-06",
+  "risk": "late misattribution; exclude from Xue personal clinical cases unless stronger early evidence emerges",
+  "witnesses": [
+    {
+      "source": "《證治理會》卷五",
+      "page": 39,
+      "columns": "7–9",
+      "attribution": "薛立齋",
+      "text": "薛立齋治一婦經水半年不行小腹忽痛陰戶內有物如硬石塞痛不可禁此石瘕也用四物加附子檳榔三稜大黃桃仁澤瀉延胡索血竭漸愈"
+    },
+    {
+      "source": "《夷門廣牘一百〇六種》第5冊《怪病單》",
+      "pages": "63L末3欄–64R首2欄",
+      "image": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b75-20261224-v1/YMGD5.pdf#page=63",
+      "attribution": "青林",
+      "text": "一婦產後因子死經斷不行者半年一日小腹忽痛陰戶內有物如石硬塞之而痛不禁眾醫不識青林曰此石瘕病也用四物加桃仁大黃三稜檳榔玄胡索附子澤瀉血竭為湯二劑而愈",
+      "basis": "actual page images checked"
+    },
+    {
+      "source": "《名醫類案》卷八",
+      "url": "https://www.shidianguji.com/zh/book/AMNL004717/chapter/1mbbilwexvzun",
+      "location": "L277",
+      "attribution": "青林",
+      "basis": "electronic witness; corroborated by separate printed facsimile, not claimed as image of this particular edition"
+    },
+    {
+      "source": "《古今醫統大全》卷九十二",
+      "url": "https://ctext.org/wiki.pl?chapter=517581&if=gb",
+      "location": "§232",
+      "attribution": "青林",
+      "basis": "electronic witness"
+    },
+    {
+      "source": "《證治大還》卷一",
+      "url": "https://www.shidianguji.com/book/NA06122/chapter/1m3rhh4l5td0z",
+      "location": "L320",
+      "attribution": "薛立齋",
+      "basis": "same late redaction, not independent attribution"
+    }
+  ],
+  "conclusion": "共通半年經斷、突然小腹疼痛、陰戶硬物、石瘕、四物加同八味、愈。晚書刪產後子死與青林，療效時間亦改。建議主線隔離薛署，保留所有晚引見證；不建立新薛己病例。書籍成書與各物理見證刊抄年代不同，不以電子見證證明具體傳抄方向。"
+}
