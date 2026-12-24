@@ -1,0 +1,250 @@
+{
+  "schema": "xj08-aux-intake-reference-v1",
+  "status": "published_pending_mainline_receipt",
+  "mainline_checked": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "record_count": 231,
+  "count_semantics": "來源檔案記錄及覆疊數，含相同病例、見證及考證索引，非新增獨立病例；JSON對象按1記",
+  "refs": [
+    {
+      "batch": 72,
+      "ref": "78374cf1bf771388fee7a276756bffe57dabc828",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B72/WITNESS_OVERLAYS.jsonl",
+      "blob_sha": "ccf2028ba42012e3486977c6f317ed890c32fe61",
+      "record_count": 2,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/78374cf1bf771388fee7a276756bffe57dabc828/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B72/WITNESS_OVERLAYS.jsonl"
+    },
+    {
+      "batch": 73,
+      "ref": "0155c7c789ff7289aa711e7deb62c537525e7e67",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B73/P204_ZFH_CROSSWALK.json",
+      "blob_sha": "8552808d26db3174104f53a41b1acdb3f23d291d",
+      "record_count": 1,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0155c7c789ff7289aa711e7deb62c537525e7e67/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B73/P204_ZFH_CROSSWALK.json"
+    },
+    {
+      "batch": 74,
+      "ref": "dadfc9ef5b581185fe9e1bb8a5a61b53474aeaea",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B74/B51_STATUS.json",
+      "blob_sha": "62b02f091e5d4a446c76c1286d8f23d6be49b614",
+      "record_count": 1,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/dadfc9ef5b581185fe9e1bb8a5a61b53474aeaea/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B74/B51_STATUS.json"
+    },
+    {
+      "batch": 74,
+      "ref": "dadfc9ef5b581185fe9e1bb8a5a61b53474aeaea",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B74/POX_CROSSWALK.jsonl",
+      "blob_sha": "8fb9ff4ee3f74b1e1e5df43238275be6962c9987",
+      "record_count": 3,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/dadfc9ef5b581185fe9e1bb8a5a61b53474aeaea/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B74/POX_CROSSWALK.jsonl"
+    },
+    {
+      "batch": 75,
+      "ref": "5f94fdef7db6f92ed6f5bee6540abe4479f3c690",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B75/ATTRIBUTION_CONFLICT.json",
+      "blob_sha": "0be177ab5ae1de1c302cafd0b52af48af6497820",
+      "record_count": 1,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5f94fdef7db6f92ed6f5bee6540abe4479f3c690/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B75/ATTRIBUTION_CONFLICT.json"
+    },
+    {
+      "batch": 75,
+      "ref": "5f94fdef7db6f92ed6f5bee6540abe4479f3c690",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B75/CASES.jsonl",
+      "blob_sha": "310277a69a4b7ff6ab7153318ca5070b31886da3",
+      "record_count": 8,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5f94fdef7db6f92ed6f5bee6540abe4479f3c690/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B75/CASES.jsonl"
+    },
+    {
+      "batch": 76,
+      "ref": "bebe0f0b863db34c80c9cb4e0fc4001b1b59af5a",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B76/CASES.jsonl",
+      "blob_sha": "7ec54b2edd8724bea89f266278ab0ccb29d94b4a",
+      "record_count": 19,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/bebe0f0b863db34c80c9cb4e0fc4001b1b59af5a/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B76/CASES.jsonl"
+    },
+    {
+      "batch": 77,
+      "ref": "4af7bcabcabaaa09dabdaf913d62bde2e937dcc7",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B77/CASES.jsonl",
+      "blob_sha": "4c51d6660f7c3d1ca01684e6cfc98dc8eb6e510c",
+      "record_count": 8,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/4af7bcabcabaaa09dabdaf913d62bde2e937dcc7/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B77/CASES.jsonl"
+    },
+    {
+      "batch": 78,
+      "ref": "72e8ef3983128984ce75e6c7fd88d6232f5c1e47",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B78/ATTRIBUTION_OVERLAYS.jsonl",
+      "blob_sha": "7b0576effabdf6faeed795dde083bb20fef97b34",
+      "record_count": 8,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/72e8ef3983128984ce75e6c7fd88d6232f5c1e47/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B78/ATTRIBUTION_OVERLAYS.jsonl"
+    },
+    {
+      "batch": 79,
+      "ref": "d4c07f5f118cf0c80624391223c17202d25a7e81",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B79/XJ04_OVERLAYS.jsonl",
+      "blob_sha": "7240c6da177fb2cd941b9fbf87fb2714df94ced1",
+      "record_count": 7,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/d4c07f5f118cf0c80624391223c17202d25a7e81/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B79/XJ04_OVERLAYS.jsonl"
+    },
+    {
+      "batch": 80,
+      "ref": "d7bf29fb1d81aec57ae7be98c3cff97edd5a12e3",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B80/PARALLELS.jsonl",
+      "blob_sha": "b97c038095a540174c66823c896edf0221d64981",
+      "record_count": 9,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/d7bf29fb1d81aec57ae7be98c3cff97edd5a12e3/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B80/PARALLELS.jsonl"
+    },
+    {
+      "batch": 81,
+      "ref": "b2ee69682e99ab63b2c855bef73a23e2643c2ffc",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B81/OVERLAYS.jsonl",
+      "blob_sha": "c2fe1a676a18fe0891ec97ffeba631a0e0cdcdb0",
+      "record_count": 5,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/b2ee69682e99ab63b2c855bef73a23e2643c2ffc/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B81/OVERLAYS.jsonl"
+    },
+    {
+      "batch": 82,
+      "ref": "5bea644e06214344337803433bda675df186c161",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B82/OVERLAYS.jsonl",
+      "blob_sha": "d6e9ecb9ccfe95c33282c3c8175c7bd7219b926c",
+      "record_count": 2,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/5bea644e06214344337803433bda675df186c161/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B82/OVERLAYS.jsonl"
+    },
+    {
+      "batch": 83,
+      "ref": "daa2d0fba7540e3b529e28366df077b4c3294dc4",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B83/OVERLAYS.jsonl",
+      "blob_sha": "ec8440a58e36b45d5f41e1b16837b536a9597f66",
+      "record_count": 6,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/daa2d0fba7540e3b529e28366df077b4c3294dc4/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B83/OVERLAYS.jsonl"
+    },
+    {
+      "batch": 84,
+      "ref": "1233ebe51f3c5d351c7fff923a341ec702ca1cf3",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B84/ATTRIBUTION_OVERLAYS.jsonl",
+      "blob_sha": "8cacd9f44af57198a8949ee0e4c6cae9d18dbdac",
+      "record_count": 151,
+      "readback": "verified",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/1233ebe51f3c5d351c7fff923a341ec702ca1cf3/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B84/ATTRIBUTION_OVERLAYS.jsonl"
+    }
+  ],
+  "priority": [
+    {
+      "group": "P0-core-formula-narrative",
+      "batches": [
+        72,
+        73
+      ],
+      "targets": [
+        "AUX-B69-ZFH-001",
+        "XJ-LZWKFH-U-V5-P204",
+        "P077"
+      ],
+      "action": "B73優先於B69/71早源未定位；P204原方後案李驗封邦秀童僮，晚引高度可能節錄，不另建患者。P077魏戶部邦寧子仍需主線確認析案狀態。"
+    },
+    {
+      "group": "P0-exclude-misattributed",
+      "batches": [
+        75,
+        78,
+        79,
+        81,
+        82
+      ],
+      "targets": [
+        "ZLH5-B75-06",
+        "ZLH5-B75-01",
+        "AUX-B77-ZLH4-02",
+        "ZLH5-B76-09",
+        "AUX-B77-ZLH4-08",
+        "ZLH5-B76-03",
+        "AUX-B77-ZLH4-03"
+      ],
+      "action": "青林／宋陳自明／宋許叔微之案不得冠薛親診；B79實際候選ID與B81原圖優先。B82後一婦不得因前案薛署推為薛診，仍未定。"
+    },
+    {
+      "group": "P0-case-boundaries-and-variants",
+      "batches": [
+        74,
+        76,
+        77,
+        79,
+        80,
+        82,
+        83
+      ],
+      "targets": [
+        "NDL85156-B02-09",
+        "B50-04",
+        "ZLH5-B76-05",
+        "ZLH5-B76-18",
+        "ZLH5-B76-19",
+        "XJ-NKZY-C-V1-P001-1",
+        "P054-1"
+      ],
+      "action": "二觔誤二劑修訂；20餘歲早本、晚引方差保留；復患混接與不同患者各別；條件性通論不能作實際轉歸；B83晚抄6案仍未找到薛時代早源。"
+    },
+    {
+      "group": "P0-annotation-attribution",
+      "batches": [
+        84
+      ],
+      "targets": [
+        "B45 151個來源ID"
+      ],
+      "action": "26條實有愚治（25屬63第一人稱組，另1多醫者）；孫星衍晚出考證與1551薛己序互證，非全面薛按歸薛己、非26新案。"
+    },
+    {
+      "group": "P1-later-witness-full-text",
+      "batches": [
+        75,
+        76,
+        77,
+        80
+      ],
+      "targets": [
+        "ZLH5/B75",
+        "ZLH5/B76",
+        "ZLH4/B77"
+      ],
+      "action": "35個晚抄患者段按既有ID連接；用B78–83覆疊，不將晚抄明署或同序當作獨立早期證據。B80九段既有案的晚出比較。"
+    }
+  ],
+  "asset_link_correction": {
+    "previous_fixed": "0ca1cd7f2c011e73fbc17806a8a44e177cde31ee",
+    "corrected_fixed": "b2ee69682e99ab63b2c855bef73a23e2643c2ffc",
+    "affected_records": 5,
+    "assets": [
+      {
+        "name": "CADAL02055076.djvu",
+        "id": 933187775,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b81-20261224-v1/CADAL02055076.djvu",
+        "digest": "sha256:82097d3d5e7bbba4181c67970fd25b8ae918b990bf6fa34e7f13ff21f1dc839b"
+      },
+      {
+        "name": "CADAL02055098.djvu",
+        "id": 933187756,
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b81-20261224-v1/CADAL02055098.djvu",
+        "digest": "sha256:f8ea1a4e24aec4494893d2e30d7e621fa10a56c153052cacf3adb915873aa0a6"
+      }
+    ]
+  },
+  "unresolved": [
+    "兩指定受阻刻本缺原圖，不重覆泛搜",
+    "B51血崩婦及B83六案早源未定；已完成精確檢索，僅新線索再啟",
+    "待主線接收B38–84既有成果，不代替其正式ID/專家校定"
+  ]
+}
