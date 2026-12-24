@@ -1,0 +1,38 @@
+{
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b75-20261224-v1",
+  "private_verified": true,
+  "non_draft": true,
+  "files": [
+    {
+      "name": "ZLH4.pdf",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3d/SSID-12755013_%E8%AD%89%E6%B2%BB%E7%90%86%E6%9C%83_%E5%8D%B74.pdf",
+      "pages": 216,
+      "bytes": 28472821,
+      "sha256": "41ab7e914ea5e06c15c3f19d843b82b5f1d6d0b6c2cd7a7ebe9327737901e7ae",
+      "asset_id": 932449337,
+      "rights": "Commons Public domain",
+      "run": 51514083043
+    },
+    {
+      "name": "ZLH5.pdf",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/SSID-12755014_%E8%AD%89%E6%B2%BB%E7%90%86%E6%9C%83_%E5%8D%B75.pdf",
+      "pages": 198,
+      "bytes": 22690801,
+      "sha256": "90c2660fb455e5b2ed85adf872bf2c918a8e25afb7063ee93fcca8448b1c2bad",
+      "asset_id": 932449523,
+      "rights": "Commons Public domain",
+      "run": 51514083043
+    },
+    {
+      "name": "YMGD5.pdf",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/NLC892-411999013864-69486_%E5%A4%B7%E9%96%80%E5%BB%A3%E7%89%98%E4%B8%80%E7%99%BE%E2%97%8B%E5%85%AD%E7%A8%AE_%E7%AC%AC5%E5%86%8A.pdf",
+      "pages": 66,
+      "bytes": 18610690,
+      "sha256": "d4af5116bdbaf64b65d738e0b90c84bb52edfa04adf6f5a01971f6c4b219afe7",
+      "asset_id": 932464444,
+      "rights": "Commons PD-old-100-expired/PD-scan, NLC watermark retained",
+      "run": 51514634981
+    }
+  ],
+  "verification": "Local originals plus separate GitHub Actions download from source, size/hash match; official Release upload and fresh download cmp, SHA-256 identical. All actual local PDFs openable. No main modifications."
+}
