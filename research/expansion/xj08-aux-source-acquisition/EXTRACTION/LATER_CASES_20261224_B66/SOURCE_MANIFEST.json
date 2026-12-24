@@ -1,0 +1,131 @@
+{
+  "batch": "B66",
+  "acquired_at": "2026-12-24 09:00–09:11+08:00",
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b66-20261224-v1",
+  "isDraft": false,
+  "private_repository_verified": true,
+  "workflow_runs": [
+    {
+      "id": 51479591433,
+      "commit": "e5df3155e339d617958da6c559dac2527c55f2aa",
+      "job": 159088619689,
+      "status": "success",
+      "scope": [
+        "CADAL06050683.djvu",
+        "WUL-ZZZS-40.pdf",
+        "NAJDA-ZZZS-4-mid.pdf"
+      ]
+    },
+    {
+      "id": 51479842453,
+      "commit": "e3c744730e9fc3a854ea1ff8279df327643072b8",
+      "status": "success",
+      "scope": [
+        "JYGM-13-14.pdf"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "name": "CADAL06050683.djvu",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/CADAL06050683_%E8%B5%A4%E6%B0%B4%E5%85%83%E7%8F%A0%C2%B7%E5%8D%B7%E5%85%AD.djvu",
+      "bytes": 3450563,
+      "sha256": "43cb2463ebf1a1488c3eb2c733f77a5a20bcad21095a9826604941b8962d0434",
+      "pages": 106,
+      "rights": "Commons imageinfo LicenseShortName = Public domain; historical scanned witnesses only",
+      "asset": {
+        "apiUrl": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/931515914",
+        "contentType": "image/vnd.djvu",
+        "createdAt": "2026-12-24T01:09:02Z",
+        "digest": "sha256:43cb2463ebf1a1488c3eb2c733f77a5a20bcad21095a9826604941b8962d0434",
+        "downloadCount": 0,
+        "id": "RA_kwDOWO-xjs43hc4K",
+        "label": "",
+        "name": "CADAL06050683.djvu",
+        "size": 3450563,
+        "state": "uploaded",
+        "updatedAt": "2026-12-24T01:09:03Z",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b66-20261224-v1/CADAL06050683.djvu"
+      }
+    },
+    {
+      "name": "WUL-ZZZS-40.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/WUL-ya09_00082_0032_%E5%A5%B3%E7%A7%91%E8%AD%89%E6%B2%BB%E6%BA%96%E7%B9%A9_40.pdf",
+      "bytes": 42617120,
+      "sha256": "ea56abbaaabd00a67ec9e90ba65790d28dba5d5d25b7d15b85f2c2c6ee1bdc95",
+      "pages": 107,
+      "rights": "Commons imageinfo LicenseShortName = Public domain; historical scanned witnesses only",
+      "asset": {
+        "apiUrl": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/931516348",
+        "contentType": "application/pdf",
+        "createdAt": "2026-12-24T01:09:11Z",
+        "digest": "sha256:ea56abbaaabd00a67ec9e90ba65790d28dba5d5d25b7d15b85f2c2c6ee1bdc95",
+        "downloadCount": 0,
+        "id": "RA_kwDOWO-xjs43hc-8",
+        "label": "",
+        "name": "WUL-ZZZS-40.pdf",
+        "size": 42617120,
+        "state": "uploaded",
+        "updatedAt": "2026-12-24T01:09:16Z",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b66-20261224-v1/WUL-ZZZS-40.pdf"
+      }
+    },
+    {
+      "name": "NAJDA-ZZZS-4-mid.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/NAJDA-301-0061_%E5%A5%B3%E7%A7%91%E8%A8%BC%E6%B2%BB%E6%BA%96%E7%B8%844%E3%81%AE%E4%B8%AD.pdf",
+      "bytes": 20257767,
+      "sha256": "7dc40b8fbd835505d38091b8ee523a363586fdb5807943fbd02511eb0efdb564",
+      "pages": 71,
+      "rights": "Commons imageinfo LicenseShortName = Public domain; historical scanned witnesses only",
+      "asset": {
+        "apiUrl": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/931516097",
+        "contentType": "application/pdf",
+        "createdAt": "2026-12-24T01:09:06Z",
+        "digest": "sha256:7dc40b8fbd835505d38091b8ee523a363586fdb5807943fbd02511eb0efdb564",
+        "downloadCount": 0,
+        "id": "RA_kwDOWO-xjs43hc7B",
+        "label": "",
+        "name": "NAJDA-ZZZS-4-mid.pdf",
+        "size": 20257767,
+        "state": "uploaded",
+        "updatedAt": "2026-12-24T01:09:08Z",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b66-20261224-v1/NAJDA-ZZZS-4-mid.pdf"
+      }
+    },
+    {
+      "name": "JYGM-13-14.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/SSID-13143017_%E6%BF%9F%E9%99%B0%E7%B6%B1%E7%9B%AE_%E5%8D%B713-14.pdf",
+      "bytes": 22444547,
+      "sha256": "007c4a7ea708c9bf0d7da2c84028b78ff26720de90448affe654d5dabe4bad06",
+      "pages": 66,
+      "rights": "Commons imageinfo LicenseShortName = Public domain; historical scanned witnesses only",
+      "asset": {
+        "apiUrl": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/931523422",
+        "contentType": "application/pdf",
+        "createdAt": "2026-12-24T01:10:44Z",
+        "digest": "sha256:007c4a7ea708c9bf0d7da2c84028b78ff26720de90448affe654d5dabe4bad06",
+        "downloadCount": 0,
+        "id": "RA_kwDOWO-xjs43hete",
+        "label": "",
+        "name": "JYGM-13-14.pdf",
+        "size": 22444547,
+        "state": "uploaded",
+        "updatedAt": "2026-12-24T01:10:46Z",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b66-20261224-v1/JYGM-13-14.pdf"
+      }
+    }
+  ],
+  "total_bytes": 88769997,
+  "physical_pdf_djvu_pages": 350,
+  "verification": "Source HTTP acquisition matched local SHA-256; private repo and non-draft release; independent downloads of all four source files compared bytewise to source and hashed. Exact URLs and runs retained.",
+  "excluded": [
+    {
+      "source": "CADAL02055080 and WKXF-3",
+      "reason": "Already archived and 233/351 closed by B86_FINAL_IMAGE_20261222; no repeat findings or upload."
+    },
+    {
+      "source": "Harvard54026453.pdf",
+      "reason": "Actual physical v.6 title 第三卷, not targeted volume six; not used as evidence or archived. Source title not assumed identical to logical volume."
+    }
+  ]
+}
