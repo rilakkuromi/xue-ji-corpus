@@ -1,0 +1,35 @@
+{
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b68-20261224-v1",
+  "is_draft": false,
+  "assets": [
+    {
+      "name": "ZFH-5-mid.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/NAJDA-301-0031_%E6%B2%BB%E6%B3%95%E5%BD%99%E5%B7%BB5%E4%B8%8B.pdf",
+      "bytes": 23558996,
+      "sha256": "a2b65420ed882bff0506666d1aa77b9b69063fdd302d40a33dee0db11b7c7164",
+      "pages": 90,
+      "rights": "Commons API Public domain, PD Old / CC-PD-Mark",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/93294143",
+      "catalog": "NAJDA-301-0031 治法彙巻5下",
+      "commons_sha1": "4aac64ef8986d09cd9ab85e65bc99ec5a5714851",
+      "asset_id": 931655530,
+      "archive_commit": "dab5fee0a863413d6ae53fe4fc8c9118c662a915",
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51484906851",
+      "independent_cmp_sha256": true
+    },
+    {
+      "name": "CADAL06065906.djvu",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/CADAL06065906_%E7%BA%8C%E5%90%8D%E9%86%AB%E9%A1%9E%E6%A1%88%C2%B7%E5%8D%B7%E4%B8%89%E5%8D%81%E4%BA%8C~%E5%8D%B7%E4%B8%89%E5%8D%81%E4%B8%89.djvu",
+      "bytes": 6328537,
+      "sha256": "03adce47697614a100906b708ba211a49ce942fe7d9658773dbe295fd22fc128",
+      "pages": 176,
+      "rights": "Commons API public domain PD Old CC-PD-Mark",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/85382940",
+      "commons_sha1": "2f33d69934d12a01772a4324321f88ef430cf9d8",
+      "asset_id": 931661137,
+      "archive_commit": "2607c93920f3e048bbd9af211f11480ba98f3e7a",
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51485115087",
+      "independent_cmp_sha256": true
+    }
+  ]
+}
