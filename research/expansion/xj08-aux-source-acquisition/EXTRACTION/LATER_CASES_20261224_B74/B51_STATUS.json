@@ -1,0 +1,22 @@
+{
+  "id": "XU-NVKE-B51-06",
+  "status": "late_explicit_attribution_earlier_case_still_unresolved",
+  "parallel_file": "SSID-12129237 雜病源 卷1內合裝女科醫案",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/SSID-12129237_%E9%9B%9C%E7%97%85%E6%BA%90_%E5%8D%B71.pdf#page=28",
+  "pages": 76,
+  "sha256": "6942ebdbe7997774830a0f8642756b086a920da729a46c83a23e4b950c4a4ab7",
+  "observed": "第28頁版心女科醫案，末四欄與已歸檔SSID12642705第8頁字形、欄序及病案一致，均明薛診之；前案薛新甫治一婦心痛為另人。並非新早期文獻，未作重複歸檔。",
+  "wyg_matches": [
+    {
+      "url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_004.txt#L506-L514",
+      "type": "歸脾湯一般方論",
+      "matches": "健忘怔忡驚悸不寐、心脾傷痛、飲食不思、思慮傷脾不能攝血"
+    },
+    {
+      "url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_048.txt#L559-L566",
+      "type": "歸脾湯一般方論",
+      "matches": "重出相似一般症狀"
+    }
+  ],
+  "finding": "從全部78個WYG正文文件首卷+77卷共57689物理行以5字窗檢索，本案至少6個5字共現的30個窗口複核，最強16/14個短句均為方論；未具體患者年齡、脈象、百餘劑、永不再發；不能藉方論視為早案，也不能推定晚本造案。維持候選未解，停止重複搜同系晚出印本。"
+}
