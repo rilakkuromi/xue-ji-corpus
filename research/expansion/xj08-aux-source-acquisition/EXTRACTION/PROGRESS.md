@@ -934,3 +934,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-24 12:00自動輪｜B74：二卷痘疹本早源回接與二觔誤錄纠正
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/dadfc9ef5b581185fe9e1bb8a5a61b53474aeaea/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B74/)。實取固定四庫KR3e0070首卷+77卷78文件、57,689物理行定向查詢，發現卷77 L213–216二十餘男子案，復見已驗NDL 851-56 22R（B02-07），與B50-04同齡同症候同轉歸而首方及出血記述差文，極可能後世節引；非新患者。B50-02早二卷原圖年將三十，不能說30歲晚書獨有；B50-03早二卷12、四卷14、晚13歲且兩早本明先君。NDL85156-B02-09第22L第5欄原印二觔，初錄二劑明確誤字，按覆疊更正保留凍結記錄。B51晚書血崩案另一同系版28頁實見同文字，四庫78文件5字窗30命中最強為一般歸脾湯方論，未定位具體患者早源；不重複上傳該同系晚本。不新增正式病例，3文件固定回讀一致，主線仍B87待接收。B61兩個未定早源一個找到，一個保持未解，停止重複搜索；優先具體新缺口、合法取件入口或主線接收反饋。
+
+
+## 2026-12-24 13:00自動輪｜B75：卷五石瘕案晚本誤署風險，實圖確見青林
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/5f94fdef7db6f92ed6f5bee6540abe4479f3c690/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B75/)。新實取《證治理會》卷四216頁、卷五198頁及《夷門廣牘》第5冊66頁，原件合69,774,312 bytes，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b75-20261224-v1)，[Actions51514083043](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51514083043)和[51514634981](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51514634981)獨立下載cmp/SHA成功。卷五19–50縮圖定向篩，原圖初錄8完整患者敘事。第39頁石瘕明薛署，但《名醫類案》卷八、《古今醫統大全》卷92電子及《怪病單》63L–64R實圖皆青林，完整產後子死、半年經斷、硬物、同方二劑愈；晚抄刪人名病程且改薛署，建議隔離。餘7段早本強平行或待回接（羅安人方後具名案、可能錢思習子室等），不計新病例。《證治大還》卷一電子正文多段同系，可供下一輪定向召回；非獨立歸屬證據。兩卷OCR410頁手寫效果低，僅機試，非全卷已讀；六個B37未決用78固定四庫文件無實質早源，停止重複。四檔固定遠端讀回一致。主線B87仍未接收；下一輪從卷五未篩醫案段及卷四重點開始，勿再驗已入庫原件。
