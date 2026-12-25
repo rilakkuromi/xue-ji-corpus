@@ -1104,3 +1104,6 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-25 23:30自动接续｜1528日新书堂本精确馆藏查档
 [固定证据](https://github.com/rilakkuromi/xue-ji-corpus/blob/e3e6bc76c2c3a39199775b032578ebe2262e3ba1/research/expansion/xj08-aux-source-acquisition/EXTRACTION/SOURCE_LEADS/WKXF1528_PALACE_20261225.md)。实际下载善本目录子部2、7两PDF并核原图2/77、7/121、7/6，3397号《新刊太医外科心法》准确书名为《新刊太醫院外科心法》七卷，明嘉靖七年日新书堂刻，存卷1、2、6、7，藏书单位0181＝北京故宫博物院图书馆。不同于另条3398蔡经五卷本。故宫官方藏品总目正常检索“外科心法”只返回12条清代《外科心法要诀》分册，无该指定实物在线条目；已缩窄至精确馆方咨询对象，今号和图像仍缺。目录页定位及下载SHA已入库，不把现代目录或检索结果当古籍原件，固定A05仍4/11。主线HEAD仍B87，继续其他可行正文与取件，未联络、未付费。
+
+
+23:30轮续进：[《證治理會》卷7、8、九拾原件取件](https://github.com/rilakkuromi/xue-ji-corpus/blob/3836ad89feb7782b760c973663aef35eeb87897d/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZLH12_20261225/VOL7_9_RECOVERY_20261225.md)。此前限流三份现实际下载成功，591页75,789,869 bytes，三份均与已确认Commons SHA1及字节一致，实图封面/目录核卷7庚、卷8辛、九拾壬；后者原手写卷九拾非简单卷9。私库工作流重跑仍失败、Mac当前未连接，三PDF已私有Library暂存且回执字节相符（未远端独立复验），不得计正式私库验收；卷13联合SHA/大小断言失败未接受。下一轮优先解决实际三份上传/复验、复核卷13元数据，开始卷7–九拾正文筛查；不要重下载已有三件。原件指定A05仍4/11，主线HEAD仍B87。
