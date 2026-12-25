@@ -1162,3 +1162,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 06:15续进｜四册《證治理會》原件正式私库归档缺口关闭
 [四件实际远端资产及SHA-256清单](https://github.com/rilakkuromi/xue-ji-corpus/blob/66f7f1b71ee1d6654fdc9f0d9facefbe3f209dff/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZLH12_20261225/VOL7_12_REMOTE_RECOVERY_20261226.json)。本轮新成功的直传路径替代此前失败的批量工作流，分别生成四个独立Release，卷7、卷8、九拾、实际卷十二四件779页、98,349,507字节，全部源SHA-256与本地已取得原件完全一致、独立Release重下载SHA256及cmp成功，[正式验收记录](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51855816784)，无需再等待Mac或重复下载。B05–B10现可直接按SSID、PDF页与案文定位复核；原件对应的正文首筛已完成，不再重扫。此为关闭之前明确的传输缺口，非新增取件或新增病例，指定A05仍4/11，下一轮转向新的实质案文或可操作缺失原件。
+
+
+## 2026-12-26 06:30自动轮｜《萬病回春》B06 三原件及六条来源覆叠
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/49d030d240c32d97847fd90af8ed33724683c922/research/expansion/xj08-aux-source-acquisition/EXTRACTION/YZCJ_20261226/B06_WANBING/README.md)。三原PDF313頁108,194,854 bytes，源SHA1、SHA256與私庫独立重下载cmp均通過（Actions 51858263304、51858504473）。纠正B05搜錯篇章：既取SSID-13388054第84頁在淋證末，實見匿名男子白津案，非濁證；NAJ江戶本69L同文。早稻田1605本86L為手抄補葉，不能直接作1605刻文；SSID-13592593題名1615刊本84頁原印清晰「五味丸」，他本六味丸，原文各保留。1605印頁84L匿名白濁夢遺作加減六味丸，1615、江戶本及早薛原段八味；李司馬「火敗」／早薛「內敗」亦異。汪少宰原薛病例第一人稱余用被龔書保留，朱工部等多條平行證明龔書載案不代表個人親診；陳桂林明署龔氏與後朱工部分隔。6組覆疊，非6獨立新增案。1589研醫會PDF404，已得實證不再泛追同案更多異本。三文件固定回讀一致。指定取件4/11；主線目錄仍B87未確認接收；下一輪轉向其他實質缺口。
