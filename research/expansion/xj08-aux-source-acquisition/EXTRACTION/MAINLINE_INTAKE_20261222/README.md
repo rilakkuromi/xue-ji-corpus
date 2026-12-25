@@ -565,3 +565,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-25 12:07｜早刊《外科精要》指定原图取件完成
 [137页NCL05933固定交接](../NCL-05933/README.md)，0f922843582eaca7a57fe174b8f1c9f04fccd449；[私库原PDF及元数据](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl05933-20261225-v1)已实际下载、哈希及远端复取逐字节一致，卷上、中、下、附录和书末薛己序均实见。附录126R–132L，正文卷下终133R，序中「補錄一卷」与现存附录是否完整对应尚未证明。卷下124R–124L群体病例的来源位置可直接引用，不计独立薛亲诊；后续先筛原图正文，不重复已完成的平行本。A05指定取件4/11。主线可直接使用这份指定早刊原图，而无需再次取件。
+
+
+## 2026-12-25 12:30自动轮｜NCL05933 B01：卷中16条完整患者叙事及附录首筛
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/a05bcb629a04a0d2a3dbb4de13f13d1f59fd7062/research/expansion/xj08-aux-source-acquisition/EXTRACTION/NCL-05933/B01)。实际读52L–63L、123R–132L；52R空白、126/127派生图同blob重复，41个不同半叶正文/目录首筛；附录12个不同半叶皆一般医论，未见独辨患者。卷中16条患者叙事初录、均定位笈成平行文本，非16新增案；63R李廷儀明刻有「半載而潰用托裡等劑」而笈成漏，四库卷75同有；58R/59R局部漫漶平行补读用〔〕，不冒称原图清晰。63L陈国信跨64R尚未读，下一轮由64R继续至84R，再89L–122L。三文件固定读回一致，复用已验原件无重传。[私库放大图](https://github.com/rilakkuromi/xue-ji-corpus-assets/tree/5db380e3a254c83084a67810afe65448c93c7912/verification/NCL05933)。东北大学数字档案Anubis拒绝，公文书馆仍打不开，未冒称新取件；指定原件4/11不变。主线HEAD仍B87待接收；后续继续实质取件及正文，不重复泛搜受阻本。
