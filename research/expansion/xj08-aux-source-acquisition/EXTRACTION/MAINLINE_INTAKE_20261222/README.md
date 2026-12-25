@@ -581,3 +581,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-25 14:00自动轮｜NCL05933 B04：卷上及三卷首筛闭合
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/bda64c71a36a9db2351f362795ab540c982bd405/research/expansion/xj08-aux-source-acquisition/EXTRACTION/NCL-05933/B04)。12L–47R之70个PDF半叶位置逐幅首筛，13R/L重复12R/L（同blob），41R有局部残损以四库药纲辅助，其他方目/图说不冒称病例。23条完整来源叙事初录（19附治驗、4前医/未署方后/引案），含史氏母引证中僧自述另患者，17L三男子明确分界，30R胡本中之内非本人，28/32页死亡不截断。15L原图陈静涵对应四库姓名末字缺码，供姓名修订。B03韩宗器原刻96L和四库076-8b同作「阳之类也」，笈成作「阴」，附固定四库对读；史南湖孙母子组的清肝/消肝及粹/撮分存。三卷首轮患者段完成共72条来源记录（非新增独立病例，另124群体事件）；四文件固定读回一致，不重传原件。主线仍B87，指定取件4/11；下一轮转向高价值缺全文及有新具体取件渠道的文献，不再重筛NCL全页。
+
+
+## 2026-12-25 14:30自动轮｜《證治理會》卷一、二原抄本新增取件
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/491c38a2132ce115e649496751307d43912b47c0/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZLH12_20261225)。实际取得Commons公领域SSID12755010/11，265+122页，50,863,804 bytes，[私库正式Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zlh12-20261225-v1)及[独立复取SHA/CMP成功](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51740374544)。实图核卷1封面、总目3–5及265末、卷2第3卷端/暑證和122末。卷1总目明「全部十冊」，Commons同批实见卷1–9、卷13十文件，尚非13卷完帙证明；原件现有1–6（3–6既验不重传）。两文件固定读回一致。余7/8/9/13精确公开入口已定位，取件及卷1–2分幅首筛工作流进行中，不提前报验收或全文。指定A05取件4/11保持；本轮新增为另一后世有医案文献的两个原件，不是新增患者。主线HEAD仍B87无接收回执，后续优先实际案文筛取。
