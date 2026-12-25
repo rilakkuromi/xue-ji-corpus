@@ -986,3 +986,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-25 11:30自動輪｜高價值缺本定向取件：錢臨清抄本
 [固定接續](https://github.com/rilakkuromi/xue-ji-corpus/blob/3609b8256bd1c8e132b30281cfec3f62af4cfd8b/research/expansion/xj08-aux-source-acquisition/EXTRACTION/SOURCE_LEADS/QIAN_CLIN_SUZHOU_20261225.md)。B62四卷缺本新增具體藏所線索：中國古籍總目轉錄指蘇州圖書館清浣花室主人抄本（非1782刻本），蘇州歷史文獻總庫實際繁簡兩查無結果，古籍OPAC滑塊驗證，未繞過；兩館普查目錄出版頁實際404，未取附件，國家書目網站HTTP403。另見無署名《醫錄內科註疏》殘鈔二卷出版說明，尚未獨立定位。此輪只有新增精確藏所/查檔線索，**沒有新增原書、書影或醫案全文**，A05指定取件3/11照舊；不重複同一入口。主線仍B87，待回執不是停止取件理由。後續依新線索或授權處理，未發函、未付費。
+
+
+## 2026-12-25 12:00自動輪｜NCL05933指定本三冊及附錄取件突破
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/0f922843582eaca7a57fe174b8f1c9f04fccd449/research/expansion/xj08-aux-source-acquisition/EXTRACTION/NCL-05933/README.md)。Commons精確書號文件實際取得，原PDF137頁12,140,464 bytes、SHA256 86f7ac41c2dfc5130843106cd6b6e3eb23f3050bc4578315705caa3ae9fa4809；[私庫正式Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl05933-20261225-v1)，Asset938415889，[首次歸檔獨立SHA/CMP](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51721341362)通過。從私庫復取渲染137頁，6組縮圖全看；卷首末放大實見上12L–47R、中52L–84R、下89L–133R，126R–132L附錄及133L–135R薛己序均在，目錄11L續補附錄，薛序134L補錄一卷。該館藏取件組完成，A05達4/11=36.4%；獨立補錄與現存附錄的同一性仍待比較，非聲稱第四冊已取得。124R–124L錦衣楊永興回祿多人見證，與既有電子文本平行，非新增獨立案。兩渲染驗收工作流成功，原件未重傳，主線仍B87待接收。下一步本指定本優先全頁患者敘事定位與早本異文實質問題，其他可取缺本并行，不再泛搜已明確受阻入口。
