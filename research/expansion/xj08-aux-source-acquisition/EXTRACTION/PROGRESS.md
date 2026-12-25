@@ -990,3 +990,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-25 12:00自動輪｜NCL05933指定本三冊及附錄取件突破
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/0f922843582eaca7a57fe174b8f1c9f04fccd449/research/expansion/xj08-aux-source-acquisition/EXTRACTION/NCL-05933/README.md)。Commons精確書號文件實際取得，原PDF137頁12,140,464 bytes、SHA256 86f7ac41c2dfc5130843106cd6b6e3eb23f3050bc4578315705caa3ae9fa4809；[私庫正式Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl05933-20261225-v1)，Asset938415889，[首次歸檔獨立SHA/CMP](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51721341362)通過。從私庫復取渲染137頁，6組縮圖全看；卷首末放大實見上12L–47R、中52L–84R、下89L–133R，126R–132L附錄及133L–135R薛己序均在，目錄11L續補附錄，薛序134L補錄一卷。該館藏取件組完成，A05達4/11=36.4%；獨立補錄與現存附錄的同一性仍待比較，非聲稱第四冊已取得。124R–124L錦衣楊永興回祿多人見證，與既有電子文本平行，非新增獨立案。兩渲染驗收工作流成功，原件未重傳，主線仍B87待接收。下一步本指定本優先全頁患者敘事定位與早本異文實質問題，其他可取缺本并行，不再泛搜已明確受阻入口。
+
+
+## 2026-12-25 12:30自动轮｜NCL05933 B01：卷中16条完整患者叙事及附录首筛
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/a05bcb629a04a0d2a3dbb4de13f13d1f59fd7062/research/expansion/xj08-aux-source-acquisition/EXTRACTION/NCL-05933/B01)。实际读52L–63L、123R–132L；52R空白、126/127派生图同blob重复，41个不同半叶正文/目录首筛；附录12个不同半叶皆一般医论，未见独辨患者。卷中16条患者叙事初录、均定位笈成平行文本，非16新增案；63R李廷儀明刻有「半載而潰用托裡等劑」而笈成漏，四库卷75同有；58R/59R局部漫漶平行补读用〔〕，不冒称原图清晰。63L陈国信跨64R尚未读，下一轮由64R继续至84R，再89L–122L。三文件固定读回一致，复用已验原件无重传。[私库放大图](https://github.com/rilakkuromi/xue-ji-corpus-assets/tree/5db380e3a254c83084a67810afe65448c93c7912/verification/NCL05933)。东北大学数字档案Anubis拒绝，公文书馆仍打不开，未冒称新取件；指定原件4/11不变。主线HEAD仍B87待接收；后续继续实质取件及正文，不重复泛搜受阻本。
