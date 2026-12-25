@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-26",
+  "status": "three exact public domain source PDFs actually obtained, source SHA1 aligned; successful private workflow SHA256, independent download and byte cmp",
+  "total_pages": 313,
+  "total_bytes": 108194854,
+  "rights": "Commons public domain file label; no altered pages or restricted material",
+  "rows": [
+    {
+      "file": "NAJDA-301-0108-vol4.pdf",
+      "title": "國立公文書館301-0108《新刊萬病回春》江戶刊本卷四，林家（大學頭）",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/64/NAJDA-301-0108_%E6%96%B0%E5%88%8A%E4%B8%87%E7%97%85%E5%9B%9E%E6%98%A5_%E5%B7%BB4.pdf",
+      "meta": "https://commons.wikimedia.org/wiki/File:NAJDA-301-0108_新刊万病回春_巻4.pdf",
+      "pages": 92,
+      "bytes": 26360307,
+      "sha1": "aa7bd7f48f3c3ddd79aa8666179fba001525f592",
+      "sha256": "742f5ee3309ba63accae709773f06e7aa2b3d2994da8ac6e8e67e77beff2b17e",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wb-b06-20261226-v1",
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51858263304",
+      "visual": "PDF1–92 thumbnails, target p60–69 specifically read including 濁證、遺精、淋證; p69L 兩案分開"
+    },
+    {
+      "file": "WUL-ya09-00613-vol4.pdf",
+      "title": "早稻田ヤ09 00613 萃慶堂余泗泉 萬曆33年(1605)卷四",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/WUL-ya09_00613_%E8%90%AC%E7%97%85%E5%9B%9E%E6%98%A5_4.pdf",
+      "meta": "https://www.wul.waseda.ac.jp/kotenseki/html/ya09/ya09_00613/index.html",
+      "pages": 111,
+      "bytes": 53636416,
+      "sha1": "809e6b3427c5c360a4c68ae8b816ffabb888637d",
+      "sha256": "7e7d80ffc8cda866d5bea054f04d3b79b7ef4a881bfa325889452dcf2b399b5b",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wb-b06-20261226-v1",
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51858263304",
+      "visual": "p78–79,84–86詳读；p86L白紙手抄補葉，不能逕斷1605原刻；p84L明刻加減六味丸異文"
+    },
+    {
+      "file": "SSID-13592593.pdf",
+      "title": "《增補萬病回春》信集，Commons題名明萬曆43年(1615)刻本",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/91/SSID-13592593_%E5%A2%9E%E8%A3%9C%E8%90%AC%E7%97%85%E5%9B%9E%E6%98%A5_%E4%BF%A1%E9%9B%86_%E6%98%8E%E8%90%AC%E6%9B%86%E5%9B%9B%E5%8D%81%E4%B8%89%E5%B9%B4%E5%88%BB%E6%9C%AC.pdf",
+      "meta": "https://commons.wikimedia.org/wiki/File:SSID-13592593_增補萬病回春_信集_明萬曆四十三年刻本.pdf",
+      "pages": 110,
+      "bytes": 28198131,
+      "sha1": "9fd4ebbb0cc1fcd9079d5f0d0114fb1c53364ee9",
+      "sha256": "f8ea7ebfbc1577353a29d2fdcac1702f90d79ab3bf72ad7a222dd8a17c406e04",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wb1615-20261226-v1",
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51858504473",
+      "visual": "p3卷端增補萬病回春原本卷之四、龔廷賢子才編；p75、80–84及109見正文、卷終。1615為來源題名，未在此卷單獨實見刊記。p84原印五味丸。"
+    }
+  ],
+  "failed": [
+    {
+      "title": "研醫會1589萃慶堂卷四",
+      "url": "https://ken-i-kai.org/pdf/manbyokaishun_wanli17_4_d.pdf",
+      "status": "館方目錄有明確入口，直接GET HTTP404；無實圖不作早刻證據。"
+    }
+  ]
+}
