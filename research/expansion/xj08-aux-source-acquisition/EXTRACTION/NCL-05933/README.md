@@ -1,0 +1,8 @@
+# NCL 05933｜明嘉靖《外科精要》指定原件取件
+2026-12-25 12:02 CST，A05遗留取件目标 `ncl-05933-exact` 取得指定馆号PDF并完成独立远端复取，**卷页范围仍需实际看图验收**，未提前将馆藏三册等同于PDF三卷。
+
+- 馆方[书目（304.1 05933，rarecatx0226881）](https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=4d9ca18bf864483ea525ab3bff17b658fDQ4MDUxNg2.XQ9rAfritz1GXnirbOb67lHgpP3HAVxPzetSiEQRnTo_&page=&sourceWhereString=&whereString=IChDcmVhdGVyX05hbWUgbGlrZSAnJeiWm-W3sSUnIG9yIERvY3VtZW50X1dyaXRlciBsaWtlICcl6Jab5bexJScgb3IgSm91cm5hbF9Xcml0ZXIgbGlrZSAnJeiWm-W3sSUnICkg0.b_jHb0IYZBz3BQpjkXkmpk78ax79W2pMNJaYZtTzJQk_)题外科精要三卷、附录一卷，陈自明撰、薛己注、王询序，明嘉靖刊本，馆藏3册。真柳诚[实物解题](https://square.umin.ac.jp/mayanagi/paper01/TwKokka.html)辨为嘉靖戊申（1548）序刊本。注意嘉靖丁未（1547）薛己序在书末。
+- [Commons文件记录](https://commons.wikimedia.org/wiki/File:NCL-05933_%E5%A4%96%E7%A7%91%E7%B2%BE%E8%A6%81.pdf)，据imageinfo原始文件直链 [PDF](https://upload.wikimedia.org/wikipedia/commons/d/d3/NCL-05933_%E5%A4%96%E7%A7%91%E7%B2%BE%E8%A6%81.pdf)。API实际返回Public domain，原始文件12,140,464 bytes，SHA-1 f59cd3c3d406350d8b51cfe48dfe635cda481ca7，匹配本次下载；未改变原件。
+- [私有正式Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl05933-20261225-v1)，非草稿，Asset 938415889 `NCL-05933.pdf`，SHA-256 `86f7ac41c2dfc5130843106cd6b6e3eb23f3050bc4578315705caa3ae9fa4809`。另有API原始元数据及SHA256SUMS。
+- [取件验收日志](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51721341362)成功，私库可见性、公开原文件大小与SHA1、PDF文件头、私库重下逐字节cmp、SHA256全部通过。云端直取公开原PDF另遇403，不影响私库中已实际验收的原始字节。
+- 此前[A05所记LOC WDL18718](https://www.loc.gov/item/2021666527/)只包含目录、序及卷上（LOC明确如此），不能作为缺卷替代。现取得的是NCL指定文件，尚需核原PDF是否覆盖卷中卷下、附录及书末薛己序，并辨独立补录是否在其中；已启动[从正式Release复取并生成物理页检查图](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51721557083)，不得将机器页计数当作完整卷目。
