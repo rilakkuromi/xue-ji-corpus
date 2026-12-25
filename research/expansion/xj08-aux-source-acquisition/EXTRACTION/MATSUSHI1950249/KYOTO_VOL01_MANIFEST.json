@@ -1,0 +1,343 @@
+{
+  "source": "京都大学附属図書館所蔵 ワ/3 RB00005847",
+  "catalogue": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005847",
+  "manifest_url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005847/manifest.json",
+  "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license",
+  "retrieval_date": "2026-12-25",
+  "scope": "volume 1 only; frames 1–30 issued at manifest image URLs, not original raw master TIFF",
+  "release": {
+    "assets": [
+      {
+        "apiUrl": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/940145216",
+        "contentType": "application/json",
+        "createdAt": "2026-12-25T11:03:09Z",
+        "digest": "sha256:8410f2d88fb3c2d0efed982ceb84b6d54546ede9cc845859d1e04b33c1235cfa",
+        "downloadCount": 0,
+        "id": "RA_kwDOWO-xjs44CXpA",
+        "label": "",
+        "name": "manifest.json",
+        "size": 819903,
+        "state": "uploaded",
+        "updatedAt": "2026-12-25T11:03:10Z",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi-kyoto-vol1-20261225-v1/manifest.json"
+      },
+      {
+        "apiUrl": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/940144751",
+        "contentType": "application/zip",
+        "createdAt": "2026-12-25T11:03:03Z",
+        "digest": "sha256:ebe0dce7b786b1a93f887becd0d247617980f9854c8eb3b76f0992a7b1ab1964",
+        "downloadCount": 0,
+        "id": "RA_kwDOWO-xjs44CXhv",
+        "label": "",
+        "name": "RB00005847-volume01.zip",
+        "size": 32704724,
+        "state": "uploaded",
+        "updatedAt": "2026-12-25T11:03:06Z",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi-kyoto-vol1-20261225-v1/RB00005847-volume01.zip"
+      },
+      {
+        "apiUrl": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/940145364",
+        "contentType": "text/plain; charset=utf-8",
+        "createdAt": "2026-12-25T11:03:11Z",
+        "digest": "sha256:05059204ab62de984d4850da7454fa0f572aea55b75265c384cac85026c4cdd3",
+        "downloadCount": 0,
+        "id": "RA_kwDOWO-xjs44CXrU",
+        "label": "",
+        "name": "SHA256SUMS.txt",
+        "size": 258,
+        "state": "uploaded",
+        "updatedAt": "2026-12-25T11:03:12Z",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi-kyoto-vol1-20261225-v1/SHA256SUMS.txt"
+      },
+      {
+        "apiUrl": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/940145076",
+        "contentType": "application/json",
+        "createdAt": "2026-12-25T11:03:08Z",
+        "digest": "sha256:ad824a6fef03fc4d00dceb4e1c5e73970a14756ab1c9a2e21a2be0543663793d",
+        "downloadCount": 0,
+        "id": "RA_kwDOWO-xjs44CXm0",
+        "label": "",
+        "name": "volume1_manifest.json",
+        "size": 14595,
+        "state": "uploaded",
+        "updatedAt": "2026-12-25T11:03:08Z",
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi-kyoto-vol1-20261225-v1/volume1_manifest.json"
+      }
+    ],
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-matsushi-kyoto-vol1-20261225-v1"
+  },
+  "workflow_run": 51774508962,
+  "verification": "30 images individually opened; independent release redownload and byte comparison incl ZIP and manifests passed",
+  "images": [
+    {
+      "filename": "RB00005847-vol01-p001.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p1",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00001_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1140303,
+      "sha256": "40b8c3ce9fc2affcc094b677d2b3f2b2415756742bef90977e0a558d3b0b5824",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p002.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p2",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00002_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1510339,
+      "sha256": "c3e47bac216025e30917ba68cb45ad6619bcf8e5f002be81eebf55d0b8e15259",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p003.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p3",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00003_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 824000,
+      "sha256": "fb141bfa473e05188fd43a46796001e1f0782087798a2779496308bf16d6b28d",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p004.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p4",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00004_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1069093,
+      "sha256": "868b7c90490413d0211465da693512487bb198bbdf16d685892d2e110c0bd1af",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p005.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p5",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00005_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1156141,
+      "sha256": "a0a4ca9193a7bc0c44a7d55fba126473540db586a50f52ed77ea77ffc0a80fd1",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p006.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p6",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00006_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1146301,
+      "sha256": "684ce55f76f3482d6df7ba9cf34028c0f1eb6ba79b399340332c722a18cf26c9",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p007.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p7",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00007_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1150831,
+      "sha256": "d837b90134bfb66572992092f81cd8034774e8bdd5e61238ff376c66e5e87374",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p008.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p8",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00008_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1131010,
+      "sha256": "a5efc5fd776359209691240e7e3bfbe18c6c44a0398bda055509ca2e56001cfe",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p009.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p9",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00009_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1233297,
+      "sha256": "5112a25277ace181cdd60c11985b3307ca8c80778332e9f9244b4bafe9d27806",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p010.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p10",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00010_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1187273,
+      "sha256": "3c39dd2f721647faf556fee87d386d854f43143b3ec8c75ca7c4d5f998077442",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p011.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p11",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00011_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1083517,
+      "sha256": "327cb532b015f5625769a51b2603fdc1d5c2b904427128e2f2db9fffb96c8318",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p012.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p12",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00012_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1176156,
+      "sha256": "d173dd97f0174a8b8edf3903131af1053a103c8e22a10927b52dc7c134ef0416",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p013.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p13",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00013_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1184001,
+      "sha256": "82efef2097bb9160f4cdde14fb3fd63dbf5c9332b030fabcaf8c4dfdfb9b94ba",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p014.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p14",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00014_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1091480,
+      "sha256": "15b2881840678bcbc3cc03e7441583b0f667c26276ad7ea320a7078f60b59806",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p015.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p15",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00015_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1196422,
+      "sha256": "87c9a8519ec2c37eaec3213654fdd3c164d06ced091b791fa6fab5f3b6f4dc25",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p016.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p16",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00016_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1204371,
+      "sha256": "10a0c578434a9590174e58bb28300883d82f2b7eab30709957739198c65559f3",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p017.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p17",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00017_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1137571,
+      "sha256": "891144ff4c05a26f4818cc19c53b61766a9cf925a11906eed1fd88f0dd03e574",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p018.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p18",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00018_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1148566,
+      "sha256": "edb86fcbeee97ee9b99d2f1ee226dd9dbe290a0a517f78bb5f119a714d04fb79",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p019.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p19",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00019_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1148429,
+      "sha256": "215f79568aa8f7a2d0eea8ec5b8d8f6fafb22fde0a50f73e664cc5dab41a15a2",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p020.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p20",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00020_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1152942,
+      "sha256": "b37585cf761b8308d7894658eb751b3d06cac7eae4c8a45753d55180b12c6d76",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p021.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p21",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00021_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1109874,
+      "sha256": "519c2cc65a704fc7b8d49c8b2562fa1f22b8bbf89c66ba82025c0ce7c10dc0e4",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p022.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p22",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00022_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1054979,
+      "sha256": "09082e5ca76882a3e15fc714851d9b227f5d6e2e6a9fdbc77b4715c014c8b954",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p023.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p23",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00023_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 990906,
+      "sha256": "0f32da2bdfc3e7d620dfbb30fd3fcbe4ebfb255b5cb654953f8444612cd0fba4",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p024.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p24",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00024_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 946348,
+      "sha256": "67baa407125089978621ae18983e72a70d5842b9175aab10700005d55a46d3d7",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p025.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p25",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00025_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 910417,
+      "sha256": "5265d19908c9510ac3d070878e4771c508c74657ab2cfc4f983358890119a5b4",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p026.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p26",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00026_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 917987,
+      "sha256": "0b462b01960f49c844b1a6f3d8920a08b9b65507634745eda1bf07f1158d0644",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p027.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p27",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00027_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 947717,
+      "sha256": "3c024169b2f8a01ed7b31e4ea8ed34b671bdb0df1bc14f1fd21e2487d0a67ac8",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p028.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p28",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00028_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 987591,
+      "sha256": "66b60e4bf87d76522d5508e0bc2602f3707e4290a1b1f4fa50b50baa2a61a42e",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p029.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p29",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00029_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 1003436,
+      "sha256": "0d5eb48608027a494cc282e3b5a5cec754365ba061d7eefd0ecec27b5f7d5c27",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    },
+    {
+      "filename": "RB00005847-vol01-p030.jpg",
+      "canvas": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005847/canvas/p30",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005847%2F01%2FRB00005847_00030_0.ptif/full/4000,/0/default.jpg",
+      "bytes": 759624,
+      "sha256": "6d74e5e3379c2dedc8c55776bbd148d9c2093bef93647ec2708e8baf144d1bea",
+      "attribution": "京都大学附属図書館所蔵",
+      "rights": "https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license"
+    }
+  ]
+}
