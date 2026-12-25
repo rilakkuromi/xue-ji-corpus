@@ -664,3 +664,6 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-25 23:00接续｜松氏本卷十二及全书首筛完成 B11
 [固定全书交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B11_README.md)。卷十二file11 PDF1–46完整首筛，中毒并骨鯁、怪疾；42R“大尾”，45L刊记。未发现明确署薛病例；定向6源段（匿名待回接3、他书来源2、松氏明署1），不强归薛。全书12/12卷、541/541图页（100%，两馆合成非同一实物），B01–B11共331条来源段不同ID，含他医、重出及方论，不是新增薛氏独立案数。原件已验收不重取，初录非逐字终校。两文件固定回读一致。指定取件仍4/11，下一轮继续既定7组取件及高价值旧锚点正文；主线HEAD B87，接收未确认。
+
+
+23:30轮续进：[《證治理會》卷7、8、九拾原件取件](https://github.com/rilakkuromi/xue-ji-corpus/blob/3836ad89feb7782b760c973663aef35eeb87897d/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZLH12_20261225/VOL7_9_RECOVERY_20261225.md)。此前限流三份现实际下载成功，591页75,789,869 bytes，三份均与已确认Commons SHA1及字节一致，实图封面/目录核卷7庚、卷8辛、九拾壬；后者原手写卷九拾非简单卷9。私库工作流重跑仍失败、Mac当前未连接，三PDF已私有Library暂存且回执字节相符（未远端独立复验），不得计正式私库验收；卷13联合SHA/大小断言失败未接受。下一轮优先解决实际三份上传/复验、复核卷13元数据，开始卷7–九拾正文筛查；不要重下载已有三件。原件指定A05仍4/11，主线HEAD仍B87。
