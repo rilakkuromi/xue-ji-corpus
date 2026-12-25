@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-26 07:00 Asia/Shanghai",
+  "source_snapshot": "49d030d240c32d97847fd90af8ed33724683c922",
+  "base_path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/",
+  "unit": "source record, not patient or accepted case",
+  "counts": {
+    "MATSUSHI": 331,
+    "ZLH": 317,
+    "YZCJ": 306,
+    "source_records": 954,
+    "overlay_records": 31,
+    "source_files": 34
+  },
+  "assets": {
+    "M1": {
+      "title": "松氏本物理file1",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file1.pdf",
+      "pages": 49,
+      "asset_id": 940029794,
+      "sha256": "0547b5aa2385a279a586dff49c93a551ec23a75b888115832d3aee82e4f4187c"
+    },
+    "M2": {
+      "title": "松氏本物理file2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file2.pdf",
+      "pages": 44,
+      "asset_id": 940031661,
+      "sha256": "50eee5dbf8b264948f3de37b623f4750992d9e7333d991edc832ad690eb409bb"
+    },
+    "M3": {
+      "title": "松氏本物理file3",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file3.pdf",
+      "pages": 49,
+      "asset_id": 940021275,
+      "sha256": "59a4e464c73e7d4fe1e2ec331124a2249ebb3fdb19cc594ce8cc8d91563c9ffe"
+    },
+    "M4": {
+      "title": "松氏本物理file4",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file4.pdf",
+      "pages": 47,
+      "asset_id": 940032331,
+      "sha256": "386c512346787dc5565518243b2cbd4b5d744456c051ef5cc8740922adaa0d35"
+    },
+    "M5": {
+      "title": "松氏本物理file5",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file5.pdf",
+      "pages": 53,
+      "asset_id": 940033710,
+      "sha256": "587662777d30399c158760b4bff1c7251a513b30a9b5e58a02bfd82eea4e4253"
+    },
+    "M6": {
+      "title": "松氏本物理file6",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file6.pdf",
+      "pages": 49,
+      "asset_id": 940034287,
+      "sha256": "5a6f46a11a30be2c4afccd2df989e5c81e2eac296564e4f1b46be4c99730213b"
+    },
+    "M7": {
+      "title": "松氏本物理file7",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file7.pdf",
+      "pages": 48,
+      "asset_id": 940034801,
+      "sha256": "fc1a8340fd5954237f7fbbd7d3f77992a1cb88331646442b6fd54a2209db186c"
+    },
+    "M8": {
+      "title": "松氏本物理file8",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file8.pdf",
+      "pages": 53,
+      "asset_id": 940035252,
+      "sha256": "44a1919e95e16691820582b8fc76c69068e29a70e06ef68e57ed13f418c95129"
+    },
+    "M9": {
+      "title": "松氏本物理file9",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file9.pdf",
+      "pages": 47,
+      "asset_id": 940021834,
+      "sha256": "748b4093ce16ec14e0f044e2ea83fbd5fe903dacd1c4b16581334f3f150e5767"
+    },
+    "M10": {
+      "title": "松氏本物理file10",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file10.pdf",
+      "pages": 26,
+      "asset_id": 940036898,
+      "sha256": "e8f1134f88859cec6ba8542053a78c59cee83265c68bfc8b0c79a1fc80bfebca"
+    },
+    "M11": {
+      "title": "松氏本物理file11",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file11.pdf",
+      "pages": 46,
+      "asset_id": 940037443,
+      "sha256": "f06ce1aa6d2c61c2c40efdb73d779ae00a6fad5b4ed7829e541a58d1e5616643"
+    },
+    "Y1": {
+      "title": "醫宗撮精卷1",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376267-YIZONG-CUIJING-V1.pdf",
+      "pages": 140,
+      "asset_id": 929615896,
+      "sha256": "e5a2670b81086c60804bc05d5f385cdeb4588c4a965b3b9dc98b227786b94c03"
+    },
+    "Y2": {
+      "title": "醫宗撮精卷2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376268-YIZONG-CUIJING-V2.pdf",
+      "pages": 118,
+      "asset_id": 929616349,
+      "sha256": "356e0edb98bd59c825df2949c04c3dbe492192790b90615cc882b19d977ace84"
+    },
+    "Y3": {
+      "title": "醫宗撮精卷3",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376269-YIZONG-CUIJING-V3.pdf",
+      "pages": 108,
+      "asset_id": 929616886,
+      "sha256": "32231fa2839732081356ff423e83e6d4760e160c4c977a02f137ee6e3ec98ecc"
+    },
+    "Y4": {
+      "title": "醫宗撮精卷4",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376270-YIZONG-CUIJING-V4.pdf",
+      "pages": 128,
+      "asset_id": 929617408,
+      "sha256": "e1c742e83ba2cc6c6283adcde6c6b9a31b91520baa4e6f3ac2b8ef9162e70024"
+    },
+    "Z1": {
+      "title": "證治理會卷1",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh12-20261225-v1/ZLH-1-SSID-12755010.pdf",
+      "pages": 265,
+      "asset_id": 938997790,
+      "sha256": "ec36427573114e96e9931986d6c70addd1d8901809f9d244ba1d137dd72a50a9"
+    },
+    "Z2": {
+      "title": "證治理會卷2",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh12-20261225-v1/ZLH-2-SSID-12755011.pdf",
+      "pages": 122,
+      "asset_id": 938997774,
+      "sha256": "c27a410b22371cbdcf5c799917e2f963cc12d945ba3e8a74bc33c3d925588e09"
+    },
+    "Z7": {
+      "title": "證治理會卷七",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh-recovery-v7-20261226/ZLH-7-SSID-12755016.pdf",
+      "pages": 197,
+      "asset_id": 943029161,
+      "sha256": "0b729fa150e684c3de642c14230289a2bc1a60ee5a60aa211a4a4234cb8b5497"
+    },
+    "Z8": {
+      "title": "證治理會卷八",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh-recovery-v8-20261226/ZLH-8-SSID-12755017.pdf",
+      "pages": 221,
+      "asset_id": 943030631,
+      "sha256": "079ef890b7a0c347142744547933b7ee0c05739fac738a89de1fa128ba85d260"
+    },
+    "Z9": {
+      "title": "證治理會九拾（原卷九文件；卷端原题九拾，不能据此确证合卷完帙）",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh-recovery-v9-10-20261226/ZLH-9-10-SSID-12755018.pdf",
+      "pages": 173,
+      "asset_id": 943032357,
+      "sha256": "487e847723a5b8c49fb4cfdf208875453e9ccf2f53912a3b6867e86474a27274"
+    },
+    "Z12": {
+      "title": "證治理會卷之十二（源文件名卷13）",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh-recovery-v12-20261226/ZLH-12-SSID-12755019.pdf",
+      "pages": 188,
+      "asset_id": 943033201,
+      "sha256": "b4144ebcfdcc420ccd6683d13fb1f850c0da84cdb5264dc90bb33b0b7fa104e1"
+    },
+    "Z3": {
+      "title": "證治理會卷三",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b86-attribution-witnesses-20261222-v1",
+      "asset_id": 921405933,
+      "pages": 208,
+      "sha256": "a1d8846fcb35dd0eb5af3e55fa3ff21a1110116f6eb2fcbdf0a5252813f51414",
+      "url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/921405933"
+    },
+    "Z6": {
+      "title": "證治理會卷六",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b35-20261223-v1",
+      "asset_id": 927141486,
+      "pages": 203,
+      "sha256": "77b639b5adfd6c3658d2728caf67c2ae89da2fc4b7c22f02269367c54b23c909",
+      "url": "https://api.github.com/repos/rilakkuromi/xue-ji-corpus-assets/releases/assets/927141486"
+    }
+  },
+  "source_files": [
+    {
+      "path": "LATER_CASES_20261224_B56/CASES.jsonl",
+      "blob_sha": "bf10c9057bce0551da485f24a259bf5f9ef9a9a1",
+      "rows": 21,
+      "kind": "source_record"
+    },
+    {
+      "path": "MATSUSHI1950249/B01_CASES.jsonl",
+      "blob_sha": "4c0249e0309578148b02a35da6e3a5ba7dc41c45",
+      "rows": 9,
+      "kind": "source_record"
+    },
+    {
+      "path": "MATSUSHI1950249/B02_CASES.jsonl",
+      "blob_sha": "9e6702d01cd4f2c7e65902c5ca6289c7a3553a6c",
+      "rows": 21,
+      "kind": "source_record"
+    },
+    {
+      "path": "MATSUSHI1950249/B03_CASES.jsonl",
+      "blob_sha": "1a0967555a212d55a005c614b56caea77928de9c",
+      "rows": 28,
+      "kind": "source_record"
+    },
+    {
+      "path": "MATSUSHI1950249/B04_CASES.jsonl",
+      "blob_sha": "b273d971c78b7b009fd1962c0fa846501a795cac",
+      "rows": 44,
+      "kind": "source_record"
+    },
+    {
+      "path": "MATSUSHI1950249/B05_CASES.jsonl",
+      "blob_sha": "cab5f1ae46ccb19c2f7ac701e14672ef795c11be",
+      "rows": 45,
+      "kind": "source_record"
+    },
+    {
+      "path": "MATSUSHI1950249/B06_CASES.jsonl",
+      "blob_sha": "7bb07a2490e2b7e7dd1266387890482a4de76a87",
+      "rows": 28,
+      "kind": "source_record"
+    },
+    {
+      "path": "MATSUSHI1950249/B07_CASES.jsonl",
+      "blob_sha": "b9d5b1b52005c5d6b49cffbab7547293f1aaa841",
+      "rows": 52,
+      "kind": "source_record"
+    },
+    {
+      "path": "MATSUSHI1950249/B08_CASES.jsonl",
+      "blob_sha": "42affd74ab36dae6572abb2a49c92eff164b7aef",
+      "rows": 38,
+      "kind": "source_record"
+    },
+    {
+      "path": "MATSUSHI1950249/B09_CASES.jsonl",
+      "blob_sha": "9877b9b4c047ecdea13882ac40c99df0c8e2a739",
+      "rows": 44,
+      "kind": "source_record"
+    },
+    {
+      "path": "MATSUSHI1950249/B10_CASES.jsonl",
+      "blob_sha": "008b1bf6a81a8658a0839009860b5c9071c2424d",
+      "rows": 16,
+      "kind": "source_record"
+    },
+    {
+      "path": "MATSUSHI1950249/B11_CASES.jsonl",
+      "blob_sha": "87631db6a41af15f313136f7b429ff17a510dbcc",
+      "rows": 6,
+      "kind": "source_record"
+    },
+    {
+      "path": "YZCJ_20261226/B01/CASES.jsonl",
+      "blob_sha": "579a69d52988dc711194383764ccf5591bdb33a9",
+      "rows": 80,
+      "kind": "source_record"
+    },
+    {
+      "path": "YZCJ_20261226/B02/CASES.jsonl",
+      "blob_sha": "a9536fb9735b5cb874fe322c3593ac1c894c2b3d",
+      "rows": 92,
+      "kind": "source_record"
+    },
+    {
+      "path": "YZCJ_20261226/B03/CASES.jsonl",
+      "blob_sha": "7c60d16cf56e59124ff62677488175c2f99a7c94",
+      "rows": 93,
+      "kind": "source_record"
+    },
+    {
+      "path": "YZCJ_20261226/B04/CASES.jsonl",
+      "blob_sha": "268dbd857e3a94e7cd43ca25b13c7bd0a0bbefe9",
+      "rows": 20,
+      "kind": "source_record"
+    },
+    {
+      "path": "YZCJ_20261226/B05_CROSSWITNESS/OVERLAYS.jsonl",
+      "blob_sha": "796b31978bd2e10264ca37d57e4d81a7acf82ad5",
+      "rows": 3,
+      "kind": "overlay"
+    },
+    {
+      "path": "YZCJ_20261226/B06_WANBING/OVERLAYS.jsonl",
+      "blob_sha": "6b7ab214e39e537ee303d79a6f5e40adca75218f",
+      "rows": 6,
+      "kind": "overlay"
+    },
+    {
+      "path": "ZLH12_20261225/B01/cases.jsonl",
+      "blob_sha": "4fd0d246e6724a429ca72a30bc5adbdd971e6908",
+      "rows": 18,
+      "kind": "source_record"
+    },
+    {
+      "path": "ZLH12_20261225/B02/attribution_overlays.jsonl",
+      "blob_sha": "d547a4d1d31354057e0d3e234af0d197f1a5df65",
+      "rows": 7,
+      "kind": "overlay"
+    },
+    {
+      "path": "ZLH12_20261225/B02/cases.jsonl",
+      "blob_sha": "064f7c7613a687cac6a35b8060921e8cd47ab0b1",
+      "rows": 5,
+      "kind": "source_record"
+    },
+    {
+      "path": "ZLH12_20261225/B03/ATTRIBUTION_CHECK.jsonl",
+      "blob_sha": "a5f0e023387265a483328cdfc391f5bccff01e0a",
+      "rows": 1,
+      "kind": "overlay"
+    },
+    {
+      "path": "ZLH12_20261225/B03/WYG14_CONTEXT.jsonl",
+      "blob_sha": "ab645e7fe827c885bfb620f6fb4a91d7ef0b5419",
+      "rows": 6,
+      "kind": "overlay"
+    },
+    {
+      "path": "ZLH12_20261225/B04/CHEN14_OVERLAYS.jsonl",
+      "blob_sha": "49797987ec179e1dc6d289a4d71ea603d181309c",
+      "rows": 5,
+      "kind": "overlay"
+    },
+    {
+      "path": "ZLH12_20261225/B04/WYG08_OVERLAY.jsonl",
+      "blob_sha": "346755bc549fcbece55e2dc586ab33918eea9384",
+      "rows": 1,
+      "kind": "overlay"
+    },
+    {
+      "path": "ZLH12_20261225/B04/WYG25_OVERLAYS.jsonl",
+      "blob_sha": "63b06b88acdbc320178ce90ce6a497e6014ec388",
+      "rows": 2,
+      "kind": "overlay"
+    },
+    {
+      "path": "ZLH12_20261225/B05/ZLH7_P001_060.jsonl",
+      "blob_sha": "08b33e95419c3be09953b54c589e0a9d93e0baf3",
+      "rows": 22,
+      "kind": "source_record"
+    },
+    {
+      "path": "ZLH12_20261225/B06/ZLH7_P061_197.jsonl",
+      "blob_sha": "b5d3e305273fc082b3a016133257bf0b204ead1a",
+      "rows": 41,
+      "kind": "source_record"
+    },
+    {
+      "path": "ZLH12_20261225/B07/ZLH8_P001_090.jsonl",
+      "blob_sha": "14fb7531c2e606a3392d169ef0b04fe60713d6ea",
+      "rows": 36,
+      "kind": "source_record"
+    },
+    {
+      "path": "ZLH12_20261225/B08/ZLH8_P091_221.jsonl",
+      "blob_sha": "fee3abd1ba2b2d20f0629df60e3fea80330a3ca3",
+      "rows": 25,
+      "kind": "source_record"
+    },
+    {
+      "path": "ZLH12_20261225/B09/ZLH9_P001_173.jsonl",
+      "blob_sha": "205741150d414c936313451eae0fa1f2962326c9",
+      "rows": 24,
+      "kind": "source_record"
+    },
+    {
+      "path": "ZLH12_20261225/B10/ZLH12_P001_188.jsonl",
+      "blob_sha": "67eebd45531404e4947fddbf4faf9cb2e3b1cd0e",
+      "rows": 31,
+      "kind": "source_record"
+    },
+    {
+      "path": "ZLH12_20261225/B11/CASE_TEXTS.jsonl",
+      "blob_sha": "099ddc5c7ca0e442957f482098c419effc30c9fe",
+      "rows": 66,
+      "kind": "source_record"
+    },
+    {
+      "path": "ZLH12_20261225/B12/CASE_TEXTS.jsonl",
+      "blob_sha": "94ee55f4856caeba042b35344a769d68a0a1d9f0",
+      "rows": 49,
+      "kind": "source_record"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "YZCJ-B56-12",
+      "issue": "B04重新核图纠正旧页码",
+      "original": [
+        5,
+        5
+      ],
+      "corrected": 4
+    },
+    {
+      "id": "YZCJ-B56-13",
+      "issue": "B04重新核图纠正旧页码",
+      "original": [
+        5,
+        5
+      ],
+      "corrected": 4
+    },
+    {
+      "id": "YZCJ-B56-14",
+      "issue": "B04重新核图纠正旧页码",
+      "original": [
+        5,
+        5
+      ],
+      "corrected": 4
+    },
+    {
+      "id": "YZCJ-B56-15",
+      "issue": "B04重新核图纠正旧页码",
+      "original": [
+        4,
+        4
+      ],
+      "corrected": 5
+    }
+  ],
+  "scope_note": "ZLH B01/B02/B05–B12 only; older B35/B36/B75–B77 and B86 source records not counted in this new index but see README. B11 and B36 may overlap by source location; no independent-case dedup. No original data changed."
+}
