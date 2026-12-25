@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-26",
+  "method": "中医笈成完整HTML，data-sec=p，姓名异写字符串召回；人工核命中段，非全篇匿名案筛查。n为段索引。排除B46/B80重复六种。",
+  "sources": [
+    {
+      "title": "辨證錄",
+      "source_url": "https://jicheng.tw/tcm/book/%E8%BE%A8%E8%AD%89%E9%8C%84/index.html",
+      "sha256": "5ec1354eb6caa534fa245086887415363e0def0e5c014045e65f1b57afeb6880",
+      "bytes": 2508552,
+      "total": 4324,
+      "hits": []
+    },
+    {
+      "title": "醫學傳燈",
+      "source_url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E5%82%B3%E7%87%88/index.html",
+      "sha256": "9146d45fc9b647b61b5f38c586978ca3c0b07996d0fc38030bec2d07c6bd1ca3",
+      "bytes": 212686,
+      "total": 402,
+      "hits": [
+        {
+          "n": 1,
+          "section": "自敘"
+        },
+        {
+          "n": 173,
+          "section": "中惡"
+        }
+      ]
+    },
+    {
+      "title": "醫宗說約",
+      "source_url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AE%97%E8%AA%AA%E7%B4%84/index.html",
+      "sha256": "d8862124e83cd9bad1948622164920894385772ea4ad65a5aa5c94affd74c9d0",
+      "bytes": 1036614,
+      "total": 1391,
+      "hits": [
+        {
+          "n": 857,
+          "section": "小兒脈法"
+        },
+        {
+          "n": 1122,
+          "section": "外科賦"
+        }
+      ]
+    },
+    {
+      "title": "醫燈續焰",
+      "source_url": "https://jicheng.tw/tcm/book/%E9%86%AB%E7%87%88%E7%BA%8C%E7%84%B0/index.html",
+      "sha256": "71035c176d69fd5eb9650902d561b68291685bde64cc4863a21cbb2bc58455a4",
+      "bytes": 1762791,
+      "total": 2941,
+      "hits": [
+        {
+          "n": 467,
+          "section": "附方"
+        },
+        {
+          "n": 1692,
+          "section": "附方"
+        },
+        {
+          "n": 1765,
+          "section": "臨產調理"
+        },
+        {
+          "n": 1792,
+          "section": "胞衣不下"
+        },
+        {
+          "n": 1797,
+          "section": "血露不絕"
+        },
+        {
+          "n": 1984,
+          "section": "五軟"
+        }
+      ]
+    },
+    {
+      "title": "醫門法律",
+      "source_url": "https://jicheng.tw/tcm/book/%E9%86%AB%E9%96%80%E6%B3%95%E5%BE%8B/index.html",
+      "sha256": "e4fb6e047c5925d80f15b2f1f22dd8b6b702f8e31d8a4c1eedea036c72df6bc3",
+      "bytes": 1693409,
+      "total": 1405,
+      "hits": [
+        {
+          "n": 246,
+          "section": "先哲格言"
+        },
+        {
+          "n": 1260,
+          "section": "水腫門方"
+        }
+      ]
+    }
+  ],
+  "total_paragraphs": 10463,
+  "marker_hits": 12,
+  "classification": "12个命中为序跋、一般医论及方论，未定位具体患者叙事；无新案。不得以零命中证明无匿名病例。",
+  "rights": "https://jicheng.tw/tcm/copyright.html"
+}
