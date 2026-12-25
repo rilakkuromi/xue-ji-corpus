@@ -667,3 +667,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 
 23:30轮续进：[《證治理會》卷7、8、九拾原件取件](https://github.com/rilakkuromi/xue-ji-corpus/blob/3836ad89feb7782b760c973663aef35eeb87897d/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZLH12_20261225/VOL7_9_RECOVERY_20261225.md)。此前限流三份现实际下载成功，591页75,789,869 bytes，三份均与已确认Commons SHA1及字节一致，实图封面/目录核卷7庚、卷8辛、九拾壬；后者原手写卷九拾非简单卷9。私库工作流重跑仍失败、Mac当前未连接，三PDF已私有Library暂存且回执字节相符（未远端独立复验），不得计正式私库验收；卷13联合SHA/大小断言失败未接受。下一轮优先解决实际三份上传/复验、复核卷13元数据，开始卷7–九拾正文筛查；不要重下载已有三件。原件指定A05仍4/11，主线HEAD仍B87。
+
+
+## 2026-12-26 00:00接續｜《證治理會》B05卷七案文及第四冊實物
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/041e424d1d6b412cbd2805f5a0580d863f11b811/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZLH12_20261225/B05/README.md)。卷七PDF1–60縮圖首篩、16頁放大，22個患者來源段初錄，6條明署或承前薛立齋；其餘他醫／匿名／他書引文分層。42–43跨頁及又治另人明確，首服辛熱非薛開方。疑字待校非新增獨立病例。另取得SSID-12755019原PDF188頁22,559,638字節，公示SHA1與實取一致，SHA256 b4144ebcfdcc420ccd6683d13fb1f850c0da84cdb5264dc90bb33b0b7fa104e1；**公示檔名卷13，PDF2、4實見卷之十二**，不得誤計十三卷。四件合779頁98,349,507字節已實取/源哈希驗，均Library備份但未正式私庫入庫：Actions 51744011717仍HTTP429、雲CLI及瀏覽器未登入，Mac離線；不再重試相同館源。B05兩文件固定讀回一致。A05指定4/11，主線HEAD仍B87；下一輪卷七61頁起繼續案文，並在已授權傳輸路徑恢復時完成私庫原件上傳及獨立復驗。
