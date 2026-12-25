@@ -1,0 +1,36 @@
+{
+  "source": "GONG-CORPUS/B01_20261223 SOURCE_MANIFEST.json, SCREEN_INDEX.jsonl (copy as manifest.json/index.jsonl); download https://jicheng.tw/tcm/book/<title>/index.html named <key>.html; all 14 hash matched",
+  "output_files": {
+    "REVIEWED_01.jsonl": {
+      "bytes": 39521,
+      "sha256": "556b9f8d41230828fca12e8d494b0b2700bb587d2916f1e1b55f19d5107dc174"
+    },
+    "REVIEWED_02.jsonl": {
+      "bytes": 40448,
+      "sha256": "3dbff27e5b60784bf75effd1b67721ac2287c5d9d001c7e72f56133e6cfb04dd"
+    },
+    "REVIEWED_03.jsonl": {
+      "bytes": 41890,
+      "sha256": "7d272817791710a19e3d2d15f105fa22093b0d395b8e31031b17343188da1f8d"
+    },
+    "REVIEWED_04.jsonl": {
+      "bytes": 37183,
+      "sha256": "c00195087f8e2533b2ad94c56bae0a79f353f1213bddd283d13b538a4e84c2d1"
+    },
+    "REVIEWED_05.jsonl": {
+      "bytes": 30236,
+      "sha256": "ff397881d0d71e59245f014947120d944d5ed3439bcedffe99839e60290d99d3"
+    },
+    "build_b02.py": {
+      "bytes": 9863,
+      "sha256": "4e951f509b04ca9253873d1bab8edd41a7766953373871e350171c58e5881c00"
+    }
+  },
+  "original_wb7": {
+    "asset_id": 921405938,
+    "bytes": 17880159,
+    "pages": 70,
+    "sha256": "5caf0e3a0a31b190ac75ad4463aa06cc20f85c4950957f28a985b1ede192d7e9",
+    "url": "https://commons.wikimedia.org/wiki/File:SSID-13388057_%E8%90%AC%E7%97%85%E5%9B%9E%E6%98%A5_%E5%8D%B77.pdf"
+  }
+}
