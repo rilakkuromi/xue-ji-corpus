@@ -1055,3 +1055,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2026-12-25 18:00接续：东京全册首筛完成
 [全册交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/d618e1aa143a1ae1f31de02607ccf0611fcde250/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WKEI1092/SCREENING_COMPLETE.md)：补查1–20幅，原件及首筛均128/128。前20幅为书函、序跋及目录，无应新增患者；不等同于全书逐字转录或全部薛氏文献完成。本书阶段结项，下一轮切回7组指定原件缺口及潜在独有案文；无新权限不重复泛搜两种明确受阻刻本。主线独立接收未确认，不影响AUX推进。
+
+
+## 2026-12-25 18:30自动轮｜新见《松氏暇筆倭漢嬰童醫按會萃》原件及案文
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/ead0e7c8fc99b95e481d4631830b2e0843a1b1be/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249)。日本国立公文书馆195-0249：公开索引11/11份PDF、511页、158,593,253 bytes，全部实际入私库Release并独立远端复取cmp一致，完整哈希与Asset ID见EVIDENCE_MANIFEST。文件3原封签第四，文件9卷端卷十；未核全部实物卷次前不宣称12卷齐全。实读文件3 PDF26、文件9 PDF3–7，8段具体患者及1一般方论，2明署薛己/薛已、1仅署薛、5待归属。必须区分松氏自身经验，原图改正搜索摘要的嬰兒及黃柏误识，疑字保留。已触发私库卷端末叶阅读图工作流，下一轮核各册缺卷，优先全书连续筛取薛氏引用；缺卷才用京都ワ/3（官方541幅）补，不全量重复异版。A05七组遗留原件仍缺，4/11不变；东北纸本目录、奎章阁公开查看已复核，不当新原件；主线接收仍待确认，不阻碍正文及取件。
