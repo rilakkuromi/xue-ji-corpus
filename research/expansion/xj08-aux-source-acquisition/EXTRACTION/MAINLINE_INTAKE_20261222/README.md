@@ -627,3 +627,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-25 19:00自动轮｜《倭漢嬰童醫按會萃》缺首册补足及21条源叙事
 [固定B02交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/2b1aeb3cc37cebdaeab9c53967b6e3cb356075fa/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B02_README.md)。NAJ 11册实见为卷2–12，缺卷一；京都ワ/3卷一30幅原件单独完整取齐，ZIP 32,704,724 bytes、SHA256 ebe0dce7b786b1a93f887becd0d247617980f9854c8eb3b76f0992a7b1ab1964、[私库正式原件](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-matsushi-kyoto-vol1-20261225-v1)，独立远端复取cmp及sha成功（Actions51774508962）。两馆合成覆盖12卷，非同一实物。本次卷一30幅逐幅阅读，只序、凡例、总目，序有元禄丙子、丁丑、戊寅；凡例和自叙明确汇辑中国及本邦各家与本人、家传经验，匿名予不可直接归薛。卷十PDF8–47连续首筛至卷末（B01先前3–7），卷三3L–4R加2组；新增21条完整候选源叙事，5明确薛已、其中两条先君与予需分诊疗角色；1同卷重出与前段四日/四五日异文，不计两患儿；其余归属待原著回接。三文件固定回读一致。下一轮卷二文件1及卷三文件2连续筛查，派生阅读图工作流9220dc55b898fe445324f38cd2734339a680974b已触发。全书其他卷未完成，既定A05仍4/11；主线HEAD仍B87无新增接收回执（a3d682a79bab272482e6c7911f32aaa41496ac79）。
+
+
+## 2026-12-25 19:24手动及19:30自动接续｜《倭漢嬰童醫按會萃》卷二、卷三前段 B03
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/aec660dcdc7bc9c23932b5480cd72d85f9e7e33b/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B03_README.md)。实读卷二PDF2–49至卷末（前轮已辨封面），卷三PDF1–2、4L–14（3L–4R前轮已处理）。28条原图候选原文：卷二25、卷三3；15条明印薛氏或薛氏参与，1条松氏患者仅引用立斋医论，另12条匿名/未明施治/近似重出待回接。史南湖孙多次病程不拆案，丹毒先后施治辨别，39R同患前症者不起与治愈儿分界，卷三9R与B02张成案可能重出，不自动计新增。下轮卷三PDF15R起至44，其他卷继续；卷一、二、十完成首筛，卷三到14，卷四仅局部。已验收原件沿用，指定取件4/11不变；主线接收另待独立确认，AUX继续正文和缺本工作。
