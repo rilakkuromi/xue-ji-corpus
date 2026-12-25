@@ -1092,3 +1092,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-25 22:30接续｜《倭漢嬰童醫按會萃》卷十一 B10
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/166b9ce9ce99bc678c1b91159311d9dee81cabb6/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B10_README.md)。file10 PDF1–26首筛至25R卷十一畢，16条定向源段，6明署薛、1同氏承前薛署、3匿名承前、2匿名待回接、1他医明署、3承前他医（1正文明确松氏）。5L–6R同氏所治患儿及乳母三阶段，实际服药者和他人抱龙丸分开；14L泥土案与卷九7L相似需回接；17R–18R松氏另署及后续病例非薛；19R–L父母别用下药、薛意见及同患儿转归分层。两文件固定回读一致。累计495/541（91.5%），11/12卷，只余卷12 file11 46页。原件已验不重取，非最终校定或新增独立病例。指定取件4/11，主线HEAD仍B87。
+
+
+### 2026-12-25 22:56｜松氏本定向回接
+[固定回接](https://github.com/rilakkuromi/xue-ji-corpus/blob/1f8562e1e7e7dc0f6847d6a60ebaae1aba0e2f53/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B09_B10_CROSSWITNESS.md)：MATS-B09-02 对应 B43-1369-02／B43-2919-03，既有 XJ08-BYCY20-WYG059-L0168／XJ08-BYCY20-WYG063-L0626，同一患者组新增家属署名见证，不计新增患者。MATS-B09-03／MATS-B10-08 疑同案重出，保留肥兒丸／四味肥兒丸异文及署名差异。全书首筛仍495/541，卷十二待继续；非主线已接收。
