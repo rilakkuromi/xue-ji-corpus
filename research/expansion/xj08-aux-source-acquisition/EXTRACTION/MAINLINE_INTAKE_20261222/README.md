@@ -594,3 +594,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 - B03 [6個上下文原圖覆疊及歸屬核據](https://github.com/rilakkuromi/xue-ji-corpus/tree/adc73f5bd769b2b0a9bbd00cc2ebb194c5a0ad3e/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZLH12_20261225/B03)，B01-16晚抄立齋署名與四庫實圖案序矛盾，隔離待判。
 - B04 [8個完整早源及上下文覆疊](https://github.com/rilakkuromi/xue-ji-corpus/tree/90db16924d6fbc1fc15d6ea8d7231eb5ac633a91/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZLH12_20261225/B04)：B02五個患者早源皆已原圖回核，兩組原刻明署陳三農、餘承接、晚抄異署／增加予／關係、劑次及藥物刪缺。**不將這五條作薛親診候選。** 四庫卷8（非網頁分頁卷1）及卷25、陳氏卷14的完整原件及SHA已入私庫，可直接按案號取閱。三個批次全是來源案文及校核，不擅改主線醫案數。
 - 仍待主線正式接收；已核原圖及來源文件可直接使用，不必重跑取件。主線截至本輪仍B87，未見新增回執。
+
+
+## 2026-12-25 16:30 自动轮｜《真本外科精要》旧态本、普济方早源分层
+[固定B01交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/0ccbdc8e863992d4a3669e2c42b8d0dbac65f26f/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WKEI1092/B01)。实际放大东京V11:1092第21–22幅，3正文半叶与四库薛校首篇对照，明确旧态本保存大段前医通论，薛校改写题名、压缩内容并增愚按和附治验；未见具体患者。另定位同系电子NA06331（卷上、目录、卷下），发现史母案嵌套患者性别可能不同及「遍身蛇頭」旧态本源段，待实际影像。两条NCL05933-B04-22/23已取得《普济方》卷289原图3b–4a直接证据，完整前后文归早期杨氏传述、二人分开，第二案原图实见瘰癧及即嘔，非薛亲诊。新原DJVU CADAL06042397 148幅5,061,260字节，SHA256 e554a967c02c82559a71db6bcadba6f4a0e6512f8cb06cf7ebe5c91942f8e214，[私库](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-cadal06042397-20261225-v1)独立复取一致，Actions51756251435成功。两案完整早源及页码已交，不是新独立薛案。东京原图22/128之前已验，23起小组续取51755720708进行中，不提前计为取得。主线仍B87，指定取件组4/11。下一步东京后续实图尤其史氏、蛇头、楊氏具体文段，继续高价值缺本，不泛搜重复受阻入口。
