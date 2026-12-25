@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-26",
+  "archive_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-yzcj-b05-20261226-v1",
+  "verified_run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51855317600",
+  "verified": "success: private check, SHA256 local download vs runner, independent Release download SHA256 + cmp",
+  "files": [
+    {
+      "name": "CADAL06065903.djvu",
+      "title": "四庫全書《續名醫類案》卷二十六",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/aa/CADAL06065903_%E7%BA%8C%E5%90%8D%E9%86%AB%E9%A1%9E%E6%A1%88%C2%B7%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%85%AD.djvu",
+      "pages": 144,
+      "bytes": 5505118,
+      "sha1": "528a6be882138577b4cd8dec56132b84048c1dca",
+      "sha256": "326a95ebc46c6c28b6aac52fc2b6b83446c7bf2628d28aad25a41d6332ef8662",
+      "right": "Commons Public domain",
+      "visual": "整册公示144幅，实际取得原DJVU且SHA1吻合，504px左右公示衍生图实读3、6–8、14–16、144；本机无DJVU解码器，不宣称全书逐页渲染。"
+    },
+    {
+      "name": "SSID-13388054.pdf",
+      "title": "增補萬病回春卷四影印实物",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/29/SSID-13388054_%E8%90%AC%E7%97%85%E5%9B%9E%E6%98%A5_%E5%8D%B74.pdf",
+      "pages": 110,
+      "bytes": 27729620,
+      "sha1": "21c1450093580d440d3884697b915bcb0d273e9a",
+      "sha256": "1a906783352176b0a19ab4e30ff7075559d6ddbcf361f7baadd846eb4cc75430",
+      "right": "Commons Public domain",
+      "visual": "PDF110页可开，全部缩图；放大核73–76濁證，79–81遗精；未取得龔治句，不能据此版本证明其他版本无此案。"
+    }
+  ]
+}
