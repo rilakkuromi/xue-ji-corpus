@@ -660,3 +660,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2026-12-25 22:56｜松氏本定向回接
 [固定回接](https://github.com/rilakkuromi/xue-ji-corpus/blob/1f8562e1e7e7dc0f6847d6a60ebaae1aba0e2f53/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B09_B10_CROSSWITNESS.md)：MATS-B09-02 对应 B43-1369-02／B43-2919-03，既有 XJ08-BYCY20-WYG059-L0168／XJ08-BYCY20-WYG063-L0626，同一患者组新增家属署名见证，不计新增患者。MATS-B09-03／MATS-B10-08 疑同案重出，保留肥兒丸／四味肥兒丸异文及署名差异。全书首筛仍495/541，卷十二待继续；非主线已接收。
+
+
+## 2026-12-25 23:00接续｜松氏本卷十二及全书首筛完成 B11
+[固定全书交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B11_README.md)。卷十二file11 PDF1–46完整首筛，中毒并骨鯁、怪疾；42R“大尾”，45L刊记。未发现明确署薛病例；定向6源段（匿名待回接3、他书来源2、松氏明署1），不强归薛。全书12/12卷、541/541图页（100%，两馆合成非同一实物），B01–B11共331条来源段不同ID，含他医、重出及方论，不是新增薛氏独立案数。原件已验收不重取，初录非逐字终校。两文件固定回读一致。指定取件仍4/11，下一轮继续既定7组取件及高价值旧锚点正文；主线HEAD B87，接收未确认。
