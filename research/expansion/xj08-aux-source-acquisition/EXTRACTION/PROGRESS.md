@@ -1159,3 +1159,6 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-26 06:00自动轮｜《醫宗撮精》B05跨本归属及两原件
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/de0df36daa4914217bd504188dcc028ddc261288/research/expansion/xj08-aux-source-acquisition/EXTRACTION/YZCJ_20261226/B05_CROSSWITNESS/README.md)。实际取得四库《續名醫類案》卷26 CADAL06065903 144幅及《增補萬病回春》卷4 SSID-13388054 110页，共33,234,738字节，原件SHA1、SHA256及[私库远端独立复验](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51855317600)均通过。实图续名15幅明确“龔治一男子”与早薛卷二匿名案冲突，勿直接断定薛或龔亲诊；增补万病回春PDF73–76濁證未见该匿名段，不拿错误版本当实证。续名6–8幅明署黃履素（撮精B04-002为黄承昊自患），回图B04-005姓名楊啟元、脾腎／脾胃各保留。3条覆叠源，非新增独立病例。5种新增电子正文10463段人名召回12段皆一般论，非匿名全筛，不重复6种旧源。4文件固定读取一致。指定取件4/11、主线HEAD B87未确认接收。本轮私库公版下载成功，下一轮优先推动四册《證治理會》已实取原件分件归档及独立验收，避免重试旧批量限流路径；其后继续未完成正文本体。
+
+### 06:15续进｜四册《證治理會》原件正式私库归档缺口关闭
+[四件实际远端资产及SHA-256清单](https://github.com/rilakkuromi/xue-ji-corpus/blob/66f7f1b71ee1d6654fdc9f0d9facefbe3f209dff/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZLH12_20261225/VOL7_12_REMOTE_RECOVERY_20261226.json)。本轮新成功的直传路径替代此前失败的批量工作流，分别生成四个独立Release，卷7、卷8、九拾、实际卷十二四件779页、98,349,507字节，全部源SHA-256与本地已取得原件完全一致、独立Release重下载SHA256及cmp成功，[正式验收记录](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51855816784)，无需再等待Mac或重复下载。B05–B10现可直接按SSID、PDF页与案文定位复核；原件对应的正文首筛已完成，不再重扫。此为关闭之前明确的传输缺口，非新增取件或新增病例，指定A05仍4/11，下一轮转向新的实质案文或可操作缺失原件。
