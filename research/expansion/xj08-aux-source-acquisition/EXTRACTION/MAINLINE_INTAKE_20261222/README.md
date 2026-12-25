@@ -623,3 +623,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-25 18:30自动轮｜新见《松氏暇筆倭漢嬰童醫按會萃》原件及案文
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/ead0e7c8fc99b95e481d4631830b2e0843a1b1be/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249)。日本国立公文书馆195-0249：公开索引11/11份PDF、511页、158,593,253 bytes，全部实际入私库Release并独立远端复取cmp一致，完整哈希与Asset ID见EVIDENCE_MANIFEST。文件3原封签第四，文件9卷端卷十；未核全部实物卷次前不宣称12卷齐全。实读文件3 PDF26、文件9 PDF3–7，8段具体患者及1一般方论，2明署薛己/薛已、1仅署薛、5待归属。必须区分松氏自身经验，原图改正搜索摘要的嬰兒及黃柏误识，疑字保留。已触发私库卷端末叶阅读图工作流，下一轮核各册缺卷，优先全书连续筛取薛氏引用；缺卷才用京都ワ/3（官方541幅）补，不全量重复异版。A05七组遗留原件仍缺，4/11不变；东北纸本目录、奎章阁公开查看已复核，不当新原件；主线接收仍待确认，不阻碍正文及取件。
+
+
+## 2026-12-25 19:00自动轮｜《倭漢嬰童醫按會萃》缺首册补足及21条源叙事
+[固定B02交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/2b1aeb3cc37cebdaeab9c53967b6e3cb356075fa/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B02_README.md)。NAJ 11册实见为卷2–12，缺卷一；京都ワ/3卷一30幅原件单独完整取齐，ZIP 32,704,724 bytes、SHA256 ebe0dce7b786b1a93f887becd0d247617980f9854c8eb3b76f0992a7b1ab1964、[私库正式原件](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-matsushi-kyoto-vol1-20261225-v1)，独立远端复取cmp及sha成功（Actions51774508962）。两馆合成覆盖12卷，非同一实物。本次卷一30幅逐幅阅读，只序、凡例、总目，序有元禄丙子、丁丑、戊寅；凡例和自叙明确汇辑中国及本邦各家与本人、家传经验，匿名予不可直接归薛。卷十PDF8–47连续首筛至卷末（B01先前3–7），卷三3L–4R加2组；新增21条完整候选源叙事，5明确薛已、其中两条先君与予需分诊疗角色；1同卷重出与前段四日/四五日异文，不计两患儿；其余归属待原著回接。三文件固定回读一致。下一轮卷二文件1及卷三文件2连续筛查，派生阅读图工作流9220dc55b898fe445324f38cd2734339a680974b已触发。全书其他卷未完成，既定A05仍4/11；主线HEAD仍B87无新增接收回执（a3d682a79bab272482e6c7911f32aaa41496ac79）。
