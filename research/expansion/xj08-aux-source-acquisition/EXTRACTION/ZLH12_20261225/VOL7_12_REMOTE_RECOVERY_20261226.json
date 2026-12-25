@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-26",
+  "all_four_verified": true,
+  "verification_run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51855816784",
+  "private_repo": "rilakkuromi/xue-ji-corpus-assets",
+  "total_bytes": 98349507,
+  "total_pages": 779,
+  "assets": [
+    {
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zlh-recovery-v7-20261226",
+      "asset_id": 943029161,
+      "name": "ZLH-7-SSID-12755016.pdf",
+      "bytes": 25012163,
+      "sha256": "0b729fa150e684c3de642c14230289a2bc1a60ee5a60aa211a4a4234cb8b5497",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh-recovery-v7-20261226/ZLH-7-SSID-12755016.pdf",
+      "ssid": "12755016",
+      "physical_title": "卷七",
+      "pages": 197,
+      "source_case_batches": "B05/B06",
+      "verified": "Private repository checked; source bytes match previous SHA256; independent Release download SHA256 and cmp passed"
+    },
+    {
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zlh-recovery-v8-20261226",
+      "asset_id": 943030631,
+      "name": "ZLH-8-SSID-12755017.pdf",
+      "bytes": 28237428,
+      "sha256": "079ef890b7a0c347142744547933b7ee0c05739fac738a89de1fa128ba85d260",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh-recovery-v8-20261226/ZLH-8-SSID-12755017.pdf",
+      "ssid": "12755017",
+      "physical_title": "卷八",
+      "pages": 221,
+      "source_case_batches": "B07/B08",
+      "verified": "Private repository checked; source bytes match previous SHA256; independent Release download SHA256 and cmp passed"
+    },
+    {
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zlh-recovery-v9-10-20261226",
+      "asset_id": 943032357,
+      "name": "ZLH-9-10-SSID-12755018.pdf",
+      "bytes": 22540278,
+      "sha256": "487e847723a5b8c49fb4cfdf208875453e9ccf2f53912a3b6867e86474a27274",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh-recovery-v9-10-20261226/ZLH-9-10-SSID-12755018.pdf",
+      "ssid": "12755018",
+      "physical_title": "九拾（原卷九文件；卷端原题九拾，不能据此确证合卷完帙）",
+      "pages": 173,
+      "source_case_batches": "B09",
+      "verified": "Private repository checked; source bytes match previous SHA256; independent Release download SHA256 and cmp passed"
+    },
+    {
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zlh-recovery-v12-20261226",
+      "asset_id": 943033201,
+      "name": "ZLH-12-SSID-12755019.pdf",
+      "bytes": 22559638,
+      "sha256": "b4144ebcfdcc420ccd6683d13fb1f850c0da84cdb5264dc90bb33b0b7fa104e1",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh-recovery-v12-20261226/ZLH-12-SSID-12755019.pdf",
+      "ssid": "12755019",
+      "physical_title": "卷之十二（源文件名卷13）",
+      "pages": 188,
+      "source_case_batches": "B10",
+      "verified": "Private repository checked; source bytes match previous SHA256; independent Release download SHA256 and cmp passed"
+    }
+  ]
+}
