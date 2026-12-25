@@ -615,3 +615,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 ### 2026-12-25 18:00 B05：东京《真本外科精要》卷下末
 
 [固定成果](https://github.com/rilakkuromi/xue-ji-corpus/tree/37a8732797b62cab0e9101dcedd3c7a327938fee/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WKEI1092/B05) 已从远端回读一致。101–128幅首筛，累计108/128（21–128）；9条患者叙述/他医自述或群体经验、1条版本跋证据。李氏嘉禾散案复接B02-05，附遗亲戚妇人、张氏经验及陈日华自述等以原图明确层次，均不计为新薛己亲诊。124L–127R跋明确陈氏旧本与薛氏补注区别。余1–20幅待筛，派生书影恢复工作流提交a06b76af7a563fefd9216ac2e276fec07811c29e。主线独立接收待确认，AUX继续取件及完整案文工作。
+
+
+### 2026-12-25 18:00接续：东京全册首筛完成
+[全册交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/d618e1aa143a1ae1f31de02607ccf0611fcde250/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WKEI1092/SCREENING_COMPLETE.md)：补查1–20幅，原件及首筛均128/128。前20幅为书函、序跋及目录，无应新增患者；不等同于全书逐字转录或全部薛氏文献完成。本书阶段结项，下一轮切回7组指定原件缺口及潜在独有案文；无新权限不重复泛搜两种明确受阻刻本。主线独立接收未确认，不影响AUX推进。
