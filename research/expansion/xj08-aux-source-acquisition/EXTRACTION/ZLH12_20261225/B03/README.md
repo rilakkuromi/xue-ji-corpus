@@ -7,3 +7,6 @@
 ## 回圖實際完成（15:38）
 [卷14獨立遠端復取及定點放大工作流](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51748617631)成功；直接閱讀DJVU28–31，版心13b–15a。六條完整原圖上下文見 [WYG14_CONTEXT.jsonl](WYG14_CONTEXT.jsonl)。29幅第5–7欄「一婦鬱怒憂思」明確無立齋署名、芎歸、再服一而安；28幅陸養愚署沈立川內人，30幅另起薛立齋，中間為兩婦及一中年人三案。故晚抄署名衝突確有原圖支持，來源層清楚，但未取得陸氏原著的匿名目標案，不能宣稱其本人親診。原圖31幅另一64歲婦作發赤、龍肝草，不按常見詞改字。這六段為目標及上下文覆疊，非六新增患者。
 陳氏初葉檢查確認02055083卷十二、02055084卷十三，02055085封題實見，第二頁寫入時因併發分支更新409未保存，不是館方訪問阻塞。原始02055085已實際讀取2,276,331 bytes（未持久化）；其正式單冊取件及定位圖工作流bf1b71d3f3cf81534aea96425686855be409d7af啟動，待遠端驗收及卷端核實，其他三候選不再取件。
+
+## 陳氏卷十四取件已驗（15:39）
+[CADAL02055085正式原件](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-cadal02055085-20261225-v1) 100幅，2,276,331 bytes，SHA256 d87a61ef69650bfd420e65a637655aafb949e7033300df99c5da6ceed6cbefc9，Asset939272238。[独立复取及定位图生成](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51748876184)成功。實讀第2幅卷端「陳氏醫學近編卷之十四」「雲間陳治三農甫述」、發熱題及貞白堂版心，確認絕非單憑相鄰CADAL編號臆測。首20幅縮圖見[實際定位圖](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/archive/xj08-aux-chen14-20261225/verification/CHEN85/contact-001.jpg)，病例簇約17–19幅；已啟動從驗收原件復取渲染16–20幅（工作流51749048771），待逐欄核正文、不將電子轉錄認定原件文字。
