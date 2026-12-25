@@ -643,3 +643,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-25 20:30自动轮｜《倭漢嬰童醫按會萃》卷六 B06
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/08560965970f595887fbaac0d6429e5cfcdd99f2/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B06_README.md)。完整首筛file5 PDF1–53，28条实图临床来源段初录，7条明确薛已/立斋，2条疑署待校。13岁患儿婚后及30岁仍为一人；41L–42R余时正子伤食发丹和44L伤寒发斑相似但剂次及起病不同，保留两见证待回接，不算两新案；16L–17R又一人独立。原文及README固定回读一致。累计319/541图页（59.0%），7/12卷，尚余7–9、11–12共222页，下一轮file6卷七。初录非逐字校定，不复取已验资产，不做全库去重。指定取件4/11；主线HEAD仍B87，接收未确认。
+
+
+## 2026-12-25 21:00自动轮｜《倭漢嬰童醫按會萃》卷七 B07
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/36d190b66339147d717a866c7c080c6c9090b581/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B07_README.md)。file6 PDF1–49完整首筛，52条定向来源段初录，14明署薛氏患者来源、2明示薛介入、1薛署泛述疑、2他医引薛通论、1他医明署、31匿名待回接、1匿名疑重出。杨永与子与B06-22重见，本卷有远志酸枣仁等异文；杜氏侄子为松氏诊疗后引薛论，非薛亲诊；赵吏部文卿子末明勿药自愈。母子患者及实际服药者、前医/复发分开。两文件固定回读一致。累计368/541图页（68.0%），8/12卷，余卷8、9、11、12共173页，下一轮file7卷八。初录非逐字校定，指定取件4/11，主线HEAD仍B87。
