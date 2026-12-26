@@ -1,0 +1,180 @@
+[
+  {
+    "volume": 421,
+    "case_section_ranges": [
+      [
+        203,
+        204
+      ]
+    ],
+    "target_ranges": [],
+    "source_segments": 0,
+    "sha256": "6e84106e2f9b4f76a3fde39fba84089fd7f3fca5e63818d6240405209d88c48e"
+  },
+  {
+    "volume": 422,
+    "case_section_ranges": [
+      [
+        354,
+        355
+      ]
+    ],
+    "target_ranges": [],
+    "source_segments": 0,
+    "sha256": "3239317a8efb34d397873a1fc355c96babe669e9a721d3c5bcea6eb11fb60cf6"
+  },
+  {
+    "volume": 430,
+    "case_section_ranges": [
+      [
+        155,
+        187
+      ]
+    ],
+    "target_ranges": [
+      [
+        157,
+        161,
+        "署名缺損／明醫雜著"
+      ],
+      [
+        169,
+        187,
+        "保嬰撮要"
+      ]
+    ],
+    "source_segments": 23,
+    "sha256": "320dc9389cc9fbfe48a2b5d58e0b98f82ef22b68f3ad6da0115a942f8596a5e9"
+  },
+  {
+    "volume": 434,
+    "case_section_ranges": [
+      [
+        217,
+        292
+      ]
+    ],
+    "target_ranges": [
+      [
+        219,
+        221,
+        "219前半萬氏、後半保嬰平行；220–221未重署"
+      ],
+      [
+        222,
+        239,
+        "保嬰撮要／外科心法混合"
+      ],
+      [
+        244,
+        274,
+        "保嬰撮要"
+      ],
+      [
+        276,
+        292,
+        "保嬰撮要／外科心法"
+      ]
+    ],
+    "source_segments": 69,
+    "sha256": "15f4e87e4921741a48b107ba026bf62f3d690c37c3b1410f2bb8a227258b460a"
+  },
+  {
+    "volume": 436,
+    "case_section_ranges": [
+      [
+        176,
+        186
+      ],
+      [
+        382,
+        397
+      ]
+    ],
+    "target_ranges": [
+      [
+        177,
+        186,
+        "薛氏醫按／證治準繩"
+      ],
+      [
+        383,
+        397,
+        "外科心法／保嬰撮要／正體驗要"
+      ]
+    ],
+    "source_segments": 25,
+    "sha256": "19f0730f94b38b612f3da6abbb136eab3f19b2595f51e758a37e3038be31819f"
+  },
+  {
+    "volume": 438,
+    "case_section_ranges": [
+      [
+        730,
+        733
+      ]
+    ],
+    "target_ranges": [
+      [
+        731,
+        733,
+        "晚書署薛鎧保嬰撮要；部分早明醫雜著"
+      ]
+    ],
+    "source_segments": 3,
+    "sha256": "8b527bb5de89b9f4746369fe2547fe5d61baf85976795fe32c1c52bef963ac0b"
+  },
+  {
+    "volume": 441,
+    "case_section_ranges": [
+      [
+        497,
+        528
+      ]
+    ],
+    "target_ranges": [
+      [
+        502,
+        526,
+        "明醫雜著／保嬰金鏡錄／保嬰撮要"
+      ]
+    ],
+    "source_segments": 25,
+    "sha256": "a8294dbc56fe3add57c6ee8577e923aa858b69ca9335ae541f1d9f2cfb299f50"
+  },
+  {
+    "volume": 443,
+    "case_section_ranges": [
+      [
+        773,
+        782
+      ]
+    ],
+    "target_ranges": [
+      [
+        777,
+        779,
+        "晚署幼科發揮；待早期來源分層"
+      ],
+      [
+        782,
+        782,
+        "保嬰金鏡錄"
+      ]
+    ],
+    "source_segments": 4,
+    "sha256": "a6b536ae9e3aea2db0807e0ffef39f68694ba8b767f448eb99571ffef09ad9e9"
+  },
+  {
+    "volume": 444,
+    "case_section_ranges": [
+      [
+        388,
+        388
+      ]
+    ],
+    "target_ranges": [],
+    "source_segments": 0,
+    "sha256": "8d9a7d262fbd9ac8a3d8b372a9aeb01b4a149d530bc07aa0181a3de3eb9d284f"
+  }
+]
