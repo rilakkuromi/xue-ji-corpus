@@ -8,7 +8,7 @@ def parse(book):
   if m[2]=='h1':vol=t
   if m[2]!='p':sec=t;continue
   if t:rows.append({'n':len(rows)+1,'section':sec,'volume':vol,'text':t,'html_line':s.count('\n',0,m.start())+1})
- return rows,dict(book=book,bytes=len(b),sha256=hashlib.sha256(b).hexdigest(),url='https://jicheng.tw/tcm/book/'+quote(book)+'/index.html',paragraphs=len(rows),name_hits=len(json.load(open(book+'.hits.json'))['hits']))
+ return rows,dict(book=book,bytes=len(b),sha256=hashlib.sha256(b).hexdigest(),url='https://jicheng.tw/tcm/book/'+quote(book)+'/index.html',paragraphs=len(rows),name_hits=sum(bool(re.search(r'薛(?:己|已|巳|立|氏|按|先生|公|新甫|院判|太醫|太医)|立[齋斋]|新甫', x['text'])) for x in rows))
 books={b:parse(b) for b in ['齊氏醫案','醫貫','馮氏錦囊秘錄']}
 records=[]
 def put(book,n,attribution,note,parallel=None,scan=None,span=None,identifier=None):
