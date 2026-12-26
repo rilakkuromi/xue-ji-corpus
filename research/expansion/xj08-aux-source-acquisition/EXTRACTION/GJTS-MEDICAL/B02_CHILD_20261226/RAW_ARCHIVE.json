@@ -1,0 +1,31 @@
+{
+  "private_repo": "rilakkuromi/xue-ji-corpus-assets",
+  "commit": "acd36ad90ce497c19816203a2192a0ec753fdfea",
+  "path": "XJ08-AUX/GJTS-20261226-child/",
+  "remote_base64_readback_exact": true,
+  "archives": [
+    {
+      "name": "GJTS-child-1-part1.zip",
+      "bytes": 167002,
+      "sha256": "1850f1f11fe6be3e1d20172b6022d230d114f60ed10cf25f691dcf385671c52e",
+      "volumes": [
+        421,
+        422,
+        430,
+        434
+      ]
+    },
+    {
+      "name": "GJTS-child-1-part2.zip",
+      "bytes": 220874,
+      "sha256": "48ebfe19f9fe6e023b2713055e53eb75a2e472982ebd1a5839c113e75bfb1549",
+      "volumes": [
+        436,
+        438,
+        441,
+        443,
+        444
+      ]
+    }
+  ]
+}
