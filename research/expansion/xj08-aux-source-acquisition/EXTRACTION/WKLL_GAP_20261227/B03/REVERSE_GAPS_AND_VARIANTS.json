@@ -1,0 +1,71 @@
+{
+  "asset_id": 928246013,
+  "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b47-20261223-v1/WUL-ya09-00584-0031-3.pdf",
+  "reverse": [
+    {
+      "core": "XJ-LZWKFH-C-V6-P014-1",
+      "page": "4R c1",
+      "start": "一男子乳蛾腫痛飲食不入瘡色白其膿已成",
+      "end": "針之膿出即安",
+      "finding": "早稻田印本完整，識典案首篩查漏見不是CORE缺案"
+    },
+    {
+      "core": "XJ-LZWKFH-C-V7-P008-1",
+      "page": "15R中右",
+      "start": "一男子潰而痛不止以小柴胡湯加黃柏知母芎歸",
+      "end": "更以托裏當歸湯數劑而斂",
+      "finding": "原圖明分新起一男子，保留既有記錄"
+    },
+    {
+      "core": "XJ-LZWKFH-C-V7-P110-1",
+      "page": "25R末兩欄→25L首欄",
+      "start": "一男子患痔漏每登厠則肛門下脫作痛良久方收",
+      "end": "益氣湯二十餘劑後再不脫",
+      "finding": "與前一痔成漏男子異人，原圖跨頁病程及轉歸完整"
+    },
+    {
+      "core": "XJ-LZWKFH-C-V8-P119-1",
+      "page": "44R c3–5",
+      "start": "一男子風犬所傷牙關緊急不省人事",
+      "end": "而痊",
+      "finding": "原圖獨立案首及收尾可見；藥名末段暫不定 (解散/解毒散)，本輪不覆寫方名。"
+    }
+  ],
+  "misc": [
+    {
+      "id": "WKLL-GAP-B03-VARIANT-01",
+      "core": "XJ-LZWKFH-U-V8-P024-1",
+      "asset_id": 928246013,
+      "page": "35R c9–10",
+      "printed": "更以養血氣之藥治之庶可保全否則不治",
+      "fixed_core": "更以行氣之藥治之，庶可保全，否則不治。",
+      "finding": "養血氣與行氣病機處置不同，屬案後一般醫論，原圖明見；保留雙讀並交主線，不是新患者，也不是現代醫療建議。頁末低格小字另記可保十中一二，未定作者。"
+    },
+    {
+      "source": "WKXF-JC-L0211-1",
+      "late": 925,
+      "finding": "固定主線B49已排除先人自述，全文好問記云且明之診視；《外科理例》匿名改予曰，電子回接是歸屬線索，今輪未找到1538該段原頁，不能標原圖驗收或另增薛案。"
+    },
+    {
+      "source": "WKXF-JC-L0469-1",
+      "late": 1489,
+      "finding": "既有LATER_JINGYUE_QA_20261223已原圖核初愈後死亡，本輪晚理例亦載全程，直接回接舊成果，不新提取。"
+    },
+    {
+      "source": "XJ-LZWKFH-C-V6-P017-1",
+      "finding": "B47已修氣/色並分層鮑符卿喬侍御，不重計。"
+    },
+    {
+      "source": "XJ-LZWKFH-V7-P091",
+      "finding": "B64已完成盧武選封君獨立來源，今回圖定位不重計。"
+    },
+    {
+      "source": "XJ-LZWKFH-V7-P065–P069",
+      "finding": "B47已完成兩組共享轉歸核查，不重計。"
+    },
+    {
+      "source": "XJ-LZWKFH-C-V6-P062-1",
+      "finding": "WUL0031-3 PDF8L高清確認神效散，低分辨率初看疑神功，高清否定；不更正CORE。"
+    }
+  ]
+}
