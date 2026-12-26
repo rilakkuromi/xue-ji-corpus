@@ -1,0 +1,45 @@
+{
+  "checked": "2026-12-26",
+  "private_repository": "rilakkuromi/xue-ji-corpus-assets",
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-baoying-ncl-20261226-v1",
+  "independent_restore": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51910160455",
+  "verification": "source SHA1 and SHA256 checked; three new assets, SHA256 and cmp independently restored",
+  "files": [
+    {
+      "filename": "NCL-06017-2.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/NCL-06017_2_%E4%BF%9D%E5%AC%B0%E5%85%A8%E6%9B%B8.pdf",
+      "bytes": 34236442,
+      "sha256": "b00c98c639b85b9ce4c42abb33c170d04a9563d46abf9eae02ddea22b54c02ae",
+      "sha1": "4f773ce33b41d69eacdae3ff4731c7535dc2755e",
+      "pdf_pages": 320,
+      "asset_id": 944916526,
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-baoying-ncl-20261226-v1/NCL-06017-2.pdf",
+      "rights": "Commons Public Domain mark / mechanical scans of pre-1600 originals",
+      "scope": "exact source PDF, not claim complete physical volume or full transcription"
+    },
+    {
+      "filename": "NCL-06016-1.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/NCL-06016_1_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81.pdf",
+      "bytes": 255548920,
+      "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+      "sha1": "7fe572586c11a11d3e8bd07794eb231c4593939a",
+      "pdf_pages": 1000,
+      "asset_id": 944917514,
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-baoying-ncl-20261226-v1/NCL-06016-1.pdf",
+      "rights": "Commons Public Domain mark / mechanical scans of pre-1600 originals",
+      "scope": "exact source PDF, not claim complete physical volume or full transcription"
+    },
+    {
+      "filename": "NCL-06016-2.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/NCL-06016_2_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81.pdf",
+      "bytes": 34863786,
+      "sha256": "b343ce42a254654de0f43ff2688ddf9bedc1ab85e2b12d08b78b473743af752d",
+      "sha1": "6273e9090f09b9a9e322d556bdda1741b5595aeb",
+      "pdf_pages": 138,
+      "asset_id": 944919197,
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-baoying-ncl-20261226-v1/NCL-06016-2.pdf",
+      "rights": "Commons Public Domain mark / mechanical scans of pre-1600 originals",
+      "scope": "exact source PDF, not claim complete physical volume or full transcription"
+    }
+  ]
+}
