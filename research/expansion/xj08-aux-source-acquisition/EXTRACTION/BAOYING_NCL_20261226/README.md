@@ -1,0 +1,10 @@
+# 嘉靖《保嬰撮要》原圖與萬曆《保嬰全書》獨立附錄（2026-12-26）
+
+## 實質發現
+- **臺北國圖06016嘉靖刊本**已取得兩件原始掃描PDF（1000、138頁），按館方書號區分。公開鏡像原始位元組、來源SHA1、本地SHA256及私庫遠端獨立重下載cmp一致。這是早期案文見證，不是另一本新增醫籍。PDF1第564頁卷十終、第565–570頁卷11–20目錄、第570L卷11題「續集」「明太醫院院使薛己編輯」。這一實物的該卷間位置**未見溫景葵續集序**，不能用它替代前輪NA06104已見序文。掃描PDF起訖可能非冊首冊尾，不能因文件完整而聲稱實物無缺。
+- **卷十一胎毒發丹**：PDF1實見574R–577L連續正文12條，完整首錄與紙面座標存於[CASE_WITNESSES.jsonl](CASE_WITNESSES.jsonl)。史少參孫三個時期的病程同一人，原圖「兩頰」，電子轉錄作「兩額」，兩本表述分立。原圖「無氣以動」與電子「氣無以動」有語序出入。腿上患丹、拒治而死亡一案的「自愈」是此前的預判，不是已取得療效。該章已有電子案文，**不是新增12位獨立患者**。
+- **嘉靖本PDF2 p1及p138**：實錄另外5個完整來源病例。先君療患兒狂喘與主線B87 [既有定位](https://github.com/rilakkuromi/xue-ji-corpus/blob/a3d682a79bab272482e6c7911f32aaa41496ac79/research/expansion/xj08-extant-case-coverage/batch87/zzzs_provisional_narrative_spans_01.json) `XJ08-ZZZS-WYG085-B87-W0164-A001-M` 對應；確為薛鎧的治驗，非薛己親診。男子根窠赤痛痘裂出血見主線B29 `XJ08-BYCY20-WYG073-L0639`，[固定候選](https://github.com/rilakkuromi/xue-ji-corpus/blob/a3d682a79bab272482e6c7911f32aaa41496ac79/research/expansion/xj08-extant-case-coverage/batch29/candidates.jsonl)；此早本「肝火熾」「諸症頓減」「而結痂」，現行電子卷20另載服紫草飲、第一人稱判斷及二劑，不能把後者直接補入嘉靖本。B43 `XJ08-WYG077-L0134` 為另一詳本，另有年將三十與後續八珍，待主線病例比對，不強行融合。p1右半先見癍症患者及惺惺散，左半另見頂陷心煩狂躁的病例，物理掃描頁兩半內容不連續，不應跨半葉合案。電子原文定位以[笈成《保嬰撮要》](https://jicheng.tw/tcm/book/保嬰撮要/index.html)頁面行為復查入口。
+- **臺北國圖06017萬曆本**：實取第2份320頁PDF，卷二十終在p302R，p302L–304R另為眼藥方等；p304L卷端明印「儒醫選要，潼川白士偉著」，十一葉連續至p315R（p315L–317為另起王體復跋，末明萬曆庚寅）。逐圖檢視p304L–315R全部22半葉，為癰疽論、雜忌、須知、或問、方藥、白麥飯石圖等，未見單一可分辨實際患者診療敘事；一般條件「凡人」「凡癰疽」不是病案。此書並非薛氏親著，其附錄位置不可使內容自動歸入薛氏醫案。真柳誠[館藏實物解題](https://square.umin.ac.jp/mayanagi/paper01/TwKokka.html)所指11葉及1590跋均由實物對上。此附錄目前停止追其他異本。
+
+## 歸檔及進度
+原件3件、合1,458 PDF頁、324,649,148 bytes，三件均新上傳且完整遠端復驗。[Private Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-baoying-ncl-20261226-v1) | [Actions驗收](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51910160455) | [資產清單](ASSET_MANIFEST.json)。對原書只作上述定向原圖閱讀，並未全書逐字校定。17來源段全部保留原圖初錄、歸屬標示或未署及疑字；不算17新獨立病例，不改main或XJ08/XJ04。兩部書的原始掃描取件是新增比對資產，並不代表兩指定受阻刻本已完成。主線HEAD仍B87，未確認接收。下一步不重做胎毒發丹與附錄，優先有明確未覆蓋正文或有實質性不同的早期案文。
