@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-26",
+  "acquired": {
+    "title": "名醫類案",
+    "edition": "明萬曆十九年1591刊本，PDF5有萬曆辛卯閏三月落款，第595幅卷十瘰癧",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/36/ZHSY100414_%E5%90%8D%E9%86%AB%E9%A1%9E%E6%A1%88_%E6%98%8E%E6%B1%9F%E7%93%98%E8%BC%AF_%E6%98%8E%E8%90%AC%E6%9B%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E5%88%BB%E6%9C%AC.pdf",
+    "pages": 779,
+    "bytes": 326346194,
+    "sha256": "3c5533fa24bb5c89cd8e10c1e4cac8bf09adee704b087cb6bba103889c321002",
+    "asset_id": 946049205,
+    "remote_verified": true,
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-mingyi1591-20261226-v1",
+    "action": 51940449816,
+    "rights": "Commons public-domain historical scan"
+  },
+  "reused": [
+    {
+      "source": "1548 NEIKE B01 lower-historical.zip",
+      "file": "pdf-008.jpg/pdf-009.jpg",
+      "asset_id": 945988875,
+      "source_sha": "74f4d48d02aa73985041d7bfd339aafad0da12d612ecfe1a4ff71bc98e39cd1c"
+    },
+    {
+      "source": "上海外科樞要",
+      "asset_id": 925445047,
+      "location": "PDF52R–L",
+      "prior": "https://github.com/rilakkuromi/xue-ji-corpus/blob/9b53092203c9ca8cd9f3ab1dfbdfbaab5ab5afae/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WKSY_SHEN_20261226/README.md"
+    }
+  ],
+  "comparison_texts": [
+    {
+      "source": "https://zh.wikisource.org/wiki/%E5%90%8D%E9%86%AB%E9%A1%9E%E6%A1%88_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B710",
+      "status": "電子轉錄同三人，核以1591圖"
+    },
+    {
+      "source": "https://www.shidianguji.com/zh/mid-page/7722240538611777563",
+      "status": "電子底本亦作鬢間，原書版本需另核"
+    },
+    {
+      "source": "https://jicheng.tw/tcm/book/%E8%96%9B%E6%A1%88%E8%BE%A8%E7%96%8F/index.html",
+      "status": "錢臨晚本電子作眉間，保留異見"
+    }
+  ],
+  "comparison_download_not_archived": {
+    "source": "WUL-ya09 00517 名醫類案 10.pdf",
+    "pages": 74,
+    "bytes": 33477178,
+    "sha256": "9caf65eee033aec8688ade8cbc7bde4f842684ee6483a98cb5e05c06b5767f86",
+    "reason": "找到更早1591實本圖證；不重複入庫比較版，未全冊回圖。"
+  }
+}
