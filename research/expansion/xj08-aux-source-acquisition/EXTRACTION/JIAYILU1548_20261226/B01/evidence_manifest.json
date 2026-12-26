@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-26",
+  "title": "明嘉靖二十七年（1548）《家居醫錄》內科摘要、女科撮要，1993機械影印的歷史書影層",
+  "prior": "https://github.com/rilakkuromi/xue-ji-corpus/blob/64fd7d027c84a5e547b532c8bbb747dca6b0017d/research/expansion/xj08-aux-source-acquisition/EVIDENCE_MANIFEST.json",
+  "original_containers": [
+    {
+      "id": "12641262",
+      "contents": "內科摘要卷上",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/SSID-12641262_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE.pdf",
+      "bytes": 63990349,
+      "sha256": "b5b5273814978e9166571fdf2538b1c1a947563c27315192aec300b67f72bf5b",
+      "pages": 89,
+      "rights": "Commons marks PD-scan/PDM; modern 1993 publishing matter and cover attribution not independently cleared; do not reupload original containers",
+      "status": "本輪以記錄哈希核對原始來源，沒有上傳整件含現代著作的容器"
+    },
+    {
+      "id": "12641263",
+      "contents": "內科摘要卷下",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/SSID-12641263_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_2.pdf",
+      "bytes": 60022513,
+      "sha256": "0d3218e12c38d4a62c7e5f195be03c397bd931cea5745907348107f90dc982c0",
+      "pages": 87,
+      "rights": "Commons marks PD-scan/PDM; modern 1993 publishing matter and cover attribution not independently cleared; do not reupload original containers",
+      "status": "本輪以記錄哈希核對原始來源，沒有上傳整件含現代著作的容器"
+    },
+    {
+      "id": "12641264",
+      "contents": "女科撮要卷上",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/SSID-12641264_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_3.pdf",
+      "bytes": 74412031,
+      "sha256": "a1acdb7888e0199066506b2268f307d761b11d4e2ff404af2d3ef39ed84b2135",
+      "pages": 101,
+      "rights": "Commons marks PD-scan/PDM; modern 1993 publishing matter and cover attribution not independently cleared; do not reupload original containers",
+      "status": "本輪以記錄哈希核對原始來源，沒有上傳整件含現代著作的容器"
+    },
+    {
+      "id": "12641265",
+      "contents": "女科撮要卷下",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/SSID-12641265_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_4.pdf",
+      "bytes": 64195553,
+      "sha256": "774de53bfecf1eda2dcae271b584db6590595e92c42de6cc7a2217ee039629fa",
+      "pages": 94,
+      "rights": "Commons marks PD-scan/PDM; modern 1993 publishing matter and cover attribution not independently cleared; do not reupload original containers",
+      "status": "本輪以記錄哈希核對原始來源，沒有上傳整件含現代著作的容器"
+    },
+    {
+      "id": "12152874",
+      "contents": "內科摘要卷上，同一1993影印本另掃",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/SSID-12152874_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81_%E5%8D%B7%E4%B8%8A.pdf",
+      "pages": 89,
+      "bytes": 64149287,
+      "sha256": "0e3ba1cfbc1e4d9c12be8201337d0454d83ea4fef5cb81f53e9384b68ba10e18",
+      "status": "實取，非原始印本直接掃描"
+    },
+    {
+      "id": "12152875",
+      "contents": "內科摘要卷下，同一1993影印本另掃",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-12152875_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81_%E5%8D%B7%E4%B8%8B.pdf",
+      "pages": 91,
+      "bytes": 66636958,
+      "sha256": "74f4d48d02aa73985041d7bfd339aafad0da12d612ecfe1a4ff71bc98e39cd1c",
+      "status": "實取，66–69為62–65四幅重攝，保留來源頁序而不重計內容"
+    }
+  ],
+  "derived_assets": [
+    {
+      "source_pdf": "12152874",
+      "pages": "7–89",
+      "excluded": "1–6现代封面、出版说明、前言等",
+      "image_count": 83,
+      "release": "xj08-aux-jiayilu1548-neike-20261226-v1",
+      "file": "upper-historical.zip",
+      "bytes": 60876117,
+      "sha256": "106e15beae43c2e9d592b43c5c15424efbd5f8e33688f2c368e208e61d8d1290",
+      "asset_id": 945988567,
+      "action": 51938893770,
+      "remote_sha256_verified": true,
+      "source_image_extraction": "pdfimages -j; raw embedded JPEG no reencode; ZIP_STORED; date 1980-01-01; each JPEG SHA in page_map.jsonl",
+      "rights": "古籍公有领域历史图像，Commons PD-scan，保留藏印/水印，现代编辑内容剔除；私库保存",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-jiayilu1548-neike-20261226-v1/upper-historical.zip"
+    },
+    {
+      "source_pdf": "12152875",
+      "pages": "2–91",
+      "excluded": "1现代封面",
+      "image_count": 90,
+      "duplicate_content_positions": 4,
+      "release": "xj08-aux-jiayilu1548-neike-20261226-v1",
+      "file": "lower-historical.zip",
+      "bytes": 66256126,
+      "sha256": "af2396935fcb4da25c999ddee949788c72094f593cf931c7b9115a50cd863bc7",
+      "asset_id": 945988875,
+      "action": 51938893770,
+      "remote_sha256_verified": true,
+      "source_image_extraction": "pdfimages -j; raw embedded JPEG no reencode; ZIP_STORED; date 1980-01-01; each JPEG SHA in page_map.jsonl",
+      "rights": "古籍公有领域历史图像，Commons PD-scan，保留藏印/水印，现代编辑内容剔除；私库保存",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-jiayilu1548-neike-20261226-v1/lower-historical.zip"
+    },
+    {
+      "source_pdf": "12641264",
+      "pages": "2–101",
+      "excluded": "1现代封面",
+      "image_count": 100,
+      "release": "xj08-aux-jiayilu1548-nuke-20261226-v1",
+      "file": "upper-historical.zip",
+      "bytes": 73872309,
+      "sha256": "584cf007635a1cbce477a87368cd3469f27988f7477763f6810f3f7e8d0f4de5",
+      "asset_id": 946014963,
+      "action": 51939586875,
+      "remote_sha256_verified": true,
+      "source_image_extraction": "pdfimages -j; raw embedded JPEG no reencode; ZIP_STORED; date 1980-01-01; each JPEG SHA in page_map.jsonl",
+      "rights": "古籍公有领域历史图像，Commons PD-scan，保留藏印/水印，现代编辑内容剔除；私库保存",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-jiayilu1548-nuke-20261226-v1/upper-historical.zip"
+    },
+    {
+      "source_pdf": "12641265",
+      "pages": "8–94",
+      "excluded": "1–7现代封面、版权页、书目广告",
+      "image_count": 87,
+      "release": "xj08-aux-jiayilu1548-nuke-20261226-v1",
+      "file": "lower-historical.zip",
+      "bytes": 60287440,
+      "sha256": "1e82cb95c876307e3d137842546446f41fcc126500609f9647fedb1fcd1e17f3",
+      "asset_id": 946015899,
+      "action": 51939586875,
+      "remote_sha256_verified": true,
+      "source_image_extraction": "pdfimages -j; raw embedded JPEG no reencode; ZIP_STORED; date 1980-01-01; each JPEG SHA in page_map.jsonl",
+      "rights": "古籍公有领域历史图像，Commons PD-scan，保留藏印/水印，现代编辑内容剔除；私库保存",
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-jiayilu1548-nuke-20261226-v1/lower-historical.zip"
+    }
+  ],
+  "archive_count": 4,
+  "archive_bytes_sum": 261291992,
+  "source_frames": 360,
+  "known_repeated_frames": 4,
+  "prior_a01_scope": "A01 4份1993掃描原PDF已在前批取得、本輪重取僅作精確來源/權利切分驗證；兩個另掃及歷史書影流為增量。臺北NCL06023既歸檔未重傳，同版/同實物尚未定。",
+  "core_baseline": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3/outputs/%E8%96%9B%E5%B7%B1%E6%A0%B8%E5%BF%83%E5%8C%BB%E6%A1%88_%E7%BB%93%E6%9E%84%E5%8C%96%E6%A0%B7%E6%9C%AC.md",
+  "scope": "卷上第一章PDF13–23逐圖收錄25患者來源；卷下第一章PDF4–8逐圖收錄8來源；1群體結局關係；未做全書首篩或終校。女科仅確認前述源範圍，下一批做定位。"
+}
