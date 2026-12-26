@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-26",
+  "total_bytes": 146478794,
+  "file_count": 3,
+  "verification": "source exact bytes checked locally; workflow private repo visibility, dedup by remote digest, independent re-download and cmp; Release API digest and size read back",
+  "files": [
+    {
+      "id": 943686357,
+      "name": "SSID-12152093.pdf",
+      "size": 37790843,
+      "digest": "sha256:d15bce5bdad7ade0b0697bb0c798ff0953bf2f942b40bea9cb70812363b390b0",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zhb-20261226-g0-v1/SSID-12152093.pdf",
+      "sha256": "d15bce5bdad7ade0b0697bb0c798ff0953bf2f942b40bea9cb70812363b390b0",
+      "source_sha1": "bec6509ac33bd651a70896b0cf7d587009df496d",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/SSID-12152093_%E8%AD%89%E6%B2%BB%E5%8C%AF%E8%A3%9C_%E5%8D%B71.pdf",
+      "pages": 64,
+      "witness": "江左書林本，封題李星庵先生著、許松如先生校；刊年未定",
+      "rights": "Commons Public domain",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51874983426"
+    },
+    {
+      "id": 943686408,
+      "name": "UTOKYO-V11-1104-003-0008.jpg",
+      "size": 385927,
+      "digest": "sha256:441c953286403617d670cc9ae974592a1b7b68839f4e7562fd2014486a310bf8",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zhb-20261226-g1-v1/UTOKYO-V11-1104-003-0008.jpg",
+      "sha256": "441c953286403617d670cc9ae974592a1b7b68839f4e7562fd2014486a310bf8",
+      "source_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/003/V11_1104_003_0008.tif/full/2600,/0/default.jpg",
+      "image_count": 1,
+      "witness": "東京大学総合図書館 V11:1104, 1661 立齋外科發揮第三冊第8幅",
+      "rights": "Public Domain, credit Tokyo University General Library; image unchanged",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51874983426"
+    },
+    {
+      "id": 943695629,
+      "name": "NCL-06003.pdf",
+      "size": 108302024,
+      "digest": "sha256:5eced7e3be53d3152062d125b3f6ea3850723f165dea5d9295b3e7133dcc4746",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yj1439-20261226-v1/NCL-06003.pdf",
+      "sha256": "5eced7e3be53d3152062d125b3f6ea3850723f165dea5d9295b3e7133dcc4746",
+      "source_sha1": "d2863582f6654f0bf116c70766939244bc7ebe30",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/NCL-06003_%E7%8E%89%E6%A9%9F%E5%BE%AE%E7%BE%A9.pdf",
+      "pages": 958,
+      "witness": "臺灣國家圖書館304.1 06003 明正統己未1439陳有戒等陝西刊本；PDF6R正統己未正月癸卯序實圖",
+      "rights": "Commons Public domain, NCL watermark retained",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51875248999"
+    }
+  ]
+}
