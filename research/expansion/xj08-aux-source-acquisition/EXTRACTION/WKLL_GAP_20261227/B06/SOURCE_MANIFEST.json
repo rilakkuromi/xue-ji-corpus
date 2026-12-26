@@ -1,0 +1,96 @@
+{
+  "new_private_assets": [
+    {
+      "file": "NLC511-004031012010330-3366-JIULING-4.pdf",
+      "pages": 81,
+      "asset_id": 948130957,
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0a/NLC511-004031012010330-3366_%E4%B9%9D%E9%9D%88%E5%B1%B1%E6%88%BF%E9%9B%86_%E7%AC%AC4%E5%8D%B7.pdf",
+      "rights": "Commons公領域機械掃描；古代戴良原文，來源元資料列1935商務印書館及圖書館掃描，未認作原明刊",
+      "verified": "PDF52卷端、57–58案文、81末",
+      "bytes": 7229517,
+      "sha256": "9b9e3aceda22847bf92ffb3ce76601d832d078c86bfcedcb5550cce734f7696c",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-predecessors-dailiang-20261227-v1",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51994398293",
+      "remote_independent_cmp": "passed",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "file": "SSID-12152330-YISHI-4.pdf",
+      "pages": 75,
+      "asset_id": 948130956,
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/SSID-12152330_%E6%9D%8E%E6%BF%82%E9%86%AB%E5%8F%B2_4.pdf",
+      "rights": "Commons公領域機械掃描；李濂編，精確刊年未定",
+      "verified": "PDF3卷九、39卷十、42–43案文、75校正表",
+      "bytes": 43843786,
+      "sha256": "609705c4d6de14e42907746c4804cd8f31bc4f550957ee5e0d5530725cd8664b",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-predecessors-dailiang-20261227-v1",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51994398293",
+      "remote_independent_cmp": "passed",
+      "retrieved": "2026-12-27"
+    }
+  ],
+  "reused_originals": [
+    {
+      "title": "天一閣嘉靖格致餘論",
+      "asset_id": 928407395,
+      "sha256": "3fa7dd5225d70c7f59b9f89629cdaf802fcc861cfe4777f592ae59188f9dfe38",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b48-20261223-v1"
+    },
+    {
+      "title": "NAJDA醫學綱目卷十八",
+      "asset_id": 923404012,
+      "sha256": "38facd49c76053ee78380c63990a65fbac0cec73f11c8669b08817661d9b417c",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-gangmu-najda-301-0020-09-v1"
+    },
+    {
+      "title": "1538 WKXF-1",
+      "sha256": "a299b454c33892ef49a1d79f2b5fc8ff747afb22ae15c2a7ce6028f1545318f0",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a02-20261215-v1"
+    },
+    {
+      "title": "1538 WKXF-2",
+      "sha256": "0f786f6e868c9dccece7203ab5b1cc1a2296aebc6ce63fe0181bff755e7dcd6d",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a02-20261215-v1"
+    },
+    {
+      "title": "1538 WKXF-3",
+      "sha256": "27736ad3c0ce956f85751cc18fec7abe3af89491c85c5d340a8c09fb12844dd5",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a02-20261215-v1"
+    }
+  ],
+  "electronic_sources": [
+    {
+      "title": "外科理例",
+      "url": "https://jicheng.tw/tcm/book/外科理例/index.html"
+    },
+    {
+      "title": "外科心法",
+      "url": "https://jicheng.tw/tcm/book/外科心法/index.html"
+    },
+    {
+      "title": "醫學綱目",
+      "url": "https://jicheng.tw/tcm/book/醫學綱目/index.html"
+    },
+    {
+      "title": "格致餘論",
+      "url": "https://jicheng.tw/tcm/book/格致餘論/index.html"
+    },
+    {
+      "title": "東垣試效方",
+      "url": "https://jicheng.tw/tcm/book/東垣試效方/index.html"
+    },
+    {
+      "title": "脈經",
+      "url": "https://jicheng.tw/tcm/book/脈經/index.html"
+    },
+    {
+      "title": "丹溪治法心要",
+      "url": "https://jicheng.tw/tcm/book/丹溪治法心要/index.html"
+    },
+    {
+      "title": "新鋟丹溪先生醫書纂要",
+      "url": "https://www.shidianguji.com/zh/book/NA07862/chapter/1kye1wki1o08k",
+      "status": "電子命中，原圖未定位"
+    }
+  ]
+}
