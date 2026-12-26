@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-27",
+  "wul": {
+    "source": "https://commons.wikimedia.org/wiki/File:WUL-ya09_00584_0031_立齋外科發揮_1.pdf",
+    "institution": "早稻田大學",
+    "id": 928245020,
+    "release": "xj08-aux-b47-20261223-v1",
+    "pages": 60,
+    "bytes": 25571744,
+    "sha256": "c86680c944a0a3a82bc6533cc6c79b47cde17e95eba0501a3e4776c9c1894549",
+    "sha1": "363702477a7e3cde0ad136e5fe3f944a99078013",
+    "rights": "Commons API Public domain",
+    "remote_readback": "success, reused",
+    "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51977518247",
+    "actual_checked_pages": [
+      2,
+      4,
+      43,
+      59
+    ]
+  },
+  "caijing": [
+    {
+      "name": "WKXF-1.pdf",
+      "asset": 884019427,
+      "sha256": "a299b454c33892ef49a1d79f2b5fc8ff747afb22ae15c2a7ce6028f1545318f0",
+      "actual_checked_pages": [
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        35,
+        36
+      ]
+    },
+    {
+      "name": "WKXF-2.pdf",
+      "asset": 884019811,
+      "sha256": "0f786f6e868c9dce7203ab5b1cc1a2296aebc6ce63fe0181bff755e7dcd6d",
+      "actual_checked_pages": [
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "caijing_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a02-20261215-v1",
+  "gangmu": {
+    "asset": 923404012,
+    "sha256": "38facd49c76053ee78380c63990a65fbac0cec73f11c8669b08817661d9b417c",
+    "page": "26L",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-gangmu-najda-301-0020-09-v1"
+  },
+  "retrieval_material": "All five existing archived originals/early public image resources checked as applicable, no duplicate upload. CORE exact frozen raw sha tracked in prior source manifest.",
+  "source_baselines": [
+    "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+    "a3d682a79bab272482e6c7911f32aaa41496ac79",
+    "ab6c7e63904140585e2cb3db8e6eacd1b9a97c8e"
+  ]
+}
