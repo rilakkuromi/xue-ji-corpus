@@ -1,0 +1,59 @@
+{
+  "id": "ZG-02",
+  "status": "three_earlier_printed_positions_confirmed_as_strong_parallel",
+  "late": {
+    "asset": 947189695,
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zhegong-complete-20261226-v1",
+    "page": "CADAL02093790 p15, right cols4–6",
+    "text": "《薛氏醫案》中載誤服疏風藥致體麻痰壅狀類中風治以益氣湯加門冬五味而愈可不慎歟",
+    "source_ref": "https://github.com/rilakkuromi/xue-ji-corpus/blob/fd3e5f1bc7f2157c901be1f5e13a941130f0176a/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZHEGONG_20261226/B01/PASSAGES.jsonl"
+  },
+  "early": [
+    {
+      "record_id": "XJ-NKZY-C-V1-P007-1",
+      "source": "1548 內科摘要卷上",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-jiayilu1548-neike-20261226-v1",
+      "pages": [
+        16,
+        17
+      ],
+      "images": [
+        {
+          "name": "pdf-016.jpg",
+          "sha256": "ce0d81fc189c7fc1767fd996117cf41fc823d34c256d3e7b1f8a7ebe8dafa761"
+        },
+        {
+          "name": "pdf-017.jpg",
+          "sha256": "2f0c32fc0fa07a52c0ce737daac1a25906b7843970f8aca05fd8fcf401caac5d"
+        }
+      ],
+      "text": "一儒者素勤苦惡風寒鼻流清涕寒禁嚏噴余曰此脾肺氣虛不能實腠理彼不信服祛風之藥肢體麻倦痰涎自出殊類中風余曰此因風劑耗散元氣陰火乘其土位遂以補中益氣加麥門五味治之而愈"
+    },
+    {
+      "record_id": "XJ05-MYZ-V02-C021",
+      "source": "四庫薛氏醫案卷21（明醫雜著卷二）25a/b",
+      "source_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/f9ac61301a1fcc388b41a05571cf7c3d32a4dee6/research/expansion/xj05-mingyi-zazhu/v02_s04_cases.jsonl",
+      "original": "https://commons.wikimedia.org/wiki/File:CADAL06040567_薛氏醫案·卷二十一~卷二十二.djvu",
+      "sha256": "2acf62b37de16a2b2fa76bbd7128b4818de4ada0b14a6902c733dadd5cd0d0e8",
+      "pages": [
+        51,
+        52
+      ],
+      "text": "○一儒者素勤苦惡風寒鼻流清涕寒慄嚏噴服祛風之藥肢體麻木倦怠痰涎自出殊類中風余以為風劑耗散元氣陰火乘其土位也遂以補中益氣湯加麥門五味治之而安"
+    },
+    {
+      "record_id": "XJ08-MYZ-V04-L0122-C12",
+      "source": "四庫薛氏醫案卷23（明醫雜著卷四）7a/b",
+      "source_url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/a3d682a79bab272482e6c7911f32aaa41496ac79/research/expansion/xj08-extant-case-coverage/batch01/candidates.jsonl",
+      "original": "https://commons.wikimedia.org/wiki/File:CADAL06040568_薛氏醫案·卷二十三~卷二十四.djvu",
+      "sha256": "fd7dcfc438059ae0e3b441911ea5b43350d10fe3aa510b47fe69985eea6a5a72",
+      "pages": [
+        15,
+        16
+      ],
+      "text": "○一儒者素勤苦惡風寒鼻流清涕寒噤噴嚏屬脾肺氣虛反服祛風之藥肢體麻倦痰涎自出殊類風症余以為風劑耗散元氣陰火乘其土位以補中益氣湯加麥門五味子治之而愈"
+    }
+  ],
+  "interpretation": "三個具體早源支持同一來源敘事；黃氏濃縮轉引，不是另一位患者。黃氏接續自述「予腠理素虛」另段；早本實見此前劉孟春與後外舅、後舉人干尚之均分開。保留安／愈、寒禁／慄／噤與噴嚏字序。",
+  "independent_new_case": false
+}
