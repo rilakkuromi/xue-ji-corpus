@@ -1221,3 +1221,6 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-26 13:30｜卷45–46补齐原图与案界
 [交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/bbd2de4c83e95a3dc88a04d89143c0b32bf3d3c8/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WYG44_CROSSWITNESS_20261226/B02_V45_V46/README.md)。卷45 12条、卷46 18条原图案界核对完成，均为既有XJ04记录，累计卷44–46 48条。原件复用CADAL06040578已验收私库资产，限流后用本地DjVuLibre直接解码已下载原始字节，完成此前缺少的5幅。L0243/L0085跨卷高度平行，卷46明载不月而痊；L0284案末而康之后为反事实评论而非死亡；L0246胃/胷保留疑读。完整电子文及原页逐条映射，未作全文终校，不改XJ04。下一轮继续优先未获正文/原件及真实缺失患者叙事，不重复泛搜受阻刻本。主线接收尚未确认。
+
+## 2026-12-26 14:00自动轮｜保嬰撮要續集序具名腸癰案
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/fbee7bc893c79add53ce7a4dc003ffb6d43dd15c/research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_PREFACE_20261226/README.md)。本轮发现并逐图实阅NA06104卷首二四幅：溫景葵亲署嘉靖己未序，初识薛于丙辰，丁巳（1557）本人患腸癰，杜门三月餘，立齋朝夕诊视，未记录具体药方或最终疗效。此为明确患者及医者的原始自述，非普通医论，暂未确认独立新案。冻结CORE 9.6MB及主线29候选/叙事文件2,426,631字符精确名/词无命中，不替代全库去重。原图在识典读者可逐页重现，未取得允许归档的原始图字节；三比较PDF实取但非目标序（卷10–11 p69/70直接，NLC卷11 p15标原件短缺），不冒称原件入库。两文件远端回读一致。主线HEAD B87未确认接收。下一轮优先搜尚未纳入正文的具名医案见证，包括序跋及同时人记载；不重复本轮对照图或将未见证原件冒充已获。
