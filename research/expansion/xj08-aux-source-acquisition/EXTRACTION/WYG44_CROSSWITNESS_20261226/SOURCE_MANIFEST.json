@@ -1,0 +1,44 @@
+{
+  "obtained": "2026-12-26",
+  "assets": [
+    {
+      "title": "薛氏醫案·卷四十四至四十六",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/85291438",
+      "format": "DJVU",
+      "pages": 125,
+      "bytes": 2838810,
+      "sha1": "59fcb40a0f9333a098484f4e6d5f93feacccf1bb",
+      "sha256": "7584291607d804dc2bb3f2ce76cad692dc472b2656dbdf711288bed0b194ac01",
+      "asset_id": 944578631,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-cadal06040578-20261226-v1",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51900935025",
+      "licence": "Commons public domain; CADAL Zhejiang University"
+    },
+    {
+      "title": "胎產心法 下卷1",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/127086607",
+      "format": "PDF",
+      "pages": 154,
+      "bytes": 32714854,
+      "sha1": "eaddef7575185e4e8370bc9ee36abad090c7da08",
+      "sha256": "fa45bdf05bf2ae7152d5aec78cca4c2620914606541dec1d6d74c5422f49eeb8",
+      "asset_id": 944571204,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-taichan-20261226-v1",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51900727975",
+      "licence": "Commons public domain"
+    },
+    {
+      "title": "薛氏醫案二十四種 婦人良方 卷14–20",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/127171154",
+      "format": "PDF",
+      "pages": 76,
+      "bytes": 42849323,
+      "sha1": "9b0184a7c4f905c309583f16d3531a9d2284bbb6",
+      "sha256": "1a8ac39ef8a4dbfc28d12c366c8aecfd2dd25476eb1677cdfdbbe1e3210143f1",
+      "asset_id": 944571332,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-furen-20261226-v1",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51900729567",
+      "licence": "Commons public domain"
+    }
+  ]
+}
