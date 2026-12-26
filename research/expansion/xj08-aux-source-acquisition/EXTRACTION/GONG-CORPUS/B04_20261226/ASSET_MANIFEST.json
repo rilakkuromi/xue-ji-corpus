@@ -1,0 +1,91 @@
+{
+  "workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51872033535",
+  "total_pages": 570,
+  "total_bytes": 177089321,
+  "files": [
+    {
+      "name": "SSID-13388056.pdf",
+      "sha256": "f86f352a907a1da799a787e9931b19b02194d4e14fa3b55459760e11e91f7774",
+      "bytes": 20548294,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/SSID-13388056_%E8%90%AC%E7%97%85%E5%9B%9E%E6%98%A5_%E5%8D%B76.pdf",
+      "pdf_pages": 76,
+      "source_sha1": "e42db8bf6fe4f6f36f3aa5c8b4c0daa85886eb53",
+      "asset_id": 943587638,
+      "private_asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gong-b04-20261226-g1-v1/SSID-13388056.pdf",
+      "license": "Commons Public domain; historical facsimile",
+      "source_check": "local exact SHA1 and SHA256; runner independent fetch and release re-download cmp",
+      "acquired": "2026-12-26",
+      "edition": "SSID historical scan; actual printed text checked; precise edition not yet established"
+    },
+    {
+      "name": "SSID-13388101.pdf",
+      "sha256": "5ad7006804e38183ed9b1f933acd7a1d50c93c185a859bc4d7a310a8c533eb02",
+      "bytes": 30324754,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/SSID-13388101_%E5%A3%BD%E4%B8%96%E4%BF%9D%E5%85%83_%E5%BA%9A%E9%9B%867%E5%8D%B7.pdf",
+      "pdf_pages": 128,
+      "source_sha1": "eefc2505d62b17c08502c45e83843bad7ec98fc0",
+      "asset_id": 943587640,
+      "private_asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gong-b04-20261226-g1-v1/SSID-13388101.pdf",
+      "license": "Commons Public domain; historical facsimile",
+      "source_check": "local exact SHA1 and SHA256; runner independent fetch and release re-download cmp",
+      "acquired": "2026-12-26",
+      "edition": "SSID historical scan; actual printed text checked; precise edition not yet established"
+    },
+    {
+      "name": "SSID-13388103.pdf",
+      "sha256": "2d4d64464f85f8e51c9865fbe7667b3b531a41daabf0a1b181b2e3146767afa1",
+      "bytes": 23499288,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/SSID-13388103_%E5%A3%BD%E4%B8%96%E4%BF%9D%E5%85%83_%E5%A3%AC%E9%9B%869%E5%8D%B7.pdf",
+      "pdf_pages": 100,
+      "source_sha1": "e807539947983380c5d4e8b86a595b3ff7ffebb9",
+      "asset_id": 943587181,
+      "private_asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gong-b04-20261226-g2-v1/SSID-13388103.pdf",
+      "license": "Commons Public domain; historical facsimile",
+      "source_check": "local exact SHA1 and SHA256; runner independent fetch and release re-download cmp",
+      "acquired": "2026-12-26",
+      "edition": "SSID historical scan; actual printed text checked; precise edition not yet established"
+    },
+    {
+      "name": "NTL-9900015269.pdf",
+      "sha256": "2fdea61d6a8f3399a3adf0ae782fc46496db73b4174c08b4abfb152420bafccd",
+      "bytes": 38656224,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/NTL-9900015269_%E6%A0%A1%E8%A8%BB%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9_v.3.pdf",
+      "pdf_pages": 114,
+      "source_sha1": "5f3ed1b2b22a872aa486f6ab94da57c9774bd0c9",
+      "asset_id": 943587188,
+      "private_asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gong-b04-20261226-g2-v1/NTL-9900015269.pdf",
+      "license": "Commons Public domain; historical facsimile",
+      "source_check": "local exact SHA1 and SHA256; runner independent fetch and release re-download cmp",
+      "acquired": "2026-12-26",
+      "edition": "民國二十六年十一月（1937）大東書局《中國醫學大成》初版，曹炳章主編；不是早期明刻本"
+    },
+    {
+      "name": "NTL-9900015254.pdf",
+      "sha256": "4f56a4c30bd240979a827d81c7cdf5d91777e73f1b92c4ad1c3f937b8d097f1c",
+      "bytes": 32546538,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NTL-9900015254_%E6%A0%A1%E8%A8%BB%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9_v.8.pdf",
+      "pdf_pages": 80,
+      "source_sha1": "00941ee487c6de233df677d53917a898a3981121",
+      "asset_id": 943587107,
+      "private_asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gong-b04-20261226-g3-v1/NTL-9900015254.pdf",
+      "license": "Commons Public domain; historical facsimile",
+      "source_check": "local exact SHA1 and SHA256; runner independent fetch and release re-download cmp",
+      "acquired": "2026-12-26",
+      "edition": "民國二十六年十一月（1937）大東書局《中國醫學大成》初版，曹炳章主編；不是早期明刻本"
+    },
+    {
+      "name": "WUL-ya09-00584-0034.pdf",
+      "sha256": "52b0ab7ea0ef68023b5af259005b9ce15b77b40915fc9e4ace1407acff046b56",
+      "bytes": 31514223,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/WUL-ya09_00584_0034_%E5%A4%96%E7%A7%91%E5%BF%83%E6%B3%95_2.pdf",
+      "pdf_pages": 72,
+      "source_sha1": "c58e0a25fa2e8be5b727f4a515287b75fa371af4",
+      "asset_id": 943587110,
+      "private_asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gong-b04-20261226-g3-v1/WUL-ya09-00584-0034.pdf",
+      "license": "Commons Public domain; historical facsimile",
+      "source_check": "local exact SHA1 and SHA256; runner independent fetch and release re-download cmp",
+      "acquired": "2026-12-26",
+      "edition": "早稻田 ya09 00584，外科心法第2册卷4–7；不另推定刊年"
+    }
+  ]
+}
