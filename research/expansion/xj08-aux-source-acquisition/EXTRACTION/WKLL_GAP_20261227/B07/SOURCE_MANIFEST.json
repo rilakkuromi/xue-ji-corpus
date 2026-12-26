@@ -1,0 +1,93 @@
+{
+  "acquisition_date": "2026-12-27",
+  "new_assets": [
+    {
+      "filename": "NLC892-411999012538-82235-YFLJ177.pdf",
+      "sha256": "3b2d28e95c25c43770ca107cd9acddcb4707749b1dc5f43eabe6c9b3d5532a8c",
+      "bytes": 25285046,
+      "pages": 88,
+      "actual_volume": 175,
+      "asset_id": 948241691,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/NLC892-411999012538-82235_%E9%86%AB%E6%96%B9%E9%A1%9E%E8%81%9A_%E7%AC%AC177%E5%86%8A.pdf",
+      "rights": "Commons public-domain mechanical scan",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-yifang-two-20261227-v1",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51997680289",
+      "verify": "private; independent download cmp and SHA succeeded",
+      "examined": "PDF1卷端、35–36案文、88卷終"
+    },
+    {
+      "filename": "NLC892-411999012538-82355-YFLJ187.pdf",
+      "sha256": "1070fd8cba0d9b9e8056d11bd56b464b73cfb0e092b4b446e5606aba4038a046",
+      "bytes": 27500340,
+      "pages": 103,
+      "actual_volume": 185,
+      "asset_id": 948241694,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/NLC892-411999012538-82355_%E9%86%AB%E6%96%B9%E9%A1%9E%E8%81%9A_%E7%AC%AC187%E5%86%8A.pdf",
+      "rights": "Commons public-domain mechanical scan",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-yifang-two-20261227-v1",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51997680289",
+      "verify": "private; independent download cmp and SHA succeeded",
+      "examined": "PDF1卷端、47–48案文、103卷終"
+    },
+    {
+      "filename": "NLC011-411999023584-547-WKLL4.pdf",
+      "sha256": "e1f5a340aa05f5fbb39a8803326cd2da5c2f981c5745699d23b0a0818adba711",
+      "bytes": 10967525,
+      "pages": 37,
+      "actual_volume": 4,
+      "asset_id": 948269384,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/NLC011-411999023584-547_%E5%A4%96%E7%A7%91%E7%90%86%E4%BE%8B_%E7%AC%AC4%E5%86%8A.pdf",
+      "rights": "Commons public-domain mechanical scan",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wkll-v4-two-20261227-v1",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51998472335",
+      "verify": "private; independent download cmp and SHA succeeded",
+      "examined": "PDF2卷端、20–21案文、36卷終"
+    },
+    {
+      "filename": "ZJLib-62836c21d8147868cc532690-4-WKLL.pdf",
+      "sha256": "b3cbbf13fdd30f2ca67d6ff5f1c4b57cf5e5b8bc0c2614616c8914088947aaea",
+      "bytes": 41199570,
+      "pages": 84,
+      "actual_volume": 4,
+      "asset_id": 948269387,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/ZJLib-62836c21d8147868cc532690-4_%E5%A4%96%E7%A7%91%E7%90%86%E4%BE%8B%E4%B8%83%E5%8D%B7%E9%99%84%E6%96%B9%E4%B8%80%E5%8D%B7_%E7%AC%AC4%E5%86%8A.pdf",
+      "rights": "Commons public-domain mechanical scan",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wkll-v4-two-20261227-v1",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51998472335",
+      "verify": "private; independent download cmp and SHA succeeded",
+      "examined": "PDF9卷端、43–44有案、47–48無案、83–84封底"
+    }
+  ],
+  "reused": [
+    {
+      "asset_id": 927300635,
+      "filename": "SSID-12152257-Mingyi-leian-v9-10.pdf",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b37-20261223-v1",
+      "sha256": "b02c34687c627102d4d1f51e33b260714cd11219a46ad584814871854079701c",
+      "bytes": 54790167,
+      "pages": 109,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/SSID-12152257_%E5%90%8D%E9%86%AB%E9%A1%9E%E6%A1%88_%E5%8D%B79-10.pdf",
+      "verification": "current duplicate guard confirms same remote digest (run 51997872622 stopped before upload); prior Action 51308323443 verified independent download",
+      "examined": "PDF1封面、2卷九、66、77、109末頁"
+    },
+    {
+      "filename": "WKXF-1.pdf",
+      "sha256": "a299b454c33892ef49a1d79f2b5fc8ff747afb22ae15c2a7ce6028f1545318f0",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a02-20261215-v1",
+      "examined": "PDF15R–L"
+    },
+    {
+      "filename": "NCL-06028 外科理例.pdf",
+      "sha256": "127849a80b5ce7b6b4ec95405ef1a4c4c35f59073830073d877df471e6cce0cd",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl06028-wkll-20261222-v1",
+      "examined": "PDF130L–131R"
+    }
+  ],
+  "not_archived": [
+    {
+      "filename": "CADAL06050660 外科理例·卷三~卷四.djvu",
+      "reason": "本輪只下載作候選，尚無新增圖證；不計歸檔，不重複已取得有案/無案見證",
+      "sha256": "a437fcfba5f1e04f258cb03dc18c5c6e7d50285d031856ff76fbb1de5c79b29f"
+    }
+  ]
+}
