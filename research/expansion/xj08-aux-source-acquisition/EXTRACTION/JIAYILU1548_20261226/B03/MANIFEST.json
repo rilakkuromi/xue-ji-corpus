@@ -1,0 +1,23 @@
+{
+  "source_asset": 945988875,
+  "release": "xj08-aux-jiayilu1548-neike-20261226-v1",
+  "source_page_range": [
+    9,
+    21
+  ],
+  "reviewed_case_narratives": 28,
+  "context_records": 3,
+  "source_images_verified_by_previous_batch": true,
+  "files": [
+    {
+      "name": "CASES.jsonl",
+      "bytes": 28933,
+      "sha256": "14f999626826c2d20d91b5752cbe87546f5e650aa60db529c6acfd5891980e85"
+    },
+    {
+      "name": "CONTEXT.jsonl",
+      "bytes": 2082,
+      "sha256": "26966556c55eba1551a5703535a31791866f91a95c5c0d4e9a52424048a92058"
+    }
+  ]
+}
