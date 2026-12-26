@@ -1,0 +1,47 @@
+[
+  {
+    "name": "SSID-12656664.pdf",
+    "pages": 114,
+    "bytes": 68337597,
+    "sha256": "9506b68271b3d71d9b75c1580a389f42b9ab639125fa71435f6a05db12e29801",
+    "asset_id": 945723174,
+    "source": "https://commons.wikimedia.org/wiki/File:SSID-12656664_齊氏醫案_卷3-4.pdf",
+    "tag": "xj08-aux-qi-yian-20261226-v1",
+    "run": 51932088674,
+    "scope": "比較冊卷三四；非目標卷五，不宣稱已核全部案例",
+    "rights": "Commons Public domain",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-qi-yian-20261226-v1",
+    "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51932088674",
+    "verification_result": "遠端獨立下載，cmp及SHA256與本地原件一致"
+  },
+  {
+    "name": "SSID-12656665.pdf",
+    "pages": 64,
+    "bytes": 38381901,
+    "sha256": "4f77936c03764454b94ce85455116e78829261016731af4e3b465de7c747ecc5",
+    "asset_id": 945732375,
+    "source": "https://commons.wikimedia.org/wiki/File:SSID-12656665_齊氏醫案_卷5.pdf",
+    "tag": "xj08-aux-qi-yian-v5-20261226-v1",
+    "run": 51932329498,
+    "scope": "卷五20、25–26頁四案原圖首次核查",
+    "rights": "Commons Public domain",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-qi-yian-v5-20261226-v1",
+    "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51932329498",
+    "verification_result": "遠端獨立下載，cmp及SHA256與本地原件一致"
+  },
+  {
+    "name": "SSID-12654390.pdf",
+    "pages": 138,
+    "bytes": 53308255,
+    "sha256": "7ae4c7c21518d8016731b3cb4bb3e65aec8a925535f442165fae94aeb4ebb0d9",
+    "asset_id": 945739179,
+    "source": "https://commons.wikimedia.org/wiki/File:SSID-12654390_馮氏錦囊秘錄八種_卷15-16.pdf",
+    "tag": "xj08-aux-feng-jinnang-20261226-v1",
+    "run": 51932486130,
+    "scope": "卷十六102–103兩患者精讀",
+    "rights": "Commons Public domain",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-feng-jinnang-20261226-v1",
+    "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51932486130",
+    "verification_result": "遠端獨立下載，cmp及SHA256與本地原件一致"
+  }
+]
