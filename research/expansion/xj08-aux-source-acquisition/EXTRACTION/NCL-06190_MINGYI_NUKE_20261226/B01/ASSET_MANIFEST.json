@@ -1,0 +1,26 @@
+{
+  "file": "NCL-06190.pdf",
+  "library": "臺灣國家圖書館",
+  "call_number": "06190",
+  "catalog": "https://catalog.digitalarchives.tw/item/00/08/67/b3.html",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/NCL-06190_%E5%90%8D%E9%86%AB%E5%A5%B3%E7%A7%91%E6%96%B9%E8%AB%96%E6%B2%BB%E9%A9%97.pdf",
+  "source_file_page": "https://commons.wikimedia.org/wiki/File:NCL-06190_名醫女科方論治驗.pdf",
+  "edition": "明萬曆戊午（1618）豫章劉一燦重刊本",
+  "physical_volumes": "二卷四冊",
+  "original_scan_pages": 139,
+  "bytes": 34730941,
+  "sha1": "2754f32485b47bed6155071ee1e862736aac5322",
+  "sha256": "7d6e6497e3e359e4177abd9df1c72d4fb4b6c680fab699d54595181957d8443f",
+  "rights": "Commons original scan Public domain; linked catalog metadata CC BY-NC-ND; original PDF not altered, archived privately",
+  "asset_id": 945370799,
+  "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-ncl06190-20261226-v1/NCL-06190.pdf",
+  "verification": {
+    "workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51922957964",
+    "job": 160534344180,
+    "source_sha1": true,
+    "source_sha256": true,
+    "remote_cmp": true,
+    "remote_sha256": true
+  },
+  "retrieved_at": "2026-12-26"
+}
