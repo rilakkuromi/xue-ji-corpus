@@ -1,0 +1,34 @@
+{
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-yitong-yhan-20261227-v1",
+  "archive_action": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51972889541",
+  "verified_at_utc": "2026-12-26T16:08:32Z",
+  "assets": [
+    {
+      "file": "SSID-12129262.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/SSID-12129262_%E9%86%AB%E9%80%9A_%E5%8D%B74.pdf",
+      "bytes": 46359780,
+      "sha": "841100366ce50df63f6572e67d1c5659f2ae15dadf4e3f5564ef5078ea2fbce3",
+      "pages": 127,
+      "asset_id": 947336684,
+      "rights": "Commons historical PD-scan metadata and actual old printed pages; file bytes and SHA1 verified",
+      "scope": "醫通卷四，p2肺癰首，p99–100兩婦案，p101掃描拖影不可讀，原檔照留；版本年份未明"
+    },
+    {
+      "file": "SSID-12170022.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/SSID-12170022_%E5%AF%A9%E8%A6%96%E7%91%A4%E5%87%BD_%E9%86%AB%E6%A1%88.pdf",
+      "bytes": 98927596,
+      "sha": "c1a10aeab1fd82de0f008c0232479796a38f82fd33592c3d00f7022977b59888",
+      "pages": 219,
+      "asset_id": 947336677,
+      "rights": "Commons historical PD-scan metadata and actual old printed pages; file bytes and SHA1 verified",
+      "scope": "1914民國三年上海章福記書局印，PDF2–3題牌與刊記, p15前賢醫案，p219卷末；不聲稱六卷全本"
+    }
+  ],
+  "excluded": {
+    "file": "SSID-10858710.pdf",
+    "bytes": 42071160,
+    "sha256": "5256eec730ba18f27f4a7dc6cad01f8329e4334a2ca2ead134443035a71372ff",
+    "reason": "現代中國醫學大成續集，PDF1–3現代編輯及出版說明，且八部古籍合冊；不整件歸檔。有1914原版直接證據，毋須另傳。"
+  },
+  "reused": "1548 SSID12152874/75 明刻機械影印歷史頁原物已私庫，不重傳"
+}
