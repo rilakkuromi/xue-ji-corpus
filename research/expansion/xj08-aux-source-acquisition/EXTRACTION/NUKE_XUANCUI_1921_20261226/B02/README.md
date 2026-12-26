@@ -13,4 +13,4 @@ PDF64「新產蟲痛案」明印薛立齋，且正文寫「薛進」。但郭茂
 - [《沈氏女科輯要》卷下](https://ctext.org/wiki.pl?chapter=990254&if=gb)
 - [私庫原件及遠端驗證](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-nuke-xuancui-20261226-v1)
 
-PDF91對早期產婦腹中塊痛案大幅縮寫；PDF22省略早期異文；PDF54、71已知CORE平行。PDF67假設薛氏治法不等於親診，排除。完整患者敘事在cases.jsonl；PDF64方藥夾文保留在原圖，暫未納入案文字段。歷史文獻研究資料，不作臨床建議。主線仍須獨立接收及判定，未改既有案號。
+PDF91對早期產婦腹中塊痛案大幅縮寫；PDF22省略早期異文；PDF54、71已知CORE平行。PDF67假設薛氏治法不等於親診，排除。完整患者敘事在cases.jsonl；PDF64方藥夾文依原頁轉錄，不另計一案。歷史文獻研究資料，不作臨床建議。主線仍須獨立接收及判定，未改既有案號。
