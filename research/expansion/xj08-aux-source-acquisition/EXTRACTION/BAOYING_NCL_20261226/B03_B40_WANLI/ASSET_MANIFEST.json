@@ -1,0 +1,18 @@
+{
+  "title": "保嬰全書",
+  "catalogue": "臺灣國家圖書館 304.1 06017",
+  "edition": "萬曆刊本（序萬曆癸未、甲申、十七年己丑；全書末跋庚寅）",
+  "image_source": "https://commons.wikimedia.org/wiki/File:NCL-06017_1_%E4%BF%9D%E5%AC%B0%E5%85%A8%E6%9B%B8.pdf",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/NCL-06017_1_%E4%BF%9D%E5%AC%B0%E5%85%A8%E6%9B%B8.pdf",
+  "filename": "NCL-06017-1.pdf",
+  "rights": "Commons metadata LicenseShortName and UsageTerms: Public domain; mechanical scan of Ming original, NCL credit",
+  "bytes": 110458406,
+  "pdf_pages": 1000,
+  "sha1": "4c5029685f8ca483fc7c6e76ba24a0b9047a8059",
+  "sha256": "9d68398bfcdcd5bca0584fdc2977c2833c086c33981e1b7c7369d73d3e42af12",
+  "private_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-baoying-ncl-20261226-v1",
+  "asset_id": 945124608,
+  "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-baoying-ncl-20261226-v1/NCL-06017-1.pdf",
+  "verification_action": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51916190892",
+  "verification": "local SHA1 matches Commons; SHA256 and bytes matched on GitHub runner, uploaded and independently downloaded, cmp and SHA256 success. Private status verified. Reuses part 2 already archived; both scan files now in same release. Physical <leaf> completeness not guaranteed."
+}
