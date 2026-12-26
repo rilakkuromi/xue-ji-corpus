@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-26",
+  "originals": [
+    {
+      "id": "SH-WKSY",
+      "asset_id": 925445047,
+      "name": "Shanghai-Waike-Shuyao-4.pdf",
+      "sha256": "13a7c23d29f8a786803aff2b5241ad81ea2a858f1928bafdd6d94677a792da59",
+      "sha1": "fb843e7b4535b86f295de1ace8399d11eda7f414",
+      "bytes": 12096602,
+      "pages": 199,
+      "source": "https://commons.wikimedia.org/wiki/File:Shanghai_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81%E5%9B%9B%E5%8D%B7.pdf",
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-wei-zhuangqu-20261223-v1/Shanghai-Waike-Shuyao-4.pdf",
+      "run": 51897116870,
+      "status": "reused_prior_B17",
+      "rights": "PD-old; Commons Shanghai Library scan",
+      "version": "吳郡立齋薛己著，姪勉學校錄；隆慶辛未沈啟原序，並非據序日期即定為隆慶原刻"
+    },
+    {
+      "id": "NCL-WKSY",
+      "name": "wksy-ncl-0005.pdf",
+      "asset_id": 866037026,
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "sha1": "7201ba3a0029e4c5fee87355fe99562e95568817",
+      "bytes": 50231558,
+      "pages": 201,
+      "source": "https://commons.wikimedia.org/wiki/File:NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/wksy-ncl-0005.pdf",
+      "run": 51897678959,
+      "status": "reused_CORE_160",
+      "rights": "public-domain scan; existing authorized private archived source",
+      "version": "日本承應3年，古吳薛己著，後學周宥校（卷三PDF96L，校者末字待核）"
+    },
+    {
+      "id": "NLC-BIO",
+      "asset_id": 944460733,
+      "name": "NLC892-411999031736-147865.pdf",
+      "sha256": "d0eb6c97fe2c4bd4c310335e2880ac8f0c5612fd215087638a8bf362278936c2",
+      "sha1": "81c4e15f779234ea81759812b63c07c6d3e68f40",
+      "bytes": 28861081,
+      "pages": 93,
+      "source": "https://commons.wikimedia.org/wiki/File:NLC892-411999031736-147865_%E9%90%AB%E5%9C%8B%E6%9C%9D%E5%90%8D%E5%85%AC%E7%BF%B0%E8%97%BB%E8%B6%85%E5%A5%87_%E7%AC%AC3%E5%86%8A.pdf",
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-shanghai-wksy-bio-20261226-v1/NLC892-411999031736-147865.pdf",
+      "run": 51897465941,
+      "status": "new_verified",
+      "rights": "PD-old-100-expired; Commons NLC scan",
+      "version": "明徐宗夔輯，第三冊卷10、11，目錄PDF2L"
+    }
+  ]
+}
