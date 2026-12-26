@@ -1,0 +1,72 @@
+{
+  "date_cst": "2026-12-27",
+  "private_verified": true,
+  "archive_action": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51987365848",
+  "archive_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wkll-three-witnesses-20261227-v1",
+  "assets": [
+    {
+      "name": "NLC011-411999023584-546.pdf",
+      "id": 947881937,
+      "bytes": 10708967,
+      "sha256": "b7813d7b9d73d3c98af53822b50736ac4937949cdda2937de3550ec06b4060cc",
+      "sha1": "3efdc349fd9b99603ad152d05f861d0b59e2e9fe",
+      "pages": 36,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/NLC011-411999023584-546_%E5%A4%96%E7%A7%91%E7%90%86%E4%BE%8B_%E7%AC%AC3%E5%86%8A.pdf",
+      "catalog_location": "國圖14012，PDF2L卷三上、21R殘句、34L卷三終",
+      "edition": "明嘉靖刊本，據館藏掃描著錄",
+      "rights": "Commons PD-scan/public domain; watermarks retained",
+      "remote_validation": "actual independent release download, cmp and SHA-256 successful"
+    },
+    {
+      "name": "ZJLib-62836c21d8147868cc532690-3.pdf",
+      "id": 947881945,
+      "bytes": 40223185,
+      "sha256": "ee794509fa733c613af35e4efc05a59b0c20cb014e9088f632a5e2d380bbf854",
+      "sha1": "ffc6d46186d539b2b80991fbbb259d512f3b1cf1",
+      "pages": 82,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/ZJLib-62836c21d8147868cc532690-3_%E5%A4%96%E7%A7%91%E7%90%86%E4%BE%8B%E4%B8%83%E5%8D%B7%E9%99%84%E6%96%B9%E4%B8%80%E5%8D%B7_%E7%AC%AC3%E5%86%8A.pdf",
+      "catalog_location": "浙江圖書館甲登記號010951，PDF9卷三上、46殘句、73卷三終",
+      "edition": "明嘉靖刊本，據館藏掃描著錄",
+      "rights": "Commons PD-scan/public domain; watermarks retained",
+      "remote_validation": "actual independent release download, cmp and SHA-256 successful"
+    }
+  ],
+  "reused": [
+    {
+      "asset_id": 920862383,
+      "name": "NCL-06028.pdf",
+      "bytes": 113125465,
+      "sha256": "127849a80b5ce7b6b4ec95405ef1a4c4c35f59073830073d877df471e6cce0cd",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl06028-wkll-20261222-v1",
+      "pages": 313
+    },
+    {
+      "asset_id": 884019427,
+      "name": "WKXF-1.pdf",
+      "bytes": 16467550,
+      "sha256": "a299b454c33892ef49a1d79f2b5fc8ff747afb22ae15c2a7ce6028f1545318f0",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a02-20261215-v1",
+      "pages": 46
+    }
+  ],
+  "electronic_sources": [
+    {
+      "work": "外科理例",
+      "url": "https://jicheng.tw/tcm/book/外科理例/index.html",
+      "sha256": "d0c9a31f263e11a1d637ad32118399bdf903d9b67cac009424aa6b463e741203",
+      "bytes": 1086960
+    },
+    {
+      "work": "外科心法",
+      "url": "https://jicheng.tw/tcm/book/立齋外科心法/index.html",
+      "sha256": "89f680aa345acc6305ffa123f0cc36061db4fd2f68fd282492df3af856295de1",
+      "bytes": 632923
+    },
+    {
+      "work": "證治準繩",
+      "url": "https://github.com/kanripo/KR3e0078/blob/1c2e07fc6926d414b27425a2edc3865776cfc3a4/KR3e0078_108.txt",
+      "sha256": "04648390b3028520d8ce995e076250f21509e0d8c5f3352431fdf6666e3b7291",
+      "bytes": 70814
+    }
+  ]
+}
