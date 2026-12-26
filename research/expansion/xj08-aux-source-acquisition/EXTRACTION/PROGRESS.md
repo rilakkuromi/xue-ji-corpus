@@ -1351,3 +1351,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-27 06:00自动轮｜重要書目糾偏：《醫學指南》十卷不是可靠薛氏真著
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/0c36387cb14ffe8803692616b9bad0fe75aaff4b/research/expansion/xj08-aux-source-acquisition/EXTRACTION/YIXUE_ZHINAN_20261227/README.md)。Japan Search實際API查得NAJDA母目1079716子026-0009及八冊537圖像canvas，9原始IIIF metadata HTTP200全取得、SHA及遠端逐字回讀相同。**實讀中華書局海外中醫古籍庫1594994同館同號專業鑑別：明刊十卷實為周禮《醫聖階梯》原版改換序及題署，凡例首及卷一末仍留原書名。此前傳為薛己佚著的《醫學指南》不能直接納入薛氏真著；建議隔離偽託層，僅如明署轉引薛案另行定向提取。** 原圖地址403、官網瀏覽器403，出版社閱讀頁明示暫無權限，圖像0、案文0，不冒稱原件取得。此非一般書目堆積，是正確排除一整部十卷誤署的來源證據；原圖條件恢復只需核凡例、卷首、卷末及周禮對照葉，不為此整書轉錄；兩指定受阻本不復泛搜。主線HEAD仍B87未確認接收，未改main或主線。下一輪繼續可實取的高價值文獻及醫案全文。
+
+
+## 2026-12-27 06:30自动轮｜女科經綸原件及8处患者叙事来源纠偏
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/75b3426509f7dd95c78643f3ec1ecff22660882d/research/expansion/xj08-aux-source-acquisition/EXTRACTION/NVKE_JINGLUN_20261227/B01/README.md)。CADAL七個原始DjVu共619頁，八卷卷端及卷末實見，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-nkjl-20261227-v1)與Action52019054221獨立下載cmp/SHA通過。電子全文1027個DOM段、153名命中；8處原圖患者敘事/轉述與較早完整電子案文對照，非新增獨立患者。鬼胎與產後血崩晚文將稍愈寫為愈，刪後續病程；胡成甫之內、方健甫之內、王大成之內復名，同一段兩崩者分開，妊婦悲哀案不連前一陳良甫診案；陰冷及陰挺保留時間與字詞差異。四檔固定回讀一致。尚未全書逐圖，下一輪可集中153名命中中未核真實患者敘事或其他未取得高價值原文，避免抄一般方論。主線B87仍待明確接收；兩指定受阻刻本不重複泛搜。
