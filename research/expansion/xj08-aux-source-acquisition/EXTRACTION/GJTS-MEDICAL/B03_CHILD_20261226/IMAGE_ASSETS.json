@@ -1,0 +1,50 @@
+[
+  {
+    "id": 925647439,
+    "title": "GJTS physical volume 461, ART478",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gujin_Tushu_Jicheng,_Volume_461_(1700-1725).djvu",
+    "pages": 125,
+    "bytes": 22402483,
+    "sha256": "85ec0e68a5e315c58690515d936a33be9f580f82efb81b9e9c1ba5c557d34373",
+    "sha1": "8a5547df3ba0ee24894443a2720a5d2d247cc787",
+    "status": "既有原件B19；不重傳，獨立復取SHA成功",
+    "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b19-20261223-v1/gjts-461.djvu",
+    "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51894134125",
+    "viewed": [
+      2,
+      30,
+      31,
+      32,
+      33
+    ],
+    "derivative_hashes": {
+      "31": "5e58820b413751a6995aa8c5554927151f76b4442e7edd20857f7a65828033ce",
+      "32": "c36835cb95122d6d38087d33771909ad5da730a6abb967a4bf3ae39678b1b6d6",
+      "33": "9b8edb09f69a40ddb6d9d6304ed003e4120056b722b7c88afa2f197371a73dd9"
+    }
+  },
+  {
+    "id": 944355349,
+    "title": "重校宋竇太師瘡瘍經驗全書第十一冊，卷十二奇證",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CADAL02093484_%E9%87%8D%E6%A0%A1%E5%AE%8B%E7%AB%87%E5%A4%AA%E5%B8%AB%E7%98%A1%E7%98%8D%E7%B6%93%E9%A9%97%E5%85%A8%E6%9B%B8%EF%BC%88%E5%8D%81%E4%B8%80%EF%BC%89.djvu",
+    "pages": 116,
+    "bytes": 2666218,
+    "sha256": "183ddc653a69398e635636a419d5c753b52e558f45961e9bfbfe2e89f680dca1",
+    "sha1": "55f9fb2873d3e9468db3d1f3afc5cca334d03796",
+    "status": "新增實物原件、公版、獨立遠端下載SHA成功",
+    "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-dou-cangyang-20261226-v1/CADAL02093484.djvu",
+    "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51894386384",
+    "viewed": [
+      1,
+      2,
+      50,
+      70,
+      116
+    ],
+    "derivative_hashes": {
+      "2": "3e786dd115c60b9c5f9eacce96329894ad289c228a4844f05d117ea32183aceb",
+      "50": "59cc26b6c12bcc1c848b6f05ac2bc3a64142bdabc004465600a297d71bab0842",
+      "70": "ba1972e0c51cc4e678cd7594fc05973997ee83f45ba42395a3bc996eb485a1b6"
+    }
+  }
+]
