@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-26",
+  "acquisitions": [
+    {
+      "filename": "SSID-12654391.pdf",
+      "pages": 117,
+      "bytes": 46325890,
+      "sha256": "50a3ee2eb50c5d1bd00e1ee3f428355290a972616e5c41db024ff74db65453f9",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4f/SSID-12654391_%E9%A6%AE%E6%B0%8F%E9%8C%A6%E5%9B%8A%E7%A7%98%E9%8C%84%E5%85%AB%E7%A8%AE_%E5%8D%B717.pdf",
+      "right": "Commons PD historical scan",
+      "asset_id": 945838218,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-feng-jinnang-v17-20261226-v1",
+      "workflow_run": 51935057433,
+      "remote_hash_verified": true,
+      "reviewed_pages": [
+        84,
+        99
+      ]
+    },
+    {
+      "filename": "NLC011-008434118-991.pdf",
+      "pages": 136,
+      "bytes": 38809823,
+      "sha256": "16a9e050d7dcfe2e1b690199945ae7c78edfde56b368df433eba14caa16500c8",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f3/NLC011-008434118-991_%E6%96%B0%E9%90%AB%E6%B5%B7%E4%B8%8A%E9%86%AB%E5%AE%97%E5%BF%83%E9%A0%98%E5%85%A8%E5%B8%99_%E7%AC%AC18%E5%86%8A.pdf",
+      "right": "Commons PD historical scan",
+      "asset_id": 945865744,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-vietnam-yizong-20261226-v1",
+      "workflow_run": 51935768785,
+      "remote_hash_verified": true,
+      "reviewed_pages": [
+        2,
+        33,
+        34
+      ]
+    }
+  ],
+  "reused": [
+    {
+      "name": "NCL-06248-0001",
+      "bytes": 172033050,
+      "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/13/NCL-06248-0001_%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9.pdf",
+      "reviewed_pages": [
+        542
+      ],
+      "verification": "本輪重取來源原件並同XJ04已驗收哈希核對，不重複歸檔",
+      "prior_research": "https://github.com/rilakkuromi/xue-ji-corpus/tree/f12f3d1f225336c576fce03026c8b88e6089d687/research/expansion/xj04-furen-liangfang/re35"
+    }
+  ],
+  "comparative_texts": [
+    {
+      "work": "女科經綸",
+      "source": "https://zh.wikisource.org/zh-hant/女科經綸",
+      "status": "既有電子線索有同文；本輪未取得該版本原影"
+    },
+    {
+      "work": "海上醫宗心領",
+      "source": "https://www.shidianguji.com/zh/book/NCM011X008434118/chapter/1kye4524qgg8i",
+      "status": "站點卷三十六為章節索引，不等於印本卷次；依原影定為卷二十七"
+    }
+  ]
+}
