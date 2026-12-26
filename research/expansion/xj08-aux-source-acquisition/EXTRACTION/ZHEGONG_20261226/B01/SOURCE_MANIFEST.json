@@ -1,0 +1,30 @@
+{
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zhegong-complete-20261226-v1",
+  "workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51969029299",
+  "verified": "2026-12-26T15:35:24Z",
+  "rights": "Commons imageinfo public domain; CADAL original files; no compression or replacement",
+  "assets": [
+    {
+      "file": "CADAL02093790.djvu",
+      "id": 947189695,
+      "images": 97,
+      "bytes": 2236141,
+      "sha256": "32c6b4a73465922b5703d6badbe13981748bff292a8709d7171edffe3e5534c0",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/CADAL02093790_%E6%8A%98%E8%82%B1%E6%BC%AB%E9%8C%84%EF%BC%88%E4%BA%8C%EF%BC%89.djvu"
+    },
+    {
+      "file": "CADAL02093791.djvu",
+      "id": 947189699,
+      "images": 77,
+      "bytes": 1742970,
+      "sha256": "9a387cded95e383963569d264dfb6f1da2a5f201a93f235ea1e98fe9ea5f4841",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/07/CADAL02093791_%E6%8A%98%E8%82%B1%E6%BC%AB%E9%8C%84%EF%BC%88%E4%B8%89%EF%BC%89.djvu"
+    }
+  ],
+  "reused": {
+    "file": "CADAL02093789.djvu",
+    "asset_id": 921824751,
+    "images": 81,
+    "notes": "B07 formerly archived; not reuploaded"
+  }
+}
