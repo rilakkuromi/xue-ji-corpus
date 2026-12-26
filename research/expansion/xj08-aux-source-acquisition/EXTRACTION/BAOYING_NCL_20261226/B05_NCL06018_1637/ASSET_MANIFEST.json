@@ -1,0 +1,52 @@
+[
+  {
+    "file": "NCL-06018-1.pdf",
+    "bytes": 224580381,
+    "sha1": "dd30c529f596c8eecf0bfda4596fa0e0b5fa3c23",
+    "sha256": "23a73924580238b653a1de00abaab8ce2d1d214b74beb0f6b13a57e85501b7ce",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/NCL-06018_1_%E4%BF%9D%E5%AC%B0%E5%85%A8%E6%9B%B8.pdf",
+    "source_file_page": "https://commons.wikimedia.org/wiki/File:NCL-06018_1_保嬰全書.pdf",
+    "license": "Public domain (Commons imageinfo); historical original book 1637",
+    "catalog": "https://catalog.digitalarchives.tw/item/00/08/67/18.html",
+    "library": "臺灣國家圖書館",
+    "call_number": "06018",
+    "edition": "明崇禎丁丑（1637）沈猶龍閩中刊本",
+    "pdf_pages": 1000,
+    "asset_id": 945347140,
+    "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-baoying-1637-20261226-v1/NCL-06018-1.pdf",
+    "retrieved_at": "2026-12-26",
+    "remote_independent_verification": {
+      "workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51922357492",
+      "job_id": 160532392923,
+      "source_sha1": true,
+      "source_sha256": true,
+      "download_cmp": true,
+      "download_sha256": true
+    }
+  },
+  {
+    "file": "NCL-06018-2.pdf",
+    "bytes": 35672076,
+    "sha1": "82f0723c09d905e5d8498bfa03930713de7bb389",
+    "sha256": "255846588510c5a1f1d81b5b8303484cd84254ee36303747c6797c6afe341e8b",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/NCL-06018_2_%E4%BF%9D%E5%AC%B0%E5%85%A8%E6%9B%B8.pdf",
+    "source_file_page": "https://commons.wikimedia.org/wiki/File:NCL-06018_2_保嬰全書.pdf",
+    "license": "Public domain (Commons imageinfo); historical original book 1637",
+    "catalog": "https://catalog.digitalarchives.tw/item/00/08/67/18.html",
+    "library": "臺灣國家圖書館",
+    "call_number": "06018",
+    "edition": "明崇禎丁丑（1637）沈猶龍閩中刊本",
+    "pdf_pages": 162,
+    "asset_id": 945348901,
+    "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-baoying-1637-20261226-v1/NCL-06018-2.pdf",
+    "retrieved_at": "2026-12-26",
+    "remote_independent_verification": {
+      "workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51922357492",
+      "job_id": 160532392923,
+      "source_sha1": true,
+      "source_sha256": true,
+      "download_cmp": true,
+      "download_sha256": true
+    }
+  }
+]
