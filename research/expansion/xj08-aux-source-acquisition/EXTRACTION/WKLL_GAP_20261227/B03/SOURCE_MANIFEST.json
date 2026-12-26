@@ -1,0 +1,53 @@
+{
+  "source_files": {
+    "WKXF-1.pdf": {
+      "asset_id": 884019427,
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/WKXF-1.pdf",
+      "sha256": "a299b454c33892ef49a1d79f2b5fc8ff747afb22ae15c2a7ce6028f1545318f0",
+      "pages": 46,
+      "bytes": 16467550,
+      "edition": "嘉靖十七年（1538）蔡經刻本 05232"
+    },
+    "WKXF-2.pdf": {
+      "asset_id": 884019811,
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/WKXF-2.pdf",
+      "sha256": "0f786f6e868c9dccece7203ab5b1cc1a2296aebc6ce63fe0181bff755e7dcd6d",
+      "pages": 25,
+      "bytes": 8719024,
+      "edition": "嘉靖十七年（1538）蔡經刻本 05232"
+    },
+    "WKXF-3.pdf": {
+      "asset_id": 884019975,
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/WKXF-3.pdf",
+      "sha256": "27736ad3c0ce956f85751cc18fec7abe3af89491c85c5d340a8c09fb12844dd5",
+      "pages": 19,
+      "bytes": 6779803,
+      "edition": "嘉靖十七年（1538）蔡經刻本 05232"
+    },
+    "WKXF-4.pdf": {
+      "asset_id": 884020161,
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/WKXF-4.pdf",
+      "sha256": "a0d0e3bb4e149d381000a4ca5d29f360cf4360340c59a93b90b8210390052cad",
+      "pages": 24,
+      "bytes": 8498180,
+      "edition": "嘉靖十七年（1538）蔡經刻本 05232"
+    }
+  },
+  "source_verified": "本輪復取05232第三、四冊SHA與A02清單相同；第一、二冊既有原件復用。第三冊1L/2R/7R–L/9R–L、第一冊41R–L/42R、第二冊1L–2R實讀。WUL0031-2/3舊B47原件復用，見B02原件索引；本輪無新資產上傳。",
+  "new_original": {
+    "work": "玉機微義",
+    "edition": "明正統1436–1449刻本（來源著錄）",
+    "institution": "中國國家圖書館",
+    "catalog": "CBM1393 第6冊，卷十五",
+    "asset_id": 947779831,
+    "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yuji-371803-20261227-v1/NLC892-CBM1393-371803.pdf",
+    "sha256": "1521f06f1ee6a794c13c5302050899eb6bc863b9c865d55d3fe75d3d62bf5cc7",
+    "bytes": 15514175,
+    "pages": 50,
+    "source_url": "https://commons.wikimedia.org/wiki/File:NLC892-CBM1393-371803_玉機微義_五十卷_第6冊.pdf",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NLC892-CBM1393-371803_%E7%8E%89%E6%A9%9F%E5%BE%AE%E7%BE%A9_%E4%BA%94%E5%8D%81%E5%8D%B7_%E7%AC%AC6%E5%86%8A.pdf",
+    "sha1": "f8f2bdd5fd00d54b78256254dfaae208edd467d1",
+    "rights": "PD-scan/Public Domain Mark，來源API與頁面一致",
+    "remote_verify": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51984520902"
+  }
+}
