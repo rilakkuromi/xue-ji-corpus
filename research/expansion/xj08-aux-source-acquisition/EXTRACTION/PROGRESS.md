@@ -1297,3 +1297,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-26 22:30自动轮｜莲斋案疏正规注册与图像权利
 [固定接续](https://github.com/rilakkuromi/xue-ji-corpus/blob/a19916fbf0d5188fac6e7b4420acdfd3d0b574ff/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LIANZHAI_1425067/ACCESS_TERMS_20261226.md)。实际注册表单需手机号码和短信验证码，未提交；馆方用户协议原PDF已读取，知识产权条款限制平台图像/数据再使用，勿默认私库归档已获许可。行业标准及大学图书馆公开指南支持正规个人/机构账号和历史高清下载功能，特定稿本权限仍待实测。补遗仍351–430未读，未新增原件或案文。继续以真正可用缺文/缺件为先；两种指定受阻刻本和本馆游客试读不重复。主线HEAD B87未确认接收。
+
+
+## 2026-12-26 23:00自动轮｜韩国官方古籍目录：黄承昊九卷实物精确馆号
+[固定接续](https://github.com/rilakkuromi/xue-ji-corpus/blob/a9e4e8185fe1614a1306df62a7139d984d1ae417/research/expansion/xj08-aux-source-acquisition/EXTRACTION/SOURCE_LEADS/KOREA_KORCIS_20261226.md)。实读韩国国立中央图书馆古7673-1《（評註）薛氏醫案》，荒木利兵衛承應二1653，9卷5册，预约三日后现场阅览，KORCIS原文0；属于黄承昊卷五／附方取件新精确备选，不认同一实物或已得原图。国民大学24册缺帙及檀国大学外科心法2册零本、精要1册缺帙均查到正式馆号，联合目录无数字原文；庆熙家居医录为1993影印。1934医杂志实图韓州同即已有韩用之案，不新增。今轮无新增原件或患者正文，固定文件回读一致，不重复泛搜纸本馆藏。下一轮转可实际获取高价值正文，未改main。
