@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-26",
+  "scope": "B03: 6 source groups, targeted only; no final case count",
+  "originals": [
+    {
+      "file": "SSID-12498583.pdf",
+      "title": "新刊醫林狀元壽世保元戊集卷之五",
+      "pages": 153,
+      "bytes": 53507418,
+      "sha1": "aafb4e25d0573ad5503b7431a0a36296a3537bf1",
+      "sha256": "cd7541e283eaf9fa5c8c8033a6affa5f985d3b14083cded9a4ef4a33c188c5a4",
+      "source": "https://commons.wikimedia.org/wiki/File:SSID-12498583_新刊醫林狀元壽世保元戊集_卷5.pdf",
+      "rights": "Commons imageinfo Public domain",
+      "version": "卷首实见龔廷賢編，卷末未見刊年，不推定1615初刻",
+      "asset_id": 943442602,
+      "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gong-b03-20261226-v1/SSID-12498583.pdf",
+      "workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51867944332",
+      "verification": "private check and independent gh release download SHA256/cmp passed"
+    },
+    {
+      "file": "SSID-12498582.pdf",
+      "title": "新刊醫林狀元壽世保元丁集四卷",
+      "pages": 98,
+      "bytes": 36839832,
+      "sha1": "b6b43f5c60fa41dd433ccca1ff281aecae8a101f",
+      "sha256": "995addf2dff068c0f1fa51eb227d5f3b5b79f2fff26ffaf44bcfafc59b61f22c",
+      "source": "https://commons.wikimedia.org/wiki/File:SSID-12498582_新刊醫林狀元壽世保元丁集_卷4.pdf",
+      "rights": "Commons imageinfo Public domain",
+      "version": "卷首實見龔廷賢編、周亮登校，末丁集四卷終；刊年未定",
+      "asset_id": 943450812,
+      "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gong-b03-v4-20261226-v1/SSID-12498582.pdf",
+      "workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51868190528",
+      "verification": "private check and independent gh release download SHA256/cmp passed"
+    }
+  ],
+  "reused": {
+    "source": "NCL-06248-0008",
+    "url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0008_內科摘要.pdf",
+    "pages": 106,
+    "bytes": 26304363,
+    "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+    "previous_manifest": "https://github.com/rilakkuromi/xue-ji-corpus/blob/69268b5907fc8a451d6b42fc268fdbb66a611333/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B49/SOURCE_MANIFEST.json",
+    "verification": "reading copy same hash; no repeat upload"
+  },
+  "coverage": {
+    "late4": "98 page thumbnail navigation; pages 1,83–89,98 enlarged",
+    "late5": "153 page thumbnail navigation; pages 1,69–74,132–134,153 enlarged",
+    "early": "targeted actual pages 8–9,14,75–76",
+    "not_full_screen": true
+  }
+}
