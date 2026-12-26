@@ -1,0 +1,82 @@
+{
+  "retrieved": "2026-12-27 CST",
+  "parent_record": "https://www.digital.archives.go.jp/file/1079716",
+  "catalog_source": "https://jpsearch.go.jp/api/item/search/jps-cross?keyword=%E5%8C%BB%E5%AD%A6%E6%8C%87%E5%8D%97&size=100",
+  "rights": "https://www.digital.archives.go.jp/secondary-use?lang=en",
+  "image_canvases_child_total": 537,
+  "images_retrieved": 0,
+  "manifests": [
+    {
+      "file": "manifests/NAJDA-026-0009-0.json",
+      "source": "https://www.digital.archives.go.jp/api/iiif/1079716/manifest.json",
+      "sha256": "bd3f0a603d3721918d6560221eb1b7be808db6b5be8600edcee1dd300b0878d0",
+      "bytes": 1744,
+      "canvas_count": 1,
+      "status": "original metadata bytes acquired and repository readback matched; not images"
+    },
+    {
+      "file": "manifests/NAJDA-026-0009-1.json",
+      "source": "https://www.digital.archives.go.jp/api/iiif/4432560/manifest.json",
+      "sha256": "d07f0dbdb48a8df595b8c018819ce08b718a74fcf07dc8705943c5696be30269",
+      "bytes": 77007,
+      "canvas_count": 84,
+      "status": "original metadata bytes acquired and repository readback matched; not images"
+    },
+    {
+      "file": "manifests/NAJDA-026-0009-2.json",
+      "source": "https://www.digital.archives.go.jp/api/iiif/4418597/manifest.json",
+      "sha256": "6c306c3296023ec0810c35e015a5e1d636f7c056604d200f5c3bad4284c5c07b",
+      "bytes": 51611,
+      "canvas_count": 56,
+      "status": "original metadata bytes acquired and repository readback matched; not images"
+    },
+    {
+      "file": "manifests/NAJDA-026-0009-3.json",
+      "source": "https://www.digital.archives.go.jp/api/iiif/4418598/manifest.json",
+      "sha256": "20f2deeb44e6988e668b8cfbee91285b33894da67a250f7ccc1a882963a4b895",
+      "bytes": 71565,
+      "canvas_count": 78,
+      "status": "original metadata bytes acquired and repository readback matched; not images"
+    },
+    {
+      "file": "manifests/NAJDA-026-0009-4.json",
+      "source": "https://www.digital.archives.go.jp/api/iiif/4422754/manifest.json",
+      "sha256": "d8f242db83c91ab2939bfccd3c9440038dd7df1109e36a54c8d4bcef97ab2543",
+      "bytes": 67937,
+      "canvas_count": 74,
+      "status": "original metadata bytes acquired and repository readback matched; not images"
+    },
+    {
+      "file": "manifests/NAJDA-026-0009-5.json",
+      "source": "https://www.digital.archives.go.jp/api/iiif/4423682/manifest.json",
+      "sha256": "f6f7fcabc3caceda011721f474b150dcb44ac28135dedf67237049b9c402249c",
+      "bytes": 62495,
+      "canvas_count": 68,
+      "status": "original metadata bytes acquired and repository readback matched; not images"
+    },
+    {
+      "file": "manifests/NAJDA-026-0009-6.json",
+      "source": "https://www.digital.archives.go.jp/api/iiif/4423684/manifest.json",
+      "sha256": "136d81eaaa9d493656e6662847d5c6a541c1686b377e143fa276ccde7273787d",
+      "bytes": 60681,
+      "canvas_count": 66,
+      "status": "original metadata bytes acquired and repository readback matched; not images"
+    },
+    {
+      "file": "manifests/NAJDA-026-0009-7.json",
+      "source": "https://www.digital.archives.go.jp/api/iiif/4423686/manifest.json",
+      "sha256": "4f04d38c561c955a3b2463af1ebebe5873aceb4d9147ea495ec1ffc50e1bcc39",
+      "bytes": 56146,
+      "canvas_count": 61,
+      "status": "original metadata bytes acquired and repository readback matched; not images"
+    },
+    {
+      "file": "manifests/NAJDA-026-0009-8.json",
+      "source": "https://www.digital.archives.go.jp/api/iiif/4418601/manifest.json",
+      "sha256": "e43b015a56660919274d4b292cd6597443dea9ba18ad555003b74d68d671f940",
+      "bytes": 46169,
+      "canvas_count": 50,
+      "status": "original metadata bytes acquired and repository readback matched; not images"
+    }
+  ]
+}
