@@ -1,0 +1,404 @@
+{
+  "fixed_CORE": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3",
+  "matches": "本機完整CORE原文，去標點後目標案首未命中；P066-1、P067-1明確相鄰。",
+  "candidate_manifest": "EXTRACTION/GONG-CORPUS/INTAKE_20261223/SOURCE_MANIFEST.json",
+  "checks": [
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch01/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 37836
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch02/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 128929
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch03/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 9335
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch04/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 64770
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch07/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 25198
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch08/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 28741
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch09/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 22616
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch10/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 46204
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch11/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 105561
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch12/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 89935
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch13/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 25434
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch14/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 76444
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch15/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 119267
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch16/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 52940
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch17/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 56281
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch18/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 103931
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch19/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 88220
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch20/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 153364
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch21/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 147872
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch22/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 128394
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch23/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 134719
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch24/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 184030
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch25/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 128336
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch26/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 85010
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch27/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 122924
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch28/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 110581
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch29/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 124205
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch30/candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 41307
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch49/wkxf_candidates.json",
+      "match": false,
+      "prior": false,
+      "chars": 31917
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch50/wkxf_candidates.json",
+      "match": false,
+      "prior": false,
+      "chars": 57270
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch51/wkxf_candidates.json",
+      "match": false,
+      "prior": false,
+      "chars": 35474
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch52/wkxf_candidates.json",
+      "match": false,
+      "prior": false,
+      "chars": 45000
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch53/wkxf_candidates.json",
+      "match": false,
+      "prior": false,
+      "chars": 35627
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/batch02/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 72120
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/batch03/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 55472
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 47295
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re01/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 52967
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re02/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 61240
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re06/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 24019
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re07/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 16048
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re08/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 9915
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re09/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 18902
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re10/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 824
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re11/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 14657
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re12/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 8045
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re13/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 17144
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re14/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 19039
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re15/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 12572
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re16/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 17791
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re17/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 29608
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re18/candidate_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 142152
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v01_case_candidates.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 72151
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v02_s01_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 6099
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v02_s02_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 11888
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v02_s03_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 8530
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v02_s04_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 21087
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v02_s05_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 17369
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v03_s01_b01_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 22759
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v03_s01_b02_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 26861
+    },
+    {
+      "path": "research/expansion/xj05-mingyi-zazhu/v03_s02_b03_cases.jsonl",
+      "match": false,
+      "prior": false,
+      "chars": 4727
+    },
+    {
+      "path": "outputs/薛己核心医案_结构化样本.md",
+      "error": "no content"
+    }
+  ],
+  "coverage": {
+    "shidian_paragraph_elements": [
+      167,
+      240,
+      314,
+      215,
+      374,
+      170,
+      249,
+      230
+    ],
+    "shidian_patient_markers": [
+      40,
+      49,
+      74,
+      33,
+      71,
+      54,
+      54,
+      48
+    ],
+    "jicheng_patient_markers": [
+      40,
+      49,
+      71,
+      33,
+      71,
+      55,
+      57,
+      49
+    ],
+    "note": "患者詞首機器篩查非案數；卷一二四五數量相同不代表同文，卷六七八異向差異尚未回圖，不下結論。"
+  }
+}
