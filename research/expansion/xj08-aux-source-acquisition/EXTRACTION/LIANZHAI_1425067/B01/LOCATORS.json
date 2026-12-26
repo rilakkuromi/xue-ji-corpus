@@ -1,0 +1,65 @@
+{
+  "source": "https://gydc.cintcm.cn/#/bookDetail?book=1425067",
+  "book_id": "1425067",
+  "date": "2026-12-26",
+  "total_images": 430,
+  "volumes": [
+    {
+      "id": "01",
+      "image_count": 221
+    },
+    {
+      "id": "02",
+      "image_count": 209
+    }
+  ],
+  "locations": [
+    {
+      "page_global": 6,
+      "id": "0100006",
+      "status": "image_seen",
+      "meaning": "卷上目錄"
+    },
+    {
+      "page_global": 8,
+      "id": "0100008",
+      "status": "image_seen",
+      "meaning": "蓮齋醫意／立齋案疏卷上正文"
+    },
+    {
+      "page_global": 227,
+      "id": "0200006",
+      "status": "catalogue_only",
+      "meaning": "卷下目錄"
+    },
+    {
+      "page_global": 229,
+      "id": "0200008",
+      "status": "catalogue_only",
+      "meaning": "卷下正文"
+    },
+    {
+      "page_global": 351,
+      "id": "0200130",
+      "status": "catalogue_only_guest_preview_block",
+      "meaning": "補遺目錄"
+    },
+    {
+      "page_global": 353,
+      "id": "0200132",
+      "status": "catalogue_only",
+      "meaning": "補遺正文候選"
+    },
+    {
+      "page_global": 430,
+      "id": "0200209",
+      "status": "catalogue_only",
+      "meaning": "全書末幅"
+    }
+  ],
+  "guest_status": "anonymity；仅可试读前10页",
+  "originals_downloaded": 0,
+  "originals_uploaded": 0,
+  "permissions": "未見全文下載使用許可；未規避試讀",
+  "new_independent_cases": 0
+}
