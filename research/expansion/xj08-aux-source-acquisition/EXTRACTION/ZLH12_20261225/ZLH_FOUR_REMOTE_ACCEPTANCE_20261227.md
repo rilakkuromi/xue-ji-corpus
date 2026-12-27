@@ -6,7 +6,7 @@
 |---|---:|---:|---:|---|
 |卷七|197|25012163|943029161|[ZLH-7-SSID-12755016.pdf](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh-recovery-v7-20261226/ZLH-7-SSID-12755016.pdf)|
 |卷八|221|28237428|943030631|[ZLH-8-SSID-12755017.pdf](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh-recovery-v8-20261226/ZLH-8-SSID-12755017.pdf)|
-|卷九拾（九十合目）|173|22540278|943032357|[ZLH-9-10-SSID-12755018.pdf](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh-recovery-v9-10-20261226/ZLH-9-10-SSID-12755018.pdf)|
+|卷九拾（原題，合卷待核）|173|22540278|943032357|[ZLH-9-10-SSID-12755018.pdf](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh-recovery-v9-10-20261226/ZLH-9-10-SSID-12755018.pdf)|
 |卷十二（公示檔名卷13）|188|22559638|943033201|[ZLH-12-SSID-12755019.pdf](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zlh-recovery-v12-20261226/ZLH-12-SSID-12755019.pdf)|
 
 總計779頁、98,349,507 bytes。可靠原件入口以本回執為準；全書已知十冊均曾定向首篩，不等於逐字終校或十三卷完帙。四文件均公領域，私庫Private；無新獨立患者認定。
