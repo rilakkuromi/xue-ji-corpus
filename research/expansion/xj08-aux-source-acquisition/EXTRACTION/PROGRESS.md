@@ -1363,3 +1363,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-27 07:30自动轮｜民國1934《薛立齋醫案》選本來源回接
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/3db73767c567702c8c907c46c013411cf91b6f17/research/expansion/xj08-aux-source-acquisition/EXTRACTION/SONG_YUAN_MING_QING_1934_20261227/B01/README.md)。SSID10059315原PDF40頁實取2,250,833 bytes，SHA256 409cc49a04d8de6481b64026f8a0f06f838abc611c3c707371d197aac7325579，全頁縮圖及7目標頁放大讀，22較早公領域原文段/實圖位置，非新增獨立病例。晚選匿名外舅、尤至英妻、凌雲漢與歸大化妻恢復早源姓名/家屬署信；性急婦左金與先次改寫，產婦胎衣不出腹不脹痛/腹作痛/腹中脹痛是不同早晚見證，仍待早圖核否定；顧斐齋王竹西先診、錢南郭欲用/已用托裡、莖癢一年/二年皆分存。版權：1934編纂評注缺美國公領域確認，不歸檔整個PDF或抄評注；固定公開來源、文件哈希和古籍原文已交。兩檔遠端逐字一致。主線HEAD仍B87未確認接收。下輪轉實際缺文/缺件或高價值未覆蓋案文，不繼續近代節選版本重抄，不泛搜兩受阻本。
+
+
+## 2026-12-27 08:00自动轮｜越南國家圖書館閔道政校《女科撮要》新原件
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/a1b71be6fddc190e3a95e81e92d5ec5940d3eaa9/research/expansion/xj08-aux-source-acquisition/EXTRACTION/VN_R3458_NUKE_20261227/B01/README.md)。R.3458/nlvnpf-1513，實取71物理頁（館目70、末頁色卡重攝），25,232,993 bytes，SHA fc3e95381e1dfdd7865bd7c2b05511d45de1d28a23c4a9d64603b7dfa243322a。官方開放資料集非商業許可，僅用於私庫非商業研究，不作公開或商用；[Asset949324199](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-vn-r3458-20261227-v1)、[Action52028843116](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52028843116)已私庫獨立復取cmp/SHA成功。卷上/下及范慶序實見、版心薛氏醫按及閔道政校，非依序年認定1548刻年。PDF43L–48R連續實圖核16早源位置，另兩段原圖完整初錄：47R腹不脹痛確見，與1548 B05 P031同，1934選本肯定句不能替代；48R子宮腫大二日、二十餘劑、仍復生育俱見。陳遜述媳、薛氏診治分層，穩婆轉述、李孟卿繼室與費懷德妻分界。非16新增獨立病例；71頁縮覽非全文終校，3檔固定遠端回讀一致。主線B87依然未見接收；下輪轉高價值確實缺文或新可取原件，不重讀普通方論、不泛搜兩受阻本。
