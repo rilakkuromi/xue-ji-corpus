@@ -1367,3 +1367,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-27 08:00自动轮｜越南國家圖書館閔道政校《女科撮要》新原件
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/a1b71be6fddc190e3a95e81e92d5ec5940d3eaa9/research/expansion/xj08-aux-source-acquisition/EXTRACTION/VN_R3458_NUKE_20261227/B01/README.md)。R.3458/nlvnpf-1513，實取71物理頁（館目70、末頁色卡重攝），25,232,993 bytes，SHA fc3e95381e1dfdd7865bd7c2b05511d45de1d28a23c4a9d64603b7dfa243322a。官方開放資料集非商業許可，僅用於私庫非商業研究，不作公開或商用；[Asset949324199](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-vn-r3458-20261227-v1)、[Action52028843116](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52028843116)已私庫獨立復取cmp/SHA成功。卷上/下及范慶序實見、版心薛氏醫按及閔道政校，非依序年認定1548刻年。PDF43L–48R連續實圖核16早源位置，另兩段原圖完整初錄：47R腹不脹痛確見，與1548 B05 P031同，1934選本肯定句不能替代；48R子宮腫大二日、二十餘劑、仍復生育俱見。陳遜述媳、薛氏診治分層，穩婆轉述、李孟卿繼室與費懷德妻分界。非16新增獨立病例；71頁縮覽非全文終校，3檔固定遠端回讀一致。主線B87依然未見接收；下輪轉高價值確實缺文或新可取原件，不重讀普通方論、不泛搜兩受阻本。
+
+
+## 2026-12-27 08:30自动轮｜證治理會卷七未決案尾及歸屬補強
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/5e16bff05c056af6f88c8f56f5c7363f7ab0bd65/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZLH12_20261225/B13_20261227/README.md)。私有Library原件ZLH7.pdf實際復取197頁25,012,163 bytes、SHA與既有值相同，不重取館源；正式私庫仍未歸檔。125–128實圖（126、127高分辨）及 7 機讀覆疊：B06-37眼珠下垂案在126頁內結尾，白睛變黑另案，予目患風淚出才是跨頁自述，之後右目盲及雀目各另人。兩怪病有《本草綱目》引夏子益奇疾方平行，不歸薛；後自述醫者待定。125兩條薛署回接早《內科摘要》，前案儒者與數劑恢復，後案給事張禹功及兩次後續治療恢復，保留早晚用藥及轉歸異文。不是新增7獨立病例。兩個文件固定回讀完全一致，主線HEAD仍B87未接受。下一輪轉其他真正缺文或高價值原件；不重掃已初篩十冊，不泛搜兩個指定受阻本。
