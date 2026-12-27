@@ -1413,3 +1413,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-27 14:00自动轮｜十竹斋联合目录定向排查停止点
 [固定查档记录](https://github.com/rilakkuromi/xue-ji-corpus/blob/7e44eb16e710f4401807a019b6f1c7b2e5938587/research/expansion/xj08-aux-source-acquisition/EXTRACTION/SOURCE_LEADS/SHIZHUZHAI_UNION_CATALOG_20261227.md)。新路径实取善本书目叢部5册770物理页，机器标题筛查未获目标，两个泛命中原图排除；子部2物理85–91痘疹区原图实见未列目标。OCR误识别严重，不能推定无馆藏；无新原件或案文。七种电子见证定向署名筛查无可立新患者；停止普通方论泛搜及已明确受阻两指定本的无新线索重查。主线HEAD仍B87未正式接收。下一轮应转尚具实质病例价值的可取得正文或具体缺件，不重复目录本身。未改main或主线。
+
+
+## 2026-12-27 14:30自动轮｜《產鑑》1706重梓本三冊與20個患者來源區塊
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/32574cb15f08d975de6baea408057e92e821ec06/research/expansion/xj08-aux-source-acquisition/EXTRACTION/CHANJIAN_20261227/README.md)。首次取得《產鑑》上中下三冊原PDF共256頁111,909,131 bytes，作者萬曆戊午序及康熙丙戌馬志光重梓實見，Commons PD-scan，中冊館藏水印保留，僅私庫；[Action52069610167](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52069610167) Private、三件獨立復取cmp/字節/SHA一致（Asset950743385/950743387/950743386）。完整電子正文632個DOM段定向機篩，20個患者來源區塊分層（13薛早本強平行、7他醫/匿名隔離），17原圖初錄及3淡墨段電子全文與原圖定位，非新獨立患者。原圖9身疼產婦一服又二服和早薛校本四劑不同；19關元非電子關無、元後疑字留存；53盜汗清楚；66順氣行血與早電子破氣不同、兩婦分界；24–25史萬湖家人婦與後置宋《夷堅志》杜壬、政和間余妻的兩事分開；第16許學士舊案；93–94兩墜胎患者明附丹溪曰，賈氏婦可回《格致餘論》，薛校卷37轉引不能當親診。四檔固定遠端逐字回讀一致。主線HEAD仍B87未確認接收。下一輪不重搜此書或既受阻兩指定刻本；優先真正缺文、明確新患者或歸屬實質改正。
