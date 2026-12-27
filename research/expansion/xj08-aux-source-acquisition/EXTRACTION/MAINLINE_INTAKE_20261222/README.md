@@ -723,3 +723,5 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-27 09:30自动轮｜《證治理會》四冊正式私庫原件全部閉合
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/8f952031d540444eb092ed2574a91557eaeff9e7/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZLH12_20261225/ZLH_FOUR_REMOTE_ACCEPTANCE_20261227.md)。**更正此前「四冊待上傳」狀態：此次遍查正式非草稿Release實際發現四件均已於12月26日歸檔。** SSID12755016/17/18/19 分別Asset943029161/943030631/943032357/943033201，共779頁98,349,507 bytes；[Action52039141167](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52039141167) 逐份從Private正式Release獨立復取、字節數及SHA256與12月25日原件和本次獨立Library復取完全相同。四份均復用，無重複附件上傳。卷七另驗36個原始分段blob及合成原件SHA1/SHA256、再與同SHA既有Release實際cmp，備用合法傳輸路徑已可用（Action52039003849）。此前失敗記錄保留但不得再列四冊未歸檔；本輪不是新增患者/原件，11種外圍電子姓名定向篩查沒有明確新獨立病例，勿反覆追一般方論。主線HEAD仍B87未確認接收。下一輪從正式接收狀態及真正缺文/新具體可得原件接續，無須再次取這四件或兩受阻指定本。
+
+- 2026-12-27 10:00： [張德宏实名异文、既有案事件边界和明醫小史版本定向资料](../IDENTITY_20261227/README.md)，新增实质身份覆叠1组，非新独立案，未获主线确认接收。

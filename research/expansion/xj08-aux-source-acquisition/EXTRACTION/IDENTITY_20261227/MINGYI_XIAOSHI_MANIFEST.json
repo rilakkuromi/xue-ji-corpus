@@ -1,0 +1,51 @@
+{
+  "title": "明醫小史",
+  "edition": "享保九年（1724）",
+  "institution": "東北大学附属図書館",
+  "id": "THKL-00015 / 10050010000099",
+  "license": "CC BY 4.0 images, metadata CC0",
+  "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+  "official_record": "https://touda.tohoku.ac.jp/collection/en/database/library/10050010000099",
+  "retrieved": "2026-12-27",
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-mingyi-xiaoshi-20261227-v1",
+  "remote_check": 52042858217,
+  "coverage": "4 targeted highest-resolution official JPEG, not complete book",
+  "files": [
+    {
+      "canvas": 3,
+      "bytes": 1060192,
+      "sha256": "58967b781ea1e1a6cea189c923b2e899903dd8ab245a9270253c60d37128a681",
+      "asset_id": 949809908,
+      "note": "书名/版本辅助",
+      "source": "https://touda.tohoku.ac.jp/iiif/2/public%2Flibrary%2Fhonkanold%2Fkokusho%2FTHKL-00015%2FTHKL-00015_00002.tif/full/max/0/default.jpg",
+      "file": "THKL-00015-canvas-3.jpg"
+    },
+    {
+      "canvas": 16,
+      "bytes": 897053,
+      "sha256": "48a00341a682c3582283e6c4663b0863c8778a9dbd60f2603d3bb382e488036b",
+      "asset_id": 949809830,
+      "note": "目录列薛鎧、薛己",
+      "source": "https://touda.tohoku.ac.jp/iiif/2/public%2Flibrary%2Fhonkanold%2Fkokusho%2FTHKL-00015%2FTHKL-00015_00015.tif/full/max/0/default.jpg",
+      "file": "THKL-00015-canvas-16.jpg"
+    },
+    {
+      "canvas": 60,
+      "bytes": 1096611,
+      "sha256": "d77e2a1d289974fc01a35f76e2c1ddec2776eb03581830f26f3aad5488e75982",
+      "asset_id": 949810065,
+      "note": "父子传目及编者评语",
+      "source": "https://touda.tohoku.ac.jp/iiif/2/public%2Flibrary%2Fhonkanold%2Fkokusho%2FTHKL-00015%2FTHKL-00015_00059.tif/full/max/0/default.jpg",
+      "file": "THKL-00015-canvas-60.jpg"
+    },
+    {
+      "canvas": 68,
+      "bytes": 865737,
+      "sha256": "2f024335b1c338d699cd4e79c787cbc6d6483215522d1caa7439aa91f5878e8e",
+      "asset_id": 949810158,
+      "note": "享保九年甲辰五月刊记",
+      "source": "https://touda.tohoku.ac.jp/iiif/2/public%2Flibrary%2Fhonkanold%2Fkokusho%2FTHKL-00015%2FTHKL-00015_00067.tif/full/max/0/default.jpg",
+      "file": "THKL-00015-canvas-68.jpg"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-27",
+  "records": [
+    {
+      "existing_case_id": "XJ-WKSY-C-V1-P033-1",
+      "printed_name": "張德泓",
+      "alternate_name": "張德宏",
+      "source_original_asset": 866037026,
+      "locator": "PDF 18R–18L",
+      "parallel_asset": 927300635,
+      "parallel_locator": "PDF pp54–55",
+      "identity_candidate": "張寬，字德宏，號碧崖",
+      "historical_evidence_asset": 925290859,
+      "historical_locator": "15L, 51R, 54L–55R",
+      "status": "strong_candidate_not_final",
+      "outcome": "斂",
+      "event": "背疽，日期未確定"
+    },
+    {
+      "existing_case_id": "XJ-WKSY-C-V1-P100-1",
+      "identity_candidate": "張寬，號碧崖",
+      "event": "腰疽，1536年卒",
+      "relation_to_P033": "very_likely_same_person_distinct_clinical_narrative_do_not_merge",
+      "historical_evidence_asset": 925290859,
+      "status": "existing_case_not_new"
+    },
+    {
+      "reference": "LSB-01; XJ08-MYZ-V04-L0644-C08",
+      "event": "1513外疾",
+      "relation_to_P033": "unknown_do_not_assign_date_or_merge",
+      "status": "pending"
+    }
+  ]
+}
