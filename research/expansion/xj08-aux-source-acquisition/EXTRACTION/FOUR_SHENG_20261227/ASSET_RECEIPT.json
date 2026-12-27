@@ -1,0 +1,37 @@
+{
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-four-sheng-20261227-v1",
+  "repository": "rilakkuromi/xue-ji-corpus-assets",
+  "visibility": "Private",
+  "verification": "independent authenticated release re-download; byte count, sha256 and cmp match",
+  "workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52057705340",
+  "archive_commit": "b788cc19d26e15b13eae08731b476e099c408c66",
+  "files": [
+    {
+      "name": "CADAL06045119.djvu",
+      "pages": 224,
+      "bytes": 15381325,
+      "sha256": "b57c6448b3a336fa9df45fbfa5cac3191b9902fea8e7a1aeb80b4ca9ba8e5007",
+      "asset_id": 950322470,
+      "source": "https://commons.wikimedia.org/wiki/File:CADAL06045119_婦人大全良方·卷七~卷八.djvu",
+      "rights": "Public-domain scan of ancient work; 四庫 witness, not Song print"
+    },
+    {
+      "name": "WUL01087-3.pdf",
+      "pages": 90,
+      "bytes": 30841072,
+      "sha256": "bc83c009d585ce37f69255c3818754fde9b69a39af1aeb0f6999a7406186786d",
+      "asset_id": 950322468,
+      "source": "https://commons.wikimedia.org/wiki/File:WUL-ya09_01087_太醫院校註婦人良方大全_3.pdf",
+      "rights": "Public-domain scan; 1636 大和田意閑刊本"
+    }
+  ],
+  "not_redistributed": {
+    "name": "F-shi-131-7.pdf",
+    "pages": 52,
+    "bytes": 13488490,
+    "sha256": "c9eb2b1542c6e9a93e9e57f056041ae74433e2aa721ef93517ad179f51268290",
+    "source": "https://iiif.lib.keio.ac.jp/FJK/F-shi-131-7/pdf/F-shi-131-7.pdf#page=47",
+    "reason": "Keio reuse terms not established for redistribution; examined p47L only; late 女科證治準繩",
+    "rights_url": "https://dcollections.lib.keio.ac.jp/ja/about"
+  }
+}
