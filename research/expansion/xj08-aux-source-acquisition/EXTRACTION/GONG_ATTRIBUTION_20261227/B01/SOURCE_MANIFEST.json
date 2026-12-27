@@ -1,0 +1,64 @@
+{
+  "time": "2026-12-27 09:05 CST",
+  "sources": [
+    {
+      "file": "CADAL06064056.djvu",
+      "pages": 164,
+      "bytes": 6043646,
+      "sha1": "24cfbaa405626fe026b8a1b8ebbde7334eb27d31",
+      "sha256": "1b91e58fc62f8cd9a1ff4d93cfb1acab700c754041d0cd4e6ab9be15695cfc38",
+      "rights": "Commons Public Domain Mark, historical Qing book scan",
+      "source": "https://commons.wikimedia.org/wiki/File:CADAL06064056_續名醫類案·卷九~卷十.djvu",
+      "asset_id": 949558458
+    },
+    {
+      "file": "SSID-12498581.pdf",
+      "pages": 131,
+      "bytes": 47626267,
+      "sha1": "b8ce8f68922723b7a4a38b4b2dc8bdd8648c517f",
+      "sha256": "6bb3ba8e4e3526f1c856d3f3cd947998f1609afbe46c490514c01a8c51f8b847",
+      "rights": "Commons PD-scan",
+      "source": "https://commons.wikimedia.org/wiki/File:SSID-12498581_新刊醫林狀元壽世保元丙集_卷3.pdf",
+      "asset_id": 949558457
+    }
+  ],
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-huang-attribution-20261227-v1",
+  "verify": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52035599754",
+  "reading_only": [
+    {
+      "file": "SSID-12152196.pdf",
+      "title": "上海廣益書局足本大字壽世保元",
+      "pages": 90,
+      "bytes": 45076219,
+      "sha256": "55f8f909b186ac590c328ab808ac83a31d2f8226b7eca8a628d0240d2c5a7e10",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/78/SSID-12152196_%E5%A3%BD%E5%A3%AB%E4%BF%9D%E5%85%83_%E5%8D%B73.pdf",
+      "reason": "具體刊年與檔案授權條目未核清，僅閱讀第1、44頁，不另歸檔"
+    }
+  ],
+  "early_electronic": [
+    {
+      "book": "校註婦人良方",
+      "sha256": "75d3f5b0fe68d97cc040ed47ba177f0a74cc5e1668b3f7f25c786d97eaa3cf8f",
+      "bytes": 1777398,
+      "url": "https://jicheng.tw/tcm/book/校註婦人良方/index.html"
+    },
+    {
+      "book": "婦人大全良方",
+      "sha256": "f78da81bba63b1e7bf1e82f237150767fe95d5a22098acddb8322b67ada7ff38",
+      "bytes": 1846088,
+      "url": "https://jicheng.tw/tcm/book/婦人大全良方/index.html"
+    },
+    {
+      "book": "明醫雜著",
+      "sha256": "919df0752f5daf8ada9287a27370ee35fa06f63175e71f1baa7229c512da02f1",
+      "bytes": 883708,
+      "url": "https://jicheng.tw/tcm/book/明醫雜著/index.html"
+    },
+    {
+      "book": "續名醫類案卷十",
+      "url": "https://raw.githubusercontent.com/kanripo/KR3e0096/master/KR3e0096_010.txt",
+      "sha256": "33dc1f26630c02ea771ecba34b85021a8676905fa2a4e02750c8966405f0e365",
+      "bytes": 53504
+    }
+  ]
+}
