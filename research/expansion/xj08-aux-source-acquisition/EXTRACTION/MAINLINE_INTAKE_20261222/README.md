@@ -715,3 +715,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-26 05:30自动轮｜《醫宗撮精》卷四 B04
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/93be315ab9e3704fe0fbf5cdb010639c6d36ac84/research/expansion/xj08-aux-source-acquisition/EXTRACTION/YZCJ_20261226/B04/README.md)。复用B56已验128页私库原PDF，阅读副本SHA一致；128/128页放大定向首筛，p3–7 B56十段复用、不重录；新增20来源段1893字，17顶格薛书来源层、3低格评者层。p9–11先大夫及评者、p11–12评者32岁自患、p18–19评者弱冠病史不归薛；p15–16星士张东谷及其子拜师分清；p27–29不同患者分案。p38–128附方逐图筛查未见明确个体患者，p38南都大疫为群体记录；纠偏B56-12至14实际p4、B56-15实际p5（原定位反置）。四卷494/494页首筛闭合，B01–04共285来源段，连B56共306来源记录，非新增独立薛案。两文件固定回读一致。四册证治理会尚待正式私库传输，Mac离线；指定取件4/11；主线HEAD B87未确认新接收。下一轮转尚欠高价值完整案文、可操作原件或实质归属补证；不重扫本书、不泛搜两受阻刻本。
+
+
+## 2026-12-27 09:00自动轮｜續名醫類案卷十及壽世保元卷三：兩例歸屬防錯
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/dec5f433851fd50294b18189835ffbfb9c1aa2de/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GONG_ATTRIBUTION_20261227/B01/README.md)。新原件CADAL06064056 164幅及SSID12498581 131頁合53,669,913 bytes，兩個公領域文件[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-huang-attribution-20261227-v1)、asset949558458/949558457、[Action52035599754](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52035599754)實際獨立重下載cmp/SHA相同。**許州黃太守泄瀉，現代PDF抽取文字薛診之錯，四庫原圖128明龔診之，龔廷賢原書52–53明召余診之及加澤瀉；非薛案。府博趙宜人短案四庫126–127未重署，153–154同章完整重見明陳良甫；宋婦人大全良方DOM1719自述及薛校良方2149方後短引確證，勿由相鄰薛署錯歸，非兩獨立患者。** 8完整機讀來源段（4婦科、沈大尹、趙宜人、2龔案），原图與早文、醫者及案界分存，非新增獨立病例。另3書定向姓名機篩無新患者證據，不追無收益異版。4文件固定回讀完全相同。主線HEAD仍B87，接收待確認；此非全卷逐字終校，下一輪轉真正缺文／新高價值原件，勿重查此兩案及受阻指定本。
