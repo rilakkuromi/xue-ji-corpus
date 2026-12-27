@@ -1,0 +1,43 @@
+{
+  "retrieved_utc": "2026-12-27T06:31:00Z",
+  "book": "《產鑑》三卷",
+  "author": "王化貞",
+  "edition": "萬曆戊午（1618）作者序，康熙丙戌（1706）馬志光重梓序；重梓題署實見。不將其當作薛氏著作。",
+  "private_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-chanjian-20261227-v1",
+  "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52069610167",
+  "files": [
+    {
+      "filename": "SSID-12679958.pdf",
+      "bytes": 6026935,
+      "sha256": "b1b7fbdc809bdc102a11ae486ec330edab9a7f8852b2f40dfd565d1ead5e7b8e",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/SSID-12679958_%E7%94%A2%E9%91%92.pdf",
+      "pages": 62,
+      "asset_id": 950743385,
+      "rights": "Commons PD-scan / public domain original; middle volume has Nanjing University of Chinese Medicine library watermark intact. Private research archive only; no public repost."
+    },
+    {
+      "filename": "SSID-12679959.pdf",
+      "bytes": 80655922,
+      "sha256": "08ee0d6e5eb2098cff8430863c030ae5a86b8d5892c18f6cdca39e6ea4297584",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/SSID-12679959_%E7%94%A2%E9%91%92_%E4%B8%AD.pdf",
+      "pages": 94,
+      "asset_id": 950743387,
+      "rights": "Commons PD-scan / public domain original; middle volume has Nanjing University of Chinese Medicine library watermark intact. Private research archive only; no public repost."
+    },
+    {
+      "filename": "SSID-12679960.pdf",
+      "bytes": 25226274,
+      "sha256": "854843251e79faa3031c4ec1254e7ec241feed29e9b09ca57a75716197325cad",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/SSID-12679960_%E7%94%A2%E9%91%92_%E4%B8%8B.pdf",
+      "pages": 100,
+      "asset_id": 950743386,
+      "rights": "Commons PD-scan / public domain original; middle volume has Nanjing University of Chinese Medicine library watermark intact. Private research archive only; no public repost."
+    }
+  ],
+  "electronic": {
+    "url": "https://jicheng.tw/tcm/book/%E7%94%A2%E9%91%91/index.html",
+    "sha256": "3d62c333e25850dffeb44b1cc8dd6928ade7c04c83ddca19f425523cc781be6e",
+    "dom_paragraphs": 632,
+    "scope": "actual downloaded HTML, regex DOM paragraph extraction. Electronic witness not guaranteed same edition."
+  }
+}
