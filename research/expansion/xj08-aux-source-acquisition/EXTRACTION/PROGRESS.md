@@ -1371,3 +1371,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-27 08:30自动轮｜證治理會卷七未決案尾及歸屬補強
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/5e16bff05c056af6f88c8f56f5c7363f7ab0bd65/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZLH12_20261225/B13_20261227/README.md)。私有Library原件ZLH7.pdf實際復取197頁25,012,163 bytes、SHA與既有值相同，不重取館源；正式私庫仍未歸檔。125–128實圖（126、127高分辨）及 7 機讀覆疊：B06-37眼珠下垂案在126頁內結尾，白睛變黑另案，予目患風淚出才是跨頁自述，之後右目盲及雀目各另人。兩怪病有《本草綱目》引夏子益奇疾方平行，不歸薛；後自述醫者待定。125兩條薛署回接早《內科摘要》，前案儒者與數劑恢復，後案給事張禹功及兩次後續治療恢復，保留早晚用藥及轉歸異文。不是新增7獨立病例。兩個文件固定回讀完全一致，主線HEAD仍B87未接受。下一輪轉其他真正缺文或高價值原件；不重掃已初篩十冊，不泛搜兩個指定受阻本。
+
+
+## 2026-12-27 09:00自动轮｜續名醫類案卷十及壽世保元卷三：兩例歸屬防錯
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/dec5f433851fd50294b18189835ffbfb9c1aa2de/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GONG_ATTRIBUTION_20261227/B01/README.md)。新原件CADAL06064056 164幅及SSID12498581 131頁合53,669,913 bytes，兩個公領域文件[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-huang-attribution-20261227-v1)、asset949558458/949558457、[Action52035599754](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52035599754)實際獨立重下載cmp/SHA相同。**許州黃太守泄瀉，現代PDF抽取文字薛診之錯，四庫原圖128明龔診之，龔廷賢原書52–53明召余診之及加澤瀉；非薛案。府博趙宜人短案四庫126–127未重署，153–154同章完整重見明陳良甫；宋婦人大全良方DOM1719自述及薛校良方2149方後短引確證，勿由相鄰薛署錯歸，非兩獨立患者。** 8完整機讀來源段（4婦科、沈大尹、趙宜人、2龔案），原图與早文、醫者及案界分存，非新增獨立病例。另3書定向姓名機篩無新患者證據，不追無收益異版。4文件固定回讀完全相同。主線HEAD仍B87，接收待確認；此非全卷逐字終校，下一輪轉真正缺文／新高價值原件，勿重查此兩案及受阻指定本。
