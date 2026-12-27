@@ -1,0 +1,31 @@
+{
+  "source_url": "https://commons.wikimedia.org/wiki/File:SSID-12755338_外科大成_卷3_終.pdf",
+  "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/SSID-12755338_%E5%A4%96%E7%A7%91%E5%A4%A7%E6%88%90_%E5%8D%B73_%E7%B5%82.pdf",
+  "license": "Public domain per Commons imageinfo",
+  "name": "SSID-12755338.pdf",
+  "pages": 104,
+  "bytes": 88717061,
+  "sha256": "9a7ecf7bbf19b32dc48d14df48e86cfdf090f4eed2055c5f2dc005719989c85c",
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wkdc-warts-20261227-v1",
+  "asset_id": 950431027,
+  "verification_run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52060730444",
+  "verification": "Private check plus source hash, independent download cmp and hash all successful",
+  "archive_commit": "56d8599628057cc581f45bdbcc5db7683280a25a",
+  "actual_read": "103–104 entire wart section, printed end of volume three, not full 104-page transcription",
+  "other_fetched_not_archived": [
+    {
+      "name": "SSID-12755337.pdf",
+      "bytes": 81307359,
+      "pages": 96,
+      "sha256": "c800e8a392bc570ea28abb75dcd496bceb6af076379c8186e5f2be8127b23f85",
+      "reason": "starts 小疵, after target; no useful new content identified"
+    },
+    {
+      "name": "SSID-12129456.pdf",
+      "bytes": 68548547,
+      "pages": 91,
+      "sha256": "b68cd344a29e31f11990e855daa90034352804d8af68565748527ed4b880b000",
+      "reason": "starts 小疵, after target; not duplicate archive"
+    }
+  ]
+}
