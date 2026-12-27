@@ -1,0 +1,564 @@
+[
+  {
+    "id": "300091799",
+    "manifest_url": "https://kokusho.nijl.ac.jp/biblio/300091799/manifest",
+    "manifest_bytes": 3162903,
+    "sha256": "aefaff2ee33a8ee9ec68e8387d9cb7f90b46c4e1b7d38d4bbf4b131c725f4c8b",
+    "canvas_count": 3309,
+    "metadata": [
+      {
+        "label": "author",
+        "value": "薛／己"
+      },
+      {
+        "label": "Title",
+        "value": "医書十六種"
+      },
+      {
+        "label": "DOI",
+        "value": "10.20730/300091799"
+      }
+    ],
+    "license": "https://kokusho.nijl.ac.jp/page/list-opnl.html",
+    "viewed": [
+      {
+        "physical_number_1_based": 1,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/0",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00001.tif/full/1200,/0/default.jpg",
+        "bytes": 100810,
+        "sha256": "45daac533edeac7363e0aa407b12681b2e84529bb036d1630a925c5af1a9f743"
+      },
+      {
+        "physical_number_1_based": 2,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/1",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00002.tif/full/1200,/0/default.jpg",
+        "bytes": 84895,
+        "sha256": "ddc9611ed7a201136337532166dff9ba612fe98668e771f97dd0d759969628b8"
+      },
+      {
+        "physical_number_1_based": 3,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00003.tif/full/1200,/0/default.jpg",
+        "bytes": 117262,
+        "sha256": "b6171a3bb6b383594a9281423bdf25d5c1d20fd1880664531f55c846d17f6622"
+      },
+      {
+        "physical_number_1_based": 4,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/3",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00004.tif/full/1200,/0/default.jpg",
+        "bytes": 119010,
+        "sha256": "36a05e62696bf2222ae8fc92db3268f29472fbebc6ae2635277d7c7664a6cd77"
+      },
+      {
+        "physical_number_1_based": 5,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/4",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00005.tif/full/1200,/0/default.jpg",
+        "bytes": 119381,
+        "sha256": "59401c91dce2dd162e1dc2b7ee3c8c1ef7012da79c463bf14051902f29ed4873"
+      },
+      {
+        "physical_number_1_based": 6,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/5",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00006.tif/full/1200,/0/default.jpg",
+        "bytes": 118548,
+        "sha256": "3427528f1b09a9a4385991c95e59653d44671477e3c4fc4a23bd9039d23f21a8"
+      },
+      {
+        "physical_number_1_based": 7,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/6",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00007.tif/full/1200,/0/default.jpg",
+        "bytes": 119312,
+        "sha256": "d64c8797422c88279ceed03169d2f89de79521ae8e441601ed0e4b4b6b8743ab"
+      },
+      {
+        "physical_number_1_based": 8,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/7",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00008.tif/full/1200,/0/default.jpg",
+        "bytes": 105654,
+        "sha256": "a3e28ee5186653bb761491c1b6f560a6e4344852f659851894687a24561e6a06"
+      },
+      {
+        "physical_number_1_based": 9,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/8",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00009.tif/full/1200,/0/default.jpg",
+        "bytes": 115592,
+        "sha256": "12a69449ad9f044a0925fa92ba537c9797dfd8067165001f25a4f3ca1e34f04b"
+      },
+      {
+        "physical_number_1_based": 10,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/9",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00010.tif/full/1200,/0/default.jpg",
+        "bytes": 117188,
+        "sha256": "a0c2f6a9ba06105b671008b6b225f92d78c3a0c1ebc4ce69d759323fc0d48913"
+      },
+      {
+        "physical_number_1_based": 11,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/10",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00011.tif/full/1200,/0/default.jpg",
+        "bytes": 96048,
+        "sha256": "8e4698b93cba65d01c72cefd08ae670603360c646fcda4206065a13449e5d838"
+      },
+      {
+        "physical_number_1_based": 12,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/11",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00012.tif/full/1200,/0/default.jpg",
+        "bytes": 63286,
+        "sha256": "7066893635ed3c790bf3516f94352323f2878f798912e5aa65fd4a08c9eb6603"
+      },
+      {
+        "physical_number_1_based": 13,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/12",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00013.tif/full/1200,/0/default.jpg",
+        "bytes": 78076,
+        "sha256": "c96b092390925b68b246534160f2d10b22100454521498aad0c181471270de6e"
+      },
+      {
+        "physical_number_1_based": 14,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/13",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00014.tif/full/1200,/0/default.jpg",
+        "bytes": 89446,
+        "sha256": "dec9cedb3ead8e6514c876765a779fcee8451d5611f75be056a4ff19c006dcd2"
+      },
+      {
+        "physical_number_1_based": 15,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/14",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00015.tif/full/1200,/0/default.jpg",
+        "bytes": 91206,
+        "sha256": "54dc95d0e200207b0495d1616bed0c2a8448c1c4b7ed1609f6fae0826edceb2d"
+      },
+      {
+        "physical_number_1_based": 16,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/15",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00016.tif/full/1200,/0/default.jpg",
+        "bytes": 91364,
+        "sha256": "a18988980623154fef7b5dbc87bf7e49c7762ae1419044780ce4b72b1d743a06"
+      },
+      {
+        "physical_number_1_based": 17,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/16",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00017.tif/full/1200,/0/default.jpg",
+        "bytes": 88367,
+        "sha256": "f413d12ca5c0e85983eca313f2357715c5580b5d60013108fbcafc7327013108"
+      },
+      {
+        "physical_number_1_based": 18,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/17",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00018.tif/full/1200,/0/default.jpg",
+        "bytes": 89183,
+        "sha256": "a7a16347b65b72ea6e8f94cfa882945b7d65e7b971dfaa89f6dd2882e97329ff"
+      },
+      {
+        "physical_number_1_based": 19,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/18",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00019.tif/full/1200,/0/default.jpg",
+        "bytes": 95636,
+        "sha256": "72c9813d3c05f1fd585866c81087227d31e656b9af2223b8390f0fa175748048"
+      },
+      {
+        "physical_number_1_based": 20,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/19",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00020.tif/full/1200,/0/default.jpg",
+        "bytes": 92144,
+        "sha256": "f215e7e8343b2d6fe2e0621bab91c9962f8ebe8295f17fc4c9494e958105dc33"
+      },
+      {
+        "physical_number_1_based": 21,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/20",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00021.tif/full/1200,/0/default.jpg",
+        "bytes": 85716,
+        "sha256": "18c07c68bda2ae7413c9b2548922c4c18d4c67580d691723c14be5b96db82375"
+      },
+      {
+        "physical_number_1_based": 22,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/21",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00022.tif/full/1200,/0/default.jpg",
+        "bytes": 89220,
+        "sha256": "41e42dbc2a71e431e78cc10bbe86ebbd19a3cdd621797815a1d060a931520e95"
+      },
+      {
+        "physical_number_1_based": 23,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/22",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00023.tif/full/1200,/0/default.jpg",
+        "bytes": 85093,
+        "sha256": "e3a697668973825e49301980d3c0ac3f36fecdff95083afe2706cf1181c3e52d"
+      },
+      {
+        "physical_number_1_based": 24,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/23",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-00024.tif/full/1200,/0/default.jpg",
+        "bytes": 84411,
+        "sha256": "d3dc1874a3f2d1fb8566eae36d6cff178c2c6e942513c67f2705368d30c12dde"
+      },
+      {
+        "physical_number_1_based": 1500,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/1499",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-01500.tif/full/1200,/0/default.jpg",
+        "bytes": 148440,
+        "sha256": "e5830c1089bf4f3a4ace5cf6936a9f3dbc757fe0ccdd0a2743ea8a0aa7a21db2"
+      },
+      {
+        "physical_number_1_based": 1800,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/1799",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-01800.tif/full/1200,/0/default.jpg",
+        "bytes": 128076,
+        "sha256": "1bb24aa7ef6a035a964c5dadbd0a6a12c9d7e937a1b60d0f032eee8d8160741e"
+      },
+      {
+        "physical_number_1_based": 2000,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/1999",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02000.tif/full/1200,/0/default.jpg",
+        "bytes": 130837,
+        "sha256": "5edfb87e043eba845ab3c894667720100f3294201c0af26a2f609fdecb5be8d0"
+      },
+      {
+        "physical_number_1_based": 2020,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2019",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02020.tif/full/1200,/0/default.jpg",
+        "bytes": 126015,
+        "sha256": "e17ccbf43c2920aa7304793e7f2518d84b398830a90b71c528f868f4ea055f23"
+      },
+      {
+        "physical_number_1_based": 2050,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2049",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02050.tif/full/1200,/0/default.jpg",
+        "bytes": 123782,
+        "sha256": "89712064c3f05a40f02a16749d7c8a207777a4ad43fd164d8142fcac31d50f1b"
+      },
+      {
+        "physical_number_1_based": 2100,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2099",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02100.tif/full/1200,/0/default.jpg",
+        "bytes": 161278,
+        "sha256": "7abb7894c8bcc1c51c23980df54dfaf2e093ea4deb00a72f7466266d4997fc4c"
+      },
+      {
+        "physical_number_1_based": 2150,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2149",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02150.tif/full/1200,/0/default.jpg",
+        "bytes": 149902,
+        "sha256": "118b1d933c2eeee7eb909948b43a2d0bc6f8ecb84df32f87ea1d0dd22be29548"
+      },
+      {
+        "physical_number_1_based": 2160,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2159",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02160.tif/full/1200,/0/default.jpg",
+        "bytes": 147144,
+        "sha256": "58cf9e18b4dd780ec52f8cbaa58294dde615afd54538c733804d9b50961cbbe7"
+      },
+      {
+        "physical_number_1_based": 2165,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2164",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02165.tif/full/1200,/0/default.jpg",
+        "bytes": 148833,
+        "sha256": "9a221b2553e091b899ed031a39b48bc6462ae8ff212d686f9fa406f31d8e78df"
+      },
+      {
+        "physical_number_1_based": 2170,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2169",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02170.tif/full/1200,/0/default.jpg",
+        "bytes": 144212,
+        "sha256": "cfed0c9ad1be71abd3c411fe31a1e556d87e250536a3de24cab1d94ff6e44724"
+      },
+      {
+        "physical_number_1_based": 2171,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2170",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02171.tif/full/1200,/0/default.jpg",
+        "bytes": 144329,
+        "sha256": "1df98aaa29b081867871e6c217813c3eed026e6e19e128770251fa70380c3503"
+      },
+      {
+        "physical_number_1_based": 2172,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2171",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02172.tif/full/1200,/0/default.jpg",
+        "bytes": 126674,
+        "sha256": "f44f4f958a50b48972104b55634b65c1cf6605ffa37cb0253ee73f376ca9a9bd"
+      },
+      {
+        "physical_number_1_based": 2173,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2172",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02173.tif/full/1200,/0/default.jpg",
+        "bytes": 146803,
+        "sha256": "21d4047495fa7f2b77379161b55e5cdc89fabad827f0e42c185dd20694b66952"
+      },
+      {
+        "physical_number_1_based": 2174,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2173",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02174.tif/full/1200,/0/default.jpg",
+        "bytes": 138979,
+        "sha256": "7c1148e85be96cb8913d1b13381049fedb0215ae5c4d6472357fc2127195e2e7"
+      },
+      {
+        "physical_number_1_based": 2175,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2174",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02175.tif/full/1200,/0/default.jpg",
+        "bytes": 155282,
+        "sha256": "b8c67794ec7e0dc5dcecfead670d3d41698577c821a896c0af385b8d31097422"
+      },
+      {
+        "physical_number_1_based": 2176,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2175",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02176.tif/full/1200,/0/default.jpg",
+        "bytes": 157137,
+        "sha256": "f2a3ed4b7fac8d9ddc013c0c1266ac0ae45f3535b70cab9fcb5eac270f8366df"
+      },
+      {
+        "physical_number_1_based": 2177,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2176",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02177.tif/full/1200,/0/default.jpg",
+        "bytes": 147169,
+        "sha256": "ccea999384cd734b86c90d643014d818b59749f880ff5ab9090c69bca33812e4"
+      },
+      {
+        "physical_number_1_based": 2178,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2177",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02178.tif/full/1200,/0/default.jpg",
+        "bytes": 158368,
+        "sha256": "d804237c49a05f2a1afa89a0f9706ec0685b43197a07c3e7e2f8263198fd09e3"
+      },
+      {
+        "physical_number_1_based": 2179,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2178",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02179.tif/full/1200,/0/default.jpg",
+        "bytes": 152709,
+        "sha256": "86b777dbf958f169604cb5d0a5485498a6acf023fc652207045db9db3a2d70ad"
+      },
+      {
+        "physical_number_1_based": 2180,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2179",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02180.tif/full/1200,/0/default.jpg",
+        "bytes": 148969,
+        "sha256": "920ce105337871f96cf57992d37ba8de1bb577b33ebc5583307dd2892708fdb4"
+      },
+      {
+        "physical_number_1_based": 2181,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2180",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02181.tif/full/1200,/0/default.jpg",
+        "bytes": 114527,
+        "sha256": "03a2e9e70c29bd2a0d59a3b1f46c43cee3d8798bae751dac3f50fc1b4cc7b393"
+      },
+      {
+        "physical_number_1_based": 2182,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2181",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02182.tif/full/1200,/0/default.jpg",
+        "bytes": 94857,
+        "sha256": "3e7c0fe2b7e42eacf19c6bdf45806ac5a86b8f45ceb1b53c17b3825d5f156426"
+      },
+      {
+        "physical_number_1_based": 2183,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2182",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02183.tif/full/1200,/0/default.jpg",
+        "bytes": 137633,
+        "sha256": "b8a33fe2792f29bb58404396e676089e520d0c768ffba5ceb8781700d09e09fe"
+      },
+      {
+        "physical_number_1_based": 2184,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2183",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02184.tif/full/1200,/0/default.jpg",
+        "bytes": 154157,
+        "sha256": "f4404e63075694182bde3fd3555a3b368d599fee698d395da88889340ca7ccca"
+      },
+      {
+        "physical_number_1_based": 2185,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2184",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02185.tif/full/1200,/0/default.jpg",
+        "bytes": 151223,
+        "sha256": "cc89bb96a64eef51b6291bbcd4e117da275f75e7426c005435033074a207e64d"
+      },
+      {
+        "physical_number_1_based": 2186,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2185",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02186.tif/full/1200,/0/default.jpg",
+        "bytes": 159277,
+        "sha256": "1d143fa169dc0418c3cb3ee9b02447f174d0148e5d977a0132a427ccf2c0fdeb"
+      },
+      {
+        "physical_number_1_based": 2187,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2186",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02187.tif/full/1200,/0/default.jpg",
+        "bytes": 161592,
+        "sha256": "76299207b24a67794ebdd8708c98f2af9be3de135cb93fd2e4f543eca7460442"
+      },
+      {
+        "physical_number_1_based": 2188,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2187",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02188.tif/full/1200,/0/default.jpg",
+        "bytes": 160574,
+        "sha256": "eb03b0d9dce176c44470fe804eec7eba0fe0490d354a2c6a60d50b23b94fa42e"
+      },
+      {
+        "physical_number_1_based": 2189,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2188",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02189.tif/full/1200,/0/default.jpg",
+        "bytes": 98803,
+        "sha256": "656725bf0986f74dc505a71916f9d49452f3dc498787e952be6c9fe0a11e1a4d"
+      },
+      {
+        "physical_number_1_based": 2190,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2189",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02190.tif/full/1200,/0/default.jpg",
+        "bytes": 119925,
+        "sha256": "281b76aa7dee7eb27d9419ca45899fed79cf0745faf7bd23e55dd2f2090acca6"
+      },
+      {
+        "physical_number_1_based": 2191,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2190",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02191.tif/full/1200,/0/default.jpg",
+        "bytes": 56118,
+        "sha256": "7341ce79b14b670c2093f5bed4ee75cbabcd1da46b44e03e6b7ae8085d2e7cbc"
+      },
+      {
+        "physical_number_1_based": 2192,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2191",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02192.tif/full/1200,/0/default.jpg",
+        "bytes": 99609,
+        "sha256": "86ac5afd5956d71d7f32a61b74eeb083ff1a76016f40b8ad2c110ba4dfe004c2"
+      },
+      {
+        "physical_number_1_based": 2200,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2199",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02200.tif/full/1200,/0/default.jpg",
+        "bytes": 152709,
+        "sha256": "d32d2f916910c8c9dd8022adea4f8202df717bdfe3bed20ac07d3791690fe8f4"
+      },
+      {
+        "physical_number_1_based": 2400,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2399",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02400.tif/full/1200,/0/default.jpg",
+        "bytes": 90828,
+        "sha256": "eb989f0f3ce05c65d5d7e3888594b19ec339b9a3b1c4449dfe9519b6a88d89b2"
+      },
+      {
+        "physical_number_1_based": 2600,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2599",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02600.tif/full/1200,/0/default.jpg",
+        "bytes": 133393,
+        "sha256": "3a44cd204c4583c377af9eaf1578ee824066eb0faf49343e8a6ba873d1d276bb"
+      },
+      {
+        "physical_number_1_based": 2800,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2799",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-02800.tif/full/1200,/0/default.jpg",
+        "bytes": 156692,
+        "sha256": "9c5e312484c725706f2854b9f5674cf08367642bfd62d3ced87d92ba8759e28f"
+      },
+      {
+        "physical_number_1_based": 3000,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/2999",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-03000.tif/full/1200,/0/default.jpg",
+        "bytes": 165274,
+        "sha256": "10bcca63a78ef8acf7c7628a579cb8b992e29aa10c21646b6a4e30e2440b87e0"
+      },
+      {
+        "physical_number_1_based": 3200,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/3199",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-03200.tif/full/1200,/0/default.jpg",
+        "bytes": 141747,
+        "sha256": "cea16219ec3cee0ce0971d314fcfe551063f23405b314f9d111065896e616909"
+      },
+      {
+        "physical_number_1_based": 3308,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/300091799/canvas/3307",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/300091799/v4/OPNL/OPNL-92201/OPNL-92201-03308.tif/full/1200,/0/default.jpg",
+        "bytes": 112611,
+        "sha256": "f13c8e6d75ced9607e7916ec88f3b0157a61de33ff26c9a0d5fb7292a1262c47"
+      }
+    ]
+  },
+  {
+    "id": "100318611",
+    "manifest_url": "https://kokusho.nijl.ac.jp/biblio/100318611/manifest",
+    "manifest_bytes": 2819254,
+    "sha256": "b10f4d403a368f3b6094bb0e18539dc4de689ffb9c8762cc4c30bdba7baa55d1",
+    "canvas_count": 1455,
+    "metadata": [
+      {
+        "label": "Author",
+        "value": "薛 己"
+      },
+      {
+        "label": "Title",
+        "value": "医書十六種"
+      },
+      {
+        "label": "Date",
+        "value": " 承応3"
+      },
+      {
+        "label": "DOI",
+        "value": "10.20730/100318611"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by-nc/4.0/deed.ja",
+    "viewed": []
+  },
+  {
+    "id": "100248245",
+    "manifest_url": "https://kokusho.nijl.ac.jp/biblio/100248245/manifest",
+    "manifest_bytes": 7337671,
+    "sha256": "85ba2d53376e5d4ff09747c6ce982e3b6a8fcfa2581d5f3d3b22886410bc5751",
+    "canvas_count": 3724,
+    "metadata": [
+      {
+        "label": "Author",
+        "value": "薛 己"
+      },
+      {
+        "label": "Title",
+        "value": "薛氏医按"
+      },
+      {
+        "label": "Date",
+        "value": " 〔万暦〕"
+      },
+      {
+        "label": "DOI",
+        "value": "10.20730/100248245"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by-nc/4.0/deed.ja",
+    "viewed": [
+      {
+        "physical_number_1_based": 1,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/100248245/canvas/1",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/100248245/v4/KNIK/KNIK-00196/KNIK-00196-00001.tif/full/1200,/0/default.jpg",
+        "bytes": 94156,
+        "sha256": "ef41082167ee6b3412de0dba9d06b317392e1f02984122ae39f5f033bf734d1b"
+      },
+      {
+        "physical_number_1_based": 2,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/100248245/canvas/2",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/100248245/v4/KNIK/KNIK-00196/KNIK-00196-00002.tif/full/1200,/0/default.jpg",
+        "bytes": 101416,
+        "sha256": "321a1efd5248c79107bcccdbe808cf8d5cbaf23c672c1a2292f16be85576b81f"
+      },
+      {
+        "physical_number_1_based": 3,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/100248245/canvas/3",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/100248245/v4/KNIK/KNIK-00196/KNIK-00196-00003.tif/full/1200,/0/default.jpg",
+        "bytes": 147690,
+        "sha256": "a3d4b71895c73b6549ddc35429faeccfe8c33528e4266f9b000900bc9ba5a48c"
+      },
+      {
+        "physical_number_1_based": 4,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/100248245/canvas/4",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/100248245/v4/KNIK/KNIK-00196/KNIK-00196-00004.tif/full/1200,/0/default.jpg",
+        "bytes": 173234,
+        "sha256": "8ab8f5958f36d9015fd4de596301e7baa22f51eaaf5db503c92f193ef8070529"
+      },
+      {
+        "physical_number_1_based": 5,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/100248245/canvas/5",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/100248245/v4/KNIK/KNIK-00196/KNIK-00196-00005.tif/full/1200,/0/default.jpg",
+        "bytes": 134119,
+        "sha256": "1c3a05fe6a9acc89e0e548f8a82785874ae6d5deb52cd101c080f125f9d6e596"
+      },
+      {
+        "physical_number_1_based": 6,
+        "canvas_url": "https://kokusho.nijl.ac.jp/biblio/100248245/canvas/6",
+        "image_url": "https://kokusho.nijl.ac.jp/api/iiif/100248245/v4/KNIK/KNIK-00196/KNIK-00196-00006.tif/full/1200,/0/default.jpg",
+        "bytes": 139782,
+        "sha256": "b4f4d8df3dbf7833f42d057b2b79e5f2041a8765db230b7d36c4b1056b8218c0"
+      }
+    ]
+  }
+]
