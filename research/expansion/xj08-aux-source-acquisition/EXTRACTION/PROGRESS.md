@@ -1442,3 +1442,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-28 18:00自动轮｜花蘂石散FS-04具体前代平行及三份原件
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/07e8df5c0809b447b6ee7bb9f7b17d78dd83ab55/research/expansion/xj08-aux-source-acquisition/EXTRACTION/FS04_BAIYI_20261228/README.md)。此前未定FS-04（XJ04-WYG31-L0503）新實見宋王璆《是齋百一選方》卷六第七門1799日本刊本物理23L趙史君族姊為尼吐血，花蘂石散、童便和酒、不數服愈高度平行；不同署名、前病史及醫者不肯治仍保留，不能判定同一患者／直接抄源，更不當薛親診。相鄰孫仲盈、葛察判各獨立病例勿合。另兩份NLC年代不詳抄本實查吐血第六論37L–40R及9L–12R，FS01–03俱存，未見FS04。3份公領域原PDF共205頁65,043,270 bytes，[Private固定清單](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/58da4b4054d3f76671b5a2aaa497ea0b7dc2d80f/FS04_20261228/manifest.json)125/125有序Base64原字節分段自固定提交逐件獨立復取一致，非Release。主線HEAD仍B87未確認接收；不新增獨立薛案。下一輪轉確有價值未取原件或完整案文，不重查本輪或兩受阻指定本，30分鐘接續保持啟用。
+
+
+## 2026-12-28 18:30自动轮｜《外科理例》早期匿名案回圖
+[交接](WKLL7_ALIAS_20261228/README.md)。新取NLC14012明嘉靖本第1、第6冊2 PDF/95頁；[Private固定原字節清單](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/1cc22981c1530747a1777dad63cd01c9dba96226/WKLL7_20261228/manifest.json)55/55逐段遠端復取一致。1531汪機原序實明採薛新甫心法發揮；與已歸檔早期WKXF-3逐圖復核9組，確證汪本匿名張錦、薛氏先君、母親及自述、王生等患者身分與案界；不將相同案文重新計為獨立新案。兩處耳案分離；水蛭成人及幼兒分離，河泥/黃泥異文保留。主線此前B87未明示接收；本輪不改main或主線，下一輪繼續針對實質完整正文及原件缺口，不重讀本輪或兩受阻刻本。
