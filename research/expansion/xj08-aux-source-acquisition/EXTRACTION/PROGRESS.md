@@ -1438,3 +1438,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-28 17:03｜恢复持续接续
 按用户明确指令恢复每半小时自动接续，不自行暂停。主线 compare B87 仍一致，明确接收未见。新增[国家图书馆定向文献提供渠道](SOURCE_LEADS/NLC_DOCUMENT_SUPPLY_20261228.md)，针对1642黄承昊本2026影印第13册附方；咨询稿待用户授权，未发信或付费。FS-04仍未定，不重做已交原件及正文。
+
+
+## 2026-12-28 18:00自动轮｜花蘂石散FS-04具体前代平行及三份原件
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/07e8df5c0809b447b6ee7bb9f7b17d78dd83ab55/research/expansion/xj08-aux-source-acquisition/EXTRACTION/FS04_BAIYI_20261228/README.md)。此前未定FS-04（XJ04-WYG31-L0503）新實見宋王璆《是齋百一選方》卷六第七門1799日本刊本物理23L趙史君族姊為尼吐血，花蘂石散、童便和酒、不數服愈高度平行；不同署名、前病史及醫者不肯治仍保留，不能判定同一患者／直接抄源，更不當薛親診。相鄰孫仲盈、葛察判各獨立病例勿合。另兩份NLC年代不詳抄本實查吐血第六論37L–40R及9L–12R，FS01–03俱存，未見FS04。3份公領域原PDF共205頁65,043,270 bytes，[Private固定清單](https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/58da4b4054d3f76671b5a2aaa497ea0b7dc2d80f/FS04_20261228/manifest.json)125/125有序Base64原字節分段自固定提交逐件獨立復取一致，非Release。主線HEAD仍B87未確認接收；不新增獨立薛案。下一輪轉確有價值未取原件或完整案文，不重查本輪或兩受阻指定本，30分鐘接續保持啟用。
