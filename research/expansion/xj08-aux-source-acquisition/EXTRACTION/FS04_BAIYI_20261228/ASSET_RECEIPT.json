@@ -4,7 +4,7 @@
   "source_download": "actual complete bytes, local SHA-256 and page count checked; not full page-by-page transcription",
   "asset_workflow_commit": "8405e6e0f1068dfc0c32f69e3557fea162a97e3a",
   "release_target": "xj08-aux-fs04-20261228-v1",
-  "remote_status": "workflow committed; independent readback not yet confirmed; not counted as archived",
+  "remote_status": "private fixed-commit archive verified; original bytes recoverable by decoding each Base64 part then concatenating in order; 125/125 fixed path remote byte-encoding compare + manifest readback passed. No formal Release verification, not called Release.",
   "files": [
     {
       "name": "NAJDA-305-0042-5-8.pdf",
@@ -37,5 +37,12 @@
       "rights": "Commons PD-scan (PD-old-100-expired); NLC watermark retained",
       "inspection": "p2L卷七，p35L卷八；p9L–12R吐血第六論全段，11R/L四生丸及陳日華"
     }
-  ]
+  ],
+  "archive_commit": "58da4b4054d3f76671b5a2aaa497ea0b7dc2d80f",
+  "archive_manifest": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/58da4b4054d3f76671b5a2aaa497ea0b7dc2d80f/FS04_20261228/manifest.json",
+  "remote_verification": {
+    "manifest_verified": true,
+    "ok": 125,
+    "fail": []
+  }
 }
