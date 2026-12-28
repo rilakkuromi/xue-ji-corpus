@@ -1,0 +1,74 @@
+{
+  "asset_commit": "7521c11798251c4acbfbc9a0058fcbaef80a5f56",
+  "manifest_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/7521c11798251c4acbfbc9a0058fcbaef80a5f56/B87_ANTECEDENTS_20261228/manifest.json",
+  "private": true,
+  "total": {
+    "bytes": 145518234,
+    "pages": 720,
+    "segments": 280
+  },
+  "source_files": [
+    {
+      "name": "YONGLE-DADIAN-00910-00912.pdf",
+      "bytes": 59807686,
+      "pages": 57,
+      "sha256": "9eb808d21f026bbae413c054f8602e8e647e14089257cddd88a0a79799e5ebd5",
+      "rights": "Commons public-domain scan of historical manuscript",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%E6%B0%B8%E6%A8%82%E5%A4%A7%E5%85%B8_%E5%8D%B700910-00912.pdf",
+      "evidence": "PDF23R (許叔微普濟本事方紅字題), 23L (家婦案)",
+      "segments": 115
+    },
+    {
+      "name": "NLC-JIULING-1764.pdf",
+      "bytes": 18640813,
+      "pages": 492,
+      "sha256": "ffdcc5490b4d8589b6736ba3fabec44f549c2eb7e7204cd8738470e7146027b4",
+      "rights": "Commons public-domain mechanical scan of Dai Liang historical text, 1935 商務印書館 typeset reprint, not ancient printing; private research only",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/NLC416-06jh007170-1764_%E4%B9%9D%E9%9D%88%E5%B1%B1%E6%88%BF%E9%9B%86.pdf",
+      "evidence": "PDF192 title, 193 text, 194 date",
+      "segments": 36
+    },
+    {
+      "name": "NLC-GANGMU-73133.pdf",
+      "bytes": 43728151,
+      "pages": 109,
+      "sha256": "00cb6d2be65cbb61fb2091b3041a58572f0a0fa55a417bd3c409954334505017",
+      "rights": "Commons public domain historical scan",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/NLC892-411999018602-73133_%E9%86%AB%E5%AD%B8%E7%B6%B1%E7%9B%AE_%E7%AC%AC12%E5%86%8A.pdf",
+      "evidence": "PDF2卷19, PDF70R卷20丹字框后两案",
+      "segments": 84
+    },
+    {
+      "name": "NLC-FUREN-BUYI-1509-87646.pdf",
+      "bytes": 23341584,
+      "pages": 62,
+      "sha256": "5f0aa75dff9276885152cd8bafea4b8abf75c77d977add201829ec2cbef92351",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/NLC892-411999020673-87646_%E6%96%B0%E5%88%8A%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9%E8%A3%9C%E9%81%BA%E5%A4%A7%E5%85%A8_%E7%AC%AC3%E5%86%8A.pdf",
+      "rights": "Commons PD scan, 1509 Ming edition catalogue",
+      "evidence": "PDF23R 惡寒原論; PDF38L 補遺嘈雜及卷六畢",
+      "segments": 45
+    }
+  ],
+  "remote_verification": {
+    "first_three_commit": "8b7fbde1d03cb05fae232df3ae50b0e6982e1f98",
+    "first_three_compared": 235,
+    "addendum_commit": "7521c11798251c4acbfbc9a0058fcbaef80a5f56",
+    "addendum_compared": 45,
+    "first_last_all_final_paths_sha_match": true,
+    "manifest_fixed_readback_match": true
+  },
+  "not_archived": [
+    {
+      "name": "FRLF.pdf",
+      "sha256": "864cb4864c74a34e5f7f49c868b4ddc24df90efa7d5b2025fe103c282b274de2",
+      "reason": "殘本78L/99R低清，較完整1509本替代作證；僅保留比較來源",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/NLC892-1232-204799_%E6%96%B0%E5%88%8A%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9%E8%A3%9C%E9%81%BA%E5%A4%A7%E5%85%A8_%E7%AC%AC1%E5%86%8A.pdf"
+    },
+    {
+      "name": "PJBS.pdf",
+      "sha256": "69285536886afa2d4c426665fdc3b632a19f8801e252456a951327083249a961",
+      "reason": "近代校注本，精確權利未確定，不重分發；明永樂大典寫本已提供明確證據。",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/NCL-06160_%E9%A1%9E%E8%AD%89%E6%99%AE%E6%BF%9F%E6%9C%AC%E4%BA%8B%E6%96%B9.pdf"
+    }
+  ]
+}
