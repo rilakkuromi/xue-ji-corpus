@@ -1,0 +1,41 @@
+{
+  "repository": "rilakkuromi/xue-ji-corpus-assets",
+  "visibility": "private verified",
+  "source_download": "actual complete bytes, local SHA-256 and page count checked; not full page-by-page transcription",
+  "asset_workflow_commit": "8405e6e0f1068dfc0c32f69e3557fea162a97e3a",
+  "release_target": "xj08-aux-fs04-20261228-v1",
+  "remote_status": "workflow committed; independent readback not yet confirmed; not counted as archived",
+  "files": [
+    {
+      "name": "NAJDA-305-0042-5-8.pdf",
+      "pages": 70,
+      "bytes": 18547885,
+      "sha256": "8244cd68ba3a280d12b743d0348e8f33be4a3fa3dcf43499f91e03c1b2ea98cb",
+      "source": "https://commons.wikimedia.org/wiki/File:NAJDA-305-0042_新刊続添是斎百一選方_巻5-8.pdf",
+      "catalog": "https://www.digital.archives.go.jp/item/3671882",
+      "version": "寛政11年1799刊，千田恭校，宋王璆著",
+      "rights": "Commons PD Old; CC-PD-Mark",
+      "inspection": "p21L卷六首，22–26完整第七門，p23L具體患者，卷5–8縮圖"
+    },
+    {
+      "name": "NLC892-007437831-108493.pdf",
+      "pages": 64,
+      "bytes": 22532729,
+      "sha256": "c14af389b4d4c545352b0c9acd044d14692d00de72f11b9d63788eb5fd99d166",
+      "source": "https://commons.wikimedia.org/wiki/File:NLC892-007437831-108493_新編婦人大全良方_第3冊.pdf",
+      "version": "國家圖書館抄本，日期不詳，12行19字小字雙行無格；卷六七",
+      "rights": "Commons PD-scan (PD-old-100-expired); NLC watermark retained",
+      "inspection": "p2L卷六，p30L卷七；p37L–40R吐血第六論全段，39R/L四生丸及陳日華"
+    },
+    {
+      "name": "NLC892-007437837-108162.pdf",
+      "pages": 71,
+      "bytes": 23962656,
+      "sha256": "372c4ce7f66c5564bafdcfa6e60683d6bd0595543f026f31d0667e54339997f3",
+      "source": "https://commons.wikimedia.org/wiki/File:NLC892-007437837-108162_新編婦人大全良方_第5冊.pdf",
+      "version": "國家圖書館抄本，日期不詳，12行19字小字雙行無格，松章煥之跋（著錄）；卷七八",
+      "rights": "Commons PD-scan (PD-old-100-expired); NLC watermark retained",
+      "inspection": "p2L卷七，p35L卷八；p9L–12R吐血第六論全段，11R/L四生丸及陳日華"
+    }
+  ]
+}
