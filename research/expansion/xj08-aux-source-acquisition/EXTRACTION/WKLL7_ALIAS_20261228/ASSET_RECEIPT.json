@@ -1,0 +1,30 @@
+{
+  "archive_commit": "1cc22981c1530747a1777dad63cd01c9dba96226",
+  "manifest_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/1cc22981c1530747a1777dad63cd01c9dba96226/WKLL7_20261228/manifest.json",
+  "source_files": [
+    {
+      "name": "NLC-14012-544.pdf",
+      "pages": 44,
+      "bytes": 13078198,
+      "sha256": "bce2d07db471a42ce8e98a7862de8a99a5621cbe96d96ccedfc33b94b6c56830",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/NLC011-411999023584-544_%E5%A4%96%E7%A7%91%E7%90%86%E4%BE%8B_%E7%AC%AC1%E5%86%8A.pdf",
+      "segments": 25
+    },
+    {
+      "name": "NLC-14012-549.pdf",
+      "pages": 51,
+      "bytes": 15436573,
+      "sha256": "f797c159db2571a3b9f793987a755be3692cf8fa6df30bf9d9e04d5428420b71",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/NLC011-411999023584-549_%E5%A4%96%E7%A7%91%E7%90%86%E4%BE%8B_%E7%AC%AC6%E5%86%8A.pdf",
+      "segments": 30
+    }
+  ],
+  "verified_at_fixed_commit": 55,
+  "reused": [
+    {
+      "file": "WKXF-3.pdf",
+      "asset_id": 884019975,
+      "sha256": "27736ad3c0ce956f85751cc18fec7abe3af89491c85c5d340a8c09fb12844dd5"
+    }
+  ]
+}
