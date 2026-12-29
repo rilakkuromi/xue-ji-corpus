@@ -1,0 +1,68 @@
+{
+  "witness": "WUL ya09 00584 0031",
+  "author_title": "p4L 吳郡薛己著／新都吳玄有校",
+  "part_scope": [
+    "卷一至三",
+    "卷四至六（卷次待各圖核）",
+    "餘卷（卷次待各圖核）"
+  ],
+  "verification": "B47 earlier independent SHA/cmp verified; current re-acquired public mirror SHA matched; no re-upload",
+  "manifest_ref": "74633bd2a4508f5b984c77564d86447386ba7bf3:research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B47/SOURCE_MANIFEST.json",
+  "assets": [
+    {
+      "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b47-20261223-v1/WUL-ya09-00584-0031-1.pdf",
+      "digest": "sha256:c86680c944a0a3a82bc6533cc6c79b47cde17e95eba0501a3e4776c9c1894549",
+      "id": 928245020,
+      "name": "WUL-ya09-00584-0031-1.pdf",
+      "size": 25571744,
+      "pdf_pages": 60,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/WUL-ya09_00584_0031_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E7%99%BC%E6%8F%AE_1.pdf",
+      "commons_page_id": 99010325,
+      "rights": "Commons API: Public domain",
+      "reviewed_locations": [
+        "11L",
+        "24L",
+        "25R–25L",
+        "27R",
+        "37L–38R",
+        "46L",
+        "50L",
+        "51R"
+      ],
+      "status": "source_and_independent_remote_download_SHA_cmp_verified"
+    },
+    {
+      "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b47-20261223-v1/WUL-ya09-00584-0031-2.pdf",
+      "digest": "sha256:4daed714f0f811ede4a2c5ad7c5b8f59ea2f60551a3c1b8482afe93b18bfb2b5",
+      "id": 928245557,
+      "name": "WUL-ya09-00584-0031-2.pdf",
+      "size": 18154884,
+      "pdf_pages": 44,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/WUL-ya09_00584_0031_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E7%99%BC%E6%8F%AE_2.pdf",
+      "commons_page_id": 99017317,
+      "rights": "Commons API: Public domain",
+      "reviewed_locations": [
+        "5L",
+        "18R"
+      ],
+      "status": "source_and_independent_remote_download_SHA_cmp_verified"
+    },
+    {
+      "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b47-20261223-v1/WUL-ya09-00584-0031-3.pdf",
+      "digest": "sha256:7bbbf7d999294ed21c16ea08c31066ad7ea651e36248d55212e37ffe65aa0f31",
+      "id": 928246013,
+      "name": "WUL-ya09-00584-0031-3.pdf",
+      "size": 20889240,
+      "pdf_pages": 49,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/WUL-ya09_00584_0031_%E7%AB%8B%E9%BD%8B%E5%A4%96%E7%A7%91%E7%99%BC%E6%8F%AE_3.pdf",
+      "commons_page_id": 99011973,
+      "rights": "Commons API: Public domain",
+      "reviewed_locations": [
+        "4R",
+        "5R",
+        "20R–20L"
+      ],
+      "status": "source_and_independent_remote_download_SHA_cmp_verified"
+    }
+  ]
+}
