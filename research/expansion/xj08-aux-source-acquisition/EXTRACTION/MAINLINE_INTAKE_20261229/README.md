@@ -62,3 +62,6 @@
 
 ## 2026-12-29 16:00｜《口齒類要》《正體類要》165案原圖回接
 [口齒固定入口](https://github.com/rilakkuromi/xue-ji-corpus/blob/ab229c4800e3914dee41b47aa61ae7bb5b8617e3/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_KCLY/README.md)、[正體固定入口](https://github.com/rilakkuromi/xue-ji-corpus/blob/ab229c4800e3914dee41b47aa61ae7bb5b8617e3/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_ZTLY/README.md)。81+84案，全数有圖位；各20舊案復用，61+64=125新增實讀原圖首尾定位。兩個原PDF（48/67頁，11,427,465/16,189,110字節）復取鏡像SHA與固定資產一致；KCLY歷史分片已驗原件、ZTLY私庫Release866037015，未重傳。KCLY實讀p3–27相關治驗、ZTLY p11–41上卷治驗；10文件固定提交回讀一致。15條圖讀差異/身份/案界提示，劉尚寶初傷臂/電子臀、女子凍趾未落/末落、陳克明子體臂如常/體如常，史羊生與郁貌署名分離醫患、死生與通論不可混淆。CORE已連接843/1532案（五部，仍含內科96近似平行候選非逐字校定），不是新增患者、不擅改原文譯文。主線B87仍無接收回執。下一輪優先《癘瘍機要》《保嬰粹要》及《立齋外科發揮》；不泛搜兩受阻指定本。
+
+## 16:10 本輪續進｜《癘瘍機要》125案原圖回接
+[固定接收入口](https://github.com/rilakkuromi/xue-ji-corpus/blob/4c403d7d7d91745c481df07c92f38f912cb0195c/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_LYJY/README.md)。105新增實讀原圖首尾、20舊案復用，上54中71；同哈希私庫既有原件NCL-06248-0010（101頁，24,917,861字節）p24–66相關治驗實讀，中卷p65終、p66下卷方藥。6文件回讀一致。15條醫案案界、身份、高風險異文與近重見提示：V2 P025兩人一愈一死、P049兩婦並殁，P037/P062/P065上中卷重見並有續後病程，P065原印中卷六味而上卷加減八味，P110/P063年齡正字訓點疑讀；P107唇腫皺裂及月水過期屬愈後，未載善怒，重要檢索反證。累計六部CORE 968/1532有原圖定位/平行候選（不等於逐字校訂，96內科近似待核）。主線B87未正式接收。續進《保嬰粹要》及《立齋外科發揮》缺圖，勿重抄或重傳已有原件。
