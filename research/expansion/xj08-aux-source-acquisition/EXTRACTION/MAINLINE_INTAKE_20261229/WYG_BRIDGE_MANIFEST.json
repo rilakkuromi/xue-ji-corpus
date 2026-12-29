@@ -1,0 +1,269 @@
+{
+  "mainline_ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "vr_ref": "811db105a1d13adf5e037a142a3d5ca26ada876c",
+  "wyg_source_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "counts": {
+    "new_candidate_rows": 302,
+    "prior_B11_missing_filled": 52,
+    "total": 354,
+    "unique_ids": 354,
+    "prior_mainline_scan_reused": 3,
+    "vr_exact_matches": 354,
+    "wyg_replay_exact": 354
+  },
+  "assets": {
+    "83": {
+      "name": "CADAL06040583.djvu",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040583.djvu",
+      "sha256": "d21aec56edf824cdfc40b9bbbbfcf2c0a82ef5ffcc2e2f79299b0327a2097e89",
+      "asset_id": 823237411,
+      "bytes": 7058929,
+      "verified_public_mirror_sha256": "d21aec56edf824cdfc40b9bbbbfcf2c0a82ef5ffcc2e2f79299b0327a2097e89",
+      "physical_page_count": 205,
+      "project_index_ref": "c62597eddb215328325bc9840b3db33bd54a92aa"
+    },
+    "84": {
+      "name": "CADAL06040584.djvu",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b03/CADAL06040584.djvu",
+      "sha256": "0a65376df2bd9b6d3a152bb4c6adee25ee24b362b32483f16b7f017ee1fd08a9",
+      "asset_id": 823121802,
+      "bytes": 6776836,
+      "verified_public_mirror_sha256": "0a65376df2bd9b6d3a152bb4c6adee25ee24b362b32483f16b7f017ee1fd08a9",
+      "physical_page_count": 205,
+      "project_index_ref": "c62597eddb215328325bc9840b3db33bd54a92aa"
+    },
+    "85": {
+      "name": "CADAL06040585.djvu",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040585.djvu",
+      "sha256": "bf0c3949bfe15acd6a202e7ba18f955d9d882c4bda4428f8bd14f212ac29a831",
+      "asset_id": 823237412,
+      "bytes": 6149893,
+      "verified_public_mirror_sha256": "bf0c3949bfe15acd6a202e7ba18f955d9d882c4bda4428f8bd14f212ac29a831",
+      "physical_page_count": 193,
+      "project_index_ref": "c62597eddb215328325bc9840b3db33bd54a92aa"
+    }
+  },
+  "volumes": [
+    {
+      "collection_volume": 56,
+      "asset": "CADAL06040583.djvu",
+      "first_physical_page": 3,
+      "number_of_electronic_leaves": 106,
+      "last_physical_page": 108,
+      "visual_sample_pages": [
+        3,
+        29,
+        56,
+        82,
+        107,
+        108
+      ],
+      "formula": "first_physical_page + 2 * (leaf_number - 1) + (b ? 1 : 0)",
+      "source_blob": "d6dd90e4dc65ca65d11e9e549c4e6c495268d232"
+    },
+    {
+      "collection_volume": 57,
+      "asset": "CADAL06040583.djvu",
+      "first_physical_page": 110,
+      "number_of_electronic_leaves": 96,
+      "last_physical_page": 205,
+      "visual_sample_pages": [
+        110,
+        111,
+        133,
+        157,
+        181,
+        204,
+        205
+      ],
+      "formula": "first_physical_page + 2 * (leaf_number - 1) + (b ? 1 : 0)",
+      "source_blob": "7762e4da01d4d4431132bb29d82294d2031c5acb"
+    },
+    {
+      "collection_volume": 58,
+      "asset": "CADAL06040584.djvu",
+      "first_physical_page": 3,
+      "number_of_electronic_leaves": 74,
+      "last_physical_page": 76,
+      "visual_sample_pages": [
+        3,
+        5,
+        21,
+        40,
+        58,
+        75,
+        76
+      ],
+      "formula": "first_physical_page + 2 * (leaf_number - 1) + (b ? 1 : 0)",
+      "source_blob": "8219bda9614ab26ff945ad877d41ba2dc523d681"
+    },
+    {
+      "collection_volume": 59,
+      "asset": "CADAL06040584.djvu",
+      "first_physical_page": 78,
+      "number_of_electronic_leaves": 128,
+      "last_physical_page": 205,
+      "visual_sample_pages": [
+        78,
+        79,
+        109,
+        141,
+        173,
+        203,
+        205
+      ],
+      "formula": "first_physical_page + 2 * (leaf_number - 1) + (b ? 1 : 0)",
+      "source_blob": "c11c0ba5d0a7d104a2bc1ca9005001122a4d03c0"
+    },
+    {
+      "collection_volume": 60,
+      "asset": "CADAL06040585.djvu",
+      "first_physical_page": 3,
+      "number_of_electronic_leaves": 98,
+      "last_physical_page": 100,
+      "visual_sample_pages": [
+        3,
+        27,
+        52,
+        76,
+        100
+      ],
+      "formula": "first_physical_page + 2 * (leaf_number - 1) + (b ? 1 : 0)",
+      "source_blob": "940f1925441250b54cbb997b2a8a091d927d9413"
+    },
+    {
+      "collection_volume": 61,
+      "asset": "CADAL06040585.djvu",
+      "first_physical_page": 102,
+      "number_of_electronic_leaves": 92,
+      "last_physical_page": 193,
+      "visual_sample_pages": [
+        102,
+        103,
+        124,
+        147,
+        170,
+        192,
+        193
+      ],
+      "formula": "first_physical_page + 2 * (leaf_number - 1) + (b ? 1 : 0)",
+      "source_blob": "f399c430cad30e42ce843a4aa1a7260d45bf40ce"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "main",
+      "batch": 12,
+      "path": "research/expansion/xj08-extant-case-coverage/batch12/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "04817156186bf8e894718f1eb3373d40468b5935"
+    },
+    {
+      "kind": "main",
+      "batch": 13,
+      "path": "research/expansion/xj08-extant-case-coverage/batch13/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "ffb7433d3a59b72e5089b72b274b4e26b1b50858"
+    },
+    {
+      "kind": "main",
+      "batch": 14,
+      "path": "research/expansion/xj08-extant-case-coverage/batch14/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "be75def73f2e0fd6aa45ecd60424147e000683c3"
+    },
+    {
+      "kind": "main",
+      "batch": 15,
+      "path": "research/expansion/xj08-extant-case-coverage/batch15/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "502919c7f1a9b363a3d3bed224bf238858932196"
+    },
+    {
+      "kind": "main",
+      "batch": 16,
+      "path": "research/expansion/xj08-extant-case-coverage/batch16/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "97d56cd7ab7df791384dddf0f965b3d891046033"
+    },
+    {
+      "kind": "main",
+      "batch": 17,
+      "path": "research/expansion/xj08-extant-case-coverage/batch17/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "442abfaa2a755dfe9c2b3a899fa042f56b7d92a2"
+    },
+    {
+      "kind": "vr",
+      "batch": 4,
+      "path": "research/vernacular_expansion_v1/batches/VRE-B004.jsonl",
+      "ref": "811db105a1d13adf5e037a142a3d5ca26ada876c",
+      "blob": "ba4d0008cd43476c9a63ff2d95f5b90d293ab1b9"
+    },
+    {
+      "kind": "vr",
+      "batch": 5,
+      "path": "research/vernacular_expansion_v1/batches/VRE-B005.jsonl",
+      "ref": "811db105a1d13adf5e037a142a3d5ca26ada876c",
+      "blob": "cfe7d3bd926e552b501c8f80021d80a292e51a9b"
+    },
+    {
+      "kind": "vr",
+      "batch": 6,
+      "path": "research/vernacular_expansion_v1/batches/VRE-B006.jsonl",
+      "ref": "811db105a1d13adf5e037a142a3d5ca26ada876c",
+      "blob": "7817350117b5aa4873b8412dab31b0fe6bcb3240"
+    },
+    {
+      "kind": "vr",
+      "batch": 7,
+      "path": "research/vernacular_expansion_v1/batches/VRE-B007.jsonl",
+      "ref": "811db105a1d13adf5e037a142a3d5ca26ada876c",
+      "blob": "4e1fc12e1dbcdb68455a4c1f3aa79536e9ef47b5"
+    },
+    {
+      "kind": "main",
+      "batch": 11,
+      "path": "research/expansion/xj08-extant-case-coverage/batch11/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "6c58cead65b8d2c4b6c9cbbb7001d7140689f797"
+    },
+    {
+      "kind": "vr",
+      "batch": 3,
+      "path": "research/vernacular_expansion_v1/batches/VRE-B003.jsonl",
+      "ref": "811db105a1d13adf5e037a142a3d5ca26ada876c",
+      "blob": "b77a69a2294363e25eafbe64c49a5497a99384be"
+    }
+  ],
+  "limitations": "30组初次检查与15组补充卷界图，校验卷端/正文抽样/尾叶，卷间另有题署页；不是逐案回图或专家校订。每条源跨度按原电子行精确重放；同版本图位只按抽样确认的叶序推算，尚需单案核阅。仅复用PROJECT_ASSETS登记的现有原件，不上传新版本。",
+  "files": [
+    {
+      "file": "WYG_BRIDGE_1.jsonl",
+      "rows": 75
+    },
+    {
+      "file": "WYG_BRIDGE_2.jsonl",
+      "rows": 75
+    },
+    {
+      "file": "WYG_BRIDGE_3.jsonl",
+      "rows": 75
+    },
+    {
+      "file": "WYG_BRIDGE_4.jsonl",
+      "rows": 75
+    },
+    {
+      "file": "WYG_BRIDGE_5.jsonl",
+      "rows": 54
+    }
+  ],
+  "download_sources": {
+    "83": "https://commons.wikimedia.org/wiki/File:CADAL06040583_薛氏醫案·卷五十六~卷五十七.djvu",
+    "84": "https://commons.wikimedia.org/wiki/File:CADAL06040584_薛氏醫案·卷五十八~卷五十九.djvu",
+    "85": "https://commons.wikimedia.org/wiki/File:CADAL06040585_薛氏醫案·卷六十~卷六十一.djvu"
+  },
+  "actual_download_bytes_total": 19985658,
+  "notes": "第二卷的题签占1幅：卷57 p109、卷59 p77、卷61 p101；若按前卷叶数直接连续计算，会整体提前一幅。已实证后卷正文分别自110/78/102起，尾205/205/193。未检查全部逐页内容。此前原件已正式归档，依PROJECT_ASSETS原件定位及公有领域镜像哈希相同复用，不重复上传或迁移既有资产。"
+}
