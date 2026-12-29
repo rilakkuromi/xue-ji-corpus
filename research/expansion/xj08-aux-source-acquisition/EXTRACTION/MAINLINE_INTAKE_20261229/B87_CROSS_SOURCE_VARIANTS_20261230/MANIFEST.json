@@ -1,0 +1,170 @@
+{
+  "b87_ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "b87_anchor_files": [
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch87/zzzs_adjacent_patient_anchors_01.json",
+      "blob": "3310ba35a89c8ea8890e8030d0f33847b1105a5f"
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch87/zzzs_adjacent_patient_anchors_02.json",
+      "blob": "f58eea3525c9bd51e4bd9171d2d93fd4f752d63f"
+    }
+  ],
+  "b87_provisional_files": [
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch87/zzzs_provisional_narrative_spans_01.json",
+      "blob": "2cd157aa7e656df32ab318f921c370b11c710e49"
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch87/zzzs_provisional_narrative_spans_02.json",
+      "blob": "2a3ccb3d0e76c5c2d8698d70501526107e2ab61e"
+    }
+  ],
+  "anchor_count": 562,
+  "provisional_count": 212,
+  "unconverted_anchor_count": 350,
+  "triage_sources": {
+    "core": "86固定譯稿已取，1372個新案原文可比，160舊案譯稿無獨立原文字段未作原文比對；修訂重複原記錄未當患者計數",
+    "expanded_vre_1523": "固定B07–30 24份候選文件",
+    "xj04_611": "固定RE35實際611條原文；來源清單如下"
+  },
+  "xj04_files": [
+    {
+      "path": "research/expansion/xj04-furen-liangfang/candidate_cases.jsonl",
+      "blob": "c54f0719d9308ae25a19f8c7acec04ce08908b2f",
+      "rows": 46
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/batch02/candidate_cases.jsonl",
+      "blob": "81f4e8036e48edfb970a489ed7005303fe2d5b69",
+      "rows": 77
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/batch03/candidate_cases.jsonl",
+      "blob": "fee58be8b871f4789bd06757f9f65bf444b7c667",
+      "rows": 59
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re01/candidate_cases.jsonl",
+      "blob": "3b50b8b6946c1c61201eb0e338ded5c367b47af8",
+      "rows": 47
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re02/candidate_cases.jsonl",
+      "blob": "b3244bfbbffaae8362680fc3cae6925fa2db486d",
+      "rows": 59
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re06/candidate_cases.jsonl",
+      "blob": "0893e7fd2002507f4c8e3eb9a562d0b4915c2b43",
+      "rows": 24
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re07/candidate_cases.jsonl",
+      "blob": "0f31dbe292423fa9554a11abcf13708cf6bab46a",
+      "rows": 16
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re08/candidate_cases.jsonl",
+      "blob": "29c0455bea3961dbe211ac257b802dcde9853c71",
+      "rows": 9
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re09/candidate_cases.jsonl",
+      "blob": "2be3896436b18a04bf0d837ef35a0595a91231a7",
+      "rows": 18
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re10/candidate_cases.jsonl",
+      "blob": "5d59092e8e4691c91d8f55be02c585d35137636f",
+      "rows": 1
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re11/candidate_cases.jsonl",
+      "blob": "1032e6abe23c8379cb4b6ecf78b2c458fb6b3323",
+      "rows": 15
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re12/candidate_cases.jsonl",
+      "blob": "8509d41713c49f7302b97f95da1ad0c1c17bd2ac",
+      "rows": 8
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re13/candidate_cases.jsonl",
+      "blob": "05683608c1046483144e2b49bf22fe946f307c40",
+      "rows": 16
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re14/candidate_cases.jsonl",
+      "blob": "fff57e46794d7754f544a73993f4083059f2bceb",
+      "rows": 18
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re15/candidate_cases.jsonl",
+      "blob": "67264abf42eb26d8ca407036acedf47a6f47ea8d",
+      "rows": 12
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re16/candidate_cases.jsonl",
+      "blob": "e4cfb960c134ebee2b14cf532c94d0cff660ae06",
+      "rows": 18
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re17/candidate_cases.jsonl",
+      "blob": "c95cd177940ec93d0d3ef3302c32c0d313853b81",
+      "rows": 30
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re18/candidate_cases.jsonl",
+      "blob": "fec7e30b2523f6901ac89097eb3d9fd91ae8a0a3",
+      "rows": 135
+    },
+    {
+      "path": "research/expansion/xj04-furen-liangfang/re31/candidate_addendum.jsonl",
+      "blob": "f231a417f991bf3588e5c9d8649ebc9078549462",
+      "rows": 3
+    }
+  ],
+  "triage_method": "前85漢字作規整字元後取5-gram召回，非全庫去重；只對6條高價值案文核對源跨度及既有原件。4個XJ04來源跨度重放完全一致。3條晚源位置缺失另示源文，非新增病例。",
+  "actual_early_witness_sha256": [
+    "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+    "b343ce42a254654de0f43ff2688ddf9bedc1ab85e2b12d08b78b473743af752d"
+  ],
+  "actual_pdf_pages": {
+    "NCL-06248-0001": [
+      40,
+      265,
+      301,
+      302,
+      516
+    ],
+    "NCL06016-2": [
+      118,
+      119,
+      120
+    ]
+  },
+  "source_zzzs_files": [
+    {
+      "path": "KR3e0078_056.txt",
+      "blob": "3c2f94ac19c513502f1cb6b4a1ca43812355d6f3"
+    },
+    {
+      "path": "KR3e0078_061.txt",
+      "blob": "16947041ad0690b93e885fa27ae2d7114d0a70f6"
+    },
+    {
+      "path": "KR3e0078_062.txt",
+      "blob": "8ecc4ed5978489436480984960e3930a213076db"
+    },
+    {
+      "path": "KR3e0078_066.txt",
+      "blob": "c530fe6db6919a84031b6444a36fc6256d07bf56"
+    },
+    {
+      "path": "KR3e0078_086.txt",
+      "blob": "d90b8d8bca89b5fa9abede77c0ee96669cfb5eea"
+    }
+  ],
+  "rights": "復用既往館藏資產與合法原電子本，保持權利和來源引用，不重傳權利未知圖像。"
+}
