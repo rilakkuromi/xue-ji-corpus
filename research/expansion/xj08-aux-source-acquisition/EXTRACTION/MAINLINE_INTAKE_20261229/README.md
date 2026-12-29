@@ -56,3 +56,6 @@
 
 ## 2026-12-29 15:00｜核心《女科撮要》185案书影连通
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/138eaa9b8de78d38ddfe759d68c894f997f79f49/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_NKCZ/README.md)，冻结185案中20旧关联，161新实读同版图位，4确实指向《妇人良方》的跨书平行案实读另版574R/585R；全部185有原图定位，分清来源，不等同逐字校定。两份既有原件均复取SHA与固定资产相符，未重传。14条版本差异进入接收复核队列，特别是P031腹作痛/腹不脹痛，P084二十日/三日不食，孕月、实际剂次和备用剂数。旧演示唇裂相关4案各自案界定位可用。主线仍B87无接收回执，不改主线或其他分支。下一步优先外科枢要等既有图位未连接案号。
+
+## 15:30《外科樞要》全部277案书影回接
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/2ebe6dfb160e078433889c964ae9ae5fed7d1e91/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_WKSY/README.md)，257新增实读锚点、20原manifest案号，共277/277，卷1/2/3分别39/118/120。13条案界、原印疑异文及检索反证记录，特别P117两足趾患者混在同ID、P031两人共有案尾、P157部位上齶/上膊待复核。原件既有私库资产复用，7文件固定提交逐字节等价回读（尾换行除外）。非新增患者，非逐字校勘或主线接收。
