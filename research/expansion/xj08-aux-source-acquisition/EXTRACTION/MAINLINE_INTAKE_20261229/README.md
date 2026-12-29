@@ -102,3 +102,13 @@
 
 ## 2026-12-29 18:34｜B87隐式主症指代及漏拆案补正
 [固定接收覆叠](https://github.com/rilakkuromi/xue-ji-corpus/blob/8a8dfb5721282459c9e378f46afab337a5a24fc6/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/B87_REFERENCE_CONTEXT_AND_MISSED_BOUNDARY.jsonl)。实际读取B87两个固定分片212项与其37个四库卷电子底本，全部源卷blob一致。对上轮未处理的199个机器候选定向查案界、显式前证及上下文，**22条**原文字段完全重放，保留章节字串、行列、邻近原文证据，给检索提供「患前證／患此／同前」的主题回接；不把邻患特有症状或通论当患者实况。例：WYG080-685近门为腿癰（L667），非卷首瘡疥；WYG111-624下疳瘡（L576）非更早陰瘡；WYG075-869天釣（L785、841），不移植乳母病程；WYG060-645腰脚疼痛患者喜冷，与前患者极热饮食温暖腹部相反。WYG068-611产后心痛患者实际安，非上方「朝發夕死」泛论；WYG113-431患者自分必死实愈。另WYG114 L306–312在未被标注的机器跨度中找到两独立患者（匿名儒者、上舍王廷璋），原文分开；WYG107 L468–470补「嘗見」及漏入212跨度的第二个他医见闻，二人皆 死，均位于「薛痄腮」总论前；保留24记录（22指代、2案界组），非新增独立病例数、不全库去重或冒称回原图。主线HEAD B87仍未明示接收，不修改main或其他分支。续进优先实质新案文或早源归属；不继续机械重复同文、已受阻指定本泛搜。
+
+
+## 19:00—20:30 高价值源案与版本风险补充（共4个文件，逐ID接收）
+- [补一完整脑疽案及锦衣叶夫人姓名](https://github.com/rilakkuromi/xue-ji-corpus/blob/9d0bc2c15aef5262c15bb66d8b25d3764602ee54/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/MYLA1591_BRAIN_CASE_SOURCE_OVERLAY.jsonl)
+- [河南武职源案及三条多骨疽异文](https://github.com/rilakkuromi/xue-ji-corpus/blob/1141befe46a5f20f1f6b6db0ff1276ba3085f0cc/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/MYLA1591_592_594_SOURCE_OVERLAY.jsonl)
+- [胡廷器与两臀／两臂](https://github.com/rilakkuromi/xue-ji-corpus/blob/6ea6937c6a09631023ad62ead7ef61168e23a21b/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/MYLA1591_HU_AND_BUTTOCK_ARM_VARIANTS.jsonl)
+
+
+## 2026-12-29 20:30 自动轮｜四处原图可证的临床语义异文及接收入口汇总
+[固定四条覆叠](https://github.com/rilakkuromi/xue-ji-corpus/blob/2dbad20a91eb70b8f5175aec8c70c900e465e6bd/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/MYLA1591_LUNG_STOMACH_CASE_VARIANTS.jsonl)。复用已验1591《名醫類案》PDF603–610、另一版SSID12152257 p78–80和同书NCL-06248-0005 p68R、70L、71R实际阅读。P072两《名醫類案》明确八珍補肺湯，原《外科樞要》人參補肺湯；P073两《名醫類案》吐膿血、飲食少思，同书咳吐痰膿且没有食欲记载；P082早本薛立齋署名、膏梁之人、五日后吐脓血、甘桔汤二三剂；P084两《名醫類案》老婦、同书仅婦人，吐膿已愈后小便淋瀝，末句为泛论而非实际用方。均为既有CORE ID的版本见证，不计新增患者、不替换冻本、不重传已验原件。主线HEAD a3d682a79bab272482e6c7911f32aaa41496ac79 未明示接收。下一轮停止连续1591普通对读，优先有具体新增案文或新取件指向的文献，若无则查看接收、阻塞及独立审计。两指定受阻本不泛搜，不改其他分支。
