@@ -59,3 +59,6 @@
 
 ## 15:30《外科樞要》全部277案书影回接
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/2ebe6dfb160e078433889c964ae9ae5fed7d1e91/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_WKSY/README.md)，257新增实读锚点、20原manifest案号，共277/277，卷1/2/3分别39/118/120。13条案界、原印疑异文及检索反证记录，特别P117两足趾患者混在同ID、P031两人共有案尾、P157部位上齶/上膊待复核。原件既有私库资产复用，7文件固定提交逐字节等价回读（尾换行除外）。非新增患者，非逐字校勘或主线接收。
+
+## 2026-12-29 16:00｜《口齒類要》《正體類要》165案原圖回接
+[口齒固定入口](https://github.com/rilakkuromi/xue-ji-corpus/blob/ab229c4800e3914dee41b47aa61ae7bb5b8617e3/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_KCLY/README.md)、[正體固定入口](https://github.com/rilakkuromi/xue-ji-corpus/blob/ab229c4800e3914dee41b47aa61ae7bb5b8617e3/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_ZTLY/README.md)。81+84案，全数有圖位；各20舊案復用，61+64=125新增實讀原圖首尾定位。兩個原PDF（48/67頁，11,427,465/16,189,110字節）復取鏡像SHA與固定資產一致；KCLY歷史分片已驗原件、ZTLY私庫Release866037015，未重傳。KCLY實讀p3–27相關治驗、ZTLY p11–41上卷治驗；10文件固定提交回讀一致。15條圖讀差異/身份/案界提示，劉尚寶初傷臂/電子臀、女子凍趾未落/末落、陳克明子體臂如常/體如常，史羊生與郁貌署名分離醫患、死生與通論不可混淆。CORE已連接843/1532案（五部，仍含內科96近似平行候選非逐字校定），不是新增患者、不擅改原文譯文。主線B87仍無接收回執。下一輪優先《癘瘍機要》《保嬰粹要》及《立齋外科發揮》；不泛搜兩受阻指定本。
