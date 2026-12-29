@@ -1592,3 +1592,6 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-29 15:00｜核心《女科撮要》185案书影连通
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/138eaa9b8de78d38ddfe759d68c894f997f79f49/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_NKCZ/README.md)，冻结185案中20旧关联，161新实读同版图位，4确实指向《妇人良方》的跨书平行案实读另版574R/585R；全部185有原图定位，分清来源，不等同逐字校定。两份既有原件均复取SHA与固定资产相符，未重传。14条版本差异进入接收复核队列，特别是P031腹作痛/腹不脹痛，P084二十日/三日不食，孕月、实际剂次和备用剂数。旧演示唇裂相关4案各自案界定位可用。主线仍B87无接收回执，不改主线或其他分支。下一步优先外科枢要等既有图位未连接案号。
+
+## 2026-12-29 15:30｜《外科樞要》三卷277个CORE案号图位闭合
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/2ebe6dfb160e078433889c964ae9ae5fed7d1e91/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_WKSY/README.md)。冻结WKSY 277案（卷1 39、卷2 118、卷3 120），旧20案27图记录复用；257案实读NCL-06248-0005，PDF17–44、45–94、95–141有关治验并链接固定原文白话；257新增锚点均有开始结束半叶，7文件回读一致。13条差异/案界和检索时序：P117两足趾患者、P031两人共后续、P157上齶/上膊、剂次和疗程疑字保留；P157繭唇月经先期与后期过期分开（卷三）。原件50,231,558字节SHA与既有私库一致，不重传。主线B87未明示接收。现前三部CORE已连通216+185+277=678案（内科96平行候选待对读），不等于逐字校定。下一轮优先《外科發揮》或其他CORE缺图案号，不重查无新线索指定古籍，不改他分支。
