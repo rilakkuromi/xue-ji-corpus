@@ -1,0 +1,38 @@
+{
+  "reference": "NCL06017-2.pdf",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/NCL-06017_2_%E4%BF%9D%E5%AC%B0%E5%85%A8%E6%9B%B8.pdf",
+  "asset_id": 944916526,
+  "sha256": "b00c98c639b85b9ce4c42abb33c170d04a9563d46abf9eae02ddea22b54c02ae",
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-baoying-ncl-20261226-v1",
+  "restored_bytes": 34236442,
+  "pages": 320,
+  "anchor": "300R c3–5",
+  "candidate_id": "XJ08-BYCY20-WYG073-L0639",
+  "wanli_passage": "一小兒出痘根窠赤痛發熱作渴痘裂出血肝火熾也用小柴胡湯加生地犀角諸症頓減又用聖濟犀角地黃湯而結痂",
+  "earlier_passage": "一男子出痘根窠赤痛發熱作渴痘裂出血肝火熾也用小柴胡湯加生地犀角諸症頓減又用聖濟犀角地黃湯而結痂",
+  "earlier_scan": "NCL06016-2 p138R c3–5",
+  "finding": "萬曆本一小兒、嘉靖本一男子，四庫亦一男子；保留版本主語異文，不為獨立患者證據。",
+  "after_anchor": [
+    {
+      "location": "300R c6–8;300L",
+      "content": "黃芪六一湯及水煎服、參芪四聖散、參芪內托散、小柴胡湯、紫草快斑湯、七味白木散（術字形待校）",
+      "classification": "方藥通論，無個體患者"
+    },
+    {
+      "location": "301R–L",
+      "content": "四物湯、八珍湯、聖濟犀角地黃湯、仙方活命飲、托裡散、東垣消毒散、五苓散、製附子法",
+      "classification": "方名及炮製通論，無個體患者"
+    },
+    {
+      "location": "302R",
+      "content": "保嬰全書卷二十末題（部分墨淡）",
+      "classification": "卷末"
+    },
+    {
+      "location": "302L–304R",
+      "content": "眼藥方、擦牙經驗方等另附方",
+      "classification": "另附方，未見個體治驗"
+    }
+  ],
+  "result": "四庫卷73 L642後至卷終均方名、參見或炮製法，與萬曆原印相合。嘉靖掃描PDF2在黃芪六一湯中截止，但可讀兩版均無可辨後續個體敘事。無物理缺葉斷言。"
+}
