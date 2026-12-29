@@ -53,3 +53,6 @@
 
 ## 2026-12-29 14:30：內科摘要剩餘70案承應本定位
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/2f46714ae8a11f88cc6008869613d99915be2231/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_NKZY/NCL_06248_0008/README.md)。70 個 CORE 既有案號均實際看圖定位，補齊此前無強匹配的剩餘項。216案目前20舊登記＋126盧復節本（96相近、28原文相同、2摘錄）＋70承應本實見錨點，非新增病例、非全量逐字校定。原件復用既有NCL-06248-0008固定檔。主線接收待確認。下一步優先《女科撮要》及其他已有書影未回接CORE案號。
+
+## 2026-12-29 15:00｜核心《女科撮要》185案书影连通
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/138eaa9b8de78d38ddfe759d68c894f997f79f49/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_NKCZ/README.md)，冻结185案中20旧关联，161新实读同版图位，4确实指向《妇人良方》的跨书平行案实读另版574R/585R；全部185有原图定位，分清来源，不等同逐字校定。两份既有原件均复取SHA与固定资产相符，未重传。14条版本差异进入接收复核队列，特别是P031腹作痛/腹不脹痛，P084二十日/三日不食，孕月、实际剂次和备用剂数。旧演示唇裂相关4案各自案界定位可用。主线仍B87无接收回执，不改主线或其他分支。下一步优先外科枢要等既有图位未连接案号。
