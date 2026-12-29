@@ -1,0 +1,36 @@
+{
+  "sources": [
+    {
+      "id": "MYLA1591-P593",
+      "year": 1591,
+      "archive_asset_id": 946049205,
+      "archive_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-mingyi1591-20261226-v1",
+      "existing_archive_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51940449816",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ZHSY100414_%E5%90%8D%E9%86%AB%E9%A1%9E%E6%A1%88_%E6%98%8E%E6%B1%9F%E7%93%98%E8%BC%AF_%E6%98%8E%E8%90%AC%E6%9B%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E5%88%BB%E6%9C%AC.pdf",
+      "bytes": 326346194,
+      "sha256": "3c5533fa24bb5c89cd8e10c1e4cac8bf09adee704b087cb6bba103889c321002",
+      "sha1": "c51d86432db2107e86abfbd90bad3e10d02ebb9b",
+      "pages": 779,
+      "pdf_page": 593,
+      "licence": "PD-scan, reuse prior archived exact source",
+      "check": "public original re-fetched; bytes and SHA1 match Commons, same 779-page source and byte length as archived B02; no repeated upload"
+    },
+    {
+      "id": "MYLA-SSID12152257",
+      "archive_asset_id": 927300635,
+      "archive_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b37-20261223-v1",
+      "existing_archive_receipt": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51308323443",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/SSID-12152257_%E5%90%8D%E9%86%AB%E9%A1%9E%E6%A1%88_%E5%8D%B79-10.pdf#page=71",
+      "bytes": 54790167,
+      "sha256": "b02c34687c627102d4d1f51e33b260714cd11219a46ad584814871854079701c",
+      "pages": 109,
+      "pdf_page": 71,
+      "licence": "PD-scan; reuse prior archive",
+      "check": "mirror re-fetched, same byte length as B37; newly visually consulted p71"
+    }
+  ],
+  "read_date": "2026-12-29T19:08:00+08:00",
+  "source_reuse": "兩已歸檔的公開原掃復用、不重傳；早本次年死亡和患者姓名目讀",
+  "scope": "固定37卷B87電子卷內顯式薛治、562 anchor、212候選及B86 451候選；對核心1372凍結原文加160舊譯作定向查核。個別已經AUX B44經驗方、B02具名三案、既有P033不重做，不作全庫去重。",
+  "mainline": "a3d682a79bab272482e6c7911f32aaa41496ac79"
+}
