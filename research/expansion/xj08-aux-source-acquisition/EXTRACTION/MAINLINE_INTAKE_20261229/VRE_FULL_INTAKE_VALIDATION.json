@@ -1,0 +1,432 @@
+{
+  "mainline_ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "vr_ref": "811db105a1d13adf5e037a142a3d5ca26ada876c",
+  "unique_ids": 1523,
+  "vr_unique_ids": 1523,
+  "overlays": 52,
+  "unexpected_duplicates": [],
+  "vr_duplicate_ids": [],
+  "unmapped_or_invalid": [],
+  "extra_ids": [],
+  "states": {
+    "image_text_initial": 1057,
+    "wyg_leaf_offset_sampled_not_itemwise_reviewed": 378,
+    "prior_mainline_scan": 3,
+    "image_locator_only": 41,
+    "prior_mainline_scan_reused": 17,
+    "same_edition_target_original_read_first_pass": 27
+  },
+  "source_files": [
+    {
+      "name": "BRIDGE_1.jsonl",
+      "blob": "b79df81c2ffb9838e79c05a2ecd25bce759dea92",
+      "rows": 238
+    },
+    {
+      "name": "BRIDGE_2.jsonl",
+      "blob": "dc5c2a5d3c84c87eb9670825ec287b8f6d7efff7",
+      "rows": 295
+    },
+    {
+      "name": "BRIDGE_3.jsonl",
+      "blob": "f2d6916a87be83b1101deab71770e4ff6dbe69be",
+      "rows": 305
+    },
+    {
+      "name": "BRIDGE_4.jsonl",
+      "blob": "b7efa21acf86244659fb19a33f0301725d09a3f3",
+      "rows": 315
+    },
+    {
+      "name": "WYG_BRIDGE_1.jsonl",
+      "blob": "aa9e3914673eed004d42a15609e4ffe45d7abab4",
+      "rows": 75
+    },
+    {
+      "name": "WYG_BRIDGE_2.jsonl",
+      "blob": "8329249e05640ed56ced47c14ab7315b2d9be575",
+      "rows": 75
+    },
+    {
+      "name": "WYG_BRIDGE_3.jsonl",
+      "blob": "f5a7bc0e54a3d50be2baec237a970e084211914c",
+      "rows": 75
+    },
+    {
+      "name": "WYG_BRIDGE_4.jsonl",
+      "blob": "461c894f03742a780291052ec923c5e8bf491414",
+      "rows": 75
+    },
+    {
+      "name": "WYG_BRIDGE_5.jsonl",
+      "blob": "13dba69089b0069a6685bb9418b1c8bd63e68787",
+      "rows": 54
+    }
+  ],
+  "vr_files": [
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B001.jsonl",
+      "blob": "0aab94c8b14c33ee7f92eb52b9ea9878be656598",
+      "rows": 38
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B002.jsonl",
+      "blob": "cc5f3c1e7c42d2354a2c7b26f3729170612463cc",
+      "rows": 46
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B003.jsonl",
+      "blob": "b77a69a2294363e25eafbe64c49a5497a99384be",
+      "rows": 76
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B004.jsonl",
+      "blob": "ba4d0008cd43476c9a63ff2d95f5b90d293ab1b9",
+      "rows": 62
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B005.jsonl",
+      "blob": "cfe7d3bd926e552b501c8f80021d80a292e51a9b",
+      "rows": 72
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B006.jsonl",
+      "blob": "7817350117b5aa4873b8412dab31b0fe6bcb3240",
+      "rows": 86
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B007.jsonl",
+      "blob": "4e1fc12e1dbcdb68455a4c1f3aa79536e9ef47b5",
+      "rows": 82
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B008.jsonl",
+      "blob": "faf5ce4d8ed08c3a16a07274794928cbc0e5a83a",
+      "rows": 73
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B009.jsonl",
+      "blob": "dc78b3db1bf3c40d1d81decc213e7b0b1b2e7e51",
+      "rows": 59
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B010.jsonl",
+      "blob": "7dbce1d849a3387544cd600b961ad229ad88fc25",
+      "rows": 105
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B011.jsonl",
+      "blob": "5b1fa4d51633bbc29abe19ff176af947e174c4b8",
+      "rows": 102
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B012.jsonl",
+      "blob": "b15eb500fb267affb747e2eb64434d73e40e2f10",
+      "rows": 88
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B013.jsonl",
+      "blob": "60124fc58d15b765e12ffd50c6823991bc454254",
+      "rows": 92
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B014.jsonl",
+      "blob": "abf2f9565593e56e69a7b0d694dc604d5d1fbbaf",
+      "rows": 126
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B015.jsonl",
+      "blob": "9b892852a0114ab7f68d7a7a7854ec8fd964a61d",
+      "rows": 87
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B016.jsonl",
+      "blob": "1711ac036074445cbb3461abfa52a54ef3eb54ef",
+      "rows": 59
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B017.jsonl",
+      "blob": "fb240a55f1f4d81fbeb98028a13bc937cb1d5ba8",
+      "rows": 88
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B018.jsonl",
+      "blob": "f5ed8521741cfe34bf5e38e96d9bed857a589437",
+      "rows": 79
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B019.jsonl",
+      "blob": "cf8409a7a6691d3e7bde5d8535b396fff70227bc",
+      "rows": 89
+    },
+    {
+      "path": "research/vernacular_expansion_v1/batches/VRE-B020.jsonl",
+      "blob": "8294476cc6b01c2c3a01c1a75025e0b6903fd6f4",
+      "rows": 14
+    }
+  ],
+  "mainline_files": [
+    {
+      "batch": 7,
+      "path": "research/expansion/xj08-extant-case-coverage/batch07/candidates.jsonl",
+      "blob": "5e4582261a379bd85ff4af85a3891b1ca6b93a59",
+      "rows": 18
+    },
+    {
+      "batch": 8,
+      "path": "research/expansion/xj08-extant-case-coverage/batch08/candidates.jsonl",
+      "blob": "13d5b5f08db1f7afa23f25fcae1972d7f228792c",
+      "rows": 20
+    },
+    {
+      "batch": 9,
+      "path": "research/expansion/xj08-extant-case-coverage/batch09/candidates.jsonl",
+      "blob": "c7eca71502a6476f5326d883e982707f00fc21ba",
+      "rows": 16
+    },
+    {
+      "batch": 10,
+      "path": "research/expansion/xj08-extant-case-coverage/batch10/candidates.jsonl",
+      "blob": "236bd73b70de4d4f36a4f338254937c26be386d1",
+      "rows": 30
+    },
+    {
+      "batch": 11,
+      "path": "research/expansion/xj08-extant-case-coverage/batch11/candidates.jsonl",
+      "blob": "6c58cead65b8d2c4b6c9cbbb7001d7140689f797",
+      "rows": 76
+    },
+    {
+      "batch": 12,
+      "path": "research/expansion/xj08-extant-case-coverage/batch12/candidates.jsonl",
+      "blob": "04817156186bf8e894718f1eb3373d40468b5935",
+      "rows": 62
+    },
+    {
+      "batch": 13,
+      "path": "research/expansion/xj08-extant-case-coverage/batch13/candidates.jsonl",
+      "blob": "ffb7433d3a59b72e5089b72b274b4e26b1b50858",
+      "rows": 16
+    },
+    {
+      "batch": 14,
+      "path": "research/expansion/xj08-extant-case-coverage/batch14/candidates.jsonl",
+      "blob": "be75def73f2e0fd6aa45ecd60424147e000683c3",
+      "rows": 56
+    },
+    {
+      "batch": 15,
+      "path": "research/expansion/xj08-extant-case-coverage/batch15/candidates.jsonl",
+      "blob": "502919c7f1a9b363a3d3bed224bf238858932196",
+      "rows": 86
+    },
+    {
+      "batch": 16,
+      "path": "research/expansion/xj08-extant-case-coverage/batch16/candidates.jsonl",
+      "blob": "97d56cd7ab7df791384dddf0f965b3d891046033",
+      "rows": 39
+    },
+    {
+      "batch": 17,
+      "path": "research/expansion/xj08-extant-case-coverage/batch17/candidates.jsonl",
+      "blob": "442abfaa2a755dfe9c2b3a899fa042f56b7d92a2",
+      "rows": 43
+    },
+    {
+      "batch": 18,
+      "path": "research/expansion/xj08-extant-case-coverage/batch18/candidates.jsonl",
+      "blob": "fcbe8fd264022e68051ecbd3a07538aca9ee3f3e",
+      "rows": 73
+    },
+    {
+      "batch": 19,
+      "path": "research/expansion/xj08-extant-case-coverage/batch19/candidates.jsonl",
+      "blob": "13f6f3ac0460cd21be83b03ce831318d9b169e67",
+      "rows": 59
+    },
+    {
+      "batch": 20,
+      "path": "research/expansion/xj08-extant-case-coverage/batch20/candidates.jsonl",
+      "blob": "5ae1759ece4176b6a83139a88ed650b1742ed1ea",
+      "rows": 105
+    },
+    {
+      "batch": 21,
+      "path": "research/expansion/xj08-extant-case-coverage/batch21/candidates.jsonl",
+      "blob": "2474e056b0a738470493a2b31d2f2671a743cdf5",
+      "rows": 102
+    },
+    {
+      "batch": 22,
+      "path": "research/expansion/xj08-extant-case-coverage/batch22/candidates.jsonl",
+      "blob": "c03763338c05ef3f1edd72d3b9e45ab84ddb46fc",
+      "rows": 88
+    },
+    {
+      "batch": 23,
+      "path": "research/expansion/xj08-extant-case-coverage/batch23/candidates.jsonl",
+      "blob": "375e20132e7dc83101e2ab9eb75c5ed411d8dd5b",
+      "rows": 92
+    },
+    {
+      "batch": 24,
+      "path": "research/expansion/xj08-extant-case-coverage/batch24/candidates.jsonl",
+      "blob": "c4b0a922695512cfc63a469a0597220acd4e4b7d",
+      "rows": 126
+    },
+    {
+      "batch": 25,
+      "path": "research/expansion/xj08-extant-case-coverage/batch25/candidates.jsonl",
+      "blob": "1e127f50f55bf495d3a02014c3e9a425ee93aec6",
+      "rows": 87
+    },
+    {
+      "batch": 26,
+      "path": "research/expansion/xj08-extant-case-coverage/batch26/candidates.jsonl",
+      "blob": "555cce6e09f1765273b9cf4581dd9e43537ca51d",
+      "rows": 59
+    },
+    {
+      "batch": 27,
+      "path": "research/expansion/xj08-extant-case-coverage/batch27/candidates.jsonl",
+      "blob": "53932204f24741561dcab6d7267a0b4a860c8bc6",
+      "rows": 88
+    },
+    {
+      "batch": 28,
+      "path": "research/expansion/xj08-extant-case-coverage/batch28/candidates.jsonl",
+      "blob": "6ea3daed451a068e0839d2226d0b327abb750200",
+      "rows": 79
+    },
+    {
+      "batch": 29,
+      "path": "research/expansion/xj08-extant-case-coverage/batch29/candidates.jsonl",
+      "blob": "4bb70e5f4ae25cda43c815631a183e7b3a1767eb",
+      "rows": 89
+    },
+    {
+      "batch": 30,
+      "path": "research/expansion/xj08-extant-case-coverage/batch30/candidates.jsonl",
+      "blob": "1eb0cd6354e8f8771a074b3af0f1fbececa49c5d",
+      "rows": 14
+    }
+  ],
+  "actual_mainline_vr_original_exact_checked": 1523,
+  "mainline_validation_errors": [],
+  "mainline_unseen": [],
+  "final_shard": "WYG_BRIDGE_FINAL.jsonl",
+  "ingestion_order": [
+    "BRIDGE_1.jsonl",
+    "BRIDGE_2.jsonl",
+    "BRIDGE_3.jsonl",
+    "BRIDGE_4.jsonl",
+    "WYG_BRIDGE_1.jsonl",
+    "WYG_BRIDGE_2.jsonl",
+    "WYG_BRIDGE_3.jsonl",
+    "WYG_BRIDGE_4.jsonl",
+    "WYG_BRIDGE_5.jsonl",
+    "WYG_BRIDGE_FINAL.jsonl"
+  ],
+  "overlay_policy": "按 candidate_id 唯一；WYG_BRIDGE只补首批52条缺图的记录，保留原首批字段；其余68和302条新连接不重复。任何原图或早印校读不覆盖VR原文、白话或亲诊资格。",
+  "last68": {
+    "matches": 68,
+    "source_span_exact": 68,
+    "prior_mainline_scan": 14,
+    "targeted_first_read": 27,
+    "sampled_page_only": 27,
+    "assets": {
+      "82": {
+        "asset_id": 823121801,
+        "sha256": "2cf3f03ac514314a99ffc06584f97553ffd644a1ce6289117047223cecfa6c07",
+        "original_file": "CADAL06040582.djvu",
+        "canonical_release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b03/CADAL06040582.djvu",
+        "bytes": 5293785
+      },
+      "83": {
+        "asset_id": 823237411,
+        "sha256": "d21aec56edf824cdfc40b9bbbbfcf2c0a82ef5ffcc2e2f79299b0327a2097e89",
+        "original_file": "CADAL06040583.djvu",
+        "canonical_release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040583.djvu",
+        "bytes": 7058929
+      }
+    },
+    "source_files": [
+      {
+        "collection_volume": 54,
+        "blob": "e050a7dddac06ae357f88f01cc5bf86c1093ad2e"
+      },
+      {
+        "collection_volume": 55,
+        "blob": "b354ed1fbb0112caa471d00372ce88d9fa25761e"
+      },
+      {
+        "collection_volume": 56,
+        "blob": "d6dd90e4dc65ca65d11e9e549c4e6c495268d232"
+      }
+    ],
+    "volume_layout": [
+      {
+        "v": 54,
+        "first": 3,
+        "last": 86,
+        "missing_electronic_page_markers": [
+          "15b",
+          "16b"
+        ],
+        "observed_physical_pages": [
+          32,
+          34
+        ],
+        "finding": "兩幅為指紋圖，非缺失患者文字；圖版在掃描原件內，勿按電子標記數量挪移後續葉位。"
+      },
+      {
+        "v": 55,
+        "first": 87,
+        "last": 154,
+        "sampled_pages": [
+          87,
+          88,
+          103,
+          104,
+          119,
+          120,
+          137,
+          138,
+          151,
+          154
+        ],
+        "actual_target_pages": [
+          106,
+          107,
+          121,
+          124,
+          138,
+          139,
+          140,
+          141,
+          151,
+          152
+        ]
+      },
+      {
+        "v": 56,
+        "first": 3,
+        "last": 108,
+        "actual_target_pages": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          22,
+          23,
+          24
+        ]
+      }
+    ],
+    "original_hash_verified": "CADAL06040582本轮实际下载5,293,785字节，与固定索引同；83上轮实际下载同哈希文件复用。"
+  },
+  "qualification": "冻结VRE共1523条草稿，全部已有明确可回溯的页级书影定位，但378条仅按抽验页序推算、41条既有仅图位，绝非1523条独立患者、逐字终校或可临床使用。本轮不改主线和VR，不计净新增病例。"
+}
