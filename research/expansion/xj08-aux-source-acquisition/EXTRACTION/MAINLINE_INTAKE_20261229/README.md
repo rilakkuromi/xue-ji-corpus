@@ -124,3 +124,6 @@
 - 2026-12-30 02:00：[《證治準繩》卷104–105新原件与三则已有外科案的跨本证据](https://github.com/rilakkuromi/xue-ji-corpus/blob/9431338c5bc8874b7df93e4b2dd2e65ba1dac1c6/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/ZZZS_CADAL06053020_20261230/README.md)，明确P066「迎薛至診」、P085原患者身份及十年后转归、P099同案互证；非新增患者。
 
 - 2026-12-30 02:30：[准绳卷101新原件与七锚点归属/案界覆叠](https://github.com/rilakkuromi/xue-ji-corpus/blob/41380d3f61210edc9b1aa6899486239eca3bf692/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/ZZZS_ATTRIBUTION_20261230_0230/README.md)。2既有CORE回接、3明确他医、1未署名妇人隔离；僧人非患者。6个完整来源段，非新增病例。
+
+## 2026-12-30 03:00｜B87统一接收（优先入口）
+[562锚点、212机器段的唯一ID接收索引](https://github.com/rilakkuromi/xue-ji-corpus/blob/8d07f8ff98ed73a4c277e079b06b48935cec2ed5/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/B87_UNIFIED_HANDOFF_20261230/README.md)。46个源文件的878个指针逐行校验，保留旧桥、人工、完整案文、原图及归属覆叠；不计新增病例。总控用该入口一次接收B87，不需重做本562个锚点。其他非锚点独立来源仍通过既有接收文件。
