@@ -1,0 +1,16 @@
+{
+  "witness_id": "NCL-06248-0014",
+  "source_sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+  "source_bytes": 11427465,
+  "source_page_count": 48,
+  "canonical": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0014.pdf.part000",
+  "canonical_note": "历史项目资产索引已独立验收的分片原件，原镜像本轮复取并哈希一致；CORE-160私库清单亦记录该对象并标remote_match。canonical为分片首件，原图可直接从同哈希镜像打开。",
+  "author_title": "古吳薛己著／後學朱璞校（p3L）",
+  "edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0014",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+  "rights_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+  "rights": "public_domain_commons",
+  "manifest_ref": "ccfee0a63c9c2c1d3a58701ce21010f9f2cb8ba3:research/scan_images/manifest.jsonl",
+  "fixed_asset_index": "c62597eddb215328325bc9840b3db33bd54a92aa:PROJECT_ASSETS.json",
+  "page_scheme": "one-based PDF physical page; R=right, L=left"
+}
