@@ -4,4 +4,6 @@
 
 - [原件](SOURCE.json)：三冊共153頁，私庫B47已獨立驗收。
 - 卷一40/40：[38新圖位](V1_VISUAL_LINKS.jsonl)、[2舊圖位](V1_EXISTING_LINKS.jsonl)、[6項案界及異文](V1_WITNESS_DIFFERENCES.jsonl)。第一冊PDF4L卷一開始，17L卷二開始。實讀5–15頁的治驗；三個患者P063明確不同轉歸，保留各自案界。
-- 待續卷二到八405條；其中18個有舊圖位。原文及白話固定引用。主線B87仍未正式接收。
+- 卷二52/52：[49新圖位](V2_VISUAL_LINKS.jsonl)、[3舊圖位](V2_EXISTING_LINKS.jsonl)、[7項重要問題](V2_WITNESS_DIFFERENCES.jsonl)。17L起，36R卷終；實讀17L–35R治驗，P054首弱婦與後兩人共有結局，P059趙太守不治亦死與前婦實記死亡分開。
+- 卷三76/76：[36+36新圖位](V3_VISUAL_LINKS_1.jsonl)／[後36](V3_VISUAL_LINKS_2.jsonl)、[4舊圖位](V3_EXISTING_LINKS.jsonl)、[9項問題](V3_WITNESS_DIFFERENCES.jsonl)。36L起，實讀36L–51L治驗，P102復發後末方原印獨活寄生湯／電子加味敗毒散必須保留異文；P086腿腫筋攣有腫字；四案原文漏段、錯混尾在此前MISSING_TEXT_INTAKE已交，僅回接。
+- 第一冊三卷168/168完成，共159新圖位、9舊圖位；待續卷四到八277條，其中11有舊圖位。原文及白話固定引用。主線B87仍未正式接收。
