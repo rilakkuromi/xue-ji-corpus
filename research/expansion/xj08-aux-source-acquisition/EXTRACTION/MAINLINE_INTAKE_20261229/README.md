@@ -50,3 +50,6 @@
 
 ## 2026-12-29 14:00｜核心《內科摘要》未掛圖病例連接
 [固定接收入口](https://github.com/rilakkuromi/xue-ji-corpus/blob/e8185e890e051038381d694681d6dce6f82c3e80/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_NKZY/README.md)：凍結CORE 216案中196無書影欄，以既有盧復1620序節本170條原圖首錄連接126案（28全案去標點精確匹配、2部分節錄、96高相似異文平行候選），餘70未連接；7檔遠端固定提交回讀一致。原件49頁本已私庫驗收，未重新下載或上傳。本次非新患者、非逐字新校。王竹西初治姓名、韓用之方應/方愈、顧榮甫不治/後果歿及陰中/陰囊等保留版本；實讀CORE確認四項舊電子疑點已修，不重複報漏文。主線仍B87，未接收。不改他分支。接續較完整承應/嘉靖本補70未連接及真正不同的案文。
+
+## 2026-12-29 14:30：內科摘要剩餘70案承應本定位
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/2f46714ae8a11f88cc6008869613d99915be2231/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_NKZY/NCL_06248_0008/README.md)。70 個 CORE 既有案號均實際看圖定位，補齊此前無強匹配的剩餘項。216案目前20舊登記＋126盧復節本（96相近、28原文相同、2摘錄）＋70承應本實見錨點，非新增病例、非全量逐字校定。原件復用既有NCL-06248-0008固定檔。主線接收待確認。下一步優先《女科撮要》及其他已有書影未回接CORE案號。
