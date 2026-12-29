@@ -1618,3 +1618,6 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-29 17:00｜《立齋外科發揮》卷七、八完成
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/tree/a087e9f5862821908609515cb48adefdb3916549/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_LZWKFH/)。卷七56、卷八51，共107既有ID；102本輪實讀第三冊p14L–45R相關治驗，5舊圖引用。全八卷445/445（425新圖位、20舊）。9檔固定提交回讀一致。14項實質案界、異文或檢索注意：卷八P004原印『一弱人』電子『一婦人』，不能直接確定女性；卷七P090『膿已成』／『腫已成』、P111劑數；卷八P021–024四位患者一愈三歿。另標三個原文內嵌敘事（魏戶部邦寧子、盧武選封君、高宗歷史引案），已有電子正文，無新增獨立病例定論。八書1532/1532均有圖位或可回圖片段候選；仍96內科僅近似、2節錄、4女科異書平行，非全案逐字核定。下一步整合單一索引，優先釐清96近似及2節錄，勿再做普通同文重寫。主線接收仍未明示。
+
+## 2026-12-29 17:10｜CORE 1532統一接收索引
+[單一索引與操作說明](https://github.com/rilakkuromi/xue-ji-corpus/blob/1d13f8fd7237198e7e52ee3161a8acd5a5f2a85c/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_SOURCE_INDEX.md)。凍結1532案逐ID比對1512個覆疊＋20條無新覆疊的舊manifest，1532唯一、零漏零溢；雙檔固定回讀一致。1242同書實讀首尾、160復用舊圖位、28節本完整包含、96近似、2節錄、4互見異書。明確分級；源圖定位100%不等於全文校定、全存世案完成或MVP已集成。原文簡白引用按凍結coverage，不重抄既有正文。下輪優先用同存承應本回圖96+2，提升證據級別；主線仍未明確接收，不改其他分支。
