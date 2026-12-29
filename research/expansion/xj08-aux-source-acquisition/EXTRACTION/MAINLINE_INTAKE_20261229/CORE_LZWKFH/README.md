@@ -6,4 +6,6 @@
 - 卷一40/40：[38新圖位](V1_VISUAL_LINKS.jsonl)、[2舊圖位](V1_EXISTING_LINKS.jsonl)、[6項案界及異文](V1_WITNESS_DIFFERENCES.jsonl)。第一冊PDF4L卷一開始，17L卷二開始。實讀5–15頁的治驗；三個患者P063明確不同轉歸，保留各自案界。
 - 卷二52/52：[49新圖位](V2_VISUAL_LINKS.jsonl)、[3舊圖位](V2_EXISTING_LINKS.jsonl)、[7項重要問題](V2_WITNESS_DIFFERENCES.jsonl)。17L起，36R卷終；實讀17L–35R治驗，P054首弱婦與後兩人共有結局，P059趙太守不治亦死與前婦實記死亡分開。
 - 卷三76/76：[36+36新圖位](V3_VISUAL_LINKS_1.jsonl)／[後36](V3_VISUAL_LINKS_2.jsonl)、[4舊圖位](V3_EXISTING_LINKS.jsonl)、[9項問題](V3_WITNESS_DIFFERENCES.jsonl)。36L起，實讀36L–51L治驗，P102復發後末方原印獨活寄生湯／電子加味敗毒散必須保留異文；P086腿腫筋攣有腫字；四案原文漏段、錯混尾在此前MISSING_TEXT_INTAKE已交，僅回接。
-- 第一冊三卷168/168完成，共159新圖位、9舊圖位；待續卷四到八277條，其中11有舊圖位。原文及白話固定引用。主線B87仍未正式接收。
+- 卷四35/35：[32新圖位](V4_VISUAL_LINKS.jsonl)、[3舊圖位](V4_EXISTING_LINKS.jsonl)、[5項案界異文](V4_WITNESS_DIFFERENCES.jsonl)、[方論中的他醫案](V4_FORMULA_ATTRIBUTION.json)。第二冊卷四原印14R神仙太乙膏下患者敘事與東京大學《外科奇方》明署陶節庵相合，勿作薛己親診。
+- 卷五78/78：[38新圖位](V5_VISUAL_LINKS_1.jsonl)、[續38](V5_VISUAL_LINKS_2.jsonl)、[2舊圖位](V5_EXISTING_LINKS.jsonl)、[11項案界／異文](V5_WITNESS_DIFFERENCES.jsonl)、[富商見聞引案](V5_FORMULA_NARRATIVE.json)。實讀16–40頁治驗；P120原印腫痛亦退、電子亦甚，影響轉歸；P158出現在《外科精要》引述段中，不能直接作薛己親診。P029死亡後湯氏身份上下文補回；P032原印三十餘劑與電子二十餘劑保留異文。
+- 第一、二冊五卷281/445完成（267新實讀圖位、14舊圖位）。餘卷六至八164條，其中6舊圖位，第三冊49頁，封面題六/八，p2L卷六起。原文及白話固定引用。主線B87仍未正式接收。
