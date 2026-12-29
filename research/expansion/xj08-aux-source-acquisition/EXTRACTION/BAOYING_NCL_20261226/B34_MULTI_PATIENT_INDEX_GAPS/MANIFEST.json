@@ -1,0 +1,699 @@
+{
+  "mainline_ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "mainline_files": [
+    {
+      "batch": 7,
+      "path": "research/expansion/xj08-extant-case-coverage/batch07/candidates.jsonl",
+      "blob": "5e4582261a379bd85ff4af85a3891b1ca6b93a59",
+      "rows": 18
+    },
+    {
+      "batch": 8,
+      "path": "research/expansion/xj08-extant-case-coverage/batch08/candidates.jsonl",
+      "blob": "13d5b5f08db1f7afa23f25fcae1972d7f228792c",
+      "rows": 20
+    },
+    {
+      "batch": 9,
+      "path": "research/expansion/xj08-extant-case-coverage/batch09/candidates.jsonl",
+      "blob": "c7eca71502a6476f5326d883e982707f00fc21ba",
+      "rows": 16
+    },
+    {
+      "batch": 10,
+      "path": "research/expansion/xj08-extant-case-coverage/batch10/candidates.jsonl",
+      "blob": "236bd73b70de4d4f36a4f338254937c26be386d1",
+      "rows": 30
+    },
+    {
+      "batch": 11,
+      "path": "research/expansion/xj08-extant-case-coverage/batch11/candidates.jsonl",
+      "blob": "6c58cead65b8d2c4b6c9cbbb7001d7140689f797",
+      "rows": 76
+    },
+    {
+      "batch": 12,
+      "path": "research/expansion/xj08-extant-case-coverage/batch12/candidates.jsonl",
+      "blob": "04817156186bf8e894718f1eb3373d40468b5935",
+      "rows": 62
+    },
+    {
+      "batch": 13,
+      "path": "research/expansion/xj08-extant-case-coverage/batch13/candidates.jsonl",
+      "blob": "ffb7433d3a59b72e5089b72b274b4e26b1b50858",
+      "rows": 16
+    },
+    {
+      "batch": 14,
+      "path": "research/expansion/xj08-extant-case-coverage/batch14/candidates.jsonl",
+      "blob": "be75def73f2e0fd6aa45ecd60424147e000683c3",
+      "rows": 56
+    },
+    {
+      "batch": 15,
+      "path": "research/expansion/xj08-extant-case-coverage/batch15/candidates.jsonl",
+      "blob": "502919c7f1a9b363a3d3bed224bf238858932196",
+      "rows": 86
+    },
+    {
+      "batch": 16,
+      "path": "research/expansion/xj08-extant-case-coverage/batch16/candidates.jsonl",
+      "blob": "97d56cd7ab7df791384dddf0f965b3d891046033",
+      "rows": 39
+    },
+    {
+      "batch": 17,
+      "path": "research/expansion/xj08-extant-case-coverage/batch17/candidates.jsonl",
+      "blob": "442abfaa2a755dfe9c2b3a899fa042f56b7d92a2",
+      "rows": 43
+    },
+    {
+      "batch": 18,
+      "path": "research/expansion/xj08-extant-case-coverage/batch18/candidates.jsonl",
+      "blob": "fcbe8fd264022e68051ecbd3a07538aca9ee3f3e",
+      "rows": 73
+    },
+    {
+      "batch": 19,
+      "path": "research/expansion/xj08-extant-case-coverage/batch19/candidates.jsonl",
+      "blob": "13f6f3ac0460cd21be83b03ce831318d9b169e67",
+      "rows": 59
+    },
+    {
+      "batch": 20,
+      "path": "research/expansion/xj08-extant-case-coverage/batch20/candidates.jsonl",
+      "blob": "5ae1759ece4176b6a83139a88ed650b1742ed1ea",
+      "rows": 105
+    },
+    {
+      "batch": 21,
+      "path": "research/expansion/xj08-extant-case-coverage/batch21/candidates.jsonl",
+      "blob": "2474e056b0a738470493a2b31d2f2671a743cdf5",
+      "rows": 102
+    },
+    {
+      "batch": 22,
+      "path": "research/expansion/xj08-extant-case-coverage/batch22/candidates.jsonl",
+      "blob": "c03763338c05ef3f1edd72d3b9e45ab84ddb46fc",
+      "rows": 88
+    },
+    {
+      "batch": 23,
+      "path": "research/expansion/xj08-extant-case-coverage/batch23/candidates.jsonl",
+      "blob": "375e20132e7dc83101e2ab9eb75c5ed411d8dd5b",
+      "rows": 92
+    },
+    {
+      "batch": 24,
+      "path": "research/expansion/xj08-extant-case-coverage/batch24/candidates.jsonl",
+      "blob": "c4b0a922695512cfc63a469a0597220acd4e4b7d",
+      "rows": 126
+    },
+    {
+      "batch": 25,
+      "path": "research/expansion/xj08-extant-case-coverage/batch25/candidates.jsonl",
+      "blob": "1e127f50f55bf495d3a02014c3e9a425ee93aec6",
+      "rows": 87
+    },
+    {
+      "batch": 26,
+      "path": "research/expansion/xj08-extant-case-coverage/batch26/candidates.jsonl",
+      "blob": "555cce6e09f1765273b9cf4581dd9e43537ca51d",
+      "rows": 59
+    },
+    {
+      "batch": 27,
+      "path": "research/expansion/xj08-extant-case-coverage/batch27/candidates.jsonl",
+      "blob": "53932204f24741561dcab6d7267a0b4a860c8bc6",
+      "rows": 88
+    },
+    {
+      "batch": 28,
+      "path": "research/expansion/xj08-extant-case-coverage/batch28/candidates.jsonl",
+      "blob": "6ea3daed451a068e0839d2226d0b327abb750200",
+      "rows": 79
+    },
+    {
+      "batch": 29,
+      "path": "research/expansion/xj08-extant-case-coverage/batch29/candidates.jsonl",
+      "blob": "4bb70e5f4ae25cda43c815631a183e7b3a1767eb",
+      "rows": 89
+    },
+    {
+      "batch": 30,
+      "path": "research/expansion/xj08-extant-case-coverage/batch30/candidates.jsonl",
+      "blob": "1eb0cd6354e8f8771a074b3af0f1fbececa49c5d",
+      "rows": 14
+    }
+  ],
+  "sources": [
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_055.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "b354ed1fbb0112caa471d00372ce88d9fa25761e",
+      "rows": 38,
+      "lines": 619
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_056.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "d6dd90e4dc65ca65d11e9e549c4e6c495268d232",
+      "rows": 46,
+      "lines": 961
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_057.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "7762e4da01d4d4431132bb29d82294d2031c5acb",
+      "rows": 76,
+      "lines": 871
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_058.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "8219bda9614ab26ff945ad877d41ba2dc523d681",
+      "rows": 62,
+      "lines": 673
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_059.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "c11c0ba5d0a7d104a2bc1ca9005001122a4d03c0",
+      "rows": 72,
+      "lines": 1159
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_060.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "940f1925441250b54cbb997b2a8a091d927d9413",
+      "rows": 86,
+      "lines": 889
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_061.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "f399c430cad30e42ce843a4aa1a7260d45bf40ce",
+      "rows": 82,
+      "lines": 835
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_062.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "015fed61ceb79e7cf6320f3e07fb4ae093c08081",
+      "rows": 73,
+      "lines": 835
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_063.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "d84fbc6df31ffc64a1a449ba5f1dbb681dd3db00",
+      "rows": 59,
+      "lines": 727
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_064.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "57401f07b9a0f546fba866f9993dfba2532ad03b",
+      "rows": 105,
+      "lines": 961
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_065.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "41d2689540a292b3740dab4f1b50e8f7b1e60775",
+      "rows": 102,
+      "lines": 871
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_066.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "4ff24d8e209bdf1a8d7c8981b28c96af38a64e9d",
+      "rows": 88,
+      "lines": 745
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_067.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "fb3c9bee9d889ec5cd7090d3b96048d60c9089ba",
+      "rows": 92,
+      "lines": 835
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_068.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "27064e92068975abb296040ce22e949fcd0249f3",
+      "rows": 126,
+      "lines": 1177
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_069.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "2516031de3f8abe69873003508de680273a543dc",
+      "rows": 87,
+      "lines": 889
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_070.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "c1177a2d3b11b8e4515f5257443f9c6a82192e89",
+      "rows": 59,
+      "lines": 758
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_071.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "3932a214fa06d7915d865f39ac5cf584d5c66ea4",
+      "rows": 88,
+      "lines": 997
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_072.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "c624969e1f0c74d0235f82fcec80aace62447f37",
+      "rows": 79,
+      "lines": 691
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_073.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "f1fe4bba5c57b06ff9a6ccaea27c27ba4cd245b7",
+      "rows": 89,
+      "lines": 673
+    },
+    {
+      "path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_054.txt",
+      "ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+      "blob": "e050a7dddac06ae357f88f01cc5bf86c1093ad2e",
+      "rows": 14,
+      "lines": 724
+    }
+  ],
+  "verified_candidate_count": 1523,
+  "verified_replay_mismatches": 0,
+  "treatment_heading_range_scan": [
+    {
+      "file": "055.txt",
+      "rows": 38,
+      "regions": 10,
+      "gaps": 13,
+      "clusters": 4
+    },
+    {
+      "file": "056.txt",
+      "rows": 46,
+      "regions": 8,
+      "gaps": 3,
+      "clusters": 1
+    },
+    {
+      "file": "057.txt",
+      "rows": 76,
+      "regions": 7,
+      "gaps": 5,
+      "clusters": 2
+    },
+    {
+      "file": "058.txt",
+      "rows": 62,
+      "regions": 10,
+      "gaps": 0,
+      "clusters": 0
+    },
+    {
+      "file": "059.txt",
+      "rows": 72,
+      "regions": 8,
+      "gaps": 10,
+      "clusters": 2
+    },
+    {
+      "file": "060.txt",
+      "rows": 86,
+      "regions": 9,
+      "gaps": 6,
+      "clusters": 2
+    },
+    {
+      "file": "061.txt",
+      "rows": 82,
+      "regions": 10,
+      "gaps": 6,
+      "clusters": 3
+    },
+    {
+      "file": "062.txt",
+      "rows": 73,
+      "regions": 10,
+      "gaps": 31,
+      "clusters": 7
+    },
+    {
+      "file": "063.txt",
+      "rows": 59,
+      "regions": 9,
+      "gaps": 0,
+      "clusters": 0
+    },
+    {
+      "file": "064.txt",
+      "rows": 105,
+      "regions": 0,
+      "gaps": 0,
+      "clusters": 0
+    },
+    {
+      "file": "065.txt",
+      "rows": 102,
+      "regions": 0,
+      "gaps": 0,
+      "clusters": 0
+    },
+    {
+      "file": "066.txt",
+      "rows": 88,
+      "regions": 0,
+      "gaps": 0,
+      "clusters": 0
+    },
+    {
+      "file": "067.txt",
+      "rows": 92,
+      "regions": 0,
+      "gaps": 0,
+      "clusters": 0
+    },
+    {
+      "file": "068.txt",
+      "rows": 126,
+      "regions": 0,
+      "gaps": 0,
+      "clusters": 0
+    },
+    {
+      "file": "069.txt",
+      "rows": 87,
+      "regions": 0,
+      "gaps": 0,
+      "clusters": 0
+    },
+    {
+      "file": "070.txt",
+      "rows": 59,
+      "regions": 0,
+      "gaps": 0,
+      "clusters": 0
+    },
+    {
+      "file": "071.txt",
+      "rows": 88,
+      "regions": 0,
+      "gaps": 0,
+      "clusters": 0
+    },
+    {
+      "file": "072.txt",
+      "rows": 79,
+      "regions": 0,
+      "gaps": 0,
+      "clusters": 0
+    },
+    {
+      "file": "073.txt",
+      "rows": 89,
+      "regions": 0,
+      "gaps": 0,
+      "clusters": 0
+    },
+    {
+      "file": "054.txt",
+      "rows": 14,
+      "regions": 1,
+      "gaps": 2,
+      "clusters": 1
+    }
+  ],
+  "treatment_residual_clusters": [
+    {
+      "file": "055.txt",
+      "range": [
+        303,
+        311
+      ],
+      "text": "大尹周應昌子患瘰癧恪服化痰之劑虚宜用六君子湯加小柴胡湯若四肢微搐或潮熱往來或泄瀉嘔吐面色痿黄皆脾胃有傷也宜用白术黄茋川芎當歸人参陳皮肉豆&KR0371;神麯乾葛白芍藥黄連炙甘草白茯苓以補胃氣若脾胃虚弱者用六味異功散虚寒加木香炮薑若脾氣下陷者用補中益氣湯以升其陽作渇者用七味白术散以生津液若肝木侮脾者用補中益氣湯加茯苓半夏芍藥以制肝補脾",
+      "prev": "　以六君升麻柴胡以補脾胃諸症頓痊¶",
+      "next": "　　　治驗¶"
+    },
+    {
+      "file": "055.txt",
+      "range": [
+        551,
+        552
+      ],
+      "text": "其時有患前症服祛風𨗳痰之藥者皆不能起",
+      "prev": "　一小兒口眼喎邪面色或青或赤此肝心風火乘脾¶",
+      "next": "　一小兒痢後患前症發搐面色痿黄肢體倦怠此元¶"
+    },
+    {
+      "file": "055.txt",
+      "range": [
+        598,
+        599
+      ],
+      "text": "已上二症元氣虚而病氣實也若用攻邪之藥皆誤矣",
+      "prev": "　木末每服五七分炮薑大&KR0037;煎湯調下服至三兩而¶",
+      "next": "　一小兒素患前症痰盛面色素白而兼青余謂肺氣¶"
+    },
+    {
+      "file": "055.txt",
+      "range": [
+        608,
+        608
+      ],
+      "text": "若執常方鮮不有誤者",
+      "prev": "　至第四劑後加&KR0037;二枚人参服數兩而愈後每發非¶",
+      "next": "人参羌活散(方見驚風/)¶"
+    },
+    {
+      "file": "056.txt",
+      "range": [
+        328,
+        330
+      ],
+      "text": "一小兒十嵗一小兒七嵗各有癎症嵗發二次後因出痘及飲食停滯舉發頻數用六君子補中益氣二湯而愈",
+      "prev": "　氣息奄奄此元氣虚弱所致與補中益氣湯而愈¶",
+      "next": "<pb:KR3e0070_WYG_056-19a>¶"
+    },
+    {
+      "file": "057.txt",
+      "range": [
+        87,
+        89
+      ],
+      "text": "一小兒因乳母發熱吐瀉一小兒因乳母食厥昏憒同患前症各治其母而子悉愈",
+      "prev": "　以異功散加升麻柴胡治之並愈¶",
+      "next": "桂枝加乾葛湯　治頭疼項背強几几汗出惡風者¶"
+    },
+    {
+      "file": "057.txt",
+      "range": [
+        440,
+        442
+      ],
+      "text": "一小兒生下目黄三日靣赤黄一小兒旬日内目黄而漸至遍身此二者胎禀胃熱各用瀉黄散一服皆愈",
+      "prev": "<pb:KR3e0070_WYG_057-25a>¶",
+      "next": "　一小兒旬日靣目青黄此胃熱胎黄也用瀉黄散以¶"
+    },
+    {
+      "file": "059.txt",
+      "range": [
+        609,
+        617
+      ],
+      "text": "大凡外邪所侵而痰涎壅塞者宜表散之外邪旣去而喘嗽未愈或更氣促肺氣虚也属形病俱虚須用六君子之類調補脾土以生肺金為善設逕補肺氣則反益其邪况肺乃脆嫩之臟而司腠理以脾為母若腠理不密風邪外侵藴結於肺而變咳嗽諸症乃形氣不足病氣有餘也最難調理設或嘔吐傷其胃氣汗下損其津液必變肺痿肺癰",
+      "prev": "　手足指冷此外邪雖去而元氣尚虚也當調補脾土¶",
+      "next": "　呉江史萬言子六歲感冐咳嗽發散過度喘促不食¶"
+    },
+    {
+      "file": "059.txt",
+      "range": [
+        1136,
+        1137
+      ],
+      "text": "其時同患是症用清胃化痰者歿而手足俱黯",
+      "prev": "　木香治之不從反治胃火更加吃逆余仍以前藥加¶",
+      "next": "四物湯(方見急驚/)¶"
+    },
+    {
+      "file": "060.txt",
+      "range": [
+        216,
+        220
+      ],
+      "text": "先君嘗云凡暑令吐瀉手足指熱作渴飲冷者屬陽症宜清涼之劑手足指冷作渴飲熱者屬陰症宜温補之劑故凡病屬陰症誤用寒涼之藥死後手足青黯甚則遍身皆然於此可驗",
+      "prev": "　腹脹作痛手足指冷此脾氣虚而伏隂在内也用五¶",
+      "next": "　一小兒吐瀉乳食色白不化露睛氣喘此脾肺不足¶"
+    },
+    {
+      "file": "060.txt",
+      "range": [
+        514,
+        514
+      ],
+      "text": "余見患前症不服此藥而危者多矣惜哉",
+      "prev": "　一小兒泄瀉兩寸脈或短或伏用補中益氣治之頓¶",
+      "next": "　一小兒飲食後即瀉先用六君升麻神麯山查而止¶"
+    },
+    {
+      "file": "061.txt",
+      "range": [
+        318,
+        319
+      ],
+      "text": "此皆稟父氣所致其作濕熱痰氣治之而殁者多矣",
+      "prev": "　前之類腹脹吐痰加枳殻海金砂而胸滿陰腫遍身¶",
+      "next": "　一小兒八嵗先因小便黄赤服五苓導赤等散後患¶"
+    },
+    {
+      "file": "061.txt",
+      "range": [
+        584,
+        585
+      ],
+      "text": "若肝經實熱兼用瀉青丸葢虚則補其母實則補其子也",
+      "prev": "<pb:KR3e0070_WYG_061-33a>¶",
+      "next": "　一小兒十一嵗兩耳後腦下各結一核色不變不痛¶"
+    },
+    {
+      "file": "061.txt",
+      "range": [
+        589,
+        590
+      ],
+      "text": "一小兒鼻外生瘡不時揉擦延及兩耳又一小兒視物不明鼻内或痒或生瘡用四味肥兒丸並愈",
+      "prev": "　症頓愈¶",
+      "next": "　一小兒水入耳内耳外生瘡膿水淋漓經嵗不愈余¶"
+    },
+    {
+      "file": "062.txt",
+      "range": [
+        150,
+        156
+      ],
+      "text": "凡肝經之症若肝木實熱生風而自病或肺金實熱而尅木者宜用清肝降火之劑以㵼其邪氣若肝經風熱而目直等症用柴胡梔子散以清肝火加味四物湯以飬肝血若腎虗而咬牙諸症用六君子湯以健脾土六味地黄丸以滋腎水則愈",
+      "prev": "　黄丸以滋腎水生肝木兩月目劄咬牙悉止又三月¶",
+      "next": "　一小兒脾氣虗弱飲食停滯發熱作渇服㵼黄散不¶"
+    },
+    {
+      "file": "062.txt",
+      "range": [
+        162,
+        170
+      ],
+      "text": "凡脾胃之症若發熱作渇飲食喜冷或泄㵼色黄睡不露睛者屬形病俱實宜用㵼黄散疏導之若發熱口乾惡冷或泄㵼色白睡而露睛屬形病俱虗宜用異功散調補之若脾氣下陷者補中益氣湯寒水侮土者益黄散肝木尅脾者六君加柴胡若目睛㣲動潮熱抽搐吐㵼不食宜用秘㫖保脾湯凡小兒諸病先當調補脾胃使根本堅固則諸病自退非藥所能盡祛也",
+      "prev": "　惟形體羸甚倦怠發熱小腹重墜肛門脱出用補中¶",
+      "next": "　一小兒五嵗形氣虗羸睡中咬牙夜間遺尿日間頻¶"
+    },
+    {
+      "file": "062.txt",
+      "range": [
+        182,
+        185
+      ],
+      "text": "仲陽先生云此症屬腦髄不足不能榮飬宜用地黄丸補之有至七八嵗或十四五嵗氣血既盛而自合若縱恣色慾戕賊真隂亦不能盡其夀矣",
+      "prev": "　&KR0479;覺開視物覺大此腎虗瞳人散大而然也服前藥¶",
+      "next": "　一小兒體素虗弱患咳𠻳痰涎服痰藥而痰益甚余¶"
+    },
+    {
+      "file": "062.txt",
+      "range": [
+        192,
+        195
+      ],
+      "text": "大凡腠理不宻外邪所感而肺病者因脾胃氣虗不能相生必用六君子湯若脾胃氣實大腸不利而肺病者用㵼黄散若心火炎爍肺金而喘𠻳者用地黄丸",
+      "prev": "　謂脾虗不能消化飲食而為痰肺虗不能攝氣歸源¶",
+      "next": "<pb:KR3e0070_WYG_062-11b>¶"
+    },
+    {
+      "file": "062.txt",
+      "range": [
+        203,
+        206
+      ],
+      "text": "若認為隂火用黄栢知母等藥復傷生化之源其亦不治者矣",
+      "prev": "　年十五嵗發熱痰盛作渇&KR0405;赤形體羸痩用地黄丸¶",
+      "next": "　一小兒五嵗尚飲乳耳前後頸間至缺盆以手推尋¶"
+    },
+    {
+      "file": "062.txt",
+      "range": [
+        240,
+        242
+      ],
+      "text": "若屢用攻伐之劑隂損元氣多致虗羸深可慎也",
+      "prev": "　應自用平胃散等藥腹脹作痛余仍以異功散加木¶",
+      "next": "参苓白术散治脾胃虗弱飲食少思中滿痞噎心忪氣¶"
+    },
+    {
+      "file": "062.txt",
+      "range": [
+        584,
+        587
+      ],
+      "text": "一小兒莖中作痒一小兒下疳潰爛作痛發熱一小兒莖中潰痛小便秘濇日晡尤盛一小兒目痒出水連劄項間結核隂嚢搔痒俱屬肝火之症俱用九味蘆薈丸而愈",
+      "prev": "<pb:KR3e0070_WYG_062-33a>¶",
+      "next": "　一小兒小便澁滯隂嚢腫痛寒熱此肝經濕熱也用¶"
+    },
+    {
+      "file": "054.txt",
+      "range": [
+        318,
+        320
+      ],
+      "text": "其間泛用金石腦麝祛逐之劑變驚而殁者不能枚舉惜哉",
+      "prev": "　藤鈎温補脾氣平制肝木數劑漸效又用六君子湯¶",
+      "next": "香砂助胃膏(方見熱吐/)¶"
+    }
+  ],
+  "uncovered_candidate_start_hits": [
+    {
+      "file": "056.txt",
+      "line": 328,
+      "rem": "　一小兒十嵗一小兒七嵗各有癎症嵗發二次後因¶",
+      "ctx": "　一小兒十嵗一小兒七嵗各有癎症嵗發二次後因¶\n　出痘及飲食停滯舉發頻數用六君子補中益氣二¶\n　湯而愈¶\n<pb:KR3e0070_WYG_056-19a>¶"
+    },
+    {
+      "file": "057.txt",
+      "line": 87,
+      "rem": "　一小兒因乳母發熱吐瀉一小兒因乳母食厥昏憒¶",
+      "ctx": "　一小兒因乳母發熱吐瀉一小兒因乳母食厥昏憒¶\n<pb:KR3e0070_WYG_057-5b>¶\n　同患前症各治其母而子悉愈¶\n桂枝加乾葛湯　治頭疼項背強几几汗出惡風者¶"
+    },
+    {
+      "file": "057.txt",
+      "line": 440,
+      "rem": "　一小兒生下目黄三日靣赤黄一小兒旬日内目黄¶",
+      "ctx": "　一小兒生下目黄三日靣赤黄一小兒旬日内目黄¶\n　而漸至遍身此二者胎禀胃熱各用瀉黄散一服皆¶\n　愈¶\n　一小兒旬日靣目青黄此胃熱胎黄也用瀉黄散以¶"
+    },
+    {
+      "file": "061.txt",
+      "line": 589,
+      "rem": "　一小兒鼻外生瘡不時揉擦延及兩耳又一小兒視¶",
+      "ctx": "　一小兒鼻外生瘡不時揉擦延及兩耳又一小兒視¶\n　物不明鼻内或痒或生瘡用四味肥兒丸並愈¶\n　一小兒水入耳内耳外生瘡膿水淋漓經嵗不愈余¶\n<pb:KR3e0070_WYG_061-33b>¶"
+    },
+    {
+      "file": "062.txt",
+      "line": 584,
+      "rem": "　一小兒莖中作痒一小兒下疳潰爛作痛發熱一小¶",
+      "ctx": "　一小兒莖中作痒一小兒下疳潰爛作痛發熱一小¶\n　兒莖中潰痛小便秘濇日晡尤盛一小兒目痒出水¶\n　連劄項間結核隂嚢搔痒俱屬肝火之症俱用九味¶\n　蘆薈丸而愈¶"
+    },
+    {
+      "file": "066.txt",
+      "line": 13,
+      "rem": "一小兒喉痺因膏粱積熱或禀賦有熱或乳母七情之¶",
+      "ctx": "一小兒喉痺因膏粱積熱或禀賦有熱或乳母七情之¶\n火飲食之毒當分其邪蓄表裏與症之輕重經之所主¶\n而治之若左腮色青赤者肝膽經風熱也用柴胡梔子¶\n<pb:KR3e0070_WYG_066-1b>¶"
+    }
+  ],
+  "known_previously_delivered": [
+    "057 L87–89 B32; 057 L440–442 B33"
+  ],
+  "notes": "20 fixed WYG files from vol54–73; exact candidate spans replayed in codepoints, source-level residual audit; no global dedup. Sections matching literal 治驗/治騐 had 9 volumes with such heads and all 20 volumes scanned for patient start/attribution tokens on uncovered text. Vol64–73 lack exact heading pattern; not claim exhaustive coverage."
+}
