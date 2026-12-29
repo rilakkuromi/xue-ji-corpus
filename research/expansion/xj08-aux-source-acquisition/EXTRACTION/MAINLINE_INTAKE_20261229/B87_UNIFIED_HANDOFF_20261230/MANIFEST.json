@@ -1,0 +1,318 @@
+{
+  "version": "2026-12-30 03:00",
+  "source_repo": "rilakkuromi/xue-ji-corpus",
+  "fixed_aux_head": "c70865556b64fedd72283e674b74d8fd4651d316",
+  "root": "research/expansion/xj08-aux-source-acquisition/EXTRACTION",
+  "fixed_mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "mainline_root": "research/expansion/xj08-extant-case-coverage/batch87/",
+  "main_anchor_parts": [
+    "zzzs_adjacent_patient_anchors_01.json",
+    "zzzs_adjacent_patient_anchors_02.json"
+  ],
+  "main_provisional_parts": [
+    "zzzs_provisional_narrative_spans_01.json",
+    "zzzs_provisional_narrative_spans_02.json"
+  ],
+  "file_ids": {
+    "F01": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_01.jsonl",
+      "blob": "e2b1837a96ad3401869c2ab39760bed4b8b8b3f5",
+      "records": 35
+    },
+    "F02": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_02.jsonl",
+      "blob": "3c6c2f9c8adb6124fed55a26c932e65c6bfaa46e",
+      "records": 35
+    },
+    "F03": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_03.jsonl",
+      "blob": "5eef1722ce9cf0c1974992b2d2b49f32d540aece",
+      "records": 35
+    },
+    "F04": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_04.jsonl",
+      "blob": "1dcc264a1ead877b79c36afdc5183ded972b6751",
+      "records": 35
+    },
+    "F05": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_05.jsonl",
+      "blob": "5c99c302c8e35ea8d3c24b96d886a8e1bba5b13b",
+      "records": 35
+    },
+    "F06": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_06.jsonl",
+      "blob": "1835923a8c7343efd061a4ba8a8d21731d0e4a9a",
+      "records": 35
+    },
+    "F07": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_07.jsonl",
+      "blob": "af77ac05f47bb38133c5fa2110e6e0f5e88fb87d",
+      "records": 35
+    },
+    "F08": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_08.jsonl",
+      "blob": "30d134dbb47543fd923ec5cdffddd18fb7ad3f3f",
+      "records": 35
+    },
+    "F09": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_09.jsonl",
+      "blob": "88f4d8539b5cfa07d995cb5368319570b251f03a",
+      "records": 35
+    },
+    "F10": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_10.jsonl",
+      "blob": "23f58a876ce56887e41b69dbfeca16a2fdb33cf3",
+      "records": 35
+    },
+    "F11": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_11.jsonl",
+      "blob": "b475e7851c8e0acd7d39a5a724ccd70dcb7486b8",
+      "records": 35
+    },
+    "F12": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_12.jsonl",
+      "blob": "a6ab972463e92c08f449eae00b0dd111957e0bb3",
+      "records": 35
+    },
+    "F13": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_13.jsonl",
+      "blob": "2856d67e44a543d6f5b5b41b53e1eccd1b28a663",
+      "records": 35
+    },
+    "F14": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_14.jsonl",
+      "blob": "b04c0c2dba9c775ec09b129ae196ad861dce84f7",
+      "records": 35
+    },
+    "F15": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_15.jsonl",
+      "blob": "a6c653d965c2e623a378cdfcd7de462210d006bb",
+      "records": 35
+    },
+    "F16": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_16.jsonl",
+      "blob": "f56419689a49a0d7662ce6c323e6c4f18067dfbe",
+      "records": 35
+    },
+    "F17": {
+      "kind": "baseline",
+      "path": "B87_SOURCE_BRIDGE_20261222/BRIDGE_17.jsonl",
+      "blob": "18a9364b559f7795e563543b57e9f2c31e555019",
+      "records": 2
+    },
+    "F18": {
+      "kind": "manual",
+      "path": "B87_SOURCE_BRIDGE_20261222/MANUAL_REVIEW_01.jsonl",
+      "blob": "8716bd4c52bcf2cc6f932791ceccd07f2be02f5f",
+      "records": 20
+    },
+    "F19": {
+      "kind": "manual",
+      "path": "B87_SOURCE_BRIDGE_20261222/MANUAL_REVIEW_02.jsonl",
+      "blob": "d042e4f5c85d1ef12925318e6ecf6df58b6532e5",
+      "records": 20
+    },
+    "F20": {
+      "kind": "manual",
+      "path": "B87_SOURCE_BRIDGE_20261222/MANUAL_REVIEW_03.jsonl",
+      "blob": "2ccc2986505f9b7c8947500d8074efcfda94e7cf",
+      "records": 20
+    },
+    "F21": {
+      "kind": "manual",
+      "path": "B87_SOURCE_BRIDGE_20261222/MANUAL_REVIEW_04.jsonl",
+      "blob": "f43e035a4214dcc887b5fb0914180661b5691330",
+      "records": 5
+    },
+    "F22": {
+      "kind": "remaining",
+      "path": "B87_REMAINING_20261222/BRIDGE_01.jsonl",
+      "blob": "9f071ccb3f6d1929f8b4c12d5e01556307b4fe18",
+      "records": 20
+    },
+    "F23": {
+      "kind": "remaining",
+      "path": "B87_REMAINING_20261222/BRIDGE_02.jsonl",
+      "blob": "f040534e90b5373bb4e066293e01e85f44126108",
+      "records": 20
+    },
+    "F24": {
+      "kind": "remaining",
+      "path": "B87_REMAINING_20261222/BRIDGE_03.jsonl",
+      "blob": "0da7362f43736004324dc2c3363ed4c13d63cd93",
+      "records": 20
+    },
+    "F25": {
+      "kind": "remaining",
+      "path": "B87_REMAINING_20261222/BRIDGE_04.jsonl",
+      "blob": "38326746e0e2def31cd081e6d1e7e0ef6d0e6649",
+      "records": 20
+    },
+    "F26": {
+      "kind": "remaining",
+      "path": "B87_REMAINING_20261222/BRIDGE_05.jsonl",
+      "blob": "13c491aba7baaa28c3e2e30077846132d413f99d",
+      "records": 20
+    },
+    "F27": {
+      "kind": "remaining",
+      "path": "B87_REMAINING_20261222/BRIDGE_06.jsonl",
+      "blob": "4beba4785f136a35695611d51a96ffa7cbe36b52",
+      "records": 20
+    },
+    "F28": {
+      "kind": "remaining",
+      "path": "B87_REMAINING_20261222/BRIDGE_07.jsonl",
+      "blob": "a2a0b4bf81be815ff5bc5768590363c08c9ae82e",
+      "records": 20
+    },
+    "F29": {
+      "kind": "remaining",
+      "path": "B87_REMAINING_20261222/BRIDGE_08.jsonl",
+      "blob": "38b475f62906110a2ea6f89f678d98b7e7bb680a",
+      "records": 10
+    },
+    "F30": {
+      "kind": "image",
+      "path": "B87_REMAINING_20261222/IMAGE_REVIEW.jsonl",
+      "blob": "78d018bc2c39689e0fccc6dda29faebed2cf5a37",
+      "records": 14
+    },
+    "F31": {
+      "kind": "final",
+      "path": "B87_ATTRIBUTION_FINAL_20261222/RESOLVED_01.jsonl",
+      "blob": "01c681d13af2b2bcfac8c7a016d0b925ef31af36",
+      "records": 5
+    },
+    "F32": {
+      "kind": "final",
+      "path": "B87_ATTRIBUTION_FINAL_20261222/RESOLVED_02.jsonl",
+      "blob": "62bf38e9ccf7e244d6df60e1173b9d07714aeccd",
+      "records": 5
+    },
+    "F33": {
+      "kind": "final",
+      "path": "B87_ATTRIBUTION_FINAL_20261222/RESOLVED_03.jsonl",
+      "blob": "45886b112a3e60cce526beab3e9023557952d5ef",
+      "records": 5
+    },
+    "F34": {
+      "kind": "final",
+      "path": "B87_ATTRIBUTION_FINAL_20261222/RESOLVED_04.jsonl",
+      "blob": "f28f2941d27082043ccfeb5857472293892d5f3c",
+      "records": 2
+    },
+    "F35": {
+      "kind": "later_split",
+      "path": "MAINLINE_INTAKE_20261229/B87_INTERNAL_BOUNDARY_SOURCE_OVERLAY.jsonl",
+      "blob": "3b8930f6fbac35536057d2607b869c7dea9eb5a7",
+      "records": 13
+    },
+    "F36": {
+      "kind": "later_context",
+      "path": "MAINLINE_INTAKE_20261229/B87_REFERENCE_CONTEXT_AND_MISSED_BOUNDARY.jsonl",
+      "blob": "54e9e288b993aa247d9671d9a2ab54ef23d6c08e",
+      "records": 24
+    },
+    "F37": {
+      "kind": "later_variant",
+      "path": "MAINLINE_INTAKE_20261229/B87_CROSS_SOURCE_VARIANTS_20261230/VARIANTS.jsonl",
+      "blob": "8e856d1be789bce7b7f8d80f404918217f99cd04",
+      "records": 6
+    },
+    "F38": {
+      "kind": "later_witness",
+      "path": "MAINLINE_INTAKE_20261229/ZZZS_CADAL06053020_20261230/CASE_WITNESSES.jsonl",
+      "blob": "f509cc0737c132738eb5bf35a846b5bc09237112",
+      "records": 3
+    },
+    "F39": {
+      "kind": "later_attribution",
+      "path": "MAINLINE_INTAKE_20261229/ZZZS_ATTRIBUTION_20261230_0230/ATTRIBUTION_OVERLAY.jsonl",
+      "blob": "e285911371519475ebb9a34c726788b251929ede",
+      "records": 6
+    },
+    "F40": {
+      "kind": "visual_followup",
+      "path": "LATER_CASES_20261224_B66/B87_OVERLAYS.jsonl",
+      "blob": "453c8189137f0e111b6700e68d33b5050999c357",
+      "records": 6
+    },
+    "F41": {
+      "kind": "visual_followup",
+      "path": "LATER_CASES_20261224_B67/B87_FINAL_OVERLAY.jsonl",
+      "blob": "7fce0742410ac96317a5bda23e2139a7eaaec3ed",
+      "records": 1
+    },
+    "F42": {
+      "kind": "attribution_intake",
+      "path": "MAINLINE_INTAKE_20261229/ATTRIBUTION_A_1.jsonl",
+      "blob": "4995395cdb6c9e85d77c585387b7ebff3613d400",
+      "records": 21
+    },
+    "F43": {
+      "kind": "attribution_intake",
+      "path": "MAINLINE_INTAKE_20261229/ATTRIBUTION_A_2.jsonl",
+      "blob": "281a7b22c0749fb2a97eec3bb1c6d8dcd5d1f336",
+      "records": 15
+    },
+    "F44": {
+      "kind": "attribution_intake",
+      "path": "MAINLINE_INTAKE_20261229/ATTRIBUTION_B_1.jsonl",
+      "blob": "c429e85e55b7115141c64628f6b31b7fb9dc481b",
+      "records": 19
+    },
+    "F45": {
+      "kind": "priority_intake",
+      "path": "MAINLINE_INTAKE_20261229/PRIORITY_INTAKE.jsonl",
+      "blob": "0ef1c3cd10ed3df46de24d100fa41d60b0019add",
+      "records": 9
+    },
+    "F46": {
+      "kind": "late_omission",
+      "path": "MAINLINE_INTAKE_20261229/B87_CROSS_SOURCE_VARIANTS_20261230/OMITTED_LATE_WITNESS.jsonl",
+      "blob": "6e002dc0b53f84b62542c767852bde435036bc34",
+      "records": 3
+    }
+  },
+  "counts": {
+    "anchors": 562,
+    "provisional": 212,
+    "with_review_beyond_baseline": 251,
+    "baseline_only": 311,
+    "references": 878,
+    "route": {
+      "hold_out_of_confirmed_xue_pending_review": 73,
+      "source_match_or_recall_only": 461,
+      "attribution_or_source_review_required": 25,
+      "existing_core_parallel_not_new": 3
+    },
+    "duplicate_baseline": [],
+    "missing_baseline": [],
+    "dangling": [],
+    "unlinked_supplements": 14,
+    "baseline_only_primary_strong": 267,
+    "baseline_only_with_supplementary_score": 44,
+    "baseline_only_supplementary_score_min": 0.80431,
+    "baseline_only_supplementary_score_max": 0.98305,
+    "conclusion": "本次索引只用原資料與回圖證據；沒有新讀原圖、新取書或新增患者。"
+  },
+  "record_locator": "refs[].f resolves to file_ids; n is 1-based JSONL physical row (all nonblank; no filtering). main_anchor and provisional record are 1-based JSON array positions. Source strings and any attached evidence remain in originals, not copied.",
+  "policy": "review_route is triage, not adjudication; no auto-merge, no confirmed disease, no patient count, no accepting a mainline record; all conflicts preserved. Later explicit original image evidence must be read alongside earlier notes; no silent overwrites."
+}
