@@ -1,0 +1,106 @@
+{
+  "source_ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a",
+  "mainline_ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "counts": {
+    "A": 35,
+    "B": 19,
+    "C": 42
+  },
+  "files": [
+    {
+      "name": "ATTRIBUTION_A_1.jsonl",
+      "records": 21
+    },
+    {
+      "name": "ATTRIBUTION_A_2.jsonl",
+      "records": 14
+    },
+    {
+      "name": "ATTRIBUTION_B_1.jsonl",
+      "records": 19
+    },
+    {
+      "name": "ATTRIBUTION_C_1.jsonl",
+      "records": 20
+    },
+    {
+      "name": "ATTRIBUTION_C_2.jsonl",
+      "records": 22
+    }
+  ],
+  "source_blobs": {
+    "GONG_ATTRIBUTION_20261227/B01/SOURCE_CASES.jsonl": {
+      "blob": "fa67fcfbd12eab306c8a912d5db393577e2b080d",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "ZZZS_ALIAS_20261227/B02/CASE_BRIDGES.jsonl": {
+      "blob": "4d44a9b9b34cf73085a06e2ed89bdc5aaf3c4b2a",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "ZZZS_ALIAS_20261227/CASE_BRIDGES.jsonl": {
+      "blob": "da58830e889906238880dd61d8a33a3ddd536442",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "FOUR_SHENG_20261227/CASE_BRIDGES.jsonl": {
+      "blob": "8cbb9ff0b6e337cdb8b020bd3a71a9c0c3829a30",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "JINGYUE_20261222_B02/WYG_LOCATION_OVERLAY_01.jsonl": {
+      "blob": "259e1290ddc79cb4133c7522f2dbf07dd96911f3",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "JINGYUE_20261222_B02/WYG_LOCATION_OVERLAY_02.jsonl": {
+      "blob": "09be6c75be249e35a06f30fd41feb438605c4503",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "JINGYUE_20261222_B02/WYG_LOCATION_OVERLAY_03.jsonl": {
+      "blob": "257fc738a21ecf06c8ddf0841c1c3754ed422f02",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "LATER_CASES_20261222_B02/MANUAL_REVIEW.jsonl": {
+      "blob": "cedafbcf49ca4bfd21ffdcae23945503fbf32df2",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "LATER_CASES_20261222_B05/ATTRIBUTION_CORRECTIONS.json": {
+      "blob": "7f119bd5d0a71d0ee26900fe760d30ffb0b46c1c",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "LATER_WITNESSES_20261223/YIFANG_V224_IMAGE_SOURCE.json": {
+      "blob": "9e63f3d6bc25dc6d8a11c5ac0470c4148b186b69",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "IDENTITY_20261227/RELATIONS.json": {
+      "blob": "e363408f588968d59665bd9d2e145abe0ceba02a",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "LATER_CASES_20261222_B03/B87_FULLTEXT_BRIDGE.jsonl": {
+      "blob": "209d46c65bdcf85f4dbd83d58c176c31d55cd7b9",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "JIYIN_20261222_B01/MAINLINE_B87_FULLTEXT.jsonl": {
+      "blob": "37776aa3bb41f0ecd5db2c10a0a9b4f4fae2edb7",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "LATER_CASES_20261222_B03/MYLA_11_POSTPARTUM_GROUP.jsonl": {
+      "blob": "aa51fc6ab486b3b95eed29a46bfa8d71bfb90444",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "LATER_CASES_20261222_B03/ZZDH_ORIGINAL_CASES.jsonl": {
+      "blob": "a2eef990a8f86852680b3cde9cc93498dedd597c",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "HCH_POST_QA19_20261227/POST_SNAPSHOT_QA19.jsonl": {
+      "blob": "024cc6309f44ee689d2371ae69783cac2a64e722",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "WKDC_WARTS_20261227/CASE_MAP.jsonl": {
+      "blob": "e4f16174dea5f48eb15e87f92d36e0dd92bae8ef",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    },
+    "CHANJIAN_20261227/narratives.jsonl": {
+      "blob": "fef30dba8630da2de90757a315c00b5aca1765f2",
+      "ref": "a6e57e7d017696f78eeea2f3e7869c08bc267f0a"
+    }
+  },
+  "notes": "Exact source_record fields from frozen AUX; no new independent counts. For source links not explicitly mainline anchors use locations not invented IDs. Original licensing and source manifests remain referenced."
+}
