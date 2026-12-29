@@ -9,4 +9,6 @@
 - 卷四35/35：[32新圖位](V4_VISUAL_LINKS.jsonl)、[3舊圖位](V4_EXISTING_LINKS.jsonl)、[5項案界異文](V4_WITNESS_DIFFERENCES.jsonl)、[方論中的他醫案](V4_FORMULA_ATTRIBUTION.json)。第二冊卷四原印14R神仙太乙膏下患者敘事與東京大學《外科奇方》明署陶節庵相合，勿作薛己親診。
 - 卷五78/78：[38新圖位](V5_VISUAL_LINKS_1.jsonl)、[續38](V5_VISUAL_LINKS_2.jsonl)、[2舊圖位](V5_EXISTING_LINKS.jsonl)、[11項案界／異文](V5_WITNESS_DIFFERENCES.jsonl)、[富商見聞引案](V5_FORMULA_NARRATIVE.json)。實讀16–40頁治驗；P120原印腫痛亦退、電子亦甚，影響轉歸；P158出現在《外科精要》引述段中，不能直接作薛己親診。P029死亡後湯氏身份上下文補回；P032原印三十餘劑與電子二十餘劑保留異文。
 - 卷六57/57：[28新圖位](V6_VISUAL_LINKS_1.jsonl)、[後28](V6_VISUAL_LINKS_2.jsonl)、[1舊圖位](V6_EXISTING_LINKS.jsonl)、[7項案界與異文](V6_WITNESS_DIFFERENCES.jsonl)。第三冊p2L–11L實讀治驗，14R卷六終，14L卷七起。P017氣/色、P024一字跨案、P099寒字。
-- 六卷338/445完成（323新圖位、15舊圖位）；餘卷七、八107條，5有舊圖位。原文及白話固定引用，主線B87仍未正式接收。
+- 卷七56/56：[27新圖位](V7_VISUAL_LINKS_1.jsonl)、[續27](V7_VISUAL_LINKS_2.jsonl)、[2舊圖位](V7_EXISTING_LINKS.jsonl)、[7項差異](V7_WITNESS_DIFFERENCES.jsonl)、[三個內嵌敘事](V7_EMBEDDED_NARRATIVES.jsonl)。第三冊p14L起，p32R卷末。共享案尾、劑次異文、附方具體患者、歷史引案分離。
+- 卷八51/51：[24新圖位](V8_VISUAL_LINKS_1.jsonl)、[續24](V8_VISUAL_LINKS_2.jsonl)、[3舊圖位](V8_EXISTING_LINKS.jsonl)、[7項差異](V8_WITNESS_DIFFERENCES.jsonl)。p32L起，p45R末治驗；p48R卷終。P004弱人/婦人，P021–024四位乳岩患者一愈三歿。
+- 八卷445/445（425新實讀、20舊圖位）全數接通。非445個新增病例、非逐字校定；不改正式原文或譯文。主線接收待確認。
