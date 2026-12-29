@@ -1,0 +1,38 @@
+import subprocess,os, concurrent.futures
+from PIL import Image
+from pathlib import Path
+def job(p):
+    prefix=f'p{p:03d}'
+    subprocess.run(['pdftoppm','-f',str(p),'-l',str(p),'-scale-to','2500','-jpeg','-singlefile','NKZY.pdf',prefix],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+    im=Image.open(prefix+'.jpg')
+    w,h=im.size
+    for half,coords in [('R',(int(w*.54),int(h*.125),int(w*.925),int(h*.9))),('L',(int(w*.085),int(h*.125),int(w*.455),int(h*.9)))]:
+        path=f'ocr/{prefix}{half}.png'; im.crop(coords).save(path)
+        out=subprocess.run(['tesseract',path,'stdout','--tessdata-dir','tess','-l','chi_tra_vert','--psm','5'],env={**os.environ,'OMP_THREAD_LIMIT':'1'},capture_output=True,text=True)
+        Path(f'ocr/{prefix}{half}.txt').write_text(out.stdout)
+        os.unlink(path)
+with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+    list(ex.map(job,range(4,79)))
+import json, re, pathlib, difflib, collections
+norm=lambda s:re.sub(r'[^\u3400-\u9fff]','',s)
+grams=lambda s,n: collections.Counter(s[i:i+n] for i in range(len(s)-n+1))
+targets=json.load(open('targets.json'))
+alltxt={p.stem:norm(p.read_text()) for p in sorted(pathlib.Path('ocr').glob('*.txt'))}
+ks=sorted(alltxt,key=lambda s:(s[:4],-ord(s[-1])))
+# rank target on single half and two-half consecutive windows; 2,3gram overlap, longer matched blocks.
+rows=[]
+for t in targets:
+ a=norm(t['text']); ag2=grams(a,2); ag3=grams(a,3)
+ hits=[]
+ for i,k in enumerate(ks):
+  b=alltxt[k]+(alltxt[ks[i+1]] if i+1<len(ks) else '')
+  b2=grams(b,2); b3=grams(b,3)
+  c2=sum((ag2&b2).values())/max(1,len(a)-1); c3=sum((ag3&b3).values())/max(1,len(a)-2)
+  sm=difflib.SequenceMatcher(None,a,b,autojunk=False); blocks=sm.get_matching_blocks()
+  cc=sum(x.size for x in blocks if x.size>=2)/max(1,len(a))
+  hits.append((round(.4*c2+.3*c3+.3*cc,3),k,ks[min(i+1,len(ks)-1)],round(c2,3),round(c3,3),round(cc,3)))
+ hits.sort(reverse=True)
+ rows.append({'id':t['case_id'],'start':t['text'][:30],'end':t['text'][-24:],'hits':hits[:6]})
+json.dump(rows,open('matches.json','w'),ensure_ascii=False,indent=2)
+for r in rows: print(r['id'][10:],r['start'][:17],r['end'][-12:],[(h[0],h[1],h[2]) for h in r['hits'][:3]])
+
