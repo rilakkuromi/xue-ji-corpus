@@ -1653,3 +1653,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-29 20:10｜1591《名醫類案》兩處高風險患者／部位異文
 [固定接收覆疊](https://github.com/rilakkuromi/xue-ji-corpus/blob/6ea6937c6a09631023ad62ead7ef61168e23a21b/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/MYLA1591_HU_AND_BUTTOCK_ARM_VARIANTS.jsonl)。復用1591原件p595–602、SSID12152257 p72–77及NCL06248-0005 p51R、54R、89L實讀；其中p595三人瘰癧與1548鬢間案既已B02（026a9759b0598dbef899ee6072f32ab3014c7ab0）完整交接，不重抄。兩條新證據：CORE WKSY V2-P022胡廷器，兩種《名醫類案》明有「有少妾」與「二年後七情失宜飲食勞役」，同書NCL無此，不能硬定妾為患者或將復發移初發；P149兩《名醫類案》明「患四日而入房兩臀硬腫」，NCL實作「兩臂鞕腫」，形同案但部位衝突是版本證據非電子誤讀，建議保留不同見證。每條附完整原文、原圖位置、CORE凍結及歧義處理；無新獨立病例判定，未改原文/白話/主線，不重傳原件。固定檔案遠端回讀一致。主線B87仍未確認接收。下一輪應優先真正尚未覆盖的高价值源段，避免重做已交1591普通平行。
+
+
+## 2026-12-29 20:30 自动轮｜四处原图可证的临床语义异文及接收入口汇总
+[固定四条覆叠](https://github.com/rilakkuromi/xue-ji-corpus/blob/2dbad20a91eb70b8f5175aec8c70c900e465e6bd/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/MYLA1591_LUNG_STOMACH_CASE_VARIANTS.jsonl)。复用已验1591《名醫類案》PDF603–610、另一版SSID12152257 p78–80和同书NCL-06248-0005 p68R、70L、71R实际阅读。P072两《名醫類案》明确八珍補肺湯，原《外科樞要》人參補肺湯；P073两《名醫類案》吐膿血、飲食少思，同书咳吐痰膿且没有食欲记载；P082早本薛立齋署名、膏梁之人、五日后吐脓血、甘桔汤二三剂；P084两《名醫類案》老婦、同书仅婦人，吐膿已愈后小便淋瀝，末句为泛论而非实际用方。均为既有CORE ID的版本见证，不计新增患者、不替换冻本、不重传已验原件。主线HEAD a3d682a79bab272482e6c7911f32aaa41496ac79 未明示接收。下一轮停止连续1591普通对读，优先有具体新增案文或新取件指向的文献，若无则查看接收、阻塞及独立审计。两指定受阻本不泛搜，不改其他分支。
