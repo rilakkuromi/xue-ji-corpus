@@ -1,0 +1,68 @@
+{
+  "core_coverage": {
+    "commit": "811db105a1d13adf5e037a142a3d5ca26ada876c",
+    "path": "research/vernacular_full_core_v1/coverage.jsonl",
+    "lines": [
+      1,
+      216
+    ],
+    "records": 216,
+    "prior_scan_linked": 20,
+    "missing_scan_fields": 196
+  },
+  "prior_witness_sources": [
+    {
+      "commit": "fe3bbf5d1df3ef6b6b65b48ff7b1cf9bcdfeba88",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LUFU_NEIKE_20261227/B01/SOURCE_CASES.jsonl",
+      "blob": "3558408cf8eeff07de7324cbc447de2ee080770d",
+      "records": 32
+    },
+    {
+      "commit": "fe3bbf5d1df3ef6b6b65b48ff7b1cf9bcdfeba88",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LUFU_NEIKE_20261227/B02/SOURCE_CASES.jsonl",
+      "blob": "1fbee682cadf1b813dfd05726fc54352cbab41cb",
+      "records": 72
+    },
+    {
+      "commit": "fe3bbf5d1df3ef6b6b65b48ff7b1cf9bcdfeba88",
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LUFU_NEIKE_20261227/B03/SOURCE_CASES.jsonl",
+      "blob": "36160954704cebd0f05a1e7fe9a0be31c79e14c3",
+      "records": 66
+    }
+  ],
+  "image": {
+    "source_id": "NAJDA-301-0018",
+    "title": "薛立齋醫按內科摘要（醫種子）",
+    "holding": "日本國立公文書館",
+    "edition_evidence": "PDF2L 刻薛按緣起、3R 庚申改元立冬錢塘不遠盧復記于芷園蒲室（1620序）；4L 錢塘後學盧復校閱 男之頤同校；47L 薛按內科摘要全。序年不自動等於刻年。",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NAJDA-301-0018_薛立斎医按内科摘要.pdf",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NAJDA-301-0018_%E8%96%9B%E7%AB%8B%E6%96%8E%E5%8C%BB%E6%8C%89%E5%86%85%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+    "rights": "Public Domain Mark on Commons source page",
+    "pages": 49,
+    "bytes": 13211131,
+    "sha256": "3dd11655437a4aec28b2713280c962464cf68f8f8b5c00ab3562375a36183013",
+    "sha1": "dfc6ba7fd4711a8dc4e8685115558a4a6aa1dfed",
+    "archive_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-lufu-neike-20261227-v1",
+    "asset_id": 948386980,
+    "archive_workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52001711150",
+    "archive_verification": "private confirmed, duplicate guard, independent download, cmp and SHA256 passed",
+    "electronic_comparison": {
+      "url": "https://jicheng.tw/tcm/book/內科摘要/index.html",
+      "sha256_html": "7079bbe19a87e732af4ee3f7e0fad030c1f66955de5a88f11e84e336f980035c",
+      "selector": "//main//*[@data-sec=\"p\"]",
+      "zero_based": true,
+      "count": 544
+    },
+    "acquired_date": "2026-12-27 Asia/Taipei"
+  },
+  "counts": {
+    "new_exact_whole_case": 28,
+    "new_exact_excerpt": 2,
+    "new_strong_parallel_candidates": 96,
+    "remaining_without_match": 70,
+    "unique_case_ids": 126,
+    "unique_witness_records": 125
+  },
+  "method": "Compare frozen_case_text of VFC drafts referenced by coverage to prior actual image transcription, using NFKC and Han/numeric-only for matching; single entire exact containment (>=15 chars), or exact witness-contained excerpt (>=20 chars); other strong parallels if unique 4-gram containment >=0.78 with margin >=0.15; inspect difference and notes; preserve raw texts. Do not count strong parallels as complete verified image alignment.",
+  "status": "pending_mainline_intake; no clinical use"
+}
