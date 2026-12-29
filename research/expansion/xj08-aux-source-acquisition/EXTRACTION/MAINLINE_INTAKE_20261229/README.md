@@ -122,3 +122,5 @@
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/a4de90e70ea6d2d387bdfae3fdce82a530c7834d/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/B87_CROSS_SOURCE_VARIANTS_20261230/README.md)。B87 562锚点与212完整机器候选相减，350不等于新案；实际筛查冻结CORE可读原文、1523儿科候选、XJ04 611来源，只选六个关键位置完整回接。1654《妇人良方》实图40、265、301–302、516页及嘉靖《保嬰撮要》第二册118–120页确认：又二/又一剂，清肺/止嗽，一年余/二年余，调中/补中益气，旬日/旬月/旬余等异文；嘉靖L0352实见肉桂半钱，准绳电子作桂附半钱，必须保留独立版本，不可拼方。另准绳卷86相应位置省去三条已录早本患者，其中两条原案明有后续不起/卒。细分归属、案界；不新增患者计数，不进行全库最终去重，也未称实读准绳原图。4新文件固定逐字回读。主线HEAD B87仍未确认接收。
 
 - 2026-12-30 02:00：[《證治準繩》卷104–105新原件与三则已有外科案的跨本证据](https://github.com/rilakkuromi/xue-ji-corpus/blob/9431338c5bc8874b7df93e4b2dd2e65ba1dac1c6/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/ZZZS_CADAL06053020_20261230/README.md)，明确P066「迎薛至診」、P085原患者身份及十年后转归、P099同案互证；非新增患者。
+
+- 2026-12-30 02:30：[准绳卷101新原件与七锚点归属/案界覆叠](https://github.com/rilakkuromi/xue-ji-corpus/blob/41380d3f61210edc9b1aa6899486239eca3bf692/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/ZZZS_ATTRIBUTION_20261230_0230/README.md)。2既有CORE回接、3明确他医、1未署名妇人隔离；僧人非患者。6个完整来源段，非新增病例。
