@@ -1,0 +1,428 @@
+{
+  "total_rows": 1153,
+  "unique_ids": 1153,
+  "mainline_ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "aux_frozen_ref": "fc8b1a09dc1ef33bdb8df57afb19428902caa619",
+  "vr_ref": "811db105a1d13adf5e037a142a3d5ca26ada876c",
+  "vr_match": 1153,
+  "base_source_mismatch": 0,
+  "states": {
+    "image_text_initial": 1057,
+    "no_image_link_in_this_package": 52,
+    "prior_mainline_scan": 3,
+    "image_locator_only": 41
+  },
+  "risk_hints": 211,
+  "priority_rows": 9,
+  "accepted_new_mainline": 0,
+  "notes": "只读连接主线、译文、书影记录；不替主线接收或正式编号；余52条在本包无图位，不代表项目其他地方无书影。",
+  "mainline_root": "research/expansion/xj08-extant-case-coverage/",
+  "aux_root": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/",
+  "vr_root": "research/vernacular_expansion_v1/batches/",
+  "sources": {
+    "mainline": [
+      {
+        "batch": 10,
+        "path": "research/expansion/xj08-extant-case-coverage/batch10/candidates.jsonl",
+        "blob_sha": "236bd73b70de4d4f36a4f338254937c26be386d1",
+        "records": 30
+      },
+      {
+        "batch": 11,
+        "path": "research/expansion/xj08-extant-case-coverage/batch11/candidates.jsonl",
+        "blob_sha": "6c58cead65b8d2c4b6c9cbbb7001d7140689f797",
+        "records": 76
+      },
+      {
+        "batch": 18,
+        "path": "research/expansion/xj08-extant-case-coverage/batch18/candidates.jsonl",
+        "blob_sha": "fcbe8fd264022e68051ecbd3a07538aca9ee3f3e",
+        "records": 73
+      },
+      {
+        "batch": 19,
+        "path": "research/expansion/xj08-extant-case-coverage/batch19/candidates.jsonl",
+        "blob_sha": "13f6f3ac0460cd21be83b03ce831318d9b169e67",
+        "records": 59
+      },
+      {
+        "batch": 20,
+        "path": "research/expansion/xj08-extant-case-coverage/batch20/candidates.jsonl",
+        "blob_sha": "5ae1759ece4176b6a83139a88ed650b1742ed1ea",
+        "records": 105
+      },
+      {
+        "batch": 21,
+        "path": "research/expansion/xj08-extant-case-coverage/batch21/candidates.jsonl",
+        "blob_sha": "2474e056b0a738470493a2b31d2f2671a743cdf5",
+        "records": 102
+      },
+      {
+        "batch": 22,
+        "path": "research/expansion/xj08-extant-case-coverage/batch22/candidates.jsonl",
+        "blob_sha": "c03763338c05ef3f1edd72d3b9e45ab84ddb46fc",
+        "records": 88
+      },
+      {
+        "batch": 23,
+        "path": "research/expansion/xj08-extant-case-coverage/batch23/candidates.jsonl",
+        "blob_sha": "375e20132e7dc83101e2ab9eb75c5ed411d8dd5b",
+        "records": 92
+      },
+      {
+        "batch": 24,
+        "path": "research/expansion/xj08-extant-case-coverage/batch24/candidates.jsonl",
+        "blob_sha": "c4b0a922695512cfc63a469a0597220acd4e4b7d",
+        "records": 126
+      },
+      {
+        "batch": 25,
+        "path": "research/expansion/xj08-extant-case-coverage/batch25/candidates.jsonl",
+        "blob_sha": "1e127f50f55bf495d3a02014c3e9a425ee93aec6",
+        "records": 87
+      },
+      {
+        "batch": 26,
+        "path": "research/expansion/xj08-extant-case-coverage/batch26/candidates.jsonl",
+        "blob_sha": "555cce6e09f1765273b9cf4581dd9e43537ca51d",
+        "records": 59
+      },
+      {
+        "batch": 27,
+        "path": "research/expansion/xj08-extant-case-coverage/batch27/candidates.jsonl",
+        "blob_sha": "53932204f24741561dcab6d7267a0b4a860c8bc6",
+        "records": 88
+      },
+      {
+        "batch": 28,
+        "path": "research/expansion/xj08-extant-case-coverage/batch28/candidates.jsonl",
+        "blob_sha": "6ea3daed451a068e0839d2226d0b327abb750200",
+        "records": 79
+      },
+      {
+        "batch": 29,
+        "path": "research/expansion/xj08-extant-case-coverage/batch29/candidates.jsonl",
+        "blob_sha": "4bb70e5f4ae25cda43c815631a183e7b3a1767eb",
+        "records": 89
+      }
+    ],
+    "vr": [
+      {
+        "batch": 2,
+        "path": "research/vernacular_expansion_v1/batches/VRE-B002.jsonl",
+        "blob_sha": "cc5f3c1e7c42d2354a2c7b26f3729170612463cc",
+        "records": 46
+      },
+      {
+        "batch": 3,
+        "path": "research/vernacular_expansion_v1/batches/VRE-B003.jsonl",
+        "blob_sha": "b77a69a2294363e25eafbe64c49a5497a99384be",
+        "records": 76
+      },
+      {
+        "batch": 8,
+        "path": "research/vernacular_expansion_v1/batches/VRE-B008.jsonl",
+        "blob_sha": "faf5ce4d8ed08c3a16a07274794928cbc0e5a83a",
+        "records": 73
+      },
+      {
+        "batch": 9,
+        "path": "research/vernacular_expansion_v1/batches/VRE-B009.jsonl",
+        "blob_sha": "dc78b3db1bf3c40d1d81decc213e7b0b1b2e7e51",
+        "records": 59
+      },
+      {
+        "batch": 10,
+        "path": "research/vernacular_expansion_v1/batches/VRE-B010.jsonl",
+        "blob_sha": "7dbce1d849a3387544cd600b961ad229ad88fc25",
+        "records": 105
+      },
+      {
+        "batch": 11,
+        "path": "research/vernacular_expansion_v1/batches/VRE-B011.jsonl",
+        "blob_sha": "5b1fa4d51633bbc29abe19ff176af947e174c4b8",
+        "records": 102
+      },
+      {
+        "batch": 12,
+        "path": "research/vernacular_expansion_v1/batches/VRE-B012.jsonl",
+        "blob_sha": "b15eb500fb267affb747e2eb64434d73e40e2f10",
+        "records": 88
+      },
+      {
+        "batch": 13,
+        "path": "research/vernacular_expansion_v1/batches/VRE-B013.jsonl",
+        "blob_sha": "60124fc58d15b765e12ffd50c6823991bc454254",
+        "records": 92
+      },
+      {
+        "batch": 14,
+        "path": "research/vernacular_expansion_v1/batches/VRE-B014.jsonl",
+        "blob_sha": "abf2f9565593e56e69a7b0d694dc604d5d1fbbaf",
+        "records": 126
+      },
+      {
+        "batch": 15,
+        "path": "research/vernacular_expansion_v1/batches/VRE-B015.jsonl",
+        "blob_sha": "9b892852a0114ab7f68d7a7a7854ec8fd964a61d",
+        "records": 87
+      },
+      {
+        "batch": 16,
+        "path": "research/vernacular_expansion_v1/batches/VRE-B016.jsonl",
+        "blob_sha": "1711ac036074445cbb3461abfa52a54ef3eb54ef",
+        "records": 59
+      },
+      {
+        "batch": 17,
+        "path": "research/vernacular_expansion_v1/batches/VRE-B017.jsonl",
+        "blob_sha": "fb240a55f1f4d81fbeb98028a13bc937cb1d5ba8",
+        "records": 88
+      },
+      {
+        "batch": 18,
+        "path": "research/vernacular_expansion_v1/batches/VRE-B018.jsonl",
+        "blob_sha": "f5ed8521741cfe34bf5e38e96d9bed857a589437",
+        "records": 79
+      },
+      {
+        "batch": 19,
+        "path": "research/vernacular_expansion_v1/batches/VRE-B019.jsonl",
+        "blob_sha": "cf8409a7a6691d3e7bde5d8535b396fff70227bc",
+        "records": 89
+      }
+    ],
+    "aux": [
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B07_VOL10_SCAN_WITNESSES/CASE_WITNESSES.jsonl",
+        "blob_sha": "a872b194dbe75ed661e137cceb2ad9d0dc2e2b39",
+        "records": 10
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B08_VOL10_SWEAT_SLEEP/CASE_WITNESSES.jsonl",
+        "blob_sha": "91f2f1f6af77697695cfb739eac51220c5f2712e",
+        "records": 18
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B09_VOL10_REMAINING/CASE_WITNESSES.jsonl",
+        "blob_sha": "2d7680a8b7c98d8e21963501686da61d807b18e8",
+        "records": 28
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B09_VOL10_REMAINING/B19_SCAN_COVERAGE.jsonl",
+        "blob_sha": "3843e494ed8cd8fcbfa30d1f3c0849f5b6c254ed",
+        "records": 59
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B10_VOL9_BLEEDING_WORM_HERNIA/CASE_WITNESSES.jsonl",
+        "blob_sha": "b4278ed559097c4dfcbf8843c0ee687c16b83608",
+        "records": 24
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B11_VOL9_REMAINING/CASE_WITNESSES.jsonl",
+        "blob_sha": "9e0736bbffc79b3d2eb3fc1a52422c07dc558b75",
+        "records": 49
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B11_VOL9_REMAINING/B18_SCAN_COVERAGE.jsonl",
+        "blob_sha": "a42cfe1aa6773fe85c5aba32eef18850c38c9cfc",
+        "records": 73
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B12_VOL11_DAN_ULCERS/CASE_WITNESSES.jsonl",
+        "blob_sha": "24ebe5e64061cc05af1c9472b4d5635047708e98",
+        "records": 39
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B13_VOL11_REMAINING/CASE_WITNESSES.jsonl",
+        "blob_sha": "46b6f2e57577eb5ec63ef8bc6a7a033757efd29a",
+        "records": 55
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B13_VOL11_REMAINING/B20_SCAN_COVERAGE.jsonl",
+        "blob_sha": "0a3b8d4d647f176d17a64dc626fb2df10b2aac1f",
+        "records": 105
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B14_VOL12_FIRST_SIX/CASE_WITNESSES.jsonl",
+        "blob_sha": "327392442d958229c52997b99bb1142461530f3a",
+        "records": 49
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B15_VOL12_REMAINING/CASE_WITNESSES.jsonl",
+        "blob_sha": "3f5bd246e97962bc245d198520d2675749be1d9a",
+        "records": 32
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B15_VOL12_REMAINING/B21_SCAN_COVERAGE.jsonl",
+        "blob_sha": "06ed3fbac91262df0e1cccdc1127bd44b19f3be1",
+        "records": 102
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B16_VOL13_FIRST_THREE/CASE_WITNESSES.jsonl",
+        "blob_sha": "9ede331963b73c3554b757181a817205c3f21e78",
+        "records": 44
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B17_VOL13_REMAINING/CASE_WITNESSES.jsonl",
+        "blob_sha": "af3d47bcb3b734c4e29bba6f1158c872d7178acd",
+        "records": 44
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B17_VOL13_REMAINING/B22_SCAN_COVERAGE.jsonl",
+        "blob_sha": "9b1aedccfb38d51a5b38d0835d4a119c09552c43",
+        "records": 88
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B18_VOL14_FIRST_FOUR/CASE_WITNESSES.jsonl",
+        "blob_sha": "d247c5028425fa9ad826febc39657b47ff54efde",
+        "records": 38
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B19_VOL14_REMAINING/CASE_WITNESSES.jsonl",
+        "blob_sha": "8fe85615c7bec4695c5e3c17b4bb47eb37f1019a",
+        "records": 33
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B19_VOL14_REMAINING/B23_SCAN_COVERAGE.jsonl",
+        "blob_sha": "5e6d157ff00220579d1281d9937bdd1dca7b9303",
+        "records": 92
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B20_VOL15_FIRST_FOUR/CASE_WITNESSES.jsonl",
+        "blob_sha": "fb26a7d632b5776d450c53e8c8ced7877d983c2d",
+        "records": 38
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B21_VOL15_FEVER_BOWEL_URINE/CASE_WITNESSES.jsonl",
+        "blob_sha": "07d90197037bfa57f4588d798dbf040971f2573c",
+        "records": 39
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B22_VOL15_REMAINING/CASE_WITNESSES.jsonl",
+        "blob_sha": "08d713f410a97ffc8792f424c328f20f3b9f2d35",
+        "records": 49
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B22_VOL15_REMAINING/B24_SCAN_COVERAGE.jsonl",
+        "blob_sha": "a7ce1b863a909e30ab403d4f34595c58960ddb9b",
+        "records": 126
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B23_VOL16_FIRST_SEVEN/CASE_WITNESSES.jsonl",
+        "blob_sha": "90d5223d059e15ba0bdd3b3d5360c88f8d9114cc",
+        "records": 58
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B24_VOL16_REMAINING/CASE_WITNESSES.jsonl",
+        "blob_sha": "6952c42fe8b10d10e10803b5e9d41cf87ed75f2e",
+        "records": 29
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B24_VOL16_REMAINING/B25_SCAN_COVERAGE.jsonl",
+        "blob_sha": "170e816348f83e06d697a2ee8aa98d0b144d46b5",
+        "records": 87
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B25_VOL17_COMPLETE/CASE_WITNESSES.jsonl",
+        "blob_sha": "ae4055c4231567b8896ffdf3676a76e5fe2b2087",
+        "records": 59
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B25_VOL17_COMPLETE/B26_SCAN_COVERAGE.jsonl",
+        "blob_sha": "3ce81aeafd12fe5c41304eb60b104e755589edf2",
+        "records": 59
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B26_VOL18_FIRST_SIX/CASE_WITNESSES.jsonl",
+        "blob_sha": "703c1b59ae0aa7d92cfa929f84b0ed624a9a59ed",
+        "records": 55
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B27_VOL18_REMAINING/CASE_WITNESSES.jsonl",
+        "blob_sha": "af68bed1a3c84b8922b3ada34560360db8355770",
+        "records": 32
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B27_VOL18_REMAINING/B27_SCAN_COVERAGE.jsonl",
+        "blob_sha": "edc6956ecd99d1de609eb131e75e6182f8af3dde",
+        "records": 88
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B28_VOL19_FIRST_SIX/CASE_WITNESSES.jsonl",
+        "blob_sha": "1db16ba45e42fcf3652275943233bf35cbc449ce",
+        "records": 38
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B29_VOL19_REMAINING/CASE_WITNESSES.jsonl",
+        "blob_sha": "ec77851effd0f74718f892ea5f11bb1aa554db9a",
+        "records": 41
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B29_VOL19_REMAINING/B28_SCAN_COVERAGE.jsonl",
+        "blob_sha": "1a54959f1ff0f32c8be1987460104493c41e8a0c",
+        "records": 79
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B30_VOL20_COMPLETE/CASE_WITNESSES.jsonl",
+        "blob_sha": "105868ccde7ad9933247774d34777f11fee44c7e",
+        "records": 89
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B30_VOL20_COMPLETE/B29_SCAN_COVERAGE.jsonl",
+        "blob_sha": "c225734372647d3dc4a77eef8d5701a1f2ac0470",
+        "records": 89
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B31_VOL3_AND_TAIL/CASE_WITNESSES.jsonl",
+        "blob_sha": "d2ef49db758055a6a8240387a7e74446a1a4fddf",
+        "records": 30
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B32_VOL4_FIRST_FOUR/CASE_WITNESSES.jsonl",
+        "blob_sha": "79db89380868acfc230c5a07e1417e5f7a7c73bf",
+        "records": 24
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B32_VOL4_FIRST_FOUR/B11_PARTIAL_SCAN_COVERAGE.jsonl",
+        "blob_sha": "853887cabb2c04901b695a608af229a1449878f4",
+        "records": 76
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B13/CANDIDATES.jsonl",
+        "blob_sha": "309acbef32a12390c3a3266dfe73814605090554",
+        "records": 3
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B02_GAP_WITNESSES/CASE_WITNESSES.jsonl",
+        "blob_sha": "36062180ca8c7b59b6fb887fbc0b77b481799630",
+        "records": 33
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B03_B40_WANLI/EARLY_LOCATORS.jsonl",
+        "blob_sha": "3fdda99821c2eacb7942b313a395e0a2095e8681",
+        "records": 21
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/CASE_WITNESSES.jsonl",
+        "blob_sha": "72d35149076ebee9e956f85478e9cbbb010494a7",
+        "records": 17
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_PREFACE_20261226/patient_witness.jsonl",
+        "blob_sha": "15a46b86004b75c4f0217cddc2d05fafc7db2ff7",
+        "records": 1
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/NDL-851-56/NDL85156_B03_MAINLINE_HANDOFF.jsonl",
+        "blob_sha": "33af66e2a2321103ef3c6dcfbf66538c86f579d3",
+        "records": 4
+      },
+      {
+        "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/BAOYING_NCL_20261226/B32_VOL4_FIRST_FOUR/INDEX_GAP.jsonl",
+        "blob_sha": "cb2d010cdb4653b5c3a185667b6490d9f6482124",
+        "records": 1
+      }
+    ]
+  }
+}
