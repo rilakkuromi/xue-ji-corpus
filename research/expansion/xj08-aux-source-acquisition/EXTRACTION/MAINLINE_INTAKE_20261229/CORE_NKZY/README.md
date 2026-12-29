@@ -13,3 +13,6 @@
 
 ## 2026-12-29 14:30：內科摘要剩餘70案承應本定位
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/2f46714ae8a11f88cc6008869613d99915be2231/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_NKZY/NCL_06248_0008/README.md)。70 個 CORE 既有案號均實際看圖定位，補齊此前無強匹配的剩餘項。216案目前20舊登記＋126盧復節本（96相近、28原文相同、2摘錄）＋70承應本實見錨點，非新增病例、非全量逐字校定。原件復用既有NCL-06248-0008固定檔。主線接收待確認。下一步優先《女科撮要》及其他已有書影未回接CORE案號。
+
+## 2026-12-29 17:30：剩餘98條節本近似／節錄改以承應本實圖回接
+[上卷27](NCL_06248_0008/PARALLEL_UPGRADE_1.jsonl)、[上卷33](NCL_06248_0008/PARALLEL_UPGRADE_2.jsonl)、[下卷38](NCL_06248_0008/PARALLEL_UPGRADE_3.jsonl)。96近似與2節錄全核實首尾，216案現計168承應本實圖定位、28盧復節本完整包含、20舊圖位。保持版次標籤及舊覆疊。『妻弟婦／表弟婦』『陰囊／陰中』『鬢髮／眉發』等差異與案界、轉歸風險均記於note。不新增病例，不逐字校定，主線尚未正式接收。統一索引按各新紀錄的overlay_commit讀取。
