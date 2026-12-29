@@ -1621,3 +1621,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-29 17:10｜CORE 1532統一接收索引
 [單一索引與操作說明](https://github.com/rilakkuromi/xue-ji-corpus/blob/1d13f8fd7237198e7e52ee3161a8acd5a5f2a85c/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_SOURCE_INDEX.md)。凍結1532案逐ID比對1512個覆疊＋20條無新覆疊的舊manifest，1532唯一、零漏零溢；雙檔固定回讀一致。1242同書實讀首尾、160復用舊圖位、28節本完整包含、96近似、2節錄、4互見異書。明確分級；源圖定位100%不等於全文校定、全存世案完成或MVP已集成。原文簡白引用按凍結coverage，不重抄既有正文。下輪優先用同存承應本回圖96+2，提升證據級別；主線仍未明確接收，不改其他分支。
+
+
+## 2026-12-29 17:30｜《內科摘要》98條近似／節錄回圖補齊
+[固定統一索引](https://github.com/rilakkuromi/xue-ji-corpus/blob/0e20f4f6671e1f69e2d4b6495bba31875e67c9f5/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_SOURCE_INDEX.md)。本輪用已歸檔承應本NCL-06248-0008實讀上卷60、下卷38既有ID首尾，96近似、2節錄均升為同書實圖錨點。3個新JSONL固定回讀一致。重要：V1-P132書影妻弟婦/電子表弟婦；V2-P069陰囊/陰中；V2-P076鬢髮/眉發、V1-P094劑數差異、V1-P065兩顧為父子。不同版本分層，未逐字校定，不新增患者數。整體1532案：1340同書實圖、160舊圖位、28節本完整包含、4女科異書平行。下一步釐清4條異書圖位能否找到同書原件，以及核驗1372無獨立簡體引用的凍結譯文內簡體字段；主線正式接收仍未確認，勿把連接數當實際MVP集成。未改其他分支。
