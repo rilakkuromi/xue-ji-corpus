@@ -1,0 +1,69 @@
+{
+  "round": "2027-01-01 07:30 CST",
+  "original_archive_manifest": "https://github.com/rilakkuromi/xue-ji-corpus/blob/research/xj05-final-asset-archive-20261207/research/expansion/xj05-mingyi-zazhu/archive_20261207/originals_manifest.json",
+  "prior_overlay_ref": "97606e62ee293f544a077aebd87d5147bc979081",
+  "sources": [
+    {
+      "id": "NCL-06248-0003",
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "pages": 317,
+      "bytes": 78291538,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/NCL-06248-0003_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97.pdf",
+      "reviewed": [
+        174,
+        175,
+        176,
+        177,
+        185,
+        186
+      ]
+    },
+    {
+      "id": "SHA-GJ2300660",
+      "sha256": "2a20d1fbd6c4044dfaf9078b00a74cf06c54946c8dca61128ebf3b23fca6fbb3",
+      "pages": 304,
+      "bytes": 29472893,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Shanghai_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97%E5%85%AD%E5%8D%B7.pdf",
+      "reviewed": [
+        166,
+        167,
+        168,
+        169,
+        177,
+        178
+      ]
+    },
+    {
+      "id": "NCL-06248-0008",
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "reviewed": [
+        5
+      ],
+      "reused_visible_prior_round": [
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "NCL-06248-0005",
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "reviewed": [
+        109
+      ],
+      "asset_id": 866037026
+    }
+  ],
+  "counts": {
+    "original_text_chars": 966,
+    "unique_existing_canonical_ids": 14,
+    "core_parallel_candidates": 8,
+    "rejected_wrong_low_score_candidate": 1,
+    "new_original_assets": 0,
+    "new_independent_patients": 0
+  },
+  "notes": "全部原件本地重算SHA與既有資產一致，無重傳；原印首輪轉錄，不作終校。CORE圖位為既有定位，重用07:00具體頁面內容，5L和109R為本輪新讀的比較範圍。"
+}
