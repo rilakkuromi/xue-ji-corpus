@@ -1,0 +1,41 @@
+{
+  "acquisition_date": "2026-12-31",
+  "private_repository_verified": true,
+  "sources": [
+    {
+      "name": "NAJDA-301-0090 赤水玄珠28.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/NAJDA-301-0090_%E8%B5%A4%E6%B0%B4%E7%8E%84%E7%8F%A028.pdf",
+      "pages": 52,
+      "bytes": 15750558,
+      "sha256": "60ba5255e94a8d5195e0c55674e7e05d473857c369fdcac7490ca65172b6e56b",
+      "asset_id": 975949033,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-chishui-28-20261231-v1",
+      "readback": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52902155198",
+      "rights": "Commons public domain",
+      "visual": "PDF21L–22R，薛氏曰至匿名妇案"
+    },
+    {
+      "name": "WUL-ya09-00584-0021-Furen-Liangfang-7.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/WUL-ya09_00584_0021_%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9_7.pdf",
+      "pages": 56,
+      "bytes": 24077952,
+      "sha256": "d98e40d14f6a10b108f89667aed851e9db3993cca8e359e07947f0cf25f12f50",
+      "asset_id": 975961644,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zhuanbao-20261231-v1",
+      "readback": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52902539190",
+      "rights": "Commons public domain",
+      "visual": "PDF22L 两案"
+    },
+    {
+      "name": "Yinchan-Quanshu-source.html",
+      "url": "https://jicheng.tw/tcm/book/%E8%83%A4%E7%94%A2%E5%85%A8%E6%9B%B8/index.html",
+      "bytes": 584534,
+      "sha256": "836adbbc31de595f791362ee26373337a4512150c364bdea991b9ba73f05d214",
+      "asset_id": 975961638,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zhuanbao-20261231-v1",
+      "readback": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52902539190",
+      "rights": "中醫笈成公版古籍编辑CC0；不含外链媒体",
+      "visual": "識典同名明刊本 NA06260 第75/138半叶在线实读；未归档识典图（图像再利用权未明）"
+    }
+  ]
+}
