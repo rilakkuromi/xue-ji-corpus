@@ -1,0 +1,73 @@
+{
+  "review_at": "2027-01-01T05:00:00+08:00",
+  "scope": "6個完整明醫源段，4個既有HCH ID回接及2個HCH READY未見的來源段；不作新增患者確認",
+  "sources": [
+    {
+      "asset_id": 930181574,
+      "filename": "NLC892-411999012192-87145-MYZZ-V2.pdf",
+      "size": 8960714,
+      "pages": 31,
+      "sha256": "c5228bb869603c0e6a80715abc38c001a2b915c971ccdc1556eb334b28543f71",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b60-20261224-v1/NLC892-411999012192-87145-MYZZ-V2.pdf",
+      "visual_pages": [
+        5,
+        6,
+        7
+      ],
+      "reused": true
+    },
+    {
+      "asset_id": 930181811,
+      "filename": "NAJDA-301-0067-MYZZ-V1.pdf",
+      "size": 14825721,
+      "pages": 64,
+      "sha256": "9001861f42afc39ef142bea107fac038c7b89d3dc958f2c5d37d174b65fb93b5",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b60-20261224-v1/NAJDA-301-0067-MYZZ-V1.pdf",
+      "visual_pages": [
+        35,
+        36,
+        37
+      ],
+      "reused": true
+    },
+    {
+      "asset_id": 884018482,
+      "filename": "HCH-06024.pdf",
+      "size": 72665554,
+      "sha256": "034c067c0fdc612bd5ee594c218ecf0d2e12ba75831c09ee1953e83a8bea2f5f",
+      "visual_pages": [
+        278,
+        279,
+        280
+      ],
+      "reused": true
+    },
+    {
+      "asset_id": 929617408,
+      "filename": "SSID-13376270-YIZONG-CUIJING-V4.pdf",
+      "size": 25698341,
+      "sha256": "e1c742e83ba2cc6c6283adcde6c6b9a31b91520baa4e6f3ac2b8ef9162e70024",
+      "visual_pages": [
+        15,
+        16
+      ],
+      "reused": true
+    },
+    {
+      "filename": "NCL-06248-0008.pdf",
+      "size": 26304363,
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "visual_pages": [
+        73,
+        74
+      ],
+      "reused": true
+    }
+  ],
+  "extra_review": "前段HCH272–274,276–277、撮精4–7,10–12,17、NCL71–72；均已有B56/QA19等成果，僅查避免重複，未冒稱新改字。原件兩個MYZZ本輪重新取得同SHA，其餘使用已驗本地複本；所有5件散列比對一致，無新原件或重新上傳。",
+  "mainline": {
+    "head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+    "comparison": "identical",
+    "formal_acceptance": "not observed"
+  }
+}
