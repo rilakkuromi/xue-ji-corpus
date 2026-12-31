@@ -1,0 +1,81 @@
+{
+  "round": "2027-01-01 06:30 CST",
+  "canonical_mainline_reconciliation": "https://github.com/rilakkuromi/xue-ji-corpus/blob/6cbc166c5e3301e0ccb644365c80663d46064389/research/expansion/xj08-extant-case-coverage/batch78/b77_existing_id_overlay.json",
+  "original_archive_manifest": "https://github.com/rilakkuromi/xue-ji-corpus/blob/research/xj05-final-asset-archive-20261207/research/expansion/xj05-mingyi-zazhu/archive_20261207/originals_manifest.json",
+  "prior_archive_tag": "xj05-originals-20261207-v1",
+  "original_sources": [
+    {
+      "id": "NCL-06248-0003",
+      "pages": 317,
+      "bytes": 78291538,
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/NCL-06248-0003_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97.pdf",
+      "right": "Commons public domain; same SHA as XJ05 already archived original",
+      "reviewed_pages": [
+        151,
+        152,
+        168,
+        175,
+        176,
+        177,
+        182,
+        183,
+        184,
+        188,
+        189,
+        190,
+        191,
+        200,
+        201
+      ]
+    },
+    {
+      "id": "SHA-GJ2300660",
+      "pages": 304,
+      "bytes": 29472893,
+      "sha256": "2a20d1fbd6c4044dfaf9078b00a74cf06c54946c8dca61128ebf3b23fca6fbb3",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Shanghai_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97%E5%85%AD%E5%8D%B7.pdf",
+      "right": "Commons public domain per XJ05 archive manifest; same SHA",
+      "reviewed_pages": [
+        167,
+        168,
+        169,
+        174,
+        175,
+        176,
+        180,
+        181,
+        191,
+        192
+      ]
+    },
+    {
+      "id": "NCL-06248-0005",
+      "pages": 201,
+      "bytes": 50231558,
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "asset_id": 866037026,
+      "reviewed_pages": [
+        137,
+        138
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "right": "same SHA as accepted private original, not uploaded again"
+    }
+  ],
+  "rejected_non_target": {
+    "id": "NLC892-411999012192-87184",
+    "pages": 48,
+    "bytes": 14117398,
+    "sha256": "895d30ace34d8673661ccdfe3b48e71601ff553b6b7fcdfdb79f6c47fe9f9667",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/NLC892-411999012192-87184_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97_%E7%AC%AC4%E5%86%8A.pdf",
+    "reason": "冊名第4冊實際卷三全冊，首末原圖證實，不是卷四；本輪不歸檔或重掃"
+  },
+  "counts": {
+    "existing_canonical_source_ids": 18,
+    "core_bridge_candidates": 10,
+    "full_transcription_chars": 1535,
+    "new_assets": 0,
+    "new_independent_patients": 0
+  }
+}
