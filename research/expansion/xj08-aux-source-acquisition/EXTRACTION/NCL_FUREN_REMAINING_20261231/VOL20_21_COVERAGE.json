@@ -1,0 +1,140 @@
+{
+  "source": {
+    "file": "NCL-06248-0001.pdf",
+    "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+    "bytes": 172033050,
+    "pages": 784,
+    "source_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0001_%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9.pdf",
+    "asset_status": "existing_archived_same_bytes_do_not_reupload"
+  },
+  "full_visual_screen": true,
+  "not_full_diplomatic_collation": true,
+  "volumes": [
+    {
+      "original_volume": 20,
+      "page_range": [
+        620,
+        641
+      ],
+      "chapter_ranges": [
+        [
+          "\u7522\u5f8c\u904d\u8eab\u75bc\u75db",
+          "620\u2013622L"
+        ],
+        [
+          "\u8170\u75db",
+          "622L\u2013624L"
+        ],
+        [
+          "\u60e1\u9732\u4e0d\u7d55",
+          "625R\u2013626L"
+        ],
+        [
+          "\u60e1\u9732\u4e0d\u4e0b",
+          "626L\u2013627L"
+        ],
+        [
+          "\u60e1\u9732\u4e0a\u653b\u5fc3\u75db",
+          "627L\u2013629R"
+        ],
+        [
+          "\u60e1\u9732\u8179\u75db",
+          "629R\u2013630R"
+        ],
+        [
+          "\u5152\u6795\u8179\u75db",
+          "630R\u2013631R"
+        ],
+        [
+          "\u5c0f\u8179\u75db",
+          "631L\u2013633R"
+        ],
+        [
+          "\u5bd2\u759d\u8179\u75db",
+          "633R\u2013634R"
+        ],
+        [
+          "\u5169\u8107\u8139\u75db",
+          "634R\u2013635L"
+        ],
+        [
+          "\u7a4d\u805a\u7665\u584a",
+          "636R\u2013637L"
+        ],
+        [
+          "\u8840\u7615",
+          "637L\u2013638R"
+        ],
+        [
+          "\u9918\u8840\u5954\u5fc3\u7169\u60b6",
+          "638R\u2013638L"
+        ],
+        [
+          "\u865b\u7169\u767c\u71b1",
+          "638L\u2013641"
+        ]
+      ],
+      "candidate_count": 18
+    },
+    {
+      "original_volume": 21,
+      "page_range": [
+        642,
+        660
+      ],
+      "chapter_ranges": [
+        [
+          "\u7522\u5f8c\u53e3\u4e7e\u75de\u60b6",
+          "642\u2013644R"
+        ],
+        [
+          "\u8840\u6e34",
+          "644R\u2013645L"
+        ],
+        [
+          "\u4f5c\u5bd2\u4f5c\u71b1",
+          "645L\u2013647L"
+        ],
+        [
+          "\u7627\u75be",
+          "647L\u2013649L"
+        ],
+        [
+          "\u84d0\u52de",
+          "649L\u2013651L"
+        ],
+        [
+          "\u865b\u7fb8",
+          "651L\u2013652L"
+        ],
+        [
+          "\u98a8\u865b\u51b7\u52de",
+          "652L\u2013653L"
+        ],
+        [
+          "\u8179\u8139\u6eff\u60b6\u5614\u5410",
+          "653L\u2013654L"
+        ],
+        [
+          "\u5614\u9006\u4e0d\u98df",
+          "654L\u2013657R"
+        ],
+        [
+          "\u970d\u4e82",
+          "657R\u2013660"
+        ]
+      ],
+      "candidate_count": 12
+    }
+  ],
+  "screened_physical_pages": 41,
+  "chapters": 24,
+  "existing_candidates": 30,
+  "new_independent_patient_count": 0,
+  "overall_independent_volume_coverage": "23/24 (18 RE35 + 5 AUX; not formal XJ04 intake)",
+  "next": {
+    "volume": 22,
+    "pdf_start": 661,
+    "pdf_end": 681
+  }
+}
