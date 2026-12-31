@@ -1729,3 +1729,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-31 14:30自动轮｜元勤有書堂刻本原图定性前代医案
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/b3c68cbc7c2dcfdbe86c1e28c7ed665cd81ba27a/research/expansion/xj08-aux-source-acquisition/EXTRACTION/SONG_YUAN_FUREN_20261231/README.md)。本轮实际取得元刻影印375页/215642220 bytes（著录缺册）及陈自明四庫未薛校本卷9–12 CADAL06045120 216幅/15514478 bytes，两份原件均Private检查、去重检查、独立远端复取SHA/cmp通过。[元本Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-yuan-furen-20261231-v1)，[四庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-song-furen-9-12-20261231-v1)。元本139L与四庫145–146幅确见许学士案及羅新恩孺人黃氏案相邻，孕七月、胎上衝心疼、面色不赤舌色不青、紫蘇飲十服胎近下。L0489高度可信节自薛出生前早源，隔离确认薛亲诊；L0487既有B79结论新增元图，非首次判定。原始电子文件016印本实际卷十二，订正14:00卷16称谓（文件名/行号没错）。两条机器覆叠及README远端回读一致。不修改main/主线/XJ04，不计新增独立患者。后续可利用该元本针对其他明确早源案（例如B79卷31/32）补关键原图，而非全面重读或无差别上传。
+
+
+## 2026-12-31 15:00自动轮｜元刻与薛校四庫五个既有案原印互证
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/dbaa910173c46bceb4c68bdec47d90e26f601b1c/research/expansion/xj08-aux-source-acquisition/EXTRACTION/YUAN_FUREN_ATTRIBUTION_20261231/README.md)。实读元勤有書堂PDF34L–35R、37R、70L及薛校四庫152–154、165、55–56等对应页，补FOUR_SHENG前三则及B79罗安人、赵宜人共五既有ID的物理早源证据，不冒称首次判定。元刻男子/四生元、薛校原印女子/前湯；罗早本见复发再投，赵前药无效及木香散数服，晚本简录而愈后进入一般论理；绍兴初陈日华转述先公见闻非薛亲诊。两份新原件CADAL06040573/74共339幅8545363 bytes，Private、独立下载SHA及cmp成功，[私库Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wyg30-32-20261231-v1)。五条原文与坐标覆叠及README固定远端回读一致。0新增独立患者，不重复归档元本/陈本，不改main/主线/XJ04。下一轮优先实际新缺案文或原图高风险差异、主线接收，而非反复比对本五案。
