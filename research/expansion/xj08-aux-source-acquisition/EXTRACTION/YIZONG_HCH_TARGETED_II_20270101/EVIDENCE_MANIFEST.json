@@ -1,0 +1,80 @@
+{
+  "batch": "2027-01-01 03:00 CST",
+  "prior_fixed": "53e39d956eb8e0d1d8ca361e85de577064f18afd",
+  "prior_intake": "MAINLINE_INTAKE_20261222/HCH_READY_20261223",
+  "used_assets": [
+    {
+      "filename": "SSID-13376267-YIZONG-CUIJING-V1.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/SSID-13376267_%E6%8A%98%E8%82%B1%E6%BC%AB%E9%8C%84_%E5%8D%B71.pdf",
+      "size": 28896799,
+      "sha256": "e5a2670b81086c60804bc05d5f385cdeb4588c4a965b3b9dc98b227786b94c03",
+      "pages": 140,
+      "asset_id": 929615896,
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376267-YIZONG-CUIJING-V1.pdf",
+      "license": "Public domain (Commons imageinfo LicenseShortName)",
+      "remote_size": 28896799,
+      "remote_sha256": "e5a2670b81086c60804bc05d5f385cdeb4588c4a965b3b9dc98b227786b94c03",
+      "remote_sha256_and_cmp_passed": true,
+      "local_refetch_matches_archived_sha": true
+    },
+    {
+      "filename": "SSID-13376269-YIZONG-CUIJING-V3.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/SSID-13376269_%E6%8A%98%E8%82%B1%E6%BC%AB%E9%8C%84_%E5%8D%B73.pdf",
+      "size": 23312107,
+      "sha256": "32231fa2839732081356ff423e83e6d4760e160c4c977a02f137ee6e3ec98ecc",
+      "pages": 108,
+      "asset_id": 929616886,
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376269-YIZONG-CUIJING-V3.pdf",
+      "license": "Public domain (Commons imageinfo LicenseShortName)",
+      "remote_size": 23312107,
+      "remote_sha256": "32231fa2839732081356ff423e83e6d4760e160c4c977a02f137ee6e3ec98ecc",
+      "remote_sha256_and_cmp_passed": true,
+      "local_refetch_matches_archived_sha": true
+    },
+    {
+      "filename": "HCH-06024.pdf",
+      "size": 72665554,
+      "sha256": "034c067c0fdc612bd5ee594c218ecf0d2e12ba75831c09ee1953e83a8bea2f5f",
+      "pages": 300,
+      "asset_id": 884018482,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/NCL-06024_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88.pdf",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a02-20261215-v1",
+      "local_refetch_matches_archived_sha": true
+    }
+  ],
+  "actual_image_read": {
+    "YZ1": [
+      99,
+      100,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111
+    ],
+    "YZ3": [
+      74,
+      75,
+      76,
+      77
+    ],
+    "HCH": [
+      54,
+      66,
+      68,
+      69,
+      239,
+      240,
+      241,
+      242
+    ]
+  },
+  "counts": {
+    "existing_ids": 9,
+    "proposed_text_revisions": 3,
+    "confirmed_new_independent_patients": 0,
+    "new_original_assets": 0
+  },
+  "notes": "原件三份本輪再次本地SHA核對一致，沿用此前正式驗收；不重傳。早源四庫電子比對非逐字早本原圖；未將所有已渲染但未讀頁計入。"
+}
