@@ -1815,3 +1815,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 01:00｜1509補遺本第5冊及前案身份續補
 - [固定交接 XIONG_FUREN5_ATTRIBUTION_20270101](https://github.com/rilakkuromi/xue-ji-corpus/blob/a5a4e9910669504d0a0f07da2cbab46e42ec9fa8/research/expansion/xj08-aux-source-acquisition/EXTRACTION/XIONG_FUREN5_ATTRIBUTION_20270101/README.md)。八條既有ID覆疊：L0215薛校「予嘗治」實有1509提前補遺「予嘗見」，且每妊反覆損墜；L0378黃魯直本人實為其母安康郡太；L0324早本孕六七月瘧且前醫無效；L0705/L0706前人痢後欬逆兩例（後為許主簿）；L0347、L0375、L0050補身份/時間。0新獨立薛氏患者。第5冊66頁、24,892,929 bytes實得，私庫 asset979215425，遠端cmp/SHA通過；第4冊復用。三個交接文件逐字節回讀一致。既有L0487/L0489在前一日已有元本證據，已避免重做。下輪先查既有WYG48 L0531來源及案界、其他高價值早本增補缺口；主線接收未核新增。
+
+
+### 2027-01-01 01:30｜跨書患者身份、方名和病程補證
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/79c5098993efce6103c5808fd726f2f84a441acb/research/expansion/xj08-aux-source-acquisition/EXTRACTION/FUREN_CROSSBOOK_PATIENTS_20270101/README.md)。8個既有ID：L0489/L0536《保嬰粹要》原圖明十六/十五歲，L0536肝脈與婦人良方四庫+承應實印肝肺異文，L0533耳前後與耳後；明醫雜著兩平行源初方劑數另存。L1196女科撮要電子年四十、聖愈湯 vs 外科樞要及婦人良方八珍；L1184兩月/兩三月，八珍散/湯；L0873/0875外科樞要電子單獨明載各自死亡，強化共享結局。L0531短死亡報告不合前案痊愈，歸屬仍待決。三組實讀兒科原圖，其餘平行源僅固定電子核對；公開PDF現取較舊私庫原件多39 bytes，記錄兩入口、不重傳。3/3遠端固定回讀一致，零新獨立患者、零新原件、不改main/主線/XJ04，未正式接收。下一輪優先L1196及L1184等實質方名及年齡、月經週期原圖證據，或更高價值的新正文；不重做本輪。
