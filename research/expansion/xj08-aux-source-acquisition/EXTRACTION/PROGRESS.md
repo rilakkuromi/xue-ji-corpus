@@ -1774,3 +1774,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-31 19:30｜跨卷引用與卷40古代引案回圖
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/b3ede0c39f5b70e0800f4d35b16569c39cd8f87e/research/expansion/xj08-aux-source-acquisition/EXTRACTION/CROSSREF_FUREN_20261231/README.md)。實讀承應本28頁及四庫卷40第3–6幅，10引用及1舊案：3既有電子回接獲雙端原圖，5病人定位仍未決、2僅能回接章節（不臆補孕產狀態）；河陽公主由南山道人進方，未記公主服後轉歸，非薛己親診。卷9繭唇/電子繭蜃且括注瘰癧第一症，保留衝突、不得強連；月經腹痛案生子一年後復發，避免只呈現改善。卷24腹中結塊短引與卷20 L0301已雙端原圖核實，血鼈係患者誤認非確診。3/3交付遠端逐字回讀一致，0新獨立病人，不重傳原圖、不修改 main/XJ04/主線。下輪優先四庫卷47–48原圖補證與高價值治療/結局語義異讀，先查既有私庫資產，再分連續大段回圖。
+
+
+## 2026-12-31 20:00｜四庫卷47全30案及卷48繭唇首19案回圖
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/d63f7d92781de0ff3288c441b84031b6146d9bdb/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WYG47_48_PART1_20261231/README.md)。原件CADAL06040579 214幅、5664619 bytes、Private去重後正式新增，[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wyg47-48-20261231-v1)，[遠端獨立下載cmp及SHA驗收](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52960874704)。實讀32幅四庫原圖49條，承應抽對9頁及此前701R；方名、次數、藥名、結局有5處版本差異：47 L0093一/二劑、L0311加/五味逍遙散、48 L0095一/二錢、L0104肝木/本、L0110承應黃芪三十餘劑/四庫原印黃餘劑。兩死亡案L0056、L0060保留結局與所建議/實服藥之區別；L0042多次復發同一患者。3/3交付回讀一致。0新增獨立患者。不動main、主線或XJ04。下一輪從卷48第20個候選（耳病）開始，餘116條；卷48四庫1a=第47幅、1b=48幅，圖序=45+2*葉碼+(b?1:0)，先校實際原圖，不重做已核49條。
