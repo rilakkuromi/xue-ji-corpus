@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-01",
+  "scope": "B59卷二低分定位回图及邻页，两旧见证，不复传资产",
+  "sources": [
+    {
+      "name": "HCH-06024.pdf",
+      "asset_id": 884018482,
+      "size": 72665554,
+      "sha256": "034c067c0fdc612bd5ee594c218ecf0d2e12ba75831c09ee1953e83a8bea2f5f",
+      "pages": 300,
+      "reviewed_pdf_pages": [
+        119,
+        127,
+        128,
+        129,
+        158,
+        159,
+        174,
+        175,
+        177,
+        178,
+        179,
+        181
+      ],
+      "prior_archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a02-20261215-v1"
+    },
+    {
+      "name": "SSID-13376268-YIZONG-CUIJING-V2.pdf",
+      "asset_id": 929616349,
+      "size": 25435651,
+      "sha256": "356e0edb98bd59c825df2949c04c3dbe492192790b90615cc882b19d977ace84",
+      "pages": 118,
+      "reviewed_pdf_pages": [
+        33,
+        34,
+        44,
+        45,
+        46,
+        47,
+        61,
+        66,
+        81,
+        82,
+        94,
+        96,
+        97,
+        103,
+        104,
+        105,
+        108,
+        109,
+        110,
+        111,
+        114
+      ],
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/SSID-13376268_%E6%8A%98%E8%82%B1%E6%BC%AB%E9%8C%84_%E5%8D%B72.pdf",
+      "archive_manifest": "https://github.com/rilakkuromi/xue-ji-corpus/blob/7d86b8b893d6a5eadd411153916b81c7e4d59ac5/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261224_B56/MANIFEST.json"
+    }
+  ],
+  "early_text_ref": "051f31b57f1d75235813ede19ab715293d124598",
+  "new_assets": 0,
+  "new_independent_patients": 0,
+  "existing_records_compared": 13,
+  "text_or_punctuation_corrections": 5
+}
