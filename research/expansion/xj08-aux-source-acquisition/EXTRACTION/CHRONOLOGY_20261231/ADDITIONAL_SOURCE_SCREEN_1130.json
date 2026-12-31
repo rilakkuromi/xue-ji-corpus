@@ -1,0 +1,961 @@
+{
+  "jicheng": [
+    {
+      "title": "仁術便覽",
+      "bytes": 998591,
+      "segments": 3344,
+      "chars": 126485,
+      "sha256": "f24e92e7b58b94004b4e404047a68ec02897f763765a52e4c23f5448e149ded3",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E4%BB%81%E8%A1%93%E4%BE%BF%E8%A6%BD/index.html"
+    },
+    {
+      "title": "先醒齋醫學廣筆記",
+      "bytes": 829522,
+      "segments": 1560,
+      "chars": 103189,
+      "sha256": "2149a1eeffbf2e4e7eed23835832bd48377a0cca7574576a4835e5a7dae2f8f4",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E5%85%88%E9%86%92%E9%BD%8B%E9%86%AB%E5%AD%B8%E5%BB%A3%E7%AD%86%E8%A8%98/index.html"
+    },
+    {
+      "title": "外科全生集",
+      "bytes": 417198,
+      "segments": 888,
+      "chars": 46339,
+      "sha256": "3fcb3bafe1b31ae19f107e1e341f728c84cbfc89c4655c5927ec92cc45b2977b",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E5%85%A8%E7%94%9F%E9%9B%86/index.html"
+    },
+    {
+      "title": "外科啟玄",
+      "bytes": 539432,
+      "segments": 1384,
+      "chars": 68824,
+      "sha256": "0e227d962467ba2d541902d05aa0309f9197fe3efd327b6d68960fc719fd4bf8",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E5%95%9F%E7%8E%84/index.html"
+    },
+    {
+      "title": "外科方外奇方",
+      "bytes": 241322,
+      "segments": 390,
+      "chars": 39859,
+      "sha256": "7036868a8c5694fc78bc09f9ebd2a79e57021ec0dda3eed8f4b805fc548fef35",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E6%96%B9%E5%A4%96%E5%A5%87%E6%96%B9/index.html"
+    },
+    {
+      "title": "外科理例",
+      "bytes": 1086958,
+      "segments": 2203,
+      "chars": 133930,
+      "sha256": "aecea2b493cc20fa2ce421d06618cab3e5c617d9fd882c17fd329c6abe96838e",
+      "named_hits": 1,
+      "hitlocators": [
+        [
+          1,
+          66
+        ]
+      ],
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E7%90%86%E4%BE%8B/index.html"
+    },
+    {
+      "title": "外科證治全書",
+      "bytes": 906734,
+      "segments": 2340,
+      "chars": 112592,
+      "sha256": "7d9445c19c854f5737a044f14691cacd53971a94db0d36e607c1fbf37b7f932e",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E8%AD%89%E6%B2%BB%E5%85%A8%E6%9B%B8/index.html"
+    },
+    {
+      "title": "外科醫鏡",
+      "bytes": 95573,
+      "segments": 319,
+      "chars": 14701,
+      "sha256": "d54ac90df877835ebd55d20d3b014f3b42ff5d96b7af81a5232113d593a8783d",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E5%A4%96%E7%A7%91%E9%86%AB%E9%8F%A1/index.html"
+    },
+    {
+      "title": "女科切要",
+      "bytes": 324329,
+      "segments": 752,
+      "chars": 40546,
+      "sha256": "34bf7b071a7b16d5b9d1edd15ab6acfe7a2163044a2319e8331e00fb15ce1385",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E5%A5%B3%E7%A7%91%E5%88%87%E8%A6%81/index.html"
+    },
+    {
+      "title": "女科秘要",
+      "bytes": 251321,
+      "segments": 509,
+      "chars": 33087,
+      "sha256": "11ece66bfc789cd691e9619ae4505976ee7043af045bfef0f0bb843f9c719741",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E5%A5%B3%E7%A7%91%E7%A7%98%E8%A6%81/index.html"
+    },
+    {
+      "title": "女科要旨",
+      "bytes": 368344,
+      "segments": 371,
+      "chars": 45750,
+      "sha256": "dc3c6d24e08a0e530aa6d338fb98a33c1efebcae5322e5727669282a7ceda8e6",
+      "named_hits": 6,
+      "hitlocators": [
+        [
+          107,
+          188
+        ],
+        [
+          194,
+          281
+        ],
+        [
+          200,
+          287
+        ],
+        [
+          253,
+          342
+        ],
+        [
+          264,
+          353
+        ],
+        [
+          370,
+          475
+        ]
+      ],
+      "url": "https://jicheng.tw/tcm/book/%E5%A5%B3%E7%A7%91%E8%A6%81%E6%97%A8/index.html"
+    },
+    {
+      "title": "小兒衛生總微論方",
+      "bytes": 1497226,
+      "segments": 5126,
+      "chars": 194744,
+      "sha256": "e08697fe2ac5d8feb8f037764b13312064935b4e955eff7c6c2bbefc9dc65c0f",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E5%B0%8F%E5%85%92%E8%A1%9B%E7%94%9F%E7%B8%BD%E5%BE%AE%E8%AB%96%E6%96%B9/index.html"
+    },
+    {
+      "title": "幼科指南",
+      "bytes": 322962,
+      "segments": 694,
+      "chars": 34060,
+      "sha256": "04abe3858d15b6cde3fb60670ff961b38168970729036b5957753abcbe5de9c1",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E5%B9%BC%E7%A7%91%E6%8C%87%E5%8D%97/index.html"
+    },
+    {
+      "title": "幼科釋謎",
+      "bytes": 749963,
+      "segments": 1436,
+      "chars": 91614,
+      "sha256": "2c3f3c3d9c5dfe931cede598f685e87d60ff0b732ed81d26831c61434635a86d",
+      "named_hits": 22,
+      "hitlocators": [
+        [
+          65,
+          219
+        ],
+        [
+          66,
+          220
+        ],
+        [
+          86,
+          246
+        ],
+        [
+          89,
+          251
+        ],
+        [
+          91,
+          255
+        ],
+        [
+          103,
+          275
+        ],
+        [
+          107,
+          285
+        ],
+        [
+          137,
+          345
+        ],
+        [
+          139,
+          349
+        ],
+        [
+          144,
+          362
+        ],
+        [
+          152,
+          374
+        ],
+        [
+          209,
+          473
+        ],
+        [
+          244,
+          536
+        ],
+        [
+          262,
+          570
+        ],
+        [
+          284,
+          610
+        ],
+        [
+          309,
+          651
+        ],
+        [
+          313,
+          661
+        ],
+        [
+          317,
+          667
+        ],
+        [
+          323,
+          681
+        ],
+        [
+          327,
+          691
+        ],
+        [
+          330,
+          700
+        ],
+        [
+          335,
+          709
+        ]
+      ],
+      "url": "https://jicheng.tw/tcm/book/%E5%B9%BC%E7%A7%91%E9%87%8B%E8%AC%8E/index.html"
+    },
+    {
+      "title": "新刻圖形枕藏外科",
+      "bytes": 149404,
+      "segments": 338,
+      "chars": 18500,
+      "sha256": "0889b13a746ff5aca746267b3abfdc4ad874127b54df27bababbc24452629908",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E6%96%B0%E5%88%BB%E5%9C%96%E5%BD%A2%E6%9E%95%E8%97%8F%E5%A4%96%E7%A7%91/index.html"
+    },
+    {
+      "title": "洞天奧旨",
+      "bytes": 870781,
+      "segments": 1529,
+      "chars": 118591,
+      "sha256": "09aabffd560d3650006ed0ca96460a6f59a0038cfe02d3cf8c6c017e8b5528b7",
+      "named_hits": 4,
+      "hitlocators": [
+        [
+          25,
+          140
+        ],
+        [
+          117,
+          324
+        ],
+        [
+          1111,
+          1646
+        ],
+        [
+          1147,
+          1682
+        ]
+      ],
+      "url": "https://jicheng.tw/tcm/book/%E6%B4%9E%E5%A4%A9%E5%A5%A7%E6%97%A8/index.html"
+    },
+    {
+      "title": "痘疹精詳",
+      "bytes": 869903,
+      "segments": 1855,
+      "chars": 105172,
+      "sha256": "cc26ccdca5c3e3f7794f75d2e79f5a65eaafd5f541edf0520269be95e31191b4",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E7%97%98%E7%96%B9%E7%B2%BE%E8%A9%B3/index.html"
+    },
+    {
+      "title": "石山醫案",
+      "bytes": 500139,
+      "segments": 449,
+      "chars": 58111,
+      "sha256": "a45cdcc203078c8a2c38375dff3b269f714824b287fe5bdd70a2b680fddbf6d4",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E7%9F%B3%E5%B1%B1%E9%86%AB%E6%A1%88/index.html"
+    },
+    {
+      "title": "竹林女科證治",
+      "bytes": 797551,
+      "segments": 2755,
+      "chars": 109004,
+      "sha256": "641d9a386fd2a70eba1fbc3725b06ad33a5d269a3a0e3d56ee112e7653fba27c",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E7%AB%B9%E6%9E%97%E5%A5%B3%E7%A7%91%E8%AD%89%E6%B2%BB/index.html"
+    },
+    {
+      "title": "續醫說",
+      "bytes": 122374,
+      "segments": 247,
+      "chars": 33227,
+      "sha256": "326869f75a3bb12025b21123c37a24508eeddcefc3035025d7601f046e796d8a",
+      "named_hits": 1,
+      "hitlocators": [
+        [
+          206,
+          738
+        ]
+      ],
+      "url": "https://jicheng.tw/tcm/book/%E7%BA%8C%E9%86%AB%E8%AA%AA/index.html"
+    },
+    {
+      "title": "萬氏家抄濟世良方",
+      "bytes": 1696272,
+      "segments": 5680,
+      "chars": 226088,
+      "sha256": "eb536917788b024ce7de414137efa3801098ec55172c4ae8081f657993787333",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E8%90%AC%E6%B0%8F%E5%AE%B6%E6%8A%84%E6%BF%9F%E4%B8%96%E8%89%AF%E6%96%B9/index.html"
+    },
+    {
+      "title": "達生編",
+      "bytes": 223635,
+      "segments": 292,
+      "chars": 27483,
+      "sha256": "362c1da9d3f3c1e4498cd2a88cf0e53a5376a09b23d5183d4779ebb411940ae6",
+      "named_hits": 1,
+      "hitlocators": [
+        [
+          78,
+          171
+        ]
+      ],
+      "url": "https://jicheng.tw/tcm/book/%E9%81%94%E7%94%9F%E7%B7%A8/index.html"
+    },
+    {
+      "title": "鄒氏純懿㿖集·瘡瘍",
+      "bytes": 31868,
+      "segments": 66,
+      "chars": 3460,
+      "sha256": "134d66aa8bbd71e1d585087b8e74fc7b66b84f5115c006902f9a50899e815e9f",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E9%84%92%E6%B0%8F%E7%B4%94%E6%87%BF%E3%BF%96%E9%9B%86%C2%B7%E7%98%A1%E7%98%8D/index.html"
+    },
+    {
+      "title": "醫學入門",
+      "bytes": 7239812,
+      "segments": 10289,
+      "chars": 829994,
+      "sha256": "317608931f32dfae2d028299d7cd373494dcbf2fa2c1078abd3eb18b5a6c0d94",
+      "named_hits": 4,
+      "hitlocators": [
+        [
+          349,
+          450
+        ],
+        [
+          416,
+          525
+        ],
+        [
+          7469,
+          7941
+        ],
+        [
+          9159,
+          9651
+        ]
+      ],
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E5%85%A5%E9%96%80/index.html"
+    },
+    {
+      "title": "醫學原理",
+      "bytes": 2068679,
+      "segments": 4095,
+      "chars": 252454,
+      "sha256": "e90b6e67fedbe47c9e40c6ac71a169561bd564ca93099c4b5a00b49e53540979",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E5%8E%9F%E7%90%86/index.html"
+    },
+    {
+      "title": "醫學從眾錄",
+      "bytes": 613732,
+      "segments": 1747,
+      "chars": 73879,
+      "sha256": "9f7144256128fd143592f29a2a213942bc881248b541c72afcef277ceb145f05",
+      "named_hits": 14,
+      "hitlocators": [
+        [
+          5,
+          74
+        ],
+        [
+          48,
+          125
+        ],
+        [
+          92,
+          177
+        ],
+        [
+          103,
+          192
+        ],
+        [
+          423,
+          542
+        ],
+        [
+          479,
+          606
+        ],
+        [
+          832,
+          997
+        ],
+        [
+          960,
+          1143
+        ],
+        [
+          1015,
+          1202
+        ],
+        [
+          1056,
+          1247
+        ],
+        [
+          1132,
+          1331
+        ],
+        [
+          1172,
+          1375
+        ],
+        [
+          1173,
+          1376
+        ],
+        [
+          1174,
+          1377
+        ]
+      ],
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E5%BE%9E%E7%9C%BE%E9%8C%84/index.html"
+    },
+    {
+      "title": "醫學心悟",
+      "bytes": 1113449,
+      "segments": 1689,
+      "chars": 132487,
+      "sha256": "19754434085d4691e0e52fe713f8582ffa07033bbb321b50a066fcfca69ad9a8",
+      "named_hits": 6,
+      "hitlocators": [
+        [
+          80,
+          179
+        ],
+        [
+          92,
+          195
+        ],
+        [
+          104,
+          211
+        ],
+        [
+          123,
+          252
+        ],
+        [
+          454,
+          963
+        ],
+        [
+          635,
+          1262
+        ]
+      ],
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E5%BF%83%E6%82%9F/index.html"
+    },
+    {
+      "title": "醫學正傳",
+      "bytes": 2363029,
+      "segments": 5697,
+      "chars": 303156,
+      "sha256": "bb759c0ae94da7a654121be93034a7826cecac5d1808dd0a6f27dbe26e9a8bda",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E6%AD%A3%E5%82%B3/index.html"
+    },
+    {
+      "title": "醫學真傳",
+      "bytes": 311029,
+      "segments": 130,
+      "chars": 35855,
+      "sha256": "ac8e6b74fe7969d4a72f634dc8ab6d821059e4b25b4a0e6724471fb995591375",
+      "named_hits": 1,
+      "hitlocators": [
+        [
+          128,
+          285
+        ]
+      ],
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E7%9C%9F%E5%82%B3/index.html"
+    },
+    {
+      "title": "醫學集成",
+      "bytes": 1344220,
+      "segments": 2573,
+      "chars": 115462,
+      "sha256": "393f0bf292e83f790d6e7766198b8355b7cd4ac59682a06aed78ef5ad5fdc422",
+      "named_hits": 3,
+      "hitlocators": [
+        [
+          2528,
+          2949
+        ],
+        [
+          2548,
+          2971
+        ],
+        [
+          2567,
+          2992
+        ]
+      ],
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AD%B8%E9%9B%86%E6%88%90/index.html"
+    },
+    {
+      "title": "醫宗金鑑",
+      "bytes": 6747,
+      "segments": 0,
+      "chars": 0,
+      "sha256": "6462d4d76eba3ac64412f2a918ee5096e7d7d17634c5e2fa77cf145c72314d92",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E5%AE%97%E9%87%91%E9%91%91/index.html"
+    },
+    {
+      "title": "醫方集解",
+      "bytes": 1793291,
+      "segments": 1663,
+      "chars": 222049,
+      "sha256": "9e0f0563db7c512fd276810a7ecb6b3d4ec1f152db5ab0815edfa13e3b093ecd",
+      "named_hits": 6,
+      "hitlocators": [
+        [
+          436,
+          713
+        ],
+        [
+          549,
+          884
+        ],
+        [
+          764,
+          1203
+        ],
+        [
+          785,
+          1238
+        ],
+        [
+          838,
+          1321
+        ],
+        [
+          1050,
+          1639
+        ]
+      ],
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E6%96%B9%E9%9B%86%E8%A7%A3/index.html"
+    },
+    {
+      "title": "醫說",
+      "bytes": 397865,
+      "segments": 945,
+      "chars": 109605,
+      "sha256": "9931ce9ca4f9cace8c5245c164c2ba66716d4c4d7e8a6705bab2a7a993210ff1",
+      "named_hits": 1,
+      "hitlocators": [
+        [
+          222,
+          743
+        ]
+      ],
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E8%AA%AA/index.html"
+    },
+    {
+      "title": "醫驗大成",
+      "bytes": 453246,
+      "segments": 691,
+      "chars": 57487,
+      "sha256": "d6ccecfdaf336e82d597c882d54ccffe8535980a3e6ede81d2c48e9d1b9609aa",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E9%86%AB%E9%A9%97%E5%A4%A7%E6%88%90/index.html"
+    },
+    {
+      "title": "里中醫案",
+      "bytes": 179940,
+      "segments": 329,
+      "chars": 20267,
+      "sha256": "57229015dfaa9b61a08cab6212bc697bacb452a2c3c56aeada45ac82a3a4411c",
+      "named_hits": 0,
+      "hitlocators": [],
+      "url": "https://jicheng.tw/tcm/book/%E9%87%8C%E4%B8%AD%E9%86%AB%E6%A1%88/index.html"
+    },
+    {
+      "title": "黴癘新書",
+      "bytes": 181509,
+      "segments": 340,
+      "chars": 24603,
+      "sha256": "22f7ea475b5e6e5a2376c00106ed8b20cd4e930cbdaecd931b24a32d2eb8f7f4",
+      "named_hits": 2,
+      "hitlocators": [
+        [
+          5,
+          73
+        ],
+        [
+          80,
+          168
+        ]
+      ],
+      "url": "https://jicheng.tw/tcm/book/%E9%BB%B4%E7%99%98%E6%96%B0%E6%9B%B8/index.html"
+    }
+  ],
+  "failed_second": [
+    [
+      "外科心法要訣",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "痘疹心法要訣",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "幼科證治準繩",
+      "HTTP Error 404: Not Found"
+    ]
+  ],
+  "futian": [
+    {
+      "n": 0,
+      "bytes": 1811,
+      "sha256": "7e66570bad410e715181d6e5f0316ef59861e12e2f60a4ea81e18591e2f4de68",
+      "hits": []
+    },
+    {
+      "n": 1,
+      "bytes": 18570,
+      "sha256": "e593c0dadf8e55217bfd570759c1cf61309d3a380c4010e1f678da891705093c",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "bytes": 15641,
+      "sha256": "2e714fc783ab78234ba04c95cb51b416d0e4afa3a5ce12a8150a4d997d05d3eb",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "bytes": 13132,
+      "sha256": "7293ddb53c8feda02ab0eacd5bf8ea585e4870c2c9b7085b7a37184b5b0743f9",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "bytes": 11397,
+      "sha256": "545493855ed12af25a23b76af98870fea4a6d47e14be986363c781c98ce42eac",
+      "hits": [
+        [
+          20,
+          "樽前榮日麗新晴占微誰問東方朔思發空懐薛道衡¶"
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "bytes": 10351,
+      "sha256": "c431febcb17f7018382ebef6a3e00d90de0a72c4a77c711309285f0366869bbf",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "bytes": 14256,
+      "sha256": "4ed01451069f18ed806ba00a3a3f8b7257722fe6fdea2a237594e0c09b8705df",
+      "hits": []
+    },
+    {
+      "n": 7,
+      "bytes": 7956,
+      "sha256": "fa2e15f7883e60840ed13623940fcd3eb17da67468d14c4b1e18e4828e345103",
+      "hits": []
+    },
+    {
+      "n": 8,
+      "bytes": 9455,
+      "sha256": "db0b48118dbfe7a6ab1d047b5d0e4c90fd7b00cd08fa7a9f459086c9e956431b",
+      "hits": []
+    },
+    {
+      "n": 9,
+      "bytes": 8746,
+      "sha256": "7f9c27956b4ea56acbb65f4c4a461c0abaaf1da781d917195c49536094a2f784",
+      "hits": []
+    },
+    {
+      "n": 10,
+      "bytes": 19706,
+      "sha256": "3886d69e844f69724c9bbcff0de0a4e67df14aacce5abdaa6d2655db5d756d00",
+      "hits": []
+    },
+    {
+      "n": 11,
+      "bytes": 10726,
+      "sha256": "56800be87c88873214c1708ca829e747f09190459e29f1c4704a2d0025be64c8",
+      "hits": []
+    },
+    {
+      "n": 12,
+      "bytes": 4856,
+      "sha256": "c96cc20f417a5dd6550c01aa017ff334dcb0e4be6ac0f69d649f6c87131a3ec0",
+      "hits": []
+    },
+    {
+      "n": 13,
+      "bytes": 8486,
+      "sha256": "40ff12f7057064936bde0d83ec8cdb9b6760110647ac0ead8f80a5518793b1f7",
+      "hits": []
+    },
+    {
+      "n": 14,
+      "bytes": 10097,
+      "sha256": "c3de5644c0b760baac4b49adff7c1c854ac04db9e11a60606faf08c8636c6f76",
+      "hits": [
+        [
+          14,
+          "妙思空懐薛道衡綵勝千年傳故事菜盤七種薦春羔¶"
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "bytes": 6381,
+      "sha256": "71536501ad10a98df109d511f91f1d0964b35d9bfa8c324b47c8a38adddfa5b7",
+      "hits": []
+    },
+    {
+      "n": 16,
+      "bytes": 24197,
+      "sha256": "dd61f84cff341ec15e568e9d8b773a8468696bb407ab7fe6aaf73dbf9fd2422f",
+      "hits": []
+    },
+    {
+      "n": 17,
+      "bytes": 20446,
+      "sha256": "6821153bca774afed934bccc156c0f30082c49ced1b5aac2406bd712ece852c1",
+      "hits": [
+        [
+          182,
+          "考而知者元翰林學士同知太醫院事良炳而下僅僅¶"
+        ],
+        [
+          206,
+          "以儒醫擢用厯官太醫院使致仕進通政使司右通政¶"
+        ]
+      ]
+    },
+    {
+      "n": 18,
+      "bytes": 15100,
+      "sha256": "0ab7262c73eb9de867d4c823d6b852e5e86d1e97b7dfe34338f7a53b18a6f5e3",
+      "hits": []
+    },
+    {
+      "n": 19,
+      "bytes": 16596,
+      "sha256": "dc8139912801af8d7c9a8ab0f870a20a3aa1b1d5712b1769994c3b57e64933d3",
+      "hits": []
+    },
+    {
+      "n": 20,
+      "bytes": 11977,
+      "sha256": "64b8eb957f407f83823c868e85a82d76523a5f908b7ae76946e91c6db20b587b",
+      "hits": []
+    },
+    {
+      "n": 21,
+      "bytes": 19694,
+      "sha256": "ffbf14388a355f64101cde66b7d097419078d16a1e002b8050e45e3e0b81a922",
+      "hits": []
+    },
+    {
+      "n": 22,
+      "bytes": 18828,
+      "sha256": "5ad8f7c7dcf2fa142b5b56813d85dcd6052dfd745d02ed7ed7fbb8793e10279d",
+      "hits": [
+        [
+          274,
+          "張倫字文伯仕為太醫院御醫青城山人為王璲汝玉¶"
+        ]
+      ]
+    },
+    {
+      "n": 23,
+      "bytes": 9481,
+      "sha256": "c23c116a13af432e2bc313e685c26592f44630208e30cb3fde642c494b601475",
+      "hits": []
+    },
+    {
+      "n": 24,
+      "bytes": 12041,
+      "sha256": "c91e1763940b58ecd65e145bb9be58d17a32c3abdd7f0f5a0c0ffed7d87ebf43",
+      "hits": []
+    },
+    {
+      "n": 25,
+      "bytes": 25163,
+      "sha256": "df6cfd4c8fefcbb8ad59ebf3347cc4d9a7dae06e1bf06c22a7de675f37e88606",
+      "hits": []
+    },
+    {
+      "n": 26,
+      "bytes": 43303,
+      "sha256": "67651f7a42e60357bb71aa8ae7aad74ceafd3dc1f3b525b36e6582ae86f42e6f",
+      "hits": []
+    },
+    {
+      "n": 27,
+      "bytes": 17168,
+      "sha256": "3957469749a789290682bc8273382bb19555c1dbbabd0be04eb711fcad89d6c3",
+      "hits": []
+    },
+    {
+      "n": 28,
+      "bytes": 19443,
+      "sha256": "beef8c449eb7695b1c6ea7ea8704a28d75b5fe87742e42a1a23cd3ea3340aa6d",
+      "hits": []
+    },
+    {
+      "n": 29,
+      "bytes": 20365,
+      "sha256": "c3a786735b3b53d44565af12b9882684b58f65ab94c36545155bdd3c8be64a83",
+      "hits": []
+    },
+    {
+      "n": 30,
+      "bytes": 23576,
+      "sha256": "c078a9d21009ec95f25a58aa7d992921e1f947b10ab83b8cd967cda3bf79aeb1",
+      "hits": [
+        [
+          356,
+          "又喪其所生母顔氏嫡母憐而鞠之及是二兄相繼物¶"
+        ]
+      ]
+    },
+    {
+      "n": 31,
+      "bytes": 23484,
+      "sha256": "6812d8789dd19419081f5e795a99d7d8edb4aeb4711202a236a7dd47812d26f8",
+      "hits": [
+        [
+          153,
+          "冠不乏高祖啓東以儒醫際遇文皇為太醫院御醫寵¶"
+        ]
+      ]
+    },
+    {
+      "n": 32,
+      "bytes": 19010,
+      "sha256": "5ec72b3cda9ca0f0cb0e56ad23ea94a0f798b5788e0b69e614e751ebb73bb006",
+      "hits": [
+        [
+          141,
+          "氏俱累贈夫人公凡三娶元配宣繼姚又繼薛宣薛皆¶"
+        ]
+      ]
+    },
+    {
+      "n": 33,
+      "bytes": 17340,
+      "sha256": "63b054104fdfb1948978650d049c4c036b9a1079d74457faadffa816a66496c6",
+      "hits": [
+        [
+          128,
+          "遂占數爲長洲人益生太醫院醫士原善原善生晉府¶"
+        ],
+        [
+          129,
+          "良醫宗道宗道生太醫院醫士良玉良玉生伯寛伯寛¶"
+        ],
+        [
+          131,
+          "弟二長同仁太醫院御醫次即君娶張氏子男二人鶴¶"
+        ],
+        [
+          132,
+          "徵太醫院醫士娶吳氏竹徵薊州吏目出後同仁娶朱¶"
+        ]
+      ]
+    },
+    {
+      "n": 34,
+      "bytes": 8365,
+      "sha256": "e22f3b51feba117070d052476f698b854a57ae01de5a0d1e5035633e6319b037",
+      "hits": []
+    },
+    {
+      "n": 35,
+      "bytes": 23349,
+      "sha256": "487d5b404c19ee7356400b7d57ededcc7632f70e8ecf5ff05bb97f50ca01fd0f",
+      "hits": []
+    },
+    {
+      "n": 36,
+      "bytes": 8259,
+      "sha256": "4d37f30ce4842579dae010d792c04ec18a2935c1387572f2a480c712f7ac2bcc",
+      "hits": []
+    }
+  ],
+  "method": "Fetched Jicheng exact public book URLs, extracted div[data-sec] text using HTMLParser and regex; no full visual review. Exact aliases regex 薛[己已巳氏新立太]|薛[鍇鎧]|薛公|立[齋斎齊]|新甫; additional bare 薛 check on focused medical case books. 35 nonempty bodies/one catalogue-only; 72 named-hit paragraphs not distinct cases. Some books were previously screened, counts reflect retrieval not new coverage. No positive individual Xue narrative found in the 72; 幼科釋謎 愚嘗治 is general therapeutic schema, not an identifiable individual. For 文徵明《甫田集》 Kanripo KR4e0179 master 000–036, exact surname/alias/office matches reviewed; no identified mother/father epitaph; does not disprove existing stone inscription. Catalogue says author 文徵明 and both epitaphs but original not acquired. No repeat search unless new specific source."
+}
