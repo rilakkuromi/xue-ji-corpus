@@ -1733,3 +1733,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-31 15:00自动轮｜元刻与薛校四庫五个既有案原印互证
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/dbaa910173c46bceb4c68bdec47d90e26f601b1c/research/expansion/xj08-aux-source-acquisition/EXTRACTION/YUAN_FUREN_ATTRIBUTION_20261231/README.md)。实读元勤有書堂PDF34L–35R、37R、70L及薛校四庫152–154、165、55–56等对应页，补FOUR_SHENG前三则及B79罗安人、赵宜人共五既有ID的物理早源证据，不冒称首次判定。元刻男子/四生元、薛校原印女子/前湯；罗早本见复发再投，赵前药无效及木香散数服，晚本简录而愈后进入一般论理；绍兴初陈日华转述先公见闻非薛亲诊。两份新原件CADAL06040573/74共339幅8545363 bytes，Private、独立下载SHA及cmp成功，[私库Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wyg30-32-20261231-v1)。五条原文与坐标覆叠及README固定远端回读一致。0新增独立患者，不重复归档元本/陈本，不改main/主线/XJ04。下一轮优先实际新缺案文或原图高风险差异、主线接收，而非反复比对本五案。
+
+
+## 2026-12-31 15:30自动轮｜元刻卷八九则旧候选归属与人物修正
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/225172609ad313c01aeb7740e7c854cb30c318c4/research/expansion/xj08-aux-source-acquisition/EXTRACTION/YUAN_FUREN_VOL8_ATTRIBUTION_20261231/README.md)。实读元本60L、66R/L、67L、76L–77R、陈本四庫7幅及薛校四庫8幅，原件复用不重复上传。XJ04 RE29九个旧ID新增实体元刊早源证明。**L0378黄鲁直实际是母安康郡太；L0406早本郡太/晚本太守，且早本仅处方建议、晚本增用之甚效**，两源段疑同患者但不擅并。王世安少府死案为初虞世见闻曹镇先治；张公度母案明确公度施治；文潞公李琬先投药致便秘，后治疗者另人。耿梦得之妻十三年痼病；许主簿痢愈后噦、前药无效，不三壮/三壮异文；两则痢后呃逆是陈本前代第一人称，并非薛本人。九条机器可读原始行段、真实图位、归属和既有ID固定远端读回一致，0新增独立薛案，不改main/XJ04/主线。主线HEAD仍a3d682a79bab272482e6c7911f32aaa41496ac79无正式接收。下一轮不重做九项，不以普通平行重出冒充新案；定向处理其他明确案界/漏文或高价值早源。
