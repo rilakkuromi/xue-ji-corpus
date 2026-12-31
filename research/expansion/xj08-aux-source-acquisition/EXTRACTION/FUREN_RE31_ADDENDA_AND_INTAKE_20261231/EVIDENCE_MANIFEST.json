@@ -1,0 +1,104 @@
+{
+  "run_local": "2026-12-31T23:30:00+08:00",
+  "baseline": "f12f3d1f225336c576fce03026c8b88e6089d687",
+  "previous_missing": {
+    "new_after_historical_frozen": 429,
+    "old_remaining": 75,
+    "combined": 504,
+    "unique": 504,
+    "source_index_comparison": {
+      "expected_new": 429,
+      "actual_new": 429,
+      "missing": [],
+      "unexpected": []
+    }
+  },
+  "prior_historical_107": "Not re-counted or claimed re-collated; original XJ04 proof remains separate.",
+  "source_files": [
+    {
+      "ref": "b1c9310c5798d8895bce7d745d7b7491a6bc50bb",
+      "path": "WYG31_REMAINING_20261231/WYG31_ALL47_INDEX.jsonl"
+    },
+    {
+      "ref": "69d0feb3912d6d1f40cc9425488d30a56f9803b9",
+      "path": "WYG32_REMAINING_20261231/WYG32_ALL59_INDEX.jsonl"
+    },
+    {
+      "ref": "09cdc307e458eca048419c17c59d02eace49f7c5",
+      "path": "WYG36_20261231/SOURCE_CASES.jsonl"
+    },
+    {
+      "ref": "cf32adf2bff1d970f7724264d075ac0599c01ccc",
+      "path": "WYG37_38_20261231/SOURCE_CASES.jsonl"
+    },
+    {
+      "ref": "fc6f4cf8639dde7ed066ca7696e9f32582385ab6",
+      "path": "WYG39_20261231/OVERLAYS.jsonl"
+    },
+    {
+      "ref": "b3ede0c39f5b70e0800f4d35b16569c39cd8f87e",
+      "path": "CROSSREF_FUREN_20261231/WYG40_HISTORICAL_CASE.json"
+    },
+    {
+      "ref": "474faebe00e634acfc5da48ea69850d299aaf097",
+      "path": "WYG41_44_VARIANTS_20261231/WYG41_46_DUAL_WITNESS_INDEX.jsonl"
+    },
+    {
+      "ref": "d236145e1157e416a2b50c36571b6201677de0fe",
+      "path": "WYG48_PART3_20261231/WYG47_48_DUAL_WITNESS_INDEX.jsonl"
+    },
+    {
+      "ref": "89d27b6fb6519ece18d7b69ac88da6615ef11fc0",
+      "path": "WYG28_29_20261231/WYG28_30_REMAINING75_INDEX.jsonl"
+    }
+  ],
+  "new_original": {
+    "name": "CADAL06045117.djvu",
+    "bytes": 13892311,
+    "sha256": "90e0844f3ec3b19b41fb463d786d7d77341dd55fabc1b572a46118c42cb963c9",
+    "sha1": "82b3d1fa035a67e32e767e304652b54778540de8",
+    "pages": 308,
+    "asset_id": 978805092,
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-song-furen-2-4-20261231-v1",
+    "source": "https://commons.wikimedia.org/wiki/File:CADAL06045117_婦人大全良方·卷二~卷四.djvu",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/CADAL06045117_%E5%A9%A6%E4%BA%BA%E5%A4%A7%E5%85%A8%E8%89%AF%E6%96%B9%C2%B7%E5%8D%B7%E4%BA%8C~%E5%8D%B7%E5%9B%9B.djvu",
+    "permission": "Commons public domain; private archived",
+    "workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52991605061",
+    "original_read_images": [
+      49,
+      50,
+      51,
+      52,
+      91,
+      92,
+      93,
+      94
+    ]
+  },
+  "reused": [
+    {
+      "name": "CADAL06040571.djvu",
+      "sha256": "15f7558f1e54adcf2f8df4484c6d93458d393036b26c4ea3e4672049d0fdf38f",
+      "actual_read": [
+        3,
+        31,
+        32,
+        33,
+        127,
+        128,
+        129,
+        130
+      ],
+      "same_archive": true
+    },
+    {
+      "name": "NCL-06248-0001.pdf",
+      "actual_read": [
+        98,
+        145
+      ]
+    }
+  ],
+  "new_independent_patient_count": 0,
+  "formal_intake": false
+}
