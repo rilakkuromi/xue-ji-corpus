@@ -1750,3 +1750,8 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 - 既有私庫原件NCL-06248-0001.pdf（相同SHA256，不重傳）。實讀582–594、596–619共37正文頁、595空頁，21篇；8+16=24/24既有候選已定位和核證，0新獨立患者；非全字校勘。
 - 590L茯神/四庫電子茯苓；618L而痊後復作/四庫電子而症後復作；610L忽仆而死其後遂甦；617R實見本事方云引述，非薛親診。分離初發與後期症狀。
 - 固定遠端回讀4/4：[交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/814272e3095701e0b89a5cbf8c333e45dd1166c2/research/expansion/xj08-aux-source-acquisition/EXTRACTION/NCL_FUREN_REMAINING_20261231/VOL18_19_README.md)。獨立首篩21/24卷（18 RE35+3 AUX），未正式接收。下一輪卷20，自PDF620起，續21–22；不修改其他分支。
+
+## 2026-12-31 17:30｜承應本《婦人良方》卷20–21首篩
+- 同一已驗原件 NCL-06248-0001.pdf（不重傳）。PDF620–641、642–660全兩卷41物理頁、24篇，18+12=30/30既有候選定位，0確認新增獨立患者。
+- 654R抵當湯/四庫電子抵聖湯，緊隨方名為抵聖湯，須分開；625L可見淋瀝補電子未解字；644R章題第二/電子第一；657L而康後必致不起係反事實警語；636L鼈子是患者推測；四條僅一婦人無明確產後，勿加標。WYG45-L0243與WYG46-L0085高度近似，待卷22回圖互見。
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/c63870653a19a3813316e1022692879b22ea657d/research/expansion/xj08-aux-source-acquisition/EXTRACTION/NCL_FUREN_REMAINING_20261231/VOL20_21_README.md)，4/4遠端逐字回讀。獨立本23/24卷首篩，剩卷22 PDF661–681。主線HEAD a3d682a79bab272482e6c7911f32aaa41496ac79未正式接收。不改main、主線、XJ04。
