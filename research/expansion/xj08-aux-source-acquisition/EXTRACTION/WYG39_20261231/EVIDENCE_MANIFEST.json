@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-31",
+  "scope": "WYG39 18 existing RE35 candidate IDs; CADAL source vols37–39 archived whole",
+  "source_assets": [
+    {
+      "name": "CADAL06040576.djvu",
+      "source": "https://commons.wikimedia.org/wiki/File:CADAL06040576_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E4%B8%89%E5%8D%81%E4%B8%83~%E5%8D%B7%E4%B8%89%E5%8D%81%E4%B9%9D.djvu",
+      "bytes": 3620555,
+      "sha256": "e9cbdc5e914c199cc3988925f2550dd4b9a5c2924a9e878f4d8ea42e1ae04dc9",
+      "pages": 143,
+      "asset_id": 976063308,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wyg37-39-20261231-v1",
+      "remote_verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52905709095",
+      "rights": "Commons metadata PD; CADAL Zhejiang University",
+      "visual_pages": [
+        97,
+        98,
+        100,
+        102,
+        105,
+        106,
+        111,
+        116,
+        117,
+        122,
+        123,
+        125,
+        127,
+        128,
+        129,
+        139,
+        141,
+        142
+      ]
+    },
+    {
+      "name": "WUL-ya09-00584-0021-Furen-Liangfang-7.pdf",
+      "reference": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zhuanbao-20261231-v1",
+      "asset_id": 975961644,
+      "sha256": "d98e40d14f6a10b108f89667aed851e9db3993cca8e359e07947f0cf25f12f50",
+      "pages": 56,
+      "reused": true,
+      "visual_pages": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        26,
+        27,
+        28,
+        30,
+        31
+      ]
+    }
+  ],
+  "fixed_input": {
+    "repo": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_039.txt",
+    "sha256": "ad92cbe28562957e2939d646668c692a7ae51b0630210938d14992d35c13c4f5",
+    "old_record": "https://github.com/rilakkuromi/xue-ji-corpus/blob/f12f3d1f225336c576fce03026c8b88e6089d687/research/expansion/xj04-furen-liangfang/re35/case_matches.jsonl",
+    "old_blob": "c6ef5f1c17fd8639d5c553921edeaa9537c6313b"
+  },
+  "count": {
+    "existing": 18,
+    "new_independent": 0,
+    "original_wyg_pages_examined": 18,
+    "original_wyg_case_pages": 17,
+    "previous_round_two_cases_new_wyg_image_only": 2
+  },
+  "notes": "原始文件143幅全部归档，实际读的是卷39的18个指定证据页面，包括标题页100；未全读37–39。早稻田22L上一轮已读，其余列示本轮。未修改XJ04/主线。"
+}
