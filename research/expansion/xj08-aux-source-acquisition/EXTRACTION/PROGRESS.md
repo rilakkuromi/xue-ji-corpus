@@ -1842,3 +1842,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 04:30｜HCH与内科、口齿既有原图实质对读
 - [固定成果](https://github.com/rilakkuromi/xue-ji-corpus/blob/773220d56b5cf2e85261a40c33577ebbe5b92c99/research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_NKZY_VISUAL_VARIANTS_20270101/README.md)：10条既有记录原图补证。B02-12原书二季（两内科本二年）及步履（纠正少履）；B07-19原图乾葛/乾薑；B07-20/21内科建议与口齿而愈、群组转归区别，不能擅合。3/3文件固定提交远端回读一致。复用3部已归档原件及HCH，无新增资产、无新增独立患者。主线正式接收仍未确认。下轮优先有明确来源差异/完整案文的待核点，不重复本组。
+
+
+### 2027-01-01 05:00｜明醫雜著卷一六個完整吐血源段與黃承昊對讀
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/7207dfc1c909bff15c8183bab4c37e2209cf9609/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MYZZ_HCH_BLEEDING_SOURCE_20270101/README.md)。四個既有HCH源ID、兩個HCH READY未見的婦人來源段（四庫卷20 L579–590），六份完整明醫印本正文638字符（含標點，機器可讀）。NLC5–7、NAJ35–37及HCH278–280、撮精15–16、承應73–74實讀：T20原部分匹配提升雙本實印證據，短匿名案與星士張東谷保相鄰獨立源段、不硬合人；T19第三階段明醫加貝母茯苓山茱山藥麥門五味與前藥間服、內科/HCH六味地黃，不拼方；十四歲童子明醫『或謂曰』『褚氏精血篇』非患者性史；兩婦人完整案文留源位置給XJ05/主線、尚未判全庫新案。原件五份SHA匹配既有，0新原件/0確認新增獨立患者。三檔固定遠端逐字回讀一致；主線HEAD與B87相同，未確認接收。下輪優先明確完整案文缺口、具實質版本差/歸屬的原圖，不重做B56/QA19。
