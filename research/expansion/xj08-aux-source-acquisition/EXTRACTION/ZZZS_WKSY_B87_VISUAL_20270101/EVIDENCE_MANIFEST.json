@@ -1,0 +1,51 @@
+{
+  "round": "2027-01-01 05:30 CST",
+  "sources": [
+    {
+      "id": "CADAL06053020",
+      "title": "證治準繩卷104–105",
+      "sha256": "ea5047a84ebee563ea95f4269d2095c9ec89ddca12332af1197eac5c43dc6ce4",
+      "bytes": 5012893,
+      "images": 179,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/3833a42ea5e52a2c6d12f2563c63b7dfcf4b187d/XJ08-AUX/ZZZS-CADAL06053020-20261230/CADAL06053020.djvu",
+      "read_images": [
+        72,
+        73,
+        74,
+        83,
+        84,
+        85,
+        162,
+        163,
+        175,
+        176
+      ],
+      "verification": "同既驗原件SHA"
+    },
+    {
+      "id": "NCL-06248-0005",
+      "title": "外科樞要",
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "bytes": 50231558,
+      "asset_id": 866037026,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "read_pdf_pages": [
+        36,
+        37,
+        42,
+        43,
+        70,
+        71,
+        72
+      ],
+      "verification": "同02:00既驗原件SHA"
+    }
+  ],
+  "scope": {
+    "anchors": 12,
+    "verified_core_ids": 10,
+    "new_assets": 0,
+    "new_independent_patients": 0,
+    "formal_intake": false
+  }
+}
