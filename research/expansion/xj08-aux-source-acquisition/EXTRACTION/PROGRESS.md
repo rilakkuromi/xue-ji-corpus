@@ -1778,3 +1778,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-31 20:00｜四庫卷47全30案及卷48繭唇首19案回圖
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/d63f7d92781de0ff3288c441b84031b6146d9bdb/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WYG47_48_PART1_20261231/README.md)。原件CADAL06040579 214幅、5664619 bytes、Private去重後正式新增，[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wyg47-48-20261231-v1)，[遠端獨立下載cmp及SHA驗收](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52960874704)。實讀32幅四庫原圖49條，承應抽對9頁及此前701R；方名、次數、藥名、結局有5處版本差異：47 L0093一/二劑、L0311加/五味逍遙散、48 L0095一/二錢、L0104肝木/本、L0110承應黃芪三十餘劑/四庫原印黃餘劑。兩死亡案L0056、L0060保留結局與所建議/實服藥之區別；L0042多次復發同一患者。3/3交付回讀一致。0新增獨立患者。不動main、主線或XJ04。下一輪從卷48第20個候選（耳病）開始，餘116條；卷48四庫1a=第47幅、1b=48幅，圖序=45+2*葉碼+(b?1:0)，先校實際原圖，不重做已核49條。
+
+
+## 2026-12-31 20:30｜四庫卷48第二段52候選原圖回接
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/b220860439f78375f7d0f17ca2133248a99a43b3/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WYG48_PART2_20261231/README.md)。實讀四庫28幅、52個連續既有候選（20–71），九頁承應對讀。全卷累計71/135（52.6%），餘64條。L0225/0247兩版均分列高度近同醫案但復發用方不同，待集中查重；L0251少/夕、L0525面/而與外期/先期、L0651當歸脾/加味歸脾實圖補證，L0345補電子缺碼癧。實際死亡與警語區分，L0674另戶、L0794後段未載療效；兩數字疑讀保留未定。3/3固定交付逐字回讀一致。無新增獨立患者，不重傳私庫原件、不改main/XJ04/主線、未正式接收。下一輪由卷48第72候選續，優先完成剩64條及尾部文獻邊界。
