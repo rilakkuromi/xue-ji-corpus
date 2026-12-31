@@ -1717,3 +1717,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-31 13:00自动轮｜四庫卷39原圖覆盖18既有ID，明确两处关键语义异文
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/41bebb8141e0dabd3cebb1ae862f44e64be90b7a/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WYG39_20261231/README.md)。RE35 18条原四庫图字段均未开始；本轮取得CADAL06040576卷37–39完整143幅/3620555 bytes，正式[私库Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wyg37-39-20261231-v1)远端独立下载及SHA/cmp通过。卷39实读17案页及1题目页、早稻田对应页：邊太常侧室早刻「二五丸」/四庫「三五丸」；伤食案早刻「飲食不少」/四庫「飲食益少」症状相反；两种原书实际分别下痢黃水/下麻黃水章题，非OCR错误；王文遠妻电子字码复核原图瀝；王繳徵妻明确後不藥果愈，孕三月、五月不拆新患者，許學士两引案与附治驗两案边界明确。18/18既有ID原图可定位及关键字词回读（非全文逐字终校），保留旧归属；0新增独立患者。5组可用于MVP的质量控制随案提交，未实际接入UI。主线HEAD a3d682a79bab272482e6c7911f32aaa41496ac79尚无接收。下轮可按固定RE35卷37/38旧25项定位检查实质差异，不重复39，不修改XJ04/main/主线。
+
+
+## 2026-12-31 13:30自动轮｜补齐RE35卷37–38四庫原图25项
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/b754d61abd5bc6b64f77e611ff0075313a301a9d/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WYG37_38_20261231/README.md)。原四庫143幅DjVu与早稻田第7册复用既已验收私库原件，不重上传。实际回读25项旧ID案文起止及关键字词（16+9），累计RE35卷37–39的43/43旧ID均有此独立图证覆叠；非全书逐字终校。早稻田第7册16R「旬餘」vs四庫88幅「旬月」为真实疗程异文；鬼胎案「非胎也」，经闭八月不等于妊娠八月；另服通經丸后恶化，不归薛治疗。丹溪賈氏婦为引案，張羅峯李恒齋为见闻、非亲诊妇科病例；「嗽則便自出」不擅补小便；瘧已愈为前史，药方下注一妇人不混为泛方。25条全案文及原行、图位、归属保留，JSON/README均逐字远端复验，0新增独立患者确认。主线仍a3d682a79bab272482e6c7911f32aaa41496ac79无正式接收，未改main/XJ04/主线。后续优先回到具体可纠正的案文缺口、用药与否定及可接收资料，不重做本43项。
