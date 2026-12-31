@@ -1846,3 +1846,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 05:00｜明醫雜著卷一六個完整吐血源段與黃承昊對讀
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/7207dfc1c909bff15c8183bab4c37e2209cf9609/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MYZZ_HCH_BLEEDING_SOURCE_20270101/README.md)。四個既有HCH源ID、兩個HCH READY未見的婦人來源段（四庫卷20 L579–590），六份完整明醫印本正文638字符（含標點，機器可讀）。NLC5–7、NAJ35–37及HCH278–280、撮精15–16、承應73–74實讀：T20原部分匹配提升雙本實印證據，短匿名案與星士張東谷保相鄰獨立源段、不硬合人；T19第三階段明醫加貝母茯苓山茱山藥麥門五味與前藥間服、內科/HCH六味地黃，不拼方；十四歲童子明醫『或謂曰』『褚氏精血篇』非患者性史；兩婦人完整案文留源位置給XJ05/主線、尚未判全庫新案。原件五份SHA匹配既有，0新原件/0確認新增獨立患者。三檔固定遠端逐字回讀一致；主線HEAD與B87相同，未確認接收。下輪優先明確完整案文缺口、具實質版本差/歸屬的原圖，不重做B56/QA19。
+
+
+### 2027-01-01 05:30｜證治準繩卷104–105 × 外科樞要雙原圖
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/cda29511bed9eaf39eeb9da9b64476bf6fa83947/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZZZS_WKSY_B87_VISUAL_20270101/README.md)。復取兩既驗原件SHA吻合，實讀10幅四庫及7個臺北PDF頁；12 B87既有案段，10核實CORE ID及固定白話索引、2待接收方核正式ID。兩原圖均「發躁」非凍結「髮躁」；居賓鷗親屬身份早本在、晚本省，查詢漏「斷」；老婦案截尾「托裏藥而瘥」，次賀朝卿另案。後因勞役斷句、假設死亡與實際疮愈、雲母膏小字、方論勿作實際施治、腸癰五段、胃脘癰兩男子等案界補證。3/3固定回讀一致，0新原件、0確認新獨立患者；主線未確認正式接收。下輪優先新全文缺口或有實質歸屬疑義，不重複本輪。
