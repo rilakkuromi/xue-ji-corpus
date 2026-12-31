@@ -1,0 +1,62 @@
+{
+  "round": "2027-01-01 07:00 CST",
+  "prior_overlay": "a69647f340699a76d32f04a7fd321ead13cf251c",
+  "mainline_canonical_ref": "6cbc166c5e3301e0ccb644365c80663d46064389",
+  "sources": [
+    {
+      "id": "NCL-06248-0003",
+      "bytes": 78291538,
+      "pages": 317,
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/NCL-06248-0003_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97.pdf",
+      "read_pages": [
+        178,
+        179,
+        180,
+        181,
+        182
+      ],
+      "archive": "xj05-originals-20261207-v1"
+    },
+    {
+      "id": "SHA-GJ2300660",
+      "bytes": 29472893,
+      "pages": 304,
+      "sha256": "2a20d1fbd6c4044dfaf9078b00a74cf06c54946c8dca61128ebf3b23fca6fbb3",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Shanghai_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97%E5%85%AD%E5%8D%B7.pdf",
+      "read_pages": [
+        170,
+        171,
+        172,
+        173,
+        174,
+        175
+      ],
+      "archive": "xj05-originals-20261207-v1"
+    },
+    {
+      "id": "NCL-06248-0008",
+      "bytes": 26304363,
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "read_pages": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0008.pdf.part000"
+    }
+  ],
+  "prior_visual_reference": "https://github.com/rilakkuromi/xue-ji-corpus/blob/25435198191d3daf5cb595ae18727cbc252c912e/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_B06_IMAGE_20261222/README.md",
+  "counts": {
+    "existing_canonical_ids": 6,
+    "transcription_chars": 1187,
+    "core_strong_parallel_candidates": 2,
+    "rejected_low_score_auto_bridge": 1,
+    "new_original_assets": 0,
+    "new_independent_patients": 0
+  },
+  "rights": "原件與前已驗SHA一致，依既有公領域原件來源保留，無重傳。現代標點及部分異體規範不替代影像。"
+}
