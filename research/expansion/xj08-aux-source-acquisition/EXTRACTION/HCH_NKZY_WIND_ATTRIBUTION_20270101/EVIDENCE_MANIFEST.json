@@ -1,0 +1,69 @@
+{
+  "round": "2027-01-01 06:00 CST",
+  "source_snapshot": "3bc407072e178f3270a5196edc254453c017aadc",
+  "sources": [
+    {
+      "file": "HCH-06024.pdf",
+      "asset_id": 884018482,
+      "bytes": 72665554,
+      "sha256": "034c067c0fdc612bd5ee594c218ecf0d2e12ba75831c09ee1953e83a8bea2f5f",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/HCH-06024.pdf",
+      "read_pages": [
+        32,
+        33,
+        34,
+        35,
+        38,
+        39,
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "file": "SSID-13376267-YIZONG-CUIJING-V1.pdf",
+      "asset_id": 929615896,
+      "bytes": 28896799,
+      "sha256": "e5a2670b81086c60804bc05d5f385cdeb4588c4a965b3b9dc98b227786b94c03",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376267-YIZONG-CUIJING-V1.pdf",
+      "read_pages": [
+        67,
+        68,
+        69,
+        70,
+        75,
+        76,
+        77,
+        87,
+        88,
+        90,
+        91
+      ]
+    },
+    {
+      "file": "NCL-06248-0008.pdf",
+      "bytes": 26304363,
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "existing_archive": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0008.pdf.part000",
+      "read_pages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "counts": {
+    "unique_source_positions": 11,
+    "frozen_id_links": 13,
+    "core_ids": 7,
+    "working_text_corrections": 2,
+    "new_assets": 0,
+    "new_independent_patients": 0
+  },
+  "notes": "三份實際已存原件重新算SHA，與此前受驗記錄一致；不重新上傳，不作完整逐字終校。B57、QA10、QA15與已合併04:00增量先核對，舊結論不重計。"
+}
