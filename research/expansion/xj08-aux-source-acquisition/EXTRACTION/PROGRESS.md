@@ -1721,3 +1721,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-31 13:30自动轮｜补齐RE35卷37–38四庫原图25项
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/b754d61abd5bc6b64f77e611ff0075313a301a9d/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WYG37_38_20261231/README.md)。原四庫143幅DjVu与早稻田第7册复用既已验收私库原件，不重上传。实际回读25项旧ID案文起止及关键字词（16+9），累计RE35卷37–39的43/43旧ID均有此独立图证覆叠；非全书逐字终校。早稻田第7册16R「旬餘」vs四庫88幅「旬月」为真实疗程异文；鬼胎案「非胎也」，经闭八月不等于妊娠八月；另服通經丸后恶化，不归薛治疗。丹溪賈氏婦为引案，張羅峯李恒齋为见闻、非亲诊妇科病例；「嗽則便自出」不擅补小便；瘧已愈为前史，药方下注一妇人不混为泛方。25条全案文及原行、图位、归属保留，JSON/README均逐字远端复验，0新增独立患者确认。主线仍a3d682a79bab272482e6c7911f32aaa41496ac79无正式接收，未改main/XJ04/主线。后续优先回到具体可纠正的案文缺口、用药与否定及可接收资料，不重做本43项。
+
+
+## 2026-12-31 14:00自动轮｜卷36原图24项及宋代具名早源
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/180e92ceb5703556d6aaa92d766561d2169c9252/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WYG36_20261231/README.md)。新增私库CADAL06040575卷33–36原件171幅、4498499 bytes，Private及远端独立下载、cmp、SHA均通过。[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wyg33-36-20261231-v1) [复验](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52912689659)。卷36实际23幅正文定位24条RE34既有ID。L0489四庫145幅实见止衝，台北461R上衝，非Kanripo错误；定向宋《婦人大全良方》卷16 630–635发现紧跟许学士前案的羅新恩孺人黄氏，孕七月、子懸、面不赤舌不青及紫蘇飲高度相合，疑为前代具名医案节录，建议隔离薛亲诊（宋原图待核）。L0487 B79已证许叔微案，新增原圈号边界。L0401小便下血与其他胎漏不同，L0579按之痛与不痛是治疗前后。0新增独立患者，固定JSON和README远端回读一致，未改main/XJ04/主线。下轮优先核宋卷16原图并补目标具体来源，不重复全库比对。
