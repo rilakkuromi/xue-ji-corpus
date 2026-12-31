@@ -1762,3 +1762,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 - 671R–L L0186原印「六君」 vs 四庫電子「人參」；680R L0353數字疑「二十」 vs 「三」（待四庫原圖及旁訓辨字）；655R–L和665L–666R同一病程高度重出，卷21有前症愈甚，卷22有不月而痊，保留兩源供主線判定。核實多案初發與後期誤治、復發分離。
 - [六卷固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/cf18e16bb6f61881b3ee200e5408d5288d3e5878/research/expansion/xj08-aux-source-acquisition/EXTRACTION/NCL_FUREN_REMAINING_20261231/NCL17_22_HANDOFF.md)，5/5檔遠端逐字回讀一致。獨立本18 RE35 + 6 AUX = 24/24全卷首篩，AUX此次118物理頁、87不同候選ID，非全字校勘或新增患者；保留源據，主線尚未正式接收。
 - 下輪不重做整卷，優先以四庫實圖處理已明確方藥／病程異讀，特別是L0186、L0353、L0217；若不能取得則轉其他確定原圖或實質案文缺口。維持每半小時實質推進，不改main、XJ04、主線。
+
+
+## 2026-12-31 18:30｜四庫卷45–46 30條原圖補證與實質異讀裁決
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/2652a912ab8eb4355d785a30e0bce109be1f4184/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WYG45_46_VARIANTS_20261231/README.md)。實際取得CADAL06040578全125幅，私庫已有同一字節原件（asset944578631），[獨立復取及cmp成功](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52948948149)，不重傳。實讀30條所在26幅四庫原印：兩處藥方差異確認非四庫電子轉錄誤識（抵聖/抵當、人參/六君），卷46 L0353四庫實見三碗，承應疑二十未完全定讀；新確認L0246四庫原印胃滿、電子胷滿，而承應674L放大實見胷，需區分部位並更正四庫轉錄層。卷21/22兩處重出四庫原印亦核證；L0284康復及假設性不起分開，L0315唇腫非唇裂。30完整候選與雙見證證據3/3遠端回讀一致，0新增獨立患者，不動main/XJ04/主線，主線尚未正式接收。下一輪可利用已驗CADAL06040578補卷44 18候選，若有大幅餘力再補卷41–43的既有原圖定位；先查舊資產、避免重傳。
