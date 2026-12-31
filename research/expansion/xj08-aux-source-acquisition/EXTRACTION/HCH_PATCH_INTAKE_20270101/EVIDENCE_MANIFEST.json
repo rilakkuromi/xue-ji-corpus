@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-01T04:00:00+08:00",
+  "base_snapshot": {
+    "ref": "3bc407072e178f3270a5196edc254453c017aadc",
+    "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261222/HCH_READY_20261223/MANIFEST.json",
+    "records": 369
+  },
+  "sources": [
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261222/HCH_READY_20261223/POST_SNAPSHOT_QA18.jsonl",
+      "ref": "e6e27100b4fd3274b88e2869c6596f5461706e9d",
+      "blob": "2df5a3f90a6fb2f7c4614c6a82ce9ed3ca60f31b",
+      "records": 9
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261222/HCH_READY_20261223/POST_SNAPSHOT_QA19.jsonl",
+      "ref": "3f278ce159a0c46a1a7041e5809ecdf23d923080",
+      "blob": "5fccc54bba06d9bdf49f0f1aac1e283d08656b12",
+      "records": 13
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/HCH_POST_QA19_20261227/POST_SNAPSHOT_QA19.jsonl",
+      "ref": "3bc407072e178f3270a5196edc254453c017aadc",
+      "blob": "024cc6309f44ee689d2371ae69783cac2a64e722",
+      "records": 13
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/YIZONG_HCH_TARGETED_20270101/CASE_EVIDENCE.jsonl",
+      "ref": "53e39d956eb8e0d1d8ca361e85de577064f18afd",
+      "blob": "495b52e4b183f322a655850a8dda74a413b19880",
+      "records": 9
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/YIZONG_HCH_TARGETED_II_20270101/CASE_EVIDENCE.jsonl",
+      "ref": "1bce1dfff38f7553b1761e391f492dc620de4da0",
+      "blob": "dc21ee871f89432a20513232ff413200da891940",
+      "records": 9
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/YIZONG_HCH_TARGETED_III_20270101/CASE_EVIDENCE.jsonl",
+      "ref": "201f78106f95c8f7318f057b535f10a660eda3b4",
+      "blob": "f62bb7a5cc26e1b18752cc021215468b45effc1c",
+      "records": 13
+    }
+  ],
+  "early_electronic_source": {
+    "repo": "kanripo/KR3e0070",
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "read_volumes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ]
+  },
+  "core_coverage_ref": "811db105a1d13adf5e037a142a3d5ca26ada876c",
+  "counts": {
+    "base": 369,
+    "affected": 59,
+    "source_overlays": 66,
+    "changed": 27,
+    "overlayCounts": {
+      "direct_update": 27,
+      "same_as_current": 24,
+      "divergent_base": 7,
+      "retain_QA19_prevent_regression": 1,
+      "evidence_only": 5,
+      "evidence_only_full_unchanged": 1,
+      "confirm_QA19_existing": 1
+    },
+    "missing": []
+  },
+  "bridge_rows": 12,
+  "source_images_reviewed_this_round": 0,
+  "new_assets": 0,
+  "new_independent_patients": 0,
+  "scope": "read-only actual electronic source retrieval and prior image-reviewed evidence integration. No new visual inspection or final expert collation."
+}
