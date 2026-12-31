@@ -1,0 +1,103 @@
+{
+  "batch": "2027-01-01 02:30 CST",
+  "prior_intake": "MAINLINE_INTAKE_20261222/HCH_READY_20261223",
+  "prior_marker_source": "LATER_CASES_20261224_B59/OCR_MARKERS_V1–V4.jsonl",
+  "used_assets": [
+    {
+      "filename": "SSID-13376267-YIZONG-CUIJING-V1.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/SSID-13376267_%E6%8A%98%E8%82%B1%E6%BC%AB%E9%8C%84_%E5%8D%B71.pdf",
+      "size": 28896799,
+      "sha256": "e5a2670b81086c60804bc05d5f385cdeb4588c4a965b3b9dc98b227786b94c03",
+      "pages": 140,
+      "asset_id": 929615896,
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376267-YIZONG-CUIJING-V1.pdf",
+      "license": "Public domain (Commons imageinfo LicenseShortName)",
+      "remote_size": 28896799,
+      "remote_sha256": "e5a2670b81086c60804bc05d5f385cdeb4588c4a965b3b9dc98b227786b94c03",
+      "remote_sha256_and_cmp_passed": true,
+      "local_refetch_matches_archived_sha": true
+    },
+    {
+      "filename": "SSID-13376269-YIZONG-CUIJING-V3.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/SSID-13376269_%E6%8A%98%E8%82%B1%E6%BC%AB%E9%8C%84_%E5%8D%B73.pdf",
+      "size": 23312107,
+      "sha256": "32231fa2839732081356ff423e83e6d4760e160c4c977a02f137ee6e3ec98ecc",
+      "pages": 108,
+      "asset_id": 929616886,
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376269-YIZONG-CUIJING-V3.pdf",
+      "license": "Public domain (Commons imageinfo LicenseShortName)",
+      "remote_size": 23312107,
+      "remote_sha256": "32231fa2839732081356ff423e83e6d4760e160c4c977a02f137ee6e3ec98ecc",
+      "remote_sha256_and_cmp_passed": true,
+      "local_refetch_matches_archived_sha": true
+    },
+    {
+      "filename": "SSID-13376270-YIZONG-CUIJING-V4.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/SSID-13376270_%E6%8A%98%E8%82%B1%E6%BC%AB%E9%8C%84_%E5%8D%B74.pdf",
+      "size": 25698341,
+      "sha256": "e1c742e83ba2cc6c6283adcde6c6b9a31b91520baa4e6f3ac2b8ef9162e70024",
+      "pages": 128,
+      "asset_id": 929617408,
+      "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376270-YIZONG-CUIJING-V4.pdf",
+      "license": "Public domain (Commons imageinfo LicenseShortName)",
+      "remote_size": 25698341,
+      "remote_sha256": "e1c742e83ba2cc6c6283adcde6c6b9a31b91520baa4e6f3ac2b8ef9162e70024",
+      "remote_sha256_and_cmp_passed": true,
+      "local_refetch_matches_archived_sha": true
+    },
+    {
+      "filename": "HCH-06024.pdf",
+      "size": 72665554,
+      "sha256": "034c067c0fdc612bd5ee594c218ecf0d2e12ba75831c09ee1953e83a8bea2f5f",
+      "pages": 300,
+      "asset_id": 884018482,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/NCL-06024_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88.pdf",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a02-20261215-v1",
+      "local_refetch_matches_archived_sha": true
+    }
+  ],
+  "actual_image_read": {
+    "YZ1": [
+      113,
+      120,
+      121,
+      122,
+      126,
+      127
+    ],
+    "YZ3": [
+      60,
+      64,
+      65,
+      84
+    ],
+    "YZ4": [
+      6,
+      7,
+      9,
+      10,
+      11
+    ],
+    "HCH": [
+      70,
+      75,
+      76,
+      80,
+      230,
+      231,
+      233,
+      234,
+      253,
+      254,
+      273,
+      274
+    ]
+  },
+  "notes": "限定页定向实读及邻段；不以渲染数或页数当作整卷覆盖。V4 共享结局既有明确QA记录，未另制重复纠正。原件已私库正式归档；本次SHA匹配，不重传。早源四库电子比对，非早本实体逐字校。",
+  "counts": {
+    "existing_hch_ids": 9,
+    "proposed_text_revisions": 4,
+    "confirmed_new_independent_patients": 0,
+    "new_original_assets": 0
+  }
+}
