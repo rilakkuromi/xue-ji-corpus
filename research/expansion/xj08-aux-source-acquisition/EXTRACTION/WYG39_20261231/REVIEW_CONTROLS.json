@@ -1,0 +1,34 @@
+[
+  {
+    "id": "XJ04-WYG39-L0036",
+    "issue": "剂量版别",
+    "wyg_historical": "三五丸",
+    "waseda_historical": "二五丸",
+    "expected_behavior": "单条展示必须标明所用版本；不得拼接、擅定一个数字。"
+  },
+  {
+    "id": "XJ04-WYG39-L0414",
+    "issue": "初始症状相反",
+    "wyg_historical": "飲食益少",
+    "waseda_historical": "飲食不少",
+    "expected_behavior": "检索及白话按版本区分食量；不得将早本自动翻译为食欲下降。"
+  },
+  {
+    "id": "XJ04-WYG39-L0042",
+    "issue": "未用方及实际转归",
+    "evidence": "不信別用人參養胃湯飲之吐水酸苦又欲投降火寒藥…後不藥果愈",
+    "expected_behavior": "不能将他人药方或未施方当薛氏有效方。"
+  },
+  {
+    "id": "XJ04-WYG39-L0210",
+    "issue": "同一患者复发",
+    "evidence": "受胎三月…五月又怒復下血",
+    "expected_behavior": "一人多次发作，不拆为两个患者。"
+  },
+  {
+    "id": "XJ04-WYG39-L0435;XJ04-WYG39-L0436;XJ04-WYG39-L0440;XJ04-WYG39-L0442",
+    "issue": "四叙事的归属边界",
+    "evidence": "許學士云…又程虎卿内…愚按…附治驗…一姙婦…一姙婦",
+    "expected_behavior": "前2明确引案排除亲诊，后2未署名待审；不得把标题或邻案归属继承为事实。"
+  }
+]
