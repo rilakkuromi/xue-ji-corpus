@@ -1831,3 +1831,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 03:00｜黃承昊正文定點勘核（二）
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/1bce1dfff38f7553b1761e391f492dc620de4da0/research/expansion/xj08-aux-source-acquisition/EXTRACTION/YIZONG_HCH_TARGETED_II_20270101/README.md)。實讀HCH 54、66、68、69、239–242及醫宗撮精卷一99–100、106–111、卷三74–77，原件三份SHA匹配既驗私庫。九個既有源ID、三項本圖修正：B07-27補跨欄「虛症悉具」；B08-10胸發黑癍（誤藥後出現，未從所建議方而死）；B15-32「不能勝胞」非約胞，賀岳引案仍隔離。清本省略B15-30三時間、B15-33壬寅年、B15-35甲辰仲夏及外舅關係；B15-31尾間/尾閭、肺脾/肺腎並列。B08-09口旁內形吶/四庫咂待終校。0新獨立患者、0新原件、3/3遠端固定回讀完全一致。下輪優先B59尚未回圖的實質新線索（如卷一61–96、卷二或卷三其它真實個案窗口），避免反覆抄同一案；未改main/主線/XJ04。
+
+## 2027-01-01 03:30｜《醫宗撮精》卷二與黃承昊本定向補證
+
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/201f78106f95c8f7318f057b535f10a660eda3b4/research/expansion/xj08-aux-source-acquisition/EXTRACTION/YIZONG_HCH_TARGETED_III_20270101/README.md)：13個既有來源ID雙本對讀，5個字詞/句讀修正，8個互證或確認既有分層。朱紹署名/紀年在HCH保存，歸苓（疑標）、須疾發；五炁；兩處痊字；姚荃案「著肉。用」而非「著。內用」，後續死亡不能誤為治癒。HCH及撮精卷二兩既有PDF本地SHA與歷史受驗資產一致，無重傳，0新獨立患者。3/3文本遠端逐字回讀。後續針對實質漏收案文、病程/歸屬證據及接收，尚無新線索的兩指定刻本不重搜。
