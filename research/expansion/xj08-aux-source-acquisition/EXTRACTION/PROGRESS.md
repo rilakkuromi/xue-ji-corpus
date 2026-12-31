@@ -1812,3 +1812,6 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 00:30｜1509 熊氏補遺本續核方後歸屬
 - [固定交接 XIONG_FUREN4_ATTRIBUTION_20270101](https://github.com/rilakkuromi/xue-ji-corpus/blob/5a68ba60edb8429ddcfe36fd34a2af44e441b456/research/expansion/xj08-aux-source-acquisition/EXTRACTION/XIONG_FUREN4_ATTRIBUTION_20270101/README.md)。六條既有病例回接早源；L0406「安康郡太守」早源為安康郡太，前文明示黃魯直母；L0055耿夢得內人十三年砂石淋，非武尉本人；L0413文潞公與醫官李琬、初虞世方組；L0688回接B48許叔微；L0480、L0599補強已知早源。0新增獨立患者；不改凍結文案。第4冊48頁、17,851,853字節已在私庫 xj08-aux-xiong-furen4-20270101-v1 正式保存，遠端獨立cmp/SHA通過；第3冊復用，不重傳；三個交接文件固定回讀完全一致。下輪優先WYG36紫蘇飲方後尚待核的兩例，若已證早源則轉向高價值來源缺口。主線正式接收未核新增。
+
+### 2027-01-01 01:00｜1509補遺本第5冊及前案身份續補
+- [固定交接 XIONG_FUREN5_ATTRIBUTION_20270101](https://github.com/rilakkuromi/xue-ji-corpus/blob/a5a4e9910669504d0a0f07da2cbab46e42ec9fa8/research/expansion/xj08-aux-source-acquisition/EXTRACTION/XIONG_FUREN5_ATTRIBUTION_20270101/README.md)。八條既有ID覆疊：L0215薛校「予嘗治」實有1509提前補遺「予嘗見」，且每妊反覆損墜；L0378黃魯直本人實為其母安康郡太；L0324早本孕六七月瘧且前醫無效；L0705/L0706前人痢後欬逆兩例（後為許主簿）；L0347、L0375、L0050補身份/時間。0新獨立薛氏患者。第5冊66頁、24,892,929 bytes實得，私庫 asset979215425，遠端cmp/SHA通過；第4冊復用。三個交接文件逐字節回讀一致。既有L0487/L0489在前一日已有元本證據，已避免重做。下輪先查既有WYG48 L0531來源及案界、其他高價值早本增補缺口；主線接收未核新增。
