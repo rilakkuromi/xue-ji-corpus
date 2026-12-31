@@ -1,0 +1,178 @@
+{
+  "source": {
+    "file": "NCL-06248-0001.pdf",
+    "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+    "bytes": 172033050,
+    "pages": 784,
+    "source_url": "https://commons.wikimedia.org/wiki/File:NCL-06248-0001_%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9.pdf",
+    "asset_status": "existing_archived_same_bytes_do_not_reupload"
+  },
+  "original_volume": 22,
+  "page_range": [
+    661,
+    681
+  ],
+  "screened_physical_pages": 21,
+  "full_visual_screen": true,
+  "not_full_diplomatic_collation": true,
+  "chapter_ranges": [
+    [
+      "產後寒熱",
+      "661–663L"
+    ],
+    [
+      "產後頭痛",
+      "663L–664L"
+    ],
+    [
+      "產後咳嗽",
+      "665R–667L"
+    ],
+    [
+      "產後喉中氣急喘促",
+      "667L–669L"
+    ],
+    [
+      "產後口鼻起黑氣及鼻衄",
+      "669L–670R"
+    ],
+    [
+      "產後咳噫",
+      "670R–670L"
+    ],
+    [
+      "產後血崩",
+      "670L–672L"
+    ],
+    [
+      "產後月水不調",
+      "672L–674R"
+    ],
+    [
+      "產後月水不通",
+      "674R–675R"
+    ],
+    [
+      "產後四肢浮腫",
+      "675R–677R"
+    ],
+    [
+      "產後腹痛瀉利",
+      "677R–678L"
+    ],
+    [
+      "產後赤白痢",
+      "678L–681"
+    ]
+  ],
+  "physical_page_coverage": [
+    {
+      "pdf_page": 661,
+      "status": "visual_screened",
+      "finding": "卷首署臨川陳自明編、古吳薛己註；產後寒熱第一"
+    },
+    {
+      "pdf_page": 662,
+      "status": "visual_screened",
+      "finding": "寒熱論及附方，無個別新患者"
+    },
+    {
+      "pdf_page": 663,
+      "status": "visual_screened",
+      "finding": "寒熱附方；頭痛第二、愚按"
+    },
+    {
+      "pdf_page": 664,
+      "status": "visual_screened",
+      "finding": "頭痛附治驗二案及方"
+    },
+    {
+      "pdf_page": 665,
+      "status": "visual_screened",
+      "finding": "咳嗽第三、附治驗首案"
+    },
+    {
+      "pdf_page": 666,
+      "status": "visual_screened",
+      "finding": "五咳嗽候選（承前一則並四個另起），方"
+    },
+    {
+      "pdf_page": 667,
+      "status": "visual_screened",
+      "finding": "咳嗽附方、喉中氣急喘促第四"
+    },
+    {
+      "pdf_page": 668,
+      "status": "visual_screened",
+      "finding": "喘促附治驗一案及方"
+    },
+    {
+      "pdf_page": 669,
+      "status": "visual_screened",
+      "finding": "喘促方；口鼻起黑氣及鼻衄第五"
+    },
+    {
+      "pdf_page": 670,
+      "status": "visual_screened",
+      "finding": "第五末；咳噫第六；血崩第七"
+    },
+    {
+      "pdf_page": 671,
+      "status": "visual_screened",
+      "finding": "血崩附治驗二案，固經丸方"
+    },
+    {
+      "pdf_page": 672,
+      "status": "visual_screened",
+      "finding": "血崩附方、月水不調第八"
+    },
+    {
+      "pdf_page": 673,
+      "status": "visual_screened",
+      "finding": "月水不調附治驗一案及方"
+    },
+    {
+      "pdf_page": 674,
+      "status": "visual_screened",
+      "finding": "月水不通第九、附治驗一案"
+    },
+    {
+      "pdf_page": 675,
+      "status": "visual_screened",
+      "finding": "四肢浮腫第十、首案"
+    },
+    {
+      "pdf_page": 676,
+      "status": "visual_screened",
+      "finding": "浮腫第二案、方"
+    },
+    {
+      "pdf_page": 677,
+      "status": "visual_screened",
+      "finding": "浮腫方，腹痛瀉利第十一及第一案起"
+    },
+    {
+      "pdf_page": 678,
+      "status": "visual_screened",
+      "finding": "第一案末、第二案、方，赤白痢第十二題"
+    },
+    {
+      "pdf_page": 679,
+      "status": "visual_screened",
+      "finding": "赤白痢論及愚按，未見另起個案"
+    },
+    {
+      "pdf_page": 680,
+      "status": "visual_screened",
+      "finding": "赤白痢二案及方"
+    },
+    {
+      "pdf_page": 681,
+      "status": "visual_screened",
+      "finding": "附方、卷二十二終"
+    }
+  ],
+  "candidate_count": 18,
+  "new_independent_patient_count": 0,
+  "overall_independent_volume_coverage": "24/24 (18 RE35 + 6 AUX) first visual screen only; not final collation or formal intake"
+}
