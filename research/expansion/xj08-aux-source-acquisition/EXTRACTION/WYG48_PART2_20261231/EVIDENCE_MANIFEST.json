@@ -1,0 +1,65 @@
+{
+  "frozen_candidates": {
+    "ref": "f12f3d1f225336c576fce03026c8b88e6089d687",
+    "path": "research/expansion/xj04-furen-liangfang/re18/candidate_cases.jsonl",
+    "rows_1_based": [
+      20,
+      71
+    ]
+  },
+  "ncl_matches": {
+    "ref": "f12f3d1f225336c576fce03026c8b88e6089d687",
+    "path": "research/expansion/xj04-furen-liangfang/re25/volume24_case_matches.jsonl"
+  },
+  "wyg_asset": {
+    "file": "CADAL06040579.djvu",
+    "asset_id": 977812517,
+    "sha256": "9fc07b010cb769bdcb086cc3f1aec3b54eac5784027ac0114cf947a28e2dbefc",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wyg47-48-20261231-v1"
+  },
+  "wyg_images": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    82,
+    83,
+    84,
+    85,
+    86,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    131,
+    132,
+    133,
+    134
+  ],
+  "ncl_reread_pdf_pages": [
+    716,
+    717,
+    718,
+    722,
+    732,
+    738,
+    739,
+    740,
+    746
+  ],
+  "previous_verified_asset_run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52960874704",
+  "new_asset_count": 0,
+  "case_count": 52,
+  "new_independent_patient_count": 0
+}
