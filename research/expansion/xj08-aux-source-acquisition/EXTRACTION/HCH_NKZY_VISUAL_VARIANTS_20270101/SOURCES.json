@@ -1,0 +1,64 @@
+{
+  "review_at": "2027-01-01T04:30:00+08:00",
+  "records": 10,
+  "new_independent_cases": 0,
+  "new_asset_uploads": 0,
+  "sources": [
+    {
+      "file": "HCH-06024.pdf",
+      "pages": 300,
+      "bytes": 72665554,
+      "sha256": "034c067c0fdc612bd5ee594c218ecf0d2e12ba75831c09ee1953e83a8bea2f5f",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/HCH-06024.pdf",
+      "asset_id": 884018482,
+      "reviewed_pages": [
+        50,
+        51,
+        112,
+        113,
+        114
+      ]
+    },
+    {
+      "file": "NCL-06248-0008.pdf",
+      "pages": 106,
+      "bytes": 26304363,
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "existing_archive": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0008.pdf.part000",
+      "reviewed_pages": [
+        10,
+        11,
+        31,
+        32
+      ]
+    },
+    {
+      "file": "NCL-06248-0014.pdf",
+      "pages": 48,
+      "bytes": 11427465,
+      "sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/NCL-06248-0014_%E5%8F%A3%E9%BD%92%E9%A1%9E%E8%A6%81.pdf",
+      "existing_archive": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0014.pdf.part000",
+      "reviewed_pages": [
+        17
+      ]
+    },
+    {
+      "file": "NAJDA-301-0018.pdf",
+      "pages": 49,
+      "bytes": 13211131,
+      "sha256": "3dd11655437a4aec28b2713280c962464cf68f8f8b5c00ab3562375a36183013",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NAJDA-301-0018_%E8%96%9B%E7%AB%8B%E6%96%8E%E5%8C%BB%E6%8C%89%E5%86%85%E7%A7%91%E6%91%98%E8%A6%81.pdf",
+      "asset_id": 948386980,
+      "existing_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-lufu-neike-20261227-v1",
+      "reviewed_pages": [
+        8,
+        9,
+        20,
+        21
+      ]
+    }
+  ],
+  "note": "既有原件下载/本地字节散列比对，不重新验收全部原件或重复归档。页码为PDF物理页，R/L为右/左半叶。"
+}
