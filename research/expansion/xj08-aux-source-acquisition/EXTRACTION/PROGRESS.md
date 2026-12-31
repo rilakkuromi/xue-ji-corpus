@@ -1770,3 +1770,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-31 19:00｜四庫41–44 57條回圖；17–22六卷87案雙見證索引
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/474faebe00e634acfc5da48ea69850d299aaf097/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WYG41_44_VARIANTS_20261231/README.md)。實讀卷41–44全部57個固定候選所在56幅，與18:30卷45–46的30條合計87個ID均有四庫+承應圖位，雙見證索引唯一87條，未更動舊資料或新增獨立患者。實證WYG44 L0096原印淋瀝支持電子缺碼；WYG44 L0301、WYG43 L0323原印攣（電子孿），WYG42 L0155後方加茯苓/承應茯神，WYG43 L0405四庫原印而症後復作/承應而痊後復作，確認電子說法非單純轉錄誤識；WYG43 L0379本事方引用及一般警語、真實死亡結局分開。取得並新增私庫CADAL06040577全148幅3846556 bytes，[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wyg40-43-20261231-v1)，Private、去重、SHA及遠端獨立cmp通過，[驗收](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52952621248)；既有CADAL06040578不重傳。5/5交付遠端逐字回讀一致；主線HEAD a3d682a79bab272482e6c7911f32aaa41496ac79，未見正式接收。不改main/主線/XJ04。下輪可收尾WYG40古代引案和RE35跨卷引用未決定位，接續明確實質缺口，不重做87案。
+
+
+## 2026-12-31 19:30｜跨卷引用與卷40古代引案回圖
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/b3ede0c39f5b70e0800f4d35b16569c39cd8f87e/research/expansion/xj08-aux-source-acquisition/EXTRACTION/CROSSREF_FUREN_20261231/README.md)。實讀承應本28頁及四庫卷40第3–6幅，10引用及1舊案：3既有電子回接獲雙端原圖，5病人定位仍未決、2僅能回接章節（不臆補孕產狀態）；河陽公主由南山道人進方，未記公主服後轉歸，非薛己親診。卷9繭唇/電子繭蜃且括注瘰癧第一症，保留衝突、不得強連；月經腹痛案生子一年後復發，避免只呈現改善。卷24腹中結塊短引與卷20 L0301已雙端原圖核實，血鼈係患者誤認非確診。3/3交付遠端逐字回讀一致，0新獨立病人，不重傳原圖、不修改 main/XJ04/主線。下輪優先四庫卷47–48原圖補證與高價值治療/結局語義異讀，先查既有私庫資產，再分連續大段回圖。
