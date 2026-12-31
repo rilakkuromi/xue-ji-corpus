@@ -1,0 +1,56 @@
+{
+  "as_of": "2027-01-01T01:35:00+08:00",
+  "sources": [
+    {
+      "title": "家居醫錄二種第2冊，保嬰粹要",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/NLC011-411999029543-1236_%E5%AE%B6%E5%B1%85%E9%86%AB%E9%8C%84%E4%BA%8C%E7%A8%AE_%E7%AC%AC2%E5%86%8A.pdf",
+      "public_scan_current_bytes": 37627842,
+      "public_scan_current_sha256": "b01f1dd7d3c9d54636a449a4bc9a820adcd3202a58e7514f9914ae3e9c917c17",
+      "pages": 109,
+      "actual_read": "52L題署概覽；54L–55R三案詳讀；53–57概覽",
+      "prior_archived_asset": {
+        "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b28-20261223-v1",
+        "asset_id": 926692862,
+        "bytes": 37627803,
+        "sha256": "f9ecf908080702d66e024b5356722aff9b31890b2ce809d1157c637fda4f2060",
+        "verified_workflow": 51283772573
+      },
+      "note": "公開現取PDF較既有私庫原件多39 bytes，雖頁數及所見版面定位一致，不宣稱哈希相同，未證明其為不同版，不另傳；保留固定已驗原件與公開現取來源雙入口。"
+    },
+    {
+      "title": "四庫薛氏醫案卷47–48",
+      "asset_id": 977812517,
+      "sha256": "9fc07b010cb769bdcb086cc3f1aec3b54eac5784027ac0114cf947a28e2dbefc",
+      "actual_reread": [
+        100,
+        101,
+        105,
+        106,
+        177,
+        178,
+        179
+      ],
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wyg47-48-20261231-v1"
+    },
+    {
+      "title": "臺北國圖承應本婦人良方 NCL-06248-0001.pdf",
+      "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+      "actual_reread": [
+        730,
+        732
+      ],
+      "prior_witnesses": [
+        750,
+        767
+      ]
+    },
+    {
+      "title": "Kanripo四庫電子全文",
+      "ref": "051f31b57f1d75235813ede19ab715293d124598",
+      "url": "https://github.com/kanripo/KR3e0070/tree/051f31b57f1d75235813ede19ab715293d124598",
+      "scope": "1–25卷定向8字片段召回；人工對讀選定行，不宣稱全卷無重出。卷3、14、15、18、21本輪未看對應圖。"
+    }
+  ],
+  "new_assets": 0,
+  "formal_intake": false
+}
