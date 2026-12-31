@@ -1801,3 +1801,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2026-12-31 23:00｜四庫卷32餘49條，59/59候選圖證入口
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/69d0feb3912d6d1f40cc9425488d30a56f9803b9/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WYG32_REMAINING_20261231/README.md)。實讀41幅候選原圖及卷端、承應15頁選擇對讀；10舊完整圖證沿用，49本輪（48首次四庫回圖，L0459此前局部已見本輪完整雙本再讀）。L0246承應原定位341–343修正為341L；L0941而瘥後的若陰中有蟲為獨立泛論，清肝解熱/解鬱版差；L0191及L1046條件警語/一般論述不入患者實況。L0607群體死亡非個體患者；L0453不信余言後不起與沈妻治愈分別。L0303/0388兩版均分列近同患者敘事，病期/劑數及尾不同，待查重；史玄年母L0459及WYG31 L1005同人候選不同病程。原圖SHA完全一致，不重傳，4/4固定交付遠端逐字回讀。0新獨立患者、未正式接收，不改main/XJ04/主線。下一輪核WYG33–35原圖差集或RE31原圖缺口，已讀不重做。
+
+
+## 2026-12-31 23:30｜RE31最後3條原圖及宋代之前源；504缺圖候選接收索引
+[固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/531a53cd6019e803f70f37feee867d94f594c814/research/expansion/xj08-aux-source-acquisition/EXTRACTION/FUREN_RE31_ADDENDA_AND_INTAKE_20261231/README.md)。原陳自明本卷三6a/b、28a圖證（CADAL06045117第50/51/94幅）實見武士由隨行醫官處置、馬觀文妻曹氏開慶己未年七月，均前代來源；L1140/L1142同一婦人重疊ID，陳本有僕投及另外男子，薛校省略後者。薛校四庫32/128–129、承應98R/145L均實讀；原案及引案不計薛己親診。新完整原件308幅13892311 bytes已正式[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-song-furen-2-4-20261231-v1)，[獨立復取cmp/SHA通過](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/52991605061)，既有薛校不重傳。429/429新凍結候選清單與圖證索引逐ID差集0，另75歷史缺圖，合504唯一ID接收索引，107歷史已核另沿用，不把首輪回圖當逐字終校。5/5固定文件逐字回讀一致，0新增獨立薛案，不改main/XJ04/主線、未正式接收。下一輪不再重做本504條；查漏具體原文/歸屬疑點，優先高價值早源完整患者敘事或既定尚缺醫籍。
