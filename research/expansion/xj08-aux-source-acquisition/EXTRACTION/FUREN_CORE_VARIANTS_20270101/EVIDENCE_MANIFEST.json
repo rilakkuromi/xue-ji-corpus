@@ -1,0 +1,87 @@
+{
+  "round": "2027-01-01 02:00 CST",
+  "previous": "79c5098993efce6103c5808fd726f2f84a441acb",
+  "sources": [
+    {
+      "catalog": "NCL-06248-0009",
+      "title": "女科撮要",
+      "pages": 116,
+      "bytes": 28822686,
+      "sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/NCL-06248-0009_%E5%A5%B3%E7%A7%91%E6%92%AE%E8%A6%81.pdf",
+      "fixed_link": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0009.pdf.part000",
+      "read_pages": [
+        10,
+        35,
+        36,
+        40,
+        41,
+        42
+      ],
+      "sha_verification": "matches prior accepted exact bytes"
+    },
+    {
+      "catalog": "NCL-06248-0005",
+      "title": "外科樞要",
+      "pages": 201,
+      "bytes": 50231558,
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "asset_id": 866037026,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "read_pages": [
+        49,
+        69,
+        85,
+        86,
+        122,
+        123
+      ],
+      "sha_verification": "matches prior accepted exact bytes"
+    },
+    {
+      "catalog": "CADAL06040579",
+      "title": "四庫卷48",
+      "sha256": "9fc07b010cb769bdcb086cc3f1aec3b54eac5784027ac0114cf947a28e2dbefc",
+      "asset_id": 977812517,
+      "read_original_pages": [
+        75,
+        116,
+        117,
+        143,
+        186,
+        187,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209
+      ],
+      "prior_round_reuse": [
+        177,
+        178,
+        179
+      ]
+    },
+    {
+      "catalog": "NCL-06248-0001",
+      "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+      "read_pages": [
+        750,
+        767,
+        771,
+        780,
+        781
+      ],
+      "earlier_witness_locator_reused": true
+    }
+  ],
+  "scope": {
+    "xj04_unique_ids": 20,
+    "core_unique_ids": 21,
+    "new_independent_patients": 0,
+    "new_assets": 0,
+    "formal_intake": false
+  },
+  "note": "所有配套白話為固定原有譯文引用，不改正文。原圖證據支持具體差異及兩端匹配，但不等於逐字終校/正式同一患者認定。"
+}
