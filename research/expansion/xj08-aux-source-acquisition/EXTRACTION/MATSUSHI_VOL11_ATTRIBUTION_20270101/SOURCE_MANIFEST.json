@@ -1,0 +1,56 @@
+{
+  "round": "2027-01-01 20:00 CST",
+  "late": {
+    "book": "松氏暦筆倭漢嬰童醫按會萃",
+    "volume": 11,
+    "file": 10,
+    "asset_id": 940036898,
+    "bytes": 7359938,
+    "sha256": "e8f1134f88859cec6ba8542053a78c59cee83265c68bfc8b0c79a1fc80bfebca",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-matsushi1950249-20261225-v1",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e2/NAJDA-195-0249_%E6%9D%BE%E6%B0%8F%E6%9A%87%E7%AD%86%E5%80%AD%E6%BC%A2%E5%AC%B0%E7%AB%A5%E5%8C%BB%E6%8C%89%E4%BC%9A%E8%90%8310.pdf",
+    "prior_independent_verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51771471441",
+    "read_pages": [
+      5,
+      6,
+      8,
+      9,
+      11,
+      14,
+      17,
+      19,
+      20
+    ],
+    "prior_data": "https://github.com/rilakkuromi/xue-ji-corpus/blob/987c69b956c4811cf0e21178d94d180e16c04ec8/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B10_CASES.jsonl"
+  },
+  "early": {
+    "catalog": "NCL06016",
+    "book": "保嬰撮要嘉靖本",
+    "asset_id": 944917514,
+    "bytes": 255548920,
+    "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-baoying-ncl-20261226-v1",
+    "actual_read_pages": [
+      425,
+      426,
+      427,
+      428,
+      444,
+      445,
+      446,
+      463,
+      464,
+      669,
+      670,
+      671
+    ],
+    "early_fulltext_ref": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+    "path_template": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_{volume}.txt",
+    "text_upstream": "https://github.com/kanripo/KR3e0070",
+    "license": "CC BY-SA 4.0, retain Kanripo attribution; per XJ03 rights records",
+    "existing_ids": "B10_VOL9_BLEEDING_WORM_HERNIA and B15_VOL12_REMAINING referenced by OVERLAYS; 061/062 other positions given by exact source lines, not assigned new IDs"
+  },
+  "no_new_original_asset": true,
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "source_method": "既驗原件完整SHA重核，公版晚本重取；本次渲染並讀指定頁。頁碼為PDF物理頁，R/L為右左半葉；常見異體轉寫，非終校，疑字標記。"
+}
