@@ -1960,3 +1960,8 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/4ba3579a5829399b30aa989ea7e144cc2852209a/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GJYT_DANXI_WKXF_SOURCE_20270101/README.md)。新增公版内閣文庫301-0002下冊124頁37,340,237 bytes（館目承应二年校本，实物有慶州刊记，不当成明成化原刊），[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-danxi-1830-20270101-v1) Asset983164696、[Action53126258477](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53126258477)独立重下载cmp/SHA成功；既有兩件同SHA复用。
 - 7条完整来源覆叠（5旧B02、2伴随段，非新增患者）。80-522 旧疑王案，纂要80R、理例119R及準繩〔丹〕组证丹溪系引案，已得酒/以酒得、台芎/川芎保留。81-045早1538卷四10L具滁州于侍御，非只见汪书；92-094早卷四11R初病及复诊三十餘劑、汪三十餘貼、晚二十劑，口目/头目和颈额/头额区别。两早薛书治验仍不自动署亲诊。80-383/384汪印93L–94R两妇分治共享案尾；81-047/048纂要75L丹溪两背疽患者分立，四斤淋病 vs 十五六斤复发；后者两期非两人。旧卢氏何侍郎女仍排除薛亲诊，新见汪匿名不重复计。
 - 三固定交付逐字读回一致，0新确认独立患者，主线B87仍无正式接收，不改main/XJ04/主线。下轮优先尚缺全文或具体新案源，不重做此7条，不泛搜两受阻本。
+
+### 2027-01-01 19:00｜松氏成童案文本沿用及痘疹論與女科早源
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/9659e1170bb16fe155812619952699dd6435c422/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_SOURCE_REUSE_20270101/README.md)。5條完整來源覆疊，新增此前未索引松氏成童敘事，原圖27R–L松氏而非徐氏，後半與丹溪早案高度重合且晚本增前後情節，排除薛親診，不強認實際同一患者；丹溪痘後拘攣晚案與萬氏一般方論共享文句，非證實親診，元氣乏非元氣之。女患三期尿血早晚原圖回接CORE XJ-NKCZ-C-V1-P069-1，徹夜原讀及初次改善程度、尿血/痛均分存；兩足/手足及蕪黃仁疑字不靜默正規化；十五歲與難哺乳皆印見、早書兩相近段不可輕合。
+- 新增公版《痘疹世醫心法》第3冊66頁20,133,609 bytes，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-dou-1900-20270101-v1) Asset983295150，[Action53129611353](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53129611353)遠端獨立重下載cmp/SHA成功；松氏及女科原件復用。10部電子書定向人名49命中，未确认新增患者，非全書人工覆蓋。
+- 3/3固定交付逐字回讀相同，0新確認獨立患者，主線B87無正式接收；不改main/XJ04/主線。下一輪只接確有全文或歸屬缺口的線索，不重作本5條。
