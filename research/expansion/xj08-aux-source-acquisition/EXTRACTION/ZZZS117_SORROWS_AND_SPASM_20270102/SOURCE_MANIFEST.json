@@ -1,0 +1,35 @@
+{
+  "round": "2027-01-02 01:00 UTC+08",
+  "new_original": {
+    "filename": "CADAL06053027.djvu",
+    "pages": 185,
+    "bytes": 5233402,
+    "sha1": "0808a1aa9849c557b369cd60f89b1110762cd068",
+    "sha256": "cffc6fdba60b10ff3638e508472e06cee0429002eef676899abccd5d31f7ada2",
+    "rights": "Commons Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:CADAL06053027_證治準繩·卷一百十六~卷一百十七.djvu",
+    "asset_id": 984846483,
+    "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zzzs117-0100-20270102-v1/CADAL06053027.djvu",
+    "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53170030363",
+    "actual_images": "147–150, 175–183; only 14 complete selected case passages transcribed; not whole chapters"
+  },
+  "reused": {
+    "filename": "wksy-ncl-0005.pdf",
+    "asset_id": 866037026,
+    "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+    "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/wksy-ncl-0005.pdf",
+    "read": "132–134,139–141",
+    "local_sha_matches_prior_verified": true
+  },
+  "electronic": {
+    "source": "https://github.com/kanripo/KR3e0078/blob/1c2e07fc6926d414b27425a2edc3865776cfc3a4/KR3e0078_117.txt",
+    "blob": "d4d135c0fef1cd7cf35549cd03d01966b09470ec",
+    "blob_verified": true
+  },
+  "frozen": [
+    "https://github.com/rilakkuromi/xue-ji-corpus/blob/93cf8fc2e3cf5cff16a939afc18d975f8ca6b661/research/vernacular_full_core_v1/batches/VFC-B031.jsonl#L4-L7",
+    "https://github.com/rilakkuromi/xue-ji-corpus/blob/a595372fd66fd20d3572d6a54546a2ae269bcaef/research/vernacular_full_core_v1/batches/VFC-B032.jsonl#L3-L12"
+  ],
+  "mainline": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "formal_acceptance": false
+}
