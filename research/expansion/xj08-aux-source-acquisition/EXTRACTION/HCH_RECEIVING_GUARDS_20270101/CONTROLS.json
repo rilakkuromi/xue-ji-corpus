@@ -1,0 +1,282 @@
+{
+  "base": {
+    "ref": "3bc407072e178f3270a5196edc254453c017aadc",
+    "directory": "MAINLINE_INTAKE_20261222/HCH_READY_20261223",
+    "records": 369,
+    "full_text_or_commentary": 365,
+    "pointer": 4
+  },
+  "patch_0400": {
+    "ref": "528834651fc5a43fafb6c010f4612f71788044de",
+    "directory": "HCH_PATCH_INTAKE_20270101",
+    "records": 59
+  },
+  "visual_0430": {
+    "ref": "773220d56b5cf2e85261a40c33577ebbe5b92c99",
+    "file": "HCH_NKZY_VISUAL_VARIANTS_20270101/VISUAL_OVERLAY.jsonl",
+    "records": 10
+  },
+  "parallel_0500": {
+    "ref": "7207dfc1c909bff15c8183bab4c37e2209cf9609",
+    "file": "MYZZ_HCH_BLEEDING_SOURCE_20270101/SOURCE_PASSAGES.jsonl",
+    "records": 6,
+    "hch_existing": 4
+  },
+  "pdf": {
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/HCH-06024.pdf",
+    "asset_id": 884018482,
+    "bytes": 72665554,
+    "sha256": "034c067c0fdc612bd5ee594c218ecf0d2e12ba75831c09ee1953e83a8bea2f5f",
+    "pages": 300
+  },
+  "stats": {
+    "rows_with_missing": 161,
+    "added_content_page_links": 178,
+    "legacy_whole_pdf_only": 53,
+    "all_content_page_relationships_after": 496,
+    "excluded_context_pages": 7,
+    "patch_union": 69,
+    "pointer_rows_with_missing": 4,
+    "confirmed_new_independent_patients": 0
+  },
+  "visual_recheck": {
+    "pages": [
+      82,
+      83,
+      84,
+      112,
+      113,
+      114,
+      177,
+      178,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      212,
+      213,
+      214,
+      254,
+      255,
+      256
+    ],
+    "note": "实际渲染23页检查三处物理跨度、两处重扫、非正文封面、案尾；其余记录由固定页定位生成跳转，非逐页再校。"
+  },
+  "controls": [
+    {
+      "source_record_id": "HCH-S2-B13-03",
+      "must_order": [
+        "姚荃",
+        "著肉。用",
+        "頓退",
+        "後復作",
+        "吐穢膿而歿"
+      ],
+      "must_not": [
+        "著。內用"
+      ],
+      "required_pages": [
+        177,
+        178
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B10-07",
+      "must_order": [
+        "己卯春二月",
+        "第三日",
+        "第七日",
+        "十一日吐苦，心脈",
+        "至六十日",
+        "得痊"
+      ]
+    },
+    {
+      "source_record_id": "HCH-B02-12",
+      "must_order": [
+        "二季",
+        "步履",
+        "臥床月餘",
+        "而安"
+      ],
+      "must_not": [
+        "二年",
+        "少履"
+      ],
+      "required_pages": [
+        114
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B07-21",
+      "must_order": [
+        "赤暈",
+        "當用",
+        "治之"
+      ],
+      "must_not": [
+        "而愈"
+      ],
+      "required_pages": [
+        50,
+        51
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B17-T19",
+      "must_order": [
+        "花蕊石散",
+        "獨參湯",
+        "補中益氣六味地黃",
+        "全愈"
+      ],
+      "parallel_key": "MYZZ-V1-L561",
+      "parallel_required": [
+        "花蕊石",
+        "貝母茯苓"
+      ],
+      "must_not": [
+        "貝母茯苓"
+      ]
+    },
+    {
+      "source_record_id": "HCH-S2-B17-T20",
+      "must_order": [
+        "一男子吐血遇勞即作",
+        "服之而愈"
+      ],
+      "must_not": [
+        "張東谷"
+      ],
+      "parallel_key": "MYZZ-V1-L559"
+    },
+    {
+      "source_record_id": "HCH-S2-B17-T21",
+      "must_order": [
+        "張東谷",
+        "吐血頓止"
+      ],
+      "parallel_key": "MYZZ-V1-L567"
+    },
+    {
+      "source_record_id": "HCH-S2-B10-09",
+      "pointer_only": true,
+      "required_pages": [
+        112,
+        113,
+        114
+      ],
+      "target_count": 5
+    }
+  ],
+  "local_dry_run": {
+    "results": [
+      {
+        "id": "HCH-S2-B13-03",
+        "pass": true,
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HCH-S2-B10-07",
+        "pass": true,
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HCH-B02-12",
+        "pass": true,
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HCH-S2-B07-21",
+        "pass": true,
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HCH-S2-B17-T19",
+        "pass": true,
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HCH-S2-B17-T20",
+        "pass": true,
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HCH-S2-B17-T21",
+        "pass": true,
+        "flags": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "HCH-S2-B10-09",
+        "pass": true,
+        "flags": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ],
+    "negative_old_overwrite_rejected": true,
+    "mainline_import_executed": false
+  }
+}
