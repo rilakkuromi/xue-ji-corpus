@@ -1,0 +1,104 @@
+{
+  "checked": "2027-01-01T18:36:00+08:00",
+  "assets": [
+    {
+      "name": "NAJDA-301-0002-2.pdf",
+      "book": "新鋟丹溪先生医書纂要 下冊，盧和纂注；内閣文庫301-0002，馆目承应二年（1653）校本；121–122有朝鲜慶州刊記及重校正题署，勿将具体实物误认明成化原版",
+      "catalog": "https://www.digital.archives.go.jp/file/1084303",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NAJDA-301-0002_%E6%96%B0%E9%8B%9F%E4%B8%B9%E6%B8%93%E5%85%88%E7%94%9F%E5%8C%BB%E6%9B%B8%E7%BA%82%E8%A6%812.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:NAJDA-301-0002_新鋟丹渓先生医書纂要2.pdf",
+      "pages": 124,
+      "bytes": 37340237,
+      "sha256": "2415ef1c21096687ab4c6bb3aa9630149d8201cf4fc9504d7d9edf1aa12c0b69",
+      "sha1": "016806f0979bd28b9181e78af33537f85ddf5ed2",
+      "rights": "Commons Public domain; SHA1 and bytes match; official metadata CC0 and publicly accessible",
+      "private_asset": 983164696,
+      "remote_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-danxi-1830-20270101-v1/NAJDA-301-0002-2.pdf",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53126258477",
+      "read_pages": [
+        1,
+        69,
+        70,
+        71,
+        73,
+        74,
+        75,
+        76,
+        78,
+        79,
+        80,
+        81,
+        121,
+        122
+      ],
+      "status": "new archive, independent remote download cmp and SHA verified"
+    },
+    {
+      "name": "WKXF-3.pdf",
+      "pages": 19,
+      "bytes": 6779803,
+      "sha256": "27736ad3c0ce956f85751cc18fec7abe3af89491c85c5d340a8c09fb12844dd5",
+      "private_asset": 884019975,
+      "remote_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/WKXF-3.pdf",
+      "read_pages": [
+        10,
+        11
+      ],
+      "status": "prior archive exact hash reused"
+    },
+    {
+      "name": "NCL06028.pdf",
+      "pages": 313,
+      "bytes": 113125465,
+      "sha256": "127849a80b5ce7b6b4ec95405ef1a4c4c35f59073830073d877df471e6cce0cd",
+      "prior_archive_manifest": "https://github.com/rilakkuromi/xue-ji-corpus/blob/142df5b0b418b5667e65313a2b3619b923164004/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B18/SOURCE_MANIFEST.json",
+      "read_pages": [
+        93,
+        94,
+        119,
+        120
+      ],
+      "status": "prior archive exact hash reused"
+    }
+  ],
+  "electronic": [
+    {
+      "title": "證治準繩_瘍醫",
+      "url": "https://jicheng.tw/tcm/book/證治準繩_瘍醫/index.html",
+      "sha256": "da69da242ca1bce8b5bc5afcfad4fd1e7f0f369293c5f8fc9562e7123a0e9238",
+      "dom_zero_based": [
+        2504,
+        2553
+      ]
+    },
+    {
+      "title": "古今醫統大全",
+      "url": "https://jicheng.tw/tcm/book/古今醫統大全/index.html",
+      "sha256": "03ab458ae76eaf2243389e1c7ee20db6735629a390691b8435714382ba90ba87",
+      "dom_zero_based": [
+        19569,
+        19570,
+        19708,
+        19780,
+        19782,
+        19783
+      ]
+    },
+    {
+      "title": "續名醫類案",
+      "url": "https://jicheng.tw/tcm/book/續名醫類案/index.html",
+      "sha256": "09d1e9ad88b1b2e7e7907b107d9d9244762c1691cb6066b6b4432eee2ab325c6",
+      "dom_zero_based": [
+        5532
+      ]
+    },
+    {
+      "title": "新鋟丹溪先生醫書纂要",
+      "url": "https://www.shidianguji.com/zh/book/NA07862/chapter/1kye1wki1o08k",
+      "role": "定向检索，不归档现代电子整理；文字符合原图后自行首录"
+    }
+  ],
+  "mainline_checked": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "mainline_intake": "no formal acceptance evidenced",
+  "new_independent_case_count": null
+}
