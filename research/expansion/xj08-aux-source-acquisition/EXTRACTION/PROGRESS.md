@@ -1973,3 +1973,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 20:00｜松氏卷十一：先兄、紀年及晚署衝突
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/aec6b8d5d436977b2e7c347f2a29e5282ea0e427/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL11_ATTRIBUTION_20270101/README.md)。15來源覆疊（13既有晚源段、2此前未索引完整晚源），14強平行、1拒絕合人。五歲小便不利早晚實圖**均為先兄非先兒**，不可徑歸薛親診；十四歲吐痰如湧非如湯。晚癸丑歲置案首，早為而安後群體通述；勿反填紀年。晚17R–L新增明署松氏犀角消毒飲案，早嘉靖669L同案症狀及轉歸，另松氏承前癍痛童子同早L0506，署名衝突不作新患者；晚20R墜秋千案追回早671R–L，二/三日與必/方勝疑字保留。兩母子三期與父母錯誤下藥等分層。兩件既驗原件SHA一致復用，9晚物理頁與12早物理頁實讀，3/3固定遠端逐字回讀一致；0新增確認獨立患者，0新原件。主線仍B87無正式接收，未改main/主線。下輪不再做松氏卷八/十一已覆疊本組，轉其他確切原文缺口或早源歸屬，不泛搜受阻兩本。
+
+
+### 2027-01-01 20:30｜《赤水元珠》陰瘡疑案回宋寇宗奭，另四案原圖對讀
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/b00450c2ebaf74d7007a5695beb0b5d63db023dd/research/expansion/xj08-aux-source-acquisition/EXTRACTION/CHISHUI_BENCAO_ATTRIBUTION_20270101/README.md)。B02原未匹配第47段實找元刊《本草衍義》PDF66右至左完整正文，目錄署寇宗奭；《醫學綱目》〔衍〕及《證治準繩》〔寇〕互證。晚本置薛氏陰瘡論下但另起一婦，不能歸薛親診；早本二十日愈後不禁酒果患內痔，晚本省後續，不可只作全期治癒。另原圖核39、40、46、52四既有XJ04 ID：清脾火升肝氣/早清肝火升脾氣、兩患者案界及復發、甘草/生草、全愈/電子痊愈、交接便血出/早出血非大便出血、條件通論。5條完整覆疊，0確認新增獨立患者。2公版新原件341頁幅54,555,829 bytes，私庫[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-bcyy-2030-20270101-v1) Asset983658211/983659633，[Action53138986415](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53138986415)独立重下载cmp/SHA成功；3/3固定文件逐字回讀一致。主線仍B87未正式接收，不改main或XJ04。下一輪不重查此五條、松氏卷八/十一或受阻指定本，轉確有新全文或归属缺口。
