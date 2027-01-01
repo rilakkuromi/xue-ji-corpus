@@ -1926,3 +1926,8 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 15:00｜《不居集》四冊實印追證：轉詢、誤治、年齡、結局
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/b83573f3e57f9299957ee0be9196e7176b9cdbe2/research/expansion/xj08-aux-source-acquisition/EXTRACTION/BUJU_PRINT_B02_20270101/README.md)。新取得並歸檔SSID-12680104–107四冊472頁197,331,927 bytes；Private [Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-buju-1500-20270101-v1) 982359828/982360490/982361426/982362698，[Action53104422176](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53104422176)四件實際重下載cmp與SHA通過。18條完整實印來源（17舊B01源鍵、1高署丞新晚本位置；含他醫、泛述及同案重引），16條接既有早印/此前已驗早案。原印確認陳國華悉愈/漸愈、經云論段早本已有且反瀉/反助；張克明脾胃/脾腎及匿名省藥；朱紹末血止非電子自止、早署名；廷平張海言/廷評張汝翰及加生薑/薑桂；馬生許梅村轉詢而非直接切脈、早有再劑痊；產婦宜用/泥用/或用及前症愈甚，晚「脾血耗也」非電子耗氣；室女晚早皆十七非電子十六；富商乾結非於結；高光祿前源光祿高署丞，非新增患者。原圖首錄未終校、疑字保留、3/3遠端逐字讀回相同。0新確認獨立患者，主線B87仍無正式接收，不改main/XJ04/主線。下輪僅查不居集下集bj-020/021高價值實印及其他確切未覆蓋正文，不重作本輪18條或已歸檔六冊。
+
+### 2027-01-01 15:30｜《不居集》下集印本补证
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/c688c2d820aafcb4e9e24a34b8a901428385d0c6/research/expansion/xj08-aux-source-acquisition/EXTRACTION/BUJU_LOWER_PRINT_20270101/README.md)。第9、10册完整PDF共161页，私库独立复取SHA一致；仅归档含目标的册，不为补版本数而重复上传其他册。
+- 6条完整证据：两条B01、一页三条额外叙事（两条既有CORE，一条待归属）、一条戴人排除。腹大腳痛/腹大脇痛、胸膈作痛/作脹、复发范围等有实际原图差异；早源戴人患儿死亡，不能误归薛氏。
+- 三文件远端回读一致，0新增确认独立患者。主线未正式接收；下一步优先《女科經綸》已登记线索的底本对读，先识别是否已有实物和优先处理差异；不重复查已锁定受阻刻本。
