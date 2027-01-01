@@ -1,0 +1,49 @@
+{
+  "date": "2027-01-01T19:00:00+08:00",
+  "sources": [
+    {
+      "title": "松氏暇筆倭漢嬰童醫按會萃 卷八",
+      "sha256": "fc1a8340fd5954237f7fbbd7d3f77992a1cb88331646442b6fd54a2209db186c",
+      "pages": 48,
+      "bytes": 14619841,
+      "archive_asset": 923932773,
+      "duplicate_asset": 940034801,
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c4/NAJDA-195-0249_%E6%9D%BE%E6%B0%8F%E6%9A%87%E7%AD%86%E5%80%AD%E6%BC%A2%E5%AC%B0%E7%AB%A5%E5%8C%BB%E6%8C%89%E4%BC%9A%E8%90%837.pdf",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wakan-eido-195-0249-v3-v8-v10-v1",
+      "verified_pages": "23–30之指定半叶，已归档同SHA复用"
+    },
+    {
+      "title": "痘疹世醫心法 痘疹格致要論 第3册",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/09/NLC892-1224-209638_%E7%97%98%E7%96%B9%E4%B8%96%E9%86%AB%E5%BF%83%E6%B3%95_%E7%97%98%E7%96%B9%E6%A0%BC%E8%87%B4%E8%A6%81%E8%AB%96_%E7%AC%AC3%E5%86%8A.pdf",
+      "sha256": "30daf3ec914195dff9a70e4e8abf28b8b686bb982ac6faec84e8febd827b868f",
+      "sha1": "0040fd1760a2790e03be5ad33fb9674d813e2cbd",
+      "pages": 66,
+      "bytes": 20133609,
+      "asset_id": 983295150,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-dou-1900-20270101-v1",
+      "remote_verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53129611353",
+      "rights": "Commons PD",
+      "actual_scope": "卷8–12，PDF2、9R、66实见"
+    },
+    {
+      "title": "女科撮要 NCL06248-0009",
+      "sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "pages": 116,
+      "bytes": 28822686,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0009.pdf.part000",
+      "checked": "27R–L; same archive reused"
+    },
+    {
+      "title": "古今醫統大全",
+      "source": "https://jicheng.tw/tcm/book/古今醫統大全/index.html",
+      "sha256": "03ab458ae76eaf2243389e1c7ee20db6735629a390691b8435714382ba90ba87",
+      "type": "电子HTML，卷60原印尚未定位"
+    },
+    {
+      "title": "保嬰撮要",
+      "source": "https://jicheng.tw/tcm/book/保嬰撮要/index.html",
+      "type": "电子见证，不代替原图"
+    }
+  ],
+  "new_independent_cases": 0
+}
