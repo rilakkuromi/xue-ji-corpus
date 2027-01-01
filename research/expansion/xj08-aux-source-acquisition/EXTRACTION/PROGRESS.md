@@ -2039,3 +2039,10 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-02 05:00｜《古今醫案按》卷四尿血/尿痛及脾血/膽血實印差文，補缺男案
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/fb21596223e2c08104b3a81b4352a2638575c957/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GJYA4_SOURCE_20270102/README.md)。新增公版SSID-12658724卷四76頁55,130,776 bytes，[私庫Asset985883314](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-gjya4-0500-20270102-v1)、[Action53199192941](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53199192941) Private、去重、獨立重下載cmp/SHA成功。10既有完整晚源段、1缺晚源完整男案、6既有CORE ID、0確認新增獨立患者。晚32–34/40–41/67/72–73實讀；早內科25L–26R/73L–74R、女科27R–28R/85L、樞要116R–L三既驗原件同SHA不重傳。**P069早印尿血熱甚/脾血尚虛，晚印尿痛熱甚/膽血尚虛，真版差不可合併**。P078凍結白話待核，早承應實印易於動心動則、晚易動心動則，丹溪/精血篇理論不當患者行為。韓用之早氷晚水、半餉非電子半向、末數劑/四劑；王以道前批明醫實圖具時序及患者附言本輪復用。漏段P073男拒薛建議不起，早若用/晚不用條件非實際用藥，前後患者不混。P065早實印柴胡山梔次序、晚同；尿血三年婦另案，四評語不立病例。4/4固定檔遠端逐字回讀一致。主線仍B87未正式接收，不改main/主線。下輪轉未覆具體新源段或真缺文，不重作此11段。
+
+
+## 2027-01-02 05:30（北京时间）｜古今醫案按卷五回图
+- 新归档卷五 PDF 88页/60,652,976字节，私库实际下载逐字节及SHA-256复验通过（asset 986008558）。
+- 7个固定原段全部回图，6个既有患者与1评语，另补4段相邻引案/评论，涉及7个现有CORE编号、不追加独立案。明确未被采纳的治疗建议与死亡、评家推测脉象、晚源省略后续处方及不同患者界限。
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/522c2231c7513d4e796c9f56092185eb4198dd5b/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GJYA5_SOURCE_20270102/README.md)；全部4份文件已远端回读一致。
+- 主线 HEAD a3d682a79bab272482e6c7911f32aaa41496ac79；仍待正式接收。下一轮优先卷二剩余原段回图，随后集中交接1—9卷证据和高风险纠偏，不重复泛搜。
