@@ -1,0 +1,110 @@
+{
+  "checked": "2027-01-01T17:04:00+08:00",
+  "assets": [
+    {
+      "name": "SSID-12658624.pdf",
+      "book": "續名醫類案 實物題第十九冊（正文屬腳氣/足跟條；非直接假定卷十九）",
+      "edition": "清魏之琇編，卷冊及具體印次未見刊記，不以電子頁題代替",
+      "pages": 95,
+      "bytes": 60898499,
+      "sha256": "13db8333c01f289abdffc6b1c0c56a2e570614f9a66e851058eda2b8c363e6a1",
+      "rights": "Commons PD-scan, Public Domain Mark 1.0",
+      "source_record": "https://commons.wikimedia.org/w/index.php?title=File:SSID-12658624_續名醫類案_卷19.pdf&oldid=977618668",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/SSID-12658624_%E7%BA%8C%E5%90%8D%E9%86%AB%E9%A1%9E%E6%A1%88_%E5%8D%B719.pdf",
+      "image_pages": [
+        1,
+        89,
+        91,
+        92,
+        93
+      ],
+      "remote_asset_id": 982813821,
+      "remote_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-xu-leg-1700-20270101-v1/SSID-12658624.pdf",
+      "independent_restore": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53116813934",
+      "remote_cmp_and_sha256": true
+    },
+    {
+      "name": "WKXF-2.pdf",
+      "book": "立齋外科心法嘉靖1538蔡經刻五卷本冊二卷三",
+      "pages": 25,
+      "bytes": 8719024,
+      "sha256": "0f786f6e868c9dccece7203ab5b1cc1a2296aebc6ce63fe0181bff755e7dcd6d",
+      "archive_asset_id": 884019811,
+      "remote_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/WKXF-2.pdf",
+      "image_pages": [
+        19,
+        20
+      ],
+      "status": "original already archived A02; local exact hash matched, no upload"
+    },
+    {
+      "name": "NCL-06248-0005.pdf",
+      "book": "外科樞要",
+      "pages": 201,
+      "bytes": 50231558,
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "archive_asset_id": 866037026,
+      "prior_witness_link": "https://github.com/rilakkuromi/xue-ji-corpus/blob/2ebe6dfb160e078433889c964ae9ae5fed7d1e91/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_WKSY/README.md",
+      "image_pages": [
+        122,
+        123
+      ],
+      "status": "reuse exact original hash; no upload"
+    }
+  ],
+  "electronic_sources": [
+    {
+      "title": "外科心法",
+      "url": "https://jicheng.tw/tcm/book/外科心法/index.html",
+      "sha256": "3e526683d6dce454535407e9bce28fe592e5d039bb2cb631d4169b0b9cfaf81b",
+      "dom_paragraph_indices_zero_based": [
+        349,
+        350,
+        351,
+        352
+      ]
+    },
+    {
+      "title": "續名醫類案",
+      "url": "https://jicheng.tw/tcm/book/續名醫類案/index.html",
+      "sha256": "09d1e9ad88b1b2e7e7907b107d9d9244762c1691cb6066b6b4432eee2ab325c6",
+      "dom_paragraph_indices_zero_based": [
+        2831,
+        2837,
+        2838
+      ]
+    },
+    {
+      "title": "外科樞要",
+      "url": "https://jicheng.tw/tcm/book/外科樞要/index.html",
+      "sha256": "5fada873bae99d501d32a3a76572f85b9c947114dd0a7eb3423256305c9027e0",
+      "dom_paragraph_indices_zero_based": [
+        366,
+        367,
+        368,
+        369
+      ]
+    },
+    {
+      "title": "四庫續名醫類案",
+      "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0784冊.djvu/578",
+      "status": "電子頁轉錄輔助定位，未稱原圖實讀"
+    },
+    {
+      "title": "校註婦人良方",
+      "url": "https://jicheng.tw/tcm/book/校註婦人良方/index.html",
+      "dom_paragraph_indices_zero_based": [
+        5052
+      ]
+    },
+    {
+      "title": "證治準繩・瘍醫",
+      "url": "https://jicheng.tw/tcm/book/證治準繩＿瘍醫/index.html",
+      "dom_paragraph_indices_zero_based": [
+        3160
+      ],
+      "status": "電子平行，非本次影校"
+    }
+  ],
+  "notes": "DOM indices count matched div data-sec in actual HTML from zero; not printed or stable editorial line numbers."
+}
