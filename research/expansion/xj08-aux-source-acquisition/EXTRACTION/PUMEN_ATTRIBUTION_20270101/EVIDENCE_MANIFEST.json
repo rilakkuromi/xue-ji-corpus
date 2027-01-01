@@ -1,0 +1,54 @@
+{
+  "new_asset": {
+    "file": "CADAL06052033.djvu",
+    "catalog": "https://commons.wikimedia.org/wiki/File:CADAL06052033_類證普濟本事方·卷一~卷四.djvu",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/de/CADAL06052033_%E9%A1%9E%E8%AD%89%E6%99%AE%E6%BF%9F%E6%9C%AC%E4%BA%8B%E6%96%B9%C2%B7%E5%8D%B7%E4%B8%80~%E5%8D%B7%E5%9B%9B.djvu",
+    "sha256": "0b5b9a79da5ee0c0b2228a7ba4fb26b3efc900a7bf682787e47b08b6ac6310fb",
+    "bytes": 3960887,
+    "pages": 159,
+    "rights": "Commons Public domain 原圖清四庫本，前代文本見證，不稱宋刻實物",
+    "asset_id": 981215881,
+    "asset": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-pumen-benshifang-20270101-v1/CADAL06052033.djvu",
+    "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53070517172",
+    "verified": "private, source hash and size, release download, cmp and sha256 all pass",
+    "actual_visual_scope": "封面、首葉、卷3端78、83–84、卷4末159及定位小圖"
+  },
+  "reused": [
+    {
+      "file": "NLC011-411999021567-1396-vol11.pdf",
+      "sha256": "8626f1c7c92f8548ab79df8ba21ad477499277234645e0674c110eb269bb812c",
+      "asset": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-pumen-yipin11-20270101-v1/NLC011-411999021567-1396-vol11.pdf",
+      "images": [
+        60,
+        73,
+        74,
+        75
+      ]
+    },
+    {
+      "file": "CADAL06040574.djvu",
+      "sha256": "8ba12b02b8d95b81f7bc7724b605a4de05aaf04b942fa7db11d7d58e0b5ba8af",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wyg30-32-20261231-v1",
+      "images": [
+        112,
+        113
+      ]
+    },
+    {
+      "file": "CADAL06040572.djvu",
+      "sha256": "f60a6423424d66466c9feeb0523c6cef089790779db5d5fc2945547343142185",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj04-exact-support-20261211-v1",
+      "images": [
+        16,
+        17
+      ]
+    },
+    {
+      "file": "NCL-06248-0001.pdf",
+      "prior_fixed_evidence": "https://github.com/rilakkuromi/xue-ji-corpus/blob/69d0feb3912d6d1f40cc9425488d30a56f9803b9/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WYG32_REMAINING_20261231/CASE_WITNESSES.jsonl",
+      "page": 382
+    }
+  ],
+  "confirmed_new_patient_count": 0,
+  "mainline": "B87 HEAD a3d682a79bab272482e6c7911f32aaa41496ac79, formal acceptance not observed"
+}
