@@ -1,0 +1,42 @@
+{
+  "wyg": {
+    "ref": "051f31b57f1d75235813ede19ab715293d124598",
+    "blob": "2aa7176a1ea4964877c52381000ee63ec86025b5",
+    "file": "KR3e0070_026.txt",
+    "original": "CADAL06040570.djvu",
+    "sha256": "1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-jiyin-1300-20270101-v1"
+  },
+  "ncl": {
+    "catalog": "NCL-06248-0001",
+    "sha256": "33d9b02a16cea623c377eb7a584d4d1deaa3b19eb0bfb5ee6c56b73176e5e83c",
+    "existing_original": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-originals-20261208-v1/NCL-06248-0001.pdf"
+  },
+  "nkcz": {
+    "catalog": "NCL-06248-0009",
+    "sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+    "existing_original": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0009.pdf.part000"
+  },
+  "gjya": {
+    "handoff": "https://github.com/rilakkuromi/xue-ji-corpus/blob/ebe2ce57a03bc5f777253de713cf8b9bc8206ac2/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GJYA9_SOURCE_20270102/SOURCE_OVERLAYS.jsonl"
+  },
+  "wul": {
+    "catalog": "Waseda ヤ09 01087",
+    "work": "太醫院校註婦人良方大全卷之一",
+    "date": "1636（館目；翻刻1547序）",
+    "catalog_url": "https://www.wul.waseda.ac.jp/kotenseki/html/ya09/ya09_01087/index.html",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:WUL-ya09_01087_太醫院校註婦人良方大全_1.pdf",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/WUL-ya09_01087_%E5%A4%AA%E9%86%AB%E9%99%A2%E6%A0%A1%E8%A8%BB%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9%E5%A4%A7%E5%85%A8_1.pdf",
+    "pages": 55,
+    "bytes": 18250919,
+    "sha1": "367ccf77508855f7da8f8c39e2915eb3bf39bcc2",
+    "sha256": "5b23623795fa41f7a3013d47d8b89f8ba995956fa00fe79537fdbf2b47d378aa",
+    "rights": "Commons imageinfo Public domain",
+    "asset_id": 985121397,
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wul01087-1-0200-20270102-v1",
+    "action": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53177615946",
+    "verified": "private, all release asset dedup check, newly uploaded, independent remote download cmp SHA256 matched",
+    "title_page": "23L",
+    "end": "54R"
+  }
+}
