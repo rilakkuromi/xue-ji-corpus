@@ -1,0 +1,68 @@
+{
+  "round": "2027-01-01 23:30 UTC+08",
+  "new_originals": [
+    {
+      "filename": "CADAL06040563.djvu",
+      "title": "四庫《薛氏醫案》卷十四至十五",
+      "source": "https://commons.wikimedia.org/wiki/File:CADAL06040563_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E5%8D%81%E5%9B%9B~%E5%8D%B7%E5%8D%81%E4%BA%94.djvu",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CADAL06040563_%E8%96%9B%E6%B0%8F%E9%86%AB%E6%A1%88%C2%B7%E5%8D%B7%E5%8D%81%E5%9B%9B~%E5%8D%B7%E5%8D%81%E4%BA%94.djvu",
+      "commons_pageid": 85291404,
+      "rights": "Public domain (Commons imageinfo)",
+      "pagecount": 213,
+      "bytes": 6616197,
+      "sha1": "bcc4069899da7bb81c7c206656df34f192d0fcbc",
+      "sha256": "cd2238f36c087f348622849fe212f2fca5e5d15959876cb83b76502610665580",
+      "asset_id": 984470615,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-wyg14-2330-20270101-v1/CADAL06040563.djvu",
+      "archive_commit": "49a50c6cb357075ef38771cf1895148d5d37d10d",
+      "action": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53159853995",
+      "acceptance": "private repo verified; all release asset metadata checked by name/digest; source independent download SHA256/length matched; new upload; release independent download cmp and SHA256 passed; job164617700736",
+      "read": "卷14 卷端第3幅；第26–27幅（12b–13a）"
+    }
+  ],
+  "reused_originals": [
+    {
+      "filename": "CADAL06053021.djvu",
+      "asset_id": 984187312,
+      "sha256": "5ec3114557588bee1d72a67fdebf3275dd93b3689bfc82d345000c34bc6dc8e1",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zzzs107-2230-20270101-v1/CADAL06053021.djvu",
+      "read": "卷107 165–169幅，26b–28b；170幅方論分界"
+    },
+    {
+      "filename": "WKXF-1.pdf",
+      "sha256": "a299b454c33892ef49a1d79f2b5fc8ff747afb22ae15c2a7ce6028f1545318f0",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/WKXF-1.pdf",
+      "read": "PDF14R–L"
+    },
+    {
+      "filename": "NCL06028.pdf",
+      "sha256": "127849a80b5ce7b6b4ec95405ef1a4c4c35f59073830073d877df471e6cce0cd",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl06028-wkll-20261222-v1",
+      "read": "PDF193L–194R"
+    },
+    {
+      "filename": "NCL-06248-0005.pdf",
+      "asset_id": 866037026,
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/wksy-ncl-0005.pdf",
+      "read": "PDF45、56R–57L"
+    }
+  ],
+  "electronic_sources": [
+    {
+      "url": "https://github.com/kanripo/KR3e0078/blob/1c2e07fc6926d414b27425a2edc3865776cfc3a4/KR3e0078_107.txt#L460-L510",
+      "blob": "d4917ab21bbf53d4167154c6ffc6b521d42074fb"
+    },
+    {
+      "url": "https://github.com/kanripo/KR3e0070/blob/051f31b57f1d75235813ede19ab715293d124598/KR3e0070_014.txt#L214-L234",
+      "blob": "c9fbe1f7b2124f4e91aba861802455db9cb19d63"
+    },
+    {
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/eb18c82974dde15d9f9763876c1b940054bf3b43/research/vernacular_full_core_v1/batches/VFC-B022.jsonl#L17-L20",
+      "purpose": "凍結原文及白話"
+    }
+  ],
+  "prior_bridge": "https://github.com/rilakkuromi/xue-ji-corpus/blob/b8b31ff74b41c008a94808801344d3836ed2918e/research/expansion/xj08-aux-source-acquisition/EXTRACTION/B87_SOURCE_BRIDGE_20261222/MANUAL_REVIEW_01.jsonl",
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "formal_intake": false
+}
