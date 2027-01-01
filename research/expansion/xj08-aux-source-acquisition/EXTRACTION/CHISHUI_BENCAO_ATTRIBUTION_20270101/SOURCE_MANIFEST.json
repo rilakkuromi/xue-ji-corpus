@@ -1,0 +1,56 @@
+{
+  "retrieved_utc": "2027-01-01T12:31Z",
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-bcyy-2030-20270101-v1",
+  "workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53138986415",
+  "verified": "private; independent source download, same bytes, restored cmp and SHA256 passed",
+  "assets": [
+    {
+      "file": "SBL201-Bencao-Yanyi.pdf",
+      "asset_id": 983658211,
+      "pages": 140,
+      "bytes": 47406248,
+      "sha256": "7a2507eac0f07b483d14f1bd033591dd46bd90e56268a0d32b19290ab70d9304",
+      "source": "https://commons.wikimedia.org/wiki/File:SBL201_本草衍義.pdf",
+      "edition": "靜嘉堂文庫藏元刊20卷4冊，宋寇宗奭撰",
+      "rights": "PD-scan / PD-old-100",
+      "viewed": [
+        3,
+        4,
+        66,
+        140
+      ]
+    },
+    {
+      "file": "CADAL06050697.djvu",
+      "asset_id": 983659633,
+      "pages": 201,
+      "bytes": 7149581,
+      "sha256": "1b4eae6ceef3b33834fdf7d86f38184a74891233b20e3d8f3eb8107a60a0838b",
+      "source": "https://commons.wikimedia.org/wiki/File:CADAL06050697_赤水元珠·卷二十一~卷二十二.djvu",
+      "edition": "文淵閣四庫本卷21–22，明孫一奎撰",
+      "rights": "PD",
+      "read_pages": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        201
+      ]
+    }
+  ],
+  "reused": {
+    "file": "CADAL06040574.djvu",
+    "asset_id": 976539896,
+    "sha256": "8ba12b02b8d95b81f7bc7724b605a4de05aaf04b942fa7db11d7d58e0b5ba8af",
+    "read_pages": [
+      112,
+      113,
+      116,
+      118
+    ]
+  },
+  "excluded_download": "NCL-06069_21 PDF is not volume 21, first three pages on 癲狂; not uploaded or used."
+}
