@@ -1990,3 +1990,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 22:30｜《證治準繩》卷107腦疽案原圖與嘉靖《心法》缺文修復
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/16cff87b3eb3b013e882f16b5d1ee141ba9494cb/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZZZS107_BRAIN_ABSCESS_20270101/README.md)。新取公版CADAL06053021卷106–107全205幅5,498,732 bytes，私庫Asset984187312，[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zzzs107-2230-20270101-v1)，[Action53152394197](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53152394197) Private核驗、原件與遠端獨立重下載cmp/SHA成功。原圖151–156實讀8條案文，主線既有B82窗W0323。早嘉靖WKXF-1 p13R–L實見汪太常太夫人八十餘歲完整病程，電子某版「而不府能言」斷接缺文，原案膿稠而愈，假設死亡不是實際死亡；晚準繩匿名婦人保留歸芐與早當歸熟地差文。理例157–159回圖另兩婦案晚本省錄，前死亡匿名與請薛腦疽男分立，晚明署薛診後次年中風、背疽而歿；回接舊MYLA L0620，不冒稱找到薛氏自著。其餘三患者早本平行，兩晚段歸屬仍未定；無新增確認獨立患者。3早源完整段及8晚源段、4/4固定文件遠端讀回一致。主線仍B87，未改main/主線。下輪轉其他高價值實質未取正文/明確歸屬缺口，不重查本組或兩受阻刻本。
+
+
+### 2027-01-01 23:00｜《證治準繩》卷107耳後疽、耳瘡完整源段原圖復核
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/012dc047f2b7daef5eb6e83c0ef663024ffab283/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZZZS107_EAR_SOURCE_20270101/README.md)。16條既有源段完整覆疊，前5條接B87錨，9條接CORE樞要P007–015，2條接B17及P016–017；0確認新增獨立患者。四部書5個原件本地SHA與前次私庫驗收一致、0重傳。兩晚匿名冬死案嘉靖心法均具胡生名、疑同事件須合組裁決；長案原有「故不再服」「復請視」「喉腫閉」，晚本開。張案膿成、又月餘原印；姚案風熱/火熱、中氣/元氣；儒者傷血/筋；毛子二十耳內/二十二內；P014薛著原圖僅首方而全愈，晚引及凍結含二次調治，版本不可混。P011水印遮劑數仍疑；P016/17新晚印補舊B17。3/3固定文件遠端讀回吻合。一問答醫者仍未定。主線仍B87、未正式接收；不改main和主線。下輪轉向其他未充分取正文的高價值具體缺口，避免重查本組。
