@@ -1,0 +1,125 @@
+{
+  "sources": [
+    {
+      "book": "女科經綸",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-nkjl-20261227-v1",
+      "files": [
+        {
+          "name": "NKJL-1.djvu",
+          "sha256": "1bb95d9857a5d6f5b678503ab533e336bcce2230a9909615dd94dcfa7bbe100f",
+          "pages": [
+            36
+          ]
+        },
+        {
+          "name": "NKJL-2.djvu",
+          "sha256": "e0007cab5890ad9ca7cd0b0147aabad8369dca8d0225cd788d70a79dadb09861",
+          "pages": [
+            107,
+            108
+          ]
+        },
+        {
+          "name": "NKJL-5.djvu",
+          "sha256": "e646369873329da213c45d8a1c7b05eacf7815c394ddfab6d6462ebcd284bfcd",
+          "pages": [
+            73
+          ]
+        }
+      ]
+    },
+    {
+      "book": "婦人大全良方",
+      "file": "CADAL06045120.djvu",
+      "asset_id": 976411386,
+      "sha256": "515bfcfd3fe9b8d2fbe2fbf4e22f6b27e5dc5411e54e4d5959d0288fe63eb237",
+      "pages": [
+        132,
+        133,
+        134
+      ],
+      "release": "xj08-aux-song-furen-9-12-20261231-v1"
+    },
+    {
+      "book": "薛校婦人良方",
+      "file": "CADAL06040575.djvu",
+      "asset_id": 976287473,
+      "sha256": "88fc498a11a2d5070907687146b29406ceed05ca9b3c2d331e08a0ca6a70fa24",
+      "pages": [
+        131,
+        132,
+        133
+      ],
+      "release": "xj08-aux-wyg33-36-20261231-v1"
+    },
+    {
+      "file": "CADAL06040573.djvu",
+      "asset_id": 976539901,
+      "sha256": "d681775c0314b523a46cd0737262d2d3d78da18abd820b2d7601afd14fc1972d",
+      "pages": [
+        163,
+        164
+      ],
+      "release": "xj08-aux-wyg30-32-20261231-v1"
+    },
+    {
+      "file": "CADAL06040579.djvu",
+      "sha256": "9fc07b010cb769bdcb086cc3f1aec3b54eac5784027ac0114cf947a28e2dbefc",
+      "pages": [
+        22,
+        23,
+        24
+      ],
+      "release": "xj08-aux-wyg47-48-20261231-v1"
+    }
+  ],
+  "note": "全部既有私庫原件；本輪5件從公開原URL實際復取並SHA相同，另2件本地既有副本重計SHA。無新增資產，無重傳。原圖數字為物理幅次。",
+  "electronic_checks": [
+    {
+      "title": "丹溪心法",
+      "sha256": "1f69762ba22335b314975d8c40afa55276b3025062b35cfcf7678486dcd274eb",
+      "paragraphs": 3870,
+      "match": "3409 胎漏病機一般論",
+      "url": "https://jicheng.tw/tcm/book/丹溪心法/index.html"
+    },
+    {
+      "title": "醫學綱目",
+      "sha256": "69cf422650f65b8fb2619c3dcab6bacdefd997dbd5b9cc0dfc469aedbf1c1ae6",
+      "paragraphs": 18468,
+      "match": "16042 丹署一般論；16056–60 兩個不同患者，非薛校L0370",
+      "url": "https://jicheng.tw/tcm/book/醫學綱目/index.html"
+    },
+    {
+      "title": "丹溪治法心要",
+      "sha256": "0da8efb0bae1009a1296f13a2c2aff388d2f28a8aa05edf8fc426c8e922ab72e",
+      "paragraphs": 163,
+      "url": "https://jicheng.tw/tcm/book/丹溪治法心要/index.html"
+    },
+    {
+      "title": "格致餘論",
+      "sha256": "c15f82b8a3cbb6dbd39527ec02327b03688789e2b82026dd8bfc42816b4ff8a3",
+      "paragraphs": 97,
+      "url": "https://jicheng.tw/tcm/book/格致餘論/index.html"
+    },
+    {
+      "title": "婦人大全良方",
+      "sha256": "11f4d2e214dd89a3b934486fc9d4c1ed825dd26d0e7d448b42f6304bef89824e",
+      "paragraphs": 4669,
+      "match": "2256；宋論無案例，並回圖",
+      "url": "https://jicheng.tw/tcm/book/婦人大全良方/index.html"
+    },
+    {
+      "title": "女科百問",
+      "sha256": "e499c3d55b8fc32c6b0aed8a9a4f0b67c3f007b8f34181573fc5bf3215661006",
+      "paragraphs": 977,
+      "url": "https://jicheng.tw/tcm/book/女科百問/index.html"
+    },
+    {
+      "title": "丹溪心法附餘",
+      "sha256": "38f0d7bf828c50c53e2b88eff5081b565e6284ec779a86a7fd12464ba0f6a981",
+      "paragraphs": 0,
+      "status": "實際未得全文，不算排查完成",
+      "url": "https://jicheng.tw/tcm/book/丹溪心法附餘/index.html"
+    }
+  ]
+}
