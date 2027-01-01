@@ -1948,3 +1948,9 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 ### 2027-01-01 17:30｜兩短案漏索引及父子聲部原圖
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/a5532ecba545464e18ced37c8bc78e23ef8a7a0b/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GJYT_SHORT_CASE_ATTRIBUTION_20270101/README.md)。在《古今醫統大全》卷92前次短文漏索引位置91、93補原圖，舊092補《心法》與《理例》雙早印。早1538卷四12R、理例224L與医统65R的鬼擊青痕同源，但皆不具施治者題署，不承羅謙甫或強認薛親診。理例序明採薛心法發揮，不能僅憑編者歸屬。卷三3L–4R剝死牛原明先君云，續名21同證，醫統65R–L刪先君且灸改刺破；父親轉述，不強認薛氏父子親診。馬氏室原圖而蘇非麻、晚縮兩段；鄭氏群案（非鄧）係食死牛肉，勿與剝死牛者拼合；胡生先改善後改藥而歿，后選所見同組省略；紅點原兩本病後誤藥加重復診、醫統省略。6條完整來源覆疊，2短源缺位，不計新獨立患者。
 - 4件原件同SHA復用，新增公版續名SSID-12658639 97頁61,344,119 bytes，Asset982939119，[私庫正式Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-toxic-narratives-1730-20270101-v1)、[Action53120374000](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53120374000)獨立遠端復取cmp及SHA通過，3/3固定回讀一致。主線HEAD a3d682a79bab272482e6c7911f32aaa41496ac79仍B87，未見正式接收，不改main/主線/XJ04。下輪轉真正短案漏索引、完整原文和具體歸屬，勿重做本6條與已處理198組。
+
+
+### 2027-01-01 18:00｜丹溪來源裁決及醫統奇病短源補漏
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/43438995c1a0731182a373593089848e19b17daa/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GJYT_DANXI_ATTRIBUTION_20270101/README.md)。新增原件臺北國圖05958《丹溪先生治法心要》八卷504頁46,917,318 bytes，Private [Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-danxi-1800-20270101-v1) Asset983057505、[獨立遠端重下載cmp/SHA](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53123421485)成功；既歸檔三件復用不重傳。
+- 醫統92-106/81-032、92-107兩條先前實際醫者未定，今丹溪印本354R、336L–337R實見同一完整案，《名醫類案》《證治準繩》明署丹溪、後一《醫學綱目》具鮑兄。胸竅早印未記個體愈，後汪原136L/醫統69L增加而愈；不可歸薛親診。少年早印兩脇、收減及半、散氣一作散風、**末服而非未服**、五倍末；醫統兩腿及後印異方字不合。舊94汪原140R實見腦疽十餘日、面目腫閉、脈洪數煩躁飲冷、三十餘貼而愈，醫統65L二十劑省初病；治者待定。另7條原圖完整源段隔離：東垣/丹溪明署、青林未定及匿名，三陰交一婦非兩婦、石瘕子死非婦死，勿誤承薛署。共10條源覆疊（含隔離），非新增患者。
+- 618短源（其餘卷排除已處理80–81/92）對10部薛書電子限定匹配，2個命中均方論；方法限制明載，不再重跑。4/4固定文件遠端逐字回讀一致，主線B87仍無正式接收，不改main/XJ04/主線。下輪轉未覆實質敘事或具體歸屬缺口，勿重作此10條或無新線索的受阻本。
