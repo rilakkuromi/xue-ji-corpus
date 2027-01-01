@@ -1,0 +1,42 @@
+{
+  "checked_at": "2027-01-01T22:00:00+08:00",
+  "originals_reused": 4,
+  "new_originals": 0,
+  "read_scope": "景岳154–158、樞要82–84、發揮11、理例210–212；心法兩源電子僅參照未回本圖",
+  "sources": [
+    {
+      "name": "CADAL06055410.djvu",
+      "sha256": "c6afbbdb1b057b50c6e286c89be17d010b8da046c57d247fd0679f835cc1c888",
+      "pages": 258,
+      "bytes": 7742953,
+      "asset_id": 922168143,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b09-jingyue-20261222-v1",
+      "verified": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51086433774"
+    },
+    {
+      "name": "NCL-06248-0005",
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "pages": 201,
+      "bytes": 50231558,
+      "asset_id": 866037026,
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/wksy-ncl-0005.pdf"
+    },
+    {
+      "name": "WUL-ya09-00584-0031-3.pdf",
+      "sha256": "7bbbf7d999294ed21c16ea08c31066ad7ea651e36248d55212e37ffe65aa0f31",
+      "pages": 49,
+      "bytes": 20889240,
+      "asset_id": 928246013,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b47-20261223-v1",
+      "verified": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/51345837077"
+    },
+    {
+      "name": "NCL06028.pdf",
+      "sha256": "127849a80b5ce7b6b4ec95405ef1a4c4c35f59073830073d877df471e6cce0cd",
+      "pages": 313,
+      "bytes": 113125465,
+      "prior_manifest": "https://github.com/rilakkuromi/xue-ji-corpus/blob/142df5b0b418b5667e65313a2b3619b923164004/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B18/SOURCE_MANIFEST.json"
+    }
+  ],
+  "notes": "local originals SHA verified against prior archive; no new upload; image reading is targeted not full volume proofreading"
+}
