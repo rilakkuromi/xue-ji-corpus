@@ -1,0 +1,86 @@
+{
+  "round": "2027-01-01 08:30 CST",
+  "case_ref": "522f28e6d44ee162528b83bfbc0cbccba561b697",
+  "source_candidate_ref": "6cbc166c5e3301e0ccb644365c80663d46064389",
+  "source_manifest": "https://github.com/rilakkuromi/xue-ji-corpus/blob/research/xj05-final-asset-archive-20261207/research/expansion/xj05-mingyi-zazhu/archive_20261207/originals_manifest.json",
+  "sources": [
+    {
+      "id": "NCL-06248-0003",
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "pages": 317,
+      "reviewed": [
+        188,
+        189,
+        190,
+        191,
+        194,
+        195,
+        196
+      ]
+    },
+    {
+      "id": "SHA-GJ2300660",
+      "sha256": "2a20d1fbd6c4044dfaf9078b00a74cf06c54946c8dca61128ebf3b23fca6fbb3",
+      "pages": 304,
+      "reviewed": [
+        179,
+        180,
+        181,
+        182,
+        183,
+        185,
+        186,
+        187,
+        188
+      ]
+    },
+    {
+      "id": "NCL-06248-0008",
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "reviewed": [
+        5,
+        13,
+        19
+      ]
+    },
+    {
+      "id": "NCL-06248-0005",
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "reviewed": [
+        91,
+        138
+      ]
+    },
+    {
+      "id": "NCL-06248-0014",
+      "sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+      "reviewed": [
+        15
+      ]
+    },
+    {
+      "id": "NCL-06248-0009",
+      "sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "reviewed": [
+        10,
+        33
+      ],
+      "prior_reused": [
+        34
+      ]
+    }
+  ],
+  "counts": {
+    "newly_read_existing_positions": 10,
+    "full_transcription_chars": 1003,
+    "strong_parallel": 2,
+    "reject_automatic_link": 7,
+    "unresolved_legacy": 1,
+    "unique_canonical_source_positions": 63,
+    "missing": 0,
+    "extra": 0,
+    "new_assets": 0,
+    "new_independent_patients": 0
+  },
+  "notes": "Six existing files hash-confirmed, no retransmission. 63 positions are fixed source candidates, not a whole-volume all-case finding count. Index references exact historical files, no rewriting. Does not claim mainline intake."
+}
