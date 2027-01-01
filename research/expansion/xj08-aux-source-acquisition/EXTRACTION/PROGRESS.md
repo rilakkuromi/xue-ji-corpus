@@ -1874,3 +1874,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 08:30｜明醫雜著卷四餘10案位及63/63統一接收
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/c96fc4b312e8ecbd9304f38707ea9168f05dae74/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MYZZ_V04_COMPLETE_RECEIPT_20270101/README.md)。剩10既有位置臺北完整初錄1003字符，上海雙印、內科/樞要/女科/口齒比較。六原件SHA匹配既驗，不重傳。蔣大用CORE舊legacy索引新增內科5R–5L實圖入口，三印皆記最終死亡，明醫50歲及秦艽湯、內科朝餌暮服分存；素性急婦人兩明醫實印自乏（高清）vs樞要自遺，早本另遍身搔痒/項結核、晚本復發治程，不能強校、拼案或共享白話。王繼之室果卒非內科男子全痊、陳克明喜熱/張禹功喜冷、婦人先省風與男子秦艽分案、順氣/順風；2強平行、7拒自動連接、1舊圖位待核。五批53+10完整固定63 ID逐項差集0、無重疊，統一接收索引已成，4/4固定回讀一致。0新增獨立患者、0新原件；主線HEAD仍B87，未改main/XJ05/主線。下輪轉向真正未覆蓋正文或明確可補影文，已完成63位置不重做。
+
+
+### 2027-01-01 09:00｜《普門醫品》卷37新原始見證及既有婦科案實質差文
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/c0540046a0535296217abdc937fb49ac26f4627b/research/expansion/xj08-aux-source-acquisition/EXTRACTION/PUMEN_YIPIN_20270101/README.md)。首次取得NLC011-411999021567-1396 PDF第11冊92頁、31,414,983 bytes，私庫Asset981088526、[Action53066547339](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53066547339) Private、重下載cmp與SHA一致。電子960 DOM段22068字符姓名定向查漏（4處，1具體患者），原圖16L–17R實見「薛立齋治一婦」末小字醫按。完整敘事回接CORE XJ-NKCZ-C-V2-P061-1與XJ04-WYG43-L0256史萬湖家人婦；晚輯明載具體附子二錢、早文無劑量，不能反填早文；刪身份與出直廚，且已死後甦醒非結局死亡，末句反事實警語非第二案。原圖疑字留存。3/3固定遠端回讀相符。新增原始見證1件、完整來源敘事1條、不新增獨立患者；主線仍待接收。下輪優先有獨立正文價值的未覆蓋醫籍或明確歸屬／案界問題；不重做既完成63個明醫卷四位置或重搜無新線索兩受阻刻本。
