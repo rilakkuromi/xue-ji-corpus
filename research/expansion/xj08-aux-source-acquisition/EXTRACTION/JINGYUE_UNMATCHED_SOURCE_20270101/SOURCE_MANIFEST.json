@@ -1,0 +1,90 @@
+{
+  "checked": "2027-01-01 21:00 CST",
+  "assets": [
+    {
+      "name": "WKXF-1.pdf",
+      "bytes": 16467550,
+      "sha256": "a299b454c33892ef49a1d79f2b5fc8ff747afb22ae15c2a7ce6028f1545318f0",
+      "asset_id": 884019427,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a02-20261215-v1",
+      "read_pages": [
+        32,
+        33
+      ],
+      "status": "existing archived exact SHA reused"
+    },
+    {
+      "name": "NCL06028.pdf",
+      "bytes": 113125465,
+      "sha256": "127849a80b5ce7b6b4ec95405ef1a4c4c35f59073830073d877df471e6cce0cd",
+      "archive_manifest": "https://github.com/rilakkuromi/xue-ji-corpus/blob/142df5b0b418b5667e65313a2b3619b923164004/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B18/SOURCE_MANIFEST.json",
+      "read_pages": [
+        199,
+        200
+      ],
+      "status": "existing archived exact SHA reused"
+    },
+    {
+      "name": "CADAL06055409.djvu",
+      "bytes": 7045991,
+      "sha256": "8edda1ab5641a8047bc48e78dc48a3a7460e476b069ec13ad3ccf0745380cef1",
+      "asset_id": 922168142,
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/CADAL06055409_%E6%99%AF%E5%B2%B3%E5%85%A8%E6%9B%B8%C2%B7%E5%8D%B7%E5%9B%9B%E5%8D%81%E5%85%AD.djvu",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b09-jingyue-20261222-v1",
+      "read_pages": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "status": "recovered public original hash matches archived previous verified copy; no reupload"
+    }
+  ],
+  "electronic_sources": [
+    {
+      "url": "https://jicheng.tw/tcm/book/外科心法/index.html",
+      "hash": "3e526683d6dce454535407e9bce28fe592e5d039bb2cb631d4169b0b9cfaf81b",
+      "lines": [
+        320,
+        352,
+        457
+      ]
+    },
+    {
+      "url": "https://jicheng.tw/tcm/book/外科理例/index.html",
+      "hash": "aecea2b493cc20fa2ce421d06618cab3e5c617d9fd882c17fd329c6abe96838e",
+      "lines": [
+        1244,
+        1511,
+        1512,
+        1513,
+        1514
+      ]
+    },
+    {
+      "url": "https://jicheng.tw/tcm/book/立齋外科發揮/index.html",
+      "hash": "a9c7ea889de0eebe58ac8c2afb0a0fdc20002244b490118b29037e5723d4d99b",
+      "lines": [
+        872,
+        873
+      ]
+    },
+    {
+      "url": "https://jicheng.tw/tcm/book/%E6%99%AF%E5%B2%B3%E5%85%A8%E6%9B%B8/index.html",
+      "hash": "d3d94b362454670f45af71d23893d12f36bbdad6d38c65d00c680604c18dfece",
+      "lines": [
+        7218,
+        3936
+      ],
+      "source_ref": "b598f24b9adb1f5b6e7e1ea51dcce7040c3d519a"
+    }
+  ],
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "new_confirmed_independent_patients": 0
+}
