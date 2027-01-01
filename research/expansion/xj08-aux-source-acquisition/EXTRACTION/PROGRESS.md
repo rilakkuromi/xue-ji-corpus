@@ -1998,3 +1998,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 23:30｜發頤痄腮三本實印覆疊，崑山高舉人藥名差文
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/fd3f76f9615950b7e694895832bceeaf3d9192d4/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZZZS107_FAYI_20270101/README.md)。7條完整來源覆疊，2未署醫者死亡見聞、1既有擴充ID、4既有CORE；0確認新增獨立患者。卷107第165–169幅兩死見聞在「薛痄腮」前，原印經水適至，前後各一人；未名醫者隔離不稱薛親診。嘉靖心法14R–L具名崑山高舉人黃耆、理例193L–194R黃栢、晚準繩167–168黃檗系，三實圖支持原有差文非OCR猜測。P042承應樞要兩尺、四庫左尺、準繩尺；三本實證並保留。P041兩四庫印明三十餘，承應字形標疑；P044雙薛著印肝膽經，晚引肝經；三症次第退，後方論不可當實施。P043三印同案。新公版CADAL06040563卷14–15全213幅6,616,197 bytes，Asset984470615，[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wyg14-2330-20270101-v1)，[Action53159853995](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53159853995) Private、全Release資產名/摘要去重、cmp及SHA獨立復取成功。4舊原件本地SHA相符無重傳。3/3固定文件遠端逐字回讀。主線仍B87無正式接收；未改main、主線及原稿。下一輪轉不同卷目實質未覆正文或引案者辨析，不重做卷107本三輪或受阻本泛搜。
+
+
+### 2027-01-02 00:00｜卷106疔瘡四本見證：否定、藥名與具名患者
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/35043ca1e0d089599985446664f0d0769511a22e/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZZZS106_DING_SOURCE_20270102/README.md)。實讀《準繩》25–33幅、樞要34–35/65–66/127、精要27–28、發揮卷四2L。12完整來源區塊（八薛氏組；張嗣伯、郭氏及羅謙甫/濮陽群體分層），6個既有CORE案號掛接、0確認新增獨立患者。P077早丹晚湯、早「不宜利小便」晚缺宜、早當歸黃芪晚黃芩當歸，兩實印確證，不默改凍結白話。表甥居富精要與晚本均具名，樞要匿名；精要手背漸潰及生脈散代茶、樞要遍身而兩印遍手。陳伯和子三印終至不起、非暫退即愈；張恒山精要左足次指、本人誤敷及薛考績北上後回治，晚省略。末足指案發揮二劑痛止、樞要二劑痛甚再二劑止，晚省兩方去桔梗；P117第二患者隔離。三既有原件SHA吻合，精要兩張既驗派生原圖固定blob復取吻合，無重傳；3/3固定文件遠端逐字回讀相同。主線仍B87未正式接收；不改main/主線。下輪轉具體未補全文、實質歸屬或新源段，勿重作此卷窗或卷107三組。
