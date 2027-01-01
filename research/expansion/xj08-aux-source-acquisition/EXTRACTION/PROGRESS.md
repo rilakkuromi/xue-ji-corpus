@@ -2002,3 +2002,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-02 00:00｜卷106疔瘡四本見證：否定、藥名與具名患者
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/35043ca1e0d089599985446664f0d0769511a22e/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZZZS106_DING_SOURCE_20270102/README.md)。實讀《準繩》25–33幅、樞要34–35/65–66/127、精要27–28、發揮卷四2L。12完整來源區塊（八薛氏組；張嗣伯、郭氏及羅謙甫/濮陽群體分層），7個既有CORE案號掛接、0確認新增獨立患者。P077早丹晚湯、早「不宜利小便」晚缺宜、早當歸黃芪晚黃芩當歸，兩實印確證，不默改凍結白話。表甥居富精要與晚本均具名，樞要匿名；精要手背漸潰及生脈散代茶、樞要遍身而兩印遍手。陳伯和子三印終至不起、非暫退即愈；張恒山精要左足次指、本人誤敷及薛考績北上後回治，晚省略。末足指案發揮二劑痛止、樞要二劑痛甚再二劑止，晚省兩方去桔梗；P117第二患者隔離。三既有原件SHA吻合，精要兩張既驗派生原圖固定blob復取吻合，無重傳；3/3固定文件遠端逐字回讀相同。主線仍B87未正式接收；不改main/主線。下輪轉具體未補全文、實質歸屬或新源段，勿重作此卷窗或卷107三組。
+
+
+### 2027-01-02 00:30｜卷114多骨疽雙患者及反花瘡版本差異回圖
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/b6954c5fa1ff0835f11415ebea251b3291c43b39/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZZZS114_DUOGU_FANHUA_20270102/README.md)。12完整晚源段、11既有CORE ID、1既有B87長案錨；0新確認獨立患者。實讀晚88–97、早樞要91–94。A004早晚均匿名儒者和上舍王廷璋分立，前症承章不繼承腐骨等特徵；早附骨疽、晚腐骨疽。A007晚自14歲閃足至16、再調治脫骨，早短案後直接婦案，晚前短案高度類似，分保完整見證且同患者可能性待裁，不增計。P165早二寸、晚九寸，雙印確證；P159早一年、晚二年始潰，早又用逍遙散晚夕；P166兩印脾傷，後期歿不可取早期漸愈作終局。新增CADAL06053025公版原件177幅5,199,774 bytes，私庫Asset984717081、[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zzzs114-0030-20270102-v1)、[Action53166529007](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53166529007) Private、全Release去重、原件與遠端獨立復取cmp/SHA成功；早本既驗SHA一致不重傳。3/3固定文件逐字回讀一致。主線仍B87無正式接收，不改main或主線。下輪轉不同未覆高價值具體來源，不重查此組或卷106/107。
