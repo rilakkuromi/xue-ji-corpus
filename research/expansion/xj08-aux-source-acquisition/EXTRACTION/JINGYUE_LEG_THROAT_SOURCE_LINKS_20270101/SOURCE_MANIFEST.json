@@ -1,0 +1,55 @@
+{
+  "checked_at": "2027-01-01T21:30:00+08:00",
+  "scope": "Reuse previously archived originals; no upload or change to originals",
+  "sources": [
+    {
+      "file": "NCL06028.pdf",
+      "work": "外科理例",
+      "pages": 313,
+      "bytes": 113125465,
+      "sha256": "127849a80b5ce7b6b4ec95405ef1a4c4c35f59073830073d877df471e6cce0cd",
+      "manifest": "https://github.com/rilakkuromi/xue-ji-corpus/blob/142df5b0b418b5667e65313a2b3619b923164004/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B18/SOURCE_MANIFEST.json",
+      "read": "173–177, earlier 199L–200R"
+    },
+    {
+      "file": "WUL-ya09-00584-0031-1.pdf",
+      "work": "立齋外科發揮",
+      "pages": 60,
+      "bytes": 25571744,
+      "asset_id": 928245020,
+      "sha256": "c86680c944a0a3a82bc6533cc6c79b47cde17e95eba0501a3e4776c9c1894549",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b47-20261223-v1",
+      "read": "48–51"
+    },
+    {
+      "file": "WUL-ya09-00584-0031-3.pdf",
+      "work": "立齋外科發揮",
+      "pages": 49,
+      "bytes": 20889240,
+      "asset_id": 928246013,
+      "sha256": "7bbbf7d999294ed21c16ea08c31066ad7ea651e36248d55212e37ffe65aa0f31",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b47-20261223-v1",
+      "read": "5"
+    },
+    {
+      "file": "CADAL06055399.djvu",
+      "work": "景岳全書卷32",
+      "pages": 163,
+      "bytes": 6461079,
+      "asset_id": 922537173,
+      "sha256": "d3cb0fea2a536e17127a4fcdc7c0a7521119bb4288a5b5b18632362bc49414f9",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b10-jingyue-20261223-v1",
+      "read": "126–130"
+    },
+    {
+      "file": "CADAL06055397.djvu",
+      "work": "景岳全書卷28",
+      "pages": 157,
+      "bytes": 5998332,
+      "asset_id": 922537169,
+      "sha256": "1a38853f17a4622cf958bd28266a93cf1eb9e2cefd55b7556293c9d8599f82cd",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-b10-jingyue-20261223-v1",
+      "read": "137–138"
+    }
+  ]
+}
