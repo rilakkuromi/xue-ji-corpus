@@ -1,0 +1,64 @@
+[
+  {
+    "id": "HCH-SELF-MALARIA-164",
+    "source_ids": [
+      "HCH-S2-B05-08",
+      "HCH-S2-B12-12"
+    ],
+    "relation": "same_physical_occurrence",
+    "patient_layer": "annotator_self",
+    "disposition": "one printed source occurrence; both historical IDs retained",
+    "evidence": "164R–164L同一段；先一般治法，後予少時經驗。"
+  },
+  {
+    "id": "HCH-SELF-ZHIZHU-84",
+    "source_ids": [
+      "HCH-S2-B09-03",
+      "HCH-B03-VOICE-2"
+    ],
+    "relation": "same_physical_occurrence",
+    "patient_layer": "annotator_self",
+    "disposition": "one printed source occurrence; both historical IDs retained",
+    "evidence": "84L c2–8同頁同欄；恢復溏泄、得痊。"
+  },
+  {
+    "id": "HCH-SELF-GI-EPISODES",
+    "source_ids": [
+      "HCH-S2-B09-03",
+      "HCH-B03-VOICE-2",
+      "HCH-S2-B11-01",
+      "HCH-S2-B11-02",
+      "HCH-S2-B11-03"
+    ],
+    "relation": "same_narrator_patient_distinct_or_uncertain_episodes",
+    "patient_layer": "annotator_self",
+    "disposition": "do not collapse individual symptoms or infer age; exclude from Xue direct cases",
+    "evidence": "84L少年方書服丸彌月；124R三十歲姑蘇醫者、枳丸一月；125L厚朴、犬肉，126L痊可而非死亡。"
+  },
+  {
+    "id": "HCH-SELF-HAND-NUMBNESS",
+    "source_ids": [
+      "HCH-S2-B06-08",
+      "HCH-S2-B07-18"
+    ],
+    "excluded_neighbor_ids": [
+      "HCH-S2-B06-09",
+      "HCH-S2-B06-07"
+    ],
+    "relation": "same_narrator_patient_episode_overlap_unconfirmed",
+    "patient_layer": "annotator_self",
+    "disposition": "keep 12 and 15 year descriptions separate; friend and Jiang are separate persons",
+    "evidence": "26L壬戌、27R十二年；49L四十五六歲、十五年、50R乍發乍止；27R見一友人另起。"
+  },
+  {
+    "id": "HCH-WU-RELATIVE-34-258",
+    "source_ids": [
+      "HCH-S2-B06-16",
+      "HCH-S2-B16-09"
+    ],
+    "relation": "strong_possible_same_patient_conflicting_printed_names",
+    "patient_layer": "annotator_in_law_witness",
+    "disposition": "do not merge or confirm two independent patients pending genealogy/name evidence; not Xue direct care",
+    "evidence": "34R–34L公甫 vs 257L–258R公南；己酉南都應試，夏腿痛，祛風散濕，咯血/吐血、削、冬/仲冬殞。"
+  }
+]
