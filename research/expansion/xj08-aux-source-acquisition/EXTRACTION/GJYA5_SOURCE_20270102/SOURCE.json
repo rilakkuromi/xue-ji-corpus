@@ -1,0 +1,27 @@
+{
+  "title": "古今醫案按 卷五",
+  "catalog": "SSID-12658725",
+  "pages": 88,
+  "bytes": 60652976,
+  "sha1": "f51ab82209d9bbeb12182585d055030b9d6b4be4",
+  "sha256": "0849fa6d477fd504f5011d7b2144f7ef224a7d21ea7530ab6952c7e895d0c06b",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/SSID-12658725_%E5%8F%A4%E4%BB%8A%E9%86%AB%E6%A1%88%E6%8C%89_5.pdf",
+  "rights": "Commons metadata Public domain",
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-gjya5-0530-20270102-v1",
+  "asset_id": 986008558,
+  "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gjya5-0530-20270102-v1/SSID-12658725.pdf",
+  "workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53202923866",
+  "verification": "Private confirmed; independent release download cmp and SHA-256 match",
+  "early_sources": [
+    {
+      "catalog": "NCL-06248-0008",
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "location": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0008.pdf.part000"
+    },
+    {
+      "catalog": "NCL-06248-0005",
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "location": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/wksy-ncl-0005.pdf"
+    }
+  ]
+}
