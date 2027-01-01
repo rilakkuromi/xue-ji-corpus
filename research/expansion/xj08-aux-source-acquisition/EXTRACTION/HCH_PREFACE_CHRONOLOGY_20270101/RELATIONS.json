@@ -1,0 +1,62 @@
+{
+  "source_asset": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/HCH-06024.pdf",
+  "relations": [
+    {
+      "ids": [
+        "HCH-S2-B17-F01",
+        "HCH-S2-B06-10"
+      ],
+      "relation": "strong_same_annotator_finger_numbness_treatment_episode",
+      "evidence": "同陳月坡、指麻、丸服、改善；4–5、28–29"
+    },
+    {
+      "ids": [
+        "HCH-S2-B15-08",
+        "HCH-S2-B17-F01",
+        "HCH-S2-B16-05"
+      ],
+      "relation": "same_annotator_lifetime_distinct_symptom_episodes",
+      "evidence": "弱冠抱羸疾至後指麻/登第後改善，無法斷定所有病程同一事件"
+    },
+    {
+      "ids": [
+        "HCH-S2-B15-05",
+        "HCH-S2-B15-08"
+      ],
+      "relation": "same_annotator_different_age_and_eye_symptom",
+      "evidence": "六旬目痛 vs 弱冠目力不足"
+    },
+    {
+      "ids": [
+        "HCH-S2-B09-20",
+        "HCH-S2-B09-21-AFTER"
+      ],
+      "relation": "strong_contextual_reference_not_proven_identity",
+      "evidence": "前段沈察與兩方相合；後段沈孝廉無名；黃氏自己服不效另主語"
+    },
+    {
+      "ids": [
+        "HCH-S2-B12-05",
+        "HCH-S2-B09-20"
+      ],
+      "relation": "do_not_merge_without_evidence",
+      "evidence": "沈鴻生孝廉表兄與沈察署名不同，疾病及年代敘述不同"
+    },
+    {
+      "ids": [
+        "HCH-S2-B17-T13",
+        "HCH-S2-B17-T14"
+      ],
+      "relation": "different_people_father_son",
+      "evidence": "先大夫與予分主語"
+    },
+    {
+      "ids": [
+        "HCH-S2-B16-05",
+        "HCH-S2-B16-06"
+      ],
+      "relation": "distinct_source_narratives",
+      "evidence": "256L c2不難應酬矣止，c3府庠王以道另起"
+    }
+  ]
+}
