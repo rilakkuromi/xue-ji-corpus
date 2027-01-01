@@ -1,0 +1,29 @@
+{
+  "work": "古今醫案按",
+  "volume": "卷二",
+  "catalog": "SSID-12658722",
+  "pages": 78,
+  "bytes": 53349713,
+  "sha1": "1eb0edc019844facdc45353eb2ad468d87d1ca2e",
+  "sha256": "d8a1b02aa87c91b5c043ae0e48affbd49e1b131af611259c0240f57dc43da1a2",
+  "license": "Commons Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:SSID-12658722_古今醫案按_2.pdf",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/SSID-12658722_%E5%8F%A4%E4%BB%8A%E9%86%AB%E6%A1%88%E6%8C%89_2.pdf",
+  "release_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-gjya2-0600-20270102-v1",
+  "download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gjya2-0600-20270102-v1/SSID-12658722.pdf",
+  "asset_id": 986121458,
+  "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53206111434",
+  "remote_readback": "Private, checked existing assets, downloaded independently and cmp / SHA-256 matched",
+  "early_sources": [
+    {
+      "catalog": "NCL-06248-0008",
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0008.pdf.part000"
+    },
+    {
+      "catalog": "NCL-06248-0003",
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/NCL-06248-0003.pdf"
+    }
+  ]
+}
