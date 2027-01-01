@@ -1,0 +1,59 @@
+{
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-jiyin-1300-20270101-v1",
+  "run": 53092092145,
+  "verification": "Repo private; check download SHA, dedup, release independent download byte cmp and SHA successful",
+  "assets": [
+    {
+      "file": "CADAL02055097.djvu",
+      "asset_id": 981941719,
+      "bytes": 1635720,
+      "pages": 73,
+      "sha256": "4319ac6d5cb52e87733afc86a521580f3589af1ec8472feef70f89aa42128a97",
+      "source": "https://commons.wikimedia.org/wiki/File:CADAL02055097_證治大還六種（二十五）.djvu",
+      "rights": "Public domain",
+      "asset": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-jiyin-1300-20270101-v1/CADAL02055097.djvu",
+      "read_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        73
+      ]
+    },
+    {
+      "file": "CADAL06040570.djvu",
+      "asset_id": 981942138,
+      "bytes": 2821023,
+      "pages": 108,
+      "sha256": "1cc90d11649109df2396eba59d42242750bec79c09783e0f7cd5d2d488ac6588",
+      "source": "https://commons.wikimedia.org/wiki/File:CADAL06040570_薛氏醫案·卷二十六.djvu",
+      "rights": "Public domain",
+      "asset": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-jiyin-1300-20270101-v1/CADAL06040570.djvu",
+      "read_pages": [
+        2,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        108
+      ]
+    }
+  ]
+}
