@@ -1936,3 +1936,8 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/8731d93ce3b147571b0eff7146a920c134d69b7d/research/expansion/xj08-aux-source-acquisition/EXTRACTION/NKJL_ATTRIBUTION_20270101/README.md)。舊B01七個鍵已12/27回原圖，不重做；本輪直接查B02未決朱丹溪署名及另兩條早本病程。七件既有原件、5件公開源復取SHA相同，另兩本本地原件重計SHA，無重傳。
 - 胎漏：宋陳自明卷12原圖132–133第五論直接接第六論，沒有患者；薛校卷36 131–132愚按、附治驗方藥及余用，晚本107–108明將丹溪一般病機與良方論實際案例連引；具體患者回接L0370，留晚本署名與更早來源未窮盡限制。目暗早本31卷164幅實見經候過期、服峻藥後眼症、年餘而愈，前案何恭人死亡分立。尿血47卷22–24古論／愚按／附治驗方藥分界清楚，尿血與糞後下血分人，保留再發及再治；晚本而/面黃疑字保留。
 - 3條覆疊、3/3遠端回讀一致；0新確認獨立患者、不改main/XJ04/主線。下輪轉真正未覆蓋的案源或歸屬疑案，不繼續本三案、已覆B01或無新線索的指定本泛搜。
+
+### 2027-01-01 16:30｜《不居集》未署名好飲男子歸陳實功，戴人案金刊系原證
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/6d48ad1b51d9ece54b0a151eee2305e394146e46/research/expansion/xj08-aux-source-acquisition/EXTRACTION/BUJU_OTHERS_ATTRIBUTION_20270101/README.md)。**關閉15:30待歸屬AUX-BUJU-LOWER-03**：稀詞命中明陳實功《外科正宗》，臺北1617原印236L–237R、早稻田1663原印94L均完整同案，章首作者與前後治驗支持他醫歸屬，晚本未重新署名且緊接薛案不得誤歸；膿痰/膿血、易睡省略、天花粉/花粉有實圖差。另NEG01戴人案，靜嘉堂金刊系十形卷上十八PDF173實圖非肺癰、若肺癰已吐膿之否定/條件，晚本删失且省死亡；原印十月/子/頭仰與後出電子數月/巳/頭眩不同，潮字確認。原文及主線覆疊兩條，非新增患者。
+- 3實際原PDF953頁195764074 bytes：NCL-06081 982702687、WUL-ya09-00238-2 982703329（[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wkzz-1630-20270101-v1), [Action](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53113801491)）；SBL070 982711030（[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-rumen-1630-20270101-v1), [Action](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53114014827)）。三件Private、來源驗證、遠端重下載cmp、SHA全成功；無重複CADAL版本入庫。
+- 3/3固定交付遠端逐字回讀一致，0新增確認獨立薛患者，不改main/XJ04/主線。下一輪轉有明確新案文/歸屬缺口，不重作這兩個已排除病例或無新線索的指定本泛搜。
