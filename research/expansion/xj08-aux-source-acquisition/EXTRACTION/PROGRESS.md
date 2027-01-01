@@ -2046,3 +2046,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 - 7个固定原段全部回图，6个既有患者与1评语，另补4段相邻引案/评论，涉及7个现有CORE编号、不追加独立案。明确未被采纳的治疗建议与死亡、评家推测脉象、晚源省略后续处方及不同患者界限。
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/522c2231c7513d4e796c9f56092185eb4198dd5b/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GJYA5_SOURCE_20270102/README.md)；全部4份文件已远端回读一致。
 - 主线 HEAD a3d682a79bab272482e6c7911f32aaa41496ac79；仍待正式接收。下一轮优先卷二剩余原段回图，随后集中交接1—9卷证据和高风险纠偏，不重复泛搜。
+
+
+### 2027-01-02 06:00｜古今醫案按卷二早晚實印與拒治死亡區別
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/271a7c39b302ce6fba685f08984c87faad019f00/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GJYA2_SOURCE_20270102/README.md)。公版SSID-12658722卷二78页53,349,713 bytes，[私库Asset986121458](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-gjya2-0600-20270102-v1)、[Action53206111434](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53206111434) Private/去重/cmp/SHA成功；两既有早本同SHA不重传。5既有原段、2相邻评论补段、3既有CORE号与1旁引号，0新独立患者。晚45–48/63–64、早内科24R–L/25L–26R/33R/37R–L及明医70L–71R/79R实读。陈梓园早本具名、癸卯春就诊、甲辰夏患痢死；明医陈子复、弦急与内科弦紧异文；晚匿名电子『春謂』原印仅『謂』。拒信建议无实际治疗，不是薛治疗后死亡。钱可久稟厚与俞震警示另列，早两印『吐痰』；沈用之早洪大晚省大。周慎斋施治者不因引用韩州同而改署。4/4文件远端固定回读一致。主线仍B87未正式接收。下轮精确核对卷一至九与131固定段ID及补证覆盖，集中形成接收接口，不重做既读内容。
