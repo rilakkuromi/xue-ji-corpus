@@ -1986,3 +1986,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 22:00｜景岳楊梅瘡九源段四本原圖對讀
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/739542302e8fb3ffdc49e5635935a59b9221a1c5/research/expansion/xj08-aux-source-acquisition/EXTRACTION/JINGYUE_YANGMEI_SOURCE_20270101/README.md)。B09 136–144九既有完整源段，七CORE案號及兩既有心法電子源位置；0確認新獨立患者。實讀景岳154–158、樞要82–84、發揮11、理例210–212，四原件原SHA均吻合既驗私庫、不重傳。144早發揮/理例**金銀花散**對晚景岳實印**神功托裏散**，須分見證；139早左尺洪數及分部脈、晚兩尺浮數，原白話已保留早本內部洪/浮差；136左手脈晚省；138安/痊；141胃氣復後仍有兩症再治；142一人/男子、不寐/無睡、三處瘡非三患者；137兩印拔其毒對心法電子授（心法本輪未回圖）。晚組末俱薛按不跨到囊癰。3/3固定文件遠端讀回一致。主線HEAD a3d682a79bab272482e6c7911f32aaa41496ac79，未正式接收。不改main、XJ04或主線。下一輪不重查此九段或21:00/21:30兩組，轉高價值未覆正文及明確歸屬缺口。
+
+
+### 2027-01-01 22:30｜《證治準繩》卷107腦疽案原圖與嘉靖《心法》缺文修復
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/16cff87b3eb3b013e882f16b5d1ee141ba9494cb/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZZZS107_BRAIN_ABSCESS_20270101/README.md)。新取公版CADAL06053021卷106–107全205幅5,498,732 bytes，私庫Asset984187312，[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zzzs107-2230-20270101-v1)，[Action53152394197](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53152394197) Private核驗、原件與遠端獨立重下載cmp/SHA成功。原圖151–156實讀8條案文，主線既有B82窗W0323。早嘉靖WKXF-1 p13R–L實見汪太常太夫人八十餘歲完整病程，電子某版「而不府能言」斷接缺文，原案膿稠而愈，假設死亡不是實際死亡；晚準繩匿名婦人保留歸芐與早當歸熟地差文。理例157–159回圖另兩婦案晚本省錄，前死亡匿名與請薛腦疽男分立，晚明署薛診後次年中風、背疽而歿；回接舊MYLA L0620，不冒稱找到薛氏自著。其餘三患者早本平行，兩晚段歸屬仍未定；無新增確認獨立患者。3早源完整段及8晚源段、4/4固定文件遠端讀回一致。主線仍B87，未改main/主線。下輪轉其他高價值實質未取正文/明確歸屬缺口，不重查本組或兩受阻刻本。
