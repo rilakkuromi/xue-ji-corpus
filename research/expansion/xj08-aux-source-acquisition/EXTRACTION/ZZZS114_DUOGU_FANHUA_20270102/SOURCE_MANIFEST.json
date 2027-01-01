@@ -1,0 +1,33 @@
+{
+  "round": "2027-01-02 00:30 UTC+08",
+  "new_original": {
+    "file": "CADAL06053025.djvu",
+    "pages": 177,
+    "bytes": 5199774,
+    "sha1": "02064d44b2fb67c7771437512d68727fffd85f3c",
+    "sha256": "b299810b64a353496a20645f6792f106df74bb62b972d2c65962bc1beb4f1a89",
+    "license": "Commons public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:CADAL06053025_證治準繩·卷一百十三~卷一百十四.djvu",
+    "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zzzs114-0030-20270102-v1/CADAL06053025.djvu",
+    "asset_id": 984717081,
+    "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53166529007",
+    "actual_images": "88–97; 88–91反花瘡五案; 93–97多骨疽七案; 92方論"
+  },
+  "reused": {
+    "file": "wksy-ncl-0005.pdf",
+    "asset_id": 866037026,
+    "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+    "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/wksy-ncl-0005.pdf",
+    "read": "91–94",
+    "local_sha_matches_prior_verified": true
+  },
+  "electronic": {
+    "source": "https://github.com/kanripo/KR3e0078/blob/1c2e07fc6926d414b27425a2edc3865776cfc3a4/KR3e0078_114.txt#L240-L328",
+    "blob": "88c5d28d608fa8353adb5b6efd61315687e251e9",
+    "blob_verified": true
+  },
+  "existing_frozen": "https://github.com/rilakkuromi/xue-ji-corpus/blob/9c4e1834681e1d0870d2bbd15f869d8bbcf447b7/research/vernacular_full_core_v1/batches/VFC-B026.jsonl#L13-L23",
+  "previous_boundary": "https://github.com/rilakkuromi/xue-ji-corpus/blob/8a8dfb5721282459c9e378f46afab337a5a24fc6/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/B87_REFERENCE_CONTEXT_AND_MISSED_BOUNDARY.jsonl",
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "formal_intake": false
+}
