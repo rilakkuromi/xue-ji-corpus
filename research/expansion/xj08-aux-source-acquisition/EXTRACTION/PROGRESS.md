@@ -1977,3 +1977,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 20:30｜《赤水元珠》陰瘡疑案回宋寇宗奭，另四案原圖對讀
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/b00450c2ebaf74d7007a5695beb0b5d63db023dd/research/expansion/xj08-aux-source-acquisition/EXTRACTION/CHISHUI_BENCAO_ATTRIBUTION_20270101/README.md)。B02原未匹配第47段實找元刊《本草衍義》PDF66右至左完整正文，目錄署寇宗奭；《醫學綱目》〔衍〕及《證治準繩》〔寇〕互證。晚本置薛氏陰瘡論下但另起一婦，不能歸薛親診；早本二十日愈後不禁酒果患內痔，晚本省後續，不可只作全期治癒。另原圖核39、40、46、52四既有XJ04 ID：清脾火升肝氣/早清肝火升脾氣、兩患者案界及復發、甘草/生草、全愈/電子痊愈、交接便血出/早出血非大便出血、條件通論。5條完整覆疊，0確認新增獨立患者。2公版新原件341頁幅54,555,829 bytes，私庫[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-bcyy-2030-20270101-v1) Asset983658211/983659633，[Action53138986415](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53138986415)独立重下载cmp/SHA成功；3/3固定文件逐字回讀一致。主線仍B87未正式接收，不改main或XJ04。下一輪不重查此五條、松氏卷八/十一或受阻指定本，轉確有新全文或归属缺口。
+
+
+### 2027-01-01 21:00｜景岳B09低召回張宜人及四喉證追回早印
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/03e6d14d4edf398d34c99ade248f609947f41de6/research/expansion/xj08-aux-source-acquisition/EXTRACTION/JINGYUE_UNMATCHED_SOURCE_20270101/README.md)。017原未強命中，舊私庫CADAL06055409 116–117明薛按，嘉靖心法WKXF-1 32L–33R同案；早印罨非電子置、發於內非肉，先改善後自敷草藥而不救。016王安人同幅前圈另患，不合兩婦；智化寺僧接在早本文論之後，是另一患者。210四完整晚引追回理例嘉靖印199L–200R及發揮872–873，早印保留筋骨痛、腳面及膝腫、三月而潰、膿水淋漓，第三患者倦怠少食，母兒及復發不拆錯；萆薢/土茯苓分存。晚卷28未回原圖，不冒稱全圖驗。7條源覆疊，6完整早印病例、1晚短案，0新確認獨立患者。三件既驗原件SHA相符不重傳，3/3固定文件逐字回讀一致。主線B87仍無正式接收，不改main/XJ04/主線。下一輪優先B09-211未回圖的實質差文，先核17:00既有足證覆疊；不重查本7條。
