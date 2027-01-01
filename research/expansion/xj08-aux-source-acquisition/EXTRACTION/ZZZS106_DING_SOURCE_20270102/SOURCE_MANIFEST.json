@@ -1,0 +1,60 @@
+{
+  "round": "2027-01-02 00:00 UTC+08",
+  "new_originals": [],
+  "reused_sources": [
+    {
+      "file": "CADAL06053021.djvu",
+      "asset_id": 984187312,
+      "sha256": "5ec3114557588bee1d72a67fdebf3275dd93b3689bfc82d345000c34bc6dc8e1",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zzzs107-2230-20270101-v1/CADAL06053021.djvu",
+      "read": "卷106 25–33幅（12a–16a）",
+      "local_sha_matches_prior_verified": true
+    },
+    {
+      "file": "wksy-ncl-0005.pdf",
+      "asset_id": 866037026,
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/wksy-ncl-0005.pdf",
+      "read": "PDF34–35、65–66、127",
+      "local_sha_matches_prior_verified": true
+    },
+    {
+      "file": "NCL-05933.pdf",
+      "asset_id": 938415889,
+      "sha256": "86f7ac41c2dfc5130843106cd6b6e3eb23f3050bc4578315705caa3ae9fa4809",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl05933-20261225-v1",
+      "read": "PDF27、28 previously archived derivative pages independently fetched by GitHub fixed blob and git hash-object verified, not full PDF re-download",
+      "images": [
+        {
+          "path": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/262d31469cf8741618f6f5ff30911bbe032e387f/verification/NCL05933/boundary-027.jpg",
+          "blob": "2e95227e9b7f6511f6651774ae7972ac37fe7db6"
+        },
+        {
+          "path": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/262d31469cf8741618f6f5ff30911bbe032e387f/verification/NCL05933/boundary-028.jpg",
+          "blob": "cbcdcbfe156e6b86b74972e5ea35c00dff42b40d"
+        }
+      ]
+    },
+    {
+      "file": "WUL-ya09-00584-0031-2.pdf",
+      "asset_id": 928245557,
+      "sha256": "4daed714f0f811ede4a2c5ad7c5b8f59ea2f60551a3c1b8482afe93b18bfb2b5",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b47-20261223-v1/WUL-ya09-00584-0031-2.pdf",
+      "read": "2L, volume four",
+      "local_sha_matches_prior_verified": true
+    }
+  ],
+  "electronic_source": {
+    "ref": "1c2e07fc6926d414b27425a2edc3865776cfc3a4",
+    "blob": "44f533d74fa7e7df2075550c27f64b3692e9407a",
+    "url": "https://github.com/kanripo/KR3e0078/blob/1c2e07fc6926d414b27425a2edc3865776cfc3a4/KR3e0078_106.txt#L209-L283"
+  },
+  "previous_intakes": [
+    "https://github.com/rilakkuromi/xue-ji-corpus/blob/44d7f496dafe703169a90144ba8340bf4721cd0d/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZZZS_ALIAS_20261227/B02/CASE_BRIDGES.jsonl",
+    "https://github.com/rilakkuromi/xue-ji-corpus/blob/bda64c71a36a9db2351f362795ab540c982bd405/research/expansion/xj08-aux-source-acquisition/EXTRACTION/NCL-05933/B04/candidates.jsonl",
+    "https://github.com/rilakkuromi/xue-ji-corpus/blob/2ebe6dfb160e078433889c964ae9ae5fed7d1e91/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_WKSY/README.md",
+    "https://github.com/rilakkuromi/xue-ji-corpus/blob/181f434023aa8dd0e202885d9b7bff1617df63c0/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_LZWKFH/V4_VISUAL_LINKS.jsonl"
+  ],
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "formal_intake": false
+}
