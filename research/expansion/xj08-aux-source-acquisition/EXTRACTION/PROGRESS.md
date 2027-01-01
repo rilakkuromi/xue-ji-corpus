@@ -1994,3 +1994,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 23:00｜《證治準繩》卷107耳後疽、耳瘡完整源段原圖復核
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/012dc047f2b7daef5eb6e83c0ef663024ffab283/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZZZS107_EAR_SOURCE_20270101/README.md)。16條既有源段完整覆疊，前5條接B87錨，9條接CORE樞要P007–015，2條接B17及P016–017；0確認新增獨立患者。四部書5個原件本地SHA與前次私庫驗收一致、0重傳。兩晚匿名冬死案嘉靖心法均具胡生名、疑同事件須合組裁決；長案原有「故不再服」「復請視」「喉腫閉」，晚本開。張案膿成、又月餘原印；姚案風熱/火熱、中氣/元氣；儒者傷血/筋；毛子二十耳內/二十二內；P014薛著原圖僅首方而全愈，晚引及凍結含二次調治，版本不可混。P011水印遮劑數仍疑；P016/17新晚印補舊B17。3/3固定文件遠端讀回吻合。一問答醫者仍未定。主線仍B87、未正式接收；不改main和主線。下輪轉向其他未充分取正文的高價值具體缺口，避免重查本組。
+
+
+### 2027-01-01 23:30｜發頤痄腮三本實印覆疊，崑山高舉人藥名差文
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/fd3f76f9615950b7e694895832bceeaf3d9192d4/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZZZS107_FAYI_20270101/README.md)。7條完整來源覆疊，2未署醫者死亡見聞、1既有擴充ID、4既有CORE；0確認新增獨立患者。卷107第165–169幅兩死見聞在「薛痄腮」前，原印經水適至，前後各一人；未名醫者隔離不稱薛親診。嘉靖心法14R–L具名崑山高舉人黃耆、理例193L–194R黃栢、晚準繩167–168黃檗系，三實圖支持原有差文非OCR猜測。P042承應樞要兩尺、四庫左尺、準繩尺；三本實證並保留。P041兩四庫印明三十餘，承應字形標疑；P044雙薛著印肝膽經，晚引肝經；三症次第退，後方論不可當實施。P043三印同案。新公版CADAL06040563卷14–15全213幅6,616,197 bytes，Asset984470615，[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-wyg14-2330-20270101-v1)，[Action53159853995](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53159853995) Private、全Release資產名/摘要去重、cmp及SHA獨立復取成功。4舊原件本地SHA相符無重傳。3/3固定文件遠端逐字回讀。主線仍B87無正式接收；未改main、主線及原稿。下一輪轉不同卷目實質未覆正文或引案者辨析，不重做卷107本三輪或受阻本泛搜。
