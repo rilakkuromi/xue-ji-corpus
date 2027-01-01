@@ -2050,3 +2050,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-02 06:00｜古今醫案按卷二早晚實印與拒治死亡區別
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/271a7c39b302ce6fba685f08984c87faad019f00/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GJYA2_SOURCE_20270102/README.md)。公版SSID-12658722卷二78页53,349,713 bytes，[私库Asset986121458](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-gjya2-0600-20270102-v1)、[Action53206111434](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53206111434) Private/去重/cmp/SHA成功；两既有早本同SHA不重传。5既有原段、2相邻评论补段、3既有CORE号与1旁引号，0新独立患者。晚45–48/63–64、早内科24R–L/25L–26R/33R/37R–L及明医70L–71R/79R实读。陈梓园早本具名、癸卯春就诊、甲辰夏患痢死；明医陈子复、弦急与内科弦紧异文；晚匿名电子『春謂』原印仅『謂』。拒信建议无实际治疗，不是薛治疗后死亡。钱可久稟厚与俞震警示另列，早两印『吐痰』；沈用之早洪大晚省大。周慎斋施治者不因引用韩州同而改署。4/4文件远端固定回读一致。主线仍B87未正式接收。下轮精确核对卷一至九与131固定段ID及补证覆盖，集中形成接收接口，不重做既读内容。
+
+
+### 2027-01-02 06:30｜《古今醫案按》九卷统一接收及真实缺图队列
+- [固定接收入口](https://github.com/rilakkuromi/xue-ji-corpus/blob/0b543a495b4e16f522716337031954dcef232173/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GJYA_INTAKE_20270102/README.md)。逐ID回读5个冻结JSONL及九轮原图成果，131固定段中103条（78.6%）实际九批定位且电子全文全等，28条未在九批找到（卷七6、卷八1、卷九21；14患者叙事、14评论/论述）。卷八159属于另一个早期来源，另列11表外补充、不挤入分母。9件既验原件722页514,428,471bytes，复用无重传。卷九037/035/038/039补02:00三印早本固定覆叠。患者死亡/拒治、假设病程、评家推测、肝肺/尿血差文、案界等直接接收证据全部按固定源链接保留，0确认新增独立患者。本轮5/5文件远端逐字回读一致；不改main/主线/原稿。主线B87仍未正式接收。**下轮直接利用现有卷七、九PDF回图14个患者叙事（优先卷九12个；卷七201/202），再处理14评论，不再搜新原件；剩余队列见 REMAINING.jsonl。**
