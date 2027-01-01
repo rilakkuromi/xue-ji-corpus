@@ -1965,3 +1965,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/9659e1170bb16fe155812619952699dd6435c422/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_SOURCE_REUSE_20270101/README.md)。5條完整來源覆疊，新增此前未索引松氏成童敘事，原圖27R–L松氏而非徐氏，後半與丹溪早案高度重合且晚本增前後情節，排除薛親診，不強認實際同一患者；丹溪痘後拘攣晚案與萬氏一般方論共享文句，非證實親診，元氣乏非元氣之。女患三期尿血早晚原圖回接CORE XJ-NKCZ-C-V1-P069-1，徹夜原讀及初次改善程度、尿血/痛均分存；兩足/手足及蕪黃仁疑字不靜默正規化；十五歲與難哺乳皆印見、早書兩相近段不可輕合。
 - 新增公版《痘疹世醫心法》第3冊66頁20,133,609 bytes，[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-dou-1900-20270101-v1) Asset983295150，[Action53129611353](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53129611353)遠端獨立重下載cmp/SHA成功；松氏及女科原件復用。10部電子書定向人名49命中，未确认新增患者，非全書人工覆蓋。
 - 3/3固定交付逐字回讀相同，0新確認獨立患者，主線B87無正式接收；不改main/XJ04/主線。下一輪只接確有全文或歸屬缺口的線索，不重作本5條。
+
+### 2027-01-01 19:30｜松氏卷八與嘉靖《保嬰撮要》早源實圖回接
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/b8bf27966acd51edad6f1f53c80b7c7df5599227/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_REUSE_EARLY_SCAN_20270101/README.md)。7條此前未回接的晚本敘事＋1條上一輪雙早源原圖補證，8條皆具原圖及既有候選ID，0新增獨立患者。B08-06舊「目不復愈／養肝丸／眼昏」實圖改「目不劄愈／煮肝丸／眼劄」（早嘉靖191L亦不劄），避免療效反轉。B08-15晚紫塊出血前有治愈復發，早407L有年餘未愈及後半載痊，早方湯/電子丸；不可混病程。B08-25嘉靖414L及晚25R同有復作、加味，電子漏。晚松氏六歲肛門癢早無年齡，晚嬰兒白翳早15歲，均強文本平行但不強同人或歸薛親診。另脫肛前松氏署第二患者及三歲不能行、語聲不暢、兩早15歲不同章原圖回接。
+- 嘉靖原件256MB完整復取同SHA、松氏既有原件同SHA，兩件均不重傳；3/3提交遠端回讀一致。主線B87 HEAD a3d682a79bab272482e6c7911f32aaa41496ac79未正式接收，不改main或主線。下輪轉其他高價值確切正文/歸屬缺口，不重作卷八本兩輪或兩受阻指定本。
