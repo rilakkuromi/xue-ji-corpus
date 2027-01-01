@@ -1,0 +1,107 @@
+{
+  "checked": "2027-01-01T18:10:00+08:00",
+  "assets": [
+    {
+      "name": "NCL-05958.pdf",
+      "source_record": "https://commons.wikimedia.org/wiki/File:NCL-05958_丹溪先生治法心要.pdf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/NCL-05958_%E4%B8%B9%E6%BA%AA%E5%85%88%E7%94%9F%E6%B2%BB%E6%B3%95%E5%BF%83%E8%A6%81.pdf",
+      "book": "丹溪先生治法心要八卷八冊，臺北國圖304.1 05958；印本具趙應春共同創作者館目、歐陽衢序。具體刊年未由實物判定；不可照1543通行書目強定此印年。",
+      "bytes": 46917318,
+      "pages": 504,
+      "sha256": "89670388dc33455a13c9d4b20dc7fcd3cc86282e2634e523779e147b8be39968",
+      "sha1": "75ba601280fb06946ad888856e95f9187ff1348a",
+      "rights": "Commons public domain imageinfo, exact matching SHA1/size",
+      "read_pages": [
+        3,
+        4,
+        5,
+        330,
+        331,
+        336,
+        337,
+        354,
+        504
+      ],
+      "private_asset_id": 983057505,
+      "remote_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-danxi-1800-20270101-v1/NCL-05958.pdf",
+      "independent_restore": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53123421485",
+      "cmp_sha256": true
+    },
+    {
+      "name": "NCL06028.pdf",
+      "pages": 313,
+      "bytes": 113125465,
+      "sha256": "127849a80b5ce7b6b4ec95405ef1a4c4c35f59073830073d877df471e6cce0cd",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus/blob/142df5b0b418b5667e65313a2b3619b923164004/research/expansion/xj08-aux-source-acquisition/EXTRACTION/LATER_CASES_20261223_B18/SOURCE_MANIFEST.json",
+      "read_pages": [
+        136,
+        140
+      ],
+      "status": "reuse exact hash, not reupload"
+    },
+    {
+      "name": "NCL-06047-097.pdf",
+      "pages": 76,
+      "bytes": 52318891,
+      "sha256": "ec2db57e9418b85d174e82c789b9bc8076be9e2cc55c750d62f4872d29f0aaed",
+      "asset_id": 920361846,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-gjyt-ncl06047-097-20261222-v1",
+      "read_pages": [
+        59,
+        65,
+        67,
+        69,
+        71
+      ],
+      "status": "reuse exact hash, not reupload"
+    },
+    {
+      "name": "WKXF-1.pdf",
+      "pages": 46,
+      "bytes": 16467550,
+      "sha256": "a299b454c33892ef49a1d79f2b5fc8ff747afb22ae15c2a7ce6028f1545318f0",
+      "asset_id": 884019427,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-a02-20261215-v1",
+      "status": "recovered existing file for comparison, inspected 24–46 thumbnails, not established target correspondence, no reupload"
+    }
+  ],
+  "electronic_sources": [
+    {
+      "url": "https://jicheng.tw/tcm/book/丹溪治法心要/index.html",
+      "sha256": "0da8efb0bae1009a1296f13a2c2aff388d2f28a8aa05edf8fc426c8e922ab72e",
+      "scope": "卷六痿、肺癰；電子卷內編序不同實印"
+    },
+    {
+      "url": "https://jicheng.tw/tcm/book/古今醫統大全/index.html",
+      "sha256": "03ab458ae76eaf2243389e1c7ee20db6735629a390691b8435714382ba90ba87",
+      "scope": "卷92與618短段定向筛查；見腳本"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/SK1487/chapter/1m12jhzcw5yya",
+      "scope": "只作電子署名、文本平行核對，非此原版圖驗"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/SK1487/chapter/1medjhe34lc0r",
+      "scope": "只作電子署名、文本平行核對，非此原版圖驗"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/SK1490/chapter/1kg4ukda26cr7",
+      "scope": "只作電子署名、文本平行核對，非此原版圖驗"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/NA07862/chapter/1kye1wki1o08k",
+      "scope": "只作電子署名、文本平行核對，非此原版圖驗"
+    },
+    {
+      "url": "https://www.shidianguji.com/zh/book/SK1491/chapter/1l94kfyxf14iq",
+      "scope": "只作電子署名、文本平行核對，非此原版圖驗"
+    },
+    {
+      "url": "https://www.theqi.com/cmed/oldbook/book56/b56_14.html",
+      "scope": "只作電子署名、文本平行核對，非此原版圖驗"
+    }
+  ],
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "intake": "not formally received",
+  "new_confirmed_xue_patients": 0
+}
