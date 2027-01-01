@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-02T02:30:00+08:00",
+  "late": {
+    "catalog": "SSID-12658728",
+    "title": "古今醫案按 卷八",
+    "public_record": "https://commons.wikimedia.org/wiki/File:SSID-12658728_古今醫案按_8.pdf",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/SSID-12658728_%E5%8F%A4%E4%BB%8A%E9%86%AB%E6%A1%88%E6%8C%89_8.pdf",
+    "rights": "Commons API Public domain",
+    "pages": 75,
+    "bytes": 57001214,
+    "sha1": "e6bac918032f4fd4f9bfe573ad82a980d5929115",
+    "sha256": "b5f7dcae88502f66a38ae55879a08f8ccac5b91030c95c581bca98ddb742bd8b",
+    "asset_id": 985235517,
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-gjya8-0230-20270102-v1",
+    "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-gjya8-0230-20270102-v1/SSID-12658728.pdf",
+    "action": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53180952170",
+    "status": "new uploaded, PRIVATE checked, all release assets dedup, independent download cmp and SHA success",
+    "read_pages": [
+      10,
+      20,
+      21,
+      31,
+      57,
+      58,
+      62,
+      64
+    ]
+  },
+  "early": [
+    {
+      "catalog": "NCL-06248-0009",
+      "title": "女科撮要",
+      "sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "canonical": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0009.pdf.part000",
+      "read_pages": [
+        32,
+        33,
+        34,
+        46,
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "catalog": "NCL-06248-0008",
+      "title": "內科摘要",
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "canonical": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0008.pdf.part000",
+      "read_pages": [
+        6,
+        11,
+        68,
+        72
+      ]
+    },
+    {
+      "catalog": "NCL-06248-0005",
+      "title": "外科樞要",
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "canonical": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/wksy-ncl-0005.pdf",
+      "asset_id": 866037026,
+      "read_pages": [
+        114,
+        115,
+        117
+      ]
+    }
+  ],
+  "early_status": "三件既有原件同SHA复用；未重傳。",
+  "sources": {
+    "full_passages": "eaffe2988d313c5b58810143948ae6d4404ad0de:research/expansion/xj08-aux-source-acquisition/EXTRACTION/GUJIN-AN/FULL_PASSAGES_20261223/",
+    "targeted_159": "f2838408b7f422f713de9b4d7539a3b1d32ca7a3:research/expansion/xj08-aux-source-acquisition/EXTRACTION/GUJIN-AN/TARGETED_V1_V9_20261222.jsonl",
+    "core_coverage": "811db105a1d13adf5e037a142a3d5ca26ada876c:research/vernacular_full_core_v1/coverage.jsonl",
+    "core_ids_verified": 16
+  },
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "new_confirmed_unique_patients": 0
+}
