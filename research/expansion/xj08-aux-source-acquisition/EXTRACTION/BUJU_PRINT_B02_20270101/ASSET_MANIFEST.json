@@ -1,0 +1,58 @@
+{
+  "obtained_at": "2027-01-01T15:00:00+08:00",
+  "source": "Commons SSID公版古籍掃描；前兩冊已在14:30批次歸檔，本次只歸檔含實際新增全文證據的四冊。",
+  "assets": [
+    {
+      "file": "SSID-12680104.pdf",
+      "bytes": 45154565,
+      "sha256": "68c27db22fc8cb60d69b55dc7aedcd6e647629b28f48e921a089ba5d880a4e6f",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/SSID-12680104_%E4%B8%8D%E5%B1%85%E9%9B%86_3.pdf",
+      "commons_license": "Public domain（Commons API imageinfo extmetadata 確認）",
+      "pdf_pages": 113,
+      "asset_id": 982359828,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-buju-1500-20270101-v1",
+      "verified_workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53104422176",
+      "remote_cmp_sha256": "passed",
+      "source_actual_volume": "上14–15"
+    },
+    {
+      "file": "SSID-12680105.pdf",
+      "bytes": 50612896,
+      "sha256": "5e073408c98d9bc8b3317f5ee0f85d25f33f7fe09e508215b0393f8c3f506cf4",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/SSID-12680105_%E4%B8%8D%E5%B1%85%E9%9B%86_4.pdf",
+      "commons_license": "Public domain（Commons API imageinfo extmetadata 確認）",
+      "pdf_pages": 119,
+      "asset_id": 982360490,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-buju-1500-20270101-v1",
+      "verified_workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53104422176",
+      "remote_cmp_sha256": "passed",
+      "source_actual_volume": "上16–18"
+    },
+    {
+      "file": "SSID-12680106.pdf",
+      "bytes": 49332636,
+      "sha256": "353788177fa49ebaf1f5eaf223ee6183549b871434f06105a29414e108178f6b",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/SSID-12680106_%E4%B8%8D%E5%B1%85%E9%9B%86_5.pdf",
+      "commons_license": "Public domain（Commons API imageinfo extmetadata 確認）",
+      "pdf_pages": 117,
+      "asset_id": 982361426,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-buju-1500-20270101-v1",
+      "verified_workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53104422176",
+      "remote_cmp_sha256": "passed",
+      "source_actual_volume": "上19–23"
+    },
+    {
+      "file": "SSID-12680107.pdf",
+      "bytes": 52231830,
+      "sha256": "1af2d381aa81c312d0bb7818c44f3401431159780453fd2c742ec45dd1838c35",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/SSID-12680107_%E4%B8%8D%E5%B1%85%E9%9B%86_6.pdf",
+      "commons_license": "Public domain（Commons API imageinfo extmetadata 確認）",
+      "pdf_pages": 123,
+      "asset_id": 982362698,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-buju-1500-20270101-v1",
+      "verified_workflow": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53104422176",
+      "remote_cmp_sha256": "passed",
+      "source_actual_volume": "上24–30（本輪原圖定位24、25、26、27、28、29；末卷卷次未逐頁核完）"
+    }
+  ]
+}
