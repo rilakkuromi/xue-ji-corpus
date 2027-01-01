@@ -1,0 +1,99 @@
+{
+  "new_originals": [
+    {
+      "file": "CADAL02055099.djvu",
+      "volume": "濟陰近編四（並附卷五）",
+      "pages": 106,
+      "bytes": 2359601,
+      "sha256": "3ab3ce21a0363711e206050a605d20f4d99764de90ba225901329bb965acc4b4",
+      "source": "https://commons.wikimedia.org/wiki/File:CADAL02055099_%E8%AD%89%E6%B2%BB%E5%A4%A7%E9%82%84%E5%85%AD%E7%A8%AE%EF%BC%88%E4%BA%8C%E5%8D%81%E4%B8%83%EF%BC%89.djvu",
+      "rights": "Public domain",
+      "asset_id": 982033366,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-jiyin-1330-20270101-v1",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53094868924"
+    },
+    {
+      "file": "CADAL02055096.djvu",
+      "volume": "濟陰近編一",
+      "pages": 83,
+      "bytes": 1759664,
+      "sha256": "fe6051553a00530447ddf7dc895c3403c88020305cb29b8a4f9e017894d62a81",
+      "source": "https://commons.wikimedia.org/wiki/File:CADAL02055096_%E8%AD%89%E6%B2%BB%E5%A4%A7%E9%82%84%E5%85%AD%E7%A8%AE%EF%BC%88%E4%BA%8C%E5%8D%81%E5%9B%9B%EF%BC%89.djvu",
+      "rights": "Public domain",
+      "asset_id": 982038283,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-jiyin-attribution-1330-20270101-v1",
+      "verification": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53095024514"
+    }
+  ],
+  "reused": [
+    {
+      "file": "CADAL06040577.djvu",
+      "sha256": "ef5b482c78dd735cdf052bdda973693f45c1ffe92b725b04c12d8820141e50a0",
+      "images_read": [
+        114,
+        115,
+        121,
+        122,
+        130,
+        131,
+        138,
+        142,
+        143
+      ]
+    },
+    {
+      "file": "CADAL06040578.djvu",
+      "sha256": "7584291607d804dc2bb3f2ce76cad692dc472b2656dbdf711288bed0b194ac01",
+      "images_read": [
+        98
+      ]
+    },
+    {
+      "file": "CADAL06040573.djvu",
+      "sha256": "d681775c0314b523a46cd0737262d2d3d78da18abd820b2d7601afd14fc1972d",
+      "images_read": [
+        22,
+        23
+      ]
+    },
+    {
+      "file": "CADAL06040574.djvu",
+      "sha256": "8ba12b02b8d95b81f7bc7724b605a4de05aaf04b942fa7db11d7d58e0b5ba8af",
+      "images_read": [
+        112,
+        113
+      ]
+    }
+  ],
+  "electronic_search": {
+    "volumes": "25–47",
+    "files": 23,
+    "source": "https://github.com/kanripo/KR3e0070",
+    "scope": "稀有詞定位，不是23卷人工全讀"
+  },
+  "source_electronic": "https://www.shidianguji.com/book/NA06122/chapter/1m3rhh8g89sfi",
+  "targeted_image_pages": {
+    "v4": [
+      4,
+      5,
+      8,
+      9,
+      13,
+      18,
+      47,
+      48,
+      52,
+      53
+    ],
+    "v1": [
+      64,
+      65,
+      66,
+      67
+    ]
+  },
+  "counts": {
+    "source_narratives": 15,
+    "new_confirmed_Xue_patients": 0
+  }
+}
