@@ -1954,3 +1954,9 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/43438995c1a0731182a373593089848e19b17daa/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GJYT_DANXI_ATTRIBUTION_20270101/README.md)。新增原件臺北國圖05958《丹溪先生治法心要》八卷504頁46,917,318 bytes，Private [Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-danxi-1800-20270101-v1) Asset983057505、[獨立遠端重下載cmp/SHA](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53123421485)成功；既歸檔三件復用不重傳。
 - 醫統92-106/81-032、92-107兩條先前實際醫者未定，今丹溪印本354R、336L–337R實見同一完整案，《名醫類案》《證治準繩》明署丹溪、後一《醫學綱目》具鮑兄。胸竅早印未記個體愈，後汪原136L/醫統69L增加而愈；不可歸薛親診。少年早印兩脇、收減及半、散氣一作散風、**末服而非未服**、五倍末；醫統兩腿及後印異方字不合。舊94汪原140R實見腦疽十餘日、面目腫閉、脈洪數煩躁飲冷、三十餘貼而愈，醫統65L二十劑省初病；治者待定。另7條原圖完整源段隔離：東垣/丹溪明署、青林未定及匿名，三陰交一婦非兩婦、石瘕子死非婦死，勿誤承薛署。共10條源覆疊（含隔離），非新增患者。
 - 618短源（其餘卷排除已處理80–81/92）對10部薛書電子限定匹配，2個命中均方論；方法限制明載，不再重跑。4/4固定文件遠端逐字回讀一致，主線B87仍無正式接收，不改main/XJ04/主線。下輪轉未覆實質敘事或具體歸屬缺口，勿重作此10條或無新線索的受阻本。
+
+
+### 2027-01-01 18:30｜《醫統》疑案回丹溪纂要及1538薛氏《心法》
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/4ba3579a5829399b30aa989ea7e144cc2852209a/research/expansion/xj08-aux-source-acquisition/EXTRACTION/GJYT_DANXI_WKXF_SOURCE_20270101/README.md)。新增公版内閣文庫301-0002下冊124頁37,340,237 bytes（館目承应二年校本，实物有慶州刊记，不当成明成化原刊），[私庫Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-danxi-1830-20270101-v1) Asset983164696、[Action53126258477](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53126258477)独立重下载cmp/SHA成功；既有兩件同SHA复用。
+- 7条完整来源覆叠（5旧B02、2伴随段，非新增患者）。80-522 旧疑王案，纂要80R、理例119R及準繩〔丹〕组证丹溪系引案，已得酒/以酒得、台芎/川芎保留。81-045早1538卷四10L具滁州于侍御，非只见汪书；92-094早卷四11R初病及复诊三十餘劑、汪三十餘貼、晚二十劑，口目/头目和颈额/头额区别。两早薛书治验仍不自动署亲诊。80-383/384汪印93L–94R两妇分治共享案尾；81-047/048纂要75L丹溪两背疽患者分立，四斤淋病 vs 十五六斤复发；后者两期非两人。旧卢氏何侍郎女仍排除薛亲诊，新见汪匿名不重复计。
+- 三固定交付逐字读回一致，0新确认独立患者，主线B87仍无正式接收，不改main/XJ04/主线。下轮优先尚缺全文或具体新案源，不重做此7条，不泛搜两受阻本。
