@@ -1,0 +1,59 @@
+{
+  "round": "2027-01-01 23:00 UTC+08",
+  "scope": "既存原件，本輪本地校驗匹配先前私庫驗收，不新增上傳",
+  "witnesses": [
+    {
+      "file": "CADAL06053021.djvu",
+      "title": "四庫《證治準繩》卷106–107",
+      "pages": 205,
+      "bytes": 5498732,
+      "sha256": "5ec3114557588bee1d72a67fdebf3275dd93b3689bfc82d345000c34bc6dc8e1",
+      "asset_id": 984187312,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zzzs107-2230-20270101-v1/CADAL06053021.djvu",
+      "original": "https://commons.wikimedia.org/wiki/File:CADAL06053021_%E8%AD%89%E6%B2%BB%E6%BA%96%E7%B9%A9%C2%B7%E5%8D%B7%E4%B8%80%E7%99%BE%E5%85%AD~%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%83.djvu",
+      "review": "193–201"
+    },
+    {
+      "file": "WKXF-1.pdf",
+      "title": "嘉靖蔡經刻《外科心法》",
+      "bytes": 16467550,
+      "sha256": "a299b454c33892ef49a1d79f2b5fc8ff747afb22ae15c2a7ce6028f1545318f0",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/WKXF-1.pdf",
+      "review": "10L–11R、16L–17R"
+    },
+    {
+      "file": "WKXF-2.pdf",
+      "title": "嘉靖蔡經刻《外科心法》",
+      "bytes": 8719024,
+      "sha256": "0f786f6e868c9dcce7203ab5b1cc1a2296aebc6ce63fe0181bff755e7dcd6d",
+      "asset_id": 884019811,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/WKXF-2.pdf",
+      "review": "3R–L"
+    },
+    {
+      "file": "NCL06028.pdf",
+      "title": "《外科理例》",
+      "bytes": 113125465,
+      "sha256": "127849a80b5ce7b6b4ec95405ef1a4c4c35f59073830073d877df471e6cce0cd",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl06028-wkll-20261222-v1",
+      "review": "90L、92R–L、93R–L、97R"
+    },
+    {
+      "file": "NCL-06248-0005.pdf",
+      "title": "承應三年1654《外科樞要》",
+      "pages": 201,
+      "bytes": 50231558,
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "asset_id": 866037026,
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-followup-20261211-v1/wksy-ncl-0005.pdf",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/NCL-06248-0005_%E5%A4%96%E7%A7%91%E6%A8%9E%E8%A6%81.pdf",
+      "review": "45、47L–49R"
+    }
+  ],
+  "electronic": {
+    "url": "https://github.com/kanripo/KR3e0078/blob/1c2e07fc6926d414b27425a2edc3865776cfc3a4/KR3e0078_107.txt#L722-L797",
+    "blob": "d4917ab21bbf53d4167154c6ffc6b521d42074fb"
+  },
+  "mainline": "https://github.com/rilakkuromi/xue-ji-corpus/tree/a3d682a79bab272482e6c7911f32aaa41496ac79/research/expansion/xj08-extant-case-coverage/batch87",
+  "core": "https://github.com/rilakkuromi/xue-ji-corpus/blob/811db105a1d13adf5e037a142a3d5ca26ada876c/research/vernacular_full_core_v1/coverage.jsonl"
+}
