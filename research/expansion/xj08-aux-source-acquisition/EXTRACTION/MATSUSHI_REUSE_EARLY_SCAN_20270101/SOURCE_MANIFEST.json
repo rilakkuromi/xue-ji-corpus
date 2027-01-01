@@ -1,0 +1,36 @@
+{
+  "timestamp": "2027-01-01T19:30:00+08:00",
+  "sources": [
+    {
+      "title": "松氏暇筆倭漢嬰童醫按會萃 卷八",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-matsushi1950249-20261225-v1",
+      "asset_id": 940034801,
+      "bytes": 14619841,
+      "pages": 48,
+      "sha256": "fc1a8340fd5954237f7fbbd7d3f77992a1cb88331646442b6fd54a2209db186c",
+      "reused_source": "2026-12-23 and 12-25 same bytes",
+      "actual_read": "PDF3L,11R,14R–L,19L–20R,22R,25R–L；本轮仅指定半叶，不称全册重读"
+    },
+    {
+      "title": "NCL06016 嘉靖保嬰撮要",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-baoying-ncl-20261226-v1",
+      "asset_id": 944917514,
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/51/NCL-06016_1_%E4%BF%9D%E5%AC%B0%E6%92%AE%E8%A6%81.pdf",
+      "bytes": 255548920,
+      "pages": 1000,
+      "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+      "verification": "本轮复取完整PDF，SHA256同早私库归档",
+      "actual_read": "190–191,406–414（抽读406–414范围中的406、407、408、409、410、411、412、413、414；目标位置见各记录），另418–420定位非目标"
+    },
+    {
+      "title": "中醫笈成 保嬰撮要",
+      "source": "https://jicheng.tw/tcm/book/保嬰撮要/index.html",
+      "sha256": "6fcd7c698635b238265215beeadff4fe6f52f49d890e72a9c6b500aab1a91e3e",
+      "note": "已取电子来源，仅对照异文，非原印替代"
+    }
+  ],
+  "mainline_fixed_ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "earlier_fixed_witness_ref": "6a573e552024b0bec29510343857cf4db799d6c8",
+  "new_assets": 0,
+  "new_independent_cases": 0
+}
