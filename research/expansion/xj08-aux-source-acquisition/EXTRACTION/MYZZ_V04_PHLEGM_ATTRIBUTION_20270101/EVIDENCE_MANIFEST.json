@@ -1,0 +1,87 @@
+{
+  "round": "2027-01-01 08:00 CST",
+  "frozen_ref": "6cbc166c5e3301e0ccb644365c80663d46064389",
+  "prior_batch": "ffa4f4571c931b4e43c36e621db177ac5949bce3",
+  "sources": [
+    {
+      "id": "NCL-06248-0003",
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/NCL-06248-0003_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97.pdf",
+      "pages": 317,
+      "bytes": 78291538,
+      "reviewed": [
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208
+      ]
+    },
+    {
+      "id": "SHA-GJ2300660",
+      "sha256": "2a20d1fbd6c4044dfaf9078b00a74cf06c54946c8dca61128ebf3b23fca6fbb3",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Shanghai_%E6%98%8E%E9%86%AB%E9%9B%9C%E8%91%97%E5%85%AD%E5%8D%B7.pdf",
+      "pages": 304,
+      "bytes": 29472893,
+      "reviewed": [
+        193,
+        194,
+        195,
+        196,
+        197,
+        198
+      ]
+    },
+    {
+      "id": "NCL-06248-0008",
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "reviewed": [
+        9,
+        28,
+        29,
+        36,
+        42,
+        46,
+        47,
+        54,
+        55,
+        63
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/NCL-06248-0008_%E5%85%A7%E7%A7%91%E6%91%98%E8%A6%81.pdf"
+    },
+    {
+      "id": "NCL-06248-0009",
+      "sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+      "reviewed": [
+        25,
+        33,
+        34,
+        51,
+        78,
+        79,
+        85
+      ]
+    },
+    {
+      "id": "NCL-06248-0005",
+      "sha256": "b7b14dfd1ea7ae520b5d6fb89c13c81acd34caad48e8f7d2553f865136672e80",
+      "reviewed": [
+        123
+      ],
+      "asset_id": 866037026
+    }
+  ],
+  "archive_reference": "https://github.com/rilakkuromi/xue-ji-corpus/blob/research/xj05-final-asset-archive-20261207/research/expansion/xj05-mingyi-zazhu/archive_20261207/originals_manifest.json",
+  "core_locator_ref": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MAINLINE_INTAKE_20261229/CORE_SOURCE_INDEX.jsonl",
+  "counts": {
+    "existing_candidates": 15,
+    "full_transcription_chars": 930,
+    "retained_strong_parallel": 3,
+    "rejected_automatic_top_link": 12,
+    "new_assets": 0,
+    "new_independent_patients": 0
+  },
+  "method": "Use fixed top repeat_candidates and mapped actual source page; compare identity, timeline, condition and evidence instead of similarity as identity. Not full-library dedup. All five source hashes are equal to already held originals."
+}
