@@ -1981,3 +1981,5 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 21:00｜景岳B09低召回張宜人及四喉證追回早印
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/03e6d14d4edf398d34c99ade248f609947f41de6/research/expansion/xj08-aux-source-acquisition/EXTRACTION/JINGYUE_UNMATCHED_SOURCE_20270101/README.md)。017原未強命中，舊私庫CADAL06055409 116–117明薛按，嘉靖心法WKXF-1 32L–33R同案；早印罨非電子置、發於內非肉，先改善後自敷草藥而不救。016王安人同幅前圈另患，不合兩婦；智化寺僧接在早本文論之後，是另一患者。210四完整晚引追回理例嘉靖印199L–200R及發揮872–873，早印保留筋骨痛、腳面及膝腫、三月而潰、膿水淋漓，第三患者倦怠少食，母兒及復發不拆錯；萆薢/土茯苓分存。晚卷28未回原圖，不冒稱全圖驗。7條源覆疊，6完整早印病例、1晚短案，0新確認獨立患者。三件既驗原件SHA相符不重傳，3/3固定文件逐字回讀一致。主線B87仍無正式接收，不改main/XJ04/主線。下一輪優先B09-211未回圖的實質差文，先核17:00既有足證覆疊；不重查本7條。
+
+- **2027-01-01 21:30 自动接续｜景岳脚气、咽喉既有医案三本互证**：10个晚引脚气患者与1个早本省录患者回接CORE V3，4个咽喉患者回接CORE V6。15个既有ID，0新增独立患者。实图确认早缓晚数、早跟/膝版差、晚本略症、三印皆獨活寄生湯、腿腫筋攣；通论及方证非患者实见。复用原件，不重复上传。三文件固定提交回读一致：[交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/e36fd0eba8a82f3decbed99874c07dda65cae990/research/expansion/xj08-aux-source-acquisition/EXTRACTION/JINGYUE_LEG_THROAT_SOURCE_LINKS_20270101/README.md)。B87接收端仍未正式接收；下轮换未解决的具体来源，不重复本组。
