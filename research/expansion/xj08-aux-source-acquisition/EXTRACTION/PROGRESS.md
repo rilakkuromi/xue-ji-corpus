@@ -1906,3 +1906,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-01 12:30｜追回B04食粽、食魚及霍亂前源
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/eda42cfe30d546c9ed21a8784dde4b7b52a1c239/research/expansion/xj08-aux-source-acquisition/EXTRACTION/ZZDH_FOOD_CASE_SOURCE_20270101/README.md)。實讀陳治貞白堂《醫學近編》卷五原DJVU 11、89–90幅及鄰頁，原已驗B81資產933187775，SHA相同，[獨立回讀](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53088961134)復用不重傳。卷五404電子段姓名定向首篩、四庫77卷稀有詞比對、重讀四庫婦人良方45（46–47幅）、31（117幅）。5完整後出見證，3強早源橋接：XU-JC-043食粽第一人強平行WYG45-L0023一婦人食角黍、半年日瘦及欲去不去、下粽而愈，遠強於楊錦衣子；陳本保存否定不去及麯，不能憑晚出匿名增加患者。魚鮮/鮓、陳米湯/陳皮湯、蟹案泄瀉被節去、霍亂早本李通甫內冬間開衣箱（非夏季初發）而晚匿名；水晶團子及蟹早薛文未定位，不再同法泛搜。兩檔固定回讀一致，0新原件、0新確認獨立薛案，不改main/XJ04/主線；主線B87仍未接收。下輪優先B04子腫或其他確切未解源頭、新完整患者敘事，不重作食粽及本輪五條。
+
+
+### 2027-01-01 13:00｜子腫短案追回陳治早見證、帶下四案原圖與方異
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/ca83e2bcffd744484ba14575f7a80932f73739da/research/expansion/xj08-aux-source-acquisition/EXTRACTION/JIYIN_JINBIAN_ZIZHONG_20270101/README.md)。新歸檔CADAL02055097濟陰近編卷二73幅、CADAL06040570四庫薛氏醫案卷26 108幅，合4,456,743 bytes、私庫[Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-jiyin-1300-20270101-v1)、[獨立cmp/SHA](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53092092145)均通過。陳治卷二65幅實見XU-JC-290原句明薛署子腫紫蘇飲三服愈；更早清刊見證成立、薛時代原著未證，前許學士泛方與後子氣分開。9–10幅四婦全文，四肢無力 早四庫26第76幅與續名皆濟生歸脾、晚陳本加半夏；二十餘年白帶早本省掉的諸藥不應、不月而驗不可反填；赤帶腰痛、赤白濁腰痛兩婦未重署，男子腰痛亦效泛論非獨立患者。五卷電子1410段定向筛查，卷三B76-06/08/17既已B81回圖不重做。5完整病例來源段+1許學士泛論，2強早本文字橋接，0新增確認獨立薛案、3/3固定遠端讀回一致。主線仍B87无正式接收，未改main/主線/XJ04。下輪轉真缺文及具體新來源，不重复B04食粽／子腫或B81三案。
