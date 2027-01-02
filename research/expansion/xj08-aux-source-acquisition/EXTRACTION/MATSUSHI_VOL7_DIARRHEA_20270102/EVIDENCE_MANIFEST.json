@@ -1,0 +1,89 @@
+{
+  "time": "2027-01-02 15:30 CST",
+  "frozen_late": "MATSUSHI1950249/B07_CASES.jsonl",
+  "wyg_text_commit": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "sources": [
+    {
+      "name": "NAJDA-195-0249-file6.pdf",
+      "asset_id": 940034287,
+      "bytes": 15232413,
+      "sha256": "5a6f46a11a30be2c4afccd2df989e5c81e2eac296564e4f1b46be4c99730213b",
+      "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file6.pdf",
+      "status": "复用既验原件，本地完整哈希一致",
+      "pages_read": [
+        4,
+        5,
+        12,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "name": "NCL-06016-1.pdf",
+      "asset_id": 944917514,
+      "bytes": 255548920,
+      "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+      "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-baoying-ncl-20261226-v1/NCL-06016-1.pdf",
+      "status": "复用既验原件，本地完整哈希一致",
+      "pages_read": [
+        85,
+        253,
+        254,
+        255,
+        256,
+        258,
+        369,
+        370,
+        372,
+        373,
+        374,
+        375,
+        383,
+        384,
+        385,
+        555,
+        556,
+        557
+      ]
+    },
+    {
+      "name": "CNTS-00047695010-7.pdf",
+      "asset_id": 988308106,
+      "bytes": 22381785,
+      "pages": 145,
+      "sha256": "171f1bdcd220c19cbe84138c4ff1894deead99de1a2a12110256833ee77b99f4",
+      "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi-vol7-li-20270102-v1/CNTS-00047695010-7.pdf",
+      "source": "https://commons.wikimedia.org/wiki/File:CNTS-00047695010_7_%E9%86%AB%E5%AE%97%E5%BF%85%E8%AE%80.pdf",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/6/61/CNTS-00047695010_7_%E9%86%AB%E5%AE%97%E5%BF%85%E8%AE%80.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "edition": "1687日本木板본，公版",
+      "archive_status": "private checked, independent download SHA + cmp passed",
+      "run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53266738506",
+      "pages_read": [
+        2,
+        40,
+        64,
+        80,
+        106,
+        130,
+        134,
+        135,
+        136,
+        137,
+        138
+      ]
+    }
+  ]
+}
