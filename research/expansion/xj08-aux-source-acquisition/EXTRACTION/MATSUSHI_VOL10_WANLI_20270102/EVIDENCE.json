@@ -1,0 +1,196 @@
+{
+  "date": "2027-01-02 18:00 CST",
+  "scope": "27 existing frozen source records file9 volume10 plus 4 Wanli source narratives",
+  "late": {
+    "file": 9,
+    "pages": 47,
+    "bytes": 14714188,
+    "sha256": "748b4093ce16ec14e0f044e2ea83fbd5fe903dacd1c4b16581334f3f150e5767",
+    "asset_id": 940021834,
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/NAJDA-195-0249_%E6%9D%BE%E6%B0%8F%E6%9A%87%E7%AD%86%E5%80%AD%E6%BC%A2%E5%AC%B0%E7%AB%A5%E5%8C%BB%E6%8C%89%E4%BC%9A%E8%90%839.pdf",
+    "name": "NAJDA-195-0249-file9.pdf",
+    "verified": "independent release redownload and cmp",
+    "run": 51771241084,
+    "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file9.pdf",
+    "pages_read": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      13,
+      16,
+      19,
+      20,
+      26,
+      27,
+      45
+    ],
+    "sha_rechecked": true
+  },
+  "earlier": [
+    {
+      "title": "立齋外科發揮 东溪堂本",
+      "file": "WUL-ya09-00584-0031-1.pdf",
+      "asset_id": 928245020,
+      "bytes": 25571744,
+      "pages": 60,
+      "sha256": "c86680c944a0a3a82bc6533cc6c79b47cde17e95eba0501a3e4776c9c1894549",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b47-20261223-v1/WUL-ya09-00584-0031-1.pdf",
+      "pages_read": [
+        45,
+        46,
+        47
+      ],
+      "sha_rechecked": true
+    },
+    {
+      "title": "嘉靖保嬰撮要",
+      "file": "NCL-06016-2.pdf",
+      "asset_id": 944919197,
+      "bytes": 34863786,
+      "pages": 138,
+      "sha256": "b343ce42a254654de0f43ff2688ddf9bedc1ab85e2b12d08b78b473743af752d",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-baoying-ncl-20261226-v1/NCL-06016-2.pdf",
+      "pages_read": [
+        34,
+        35,
+        36
+      ],
+      "sha_rechecked": true
+    },
+    {
+      "title": "萬曆保嬰全書",
+      "file": "NCL-06017-2.pdf",
+      "asset_id": 944916526,
+      "bytes": 34236442,
+      "pages": 320,
+      "sha256": "b00c98c639b85b9ce4c42abb33c170d04a9563d46abf9eae02ddea22b54c02ae",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-baoying-ncl-20261226-v1/NCL-06017-2.pdf",
+      "pages_read": [
+        175,
+        181,
+        182,
+        183,
+        184,
+        185,
+        190,
+        195,
+        209
+      ],
+      "sha_rechecked": true
+    },
+    {
+      "title": "四庫 WYG13",
+      "file": "CADAL06040562.djvu",
+      "asset_id": 988678871,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi-vol9-wyg13-20270102-v1/CADAL06040562.djvu",
+      "sha256": "22a06a8c7e7ed15f93febff290b6a6abdc16dd598bc392c6769a1017730ef150",
+      "thumbs_read": [
+        84
+      ],
+      "note": "项目已有完整原件; 同号公共图核"
+    },
+    {
+      "title": "四庫 WYG15",
+      "file": "CADAL06040563.djvu",
+      "asset_id": 984470615,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-wyg14-2330-20270101-v1/CADAL06040563.djvu",
+      "thumbs_read": [
+        106,
+        107,
+        155
+      ],
+      "note": "完整项目已归档；引用同号原图",
+      "sha256": "cd2238f36c087f348622849fe212f2fca5e5d15959876cb83b76502610665580",
+      "bytes": 6616197
+    },
+    {
+      "title": "四庫 WYG17",
+      "file": "CADAL06040564.djvu",
+      "public_image": "https://commons.wikimedia.org/wiki/File:CADAL06040564_薛氏醫案·卷十六~卷十七.djvu",
+      "thumbs_read": [
+        173
+      ],
+      "note": "公共原图缩略作为辅助，B01-07主要依据已有私库WYG15; 未以缩略图冒充私库原始文件"
+    },
+    {
+      "title": "四庫 WYG66",
+      "file": "CADAL06040588.djvu",
+      "sha256": "d1a49e7edb77bf782de5f599bdd3c0091af65b1ae055b1f674b6883c1b3fbbe2",
+      "asset_id": 823237414,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040588.djvu",
+      "thumbs_read": [
+        73,
+        74
+      ]
+    },
+    {
+      "title": "四庫 WYG70",
+      "file": "CADAL06040590.djvu",
+      "sha256": "061c93fbdc5db73d9685e04d514c069fb66c9eb9ecbc86652e18e0f0c569375b",
+      "asset_id": 823237445,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040590.djvu",
+      "thumbs_read": [
+        114,
+        115,
+        133
+      ]
+    },
+    {
+      "title": "四庫 WYG71",
+      "file": "CADAL06040591.djvu",
+      "sha256": "704b3b80301bad4ffce9d732a620813f063e5d8e335911407d81d9c1b2b71e51",
+      "asset_id": 823237447,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040591.djvu",
+      "thumbs_read": [
+        10,
+        84
+      ]
+    },
+    {
+      "title": "四庫 WYG73",
+      "file": "CADAL06040592.djvu",
+      "sha256": "2dcd239c068741cd25a4c5a934872d8efa903dbf2bc87afce4ec522c155f4ed6",
+      "asset_id": 823237456,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040592.djvu",
+      "thumbs_read": [
+        10,
+        11,
+        15,
+        16,
+        26,
+        58,
+        59
+      ]
+    }
+  ],
+  "text_sources": {
+    "frozen_B01": "https://github.com/rilakkuromi/xue-ji-corpus/blob/1d994c6a0e550f94655aaf7630dda6c63cf5b812/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B01_CASES.jsonl",
+    "frozen_B02": "https://github.com/rilakkuromi/xue-ji-corpus/blob/1d994c6a0e550f94655aaf7630dda6c63cf5b812/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B02_CASES.jsonl",
+    "wyg": "https://github.com/rilakkuromi/xue-ji-corpus/tree/4a7f6072ec4acd5bae2021164eba470a141219d5/research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg",
+    "nie": "https://wk.100ke.info/w/index.php?title=欽定古今圖書集成/博物彙編/藝術典/第518卷&oldid=1942481",
+    "jicheng": "https://jicheng.tw/tcm/book/保嬰撮要/index.html",
+    "alternative": "https://www.theqi.com/cmed/oldbook/book230/b230_18.html"
+  },
+  "failed_original_locating": {
+    "file": "聶尚恆原本、柴田緝附說《活幼心法附說》卷下 WUL-ya09 00085",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/db/WUL-ya09_00085_%E6%B4%BB%E5%B9%BC%E5%BF%83%E6%B3%95%E9%99%84%E8%AA%AC_2.pdf",
+    "sha256": "ad28742c27a8473be51737387886d45501f2615a43d86d64ea2db77c084183ad",
+    "pages": 72,
+    "sampled": [
+      38,
+      42,
+      46,
+      50,
+      55,
+      60,
+      65
+    ],
+    "note": "抽查后半卷见方论而未定位四岁表弟原案；不宣称全书无此案或新归档，不继续泛搜。明确电子归属来自古今图书集成署名，不依赖此本。",
+    "bytes": 23341221
+  },
+  "new_assets": 0,
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79"
+}
