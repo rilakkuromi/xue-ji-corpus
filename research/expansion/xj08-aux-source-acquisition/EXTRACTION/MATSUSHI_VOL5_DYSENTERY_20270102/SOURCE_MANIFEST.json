@@ -1,0 +1,74 @@
+{
+  "sources": [
+    {
+      "catalog": "NAJDA 195-0249 file4",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file4.pdf",
+      "asset_id": 940032331,
+      "sha256": "386c512346787dc5565518243b2cbd4b5d744456c051ef5cc8740922adaa0d35",
+      "read": [
+        18,
+        22,
+        25,
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "catalog": "NCL06016-1",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-baoying-ncl-20261226-v1/NCL-06016-1.pdf",
+      "asset_id": 944917514,
+      "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+      "read": [
+        277,
+        310,
+        337,
+        360,
+        361,
+        385,
+        388,
+        405,
+        408
+      ]
+    },
+    {
+      "catalog": "NCL06248-0008",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0008.pdf.part000",
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "read": [
+        36,
+        67,
+        68
+      ]
+    },
+    {
+      "catalog": "NCL06248-0003",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/NCL-06248-0003.pdf",
+      "asset_id": 845229329,
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "read": [
+        73
+      ]
+    }
+  ],
+  "electronic_corroboration": [
+    {
+      "url": "https://jicheng.tw/tcm/book/%E5%A3%BD%E4%B8%96%E4%BF%9D%E5%85%83/index.html",
+      "loc": "卷三痢疾L3393、3399",
+      "scope": "早明印與龔電子對照，未回龔原書影"
+    },
+    {
+      "url": "https://zh.wikisource.org/zh-hant/薛氏醫案_(四庫全書本)/卷01",
+      "loc": "一上舍患痢",
+      "scope": "二劑電子旁證"
+    },
+    {
+      "url": "https://ctext.org/wiki.pl?chapter=188476&if=en",
+      "loc": "卷二38",
+      "scope": "司馬王荊山"
+    }
+  ],
+  "local_hash_matches_existing": true,
+  "no_new_assets": true,
+  "source_electronic_commit": "4a7f6072ec4acd5bae2021164eba470a141219d5"
+}
