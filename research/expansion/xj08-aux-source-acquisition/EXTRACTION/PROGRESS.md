@@ -2149,3 +2149,8 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ## 2027-01-02 18:30自動接續｜松氏卷十一16/16回接，錢乙案明確誤署
 [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/f091edcdbf5454ad35ae18c59af84c962fffd71c/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL11_PREDECESSORS_20270102/README.md)。16舊ID+2補錄來源位置，晚本10幅原圖復讀；12舊ID有早源平行（04尾早原圖欠第8幅，電子尾保留；08前輪已回圖）。B10-15晚明署薛已七歲患疹，天一閣清刻《小兒藥證真訣》51L–52R實印睦親宅一大王、李醫下藥、錢氏復診、七日愈；國圖家居醫錄39R及四庫65對照證實源自宋錢乙。N02鞦韆絕繩墜落為同書52L五太尉；N01晚明松氏、早匿名，B10-11晚匿名承松氏後但早完全平行，歸屬不可自動繼承。B10-05先兄原字、B10-14年款由後續移至首段、兩條鼻衄倒序，均保留。3份已驗PDF本地SHA核對一致，3份既有CADAL原件的同文件頁圖實讀，0新增原件／正式獨立病例；三文件固定回讀一致。下一輪卷十二B11六條，優先可證他醫，完成松氏331條全部回接後轉萬曆《保嬰撮要》獨有源段及高價值主線接收；不重搜兩受阻刻本。主線B87接收仍待正式回執。
+
+
+## 2027-01-02 19:00自動接續｜松氏卷十二與331凍結ID覆蓋核查
+[卷十二固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/e2cc47bc80f3308d15fe4399c3f31044464dffc6/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL12_PREDECESSORS_20270102/README.md)。6/6晚圖復核；02/03/05/06前代印本實證，04松氏案兼陳無擇通方，01僅晚源。B11-05實印年少胸非左少胸，丹溪及《外科理例》早平行，怪疴單二十餘及頰部字疑保留，不歸薛親診；02早無16歲、紅芍與紅花並載；03本草印本明引楊起簡便方， 另見竇漢卿引述；06早通方非具體治驗。新三原件153頁41,465,520 bytes，私庫Release xj08-aux-matsushi-vol12-20270102-v1，Asset989178138/989178359/989193221；Actions53288324083、53288676333、53289011452 私庫、獨立遠端下載、SHA/cmp成功；兩既存原件214頁SHA一致。卷十二3/3文件固定回讀一致。
+[凍結ID覆蓋核查](https://github.com/rilakkuromi/xue-ji-corpus/blob/085fcbba243376b6ac52592d3bd3414722565482/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_FROZEN_COVERAGE_20270102/README.md)：331凍結ID中260（78.5%）找到23份後續JSONL的明示ID回接，71尚未有明示回接；B03 28、B04 16、B05 24、B01 1、B02 2。較早WAKAN別名仍可能已處理，不可當全部未讀。下一輪先按物理原件位置、全文敘事核別名，再集中尚無實質回接者；不重新查已完成者。0確認新增獨立薛案，B87主線仍待正式接收。
