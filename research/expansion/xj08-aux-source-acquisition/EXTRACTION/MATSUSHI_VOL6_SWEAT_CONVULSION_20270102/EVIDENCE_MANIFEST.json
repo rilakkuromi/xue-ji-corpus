@@ -1,0 +1,50 @@
+{
+  "late": {
+    "asset_id": 940033710,
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file5.pdf",
+    "sha256": "587662777d30399c158760b4bff1c7251a513b30a9b5e58a02bfd82eea4e4253",
+    "bytes": 17152005,
+    "pages": 53,
+    "actual_read_target_pages": [
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      23,
+      28,
+      41,
+      42
+    ]
+  },
+  "early": {
+    "asset_id": 944917514,
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-baoying-ncl-20261226-v1/NCL-06016-1.pdf",
+    "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+    "bytes": 255548920,
+    "pages": 1000,
+    "actual_read_target_pages": [
+      103,
+      104,
+      105,
+      112,
+      469,
+      470,
+      471,
+      472,
+      475,
+      476,
+      519,
+      520,
+      526,
+      527,
+      535
+    ]
+  },
+  "verification": "公開同館原始PDF復取／本地已復取之完整原件，SHA256同此前私庫驗證。未新增或重傳資產。"
+}
