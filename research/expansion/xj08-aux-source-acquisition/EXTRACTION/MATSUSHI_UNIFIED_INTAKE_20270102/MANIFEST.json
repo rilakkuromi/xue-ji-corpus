@@ -1,0 +1,451 @@
+{
+  "title": "松氏331冻结来源记录统一接收清单",
+  "created": "2027-01-02T21:30:00+08:00",
+  "frozen_ref": "4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1",
+  "mainline_ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "scope": "已发布AUX对照集的固定记录接收，不重新转录原书、非全书终校、非独立患者数量、非主线正式接收",
+  "stats": {
+    "frozen": 331,
+    "evidence": 398,
+    "covered": 331,
+    "aliasOnly": 7,
+    "explicitMention": 54,
+    "anchorMention": 112,
+    "withAny": 137,
+    "queueP0": 43,
+    "queueP1": 12,
+    "unattached": 25,
+    "candidates": 1523,
+    "uniqueCandidates": 1523,
+    "coverageByBatch": {
+      "10": 16,
+      "11": 6,
+      "01": 9,
+      "02": 21,
+      "03": 28,
+      "04": 44,
+      "05": 45,
+      "06": 28,
+      "07": 52,
+      "08": 38,
+      "09": 44
+    }
+  },
+  "freeze_files": [
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B01_CASES.jsonl",
+      "ref": "4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1",
+      "blob": "4c0249e0309578148b02a35da6e3a5ba7dc41c45",
+      "rows": 9
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B02_CASES.jsonl",
+      "ref": "4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1",
+      "blob": "9e6702d01cd4f2c7e65902c5ca6289c7a3553a6c",
+      "rows": 21
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B03_CASES.jsonl",
+      "ref": "4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1",
+      "blob": "1a0967555a212d55a005c614b56caea77928de9c",
+      "rows": 28
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B04_CASES.jsonl",
+      "ref": "4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1",
+      "blob": "b273d971c78b7b009fd1962c0fa846501a795cac",
+      "rows": 44
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B05_CASES.jsonl",
+      "ref": "4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1",
+      "blob": "cab5f1ae46ccb19c2f7ac701e14672ef795c11be",
+      "rows": 45
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B06_CASES.jsonl",
+      "ref": "4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1",
+      "blob": "7bb07a2490e2b7e7dd1266387890482a4de76a87",
+      "rows": 28
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B07_CASES.jsonl",
+      "ref": "4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1",
+      "blob": "b9d5b1b52005c5d6b49cffbab7547293f1aaa841",
+      "rows": 52
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B08_CASES.jsonl",
+      "ref": "4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1",
+      "blob": "42affd74ab36dae6572abb2a49c92eff164b7aef",
+      "rows": 38
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B09_CASES.jsonl",
+      "ref": "4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1",
+      "blob": "9877b9b4c047ecdea13882ac40c99df0c8e2a739",
+      "rows": 44
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B10_CASES.jsonl",
+      "ref": "4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1",
+      "blob": "008b1bf6a81a8658a0839009860b5c9071c2424d",
+      "rows": 16
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B11_CASES.jsonl",
+      "ref": "4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1",
+      "blob": "87631db6a41af15f313136f7b429ff17a510dbcc",
+      "rows": 6
+    }
+  ],
+  "evidence_files": [
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL10_WANLI_20270102/OVERLAYS.jsonl",
+      "ref": "12c2ee8d6ee5442cc87427c53e1a0d27c0bbf86b",
+      "blob": "bf12e6122924777657b4a6e5c9b47569694a7c05",
+      "rows": 27
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL4_WURUAN_20270102/OVERLAYS.jsonl",
+      "ref": "ac3bdfcbfeec02e891b55e4cb0bba66d5ab1cb0d",
+      "blob": "189022fb7cdc6cc0d79e1597b42948ef492fa152",
+      "rows": 6
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL4_TREMOR_20270102/OVERLAYS.jsonl",
+      "ref": "f32230e38321fc63d709f17dff13b9afdffca3ad",
+      "blob": "c82d08df2de88989f311fba3cf30186090665876",
+      "rows": 8
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL4_ATTRIBUTION_20270102/OVERLAYS.jsonl",
+      "ref": "f2ecd02ce573a2b93bf5e4d27be2ecc8184a8378",
+      "blob": "06c01f29feeed930f7f73cdf2aa7f2151cbd3931",
+      "rows": 5
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL4_MOUTH_MALARIA_20270102/OVERLAYS.jsonl",
+      "ref": "b4340ce8f7266ee09d5cb33acf70afa4ef55c2d4",
+      "blob": "b887b59ff7eadfadea58073f1abc612048b93d98",
+      "rows": 11
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL4_FORMER_AUTHOR_20270102/OVERLAYS.jsonl",
+      "ref": "81ca0a0947c6b8fc3eda62163053b42874d3c185",
+      "blob": "5b0fecf84f087398cb4ee9f9579ad595f196da10",
+      "rows": 4
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL5_COUGH_DIGESTION_20270102/COMPARISONS.jsonl",
+      "ref": "4b50324d4fd0c5e0333b9e53a8f0d6c0eedbc879",
+      "blob": "b996c8a66058e4875aafed1ab36a881a3f72470e",
+      "rows": 10
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL5_DYSENTERY_20270102/OVERLAYS.jsonl",
+      "ref": "35d8c0511466d954db6decdb1d7aea726757343f",
+      "blob": "619b12d90abfc59c6ac63520cc226b8782db30c7",
+      "rows": 12
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL6_SWEAT_CONVULSION_20270102/CROSSWALK.jsonl",
+      "ref": "15824dcad57a012e39231d062e7a18f0331a02b7",
+      "blob": "3c35ec095d7868f09912fc0fcc0ac11b50f973d3",
+      "rows": 18
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL6_REMAINING_20270102/CASES.jsonl",
+      "ref": "a06e7079f1984bcba0a404739304e5f6b8c852a8",
+      "blob": "ed89de386717a32337966b8f9ac8e716b38a7414",
+      "rows": 14
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL6_PREDECESSORS_20270102/CASES.jsonl",
+      "ref": "4283092ccf98a20fed00e552ef1d0e7be46c89ba",
+      "blob": "c3e62a07fa76b81db5953c86bfa73f601ad3498a",
+      "rows": 6
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL7_DIARRHEA_20270102/OVERLAYS.jsonl",
+      "ref": "843a95e373d98d6876a67a53359ff0db25b217c4",
+      "blob": "94772831f84d69490f16414ee554baa456714df0",
+      "rows": 30
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL7_VOMITING_20270102/OVERLAYS.jsonl",
+      "ref": "24ab338fb3dc33c0a474df43f47d9f9bafaed639",
+      "blob": "5d7b95274f82dfa45491a3de40a3d2d52bcf5b93",
+      "rows": 23
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_REUSE_EARLY_SCAN_20270101/OVERLAYS.jsonl",
+      "ref": "b8bf27966acd51edad6f1f53c80b7c7df5599227",
+      "blob": "ec6791b110fd9fb1f466ced01b622288587a40f5",
+      "rows": 8
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL8_EYE_BLOOD_20270102/OVERLAYS.jsonl",
+      "ref": "beae17efcb99a9c4407023985f6452b00ec18851",
+      "blob": "bd5364dfacda6f1c3d4120d2cee273f0e9bcf535",
+      "rows": 27
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL8_PREDECESSORS_20270102/OVERLAYS.jsonl",
+      "ref": "8f7ee525e0c30c9785dce2fc4fa0ad799aa0df99",
+      "blob": "48e8588618f328445cbc21e837ddb67d227a0f8d",
+      "rows": 14
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL9_REMAINING_20270102/OVERLAYS.jsonl",
+      "ref": "5ee0b2c037799f6baa80df88763b05a2b2fbe22d",
+      "blob": "2afd8ab31936e66ad56de95677bb50e39d27d27e",
+      "rows": 23
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL9_SURGERY_20270102/OVERLAYS.jsonl",
+      "ref": "26a6d9664e075f2a4eef2bf20428069f22da8d48",
+      "blob": "8624ac29e82104ede67388e24e7319e5e03aa689",
+      "rows": 24
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL11_ATTRIBUTION_20270101/OVERLAYS.jsonl",
+      "ref": "aec6b8d5d436977b2e7c347f2a29e5282ea0e427",
+      "blob": "4ad75969542d083477107cb3b1c386ce98e0848e",
+      "rows": 15
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL11_PREDECESSORS_20270102/CASES.jsonl",
+      "ref": "f091edcdbf5454ad35ae18c59af84c962fffd71c",
+      "blob": "af900585d0134aee20702c35eab00ccbd830b5a8",
+      "rows": 18
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL12_PREDECESSORS_20270102/CASES.jsonl",
+      "ref": "e2cc47bc80f3308d15fe4399c3f31044464dffc6",
+      "blob": "a4407dd207317f1b321c74597a3f5f5655941dab",
+      "rows": 6
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL2_ALIAS_20270102/OLDER_ALIAS_MAP.jsonl",
+      "ref": "8441bce46c85e31866bf1d7af3f782ecd8b144c7",
+      "blob": "a7f9311dc5394832500c79204def55f201f37064",
+      "rows": 12
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL2_ALIAS_20270102/OVERLAYS.jsonl",
+      "ref": "8441bce46c85e31866bf1d7af3f782ecd8b144c7",
+      "blob": "ff8206a15da541f63da208610543919409a45179",
+      "rows": 25
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL3_4_REMAINDER_20270102/OVERLAYS.jsonl",
+      "ref": "bb7456d8b03fd9e3de86119c334980cdde8780f7",
+      "blob": "975677654256f9cd747771b41f4f72bf27d5e2c8",
+      "rows": 15
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL5_REMAINDER_20270102/CASES.jsonl",
+      "ref": "0a9473148a5591c6774cd29e7e8ec91f26c7d8fa",
+      "blob": "36c26f82e8230fbc6d7cee9f89a7a0da0779013d",
+      "rows": 24
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_SOURCE_REUSE_20270101/OVERLAYS.jsonl",
+      "ref": "9659e1170bb16fe155812619952699dd6435c422",
+      "blob": "70d4413b794f51a6fd40f88a0a282b6ad5ff67bf",
+      "rows": 5
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL10_WANLI_20270102/WANLI_SUPPLEMENT.jsonl",
+      "ref": "12c2ee8d6ee5442cc87427c53e1a0d27c0bbf86b",
+      "blob": "9047776c71381413e52559500e306ea3a71ec5d2",
+      "rows": 4
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL2_ALIAS_20270102/SUPPLEMENTARY.jsonl",
+      "ref": "8441bce46c85e31866bf1d7af3f782ecd8b144c7",
+      "blob": "320f59e96276caa866287bc0c9e63b934bf6913b",
+      "rows": 3
+    },
+    {
+      "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL5_REMAINDER_20270102/SUPPLEMENT.jsonl",
+      "ref": "0a9473148a5591c6774cd29e7e8ec91f26c7d8fa",
+      "blob": "73d9fb4ed6a8ffc965c4271b3a0e0c674546ad31",
+      "rows": 1
+    }
+  ],
+  "frozen_1523_files": [
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch07/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "5e4582261a379bd85ff4af85a3891b1ca6b93a59",
+      "rows": 18
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch08/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "13d5b5f08db1f7afa23f25fcae1972d7f228792c",
+      "rows": 20
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch09/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "c7eca71502a6476f5326d883e982707f00fc21ba",
+      "rows": 16
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch10/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "236bd73b70de4d4f36a4f338254937c26be386d1",
+      "rows": 30
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch11/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "6c58cead65b8d2c4b6c9cbbb7001d7140689f797",
+      "rows": 76
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch12/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "04817156186bf8e894718f1eb3373d40468b5935",
+      "rows": 62
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch13/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "ffb7433d3a59b72e5089b72b274b4e26b1b50858",
+      "rows": 16
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch14/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "be75def73f2e0fd6aa45ecd60424147e000683c3",
+      "rows": 56
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch15/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "502919c7f1a9b363a3d3bed224bf238858932196",
+      "rows": 86
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch16/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "97d56cd7ab7df791384dddf0f965b3d891046033",
+      "rows": 39
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch17/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "442abfaa2a755dfe9c2b3a899fa042f56b7d92a2",
+      "rows": 43
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch18/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "fcbe8fd264022e68051ecbd3a07538aca9ee3f3e",
+      "rows": 73
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch19/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "13f6f3ac0460cd21be83b03ce831318d9b169e67",
+      "rows": 59
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch20/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "5ae1759ece4176b6a83139a88ed650b1742ed1ea",
+      "rows": 105
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch21/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "2474e056b0a738470493a2b31d2f2671a743cdf5",
+      "rows": 102
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch22/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "c03763338c05ef3f1edd72d3b9e45ab84ddb46fc",
+      "rows": 88
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch23/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "375e20132e7dc83101e2ab9eb75c5ed411d8dd5b",
+      "rows": 92
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch24/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "c4b0a922695512cfc63a469a0597220acd4e4b7d",
+      "rows": 126
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch25/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "1e127f50f55bf495d3a02014c3e9a425ee93aec6",
+      "rows": 87
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch26/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "555cce6e09f1765273b9cf4581dd9e43537ca51d",
+      "rows": 59
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch27/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "53932204f24741561dcab6d7267a0b4a860c8bc6",
+      "rows": 88
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch28/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "6ea3daed451a068e0839d2226d0b327abb750200",
+      "rows": 79
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch29/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "4bb70e5f4ae25cda43c815631a183e7b3a1767eb",
+      "rows": 89
+    },
+    {
+      "path": "research/expansion/xj08-extant-case-coverage/batch30/candidates.jsonl",
+      "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+      "blob": "1eb0cd6354e8f8771a074b3af0f1fbececa49c5d",
+      "rows": 14
+    }
+  ],
+  "prior_wanli_crosswalk": {
+    "ref": "fdbe633c9b1210a92eff34da6b5f2feb288c98d6",
+    "path": "research/expansion/xj08-aux-source-acquisition/EXTRACTION/WANLI_VOL18_RECIPROCAL_GAPS_20270102/CROSSWALK.jsonl"
+  },
+  "mainline_formal_acceptance": false,
+  "confirmed_new_independent_case_count": 0,
+  "validation": {
+    "actual_fixed_source_files_read": 40,
+    "all_frozen_ids_replayed": 331,
+    "all_evidence_row_pointers_replayed": 398,
+    "unique_evidence_row_keys": 398,
+    "review_queue_rows": 55,
+    "problems": [],
+    "check": "direct read of GitHub immutable refs; exact row IDs, blob identifiers and all evidence pointers checked; no mainline registry writes",
+    "offline_materializer_test": {
+      "method": "本轮直接取回64个固定原始文件，逐字节复算Git blob SHA-1，64/64一致；将同一原字节置入隔离临时Git仓，测试副本中仅将ref重指本地fixture提交。真实交付清单仍保留真实远端固定ref。运行validate-only和materialize两种模式。",
+      "exact_git_blob_count": 64,
+      "fixture_rows": {
+        "frozen": 331,
+        "evidence": 398,
+        "separate": 25,
+        "queue": 55
+      },
+      "exit_code": 0,
+      "source_original_modified": false
+    }
+  }
+}
