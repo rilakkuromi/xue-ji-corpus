@@ -1,0 +1,84 @@
+{
+  "obtained_at": "2027-01-02",
+  "repository_visibility": "private",
+  "archive_commit": "49f87d3e3eb62ed2511e6854b303345e1c7376b8",
+  "independent_readback": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53311828453",
+  "assets": [
+    {
+      "file": "NAJDA-300-0223-DY2.pdf",
+      "id": 990163701,
+      "bytes": 11542121,
+      "pages": 62,
+      "sha1": "4cf41625803728663997c7e3cf8070aaa15af2e0",
+      "sha256": "326c50d1bb721a8eb2d34efe5590e70aadc1be48cc9c618fdd0f8ad4411d7092",
+      "source": "https://commons.wikimedia.org/wiki/File:NAJDA-300-0223_東垣先生試効方2.pdf",
+      "rights": "Commons public domain; NAJDA",
+      "read_pages": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-predecessor-dy-bca-20270102-v1/NAJDA-300-0223-DY2.pdf",
+      "status": "new_verified"
+    },
+    {
+      "file": "NAJDA-301-0020-GANGMU-10.pdf",
+      "id": 990164267,
+      "bytes": 29252210,
+      "pages": 109,
+      "sha1": "397c75fae2545f7de2fe9c27458f5716923c85f8",
+      "sha256": "b05b7ee4f5a643194017b6abe3fbf7cfe8fabf6839d77087f0d5b015e3ed0bdf",
+      "source": "https://commons.wikimedia.org/wiki/File:NAJDA-301-0020_医学綱目10.pdf",
+      "rights": "Commons public domain; NAJDA",
+      "read_pages": [
+        1,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-predecessor-dy-bca-20270102-v1/NAJDA-301-0020-GANGMU-10.pdf",
+      "status": "new_verified"
+    },
+    {
+      "file": "SBL201-Bencao-Yanyi.pdf",
+      "id": 983658211,
+      "bytes": 47406248,
+      "pages": 140,
+      "sha1": "0e36b71bfb1d594bb421f338b33f9552be49f19f",
+      "sha256": "7a2507eac0f07b483d14f1bd033591dd46bd90e56268a0d32b19290ab70d9304",
+      "source": "https://commons.wikimedia.org/wiki/File:SBL201_本草衍義.pdf",
+      "rights": "Commons public domain; Seikado Bunko Yuan print",
+      "read_pages": [
+        66
+      ],
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-bcyy-2030-20270101-v1/SBL201-Bencao-Yanyi.pdf",
+      "status": "reused_independently_verified"
+    }
+  ],
+  "reused_prior": [
+    {
+      "file": "NAJDA-301-0020-GANGMU-09.pdf",
+      "id": 923404012,
+      "sha256": "38facd49c76053ee78380c63990a65fbac0cec73f11c8669b08817661d9b417c",
+      "read_pages": [
+        7,
+        8
+      ],
+      "status": "source_download_hash_equal_to_prior_verified_release"
+    },
+    {
+      "file": "CADAL06053024.djvu",
+      "id": 990021943,
+      "sha256": "63f0e5e440a8c989a179b28125156c633202e71c1440ead1cd75fa1f7c7b8ace",
+      "read_pages": [
+        64,
+        65,
+        69
+      ],
+      "status": "reused_source_page_render"
+    }
+  ]
+}
