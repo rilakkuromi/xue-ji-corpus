@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-02 09:30+08",
+  "early": {
+    "asset_id": 928245020,
+    "sha256": "c86680c944a0a3a82bc6533cc6c79b47cde17e95eba0501a3e4776c9c1894549",
+    "bytes": 25571744,
+    "pages": 60,
+    "actual_read": [
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b47-20261223-v1/WUL-ya09-00584-0031-1.pdf"
+  },
+  "late": {
+    "asset_id": 922537173,
+    "sha256": "d3cb0fea2a536e17127a4fcdc7c0a7521119bb4288a5b5b18632362bc49414f9",
+    "bytes": 6461079,
+    "pages": 163,
+    "prior_actual_read": [
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "current_actual_read": [],
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b10-jingyue-20261223-v1/CADAL06055399.djvu"
+  },
+  "new_originals": 0,
+  "local_sha_match": true,
+  "source_rows": 12,
+  "new_independent_patients": 0
+}
