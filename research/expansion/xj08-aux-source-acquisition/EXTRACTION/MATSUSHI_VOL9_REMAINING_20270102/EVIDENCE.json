@@ -1,0 +1,117 @@
+{
+  "round": "2027-01-02 17:30 CST",
+  "late": {
+    "file": "NAJDA-195-0249-file8.pdf",
+    "volume": 9,
+    "bytes": 16059997,
+    "pages": 53,
+    "sha256": "44a1919e95e16691820582b8fc76c69068e29a70e06ef68e57ed13f418c95129",
+    "asset_id": 940035252,
+    "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file8.pdf",
+    "observed_pages": [
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      19,
+      21,
+      22,
+      24,
+      43,
+      44,
+      50,
+      51
+    ],
+    "same_sha_reused": true
+  },
+  "earlier": [
+    {
+      "title": "汪機外科理例 明嘉靖卷三",
+      "file": "NLC011-411999023584-546.pdf",
+      "pages": 36,
+      "bytes": 10708967,
+      "sha256": "b7813d7b9d73d3c98af53822b50736ac4937949cdda2937de3550ec06b4060cc",
+      "asset_id": 947881937,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-wkll-three-witnesses-20261227-v1/NLC011-411999023584-546.pdf",
+      "source_record": "https://github.com/rilakkuromi/xue-ji-corpus/blob/86c4290e04c2d9569aa2e91022f4b137e076b6d7/research/expansion/xj08-aux-source-acquisition/EXTRACTION/WKLL_GAP_20261227/B04/SOURCE_MANIFEST.json",
+      "physical_pages": [
+        26,
+        27
+      ],
+      "readback": "本輪私庫復取原檔SHA一致、實際渲染36頁PDF中的兩頁證據；既歸檔不重傳",
+      "electronic": "https://zh.wikisource.org/wiki/外科理例_(四庫全書本)/卷3"
+    },
+    {
+      "title": "四庫薛氏醫案 WYG5",
+      "file": "cadal-06040558.djvu",
+      "sha256": "616279ce69c2518e4abfce5b5a556361e2c1dbda416b76a635cb51af4ef92138",
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/core-160-exact-sources-20261211-v1/cadal-06040558.djvu",
+      "observed_public_thumbnails": [
+        40,
+        41,
+        72,
+        73
+      ],
+      "note": "既存原檔SHA一致"
+    },
+    {
+      "title": "四庫薛氏醫案 WYG6",
+      "file": "CADAL06040559.djvu",
+      "sha256": "a927629c0c67bc0d3c73b5495dd24a07f035d4717c806d055e1f699ab226e551",
+      "bytes": 4626877,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj01-exact-transfer-e-20261211-v1/XJ01-transfer-E-XJ02-handoffs.zip",
+      "member": "original_archives/xj02_scan_handoff.zip!sources/cadal/CADAL06040559.djvu",
+      "observed_public_thumbnails": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "note": "已有项目独立恢复凭证；本轮未复取整个包；11实见图段，12尚未定位正确早图，幅号有不一致"
+    },
+    {
+      "title": "四庫薛氏醫案 WYG61",
+      "file": "CADAL06040585.djvu",
+      "sha256": "bf0c3949bfe15acd6a202e7ba18f955d9d882c4bda4428f8bd14f212ac29a831",
+      "asset_id": 823237412,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040585.djvu",
+      "observed_public_thumbnails": [
+        167,
+        168,
+        169,
+        170,
+        171
+      ],
+      "note": "本轮读同号公开原书影像缩略；原檔为项目已有固定资产，不重复上传；166为电子记录定位，未在本轮实看"
+    },
+    {
+      "title": "四庫薛氏醫案 WYG64",
+      "file": "CADAL06040587.djvu",
+      "sha256": "c2be789080b6ffcd91812b67b6193f752b6cd89a92f443c27a3e3e0a275f973a",
+      "asset_id": 823237409,
+      "archive": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040587.djvu",
+      "observed_public_thumbnails": [
+        94,
+        95
+      ],
+      "note": "本轮实读同号公开原书影像；既存原檔不重复上传"
+    }
+  ],
+  "electronic_snapshot": {
+    "commit": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+    "directory": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/",
+    "note": "保留电子对读与实际图核的区分"
+  },
+  "previous": "26a6d9664e075f2a4eef2bf20428069f22da8d48",
+  "new_asset_count": 0,
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79"
+}
