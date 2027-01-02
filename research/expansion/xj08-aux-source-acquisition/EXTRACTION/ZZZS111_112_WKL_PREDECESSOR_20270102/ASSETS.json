@@ -1,0 +1,61 @@
+{
+  "obtained_at": "2027-01-02",
+  "archive_commit": "6edc1182ff9ebca434e84eb014e999d0071a627b",
+  "workflow_run": "https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53308436395",
+  "remote_verified": true,
+  "repo_visibility": "private",
+  "assets": [
+    {
+      "name": "CADAL06053024.djvu",
+      "source": "https://commons.wikimedia.org/wiki/File:CADAL06053024_證治準繩·卷一百十一~卷一百十二.djvu",
+      "id": 990021943,
+      "bytes": 5860097,
+      "sha256": "63f0e5e440a8c989a179b28125156c633202e71c1440ead1cd75fa1f7c7b8ace",
+      "pages": 197,
+      "rights": "Commons public domain",
+      "reviewed_pages": [
+        24,
+        25,
+        26,
+        27,
+        133,
+        134,
+        143,
+        144,
+        145
+      ],
+      "render": "Commons same original DjVu page JPEG; original downloaded byte-exact",
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zzzs112-20270102-v1/CADAL06053024.djvu"
+    },
+    {
+      "name": "NLC66371-WKJY-2.pdf",
+      "source": "https://commons.wikimedia.org/wiki/File:NLC892-411999021565-66371_外科集驗方_第2冊.pdf",
+      "id": 990022313,
+      "bytes": 25071166,
+      "sha256": "6bdb8da3f48b8877770b404cc94e43c9002cddd26fbbbc0ec4f0fc4a3967a76b",
+      "pages": 74,
+      "rights": "Commons public domain; historical scan",
+      "reviewed_pages": [
+        33,
+        34
+      ],
+      "render": "local PDF render",
+      "download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-zzzs112-20270102-v1/NLC66371-WKJY-2.pdf"
+    }
+  ],
+  "reused": {
+    "name": "NCL-06028 外科理例.pdf",
+    "sha256": "127849a80b5ce7b6b4ec95405ef1a4c4c35f59073830073d877df471e6cce0cd",
+    "bytes": 113125465,
+    "pages": 313,
+    "reviewed_pages": [
+      112,
+      181,
+      182,
+      183
+    ],
+    "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-ncl06028-wkll-20261222-v1",
+    "new_upload": false
+  },
+  "release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-zzzs112-20270102-v1"
+}
