@@ -1,0 +1,102 @@
+{
+  "checked_at": "2027-01-02 18:30 +08:00",
+  "late": {
+    "name": "NAJDA-195-0249-file10.pdf",
+    "asset_id": 940036898,
+    "bytes": 7359938,
+    "sha256": "e8f1134f88859cec6ba8542053a78c59cee83265c68bfc8b0c79a1fc80bfebca",
+    "pages": 26,
+    "read": [
+      5,
+      6,
+      8,
+      9,
+      11,
+      14,
+      17,
+      18,
+      19,
+      20
+    ],
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file10.pdf",
+    "reused": "public source download SHA equals fixed original"
+  },
+  "qian": {
+    "name": "TY-0001026-qianyi.pdf",
+    "asset_id": 988102446,
+    "bytes": 25528637,
+    "sha256": "ef94014a023b114f742c305fee6d990f7a0dce925d5968fa4e30860b6c54eb4a",
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi-vol6-predecessors-20270102-v1/TY-0001026-qianyi.pdf",
+    "read": [
+      39,
+      51,
+      52
+    ],
+    "reused": "local SHA confirmed; previous remote verification 53261126853; Qing printing of Song book"
+  },
+  "jiajuyilu": {
+    "name": "NLC-411999029543-v1.pdf",
+    "asset_id": 926023048,
+    "bytes": 28951221,
+    "sha256": "ffa8debb508a274660dcf2cfa9e5bee03e2acdf12f187ec8b1b3cd078842c914",
+    "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-b22-20261223-v1/NLC-411999029543-v1.pdf",
+    "read": [
+      39,
+      40
+    ],
+    "reused": "public source download SHA equals fixed original; previous remote verification 51257683437"
+  },
+  "wyg": [
+    {
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "tag": "xj03-research-scans-20261203-b04",
+      "draft": false,
+      "name": "CADAL06040585.djvu",
+      "size": 6149893,
+      "sha256": "bf0c3949bfe15acd6a202e7ba18f955d9d882c4bda4428f8bd14f212ac29a831",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040585.djvu",
+      "asset_id": 823237412,
+      "read": [
+        135,
+        136
+      ],
+      "method": "official-source Commons same-file thumbnails, existing original archive; not new download/verification"
+    },
+    {
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "tag": "xj03-research-scans-20261203-b04",
+      "draft": false,
+      "name": "CADAL06040587.djvu",
+      "size": 7448927,
+      "sha256": "c2be789080b6ffcd91812b67b6193f752b6cd89a92f443c27a3e3e0a275f973a",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b04/CADAL06040587.djvu",
+      "asset_id": 823237409,
+      "read": [
+        165,
+        166,
+        167,
+        168
+      ],
+      "method": "official-source Commons same-file thumbnails, existing original archive; not new download/verification"
+    },
+    {
+      "repository": "rilakkuromi/xue-ji-corpus",
+      "tag": "xj03-research-scans-20261203-b03",
+      "draft": false,
+      "name": "CADAL06040586.djvu",
+      "size": 6320065,
+      "sha256": "e3e72fcee7724190051c2fcaae8f7b4d3bb49d4df220d2523041b97de1b3d768",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj03-research-scans-20261203-b03/CADAL06040586.djvu",
+      "asset_id": 823121800,
+      "read": [
+        6,
+        7
+      ],
+      "method": "official-source Commons same-file thumbnails, existing original archive; not new download/verification"
+    }
+  ],
+  "frozen": "https://github.com/rilakkuromi/xue-ji-corpus/blob/166b9ce9ce99bc678c1b91159311d9dee81cabb6/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B10_CASES.jsonl",
+  "electronic_source": "https://github.com/rilakkuromi/xue-ji-corpus/tree/4a7f6072ec4acd5bae2021164eba470a141219d5/research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg",
+  "additional_independent_text_source": "https://ctext.org/wiki.pl?chapter=672829&if=gb",
+  "new_originals": 0
+}
