@@ -1,0 +1,49 @@
+{
+  "date": "2027-01-02 10:30 CST",
+  "assets": [
+    {
+      "id": 940021275,
+      "bytes": 15573949,
+      "pages": 49,
+      "sha256": "59a4e464c73e7d4fe1e2ec331124a2249ebb3fdb19cc594ce8cc8d91563c9ffe",
+      "read": [
+        18,
+        23,
+        24,
+        33,
+        34,
+        46,
+        47
+      ]
+    },
+    {
+      "id": 944917514,
+      "bytes": 255548920,
+      "pages": 1000,
+      "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+      "read": [
+        700,
+        891,
+        892
+      ]
+    },
+    {
+      "manifest": "https://github.com/rilakkuromi/xue-ji-corpus-assets/blob/14ef37565ad58f746b6f29167972b3a8e10fab4f/WKLL_FOUR_PREDECESSORS_20261228/manifest.json",
+      "filename": "NAJDA-301-0020_医学綱目21.pdf",
+      "bytes": 29681929,
+      "pages": 109,
+      "sha256": "8793787ba854835d2d21b787c838a93c278e689681ca5a612fb0828fec2ee0c7",
+      "read": [
+        14
+      ],
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/NAJDA-301-0020_%E5%8C%BB%E5%AD%A6%E7%B6%B1%E7%9B%AE21.pdf"
+    }
+  ],
+  "source_text_fixed": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "source_text_path": "research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_{059,060}.txt",
+  "source_text_license": "Kanripo CC BY-SA 4.0",
+  "sha_matches": true,
+  "new_originals": 0,
+  "rows": 5,
+  "new_independent_case": 0
+}
