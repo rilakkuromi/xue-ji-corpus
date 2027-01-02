@@ -2118,3 +2118,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-02 14:30｜松氏卷六六處前源缺圖補齊
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/4283092ccf98a20fed00e552ef1d0e7be46c89ba/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL6_PREDECESSORS_20270102/README.md)。4個前代/他醫來源及兩個主線B10四庫案均實見原圖：錢乙48R五歲、病誤用巫及**瀉肝丸**；嘉靖《醫學綱目》33L–34R黑框丹、孫女、黃連及乳母煎服，晚改李全子及效果；萬全卷端署名、56–57貓兒聲原有一劑而安（修上輪錯判）、聞者嘆服；朱震亨15R陳氏女、燒丹元、半年而安；四庫056-27b/28a兩案分立及跨頁愈，原圖與B10 L0485/L0490及VR B002回接。三份公版原件277頁幅56,355,756 bytes，Private [Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-matsushi-vol6-predecessors-20270102-v1) Asset988102446/988103562/988103989，[Actions 53261126853](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53261126853)去重及獨立下載SHA、cmp成功；另兩既有原件SHA相同復用。3/3固定回讀一致、0確認新增獨立薛案，主線B87未正式接收。卷六本輪收斂；下輪轉松氏卷七有效差異/完整缺段，勿重查本六條或泛搜兩受阻指定本。
+
+
+### 2027-01-02 15:00｜松氏卷七注夏、嘔吐，23項原圖對讀
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/24ab338fb3dc33c0a474df43f47d9f9bafaed639/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL7_VOMITING_20270102/README.md)。22強平行（21嘉靖保嬰、1內科摘要），1松氏自診與薛氏通論分層。**B07-23晚稱趙吏部文卿子，早《內科摘要》28R明文卿本人、後撫陝右過蘇訪薛，兩均勿藥自安。** 不直接認定另患兒、不回填晚身份。B07-03雙印喘瀉非舊錄喘嗽；B07-10早胃氣熱晚脾腎熱；B07-18早食後即瀉、六君無附子，晚新增吐及附子；B07-19早四劑晚四五劑、晚增砂仁白豆蔻；B07-21早飲食內停二服、晚內實數次，初按不痛與後按痛分時；B07-22早治母兼灌兒、晚母子俱服。B07-07松氏童子獨立於薛氏通論。三既驗原件哈希一致不重傳，3/3固定回讀一致，0確認新增獨立患者。主線B87仍未正式接收。下輪轉27–52實質差文及01/02/09/32/33/51有具體早源/他醫歸屬者，不重查本批。
