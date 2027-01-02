@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-02T08:30+08:00",
+  "assets": [
+    {
+      "id": 929615896,
+      "filename": "SSID-13376267-YIZONG-CUIJING-V1.pdf",
+      "sha256": "e5a2670b81086c60804bc05d5f385cdeb4588c4a965b3b9dc98b227786b94c03",
+      "bytes": 28896799,
+      "pages": 140,
+      "actual_read": [
+        68,
+        69,
+        76,
+        77,
+        87,
+        90,
+        91
+      ]
+    },
+    {
+      "id": 884018482,
+      "filename": "HCH-06024.pdf",
+      "sha256": "034c067c0fdc612bd5ee594c218ecf0d2e12ba75831c09ee1953e83a8bea2f5f",
+      "bytes": 72665554,
+      "pages": 300,
+      "actual_read": [
+        38,
+        39
+      ]
+    }
+  ],
+  "prior_archive_verified": true,
+  "local_sha_match": true,
+  "scope": "9 actual physical PDF pages, 8 existing HCH records, one complete patient parallel missing from previous YZCJ B01, one noncase parallel, no new independent patient"
+}
