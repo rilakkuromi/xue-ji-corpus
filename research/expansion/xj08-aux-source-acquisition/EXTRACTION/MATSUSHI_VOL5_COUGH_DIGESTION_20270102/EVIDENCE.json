@@ -1,0 +1,49 @@
+{
+  "assets": [
+    {
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file4.pdf",
+      "asset_id": 940032331,
+      "sha256": "386c512346787dc5565518243b2cbd4b5d744456c051ef5cc8740922adaa0d35",
+      "bytes": 14365395,
+      "pages": 47,
+      "read": [
+        4,
+        5,
+        9,
+        10,
+        12,
+        19,
+        20,
+        21,
+        24,
+        25,
+        26,
+        28
+      ]
+    },
+    {
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-baoying-ncl-20261226-v1/NCL-06016-1.pdf",
+      "asset_id": 944917514,
+      "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+      "bytes": 255548920,
+      "pages": 1000,
+      "target_read": [
+        250,
+        264,
+        265,
+        290,
+        309,
+        310,
+        311,
+        347,
+        348,
+        379,
+        380
+      ]
+    }
+  ],
+  "prior_remote_verified": true,
+  "local_original_hash_matches": true,
+  "source_electronic_commit": "4a7f6072ec4acd5bae2021164eba470a141219d5",
+  "scope": "雙原印針對性比對；非全卷逐字終校。圖頁為PDF物理頁，R/L畫面右左。"
+}
