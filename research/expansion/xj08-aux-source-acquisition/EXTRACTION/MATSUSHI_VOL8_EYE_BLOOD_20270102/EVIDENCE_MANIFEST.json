@@ -1,0 +1,58 @@
+{
+  "date": "2027-01-02",
+  "round": "16:00 CST",
+  "mainline_head": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+  "late_source": {
+    "file": 7,
+    "pages": 48,
+    "bytes": 14619841,
+    "sha256": "fc1a8340fd5954237f7fbbd7d3f77992a1cb88331646442b6fd54a2209db186c",
+    "asset_id": 940034801,
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/NAJDA-195-0249_%E6%9D%BE%E6%B0%8F%E6%9A%87%E7%AD%86%E5%80%AD%E6%BC%A2%E5%AC%B0%E7%AB%A5%E5%8C%BB%E6%8C%89%E4%BC%9A%E8%90%837.pdf",
+    "name": "NAJDA-195-0249-file7.pdf",
+    "verified": "independent release redownload and cmp",
+    "run": 51771471441,
+    "release_download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file7.pdf",
+    "local_sha256_match": true
+  },
+  "early_source": {
+    "name": "NCL-06016-1.pdf",
+    "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+    "bytes": 255548920,
+    "asset_id": 944917514,
+    "release_download": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-baoying-ncl-20261226-v1/NCL-06016-1.pdf",
+    "local_sha256_match": true
+  },
+  "early_electronic_fixed": "https://github.com/rilakkuromi/xue-ji-corpus/tree/4a7f6072ec4acd5bae2021164eba470a141219d5/research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg",
+  "late_frozen": "../MATSUSHI1950249/B08_CASES.jsonl",
+  "coverage": {
+    "frozen_total": 38,
+    "frozen_reviewed": 26,
+    "additional_witness": 1,
+    "counts": {
+      "strong": 21,
+      "formula_parallel_only": 1,
+      "partial_second_patient": 1,
+      "partial_recurrence": 1,
+      "strong_with_identity_variant": 1,
+      "strong_with_attribution_conflict": 1,
+      "additional_frozen_index_gap": 1
+    },
+    "confirmed_new_independent_cases": 0
+  },
+  "method": "WYG 054–073 4-gram ranking followed by original PDF visual target reading, not using matching alone as attribution. Electronic full lines preserved separately from visual findings. No new originals: both reused from already verified releases.",
+  "remaining_ids": [
+    2,
+    3,
+    4,
+    7,
+    8,
+    10,
+    11,
+    14,
+    29,
+    32,
+    36,
+    37
+  ]
+}
