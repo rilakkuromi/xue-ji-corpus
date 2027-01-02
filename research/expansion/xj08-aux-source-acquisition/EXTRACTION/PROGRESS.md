@@ -2114,3 +2114,7 @@ B63同輪補完：[正文112幅首篩全部完成](https://github.com/rilakkurom
 
 ### 2027-01-02 14:00｜松氏卷六剩餘十案及鄰接歸屬辨析
 - [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/a06e7079f1984bcba0a404739304e5f6b8c852a8/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL6_REMAINING_20270102/README.md)。十四條（10既有晚ID、4鄰接源段），8雙原印（含2部分或疑似）、2晚圖四庫電子、4他醫早文本回接。**錢乙王駙馬子早五歲晚三歲；丹溪孫女與李全子強平行，患者身份、黃連及轉歸異；萬全《幼科發揮》貓聲笑患兒；朱震亨《格致餘論》陳氏女，類書誤署李東垣，皆不直接納為薛診。** B06-21早項側結核、晚略且新增王文遠子；22楊永興/永與，子母五行；25三本食傷/傷寒、附子及劑次差；28卓上非臥上。N01/N03晚松氏早匿名，N02仲陽評論被改作施治者，N04晚丹溪復後連接明本另起十二歲女子。二已驗原件哈希一致，不重傳；3/3固定逐字回讀一致；0確認新增獨立薛案；主線B87仍待正式接收。下輪定向核其他醫家關鍵早印、四庫056-27b/28a或轉卷七有實質差異的既有候選，不重查卷六已覆及兩受阻指定本。
+
+
+### 2027-01-02 14:30｜松氏卷六六處前源缺圖補齊
+- [固定交接](https://github.com/rilakkuromi/xue-ji-corpus/blob/4283092ccf98a20fed00e552ef1d0e7be46c89ba/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI_VOL6_PREDECESSORS_20270102/README.md)。4個前代/他醫來源及兩個主線B10四庫案均實見原圖：錢乙48R五歲、病誤用巫及**瀉肝丸**；嘉靖《醫學綱目》33L–34R黑框丹、孫女、黃連及乳母煎服，晚改李全子及效果；萬全卷端署名、56–57貓兒聲原有一劑而安（修上輪錯判）、聞者嘆服；朱震亨15R陳氏女、燒丹元、半年而安；四庫056-27b/28a兩案分立及跨頁愈，原圖與B10 L0485/L0490及VR B002回接。三份公版原件277頁幅56,355,756 bytes，Private [Release](https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-matsushi-vol6-predecessors-20270102-v1) Asset988102446/988103562/988103989，[Actions 53261126853](https://github.com/rilakkuromi/xue-ji-corpus-assets/actions/runs/53261126853)去重及獨立下載SHA、cmp成功；另兩既有原件SHA相同復用。3/3固定回讀一致、0確認新增獨立薛案，主線B87未正式接收。卷六本輪收斂；下輪轉松氏卷七有效差異/完整缺段，勿重查本六條或泛搜兩受阻指定本。
