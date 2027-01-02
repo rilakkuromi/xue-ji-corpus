@@ -1,0 +1,103 @@
+{
+  "checked_at": "2027-01-02 19:00 +08:00",
+  "new_originals": [
+    {
+      "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi-vol12-20270102-v1/NCL-15275-0027-guai-ke-dan.pdf",
+      "digest": "sha256:e5e61cf180d6fa742d73d708b9bc349b77d81a2e14ec56eaf1a8d79725452509",
+      "id": 989178138,
+      "name": "NCL-15275-0027-guai-ke-dan.pdf",
+      "size": 2804120,
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/ad/NCL-15275-0027_%E6%80%AA%E7%96%B4%E5%96%AE.pdf",
+      "pages": 13,
+      "version": "明萬曆，NCL 15275-0027",
+      "locators": [
+        "1L",
+        "7L–8R",
+        "8L",
+        "11R"
+      ],
+      "rights": "Commons public-domain PD-scan, original watermark intact"
+    },
+    {
+      "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi-vol12-20270102-v1/NCPSSD-70062045-bencao-gangmu.pdf",
+      "digest": "sha256:ff63657025c81da03c2c2333cdba125200bef74e2cfff543ba8e8a81aa0f3b26",
+      "id": 989178359,
+      "name": "NCPSSD-70062045-bencao-gangmu.pdf",
+      "size": 11201346,
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/ca/NCPSSD-70062045_%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE%E4%BA%94%E5%8D%81%E4%BA%8C%E5%8D%B7_%E7%AC%AC%E5%8D%81%E5%86%8C.pdf",
+      "pages": 54,
+      "version": "1894刻，NCPSSD-70062045",
+      "locators": [
+        "30L"
+      ],
+      "rights": "Commons public-domain PD-scan, original watermark intact"
+    },
+    {
+      "browser_download_url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi-vol12-20270102-v1/NLC-411999029573-1068-danxi.pdf",
+      "digest": "sha256:f75bec6fbc1f0e93036df5813dee272cc85d9ce557d1637919810138837128f6",
+      "id": 989193221,
+      "name": "NLC-411999029573-1068-danxi.pdf",
+      "size": 27460054,
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c7/NLC011-411999029573-1068_%E6%96%B0%E9%8B%9F%E4%B8%B9%E6%BA%AA%E5%85%88%E7%94%9F%E9%86%AB%E6%9B%B8%E7%BA%82%E8%A6%81%E5%BF%83%E6%B3%95%E7%BA%82%E6%B3%A8_%E7%AC%AC2%E5%86%8A.pdf",
+      "pages": 86,
+      "version": "明萬曆29年1601，NLC 411999029573",
+      "locators": [
+        "2L",
+        "57L"
+      ],
+      "rights": "Commons public-domain PD-scan, original watermark intact"
+    }
+  ],
+  "verification_runs": [
+    {
+      "id": 53288324083,
+      "conclusion": "success",
+      "check": "private, size, SHA256, source vs independently downloaded release cmp"
+    },
+    {
+      "id": 53288676333,
+      "conclusion": "success",
+      "check": "private, dedup existing WKLL4, size and SHA256, independent download and cmp"
+    }
+  ],
+  "reused": [
+    {
+      "name": "NAJDA-195-0249-file11.pdf",
+      "asset_id": 940037443,
+      "size": 13679393,
+      "pages": 46,
+      "sha256": "f06ce1aa6d2c61c2c40efdb73d779ae00a6fad5b4ed7829e541a58d1e5616643",
+      "source": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file11.pdf",
+      "read_pages": [
+        28,
+        29,
+        31,
+        39
+      ],
+      "local_sha_match": true
+    },
+    {
+      "name": "NLC011-411999023584-547-WKLL4.pdf",
+      "asset_id": 948269384,
+      "size": 10967525,
+      "pages": 37,
+      "digest": "sha256:e1f5a340aa05f5fbb39a8803326cd2da5c2f981c5745699d23b0a0818adba711",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-wkll-v4-two-20261227-v1/NLC011-411999023584-547-WKLL4.pdf",
+      "locator": "27L",
+      "verification_run": 53288676333
+    },
+    {
+      "name": "CADAL06040579.djvu",
+      "locator": "21",
+      "method": "same-file Commons 500px page thumbnail; original already registered in fixed PROJECT_ASSETS.json, no new original download"
+    }
+  ],
+  "electronic_additional": [
+    "https://ctext.org/wiki.pl?chapter=517581&if=en",
+    "https://jicheng.tw/tcm/book/丹溪治法心要/index.html",
+    "https://jicheng.tw/tcm/book/外科心法/index.html",
+    "https://zh.wikisource.org/zh-hant/名醫類案_(四庫全書本)/卷11",
+    "https://zh.wikisource.org/zh-hant/欽定古今圖書集成/博物彙編/藝術典/第453卷"
+  ],
+  "frozen": "https://github.com/rilakkuromi/xue-ji-corpus/blob/4c1d0e126f75cc3fb0bb7e5c92cc6e4d402247a1/research/expansion/xj08-aux-source-acquisition/EXTRACTION/MATSUSHI1950249/B11_CASES.jsonl"
+}
