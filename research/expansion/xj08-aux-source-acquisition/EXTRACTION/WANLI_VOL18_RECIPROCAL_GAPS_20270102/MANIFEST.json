@@ -1,0 +1,183 @@
+{
+  "date": "2027-01-02T21:00:00+08:00",
+  "scope": "万历06017卷十八痘瘡生癰毒180L–185R，嘉靖06016对应34L–37R；另抽核卷十九210L–212R、214L–215R已知14案；195R–L痘疔复见。",
+  "sources": [
+    {
+      "catalog": "NCL06017",
+      "asset_id": 944916526,
+      "sha256": "b00c98c639b85b9ce4c42abb33c170d04a9563d46abf9eae02ddea22b54c02ae",
+      "pdf": 2,
+      "pages": 320
+    },
+    {
+      "catalog": "NCL06016",
+      "asset_id": 944919197,
+      "sha256": "b343ce42a254654de0f43ff2688ddf9bedc1ab85e2b12d08b78b473743af752d",
+      "pdf": 2,
+      "pages": 138
+    }
+  ],
+  "asset_release": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/tag/xj08-aux-baoying-ncl-20261226-v1",
+  "source_reused_local_sha_checked": true,
+  "existing_early_rights": "公版古籍；依既有私库取件与验收凭证，不重新下载或上传",
+  "frozen_index": {
+    "ref": "a3d682a79bab272482e6c7911f32aaa41496ac79",
+    "files": [
+      {
+        "batch": 7,
+        "path": "research/expansion/xj08-extant-case-coverage/batch07/candidates.jsonl",
+        "blob": "5e4582261a379bd85ff4af85a3891b1ca6b93a59",
+        "rows": 18
+      },
+      {
+        "batch": 8,
+        "path": "research/expansion/xj08-extant-case-coverage/batch08/candidates.jsonl",
+        "blob": "13d5b5f08db1f7afa23f25fcae1972d7f228792c",
+        "rows": 20
+      },
+      {
+        "batch": 9,
+        "path": "research/expansion/xj08-extant-case-coverage/batch09/candidates.jsonl",
+        "blob": "c7eca71502a6476f5326d883e982707f00fc21ba",
+        "rows": 16
+      },
+      {
+        "batch": 10,
+        "path": "research/expansion/xj08-extant-case-coverage/batch10/candidates.jsonl",
+        "blob": "236bd73b70de4d4f36a4f338254937c26be386d1",
+        "rows": 30
+      },
+      {
+        "batch": 11,
+        "path": "research/expansion/xj08-extant-case-coverage/batch11/candidates.jsonl",
+        "blob": "6c58cead65b8d2c4b6c9cbbb7001d7140689f797",
+        "rows": 76
+      },
+      {
+        "batch": 12,
+        "path": "research/expansion/xj08-extant-case-coverage/batch12/candidates.jsonl",
+        "blob": "04817156186bf8e894718f1eb3373d40468b5935",
+        "rows": 62
+      },
+      {
+        "batch": 13,
+        "path": "research/expansion/xj08-extant-case-coverage/batch13/candidates.jsonl",
+        "blob": "ffb7433d3a59b72e5089b72b274b4e26b1b50858",
+        "rows": 16
+      },
+      {
+        "batch": 14,
+        "path": "research/expansion/xj08-extant-case-coverage/batch14/candidates.jsonl",
+        "blob": "be75def73f2e0fd6aa45ecd60424147e000683c3",
+        "rows": 56
+      },
+      {
+        "batch": 15,
+        "path": "research/expansion/xj08-extant-case-coverage/batch15/candidates.jsonl",
+        "blob": "502919c7f1a9b363a3d3bed224bf238858932196",
+        "rows": 86
+      },
+      {
+        "batch": 16,
+        "path": "research/expansion/xj08-extant-case-coverage/batch16/candidates.jsonl",
+        "blob": "97d56cd7ab7df791384dddf0f965b3d891046033",
+        "rows": 39
+      },
+      {
+        "batch": 17,
+        "path": "research/expansion/xj08-extant-case-coverage/batch17/candidates.jsonl",
+        "blob": "442abfaa2a755dfe9c2b3a899fa042f56b7d92a2",
+        "rows": 43
+      },
+      {
+        "batch": 18,
+        "path": "research/expansion/xj08-extant-case-coverage/batch18/candidates.jsonl",
+        "blob": "fcbe8fd264022e68051ecbd3a07538aca9ee3f3e",
+        "rows": 73
+      },
+      {
+        "batch": 19,
+        "path": "research/expansion/xj08-extant-case-coverage/batch19/candidates.jsonl",
+        "blob": "13f6f3ac0460cd21be83b03ce831318d9b169e67",
+        "rows": 59
+      },
+      {
+        "batch": 20,
+        "path": "research/expansion/xj08-extant-case-coverage/batch20/candidates.jsonl",
+        "blob": "5ae1759ece4176b6a83139a88ed650b1742ed1ea",
+        "rows": 105
+      },
+      {
+        "batch": 21,
+        "path": "research/expansion/xj08-extant-case-coverage/batch21/candidates.jsonl",
+        "blob": "2474e056b0a738470493a2b31d2f2671a743cdf5",
+        "rows": 102
+      },
+      {
+        "batch": 22,
+        "path": "research/expansion/xj08-extant-case-coverage/batch22/candidates.jsonl",
+        "blob": "c03763338c05ef3f1edd72d3b9e45ab84ddb46fc",
+        "rows": 88
+      },
+      {
+        "batch": 23,
+        "path": "research/expansion/xj08-extant-case-coverage/batch23/candidates.jsonl",
+        "blob": "375e20132e7dc83101e2ab9eb75c5ed411d8dd5b",
+        "rows": 92
+      },
+      {
+        "batch": 24,
+        "path": "research/expansion/xj08-extant-case-coverage/batch24/candidates.jsonl",
+        "blob": "c4b0a922695512cfc63a469a0597220acd4e4b7d",
+        "rows": 126
+      },
+      {
+        "batch": 25,
+        "path": "research/expansion/xj08-extant-case-coverage/batch25/candidates.jsonl",
+        "blob": "1e127f50f55bf495d3a02014c3e9a425ee93aec6",
+        "rows": 87
+      },
+      {
+        "batch": 26,
+        "path": "research/expansion/xj08-extant-case-coverage/batch26/candidates.jsonl",
+        "blob": "555cce6e09f1765273b9cf4581dd9e43537ca51d",
+        "rows": 59
+      },
+      {
+        "batch": 27,
+        "path": "research/expansion/xj08-extant-case-coverage/batch27/candidates.jsonl",
+        "blob": "53932204f24741561dcab6d7267a0b4a860c8bc6",
+        "rows": 88
+      },
+      {
+        "batch": 28,
+        "path": "research/expansion/xj08-extant-case-coverage/batch28/candidates.jsonl",
+        "blob": "6ea3daed451a068e0839d2226d0b327abb750200",
+        "rows": 79
+      },
+      {
+        "batch": 29,
+        "path": "research/expansion/xj08-extant-case-coverage/batch29/candidates.jsonl",
+        "blob": "4bb70e5f4ae25cda43c815631a183e7b3a1767eb",
+        "rows": 89
+      },
+      {
+        "batch": 30,
+        "path": "research/expansion/xj08-extant-case-coverage/batch30/candidates.jsonl",
+        "blob": "1eb0cd6354e8f8771a074b3af0f1fbececa49c5d",
+        "rows": 14
+      }
+    ],
+    "rows": 1523,
+    "unique_ids": 1523,
+    "matching": "用B41原电子文本去除非汉字、黄/黃、宻/密、裏/裡、痊/愈、虚/虛、渇/渴、藥/薬、腫/瘇归一；比较4字窗口交集数；返回top3，不作为去重判决。归一仅检索，原文不替换。"
+  },
+  "crosswalk_count": 6,
+  "chapter_original_candidate_count": 13,
+  "wanli_matching": 8,
+  "chapter_not_in_wanli": 5,
+  "additional_v19_confirmed_prior": 14,
+  "new_asset_count": 0,
+  "confirmed_new_independent_patient_count": 0,
+  "mainline_accepted": false
+}
