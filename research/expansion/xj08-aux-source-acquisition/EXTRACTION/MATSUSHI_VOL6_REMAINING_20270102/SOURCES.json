@@ -1,0 +1,83 @@
+{
+  "originals": [
+    {
+      "file": "NAJDA-195-0249-file5.pdf",
+      "bytes": 17152005,
+      "sha256": "587662777d30399c158760b4bff1c7251a513b30a9b5e58a02bfd82eea4e4253",
+      "asset_id": 940033710,
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file5.pdf",
+      "target_pages": [
+        17,
+        18,
+        23,
+        28,
+        31,
+        33,
+        34,
+        41,
+        42,
+        44,
+        46,
+        49
+      ],
+      "status": "reused hash matched, no upload"
+    },
+    {
+      "file": "NCL-06016-1.pdf",
+      "bytes": 255548920,
+      "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+      "asset_id": 944917514,
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-baoying-ncl-20261226-v1/NCL-06016-1.pdf",
+      "target_pages": [
+        104,
+        383,
+        473,
+        476,
+        477,
+        555,
+        580,
+        612
+      ],
+      "status": "reused hash matched, no upload"
+    }
+  ],
+  "electronic_sources": [
+    {
+      "id": "MATS-B06-18",
+      "url": "https://www.shidianguji.com/zh/book/NA08411/chapter/1m5862kfsulga",
+      "status": "电子或电子引文，本轮未核对对应原图"
+    },
+    {
+      "id": "MATS-B06-19",
+      "url": "https://www.shidianguji.com/zh/book/GJTS17/chapter/1lpw5vcwcjy8a",
+      "status": "电子或电子引文，本轮未核对对应原图"
+    },
+    {
+      "id": "MATS-B06-23",
+      "url": "https://jicheng.tw/tcm/book/幼科發揮/index.html",
+      "status": "电子或电子引文，本轮未核对对应原图"
+    },
+    {
+      "id": "MATS-B06-26",
+      "url": "https://ctext.org/wiki.pl?chapter=760881&if=gb",
+      "status": "电子或电子引文，本轮未核对对应原图"
+    },
+    {
+      "id": "MATS-B06-27",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/4a7f6072ec4acd5bae2021164eba470a141219d5/research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_056.txt#L485-L489",
+      "status": "电子或电子引文，本轮未核对对应原图"
+    },
+    {
+      "id": "MATS-B06-28",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/blob/4a7f6072ec4acd5bae2021164eba470a141219d5/research/expansion/xj03-baoying-cuoyao/source-snapshots/wyg/KR3e0070_056.txt#L490-L494",
+      "status": "电子或电子引文，本轮未核对对应原图"
+    }
+  ],
+  "extra_source_links": [
+    "https://www.shidianguji.com/zh/book/SK1487/chapter/1medjhe34lc0r",
+    "https://ctext.org/wiki.pl?chapter=224508&if=gb",
+    "https://www.shidianguji.com/zh/book/NGJ89241199902481270919/chapter/1lvlt0oa69xkj",
+    "https://zh.wikisource.org/zh-hant/格致餘論"
+  ],
+  "checked_at": "2027-01-02T14:00:00+08:00"
+}
