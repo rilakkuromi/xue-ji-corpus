@@ -58,6 +58,11 @@
       "id": 53288676333,
       "conclusion": "success",
       "check": "private, dedup existing WKLL4, size and SHA256, independent download and cmp"
+    },
+    {
+      "id": 53289011452,
+      "conclusion": "success",
+      "check": "private, dedup existing CADAL06040579; independent download SHA256 and cmp"
     }
   ],
   "reused": [
@@ -88,8 +93,14 @@
     },
     {
       "name": "CADAL06040579.djvu",
+      "asset_id": 977812517,
+      "size": 5664619,
+      "pages": 214,
+      "digest": "sha256:9fc07b010cb769bdcb086cc3f1aec3b54eac5784027ac0114cf947a28e2dbefc",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-wyg47-48-20261231-v1/CADAL06040579.djvu",
       "locator": "21",
-      "method": "same-file Commons 500px page thumbnail; original already registered in fixed PROJECT_ASSETS.json, no new original download"
+      "method": "local original fetched same-source SHA; same-file Commons thumbnail read; independently re-downloaded existing private asset and compared",
+      "verification_run": 53289011452
     }
   ],
   "electronic_additional": [
