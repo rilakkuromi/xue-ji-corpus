@@ -1,0 +1,39 @@
+{
+  "assets": [
+    {
+      "asset_id": 929617408,
+      "pages": 128,
+      "bytes": 25698341,
+      "sha256": "e1c742e83ba2cc6c6283adcde6c6b9a31b91520baa4e6f3ac2b8ef9162e70024",
+      "read": [
+        12,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yizong-20261224-v1/SSID-13376270-YIZONG-CUIJING-V4.pdf"
+    },
+    {
+      "asset_id": 884018482,
+      "pages": 300,
+      "bytes": 72665554,
+      "sha256": "034c067c0fdc612bd5ee594c218ecf0d2e12ba75831c09ee1953e83a8bea2f5f",
+      "read": [
+        33,
+        277,
+        280,
+        282
+      ],
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-a02-20261215-v1/HCH-06024.pdf"
+    }
+  ],
+  "local_sha_match": true,
+  "prior_remote_verified": true,
+  "new_originals": 0,
+  "existing_ids": 4,
+  "noncase_window": 1
+}
