@@ -1,0 +1,77 @@
+{
+  "sources": [
+    {
+      "catalog": "NAJDA195-0249 file3",
+      "asset_id": 940021275,
+      "sha256": "59a4e464c73e7d4fe1e2ec331124a2249ebb3fdb19cc594ce8cc8d91563c9ffe",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-matsushi1950249-20261225-v1/NAJDA-195-0249-file3.pdf",
+      "bytes": 15573949,
+      "target_pages": [
+        27,
+        29,
+        30
+      ]
+    },
+    {
+      "catalog": "NCL-06248-0008",
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "bytes": 26304363,
+      "target_pages": [
+        10,
+        11
+      ],
+      "fixed_ref": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0008.pdf.part000"
+    },
+    {
+      "catalog": "NCL-06248-0014",
+      "sha256": "6dc895e9e78f130d4914706cae6ec539e418d33d085203030a43ab66ff0d754b",
+      "bytes": 11427465,
+      "target_pages": [
+        17
+      ],
+      "fixed_ref": "https://github.com/rilakkuromi/xue-ji-corpus/blob/0509d32c713cc95d70d0e32208c0646c207a092c/knowledge_engineering/ke02_formula_knowledge/round4w/archive/preserved/NCL-06248-0014.pdf.part000"
+    },
+    {
+      "catalog": "NCL-06248-0003",
+      "sha256": "cce0e355362abb0594b6c45d707e3bbc4a45a46561492eb82ebb6b243fda923d",
+      "bytes": 78291538,
+      "asset_id": 845229329,
+      "source": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/xj05-originals-20261207-v1/NCL-06248-0003.pdf",
+      "verified_project_index": "https://github.com/rilakkuromi/xue-ji-corpus/blob/c62597eddb215328325bc9840b3db33bd54a92aa/PROJECT_ASSETS.json",
+      "target_pages": [
+        117,
+        120,
+        121
+      ],
+      "edition": "1654 NCL; Commons SHA1 4703ef81467ff8bcbf3deac66fa58f926320c8bc independently matches",
+      "license": "Public domain"
+    },
+    {
+      "catalog": "CADAL06052044",
+      "asset_id": 981427088,
+      "sha256": "c619ff4b747ef5cfe467c30ee721e67a6192da850afaaac46abced6de735f826",
+      "bytes": 3833219,
+      "source": "https://github.com/rilakkuromi/xue-ji-corpus-assets/releases/download/xj08-aux-yianleiyu-1030-20270101-v1/CADAL06052044.djvu",
+      "target_pages": [
+        139
+      ],
+      "navigation": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        138
+      ],
+      "image_sha256": "50abe6c63817cd75dd9aea0f2e7a5b7388d910b1c1b24a978a2222196f8006f6",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/CADAL06052044_%E5%82%B3%E4%BF%A1%E9%81%A9%E7%94%A8%E6%96%B9%C2%B7%E5%8D%B7%E4%B8%8B.djvu/page139-1280px-CADAL06052044_%E5%82%B3%E4%BF%A1%E9%81%A9%E7%94%A8%E6%96%B9%C2%B7%E5%8D%B7%E4%B8%8B.djvu.jpg",
+      "license": "Public domain"
+    }
+  ],
+  "all_five_sha_verified": true,
+  "new_assets": 0,
+  "reupload": false,
+  "late_records": 2,
+  "subspans": 4,
+  "confirmed_new_independent_patients": 0
+}
