@@ -1,0 +1,75 @@
+{
+  "new_originals": [
+    {
+      "name": "NJlib-0110892-0002.pdf",
+      "source": "https://commons.wikimedia.org/wiki/File:NJlib-0110892-0002_醫說十卷.pdf",
+      "edition": "宋張杲撰，明嘉靖二十九年1550刻本",
+      "pages": 81,
+      "bytes": 25006623,
+      "sha256": "0d3599acf978eb5f374539f5f9153e9de778472792ff84bdc84deed9566f1dd8",
+      "asset_id": 988553570
+    },
+    {
+      "name": "NCL-06160.pdf",
+      "source": "https://commons.wikimedia.org/wiki/File:NCL-06160_類證普濟本事方.pdf",
+      "edition": "宋許叔微撰，清乾隆八年序",
+      "pages": 222,
+      "bytes": 42902846,
+      "sha256": "69285536886afa2d4c426665fdc3b632a19f8801e252456a951327083249a961",
+      "asset_id": 988554053
+    },
+    {
+      "name": "NAJDA-301-0108-vol5.pdf",
+      "source": "https://commons.wikimedia.org/wiki/File:NAJDA-301-0108_新刊万病回春_巻5.pdf",
+      "edition": "新刊萬病回春卷五，日本國立公文書館藏",
+      "pages": 93,
+      "bytes": 25658800,
+      "sha256": "27a5239345f6e602dd407d03eb7c8a03b3da0d1fec047f73f219008a9a809717",
+      "asset_id": 988557122
+    }
+  ],
+  "release_runs": [
+    53272948343,
+    53273037940
+  ],
+  "rights": "Commons file pages PD-old or PD-scan, checked 2027-01-02; original bytes in private repository; remote SHA and cmp verified in workflows.",
+  "reused": [
+    {
+      "name": "CADAL06040574.djvu",
+      "sha256": "8ba12b02b8d95b81f7bc7724b605a4de05aaf04b942fa7db11d7d58e0b5ba8af",
+      "asset_id": 976539896,
+      "location": "28–29 rendered original derivative"
+    },
+    {
+      "name": "CADAL06040586.djvu",
+      "sha256": "e3e72fcee7724190051c2fcaae8f7b4d3bb49d4df220d2523041b97de1b3d768",
+      "asset_id": 823121800,
+      "location": "9 rendered original derivative; preexisting canonical public archive, no new upload"
+    },
+    {
+      "name": "NCL-06248-0008.pdf",
+      "sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+      "location": "64L"
+    },
+    {
+      "name": "NAJDA-195-0249-file7.pdf",
+      "sha256": "fc1a8340fd5954237f7fbbd7d3f77992a1cb88331646442b6fd54a2209db186c",
+      "asset_id": 940034801
+    },
+    {
+      "name": "NCL-06016-1.pdf",
+      "sha256": "ec3866a7d4f71893bbfade2c841c6b0d1b0489c5fab02543f39d2d6edb22f44e",
+      "asset_id": 944917514
+    }
+  ],
+  "comparison_only": [
+    {
+      "name": "1937大東書局校注婦人良方",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/NLC416-17jh006803-102837_%E6%A0%A1%E6%B3%A8%E5%A9%A6%E4%BA%BA%E8%89%AF%E6%96%B9.pdf",
+      "page": 176,
+      "bytes": 19070649,
+      "sha256": "7e1399ded3293a58807526c876fdbcfed36e8fb9fdc017bcdc8454f31b9c2730",
+      "note": "不新增歸檔，既驗四庫原圖足以證案；另存來源以便對讀。"
+    }
+  ]
+}
